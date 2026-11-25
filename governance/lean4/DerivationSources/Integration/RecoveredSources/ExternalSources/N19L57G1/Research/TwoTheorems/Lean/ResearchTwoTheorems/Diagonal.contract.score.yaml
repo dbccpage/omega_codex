@@ -1,0 +1,264 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean",
+      "sha256": "237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Research:TwoTheorems:Lean:ResearchTwoTheorems:Diagonal",
+    "symbols": [
+      "no_closed_self_interpreter",
+      "no_closed_self_interpreter_fin",
+      "catalogue",
+      "diag",
+      "diag_ne_coded",
+      "diag_not_member",
+      "modCode",
+      "diag_known_witness",
+      "diag_unknown_witness",
+      "membership_vs_knowledge",
+      "opDiag",
+      "tower_persists_operational",
+      "Lawful",
+      "step_lawful",
+      "step_note_data",
+      "opDiag_appends",
+      "opDiag_not_lawful",
+      "lawful_escape_iff",
+      "lawful_no_escape"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean at sha256 237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean",
+        "sha256": "237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2"
+      }
+    ]
+  },
+  "current_contract": "b88013e2912bd70a0e769b324dc9d7f09e44cba54d8f2625cccc4261d41d92b4",
+  "current_scoring": "0888d4636d3167c0c22a1cf0b9d5839df5564c63ddb3c130655c2ef1fd41f7ea",
+  "contract_history": [
+    {
+      "sha256": "be916c34fde0094e1267b6e274cc7a9d9980b91b5ef0ca66dfd5aa46e480085a",
+      "bytes": 1911,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean",
+          "sha256": "237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:research:two_theorems:lean:ResearchTwoTheorems:Diagonal",
+        "symbols": [
+          "no_closed_self_interpreter",
+          "no_closed_self_interpreter_fin",
+          "catalogue",
+          "diag",
+          "diag_ne_coded",
+          "diag_not_member",
+          "modCode",
+          "diag_known_witness",
+          "diag_unknown_witness",
+          "membership_vs_knowledge",
+          "opDiag",
+          "tower_persists_operational",
+          "Lawful",
+          "step_lawful",
+          "step_note_data",
+          "opDiag_appends",
+          "opDiag_not_lawful",
+          "lawful_escape_iff",
+          "lawful_no_escape"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean at sha256 237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean",
+            "sha256": "237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean\",\n    \"sha256\": \"237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:research:two_theorems:lean:ResearchTwoTheorems:Diagonal\",\n  \"symbols\": [\n    \"no_closed_self_interpreter\",\n    \"no_closed_self_interpreter_fin\",\n    \"catalogue\",\n    \"diag\",\n    \"diag_ne_coded\",\n    \"diag_not_member\",\n    \"modCode\",\n    \"diag_known_witness\",\n    \"diag_unknown_witness\",\n    \"membership_vs_knowledge\",\n    \"opDiag\",\n    \"tower_persists_operational\",\n    \"Lawful\",\n    \"step_lawful\",\n    \"step_note_data\",\n    \"opDiag_appends\",\n    \"opDiag_not_lawful\",\n    \"lawful_escape_iff\",\n    \"lawful_no_escape\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean at sha256 237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean\",\n      \"sha256\": \"237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean"
+      ]
+    },
+    {
+      "sha256": "b88013e2912bd70a0e769b324dc9d7f09e44cba54d8f2625cccc4261d41d92b4",
+      "bytes": 1903,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean",
+          "sha256": "237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Research:TwoTheorems:Lean:ResearchTwoTheorems:Diagonal",
+        "symbols": [
+          "no_closed_self_interpreter",
+          "no_closed_self_interpreter_fin",
+          "catalogue",
+          "diag",
+          "diag_ne_coded",
+          "diag_not_member",
+          "modCode",
+          "diag_known_witness",
+          "diag_unknown_witness",
+          "membership_vs_knowledge",
+          "opDiag",
+          "tower_persists_operational",
+          "Lawful",
+          "step_lawful",
+          "step_note_data",
+          "opDiag_appends",
+          "opDiag_not_lawful",
+          "lawful_escape_iff",
+          "lawful_no_escape"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean at sha256 237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean",
+            "sha256": "237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean\",\n    \"sha256\": \"237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Research:TwoTheorems:Lean:ResearchTwoTheorems:Diagonal\",\n  \"symbols\": [\n    \"no_closed_self_interpreter\",\n    \"no_closed_self_interpreter_fin\",\n    \"catalogue\",\n    \"diag\",\n    \"diag_ne_coded\",\n    \"diag_not_member\",\n    \"modCode\",\n    \"diag_known_witness\",\n    \"diag_unknown_witness\",\n    \"membership_vs_knowledge\",\n    \"opDiag\",\n    \"tower_persists_operational\",\n    \"Lawful\",\n    \"step_lawful\",\n    \"step_note_data\",\n    \"opDiag_appends\",\n    \"opDiag_not_lawful\",\n    \"lawful_escape_iff\",\n    \"lawful_no_escape\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean at sha256 237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean\",\n      \"sha256\": \"237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "966488d504e71b42f7b386aef65437b05ac738adf5ca7399d5b5616a3720a502",
+      "bytes": 1362,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean",
+          "sha256": "237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 203,
+          "size_bytes": 9317,
+          "theorem_count": 14,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean",
+            "sha256": "237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean\",\n    \"sha256\": \"237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 203,\n    \"size_bytes\": 9317,\n    \"theorem_count\": 14,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean\",\n      \"sha256\": \"237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean"
+      ]
+    },
+    {
+      "sha256": "0888d4636d3167c0c22a1cf0b9d5839df5564c63ddb3c130655c2ef1fd41f7ea",
+      "bytes": 1358,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean",
+          "sha256": "237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 203,
+          "size_bytes": 9317,
+          "theorem_count": 14,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean",
+            "sha256": "237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean\",\n    \"sha256\": \"237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 203,\n    \"size_bytes\": 9317,\n    \"theorem_count\": 14,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean\",\n      \"sha256\": \"237603ade308f8d66e6210def186cfa19eafc93dae98fff066c8a3bf6386c8a2\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Research/TwoTheorems/Lean/ResearchTwoTheorems/Diagonal.lean"
+      ]
+    }
+  ]
+}

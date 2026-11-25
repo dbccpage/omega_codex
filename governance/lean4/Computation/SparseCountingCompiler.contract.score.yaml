@@ -1,0 +1,242 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/SparseCountingCompiler.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/SparseCountingCompiler.lean",
+      "sha256": "2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:SparseCountingCompiler",
+    "symbols": [
+      "nodup_filter",
+      "updFn",
+      "allAssigns",
+      "updFn_self",
+      "updFn_ne",
+      "allAssigns_outside_false",
+      "mem_allAssigns_of_supp",
+      "mem_allAssigns_total",
+      "nodup_map_on",
+      "allAssigns_nodup",
+      "eraseFirstBy",
+      "eraseFirstBy_spec",
+      "nodup_length_le_of_eqb",
+      "filter_length_eq_of_bij_eqb",
+      "filter_length_eq_two_mul_of_pole_bij",
+      "fnEqOn",
+      "fnEqOn_iff_on_supp",
+      "cnfModelCount",
+      "modelCountOn",
+      "pinnedModelCountOn",
+      "checkMono_iff_allMixed",
+      "mixedBit_xor_pole",
+      "unpinned_count_even_on_nonempty",
+      "unpinned_count_empty_le_one",
+      "or2Formula",
+      "x_or_y_three_models_unpinned_impossible",
+      "unevenTwoClause",
+      "unusedFlagCount",
+      "finLinWire_unused_flag_doubles_witness",
+      "SparseWire",
+      "instDecidableEqSparseWire",
+      "allSparseWires",
+      "mem_allSparseWires",
+      "flatMap_length_sum_local",
+      "sum_finRange_clause_exact",
+      "allSparseWires_length",
+      "nodup_flatMap_disjoint",
+      "allSparseWires_nodup",
+      "sparseRefEqClauses",
+      "sparseRefEqClauses_distinct",
+      "sparseRefEqClauses_iff",
+      "sparseFlagTarget",
+      "sparseClauseDetClauses",
+      "sparseClauseDetClauses_distinct",
+      "sparseClauseDetClauses_length",
+      "take_succ_any",
+      "evalSignedLit_input_eq_xor",
+      "relOr3_xor_pole",
+      "sparseClauseDetClauses_iff",
+      "cnfToSparseDetSigned",
+      "cnfToSparseDetSigned_distinct",
+      "cnfToSparseDetSigned_length",
+      "cnfToSparseDetSigned_iff",
+      "clauseUsesVar",
+      "occIndices",
+      "occIndices_nodup",
+      "mem_occIndices_iff",
+      "findPos",
+      "findPos_get",
+      "occRank"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/SparseCountingCompiler.lean at sha256 2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/SparseCountingCompiler.lean",
+        "sha256": "2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8"
+      }
+    ]
+  },
+  "current_contract": "4ac785774aee808310a88f6454ade066b77e29a5619277b7486ca7ab4a5dfbd3",
+  "current_scoring": "551ccc4e830f8938d8598fa8d7848c512a4e636e22a2a665aeaa0e0c2103a87a",
+  "contract_history": [
+    {
+      "sha256": "4ac785774aee808310a88f6454ade066b77e29a5619277b7486ca7ab4a5dfbd3",
+      "bytes": 2711,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/SparseCountingCompiler.lean",
+          "sha256": "2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:SparseCountingCompiler",
+        "symbols": [
+          "nodup_filter",
+          "updFn",
+          "allAssigns",
+          "updFn_self",
+          "updFn_ne",
+          "allAssigns_outside_false",
+          "mem_allAssigns_of_supp",
+          "mem_allAssigns_total",
+          "nodup_map_on",
+          "allAssigns_nodup",
+          "eraseFirstBy",
+          "eraseFirstBy_spec",
+          "nodup_length_le_of_eqb",
+          "filter_length_eq_of_bij_eqb",
+          "filter_length_eq_two_mul_of_pole_bij",
+          "fnEqOn",
+          "fnEqOn_iff_on_supp",
+          "cnfModelCount",
+          "modelCountOn",
+          "pinnedModelCountOn",
+          "checkMono_iff_allMixed",
+          "mixedBit_xor_pole",
+          "unpinned_count_even_on_nonempty",
+          "unpinned_count_empty_le_one",
+          "or2Formula",
+          "x_or_y_three_models_unpinned_impossible",
+          "unevenTwoClause",
+          "unusedFlagCount",
+          "finLinWire_unused_flag_doubles_witness",
+          "SparseWire",
+          "instDecidableEqSparseWire",
+          "allSparseWires",
+          "mem_allSparseWires",
+          "flatMap_length_sum_local",
+          "sum_finRange_clause_exact",
+          "allSparseWires_length",
+          "nodup_flatMap_disjoint",
+          "allSparseWires_nodup",
+          "sparseRefEqClauses",
+          "sparseRefEqClauses_distinct",
+          "sparseRefEqClauses_iff",
+          "sparseFlagTarget",
+          "sparseClauseDetClauses",
+          "sparseClauseDetClauses_distinct",
+          "sparseClauseDetClauses_length",
+          "take_succ_any",
+          "evalSignedLit_input_eq_xor",
+          "relOr3_xor_pole",
+          "sparseClauseDetClauses_iff",
+          "cnfToSparseDetSigned",
+          "cnfToSparseDetSigned_distinct",
+          "cnfToSparseDetSigned_length",
+          "cnfToSparseDetSigned_iff",
+          "clauseUsesVar",
+          "occIndices",
+          "occIndices_nodup",
+          "mem_occIndices_iff",
+          "findPos",
+          "findPos_get",
+          "occRank"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/SparseCountingCompiler.lean at sha256 2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/SparseCountingCompiler.lean",
+            "sha256": "2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/SparseCountingCompiler.lean\",\n    \"sha256\": \"2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:SparseCountingCompiler\",\n  \"symbols\": [\n    \"nodup_filter\",\n    \"updFn\",\n    \"allAssigns\",\n    \"updFn_self\",\n    \"updFn_ne\",\n    \"allAssigns_outside_false\",\n    \"mem_allAssigns_of_supp\",\n    \"mem_allAssigns_total\",\n    \"nodup_map_on\",\n    \"allAssigns_nodup\",\n    \"eraseFirstBy\",\n    \"eraseFirstBy_spec\",\n    \"nodup_length_le_of_eqb\",\n    \"filter_length_eq_of_bij_eqb\",\n    \"filter_length_eq_two_mul_of_pole_bij\",\n    \"fnEqOn\",\n    \"fnEqOn_iff_on_supp\",\n    \"cnfModelCount\",\n    \"modelCountOn\",\n    \"pinnedModelCountOn\",\n    \"checkMono_iff_allMixed\",\n    \"mixedBit_xor_pole\",\n    \"unpinned_count_even_on_nonempty\",\n    \"unpinned_count_empty_le_one\",\n    \"or2Formula\",\n    \"x_or_y_three_models_unpinned_impossible\",\n    \"unevenTwoClause\",\n    \"unusedFlagCount\",\n    \"finLinWire_unused_flag_doubles_witness\",\n    \"SparseWire\",\n    \"instDecidableEqSparseWire\",\n    \"allSparseWires\",\n    \"mem_allSparseWires\",\n    \"flatMap_length_sum_local\",\n    \"sum_finRange_clause_exact\",\n    \"allSparseWires_length\",\n    \"nodup_flatMap_disjoint\",\n    \"allSparseWires_nodup\",\n    \"sparseRefEqClauses\",\n    \"sparseRefEqClauses_distinct\",\n    \"sparseRefEqClauses_iff\",\n    \"sparseFlagTarget\",\n    \"sparseClauseDetClauses\",\n    \"sparseClauseDetClauses_distinct\",\n    \"sparseClauseDetClauses_length\",\n    \"take_succ_any\",\n    \"evalSignedLit_input_eq_xor\",\n    \"relOr3_xor_pole\",\n    \"sparseClauseDetClauses_iff\",\n    \"cnfToSparseDetSigned\",\n    \"cnfToSparseDetSigned_distinct\",\n    \"cnfToSparseDetSigned_length\",\n    \"cnfToSparseDetSigned_iff\",\n    \"clauseUsesVar\",\n    \"occIndices\",\n    \"occIndices_nodup\",\n    \"mem_occIndices_iff\",\n    \"findPos\",\n    \"findPos_get\",\n    \"occRank\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/SparseCountingCompiler.lean at sha256 2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/SparseCountingCompiler.lean\",\n      \"sha256\": \"2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/SparseCountingCompiler.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "551ccc4e830f8938d8598fa8d7848c512a4e636e22a2a665aeaa0e0c2103a87a",
+      "bytes": 1178,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/SparseCountingCompiler.lean",
+          "sha256": "2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 2242,
+          "size_bytes": 113457,
+          "theorem_count": 63,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 110
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/SparseCountingCompiler.lean",
+            "sha256": "2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/SparseCountingCompiler.lean\",\n    \"sha256\": \"2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 2242,\n    \"size_bytes\": 113457,\n    \"theorem_count\": 63,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 110\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/SparseCountingCompiler.lean\",\n      \"sha256\": \"2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/SparseCountingCompiler.lean"
+      ]
+    }
+  ]
+}

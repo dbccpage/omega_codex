@@ -1,0 +1,282 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean",
+      "sha256": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:TableRoots",
+    "symbols": [
+      "entry",
+      "mmul",
+      "trace",
+      "addScalar",
+      "flStep",
+      "charCoeffs",
+      "eval",
+      "polynomial",
+      "rootsVanish",
+      "fencesChangeSign",
+      "table_pos",
+      "coefs_pos",
+      "roots_pos",
+      "table_near_coef",
+      "coefs_near_coef",
+      "roots_near_coef",
+      "table_mut",
+      "coefs_mut",
+      "roots_mut",
+      "pos_polynomial",
+      "pos_roots_vanish",
+      "near_coef_polynomial",
+      "near_coef_roots_vanish",
+      "mut_polynomial",
+      "mut_roots_vanish"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean at sha256 c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean",
+        "sha256": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22"
+      }
+    ]
+  },
+  "current_contract": "f7f01f41ae9821b6365d75ed87489982f139ea31dd761fb6b69bf6b09285d8b0",
+  "current_scoring": "505a0221585b1712c153aa825f98928477275235bb12ff0f58aa172b7e0a48f3",
+  "contract_history": [
+    {
+      "sha256": "551e86a765e0b4e4800216c017ee5fbb0b100e7377bcaffecdba8f025d018750",
+      "bytes": 1920,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean",
+          "sha256": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:level_engine:TableRoots",
+        "symbols": [
+          "entry",
+          "mmul",
+          "trace",
+          "addScalar",
+          "flStep",
+          "charCoeffs",
+          "eval",
+          "polynomial",
+          "rootsVanish",
+          "fencesChangeSign",
+          "table_pos",
+          "coefs_pos",
+          "roots_pos",
+          "table_near_coef",
+          "coefs_near_coef",
+          "roots_near_coef",
+          "table_mut",
+          "coefs_mut",
+          "roots_mut",
+          "pos_polynomial",
+          "pos_roots_vanish",
+          "near_coef_polynomial",
+          "near_coef_roots_vanish",
+          "mut_polynomial",
+          "mut_roots_vanish"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean at sha256 c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean",
+            "sha256": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean\",\n    \"sha256\": \"c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:level_engine:TableRoots\",\n  \"symbols\": [\n    \"entry\",\n    \"mmul\",\n    \"trace\",\n    \"addScalar\",\n    \"flStep\",\n    \"charCoeffs\",\n    \"eval\",\n    \"polynomial\",\n    \"rootsVanish\",\n    \"fencesChangeSign\",\n    \"table_pos\",\n    \"coefs_pos\",\n    \"roots_pos\",\n    \"table_near_coef\",\n    \"coefs_near_coef\",\n    \"roots_near_coef\",\n    \"table_mut\",\n    \"coefs_mut\",\n    \"roots_mut\",\n    \"pos_polynomial\",\n    \"pos_roots_vanish\",\n    \"near_coef_polynomial\",\n    \"near_coef_roots_vanish\",\n    \"mut_polynomial\",\n    \"mut_roots_vanish\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean at sha256 c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean\",\n      \"sha256\": \"c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean"
+      ]
+    },
+    {
+      "sha256": "f7f01f41ae9821b6365d75ed87489982f139ea31dd761fb6b69bf6b09285d8b0",
+      "bytes": 1904,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean",
+          "sha256": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:TableRoots",
+        "symbols": [
+          "entry",
+          "mmul",
+          "trace",
+          "addScalar",
+          "flStep",
+          "charCoeffs",
+          "eval",
+          "polynomial",
+          "rootsVanish",
+          "fencesChangeSign",
+          "table_pos",
+          "coefs_pos",
+          "roots_pos",
+          "table_near_coef",
+          "coefs_near_coef",
+          "roots_near_coef",
+          "table_mut",
+          "coefs_mut",
+          "roots_mut",
+          "pos_polynomial",
+          "pos_roots_vanish",
+          "near_coef_polynomial",
+          "near_coef_roots_vanish",
+          "mut_polynomial",
+          "mut_roots_vanish"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean at sha256 c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean",
+            "sha256": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean\",\n    \"sha256\": \"c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:TableRoots\",\n  \"symbols\": [\n    \"entry\",\n    \"mmul\",\n    \"trace\",\n    \"addScalar\",\n    \"flStep\",\n    \"charCoeffs\",\n    \"eval\",\n    \"polynomial\",\n    \"rootsVanish\",\n    \"fencesChangeSign\",\n    \"table_pos\",\n    \"coefs_pos\",\n    \"roots_pos\",\n    \"table_near_coef\",\n    \"coefs_near_coef\",\n    \"roots_near_coef\",\n    \"table_mut\",\n    \"coefs_mut\",\n    \"roots_mut\",\n    \"pos_polynomial\",\n    \"pos_roots_vanish\",\n    \"near_coef_polynomial\",\n    \"near_coef_roots_vanish\",\n    \"mut_polynomial\",\n    \"mut_roots_vanish\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean at sha256 c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean\",\n      \"sha256\": \"c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "89723ccc3462f226888a803ffece902c56a9059c680cb26d2c70ede40181eb20",
+      "bytes": 1346,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean",
+          "sha256": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 96,
+          "size_bytes": 3463,
+          "theorem_count": 6,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 25
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean",
+            "sha256": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean\",\n    \"sha256\": \"c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 96,\n    \"size_bytes\": 3463,\n    \"theorem_count\": 6,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 25\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean\",\n      \"sha256\": \"c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean"
+      ]
+    },
+    {
+      "sha256": "505a0221585b1712c153aa825f98928477275235bb12ff0f58aa172b7e0a48f3",
+      "bytes": 1338,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean",
+          "sha256": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 96,
+          "size_bytes": 3463,
+          "theorem_count": 6,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 25
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean",
+            "sha256": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean\",\n    \"sha256\": \"c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 96,\n    \"size_bytes\": 3463,\n    \"theorem_count\": 6,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 25\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean\",\n      \"sha256\": \"c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/TableRoots.lean"
+      ]
+    }
+  ]
+}

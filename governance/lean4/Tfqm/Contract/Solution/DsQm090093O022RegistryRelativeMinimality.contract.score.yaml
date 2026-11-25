@@ -1,0 +1,205 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean",
+      "sha256": "b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:DsQm090093O022RegistryRelativeMinimality",
+    "symbols": [
+      "contract.ds_qm090_093_o022_registry_relative_minimality."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean at sha256 b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean",
+        "sha256": "b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "049d9402a67898c53e705ca2254ec3611fccc3785bd8c31ed0d0590280416450",
+      "bytes": 1343,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/ds_qm090_093_o022_registry_relative_minimality.lean",
+          "sha256": "b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/solution/ds_qm090_093_o022_registry_relative_minimality",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.ds_qm090_093_o022_registry_relative_minimality.«QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds»",
+          "contract.ds_qm090_093_o022_registry_relative_minimality.«QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_o022_seven_row_registry_relative_minimality»",
+          "contract.ds_qm090_093_o022_registry_relative_minimality.«QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_o022_registry_minimality_and_tier3_pr_box_bridge»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/ds_qm090_093_o022_registry_relative_minimality.lean\",\n    \"sha256\": \"b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/solution/ds_qm090_093_o022_registry_relative_minimality\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.ds_qm090_093_o022_registry_relative_minimality.«QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds»\",\n    \"contract.ds_qm090_093_o022_registry_relative_minimality.«QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_o022_seven_row_registry_relative_minimality»\",\n    \"contract.ds_qm090_093_o022_registry_relative_minimality.«QuantumMechanics.DerivationDagQMClosure.ds_qm090_093_o022_registry_minimality_and_tier3_pr_box_bridge»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/ds_qm090_093_o022_registry_relative_minimality.lean"
+      ]
+    },
+    {
+      "sha256": "11e7e24bd474358841336d2e42aaeb33aeea11bdbf57b6b5bc30c48eb68e355d",
+      "bytes": 1271,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean",
+          "sha256": "b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:DsQm090093O022RegistryRelativeMinimality",
+        "symbols": [
+          "contract.ds_qm090_093_o022_registry_relative_minimality."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean at sha256 b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean",
+            "sha256": "b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean\",\n    \"sha256\": \"b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Solution:DsQm090093O022RegistryRelativeMinimality\",\n  \"symbols\": [\n    \"contract.ds_qm090_093_o022_registry_relative_minimality.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean at sha256 b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean\",\n      \"sha256\": \"b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean"
+      ]
+    }
+  ],
+  "current_contract": "11e7e24bd474358841336d2e42aaeb33aeea11bdbf57b6b5bc30c48eb68e355d",
+  "current_scoring": "78891779032df27940e605d9a5c8970f4622811807c111f72da3c2a34f08eeaf",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "77c8d601347b7ce6957e2992e40714f8253f0e8ee7fb9228c028a8b79edcad6b",
+      "bytes": 1078,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/ds_qm090_093_o022_registry_relative_minimality.lean",
+          "sha256": "b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/contract/solution/ds_qm090_093_o022_registry_relative_minimality.lean",
+            "sha256": "b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 32,
+          "size_bytes": 2237,
+          "sorry_count": 0,
+          "theorem_count": 3
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/ds_qm090_093_o022_registry_relative_minimality.lean\",\n    \"sha256\": \"b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/contract/solution/ds_qm090_093_o022_registry_relative_minimality.lean\",\n      \"sha256\": \"b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 32,\n    \"size_bytes\": 2237,\n    \"sorry_count\": 0,\n    \"theorem_count\": 3\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/ds_qm090_093_o022_registry_relative_minimality.lean"
+      ]
+    },
+    {
+      "sha256": "78891779032df27940e605d9a5c8970f4622811807c111f72da3c2a34f08eeaf",
+      "bytes": 1229,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean",
+          "sha256": "b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 32,
+          "size_bytes": 2237,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean",
+            "sha256": "b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean\",\n    \"sha256\": \"b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 32,\n    \"size_bytes\": 2237,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean\",\n      \"sha256\": \"b2230850d325ca14c6642993865344635f8f59bae9d3ed8138db89df7262d6c6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/DsQm090093O022RegistryRelativeMinimality.lean"
+      ]
+    }
+  ]
+}

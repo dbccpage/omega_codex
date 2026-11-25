@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/phi1_coda_adapter.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/phi1_coda_adapter.rs",
+      "sha256": "d9f6d3d6264e314a568ce50f967bbd32757f580712bba24a075e4c082ebd7509"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-phi1_coda_adapter.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Shared CODA/CODA_GTLA adapter for the exact integer Phi1 solver. `solve_phi1` owns candidate construction. This module converts its exact primal/dual result into the canonical rational certifi...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Phi1CodaAdapterError",
+      "Phi1CodaSolution",
+      "exact_certificate",
+      "solve_phi1_coda",
+      "checked_invariant_d60ce82a",
+      "delta",
+      "zero",
+      "solution",
+      "evaluation",
+      "residual_family",
+      "rational",
+      "validate_endpoints",
+      "evaluate_phi1_evidence",
+      "rejects_invalid_boundary_mutant"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1403,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/phi1_coda_adapter.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/phi1_coda_adapter.rs\",\n    \"sha256\": \"d9f6d3d6264e314a568ce50f967bbd32757f580712bba24a075e4c082ebd7509\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-phi1_coda_adapter.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Shared CODA/CODA_GTLA adapter for the exact integer Phi1 solver. `solve_phi1` owns candidate construction. This module converts its exact primal/dual result into the canonical rational certifi...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Phi1CodaAdapterError\",\n    \"Phi1CodaSolution\",\n    \"exact_certificate\",\n    \"solve_phi1_coda\",\n    \"checked_invariant_d60ce82a\",\n    \"delta\",\n    \"zero\",\n    \"solution\",\n    \"evaluation\",\n    \"residual_family\",\n    \"rational\",\n    \"validate_endpoints\",\n    \"evaluate_phi1_evidence\",\n    \"rejects_invalid_boundary_mutant\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/phi1_coda_adapter.rs",
+          "sha256": "d9f6d3d6264e314a568ce50f967bbd32757f580712bba24a075e4c082ebd7509"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-phi1_coda_adapter.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Shared CODA/CODA_GTLA adapter for the exact integer Phi1 solver. `solve_phi1` owns candidate construction. This module converts its exact primal/dual result into the canonical rational certifi...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Phi1CodaAdapterError",
+          "Phi1CodaSolution",
+          "exact_certificate",
+          "solve_phi1_coda",
+          "checked_invariant_d60ce82a",
+          "delta",
+          "zero",
+          "solution",
+          "evaluation",
+          "residual_family",
+          "rational",
+          "validate_endpoints",
+          "evaluate_phi1_evidence",
+          "rejects_invalid_boundary_mutant"
+        ]
+      },
+      "sha256": "1749c7472980eb9da962c21ec69bd48eaf3249d59bf6c2b95cf2279fa4e254ba"
+    }
+  ],
+  "current_contract": "1749c7472980eb9da962c21ec69bd48eaf3249d59bf6c2b95cf2279fa4e254ba",
+  "current_scoring": "840919288a06fa01e5c0c77d030e7df257bf24f992fb9571764683bd09633f4d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1498,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/phi1_coda_adapter.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/phi1_coda_adapter.rs\",\n    \"sha256\": \"d9f6d3d6264e314a568ce50f967bbd32757f580712bba24a075e4c082ebd7509\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=13, max_nesting=3 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/phi1_coda_adapter.rs\",\n      \"sha256\": \"d9f6d3d6264e314a568ce50f967bbd32757f580712bba24a075e4c082ebd7509\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/phi1_coda_adapter.rs",
+          "sha256": "d9f6d3d6264e314a568ce50f967bbd32757f580712bba24a075e4c082ebd7509"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=13, max_nesting=3 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/phi1_coda_adapter.rs",
+            "sha256": "d9f6d3d6264e314a568ce50f967bbd32757f580712bba24a075e4c082ebd7509"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "840919288a06fa01e5c0c77d030e7df257bf24f992fb9571764683bd09633f4d"
+    }
+  ]
+}

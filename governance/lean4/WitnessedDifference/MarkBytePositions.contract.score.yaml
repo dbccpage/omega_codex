@@ -1,0 +1,150 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/MarkBytePositions.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/MarkBytePositions.lean",
+      "sha256": "421b5f9714c414949e0b963160bfd189e8c4a8fa467c2a76b8e928e908c2f37c"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/MarkBytePositions.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/MarkBytePositions.lean",
+        "sha256": "421b5f9714c414949e0b963160bfd189e8c4a8fa467c2a76b8e928e908c2f37c"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/MarkBytePositions.lean (124 lines, 6069 bytes): 7 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BytePosition",
+      "accepted_byte_trace",
+      "byte_positions_apart",
+      "byteBit",
+      "offeredBits",
+      "offer_and_missing_offer",
+      "Binds",
+      "Covers",
+      "occupantAt",
+      "reportFrom",
+      "rivals_meet_terms",
+      "bound_pair_from_position_zero",
+      "handoff_cannot_name_first",
+      "separate_transfer_terms"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1373,
+      "original_paths": [
+        "lean4/WitnessedDifference/MarkBytePositions.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/MarkBytePositions.lean\",\n    \"sha256\": \"421b5f9714c414949e0b963160bfd189e8c4a8fa467c2a76b8e928e908c2f37c\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/MarkBytePositions.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/MarkBytePositions.lean\",\n      \"sha256\": \"421b5f9714c414949e0b963160bfd189e8c4a8fa467c2a76b8e928e908c2f37c\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/MarkBytePositions.lean (124 lines, 6069 bytes): 7 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BytePosition\",\n    \"accepted_byte_trace\",\n    \"byte_positions_apart\",\n    \"byteBit\",\n    \"offeredBits\",\n    \"offer_and_missing_offer\",\n    \"Binds\",\n    \"Covers\",\n    \"occupantAt\",\n    \"reportFrom\",\n    \"rivals_meet_terms\",\n    \"bound_pair_from_position_zero\",\n    \"handoff_cannot_name_first\",\n    \"separate_transfer_terms\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/MarkBytePositions.lean",
+          "sha256": "421b5f9714c414949e0b963160bfd189e8c4a8fa467c2a76b8e928e908c2f37c"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/MarkBytePositions.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/MarkBytePositions.lean",
+            "sha256": "421b5f9714c414949e0b963160bfd189e8c4a8fa467c2a76b8e928e908c2f37c"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/MarkBytePositions.lean (124 lines, 6069 bytes): 7 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BytePosition",
+          "accepted_byte_trace",
+          "byte_positions_apart",
+          "byteBit",
+          "offeredBits",
+          "offer_and_missing_offer",
+          "Binds",
+          "Covers",
+          "occupantAt",
+          "reportFrom",
+          "rivals_meet_terms",
+          "bound_pair_from_position_zero",
+          "handoff_cannot_name_first",
+          "separate_transfer_terms"
+        ]
+      },
+      "sha256": "0a0a071821941ff1896bf717ba8e21bde7d71993fd56db07ce4aa0c0026c21ff"
+    }
+  ],
+  "current_contract": "0a0a071821941ff1896bf717ba8e21bde7d71993fd56db07ce4aa0c0026c21ff",
+  "current_scoring": "acd8db93ae591e19fadd244ab99c1aedb3a14a5a29ee8fb6fa6054ba232cf474",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1033,
+      "original_paths": [
+        "lean4/WitnessedDifference/MarkBytePositions.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/MarkBytePositions.lean\",\n    \"sha256\": \"421b5f9714c414949e0b963160bfd189e8c4a8fa467c2a76b8e928e908c2f37c\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/MarkBytePositions.lean\",\n      \"sha256\": \"421b5f9714c414949e0b963160bfd189e8c4a8fa467c2a76b8e928e908c2f37c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 7,\n    \"line_count\": 124,\n    \"size_bytes\": 6069,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 7\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/MarkBytePositions.lean",
+          "sha256": "421b5f9714c414949e0b963160bfd189e8c4a8fa467c2a76b8e928e908c2f37c"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/MarkBytePositions.lean",
+            "sha256": "421b5f9714c414949e0b963160bfd189e8c4a8fa467c2a76b8e928e908c2f37c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 7,
+          "line_count": 124,
+          "size_bytes": 6069,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 7
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "acd8db93ae591e19fadd244ab99c1aedb3a14a5a29ee8fb6fa6054ba232cf474"
+    }
+  ]
+}

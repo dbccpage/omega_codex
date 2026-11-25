@@ -1,0 +1,200 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/AnnulusRepairMinimum.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/AnnulusRepairMinimum.lean",
+      "sha256": "db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/AnnulusRepairMinimum.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/AnnulusRepairMinimum.lean",
+        "sha256": "db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/AnnulusRepairMinimum.lean (264 lines, 11780 bytes): 20 theorems/lemmas, 17 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Edge",
+      "Tri",
+      "allEdges",
+      "allTris",
+      "src",
+      "tgt",
+      "triVerts",
+      "triEdgesOf",
+      "d0",
+      "d1",
+      "delta",
+      "dual",
+      "primal",
+      "unitW",
+      "residual",
+      "circ",
+      "allEdges_complete",
+      "tri_faces_consistent",
+      "d1_d0",
+      "delta_closed",
+      "circulation_delta",
+      "circulation_d0",
+      "delta_not_exact",
+      "dual_annihilates",
+      "dual_bounded",
+      "dual_pairing",
+      "residual_at_primal",
+      "residual_lower_bound",
+      "residual_minimum",
+      "residual_at_zero",
+      "residual_minimum_value",
+      "box_pairing_le_nine",
+      "repair_not_free",
+      "dualPerturbed",
+      "indicator5",
+      "perturbed_dual_fails_annihilation",
+      "exactC",
+      "nonannihilating_dual_overshoots",
+      "scaled_dual_leaves_box"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1834,
+      "original_paths": [
+        "lean4/WitnessedDifference/AnnulusRepairMinimum.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/AnnulusRepairMinimum.lean\",\n    \"sha256\": \"db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/AnnulusRepairMinimum.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/AnnulusRepairMinimum.lean\",\n      \"sha256\": \"db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/AnnulusRepairMinimum.lean (264 lines, 11780 bytes): 20 theorems/lemmas, 17 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Edge\",\n    \"Tri\",\n    \"allEdges\",\n    \"allTris\",\n    \"src\",\n    \"tgt\",\n    \"triVerts\",\n    \"triEdgesOf\",\n    \"d0\",\n    \"d1\",\n    \"delta\",\n    \"dual\",\n    \"primal\",\n    \"unitW\",\n    \"residual\",\n    \"circ\",\n    \"allEdges_complete\",\n    \"tri_faces_consistent\",\n    \"d1_d0\",\n    \"delta_closed\",\n    \"circulation_delta\",\n    \"circulation_d0\",\n    \"delta_not_exact\",\n    \"dual_annihilates\",\n    \"dual_bounded\",\n    \"dual_pairing\",\n    \"residual_at_primal\",\n    \"residual_lower_bound\",\n    \"residual_minimum\",\n    \"residual_at_zero\",\n    \"residual_minimum_value\",\n    \"box_pairing_le_nine\",\n    \"repair_not_free\",\n    \"dualPerturbed\",\n    \"indicator5\",\n    \"perturbed_dual_fails_annihilation\",\n    \"exactC\",\n    \"nonannihilating_dual_overshoots\",\n    \"scaled_dual_leaves_box\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/AnnulusRepairMinimum.lean",
+          "sha256": "db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/AnnulusRepairMinimum.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/AnnulusRepairMinimum.lean",
+            "sha256": "db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/AnnulusRepairMinimum.lean (264 lines, 11780 bytes): 20 theorems/lemmas, 17 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Edge",
+          "Tri",
+          "allEdges",
+          "allTris",
+          "src",
+          "tgt",
+          "triVerts",
+          "triEdgesOf",
+          "d0",
+          "d1",
+          "delta",
+          "dual",
+          "primal",
+          "unitW",
+          "residual",
+          "circ",
+          "allEdges_complete",
+          "tri_faces_consistent",
+          "d1_d0",
+          "delta_closed",
+          "circulation_delta",
+          "circulation_d0",
+          "delta_not_exact",
+          "dual_annihilates",
+          "dual_bounded",
+          "dual_pairing",
+          "residual_at_primal",
+          "residual_lower_bound",
+          "residual_minimum",
+          "residual_at_zero",
+          "residual_minimum_value",
+          "box_pairing_le_nine",
+          "repair_not_free",
+          "dualPerturbed",
+          "indicator5",
+          "perturbed_dual_fails_annihilation",
+          "exactC",
+          "nonannihilating_dual_overshoots",
+          "scaled_dual_leaves_box"
+        ]
+      },
+      "sha256": "4825fbd7a28518138983bb3e186016ed02b0f0880e76ae8224ac45c1211b860f"
+    }
+  ],
+  "current_contract": "4825fbd7a28518138983bb3e186016ed02b0f0880e76ae8224ac45c1211b860f",
+  "current_scoring": "0eff2f8d451b93907ebe0130d63bf311237df9cc76977c9b3f88f3d8fded8049",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1042,
+      "original_paths": [
+        "lean4/WitnessedDifference/AnnulusRepairMinimum.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/AnnulusRepairMinimum.lean\",\n    \"sha256\": \"db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/AnnulusRepairMinimum.lean\",\n      \"sha256\": \"db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 17,\n    \"line_count\": 264,\n    \"size_bytes\": 11780,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 20\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/AnnulusRepairMinimum.lean",
+          "sha256": "db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/AnnulusRepairMinimum.lean",
+            "sha256": "db1c1e6419e4d07b19badb1f9706c66b2e2f77e60fb8e21058a0d4f5467c0ced"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 17,
+          "line_count": 264,
+          "size_bytes": 11780,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 20
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "0eff2f8d451b93907ebe0130d63bf311237df9cc76977c9b3f88f3d8fded8049"
+    }
+  ]
+}

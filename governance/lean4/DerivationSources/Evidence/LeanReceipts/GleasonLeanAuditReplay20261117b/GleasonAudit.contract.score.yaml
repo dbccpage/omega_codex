@@ -1,0 +1,204 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean",
+      "sha256": "bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Evidence:LeanReceipts:GleasonLeanAuditReplay20261117b:GleasonAudit",
+    "symbols": [],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean at sha256 bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean",
+        "sha256": "bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd"
+      }
+    ]
+  },
+  "current_contract": "155082f70131981f23c8ba2c9a42d3ab8050faee69290da17226f67658184fe4",
+  "current_scoring": "06caf0042ccc1536729021399a9d3dcc1746af8f0f34ce0112de46a50cec0fd7",
+  "contract_history": [
+    {
+      "sha256": "d491f75be02c83e9615e6efa7b42bbf69833666d0a5c5c3f6c4fbef77fba41ed",
+      "bytes": 1317,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/GleasonAudit.lean",
+          "sha256": "bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:evidence:lean_receipts:gleason_lean_audit_replay_2026_11_17b:GleasonAudit",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/GleasonAudit.lean at sha256 bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/GleasonAudit.lean",
+            "sha256": "bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/GleasonAudit.lean\",\n    \"sha256\": \"bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:evidence:lean_receipts:gleason_lean_audit_replay_2026_11_17b:GleasonAudit\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/GleasonAudit.lean at sha256 bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/GleasonAudit.lean\",\n      \"sha256\": \"bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/GleasonAudit.lean"
+      ]
+    },
+    {
+      "sha256": "155082f70131981f23c8ba2c9a42d3ab8050faee69290da17226f67658184fe4",
+      "bytes": 1289,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean",
+          "sha256": "bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Evidence:LeanReceipts:GleasonLeanAuditReplay20261117b:GleasonAudit",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean at sha256 bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean",
+            "sha256": "bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean\",\n    \"sha256\": \"bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Evidence:LeanReceipts:GleasonLeanAuditReplay20261117b:GleasonAudit\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean at sha256 bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean\",\n      \"sha256\": \"bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "24600e7d57d4ce2976de5aa8a629cbaa380e9aa699fb972c93701089510fdb0d",
+      "bytes": 1289,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/GleasonAudit.lean",
+          "sha256": "bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1145,
+          "size_bytes": 131986,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/GleasonAudit.lean",
+            "sha256": "bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/GleasonAudit.lean\",\n    \"sha256\": \"bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1145,\n    \"size_bytes\": 131986,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/GleasonAudit.lean\",\n      \"sha256\": \"bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/GleasonAudit.lean"
+      ]
+    },
+    {
+      "sha256": "06caf0042ccc1536729021399a9d3dcc1746af8f0f34ce0112de46a50cec0fd7",
+      "bytes": 1275,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean",
+          "sha256": "bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1145,
+          "size_bytes": 131986,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean",
+            "sha256": "bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean\",\n    \"sha256\": \"bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1145,\n    \"size_bytes\": 131986,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean\",\n      \"sha256\": \"bb1f3cba99842dad222da8bfdb053be634fdf8d742c80ce899ce1e66fb39a5bd\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Evidence/LeanReceipts/GleasonLeanAuditReplay20261117b/GleasonAudit.lean"
+      ]
+    }
+  ]
+}

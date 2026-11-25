@@ -1,0 +1,184 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/ooutwire_primitives/src/boundary.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/ooutwire_primitives/src/boundary.rs",
+      "sha256": "70f0d2c2456cc7b234dc35819845d6f28cf1e46335b11d690b95341cd2563070"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-boundary.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The twelfth sort — a **boundary with two sides**, the one admitted primitive of the second blind derivation, carried under two readings. Crate boundary: its own. Source: `research/boundary_see...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Reading",
+      "SIDE_NAMES",
+      "BRegime",
+      "BEvent",
+      "BError",
+      "step",
+      "replay",
+      "reflect",
+      "rename_marks",
+      "serialize",
+      "permitted_images",
+      "canonical",
+      "automorphisms",
+      "marks_internally_separable",
+      "fixed_up_to_mark_renaming",
+      "side_profile",
+      "sides_collapsed",
+      "CensusRow",
+      "reflection_census",
+      "side_free_automorphisms",
+      "BoundaryRecord6c102c92",
+      "BoundaryError6c102c92",
+      "checked_invariant_6c102c92",
+      "genesis",
+      "n_marks",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "challenge0_genesis_facts",
+      "reflection_census_matches_the_receipt",
+      "two_marks_on_opposite_sides_collapse_under_u_and_separate_under_o",
+      "admissions_refuse_by_name",
+      "without_sides_only_the_admission_order_can_pay",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2037,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/src/boundary.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/src/boundary.rs\",\n    \"sha256\": \"70f0d2c2456cc7b234dc35819845d6f28cf1e46335b11d690b95341cd2563070\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-boundary.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The twelfth sort — a **boundary with two sides**, the one admitted primitive of the second blind derivation, carried under two readings. Crate boundary: its own. Source: `research/boundary_see...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Reading\",\n    \"SIDE_NAMES\",\n    \"BRegime\",\n    \"BEvent\",\n    \"BError\",\n    \"step\",\n    \"replay\",\n    \"reflect\",\n    \"rename_marks\",\n    \"serialize\",\n    \"permitted_images\",\n    \"canonical\",\n    \"automorphisms\",\n    \"marks_internally_separable\",\n    \"fixed_up_to_mark_renaming\",\n    \"side_profile\",\n    \"sides_collapsed\",\n    \"CensusRow\",\n    \"reflection_census\",\n    \"side_free_automorphisms\",\n    \"BoundaryRecord6c102c92\",\n    \"BoundaryError6c102c92\",\n    \"checked_invariant_6c102c92\",\n    \"genesis\",\n    \"n_marks\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"challenge0_genesis_facts\",\n    \"reflection_census_matches_the_receipt\",\n    \"two_marks_on_opposite_sides_collapse_under_u_and_separate_under_o\",\n    \"admissions_refuse_by_name\",\n    \"without_sides_only_the_admission_order_can_pay\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/src/boundary.rs",
+          "sha256": "70f0d2c2456cc7b234dc35819845d6f28cf1e46335b11d690b95341cd2563070"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-boundary.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The twelfth sort — a **boundary with two sides**, the one admitted primitive of the second blind derivation, carried under two readings. Crate boundary: its own. Source: `research/boundary_see...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Reading",
+          "SIDE_NAMES",
+          "BRegime",
+          "BEvent",
+          "BError",
+          "step",
+          "replay",
+          "reflect",
+          "rename_marks",
+          "serialize",
+          "permitted_images",
+          "canonical",
+          "automorphisms",
+          "marks_internally_separable",
+          "fixed_up_to_mark_renaming",
+          "side_profile",
+          "sides_collapsed",
+          "CensusRow",
+          "reflection_census",
+          "side_free_automorphisms",
+          "BoundaryRecord6c102c92",
+          "BoundaryError6c102c92",
+          "checked_invariant_6c102c92",
+          "genesis",
+          "n_marks",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "challenge0_genesis_facts",
+          "reflection_census_matches_the_receipt",
+          "two_marks_on_opposite_sides_collapse_under_u_and_separate_under_o",
+          "admissions_refuse_by_name",
+          "without_sides_only_the_admission_order_can_pay",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "3fa9aec8efc49d8345bd80752cd0ee9c19ae7ecc8bd97f16fb52d6d20f36bcfd"
+    }
+  ],
+  "current_contract": "3fa9aec8efc49d8345bd80752cd0ee9c19ae7ecc8bd97f16fb52d6d20f36bcfd",
+  "current_scoring": "7d28c7e1759694fb5722cd6b2ff87d3449eaed81b0416bb01a109fb15f021e1f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1508,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/src/boundary.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/src/boundary.rs\",\n    \"sha256\": \"70f0d2c2456cc7b234dc35819845d6f28cf1e46335b11d690b95341cd2563070\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=41, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/ooutwire_primitives/src/boundary.rs\",\n      \"sha256\": \"70f0d2c2456cc7b234dc35819845d6f28cf1e46335b11d690b95341cd2563070\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/src/boundary.rs",
+          "sha256": "70f0d2c2456cc7b234dc35819845d6f28cf1e46335b11d690b95341cd2563070"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=41, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/ooutwire_primitives/src/boundary.rs",
+            "sha256": "70f0d2c2456cc7b234dc35819845d6f28cf1e46335b11d690b95341cd2563070"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "7d28c7e1759694fb5722cd6b2ff87d3449eaed81b0416bb01a109fb15f021e1f"
+    }
+  ]
+}

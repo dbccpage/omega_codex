@@ -1,0 +1,306 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean",
+      "sha256": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:Apartness",
+    "symbols": [
+      "IsApart",
+      "Indist",
+      "indist_refl",
+      "indist_symm",
+      "indist_trans",
+      "indist_equivalence",
+      "bare_breaks_refl",
+      "irrefl_alone_breaks_symm",
+      "subsingleton_indist_total",
+      "triSymRel",
+      "triSymRel_irrefl",
+      "triSymRel_symm",
+      "symm_without_cotrans_breaks_trans",
+      "two_point_indist_trans",
+      "s2_isApart",
+      "s2_indist_equivalence",
+      "orientations_same_apartness",
+      "orientations_same_indist",
+      "orientations_differ",
+      "retained_orientation_not_swap_invariant",
+      "PreservesOriented",
+      "PreservesApart",
+      "oriented_pres_iff",
+      "oriented_preserver_unique",
+      "id_preserves_oriented",
+      "apart_preserver_pair",
+      "id_preserves_apart",
+      "swap_preserves_apart",
+      "swap_breaks_oriented",
+      "collapse_preserves_neither",
+      "oriented_comp",
+      "clos_oriented_iff",
+      "oriented_family_trivial"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean at sha256 ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean",
+        "sha256": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288"
+      }
+    ]
+  },
+  "current_contract": "64da88906ad6809daa9581cda5d5361e7609a40760c70be6f57da6030e85dd7c",
+  "current_scoring": "b885176f02dc48173843146049c0fa1122e21fc477cd8c9002aa5813fe322642",
+  "contract_history": [
+    {
+      "sha256": "ac63247933b0300d36b98500c98a48d582176a9fc8cd16a2ce067027a635e6f2",
+      "bytes": 2230,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean",
+          "sha256": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:Apartness",
+        "symbols": [
+          "IsApart",
+          "Indist",
+          "indist_refl",
+          "indist_symm",
+          "indist_trans",
+          "indist_equivalence",
+          "bare_breaks_refl",
+          "irrefl_alone_breaks_symm",
+          "subsingleton_indist_total",
+          "triSymRel",
+          "triSymRel_irrefl",
+          "triSymRel_symm",
+          "symm_without_cotrans_breaks_trans",
+          "two_point_indist_trans",
+          "s2_isApart",
+          "s2_indist_equivalence",
+          "orientations_same_apartness",
+          "orientations_same_indist",
+          "orientations_differ",
+          "retained_orientation_not_swap_invariant",
+          "PreservesOriented",
+          "PreservesApart",
+          "oriented_pres_iff",
+          "oriented_preserver_unique",
+          "id_preserves_oriented",
+          "apart_preserver_pair",
+          "id_preserves_apart",
+          "swap_preserves_apart",
+          "swap_breaks_oriented",
+          "collapse_preserves_neither",
+          "oriented_comp",
+          "clos_oriented_iff",
+          "oriented_family_trivial"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean at sha256 ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean",
+            "sha256": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean\",\n    \"sha256\": \"ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:Apartness\",\n  \"symbols\": [\n    \"IsApart\",\n    \"Indist\",\n    \"indist_refl\",\n    \"indist_symm\",\n    \"indist_trans\",\n    \"indist_equivalence\",\n    \"bare_breaks_refl\",\n    \"irrefl_alone_breaks_symm\",\n    \"subsingleton_indist_total\",\n    \"triSymRel\",\n    \"triSymRel_irrefl\",\n    \"triSymRel_symm\",\n    \"symm_without_cotrans_breaks_trans\",\n    \"two_point_indist_trans\",\n    \"s2_isApart\",\n    \"s2_indist_equivalence\",\n    \"orientations_same_apartness\",\n    \"orientations_same_indist\",\n    \"orientations_differ\",\n    \"retained_orientation_not_swap_invariant\",\n    \"PreservesOriented\",\n    \"PreservesApart\",\n    \"oriented_pres_iff\",\n    \"oriented_preserver_unique\",\n    \"id_preserves_oriented\",\n    \"apart_preserver_pair\",\n    \"id_preserves_apart\",\n    \"swap_preserves_apart\",\n    \"swap_breaks_oriented\",\n    \"collapse_preserves_neither\",\n    \"oriented_comp\",\n    \"clos_oriented_iff\",\n    \"oriented_family_trivial\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean at sha256 ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean\",\n      \"sha256\": \"ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean"
+      ]
+    },
+    {
+      "sha256": "64da88906ad6809daa9581cda5d5361e7609a40760c70be6f57da6030e85dd7c",
+      "bytes": 2226,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean",
+          "sha256": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:Apartness",
+        "symbols": [
+          "IsApart",
+          "Indist",
+          "indist_refl",
+          "indist_symm",
+          "indist_trans",
+          "indist_equivalence",
+          "bare_breaks_refl",
+          "irrefl_alone_breaks_symm",
+          "subsingleton_indist_total",
+          "triSymRel",
+          "triSymRel_irrefl",
+          "triSymRel_symm",
+          "symm_without_cotrans_breaks_trans",
+          "two_point_indist_trans",
+          "s2_isApart",
+          "s2_indist_equivalence",
+          "orientations_same_apartness",
+          "orientations_same_indist",
+          "orientations_differ",
+          "retained_orientation_not_swap_invariant",
+          "PreservesOriented",
+          "PreservesApart",
+          "oriented_pres_iff",
+          "oriented_preserver_unique",
+          "id_preserves_oriented",
+          "apart_preserver_pair",
+          "id_preserves_apart",
+          "swap_preserves_apart",
+          "swap_breaks_oriented",
+          "collapse_preserves_neither",
+          "oriented_comp",
+          "clos_oriented_iff",
+          "oriented_family_trivial"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean at sha256 ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean",
+            "sha256": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean\",\n    \"sha256\": \"ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:Apartness\",\n  \"symbols\": [\n    \"IsApart\",\n    \"Indist\",\n    \"indist_refl\",\n    \"indist_symm\",\n    \"indist_trans\",\n    \"indist_equivalence\",\n    \"bare_breaks_refl\",\n    \"irrefl_alone_breaks_symm\",\n    \"subsingleton_indist_total\",\n    \"triSymRel\",\n    \"triSymRel_irrefl\",\n    \"triSymRel_symm\",\n    \"symm_without_cotrans_breaks_trans\",\n    \"two_point_indist_trans\",\n    \"s2_isApart\",\n    \"s2_indist_equivalence\",\n    \"orientations_same_apartness\",\n    \"orientations_same_indist\",\n    \"orientations_differ\",\n    \"retained_orientation_not_swap_invariant\",\n    \"PreservesOriented\",\n    \"PreservesApart\",\n    \"oriented_pres_iff\",\n    \"oriented_preserver_unique\",\n    \"id_preserves_oriented\",\n    \"apart_preserver_pair\",\n    \"id_preserves_apart\",\n    \"swap_preserves_apart\",\n    \"swap_breaks_oriented\",\n    \"collapse_preserves_neither\",\n    \"oriented_comp\",\n    \"clos_oriented_iff\",\n    \"oriented_family_trivial\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean at sha256 ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean\",\n      \"sha256\": \"ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "549037d907319e95655133db2920c050a38a45f8efe6747bd3ce00702e5fa279",
+      "bytes": 1305,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean",
+          "sha256": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 337,
+          "size_bytes": 13021,
+          "theorem_count": 28,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 33
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean",
+            "sha256": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean\",\n    \"sha256\": \"ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 337,\n    \"size_bytes\": 13021,\n    \"theorem_count\": 28,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 33\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean\",\n      \"sha256\": \"ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean"
+      ]
+    },
+    {
+      "sha256": "b885176f02dc48173843146049c0fa1122e21fc477cd8c9002aa5813fe322642",
+      "bytes": 1303,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean",
+          "sha256": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 337,
+          "size_bytes": 13021,
+          "theorem_count": 28,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 33
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean",
+            "sha256": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean\",\n    \"sha256\": \"ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 337,\n    \"size_bytes\": 13021,\n    \"theorem_count\": 28,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 33\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean\",\n      \"sha256\": \"ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean"
+      ]
+    }
+  ]
+}

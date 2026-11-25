@@ -1,0 +1,170 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DitaTorus/Seeds.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DitaTorus/Seeds.lean",
+      "sha256": "f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DitaTorus:Seeds",
+    "symbols": [
+      "Seed",
+      "Seed.exponents",
+      "Seed.mirror",
+      "Seed.qa",
+      "Seed.columnPhase",
+      "Seed.sourceCol",
+      "Atom",
+      "Atom.box",
+      "cosAtom",
+      "rootBox",
+      "reflectBox",
+      "Rect.pad",
+      "seed_tables",
+      "seed_column_permutation",
+      "Atom.value",
+      "rootValue",
+      "radical_bounds",
+      "atom_has",
+      "reflect_has",
+      "errorBox",
+      "Neighborhood",
+      "orientedColumn",
+      "pad_has",
+      "scaled_columns"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DitaTorus/Seeds.lean at sha256 f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DitaTorus/Seeds.lean",
+        "sha256": "f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950"
+      }
+    ]
+  },
+  "current_contract": "09ac5c151fab340afe28951f015459ffa90ef5da539e644b12084fdcda4d8510",
+  "current_scoring": "f02bcb4888169cc78fd5b56db00f62b27dc69b74a97302d207da2e75d3603582",
+  "contract_history": [
+    {
+      "sha256": "09ac5c151fab340afe28951f015459ffa90ef5da539e644b12084fdcda4d8510",
+      "bytes": 1458,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DitaTorus/Seeds.lean",
+          "sha256": "f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DitaTorus:Seeds",
+        "symbols": [
+          "Seed",
+          "Seed.exponents",
+          "Seed.mirror",
+          "Seed.qa",
+          "Seed.columnPhase",
+          "Seed.sourceCol",
+          "Atom",
+          "Atom.box",
+          "cosAtom",
+          "rootBox",
+          "reflectBox",
+          "Rect.pad",
+          "seed_tables",
+          "seed_column_permutation",
+          "Atom.value",
+          "rootValue",
+          "radical_bounds",
+          "atom_has",
+          "reflect_has",
+          "errorBox",
+          "Neighborhood",
+          "orientedColumn",
+          "pad_has",
+          "scaled_columns"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DitaTorus/Seeds.lean at sha256 f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DitaTorus/Seeds.lean",
+            "sha256": "f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DitaTorus/Seeds.lean\",\n    \"sha256\": \"f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DitaTorus:Seeds\",\n  \"symbols\": [\n    \"Seed\",\n    \"Seed.exponents\",\n    \"Seed.mirror\",\n    \"Seed.qa\",\n    \"Seed.columnPhase\",\n    \"Seed.sourceCol\",\n    \"Atom\",\n    \"Atom.box\",\n    \"cosAtom\",\n    \"rootBox\",\n    \"reflectBox\",\n    \"Rect.pad\",\n    \"seed_tables\",\n    \"seed_column_permutation\",\n    \"Atom.value\",\n    \"rootValue\",\n    \"radical_bounds\",\n    \"atom_has\",\n    \"reflect_has\",\n    \"errorBox\",\n    \"Neighborhood\",\n    \"orientedColumn\",\n    \"pad_has\",\n    \"scaled_columns\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DitaTorus/Seeds.lean at sha256 f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DitaTorus/Seeds.lean\",\n      \"sha256\": \"f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DitaTorus/Seeds.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "f02bcb4888169cc78fd5b56db00f62b27dc69b74a97302d207da2e75d3603582",
+      "bytes": 1135,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DitaTorus/Seeds.lean",
+          "sha256": "f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 141,
+          "size_bytes": 6522,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "lean4/DitaTorus/Seeds.lean",
+            "sha256": "f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DitaTorus/Seeds.lean\",\n    \"sha256\": \"f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 141,\n    \"size_bytes\": 6522,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DitaTorus/Seeds.lean\",\n      \"sha256\": \"f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DitaTorus/Seeds.lean"
+      ]
+    }
+  ]
+}

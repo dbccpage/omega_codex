@@ -1,0 +1,140 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs",
+      "sha256": "b50ba0472dc4529f4d81cc92f797c4415535bdbce4c14f67d07f580a1bd4641f"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:pauli_spin_statistics_graph.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs and live SHA-256 b50ba0472dc4529f4d81cc92f797c4415535bdbce4c14f67d07f580a1bd4641f.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs in crate engine_quantum_physics.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SpinStatisticsError",
+      "Conf2GraphReport",
+      "analyze_conf2_graph",
+      "two_particle_slater_and_permanent",
+      "orbital_slater_or_permanent",
+      "verify_two_mode_jordan_wigner_car",
+      "pauli_shell_capacity",
+      "madelung_noble_gas_closures",
+      "Qm223SpinStatisticsCertificate",
+      "verify_qm223_spin_statistics_graph"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1463,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs\",\n    \"sha256\": \"b50ba0472dc4529f4d81cc92f797c4415535bdbce4c14f67d07f580a1bd4641f\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:pauli_spin_statistics_graph.rs\",\n  \"purpose\": \"Rust source module code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs in crate engine_quantum_physics.\",\n  \"symbols\": [\n    \"SpinStatisticsError\",\n    \"Conf2GraphReport\",\n    \"analyze_conf2_graph\",\n    \"two_particle_slater_and_permanent\",\n    \"orbital_slater_or_permanent\",\n    \"verify_two_mode_jordan_wigner_car\",\n    \"pauli_shell_capacity\",\n    \"madelung_noble_gas_closures\",\n    \"Qm223SpinStatisticsCertificate\",\n    \"verify_qm223_spin_statistics_graph\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs and live SHA-256 b50ba0472dc4529f4d81cc92f797c4415535bdbce4c14f67d07f580a1bd4641f.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs",
+          "sha256": "b50ba0472dc4529f4d81cc92f797c4415535bdbce4c14f67d07f580a1bd4641f"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:pauli_spin_statistics_graph.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs and live SHA-256 b50ba0472dc4529f4d81cc92f797c4415535bdbce4c14f67d07f580a1bd4641f.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs in crate engine_quantum_physics.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SpinStatisticsError",
+          "Conf2GraphReport",
+          "analyze_conf2_graph",
+          "two_particle_slater_and_permanent",
+          "orbital_slater_or_permanent",
+          "verify_two_mode_jordan_wigner_car",
+          "pauli_shell_capacity",
+          "madelung_noble_gas_closures",
+          "Qm223SpinStatisticsCertificate",
+          "verify_qm223_spin_statistics_graph"
+        ]
+      },
+      "sha256": "f2d7108fc29ba92cdf514c92f503b046a170c841a04b9b2efddfc6b89c411ea0"
+    }
+  ],
+  "current_contract": "f2d7108fc29ba92cdf514c92f503b046a170c841a04b9b2efddfc6b89c411ea0",
+  "current_scoring": "309defac1b8e4d386b64cd4557bce623b98f0be0b5b6c56ae68fccb5be3ebe91",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1898,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs\",\n    \"sha256\": \"b50ba0472dc4529f4d81cc92f797c4415535bdbce4c14f67d07f580a1bd4641f\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:pauli_spin_statistics_graph.rs, AuthorityEffect=None, and 10 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=134, max_nesting=4 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 535,\n    \"file_total_ccn\": 110,\n    \"file_max_ccn\": 10,\n    \"cognitive_upper_bound\": 134,\n    \"max_nesting\": 4,\n    \"method_count\": 22\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs\",\n      \"sha256\": \"b50ba0472dc4529f4d81cc92f797c4415535bdbce4c14f67d07f580a1bd4641f\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs",
+          "sha256": "b50ba0472dc4529f4d81cc92f797c4415535bdbce4c14f67d07f580a1bd4641f"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:pauli_spin_statistics_graph.rs, AuthorityEffect=None, and 10 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=134, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/pauli_spin_statistics_graph.rs",
+            "sha256": "b50ba0472dc4529f4d81cc92f797c4415535bdbce4c14f67d07f580a1bd4641f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 134,
+          "file_max_ccn": 10,
+          "file_nloc": 535,
+          "file_total_ccn": 110,
+          "max_nesting": 4,
+          "method_count": 22
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "309defac1b8e4d386b64cd4557bce623b98f0be0b5b6c56ae68fccb5be3ebe91"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/layer4.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/layer4.rs",
+      "sha256": "2764b12c32239721fb0d4e021de77da26f136218330d1165d062b025efb41be5"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-layer4.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Layer 4 workflow families (`WF6`, `WF8`, `WF16`, `WF17`, `WF21`, `WF23`, `WF29`, `WF44`). AuthorityEffect: None. Contract: urn:pfp-operads:layer4-tests:v1",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "pass",
+      "fail",
+      "wf06_dialect_sweep_certifies_and_refuses_query_mutation",
+      "wf08_staged_sealed_packets_certifies_and_detects_tamper",
+      "wf16_substrate_crosswalk_certifies_and_refuses_bad_sign",
+      "wf17_witnessed_difference_certifies_and_refuses_non_separating",
+      "wf21_structural_prompt_rewriting_certifies_and_blocks_fence_mutation_or_leak",
+      "wf23_custody_audit_certifies_and_catches_base64_leak",
+      "wf29_checker_synthesis_certifies_and_refuses_false_rejection",
+      "wf44_exact_certificate_presets_certifies_and_refuses_decimal"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1601,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/layer4.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/layer4.rs\",\n    \"sha256\": \"2764b12c32239721fb0d4e021de77da26f136218330d1165d062b025efb41be5\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-layer4.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Layer 4 workflow families (`WF6`, `WF8`, `WF16`, `WF17`, `WF21`, `WF23`, `WF29`, `WF44`). AuthorityEffect: None. Contract: urn:pfp-operads:layer4-tests:v1\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"pass\",\n    \"fail\",\n    \"wf06_dialect_sweep_certifies_and_refuses_query_mutation\",\n    \"wf08_staged_sealed_packets_certifies_and_detects_tamper\",\n    \"wf16_substrate_crosswalk_certifies_and_refuses_bad_sign\",\n    \"wf17_witnessed_difference_certifies_and_refuses_non_separating\",\n    \"wf21_structural_prompt_rewriting_certifies_and_blocks_fence_mutation_or_leak\",\n    \"wf23_custody_audit_certifies_and_catches_base64_leak\",\n    \"wf29_checker_synthesis_certifies_and_refuses_false_rejection\",\n    \"wf44_exact_certificate_presets_certifies_and_refuses_decimal\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/layer4.rs",
+          "sha256": "2764b12c32239721fb0d4e021de77da26f136218330d1165d062b025efb41be5"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-layer4.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Layer 4 workflow families (`WF6`, `WF8`, `WF16`, `WF17`, `WF21`, `WF23`, `WF29`, `WF44`). AuthorityEffect: None. Contract: urn:pfp-operads:layer4-tests:v1",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "pass",
+          "fail",
+          "wf06_dialect_sweep_certifies_and_refuses_query_mutation",
+          "wf08_staged_sealed_packets_certifies_and_detects_tamper",
+          "wf16_substrate_crosswalk_certifies_and_refuses_bad_sign",
+          "wf17_witnessed_difference_certifies_and_refuses_non_separating",
+          "wf21_structural_prompt_rewriting_certifies_and_blocks_fence_mutation_or_leak",
+          "wf23_custody_audit_certifies_and_catches_base64_leak",
+          "wf29_checker_synthesis_certifies_and_refuses_false_rejection",
+          "wf44_exact_certificate_presets_certifies_and_refuses_decimal"
+        ]
+      },
+      "sha256": "e20bdb2aebc7d3c70f2c68b7958291703b289d6b1fdda51a1854ea75fd178cc2"
+    }
+  ],
+  "current_contract": "e20bdb2aebc7d3c70f2c68b7958291703b289d6b1fdda51a1854ea75fd178cc2",
+  "current_scoring": "5c1046da4cf65dd8a65b6531d768ba97e7622d3681cd0dd60f64a8e50bb948d3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1523,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/layer4.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/layer4.rs\",\n    \"sha256\": \"2764b12c32239721fb0d4e021de77da26f136218330d1165d062b025efb41be5\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=8 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=3, cognitive_upper_bound=2, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/layer4.rs\",\n      \"sha256\": \"2764b12c32239721fb0d4e021de77da26f136218330d1165d062b025efb41be5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 3\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/layer4.rs",
+          "sha256": "2764b12c32239721fb0d4e021de77da26f136218330d1165d062b025efb41be5"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=8 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=3, cognitive_upper_bound=2, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/layer4.rs",
+            "sha256": "2764b12c32239721fb0d4e021de77da26f136218330d1165d062b025efb41be5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 3
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "5c1046da4cf65dd8a65b6531d768ba97e7622d3681cd0dd60f64a8e50bb948d3"
+    }
+  ]
+}

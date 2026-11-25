@@ -1,0 +1,170 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/policy/src/evaluation_hierarchy.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/policy/src/evaluation_hierarchy.rs",
+      "sha256": "90532b1e3cd75fcabbfb00b3047c1a383ccc4a899c2d3a36ebb15c85b4a46693"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_policy:code-rust-src-core-policy-src-evaluation_hierarchy.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module evaluation_hierarchy.rs in crate engine_policy.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DiagnosticComparison",
+      "ExactRankingKey",
+      "compare_exact_ranking",
+      "guarded_strictly_improves",
+      "guarded_non_worse",
+      "classify_guarded_non_worse",
+      "compare_guarded_diagnostics",
+      "BoundaryRecord255f9674",
+      "BoundaryError255f9674",
+      "is_strict_improvement",
+      "is_non_worse",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "r",
+      "q",
+      "exact_ranking_is_transitive_with_missing_tertiary_values",
+      "phi1_is_the_primary_comparison_key",
+      "gamma2_decides_only_after_phi1_ties",
+      "xi_decides_only_after_phi1_and_gamma2_tie",
+      "tied_diagnostics_preserve_and_mismatched_xi_is_incomparable",
+      "xi_separates_values_a_float_would_merge",
+      "non_worse_classifier_aggregates_strict_improvement_and_preservation",
+      "non_worse_classifier_preserves_hard_boundaries",
+      "xi_cannot_override_phi1",
+      "xi_cannot_override_gamma2",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1971,
+      "original_paths": [
+        "code/rust/src/core/policy/src/evaluation_hierarchy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/policy/src/evaluation_hierarchy.rs\",\n    \"sha256\": \"90532b1e3cd75fcabbfb00b3047c1a383ccc4a899c2d3a36ebb15c85b4a46693\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_policy:code-rust-src-core-policy-src-evaluation_hierarchy.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module evaluation_hierarchy.rs in crate engine_policy.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DiagnosticComparison\",\n    \"ExactRankingKey\",\n    \"compare_exact_ranking\",\n    \"guarded_strictly_improves\",\n    \"guarded_non_worse\",\n    \"classify_guarded_non_worse\",\n    \"compare_guarded_diagnostics\",\n    \"BoundaryRecord255f9674\",\n    \"BoundaryError255f9674\",\n    \"is_strict_improvement\",\n    \"is_non_worse\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"r\",\n    \"q\",\n    \"exact_ranking_is_transitive_with_missing_tertiary_values\",\n    \"phi1_is_the_primary_comparison_key\",\n    \"gamma2_decides_only_after_phi1_ties\",\n    \"xi_decides_only_after_phi1_and_gamma2_tie\",\n    \"tied_diagnostics_preserve_and_mismatched_xi_is_incomparable\",\n    \"xi_separates_values_a_float_would_merge\",\n    \"non_worse_classifier_aggregates_strict_improvement_and_preservation\",\n    \"non_worse_classifier_preserves_hard_boundaries\",\n    \"xi_cannot_override_phi1\",\n    \"xi_cannot_override_gamma2\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/policy/src/evaluation_hierarchy.rs",
+          "sha256": "90532b1e3cd75fcabbfb00b3047c1a383ccc4a899c2d3a36ebb15c85b4a46693"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_policy:code-rust-src-core-policy-src-evaluation_hierarchy.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module evaluation_hierarchy.rs in crate engine_policy.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DiagnosticComparison",
+          "ExactRankingKey",
+          "compare_exact_ranking",
+          "guarded_strictly_improves",
+          "guarded_non_worse",
+          "classify_guarded_non_worse",
+          "compare_guarded_diagnostics",
+          "BoundaryRecord255f9674",
+          "BoundaryError255f9674",
+          "is_strict_improvement",
+          "is_non_worse",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "r",
+          "q",
+          "exact_ranking_is_transitive_with_missing_tertiary_values",
+          "phi1_is_the_primary_comparison_key",
+          "gamma2_decides_only_after_phi1_ties",
+          "xi_decides_only_after_phi1_and_gamma2_tie",
+          "tied_diagnostics_preserve_and_mismatched_xi_is_incomparable",
+          "xi_separates_values_a_float_would_merge",
+          "non_worse_classifier_aggregates_strict_improvement_and_preservation",
+          "non_worse_classifier_preserves_hard_boundaries",
+          "xi_cannot_override_phi1",
+          "xi_cannot_override_gamma2",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "b94b8ea56741cc9b933cb6393d83096ba8e07c3ff6554d535795e241b9a7474f"
+    }
+  ],
+  "current_contract": "b94b8ea56741cc9b933cb6393d83096ba8e07c3ff6554d535795e241b9a7474f",
+  "current_scoring": "f96d4daddb61b1ea7352ff4dbcf7ee938bc3cc2eae14e89c94b389ec87879122",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1470,
+      "original_paths": [
+        "code/rust/src/core/policy/src/evaluation_hierarchy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/policy/src/evaluation_hierarchy.rs\",\n    \"sha256\": \"90532b1e3cd75fcabbfb00b3047c1a383ccc4a899c2d3a36ebb15c85b4a46693\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=11 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=11, max_nesting=1 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/policy/src/evaluation_hierarchy.rs\",\n      \"sha256\": \"90532b1e3cd75fcabbfb00b3047c1a383ccc4a899c2d3a36ebb15c85b4a46693\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/policy/src/evaluation_hierarchy.rs",
+          "sha256": "90532b1e3cd75fcabbfb00b3047c1a383ccc4a899c2d3a36ebb15c85b4a46693"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=11 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=11, max_nesting=1 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/policy/src/evaluation_hierarchy.rs",
+            "sha256": "90532b1e3cd75fcabbfb00b3047c1a383ccc4a899c2d3a36ebb15c85b4a46693"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "f96d4daddb61b1ea7352ff4dbcf7ee938bc3cc2eae14e89c94b389ec87879122"
+    }
+  ]
+}

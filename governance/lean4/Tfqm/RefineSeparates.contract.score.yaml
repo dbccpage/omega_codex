@@ -1,0 +1,366 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/RefineSeparates.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/RefineSeparates.lean",
+      "sha256": "27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:RefineSeparates",
+    "symbols": [
+      "refine",
+      "refine_retains",
+      "refine_separates",
+      "refine_eq_iff",
+      "refine_separates_iff",
+      "refine_keeps_old_separation",
+      "Proper",
+      "Resolves",
+      "resolves_iff_proper",
+      "resolves_of_proper",
+      "proper_union",
+      "proper_equiv",
+      "card_bits",
+      "bits_iff_colours",
+      "no_one_bit_of_odd_cycle",
+      "triangle_no_one_bit",
+      "proper_ne_iff_injective",
+      "fibre_bits_iff",
+      "fibre_one_bit_iff",
+      "fibre_report_bits_iff",
+      "refine_separates_many"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/RefineSeparates.lean at sha256 27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/RefineSeparates.lean",
+        "sha256": "27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea"
+      }
+    ]
+  },
+  "current_contract": "912fa00c651e0c83f65e95568126a9e5136fb3c4dd343bdd564e810fe90a37a8",
+  "current_scoring": "8e8bb524d3ce20168f7454bad36b15cb4876ec12b1a84e38c9c8b3416b212dd6",
+  "contract_history": [
+    {
+      "sha256": "e48696f619820dd4a71d549e0a7891f8939bc36b11b5bc78100bb16971115d4e",
+      "bytes": 1191,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/RefineSeparates.lean",
+        "source_sha256": "27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea",
+        "authority_effect": "None",
+        "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:b7322763d8a0ffcfb241",
+        "symbols": [
+          "refine",
+          "refine_retains",
+          "refine_separates",
+          "refine_eq_iff",
+          "refine_separates_iff",
+          "refine_keeps_old_separation",
+          "Proper",
+          "Resolves",
+          "resolves_iff_proper",
+          "resolves_of_proper",
+          "proper_union",
+          "proper_equiv",
+          "card_bits",
+          "bits_iff_colours",
+          "no_one_bit_of_odd_cycle",
+          "triangle_no_one_bit",
+          "proper_ne_iff_injective",
+          "fibre_bits_iff",
+          "fibre_one_bit_iff",
+          "fibre_report_bits_iff",
+          "refine_separates_many"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "evidence": [
+          "dag/results/batches/20261021T175809Z_prompts_165_177/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/RefineSeparates.lean\nsource_sha256: 27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:b7322763d8a0ffcfb241\nsymbols:\n- refine\n- refine_retains\n- refine_separates\n- refine_eq_iff\n- refine_separates_iff\n- refine_keeps_old_separation\n- Proper\n- Resolves\n- resolves_iff_proper\n- resolves_of_proper\n- proper_union\n- proper_equiv\n- card_bits\n- bits_iff_colours\n- no_one_bit_of_odd_cycle\n- triangle_no_one_bit\n- proper_ne_iff_injective\n- fibre_bits_iff\n- fibre_one_bit_iff\n- fibre_report_bits_iff\n- refine_separates_many\nowned_invariants:\n- Only the literal definitions and declared bounded replay contract of this source are claimed.\n- Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit\n  a mathematical or physical target.\nboundaries:\n- No full refined-carrier operad or blanket original-target closure.\n- No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\nevidence:\n- dag/results/batches/20261021T175809Z_prompts_165_177/README.md\n",
+      "original_paths": [
+        "lean4/RefineSeparates.lean.contract.yaml"
+      ]
+    },
+    {
+      "sha256": "6b55d9f814510b16f97a3c49b2d8a1c76c719f4b0b5891b8f238a989a99348b6",
+      "bytes": 1245,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/RefineSeparates.lean",
+          "sha256": "27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/RefineSeparates",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "refine",
+          "refine_retains",
+          "refine_separates",
+          "refine_eq_iff",
+          "refine_separates_iff",
+          "refine_keeps_old_separation",
+          "Proper",
+          "Resolves",
+          "resolves_iff_proper",
+          "resolves_of_proper",
+          "proper_union",
+          "proper_equiv",
+          "card_bits",
+          "bits_iff_colours",
+          "no_one_bit_of_odd_cycle",
+          "triangle_no_one_bit",
+          "proper_ne_iff_injective",
+          "fibre_bits_iff",
+          "fibre_one_bit_iff",
+          "fibre_report_bits_iff",
+          "refine_separates_many"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/RefineSeparates.lean\",\n    \"sha256\": \"27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/RefineSeparates\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"refine\",\n    \"refine_retains\",\n    \"refine_separates\",\n    \"refine_eq_iff\",\n    \"refine_separates_iff\",\n    \"refine_keeps_old_separation\",\n    \"Proper\",\n    \"Resolves\",\n    \"resolves_iff_proper\",\n    \"resolves_of_proper\",\n    \"proper_union\",\n    \"proper_equiv\",\n    \"card_bits\",\n    \"bits_iff_colours\",\n    \"no_one_bit_of_odd_cycle\",\n    \"triangle_no_one_bit\",\n    \"proper_ne_iff_injective\",\n    \"fibre_bits_iff\",\n    \"fibre_one_bit_iff\",\n    \"fibre_report_bits_iff\",\n    \"refine_separates_many\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/RefineSeparates.lean"
+      ]
+    },
+    {
+      "sha256": "912fa00c651e0c83f65e95568126a9e5136fb3c4dd343bdd564e810fe90a37a8",
+      "bytes": 1537,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/RefineSeparates.lean",
+          "sha256": "27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:RefineSeparates",
+        "symbols": [
+          "refine",
+          "refine_retains",
+          "refine_separates",
+          "refine_eq_iff",
+          "refine_separates_iff",
+          "refine_keeps_old_separation",
+          "Proper",
+          "Resolves",
+          "resolves_iff_proper",
+          "resolves_of_proper",
+          "proper_union",
+          "proper_equiv",
+          "card_bits",
+          "bits_iff_colours",
+          "no_one_bit_of_odd_cycle",
+          "triangle_no_one_bit",
+          "proper_ne_iff_injective",
+          "fibre_bits_iff",
+          "fibre_one_bit_iff",
+          "fibre_report_bits_iff",
+          "refine_separates_many"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/RefineSeparates.lean at sha256 27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/RefineSeparates.lean",
+            "sha256": "27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/RefineSeparates.lean\",\n    \"sha256\": \"27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:RefineSeparates\",\n  \"symbols\": [\n    \"refine\",\n    \"refine_retains\",\n    \"refine_separates\",\n    \"refine_eq_iff\",\n    \"refine_separates_iff\",\n    \"refine_keeps_old_separation\",\n    \"Proper\",\n    \"Resolves\",\n    \"resolves_iff_proper\",\n    \"resolves_of_proper\",\n    \"proper_union\",\n    \"proper_equiv\",\n    \"card_bits\",\n    \"bits_iff_colours\",\n    \"no_one_bit_of_odd_cycle\",\n    \"triangle_no_one_bit\",\n    \"proper_ne_iff_injective\",\n    \"fibre_bits_iff\",\n    \"fibre_one_bit_iff\",\n    \"fibre_report_bits_iff\",\n    \"refine_separates_many\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/RefineSeparates.lean at sha256 27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/RefineSeparates.lean\",\n      \"sha256\": \"27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/RefineSeparates.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "2119c1b30416055bea7b86142e8f8888abf471a12df7f1f89ce44927e141aafb",
+      "bytes": 926,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/RefineSeparates.lean",
+        "source_sha256": "27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea",
+        "authority_effect": "None",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "capability_level": "L1",
+        "engineering_grade": null,
+        "composite_score": null,
+        "assessment_status": "incomplete_no_completed_score_token",
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A complete five-gate engineering-grade assessment was not performed. Native/kernel/custody receipts support their stated bounded scopes and do not justify an invented grade.",
+        "evidence": [
+          "dag/results/batches/20261021T175809Z_prompts_165_177/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/RefineSeparates.lean\nsource_sha256: 27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: L1\nengineering_grade: null\ncomposite_score: null\nassessment_status: incomplete_no_completed_score_token\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A complete five-gate engineering-grade assessment was not performed. Native/kernel/custody\n  receipts support their stated bounded scopes and do not justify an invented grade.\nevidence:\n- dag/results/batches/20261021T175809Z_prompts_165_177/README.md\n",
+      "original_paths": [
+        "lean4/RefineSeparates.lean.score.yaml"
+      ]
+    },
+    {
+      "sha256": "3f8459661a52051899f1b3160b84082930c1ab3b5e8b33c5488f45dcecbd546f",
+      "bytes": 1137,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/RefineSeparates.lean",
+          "sha256": "27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/RefineSeparates.lean",
+            "sha256": "27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea"
+          },
+          {
+            "path": "lean4/tfqm/RefineSeparates.lean.doc.yaml",
+            "sha256": "09ebc1b83baa3338d9800cd5baaef08346e70f684928ca1688abcc6020e84e36"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 207,
+          "size_bytes": 10622,
+          "sorry_count": 0,
+          "theorem_count": 18
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/RefineSeparates.lean\",\n    \"sha256\": \"27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/RefineSeparates.lean\",\n      \"sha256\": \"27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea\"\n    },\n    {\n      \"path\": \"lean4/tfqm/RefineSeparates.lean.doc.yaml\",\n      \"sha256\": \"09ebc1b83baa3338d9800cd5baaef08346e70f684928ca1688abcc6020e84e36\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 207,\n    \"size_bytes\": 10622,\n    \"sorry_count\": 0,\n    \"theorem_count\": 18\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/RefineSeparates.lean"
+      ]
+    },
+    {
+      "sha256": "8e8bb524d3ce20168f7454bad36b15cb4876ec12b1a84e38c9c8b3416b212dd6",
+      "bytes": 1147,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/RefineSeparates.lean",
+          "sha256": "27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 207,
+          "size_bytes": 10622,
+          "theorem_count": 18,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 21
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/RefineSeparates.lean",
+            "sha256": "27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/RefineSeparates.lean\",\n    \"sha256\": \"27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 207,\n    \"size_bytes\": 10622,\n    \"theorem_count\": 18,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 21\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/RefineSeparates.lean\",\n      \"sha256\": \"27eb996394f29091540847f284ccfb33e220f0e6d25974810e9888ff4223a5ea\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/RefineSeparates.lean"
+      ]
+    }
+  ],
+  "legacy_paths": {
+    "lean4/RefineSeparates.lean.contract.yaml": "e48696f619820dd4a71d549e0a7891f8939bc36b11b5bc78100bb16971115d4e",
+    "lean4/RefineSeparates.lean.score.yaml": "2119c1b30416055bea7b86142e8f8888abf471a12df7f1f89ce44927e141aafb"
+  },
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "assurance": "Storage migration only; imported grades and claims are not independently verified or promoted."
+}

@@ -1,0 +1,214 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/empirical_adapter.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/empirical_adapter.rs",
+      "sha256": "7d334da51cc44af0cfbe09c9a86ac0e60454bb0f5a3f5af9be651a8d5babaa86"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-empirical_adapter.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module empirical_adapter.rs in crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Section",
+      "SectionDistribution",
+      "PairDefects",
+      "MAX_ASSIGNMENTS",
+      "MAX_MEASUREMENTS",
+      "SignallingWitness",
+      "ToleranceWitness",
+      "AdapterRefusal",
+      "MeasurementCover",
+      "RunTable",
+      "l1_distance",
+      "frequencies",
+      "EmpiricalModel",
+      "adapt_exact",
+      "signalling_defect",
+      "TolerantModel",
+      "adapt_tolerant",
+      "l1_distance_to_model",
+      "two_context_repair",
+      "chsh_cover",
+      "pr_box_run_table",
+      "global_run_table",
+      "chsh_pairwise_box",
+      "chsh_correlator",
+      "chsh_value",
+      "checked_invariant_34e2bb5b",
+      "from",
+      "invalid",
+      "new",
+      "measurements",
+      "outcomes",
+      "contexts",
+      "overlap",
+      "overlap_unchecked",
+      "runs",
+      "check_runs",
+      "restrict",
+      "marginal",
+      "check_table_shape",
+      "pairs",
+      "pair_marginals",
+      "check_compatible",
+      "cover",
+      "distributions",
+      "authority_effect",
+      "positive_global_assignments",
+      "positive_global_assignments_with_limit",
+      "has_positive_global_assignment",
+      "defects_of",
+      "canonical_extension",
+      "require_chsh_model",
+      "rejects_invalid_boundary_mutant"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2090,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/empirical_adapter.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/empirical_adapter.rs\",\n    \"sha256\": \"7d334da51cc44af0cfbe09c9a86ac0e60454bb0f5a3f5af9be651a8d5babaa86\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-empirical_adapter.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module empirical_adapter.rs in crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Section\",\n    \"SectionDistribution\",\n    \"PairDefects\",\n    \"MAX_ASSIGNMENTS\",\n    \"MAX_MEASUREMENTS\",\n    \"SignallingWitness\",\n    \"ToleranceWitness\",\n    \"AdapterRefusal\",\n    \"MeasurementCover\",\n    \"RunTable\",\n    \"l1_distance\",\n    \"frequencies\",\n    \"EmpiricalModel\",\n    \"adapt_exact\",\n    \"signalling_defect\",\n    \"TolerantModel\",\n    \"adapt_tolerant\",\n    \"l1_distance_to_model\",\n    \"two_context_repair\",\n    \"chsh_cover\",\n    \"pr_box_run_table\",\n    \"global_run_table\",\n    \"chsh_pairwise_box\",\n    \"chsh_correlator\",\n    \"chsh_value\",\n    \"checked_invariant_34e2bb5b\",\n    \"from\",\n    \"invalid\",\n    \"new\",\n    \"measurements\",\n    \"outcomes\",\n    \"contexts\",\n    \"overlap\",\n    \"overlap_unchecked\",\n    \"runs\",\n    \"check_runs\",\n    \"restrict\",\n    \"marginal\",\n    \"check_table_shape\",\n    \"pairs\",\n    \"pair_marginals\",\n    \"check_compatible\",\n    \"cover\",\n    \"distributions\",\n    \"authority_effect\",\n    \"positive_global_assignments\",\n    \"positive_global_assignments_with_limit\",\n    \"has_positive_global_assignment\",\n    \"defects_of\",\n    \"canonical_extension\",\n    \"require_chsh_model\",\n    \"rejects_invalid_boundary_mutant\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/empirical_adapter.rs",
+          "sha256": "7d334da51cc44af0cfbe09c9a86ac0e60454bb0f5a3f5af9be651a8d5babaa86"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-empirical_adapter.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module empirical_adapter.rs in crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Section",
+          "SectionDistribution",
+          "PairDefects",
+          "MAX_ASSIGNMENTS",
+          "MAX_MEASUREMENTS",
+          "SignallingWitness",
+          "ToleranceWitness",
+          "AdapterRefusal",
+          "MeasurementCover",
+          "RunTable",
+          "l1_distance",
+          "frequencies",
+          "EmpiricalModel",
+          "adapt_exact",
+          "signalling_defect",
+          "TolerantModel",
+          "adapt_tolerant",
+          "l1_distance_to_model",
+          "two_context_repair",
+          "chsh_cover",
+          "pr_box_run_table",
+          "global_run_table",
+          "chsh_pairwise_box",
+          "chsh_correlator",
+          "chsh_value",
+          "checked_invariant_34e2bb5b",
+          "from",
+          "invalid",
+          "new",
+          "measurements",
+          "outcomes",
+          "contexts",
+          "overlap",
+          "overlap_unchecked",
+          "runs",
+          "check_runs",
+          "restrict",
+          "marginal",
+          "check_table_shape",
+          "pairs",
+          "pair_marginals",
+          "check_compatible",
+          "cover",
+          "distributions",
+          "authority_effect",
+          "positive_global_assignments",
+          "positive_global_assignments_with_limit",
+          "has_positive_global_assignment",
+          "defects_of",
+          "canonical_extension",
+          "require_chsh_model",
+          "rejects_invalid_boundary_mutant"
+        ]
+      },
+      "sha256": "2ac97151350409491753ba3b62d6c36ee05a881a87b8621e5b09458991bbd5ea"
+    }
+  ],
+  "current_contract": "2ac97151350409491753ba3b62d6c36ee05a881a87b8621e5b09458991bbd5ea",
+  "current_scoring": "aa140fa598603860abbacd85bd49959dcf58e689df80edeb0940471df6639cd8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1487,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/empirical_adapter.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/empirical_adapter.rs\",\n    \"sha256\": \"7d334da51cc44af0cfbe09c9a86ac0e60454bb0f5a3f5af9be651a8d5babaa86\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=94, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/empirical_adapter.rs\",\n      \"sha256\": \"7d334da51cc44af0cfbe09c9a86ac0e60454bb0f5a3f5af9be651a8d5babaa86\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/empirical_adapter.rs",
+          "sha256": "7d334da51cc44af0cfbe09c9a86ac0e60454bb0f5a3f5af9be651a8d5babaa86"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=94, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/empirical_adapter.rs",
+            "sha256": "7d334da51cc44af0cfbe09c9a86ac0e60454bb0f5a3f5af9be651a8d5babaa86"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "aa140fa598603860abbacd85bd49959dcf58e689df80edeb0940471df6639cd8"
+    }
+  ]
+}

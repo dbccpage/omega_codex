@@ -1,0 +1,164 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/ir.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/ir.rs",
+      "sha256": "68d180fae977944f65636679a6a7fb2c110c1250b631afb7ed7094436b123af6"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-ir.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "ir.rs Intermediate Representation (IR) with Subobject Classifier (Î©) logic.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ProofTerm",
+      "OmegaTruthValue",
+      "EngineMetadata",
+      "OmegaMetadata",
+      "Span",
+      "Node",
+      "LiteralKind",
+      "IR",
+      "BoundaryRecord43963561",
+      "BoundaryError43963561",
+      "and",
+      "or",
+      "implies",
+      "is_false",
+      "is_true",
+      "then_true",
+      "confidence",
+      "justifications",
+      "is_integer",
+      "is_float",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1459,
+      "original_paths": [
+        "code/rust/src/core/types/src/ir.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/ir.rs\",\n    \"sha256\": \"68d180fae977944f65636679a6a7fb2c110c1250b631afb7ed7094436b123af6\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-ir.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"ir.rs Intermediate Representation (IR) with Subobject Classifier (Î©) logic.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ProofTerm\",\n    \"OmegaTruthValue\",\n    \"EngineMetadata\",\n    \"OmegaMetadata\",\n    \"Span\",\n    \"Node\",\n    \"LiteralKind\",\n    \"IR\",\n    \"BoundaryRecord43963561\",\n    \"BoundaryError43963561\",\n    \"and\",\n    \"or\",\n    \"implies\",\n    \"is_false\",\n    \"is_true\",\n    \"then_true\",\n    \"confidence\",\n    \"justifications\",\n    \"is_integer\",\n    \"is_float\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/ir.rs",
+          "sha256": "68d180fae977944f65636679a6a7fb2c110c1250b631afb7ed7094436b123af6"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-ir.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "ir.rs Intermediate Representation (IR) with Subobject Classifier (Î©) logic.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ProofTerm",
+          "OmegaTruthValue",
+          "EngineMetadata",
+          "OmegaMetadata",
+          "Span",
+          "Node",
+          "LiteralKind",
+          "IR",
+          "BoundaryRecord43963561",
+          "BoundaryError43963561",
+          "and",
+          "or",
+          "implies",
+          "is_false",
+          "is_true",
+          "then_true",
+          "confidence",
+          "justifications",
+          "is_integer",
+          "is_float",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "2e5e0c5d5c7cd4bd3af394042413108e09566b259bdc81cfdcc58a850bff3756"
+    }
+  ],
+  "current_contract": "2e5e0c5d5c7cd4bd3af394042413108e09566b259bdc81cfdcc58a850bff3756",
+  "current_scoring": "0682b26a5d57775cbf1864bc19a4b847d693719ecefab6c5f1066e6a03d3106a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1463,
+      "original_paths": [
+        "code/rust/src/core/types/src/ir.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/ir.rs\",\n    \"sha256\": \"68d180fae977944f65636679a6a7fb2c110c1250b631afb7ed7094436b123af6\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=12, cognitive_upper_bound=13, max_nesting=1 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/ir.rs\",\n      \"sha256\": \"68d180fae977944f65636679a6a7fb2c110c1250b631afb7ed7094436b123af6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/ir.rs",
+          "sha256": "68d180fae977944f65636679a6a7fb2c110c1250b631afb7ed7094436b123af6"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=12, cognitive_upper_bound=13, max_nesting=1 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/ir.rs",
+            "sha256": "68d180fae977944f65636679a6a7fb2c110c1250b631afb7ed7094436b123af6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "0682b26a5d57775cbf1864bc19a4b847d693719ecefab6c5f1066e6a03d3106a"
+    }
+  ]
+}

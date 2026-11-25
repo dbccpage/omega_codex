@@ -1,0 +1,120 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/symbol_host_runtime/src/paper_rules/review.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/symbol_host_runtime/src/paper_rules/review.rs",
+      "sha256": "4c8dccbd8c17fe22c047b5f030913d7f74eb1460cda5767e0a53b28a43dcbc7e"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/paper_rules/review.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:paper_rules:review",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Adversarial paper-review adjudication over declared attestations. AuthorityEffect: None. Ported from `paper_review_rules.adjudicate`. The bundle arrives as the validated `ReviewBundle.payload()` JSON; validation stays with the model. This is not a filesystem check and runs no command or proof checke",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "snapshot_sha256",
+      "adjudicate"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1219,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/paper_rules/review.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/paper_rules/review.rs\",\n    \"sha256\": \"4c8dccbd8c17fe22c047b5f030913d7f74eb1460cda5767e0a53b28a43dcbc7e\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/paper_rules/review.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:symbol_host_runtime:src:paper_rules:review\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Adversarial paper-review adjudication over declared attestations. AuthorityEffect: None. Ported from `paper_review_rules.adjudicate`. The bundle arrives as the validated `ReviewBundle.payload()` JSON; validation stays with the model. This is not a filesystem check and runs no command or proof checke\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"snapshot_sha256\",\n    \"adjudicate\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/paper_rules/review.rs",
+          "sha256": "4c8dccbd8c17fe22c047b5f030913d7f74eb1460cda5767e0a53b28a43dcbc7e"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/paper_rules/review.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:paper_rules:review",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Adversarial paper-review adjudication over declared attestations. AuthorityEffect: None. Ported from `paper_review_rules.adjudicate`. The bundle arrives as the validated `ReviewBundle.payload()` JSON; validation stays with the model. This is not a filesystem check and runs no command or proof checke",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "snapshot_sha256",
+          "adjudicate"
+        ]
+      },
+      "sha256": "c685dfb07c64914e217ac3caced138b9d7d146dd8ae123b3bf4c691a3cdc8875"
+    }
+  ],
+  "current_contract": "c685dfb07c64914e217ac3caced138b9d7d146dd8ae123b3bf4c691a3cdc8875",
+  "current_scoring": "f565d9b454becb0032e596acd9ef1bdb4b4649d4bb2c98626e662f923768aaa5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1474,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/paper_rules/review.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/paper_rules/review.rs\",\n    \"sha256\": \"4c8dccbd8c17fe22c047b5f030913d7f74eb1460cda5767e0a53b28a43dcbc7e\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=13, cognitive_upper_bound=43, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=264, methods=12, public_symbols=2).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 43,\n    \"file_max_ccn\": 13,\n    \"file_nloc\": 264,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/paper_rules/review.rs",
+          "sha256": "4c8dccbd8c17fe22c047b5f030913d7f74eb1460cda5767e0a53b28a43dcbc7e"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=13, cognitive_upper_bound=43, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=264, methods=12, public_symbols=2).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 43,
+          "file_max_ccn": 13,
+          "file_nloc": 264,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "f565d9b454becb0032e596acd9ef1bdb4b4649d4bb2c98626e662f923768aaa5"
+    }
+  ]
+}

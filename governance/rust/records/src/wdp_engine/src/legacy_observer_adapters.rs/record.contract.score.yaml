@@ -1,0 +1,218 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/legacy_observer_adapters.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/legacy_observer_adapters.rs",
+      "sha256": "bf912c51220d5dcbf0e8e1f86af263a67be14c017ee3c43b5b0a7f68fcde3d3d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-legacy_observer_adapters.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "CH10 semantic adapters for the locally identified legacy families. AuthorityEffect: None. Missing memory, policy and authority are never filled by defaults. Source receipt/authority tags are r...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AdapterError",
+      "SourceCustody",
+      "PresentationLayer",
+      "MemoryLayer",
+      "FiniteStatus",
+      "PolicyAction",
+      "EvaluatorLayer",
+      "QuantumPresentation",
+      "AdaptedObserver",
+      "adapt_finite_quotient",
+      "adapt_report_context",
+      "adapt_memory",
+      "adapt_operational_semantics",
+      "attach_evaluator",
+      "adapt_linear_quotient",
+      "adapt_quantum_presentation",
+      "attach_memory",
+      "SelfComponent",
+      "SelfReferenceEvidence",
+      "adapt_self_reference",
+      "adapt_unrecovered_genesis_six",
+      "adapt_linear_sensing",
+      "fmt",
+      "check",
+      "states",
+      "report_labels",
+      "reports",
+      "contexts",
+      "try_new",
+      "model",
+      "comparison",
+      "store",
+      "reaccess",
+      "validate_packets_consistency",
+      "validate_single_transformation",
+      "packets",
+      "transformations",
+      "status",
+      "channel",
+      "images",
+      "shadows",
+      "empty",
+      "custody",
+      "presentation",
+      "memory",
+      "operational",
+      "evaluator",
+      "policy",
+      "linear",
+      "linear_sensing",
+      "quantum",
+      "validate_and_apply_quantum_state",
+      "resolve_self_component_value",
+      "rejects_invalid_boundary_mutant"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2263,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/legacy_observer_adapters.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/legacy_observer_adapters.rs\",\n    \"sha256\": \"bf912c51220d5dcbf0e8e1f86af263a67be14c017ee3c43b5b0a7f68fcde3d3d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-legacy_observer_adapters.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"CH10 semantic adapters for the locally identified legacy families. AuthorityEffect: None. Missing memory, policy and authority are never filled by defaults. Source receipt/authority tags are r...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"AdapterError\",\n    \"SourceCustody\",\n    \"PresentationLayer\",\n    \"MemoryLayer\",\n    \"FiniteStatus\",\n    \"PolicyAction\",\n    \"EvaluatorLayer\",\n    \"QuantumPresentation\",\n    \"AdaptedObserver\",\n    \"adapt_finite_quotient\",\n    \"adapt_report_context\",\n    \"adapt_memory\",\n    \"adapt_operational_semantics\",\n    \"attach_evaluator\",\n    \"adapt_linear_quotient\",\n    \"adapt_quantum_presentation\",\n    \"attach_memory\",\n    \"SelfComponent\",\n    \"SelfReferenceEvidence\",\n    \"adapt_self_reference\",\n    \"adapt_unrecovered_genesis_six\",\n    \"adapt_linear_sensing\",\n    \"fmt\",\n    \"check\",\n    \"states\",\n    \"report_labels\",\n    \"reports\",\n    \"contexts\",\n    \"try_new\",\n    \"model\",\n    \"comparison\",\n    \"store\",\n    \"reaccess\",\n    \"validate_packets_consistency\",\n    \"validate_single_transformation\",\n    \"packets\",\n    \"transformations\",\n    \"status\",\n    \"channel\",\n    \"images\",\n    \"shadows\",\n    \"empty\",\n    \"custody\",\n    \"presentation\",\n    \"memory\",\n    \"operational\",\n    \"evaluator\",\n    \"policy\",\n    \"linear\",\n    \"linear_sensing\",\n    \"quantum\",\n    \"validate_and_apply_quantum_state\",\n    \"resolve_self_component_value\",\n    \"rejects_invalid_boundary_mutant\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/legacy_observer_adapters.rs",
+          "sha256": "bf912c51220d5dcbf0e8e1f86af263a67be14c017ee3c43b5b0a7f68fcde3d3d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-legacy_observer_adapters.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "CH10 semantic adapters for the locally identified legacy families. AuthorityEffect: None. Missing memory, policy and authority are never filled by defaults. Source receipt/authority tags are r...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AdapterError",
+          "SourceCustody",
+          "PresentationLayer",
+          "MemoryLayer",
+          "FiniteStatus",
+          "PolicyAction",
+          "EvaluatorLayer",
+          "QuantumPresentation",
+          "AdaptedObserver",
+          "adapt_finite_quotient",
+          "adapt_report_context",
+          "adapt_memory",
+          "adapt_operational_semantics",
+          "attach_evaluator",
+          "adapt_linear_quotient",
+          "adapt_quantum_presentation",
+          "attach_memory",
+          "SelfComponent",
+          "SelfReferenceEvidence",
+          "adapt_self_reference",
+          "adapt_unrecovered_genesis_six",
+          "adapt_linear_sensing",
+          "fmt",
+          "check",
+          "states",
+          "report_labels",
+          "reports",
+          "contexts",
+          "try_new",
+          "model",
+          "comparison",
+          "store",
+          "reaccess",
+          "validate_packets_consistency",
+          "validate_single_transformation",
+          "packets",
+          "transformations",
+          "status",
+          "channel",
+          "images",
+          "shadows",
+          "empty",
+          "custody",
+          "presentation",
+          "memory",
+          "operational",
+          "evaluator",
+          "policy",
+          "linear",
+          "linear_sensing",
+          "quantum",
+          "validate_and_apply_quantum_state",
+          "resolve_self_component_value",
+          "rejects_invalid_boundary_mutant"
+        ]
+      },
+      "sha256": "58a3fa6abdae01945596fad8bdbedfa539bd8487c71ac3648f388c8af3ab81c2"
+    }
+  ],
+  "current_contract": "58a3fa6abdae01945596fad8bdbedfa539bd8487c71ac3648f388c8af3ab81c2",
+  "current_scoring": "ff52fc1d2e6aa7754150f6fbafdb2c199bbdde3049bd7a577eb5c833bd29646b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1513,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/legacy_observer_adapters.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/legacy_observer_adapters.rs\",\n    \"sha256\": \"bf912c51220d5dcbf0e8e1f86af263a67be14c017ee3c43b5b0a7f68fcde3d3d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=12, cognitive_upper_bound=55, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/legacy_observer_adapters.rs\",\n      \"sha256\": \"bf912c51220d5dcbf0e8e1f86af263a67be14c017ee3c43b5b0a7f68fcde3d3d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/legacy_observer_adapters.rs",
+          "sha256": "bf912c51220d5dcbf0e8e1f86af263a67be14c017ee3c43b5b0a7f68fcde3d3d"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=12, cognitive_upper_bound=55, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/legacy_observer_adapters.rs",
+            "sha256": "bf912c51220d5dcbf0e8e1f86af263a67be14c017ee3c43b5b0a7f68fcde3d3d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "ff52fc1d2e6aa7754150f6fbafdb2c199bbdde3049bd7a577eb5c833bd29646b"
+    }
+  ]
+}

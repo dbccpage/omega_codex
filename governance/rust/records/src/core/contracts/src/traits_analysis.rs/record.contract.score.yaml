@@ -1,0 +1,172 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/contracts/src/traits_analysis.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/contracts/src/traits_analysis.rs",
+      "sha256": "a673fb020cfe4af38355046f9120e48651ca03f9eea1f5d8cd3ed2985cd8c6b8"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-traits_analysis.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module traits_analysis.rs in crate engine_contracts.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AnalysisId",
+      "DiagnosticReportId",
+      "FunctionalId",
+      "MetaJudgmentId",
+      "SubjectHash",
+      "CertificateId",
+      "AnalysisArtifact",
+      "AnalysisEnvelope",
+      "AnalysisKernel",
+      "DiagnosticKernel",
+      "DiagnosticEnvelope",
+      "FunctionalKernel",
+      "FunctionalEnvelope",
+      "MetaJudgmentKernel",
+      "MetaJudgmentEnvelope",
+      "BoundaryRecorde16439c5",
+      "BoundaryErrore16439c5",
+      "artifact_id",
+      "new",
+      "diagnose",
+      "functional_id",
+      "judge_meta",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "analysis_diagnostic_and_functional_default_to_evidence_only",
+      "meta_judgment_may_request_decision",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1733,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/traits_analysis.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/traits_analysis.rs\",\n    \"sha256\": \"a673fb020cfe4af38355046f9120e48651ca03f9eea1f5d8cd3ed2985cd8c6b8\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-traits_analysis.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module traits_analysis.rs in crate engine_contracts.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"AnalysisId\",\n    \"DiagnosticReportId\",\n    \"FunctionalId\",\n    \"MetaJudgmentId\",\n    \"SubjectHash\",\n    \"CertificateId\",\n    \"AnalysisArtifact\",\n    \"AnalysisEnvelope\",\n    \"AnalysisKernel\",\n    \"DiagnosticKernel\",\n    \"DiagnosticEnvelope\",\n    \"FunctionalKernel\",\n    \"FunctionalEnvelope\",\n    \"MetaJudgmentKernel\",\n    \"MetaJudgmentEnvelope\",\n    \"BoundaryRecorde16439c5\",\n    \"BoundaryErrore16439c5\",\n    \"artifact_id\",\n    \"new\",\n    \"diagnose\",\n    \"functional_id\",\n    \"judge_meta\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"analysis_diagnostic_and_functional_default_to_evidence_only\",\n    \"meta_judgment_may_request_decision\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/traits_analysis.rs",
+          "sha256": "a673fb020cfe4af38355046f9120e48651ca03f9eea1f5d8cd3ed2985cd8c6b8"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-traits_analysis.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module traits_analysis.rs in crate engine_contracts.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AnalysisId",
+          "DiagnosticReportId",
+          "FunctionalId",
+          "MetaJudgmentId",
+          "SubjectHash",
+          "CertificateId",
+          "AnalysisArtifact",
+          "AnalysisEnvelope",
+          "AnalysisKernel",
+          "DiagnosticKernel",
+          "DiagnosticEnvelope",
+          "FunctionalKernel",
+          "FunctionalEnvelope",
+          "MetaJudgmentKernel",
+          "MetaJudgmentEnvelope",
+          "BoundaryRecorde16439c5",
+          "BoundaryErrore16439c5",
+          "artifact_id",
+          "new",
+          "diagnose",
+          "functional_id",
+          "judge_meta",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "analysis_diagnostic_and_functional_default_to_evidence_only",
+          "meta_judgment_may_request_decision",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "015f49a692a400a6bffc4d6e58204ecb3c13a941a158722ef906ca8a8795583a"
+    }
+  ],
+  "current_contract": "015f49a692a400a6bffc4d6e58204ecb3c13a941a158722ef906ca8a8795583a",
+  "current_scoring": "9170bc75de77ace3e19254c4ac9cc12ae2c12a599d72d1eb4b1bb94ae9ea4d95",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1463,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/traits_analysis.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/traits_analysis.rs\",\n    \"sha256\": \"a673fb020cfe4af38355046f9120e48651ca03f9eea1f5d8cd3ed2985cd8c6b8\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/contracts/src/traits_analysis.rs\",\n      \"sha256\": \"a673fb020cfe4af38355046f9120e48651ca03f9eea1f5d8cd3ed2985cd8c6b8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/traits_analysis.rs",
+          "sha256": "a673fb020cfe4af38355046f9120e48651ca03f9eea1f5d8cd3ed2985cd8c6b8"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/contracts/src/traits_analysis.rs",
+            "sha256": "a673fb020cfe4af38355046f9120e48651ca03f9eea1f5d8cd3ed2985cd8c6b8"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "9170bc75de77ace3e19254c4ac9cc12ae2c12a599d72d1eb4b1bb94ae9ea4d95"
+    }
+  ]
+}

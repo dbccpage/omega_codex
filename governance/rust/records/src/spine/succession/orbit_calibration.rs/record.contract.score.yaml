@@ -1,0 +1,168 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/orbit_calibration.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/orbit_calibration.rs",
+      "sha256": "ca38ef026192aaec24f8845e01b0ef2dcdf1fcad98f6a602d9b0adb1418b1501"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-orbit_calibration.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16215 (`ORBITCALIBRATION`). Finite census of `lean4/WitnessedDifference/OrbitCalibration.lean`. The Lean file is not changed. `calibrated_scale` is not this node. `apply` is `DisjointMatri...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DIM_LIMIT",
+      "SHAPES",
+      "MATRICES",
+      "ENTRY_SLOTS",
+      "DIRECTION_ROWS",
+      "SEPARATING",
+      "NOT_SEPARATING",
+      "INVISIBLE_DIRECTIONS",
+      "NONZERO_INVISIBLE",
+      "POSITIVE_PAIRS",
+      "PROFILES_AGREE",
+      "UNIT_ROWS",
+      "UNIT_FITS",
+      "UNITS",
+      "DEPENDENT_ROW",
+      "INVISIBLE_SHIFT",
+      "Census",
+      "direction_in_box",
+      "positive_profiles",
+      "dependent_row_is_counterexample",
+      "orbit_calibration_census",
+      "is_zero",
+      "shift_weight",
+      "gap_matches",
+      "add",
+      "mul",
+      "closed_form",
+      "orbit_calibration_census_counts",
+      "orbit_calibration_outside_rows_are_not_counted"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1713,
+      "original_paths": [
+        "code/rust/src/spine/succession/orbit_calibration.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/orbit_calibration.rs\",\n    \"sha256\": \"ca38ef026192aaec24f8845e01b0ef2dcdf1fcad98f6a602d9b0adb1418b1501\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-orbit_calibration.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16215 (`ORBITCALIBRATION`). Finite census of `lean4/WitnessedDifference/OrbitCalibration.lean`. The Lean file is not changed. `calibrated_scale` is not this node. `apply` is `DisjointMatri...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DIM_LIMIT\",\n    \"SHAPES\",\n    \"MATRICES\",\n    \"ENTRY_SLOTS\",\n    \"DIRECTION_ROWS\",\n    \"SEPARATING\",\n    \"NOT_SEPARATING\",\n    \"INVISIBLE_DIRECTIONS\",\n    \"NONZERO_INVISIBLE\",\n    \"POSITIVE_PAIRS\",\n    \"PROFILES_AGREE\",\n    \"UNIT_ROWS\",\n    \"UNIT_FITS\",\n    \"UNITS\",\n    \"DEPENDENT_ROW\",\n    \"INVISIBLE_SHIFT\",\n    \"Census\",\n    \"direction_in_box\",\n    \"positive_profiles\",\n    \"dependent_row_is_counterexample\",\n    \"orbit_calibration_census\",\n    \"is_zero\",\n    \"shift_weight\",\n    \"gap_matches\",\n    \"add\",\n    \"mul\",\n    \"closed_form\",\n    \"orbit_calibration_census_counts\",\n    \"orbit_calibration_outside_rows_are_not_counted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/orbit_calibration.rs",
+          "sha256": "ca38ef026192aaec24f8845e01b0ef2dcdf1fcad98f6a602d9b0adb1418b1501"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-orbit_calibration.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16215 (`ORBITCALIBRATION`). Finite census of `lean4/WitnessedDifference/OrbitCalibration.lean`. The Lean file is not changed. `calibrated_scale` is not this node. `apply` is `DisjointMatri...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DIM_LIMIT",
+          "SHAPES",
+          "MATRICES",
+          "ENTRY_SLOTS",
+          "DIRECTION_ROWS",
+          "SEPARATING",
+          "NOT_SEPARATING",
+          "INVISIBLE_DIRECTIONS",
+          "NONZERO_INVISIBLE",
+          "POSITIVE_PAIRS",
+          "PROFILES_AGREE",
+          "UNIT_ROWS",
+          "UNIT_FITS",
+          "UNITS",
+          "DEPENDENT_ROW",
+          "INVISIBLE_SHIFT",
+          "Census",
+          "direction_in_box",
+          "positive_profiles",
+          "dependent_row_is_counterexample",
+          "orbit_calibration_census",
+          "is_zero",
+          "shift_weight",
+          "gap_matches",
+          "add",
+          "mul",
+          "closed_form",
+          "orbit_calibration_census_counts",
+          "orbit_calibration_outside_rows_are_not_counted"
+        ]
+      },
+      "sha256": "54aafbd0985b828068a60bbcc22116dd3a46a22928e3d8740f2eab74457f1c94"
+    }
+  ],
+  "current_contract": "54aafbd0985b828068a60bbcc22116dd3a46a22928e3d8740f2eab74457f1c94",
+  "current_scoring": "966a5ef2358f32e97c9f3779cd354f6cb125f02ddb73eb8aa7ad0df15af03cfa",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1504,
+      "original_paths": [
+        "code/rust/src/spine/succession/orbit_calibration.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/orbit_calibration.rs\",\n    \"sha256\": \"ca38ef026192aaec24f8845e01b0ef2dcdf1fcad98f6a602d9b0adb1418b1501\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=56, cognitive_upper_bound=134, max_nesting=8 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/orbit_calibration.rs\",\n      \"sha256\": \"ca38ef026192aaec24f8845e01b0ef2dcdf1fcad98f6a602d9b0adb1418b1501\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/orbit_calibration.rs",
+          "sha256": "ca38ef026192aaec24f8845e01b0ef2dcdf1fcad98f6a602d9b0adb1418b1501"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=56, cognitive_upper_bound=134, max_nesting=8 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/orbit_calibration.rs",
+            "sha256": "ca38ef026192aaec24f8845e01b0ef2dcdf1fcad98f6a602d9b0adb1418b1501"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "966a5ef2358f32e97c9f3779cd354f6cb125f02ddb73eb8aa7ad0df15af03cfa"
+    }
+  ]
+}

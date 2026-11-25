@@ -1,0 +1,180 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/sciences/economics/src/lib.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/sciences/economics/src/lib.rs",
+      "sha256": "a1d37d6b47eb32964d4105903d73eb2462a09da7ae8f313af631d731fc90b8a3"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:omega_economics:src:sciences:economics:src:lib.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/sciences/economics/src/lib.rs and live SHA-256 a1d37d6b47eb32964d4105903d73eb2462a09da7ae8f313af631d731fc90b8a3.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "`omega_economics` — best-effort dual-face domain crate. AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen). **AuthorityEffect:** None. Not a certified model.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "adverse_selection",
+      "agent",
+      "arbitrage",
+      "arrow_impossibility",
+      "auction_design",
+      "bargaining",
+      "black_scholes",
+      "business_cycle",
+      "capm",
+      "carbon_market",
+      "cge_model",
+      "choice_bundle",
+      "commodity_space",
+      "contract_theory",
+      "cooperative_game",
+      "core",
+      "demand",
+      "demographic_economics",
+      "development_economics",
+      "dsge_model",
+      "environmental_economics",
+      "equilibrium",
+      "extensive_form_game",
+      "externality",
+      "factor_model",
+      "financial_market",
+      "fiscal_policy",
+      "game",
+      "gravity_model",
+      "growth_model"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1799,
+      "original_paths": [
+        "code/rust/src/sciences/economics/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/sciences/economics/src/lib.rs\",\n    \"sha256\": \"a1d37d6b47eb32964d4105903d73eb2462a09da7ae8f313af631d731fc90b8a3\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_economics:src:sciences:economics:src:lib.rs\",\n  \"purpose\": \"`omega_economics` — best-effort dual-face domain crate. AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen). **AuthorityEffect:** None. Not a certified model.\",\n  \"symbols\": [\n    \"adverse_selection\",\n    \"agent\",\n    \"arbitrage\",\n    \"arrow_impossibility\",\n    \"auction_design\",\n    \"bargaining\",\n    \"black_scholes\",\n    \"business_cycle\",\n    \"capm\",\n    \"carbon_market\",\n    \"cge_model\",\n    \"choice_bundle\",\n    \"commodity_space\",\n    \"contract_theory\",\n    \"cooperative_game\",\n    \"core\",\n    \"demand\",\n    \"demographic_economics\",\n    \"development_economics\",\n    \"dsge_model\",\n    \"environmental_economics\",\n    \"equilibrium\",\n    \"extensive_form_game\",\n    \"externality\",\n    \"factor_model\",\n    \"financial_market\",\n    \"fiscal_policy\",\n    \"game\",\n    \"gravity_model\",\n    \"growth_model\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/sciences/economics/src/lib.rs and live SHA-256 a1d37d6b47eb32964d4105903d73eb2462a09da7ae8f313af631d731fc90b8a3.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/sciences/economics/src/lib.rs",
+          "sha256": "a1d37d6b47eb32964d4105903d73eb2462a09da7ae8f313af631d731fc90b8a3"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_economics:src:sciences:economics:src:lib.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/sciences/economics/src/lib.rs and live SHA-256 a1d37d6b47eb32964d4105903d73eb2462a09da7ae8f313af631d731fc90b8a3.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "`omega_economics` — best-effort dual-face domain crate. AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen). **AuthorityEffect:** None. Not a certified model.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "adverse_selection",
+          "agent",
+          "arbitrage",
+          "arrow_impossibility",
+          "auction_design",
+          "bargaining",
+          "black_scholes",
+          "business_cycle",
+          "capm",
+          "carbon_market",
+          "cge_model",
+          "choice_bundle",
+          "commodity_space",
+          "contract_theory",
+          "cooperative_game",
+          "core",
+          "demand",
+          "demographic_economics",
+          "development_economics",
+          "dsge_model",
+          "environmental_economics",
+          "equilibrium",
+          "extensive_form_game",
+          "externality",
+          "factor_model",
+          "financial_market",
+          "fiscal_policy",
+          "game",
+          "gravity_model",
+          "growth_model"
+        ]
+      },
+      "sha256": "ec7087791e363f6c00760e1414f42e6bb278cf4c7062fd20b97f7bb3d0e22cf6"
+    }
+  ],
+  "current_contract": "ec7087791e363f6c00760e1414f42e6bb278cf4c7062fd20b97f7bb3d0e22cf6",
+  "current_scoring": "3929b982f8dd69c1e948e9f362bab67b00fd12e95a734bc6a56c68e430f009e9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1820,
+      "original_paths": [
+        "code/rust/src/sciences/economics/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/sciences/economics/src/lib.rs\",\n    \"sha256\": \"a1d37d6b47eb32964d4105903d73eb2462a09da7ae8f313af631d731fc90b8a3\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_economics:src:sciences:economics:src:lib.rs, AuthorityEffect=None, and 30 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=2, max_nesting=1 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 165,\n    \"file_total_ccn\": 14,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 2,\n    \"max_nesting\": 1,\n    \"method_count\": 7\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/sciences/economics/src/lib.rs\",\n      \"sha256\": \"a1d37d6b47eb32964d4105903d73eb2462a09da7ae8f313af631d731fc90b8a3\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/sciences/economics/src/lib.rs",
+          "sha256": "a1d37d6b47eb32964d4105903d73eb2462a09da7ae8f313af631d731fc90b8a3"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_economics:src:sciences:economics:src:lib.rs, AuthorityEffect=None, and 30 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=2, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/sciences/economics/src/lib.rs",
+            "sha256": "a1d37d6b47eb32964d4105903d73eb2462a09da7ae8f313af631d731fc90b8a3"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 2,
+          "file_max_ccn": 9,
+          "file_nloc": 165,
+          "file_total_ccn": 14,
+          "max_nesting": 1,
+          "method_count": 7
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "3929b982f8dd69c1e948e9f362bab67b00fd12e95a734bc6a56c68e430f009e9"
+    }
+  ]
+}

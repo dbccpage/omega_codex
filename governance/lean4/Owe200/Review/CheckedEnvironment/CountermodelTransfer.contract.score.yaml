@@ -1,0 +1,222 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean",
+      "sha256": "12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Owe200:Review:CheckedEnvironment:CountermodelTransfer",
+    "symbols": [
+      "vocabulary",
+      "HasStatement",
+      "statement",
+      "StatementModel",
+      "no_proof_at_refuted_schema"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean at sha256 12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean",
+        "sha256": "12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf"
+      }
+    ]
+  },
+  "current_contract": "3afeace993f8e0a34f5c0a1032d869f6763bd7a04cdefde4d477e4d81acbb493",
+  "current_scoring": "5bd7b145dc1b9b5b30c14a9cb148badb0ac5e3a42ed1e040028d7d5ce9303e20",
+  "contract_history": [
+    {
+      "sha256": "ad0dfba2b0cc8b5c980d5a6bb9587c9eacda251c245f6982f83ab9b9e53b0c50",
+      "bytes": 1282,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Owe200/Review/checked_environment/CountermodelTransfer.lean",
+          "sha256": "12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:Review:checked_environment:CountermodelTransfer",
+        "symbols": [
+          "vocabulary",
+          "HasStatement",
+          "statement",
+          "StatementModel",
+          "no_proof_at_refuted_schema"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Owe200/Review/checked_environment/CountermodelTransfer.lean at sha256 12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Owe200/Review/checked_environment/CountermodelTransfer.lean",
+            "sha256": "12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Owe200/Review/checked_environment/CountermodelTransfer.lean\",\n    \"sha256\": \"12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:Review:checked_environment:CountermodelTransfer\",\n  \"symbols\": [\n    \"vocabulary\",\n    \"HasStatement\",\n    \"statement\",\n    \"StatementModel\",\n    \"no_proof_at_refuted_schema\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Owe200/Review/checked_environment/CountermodelTransfer.lean at sha256 12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Owe200/Review/checked_environment/CountermodelTransfer.lean\",\n      \"sha256\": \"12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Owe200/Review/checked_environment/CountermodelTransfer.lean"
+      ]
+    },
+    {
+      "sha256": "3afeace993f8e0a34f5c0a1032d869f6763bd7a04cdefde4d477e4d81acbb493",
+      "bytes": 1278,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean",
+          "sha256": "12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:Review:CheckedEnvironment:CountermodelTransfer",
+        "symbols": [
+          "vocabulary",
+          "HasStatement",
+          "statement",
+          "StatementModel",
+          "no_proof_at_refuted_schema"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean at sha256 12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean",
+            "sha256": "12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean\",\n    \"sha256\": \"12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:Review:CheckedEnvironment:CountermodelTransfer\",\n  \"symbols\": [\n    \"vocabulary\",\n    \"HasStatement\",\n    \"statement\",\n    \"StatementModel\",\n    \"no_proof_at_refuted_schema\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean at sha256 12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean\",\n      \"sha256\": \"12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "a5b341cee5f9232cfdd982cd7e9b44f750e53406c91988b0de581ab0a60b9f37",
+      "bytes": 1211,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Owe200/Review/checked_environment/CountermodelTransfer.lean",
+          "sha256": "12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 49,
+          "size_bytes": 2156,
+          "theorem_count": 1,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 5
+        },
+        "evidence": [
+          {
+            "path": "lean4/Owe200/Review/checked_environment/CountermodelTransfer.lean",
+            "sha256": "12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Owe200/Review/checked_environment/CountermodelTransfer.lean\",\n    \"sha256\": \"12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 49,\n    \"size_bytes\": 2156,\n    \"theorem_count\": 1,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 5\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Owe200/Review/checked_environment/CountermodelTransfer.lean\",\n      \"sha256\": \"12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Owe200/Review/checked_environment/CountermodelTransfer.lean"
+      ]
+    },
+    {
+      "sha256": "5bd7b145dc1b9b5b30c14a9cb148badb0ac5e3a42ed1e040028d7d5ce9303e20",
+      "bytes": 1209,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean",
+          "sha256": "12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 49,
+          "size_bytes": 2156,
+          "theorem_count": 1,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 5
+        },
+        "evidence": [
+          {
+            "path": "lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean",
+            "sha256": "12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean\",\n    \"sha256\": \"12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 49,\n    \"size_bytes\": 2156,\n    \"theorem_count\": 1,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 5\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean\",\n      \"sha256\": \"12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Owe200/Review/CheckedEnvironment/CountermodelTransfer.lean"
+      ]
+    }
+  ]
+}

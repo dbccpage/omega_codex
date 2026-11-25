@@ -1,0 +1,270 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean",
+      "sha256": "23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:N20261106AuthorizationIncompleteness:Formal:TapeTransitionInvariantModels",
+    "symbols": [
+      "Configuration",
+      "TransitionResult",
+      "transition",
+      "nextConfiguration",
+      "transitionControl",
+      "ConfigurationContract",
+      "AdequateFor",
+      "Preserves",
+      "cleanTerminalContract",
+      "markedCellContract",
+      "fullConfigurationReport",
+      "transition_exposes_advance_stay_and_halt",
+      "transition_output_satisfies_clean_terminal_contract",
+      "transition_preserves_clean_terminal_contract",
+      "marked_contract_countertrace",
+      "transition_does_not_preserve_marked_cell_contract",
+      "shared_stay_control_splits_marked_cell_contract",
+      "shared_stay_control_blocks_control_only_contract_decider",
+      "full_configuration_report_adequate_for_marked_cell_contract",
+      "full_configuration_report_admits_marked_cell_decider",
+      "control_report_not_adequate_for_marked_cell_contract"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean at sha256 23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean",
+        "sha256": "23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf"
+      }
+    ]
+  },
+  "current_contract": "1780a4251059060f4b4791181c5f135b5c720b7908de4d38656ed9c957bc6432",
+  "current_scoring": "cd5db1162e6ea78c9e0e1a8980b9458f8965d82e3e1e9acf9e6f770a9760fbce",
+  "contract_history": [
+    {
+      "sha256": "3acee8f64a129d6d1a04c458f801c8a09fca348307b070861f3ecb6e648b9bc0",
+      "bytes": 2285,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_transition_invariant_models.lean",
+          "sha256": "5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:2026-11-06-authorization-incompleteness:formal:tape_transition_invariant_models",
+        "symbols": [
+          "Configuration",
+          "TransitionResult",
+          "transition",
+          "nextConfiguration",
+          "transitionControl",
+          "ConfigurationContract",
+          "AdequateFor",
+          "Preserves",
+          "cleanTerminalContract",
+          "markedCellContract",
+          "fullConfigurationReport",
+          "transition_exposes_advance_stay_and_halt",
+          "transition_output_satisfies_clean_terminal_contract",
+          "transition_preserves_clean_terminal_contract",
+          "marked_contract_countertrace",
+          "transition_does_not_preserve_marked_cell_contract",
+          "shared_stay_control_splits_marked_cell_contract",
+          "shared_stay_control_blocks_control_only_contract_decider",
+          "full_configuration_report_adequate_for_marked_cell_contract",
+          "full_configuration_report_admits_marked_cell_decider",
+          "control_report_not_adequate_for_marked_cell_contract"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_transition_invariant_models.lean at sha256 5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_transition_invariant_models.lean",
+            "sha256": "5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_transition_invariant_models.lean\",\n    \"sha256\": \"5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:2026-11-06-authorization-incompleteness:formal:tape_transition_invariant_models\",\n  \"symbols\": [\n    \"Configuration\",\n    \"TransitionResult\",\n    \"transition\",\n    \"nextConfiguration\",\n    \"transitionControl\",\n    \"ConfigurationContract\",\n    \"AdequateFor\",\n    \"Preserves\",\n    \"cleanTerminalContract\",\n    \"markedCellContract\",\n    \"fullConfigurationReport\",\n    \"transition_exposes_advance_stay_and_halt\",\n    \"transition_output_satisfies_clean_terminal_contract\",\n    \"transition_preserves_clean_terminal_contract\",\n    \"marked_contract_countertrace\",\n    \"transition_does_not_preserve_marked_cell_contract\",\n    \"shared_stay_control_splits_marked_cell_contract\",\n    \"shared_stay_control_blocks_control_only_contract_decider\",\n    \"full_configuration_report_adequate_for_marked_cell_contract\",\n    \"full_configuration_report_admits_marked_cell_decider\",\n    \"control_report_not_adequate_for_marked_cell_contract\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_transition_invariant_models.lean at sha256 5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_transition_invariant_models.lean\",\n      \"sha256\": \"5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_transition_invariant_models.lean"
+      ]
+    },
+    {
+      "sha256": "1780a4251059060f4b4791181c5f135b5c720b7908de4d38656ed9c957bc6432",
+      "bytes": 2257,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean",
+          "sha256": "23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:N20261106AuthorizationIncompleteness:Formal:TapeTransitionInvariantModels",
+        "symbols": [
+          "Configuration",
+          "TransitionResult",
+          "transition",
+          "nextConfiguration",
+          "transitionControl",
+          "ConfigurationContract",
+          "AdequateFor",
+          "Preserves",
+          "cleanTerminalContract",
+          "markedCellContract",
+          "fullConfigurationReport",
+          "transition_exposes_advance_stay_and_halt",
+          "transition_output_satisfies_clean_terminal_contract",
+          "transition_preserves_clean_terminal_contract",
+          "marked_contract_countertrace",
+          "transition_does_not_preserve_marked_cell_contract",
+          "shared_stay_control_splits_marked_cell_contract",
+          "shared_stay_control_blocks_control_only_contract_decider",
+          "full_configuration_report_adequate_for_marked_cell_contract",
+          "full_configuration_report_admits_marked_cell_decider",
+          "control_report_not_adequate_for_marked_cell_contract"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean at sha256 23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean",
+            "sha256": "23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean\",\n    \"sha256\": \"23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:N20261106AuthorizationIncompleteness:Formal:TapeTransitionInvariantModels\",\n  \"symbols\": [\n    \"Configuration\",\n    \"TransitionResult\",\n    \"transition\",\n    \"nextConfiguration\",\n    \"transitionControl\",\n    \"ConfigurationContract\",\n    \"AdequateFor\",\n    \"Preserves\",\n    \"cleanTerminalContract\",\n    \"markedCellContract\",\n    \"fullConfigurationReport\",\n    \"transition_exposes_advance_stay_and_halt\",\n    \"transition_output_satisfies_clean_terminal_contract\",\n    \"transition_preserves_clean_terminal_contract\",\n    \"marked_contract_countertrace\",\n    \"transition_does_not_preserve_marked_cell_contract\",\n    \"shared_stay_control_splits_marked_cell_contract\",\n    \"shared_stay_control_blocks_control_only_contract_decider\",\n    \"full_configuration_report_adequate_for_marked_cell_contract\",\n    \"full_configuration_report_admits_marked_cell_decider\",\n    \"control_report_not_adequate_for_marked_cell_contract\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean at sha256 23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean\",\n      \"sha256\": \"23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "28c464e0fed3c8a6dcaa47a5eaa161c04deb15776a3605244bf72c8d0d7106f1",
+      "bytes": 1360,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_transition_invariant_models.lean",
+          "sha256": "5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 216,
+          "size_bytes": 9417,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 21
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_transition_invariant_models.lean",
+            "sha256": "5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_transition_invariant_models.lean\",\n    \"sha256\": \"5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 216,\n    \"size_bytes\": 9417,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 21\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_transition_invariant_models.lean\",\n      \"sha256\": \"5d6467c5b88a3955bd78f55a6629fe5c204a004bfe4e68c11b24e11544e1fab0\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_transition_invariant_models.lean"
+      ]
+    },
+    {
+      "sha256": "cd5db1162e6ea78c9e0e1a8980b9458f8965d82e3e1e9acf9e6f770a9760fbce",
+      "bytes": 1346,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean",
+          "sha256": "23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 216,
+          "size_bytes": 9414,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 21
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean",
+            "sha256": "23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean\",\n    \"sha256\": \"23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 216,\n    \"size_bytes\": 9414,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 21\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean\",\n      \"sha256\": \"23c048b53f9bffc4c313ced14809427408fd66e1afad4ed0f45adaa74666dfdf\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeTransitionInvariantModels.lean"
+      ]
+    }
+  ]
+}

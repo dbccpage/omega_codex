@@ -1,0 +1,326 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean",
+      "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:HigherCategoryTheory:Bicategory",
+    "symbols": [
+      "HomCategory",
+      "Iso2",
+      "Iso2.refl",
+      "Iso2.symm",
+      "Iso2.trans",
+      "Bicategory",
+      "Bicategory.whisker_exchange"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean at sha256 326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean",
+        "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1648,
+      "original_paths": [
+        "lean4/Imported/HigherCategoryTheory/Bicategory.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/HigherCategoryTheory/Bicategory.lean\",\n    \"sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/HigherCategoryTheory/Bicategory.lean\",\n      \"sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\",\n  \"subject\": \"lean4/Imported/HigherCategoryTheory/Bicategory.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/HigherCategoryTheory/Bicategory.lean",
+          "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/Imported/HigherCategoryTheory/Bicategory.lean",
+            "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad",
+        "subject": "lean4/Imported/HigherCategoryTheory/Bicategory.lean"
+      },
+      "sha256": "add23cbc884ed42d3a455e3bb32d2042b16643396df2fb96f315368877244b1b"
+    },
+    {
+      "bytes": 1212,
+      "original_paths": [
+        "lean4/tfqm/Imported/HigherCategoryTheory/Bicategory.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Imported/HigherCategoryTheory/Bicategory.lean\",\n    \"sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/Imported/HigherCategoryTheory/Bicategory.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Imported/HigherCategoryTheory/Bicategory.lean\",\n      \"sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/tfqm/Imported/HigherCategoryTheory/Bicategory.lean (169 lines, 7965 bytes): 1 theorems/lemmas, 3 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"HomCategory\",\n    \"Iso2\",\n    \"Iso2.refl\",\n    \"Iso2.symm\",\n    \"Iso2.trans\",\n    \"Bicategory\",\n    \"Bicategory.whisker_exchange\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Imported/HigherCategoryTheory/Bicategory.lean",
+          "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/Imported/HigherCategoryTheory/Bicategory.lean",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Imported/HigherCategoryTheory/Bicategory.lean",
+            "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/tfqm/Imported/HigherCategoryTheory/Bicategory.lean (169 lines, 7965 bytes): 1 theorems/lemmas, 3 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "HomCategory",
+          "Iso2",
+          "Iso2.refl",
+          "Iso2.symm",
+          "Iso2.trans",
+          "Bicategory",
+          "Bicategory.whisker_exchange"
+        ]
+      },
+      "sha256": "3b8369c3c5052a2fc7019b160890acd76a8c8ee05e8198d26aad1e28ad6ecac8"
+    },
+    {
+      "sha256": "d4acec032c2453771d291a993ad12593984bb2c4b4a0b54d299985f5f61cc6c3",
+      "bytes": 1271,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean",
+          "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:HigherCategoryTheory:Bicategory",
+        "symbols": [
+          "HomCategory",
+          "Iso2",
+          "Iso2.refl",
+          "Iso2.symm",
+          "Iso2.trans",
+          "Bicategory",
+          "Bicategory.whisker_exchange"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean at sha256 326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean",
+            "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean\",\n    \"sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Imported:HigherCategoryTheory:Bicategory\",\n  \"symbols\": [\n    \"HomCategory\",\n    \"Iso2\",\n    \"Iso2.refl\",\n    \"Iso2.symm\",\n    \"Iso2.trans\",\n    \"Bicategory\",\n    \"Bicategory.whisker_exchange\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean at sha256 326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean\",\n      \"sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean"
+      ]
+    }
+  ],
+  "current_contract": "d4acec032c2453771d291a993ad12593984bb2c4b4a0b54d299985f5f61cc6c3",
+  "current_scoring": "dc3446bae5a0f90293d2070af37d63701d4cd18c79b6fde57eb332d614087f33",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1622,
+      "original_paths": [
+        "lean4/Imported/HigherCategoryTheory/Bicategory.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/HigherCategoryTheory/Bicategory.lean\",\n    \"sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/HigherCategoryTheory/Bicategory.lean\",\n      \"sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/HigherCategoryTheory/Bicategory.lean",
+          "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Imported/HigherCategoryTheory/Bicategory.lean",
+            "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "3886e677fc2029e11c6b3277c80cb04e7f25529a46713efa0a0519272bb3eabb"
+    },
+    {
+      "bytes": 1049,
+      "original_paths": [
+        "lean4/tfqm/Imported/HigherCategoryTheory/Bicategory.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Imported/HigherCategoryTheory/Bicategory.lean\",\n    \"sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Imported/HigherCategoryTheory/Bicategory.lean\",\n      \"sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 3,\n    \"line_count\": 169,\n    \"size_bytes\": 7965,\n    \"sorry_count\": 0,\n    \"struct_count\": 3,\n    \"theorem_count\": 1\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Imported/HigherCategoryTheory/Bicategory.lean",
+          "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Imported/HigherCategoryTheory/Bicategory.lean",
+            "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 3,
+          "line_count": 169,
+          "size_bytes": 7965,
+          "sorry_count": 0,
+          "struct_count": 3,
+          "theorem_count": 1
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "8ab7d006b8025da48683260e62606cd2e886284047052047b9dfd495c8e1a8c7"
+    },
+    {
+      "sha256": "dc3446bae5a0f90293d2070af37d63701d4cd18c79b6fde57eb332d614087f33",
+      "bytes": 1194,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean",
+          "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 169,
+          "size_bytes": 7965,
+          "theorem_count": 1,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 7
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean",
+            "sha256": "326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean\",\n    \"sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 169,\n    \"size_bytes\": 7965,\n    \"theorem_count\": 1,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 7\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean\",\n      \"sha256\": \"326f9eefaafb12462936c780665cbf47c4330536a03f6114c242b18b28b854ad\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Imported/HigherCategoryTheory/Bicategory.lean"
+      ]
+    }
+  ]
+}

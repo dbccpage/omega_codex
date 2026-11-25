@@ -46,11 +46,11 @@
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
     "purpose": "The 23-case replay-packet corpus plus manifest, proposal, contract, path and toolchain refusals.",
+    "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report.",
     "role": "Integration tests",
     "schema_id": "tfqm.source-contract.v1",
     "source_sha256": "f4895f694f7cdff4d2a854ba9981a50d3717509d37a687ea64aa57cf1ea19842",
-    "subject": "code/rust/src/auth_incompleteness/tests/replay_packet.rs",
-    "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report."
+    "subject": "code/rust/src/auth_incompleteness/tests/replay_packet.rs"
   },
   "contract_history": [
     {
@@ -262,11 +262,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "The 23-case replay-packet corpus plus manifest, proposal, contract, path and toolchain refusals.",
+        "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report.",
         "role": "Integration tests",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "f4895f694f7cdff4d2a854ba9981a50d3717509d37a687ea64aa57cf1ea19842",
-        "subject": "code/rust/src/auth_incompleteness/tests/replay_packet.rs",
-        "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report."
+        "subject": "code/rust/src/auth_incompleteness/tests/replay_packet.rs"
       },
       "sha256": "b9db622e392a9e2e3f6bb5ce4d0cec9e3b4766b9fc60fdef992314a2da2659e6"
     }

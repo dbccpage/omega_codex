@@ -1,0 +1,220 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/H3SeedSixth.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/H3SeedSixth.lean",
+      "sha256": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/H3SeedSixth.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/H3SeedSixth.lean",
+        "sha256": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/H3SeedSixth.lean (385 lines, 14902 bytes): 26 theorems/lemmas, 20 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "St",
+      "Kind",
+      "count",
+      "erase1",
+      "merge",
+      "mapAtoms",
+      "rep",
+      "St.addTerm",
+      "St.addAssertion",
+      "St.remove",
+      "St.identify",
+      "perform",
+      "isStep6",
+      "isTry5",
+      "isStep5",
+      "size",
+      "lost5",
+      "lost6",
+      "cost5",
+      "cost6",
+      "givenA",
+      "loopState",
+      "Reach",
+      "Reach.zero_eq",
+      "count_cons_self",
+      "count_rep",
+      "count_nil",
+      "count_cons",
+      "length_rep",
+      "givenA_only",
+      "identify_perform_eq",
+      "cost5_given",
+      "cost6_given",
+      "cost5_loop1",
+      "cost6_loop1",
+      "try5_iff_step6",
+      "step5_to_step6",
+      "loops_allowed",
+      "xrx_is_a_result",
+      "apart_loop_costs_agree",
+      "merged_without_loop_costs_agree",
+      "cost_loopState",
+      "cost5_loopState",
+      "loop_cost_gap",
+      "given_step_cost6_le",
+      "reach_merged",
+      "merged_loop_minimum",
+      "fifth_potential_fails",
+      "fifth_potential_not_lower_bound"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1957,
+      "original_paths": [
+        "lean4/WitnessedDifference/H3SeedSixth.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/H3SeedSixth.lean\",\n    \"sha256\": \"5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/H3SeedSixth.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/H3SeedSixth.lean\",\n      \"sha256\": \"5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/H3SeedSixth.lean (385 lines, 14902 bytes): 26 theorems/lemmas, 20 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"St\",\n    \"Kind\",\n    \"count\",\n    \"erase1\",\n    \"merge\",\n    \"mapAtoms\",\n    \"rep\",\n    \"St.addTerm\",\n    \"St.addAssertion\",\n    \"St.remove\",\n    \"St.identify\",\n    \"perform\",\n    \"isStep6\",\n    \"isTry5\",\n    \"isStep5\",\n    \"size\",\n    \"lost5\",\n    \"lost6\",\n    \"cost5\",\n    \"cost6\",\n    \"givenA\",\n    \"loopState\",\n    \"Reach\",\n    \"Reach.zero_eq\",\n    \"count_cons_self\",\n    \"count_rep\",\n    \"count_nil\",\n    \"count_cons\",\n    \"length_rep\",\n    \"givenA_only\",\n    \"identify_perform_eq\",\n    \"cost5_given\",\n    \"cost6_given\",\n    \"cost5_loop1\",\n    \"cost6_loop1\",\n    \"try5_iff_step6\",\n    \"step5_to_step6\",\n    \"loops_allowed\",\n    \"xrx_is_a_result\",\n    \"apart_loop_costs_agree\",\n    \"merged_without_loop_costs_agree\",\n    \"cost_loopState\",\n    \"cost5_loopState\",\n    \"loop_cost_gap\",\n    \"given_step_cost6_le\",\n    \"reach_merged\",\n    \"merged_loop_minimum\",\n    \"fifth_potential_fails\",\n    \"fifth_potential_not_lower_bound\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/H3SeedSixth.lean",
+          "sha256": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/H3SeedSixth.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/H3SeedSixth.lean",
+            "sha256": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/H3SeedSixth.lean (385 lines, 14902 bytes): 26 theorems/lemmas, 20 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "St",
+          "Kind",
+          "count",
+          "erase1",
+          "merge",
+          "mapAtoms",
+          "rep",
+          "St.addTerm",
+          "St.addAssertion",
+          "St.remove",
+          "St.identify",
+          "perform",
+          "isStep6",
+          "isTry5",
+          "isStep5",
+          "size",
+          "lost5",
+          "lost6",
+          "cost5",
+          "cost6",
+          "givenA",
+          "loopState",
+          "Reach",
+          "Reach.zero_eq",
+          "count_cons_self",
+          "count_rep",
+          "count_nil",
+          "count_cons",
+          "length_rep",
+          "givenA_only",
+          "identify_perform_eq",
+          "cost5_given",
+          "cost6_given",
+          "cost5_loop1",
+          "cost6_loop1",
+          "try5_iff_step6",
+          "step5_to_step6",
+          "loops_allowed",
+          "xrx_is_a_result",
+          "apart_loop_costs_agree",
+          "merged_without_loop_costs_agree",
+          "cost_loopState",
+          "cost5_loopState",
+          "loop_cost_gap",
+          "given_step_cost6_le",
+          "reach_merged",
+          "merged_loop_minimum",
+          "fifth_potential_fails",
+          "fifth_potential_not_lower_bound"
+        ]
+      },
+      "sha256": "12cbade7cda70bb0651d92027eb51240e40d46c7957382161e20e283a7114aa5"
+    }
+  ],
+  "current_contract": "12cbade7cda70bb0651d92027eb51240e40d46c7957382161e20e283a7114aa5",
+  "current_scoring": "fa88599f50323fde29f1b82e40f80cfe9c1a2303810efa04e11ae180c0a6d6e4",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1024,
+      "original_paths": [
+        "lean4/WitnessedDifference/H3SeedSixth.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/H3SeedSixth.lean\",\n    \"sha256\": \"5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/H3SeedSixth.lean\",\n      \"sha256\": \"5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 20,\n    \"line_count\": 385,\n    \"size_bytes\": 14902,\n    \"sorry_count\": 0,\n    \"struct_count\": 3,\n    \"theorem_count\": 26\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/H3SeedSixth.lean",
+          "sha256": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/H3SeedSixth.lean",
+            "sha256": "5378705b3a5cc0cbc1e67ee45768dae6be5d57ba99265807bf3ce04d0b3365b4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 20,
+          "line_count": 385,
+          "size_bytes": 14902,
+          "sorry_count": 0,
+          "struct_count": 3,
+          "theorem_count": 26
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "fa88599f50323fde29f1b82e40f80cfe9c1a2303810efa04e11ae180c0a6d6e4"
+    }
+  ]
+}

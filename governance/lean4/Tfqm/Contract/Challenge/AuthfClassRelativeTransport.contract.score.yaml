@@ -1,0 +1,199 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean",
+      "sha256": "e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:AuthfClassRelativeTransport",
+    "symbols": [
+      "contract.authf_class_relative_transport."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean at sha256 e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean",
+        "sha256": "e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "5cdc257b0b159b96274916946f9093a347c9904f65e8cb1455cc818c4595fba6",
+      "bytes": 1083,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/authf_class_relative_transport.lean",
+          "sha256": "e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/authf_class_relative_transport",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.authf_class_relative_transport.«AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider»",
+          "contract.authf_class_relative_transport.«AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/authf_class_relative_transport.lean\",\n    \"sha256\": \"e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/authf_class_relative_transport\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.authf_class_relative_transport.«AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider»\",\n    \"contract.authf_class_relative_transport.«AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/authf_class_relative_transport.lean"
+      ]
+    },
+    {
+      "sha256": "c6e9b92f31c8ab76185ca2361eca333b981dcb82122a530e4cce814f71c47a60",
+      "bytes": 1207,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean",
+          "sha256": "e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:AuthfClassRelativeTransport",
+        "symbols": [
+          "contract.authf_class_relative_transport."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean at sha256 e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean",
+            "sha256": "e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean\",\n    \"sha256\": \"e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:AuthfClassRelativeTransport\",\n  \"symbols\": [\n    \"contract.authf_class_relative_transport.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean at sha256 e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean\",\n      \"sha256\": \"e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean"
+      ]
+    }
+  ],
+  "current_contract": "c6e9b92f31c8ab76185ca2361eca333b981dcb82122a530e4cce814f71c47a60",
+  "current_scoring": "45194e723e87927d643b01f7f0834406fb15a2357d7fe56bcebfb64925d4d134",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "aabf7e25aef981e0b8237ac31b334425b6629681ae0a0bfeeb3ef519e8755f65",
+      "bytes": 865,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/authf_class_relative_transport.lean",
+          "sha256": "e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 29,
+          "size_bytes": 2023,
+          "sorry_count": 2,
+          "theorem_count": 2
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/authf_class_relative_transport.lean\",\n    \"sha256\": \"e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 29,\n    \"size_bytes\": 2023,\n    \"sorry_count\": 2,\n    \"theorem_count\": 2\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/authf_class_relative_transport.lean"
+      ]
+    },
+    {
+      "sha256": "45194e723e87927d643b01f7f0834406fb15a2357d7fe56bcebfb64925d4d134",
+      "bytes": 1245,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean",
+          "sha256": "e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 29,
+          "size_bytes": 2023,
+          "theorem_count": 2,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean",
+            "sha256": "e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean\",\n    \"sha256\": \"e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 29,\n    \"size_bytes\": 2023,\n    \"theorem_count\": 2,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean\",\n      \"sha256\": \"e32ec1a58cf08f5455e3384aee78ff35e35a15959362a9c3c5f962f70a36a474\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/AuthfClassRelativeTransport.lean"
+      ]
+    }
+  ]
+}

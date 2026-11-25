@@ -1,0 +1,121 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g03/src/bin/build_dag.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g03/src/bin/build_dag.rs",
+      "sha256": "fdf9fb99b0eec887433c49ff39c58989fec550d6b8bab912d470b93d7f8168fe"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g03/src/bin/build_dag.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Rebuild part of dag/derivation_dag.json from the tables in dag/build_dag_inputs.json (see `checks_g03::build_dag`), write it in place and print a summary. Usage: build_dag [--dag PATH] [--check] --dag PATH   the DAG file to read and rewrite",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "run",
+      "main"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1180,
+      "original_paths": [
+        "code/rust/src/checks/checks_g03/src/bin/build_dag.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g03/src/bin/build_dag.rs\",\n    \"sha256\": \"fdf9fb99b0eec887433c49ff39c58989fec550d6b8bab912d470b93d7f8168fe\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g03/src/bin/build_dag.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Rebuild part of dag/derivation_dag.json from the tables in dag/build_dag_inputs.json (see `checks_g03::build_dag`), write it in place and print a summary. Usage: build_dag [--dag PATH] [--check] --dag PATH   the DAG file to read and rewrite\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"run\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g03/src/bin/build_dag.rs",
+          "sha256": "fdf9fb99b0eec887433c49ff39c58989fec550d6b8bab912d470b93d7f8168fe"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g03/src/bin/build_dag.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Rebuild part of dag/derivation_dag.json from the tables in dag/build_dag_inputs.json (see `checks_g03::build_dag`), write it in place and print a summary. Usage: build_dag [--dag PATH] [--check] --dag PATH   the DAG file to read and rewrite",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "run",
+          "main"
+        ]
+      },
+      "sha256": "7e9dde2249258c39f4f520e24cde179b5dcbc6440392c10ba6c68d3f2a1c511d"
+    }
+  ],
+  "current_contract": "7e9dde2249258c39f4f520e24cde179b5dcbc6440392c10ba6c68d3f2a1c511d",
+  "current_scoring": "fe9ce5bc770ca0c6145e9c5704f9a26dc49a4c9ac9296e435568be878a6b188c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1255,
+      "original_paths": [
+        "code/rust/src/checks/checks_g03/src/bin/build_dag.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g03/src/bin/build_dag.rs\",\n    \"sha256\": \"fdf9fb99b0eec887433c49ff39c58989fec550d6b8bab912d470b93d7f8168fe\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"zero own and attributed external tests in M1 extraction\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=17, cognitive_upper_bound=19, max_nesting=2\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 19,\n    \"file_max_ccn\": 17,\n    \"file_nloc\": 61,\n    \"max_nesting\": 2,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 0,\n    \"tests_total\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g03/src/bin/build_dag.rs",
+          "sha256": "fdf9fb99b0eec887433c49ff39c58989fec550d6b8bab912d470b93d7f8168fe"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "zero own and attributed external tests in M1 extraction",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=17, cognitive_upper_bound=19, max_nesting=2"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "C"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "cognitive_upper_bound": 19,
+          "file_max_ccn": 17,
+          "file_nloc": 61,
+          "max_nesting": 2,
+          "tests_attributed_external": 0,
+          "tests_own": 0,
+          "tests_total": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "sha256": "fe9ce5bc770ca0c6145e9c5704f9a26dc49a4c9ac9296e435568be878a6b188c"
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/QcEntropySink.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/QcEntropySink.lean",
+      "sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:QcEntropySink",
+    "symbols": [
+      "pairingSet",
+      "tn",
+      "pairingSet_bddAbove",
+      "tn_nonneg",
+      "tn_zero",
+      "tn_smul",
+      "tn_conj",
+      "depol",
+      "noisyStep",
+      "trace_conj",
+      "trace_depol",
+      "trace_noisyStep",
+      "depol_dist",
+      "noisyStep_dist",
+      "run",
+      "Admissible",
+      "trace_run",
+      "run_dist",
+      "run_dist_le",
+      "decay_le_inv",
+      "decay_below",
+      "Bloch",
+      "depolB",
+      "RatRot",
+      "sqDist",
+      "sqDist_nonneg",
+      "rot_dot",
+      "stepB",
+      "sqDist_stepB",
+      "runB",
+      "sqDist_runB",
+      "sqDist_runB_le",
+      "blochMat",
+      "blochMat_sq"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/QcEntropySink.lean at sha256 361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/QcEntropySink.lean",
+        "sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2"
+      }
+    ]
+  },
+  "current_contract": "04ec6622537ae886500f32bc8390c2a3dd6b280d9285e0387a38afabe18dba74",
+  "current_scoring": "26a5a0de3134b09eee669e1539e55b66c00d03236e828c46398a75edbdd9c470",
+  "contract_history": [
+    {
+      "sha256": "4a9aaa23b1bcf48fd344a91a05344ecf1ff511cef57950bdf2f341b1d1d62a95",
+      "bytes": 1278,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/QcEntropySink.lean",
+        "source_sha256": "8a774367c6cf4319e0db4d7614515f4ef5a297cb3432bc27f0295f8c19591a4d",
+        "authority_effect": "None",
+        "contract_urn": "urn:finite-qm:pfp:qc-self-obstruction:8a774367c6cf4319e0db",
+        "symbols": [
+          "Admissible",
+          "Bloch",
+          "RatRot",
+          "blochMat",
+          "blochMat_sq",
+          "decay_below",
+          "decay_le_inv",
+          "depol",
+          "depolB",
+          "depol_dist",
+          "noisyStep",
+          "noisyStep_dist",
+          "pairingSet",
+          "pairingSet_bddAbove",
+          "rot_dot",
+          "run",
+          "runB",
+          "run_dist",
+          "run_dist_le",
+          "sqDist",
+          "sqDist_nonneg",
+          "sqDist_runB",
+          "sqDist_runB_le",
+          "sqDist_stepB",
+          "stepB",
+          "tn",
+          "tn_conj",
+          "tn_nonneg",
+          "tn_smul",
+          "tn_zero",
+          "trace_conj",
+          "trace_depol",
+          "trace_noisyStep",
+          "trace_run"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel or native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "boundaries": [
+          "The trace norm is the variational form; its equality with the Schatten-1 norm is cited.",
+          "The noise is global depolarizing at a declared rate per step; it is not a model of independent per-qubit noise or of any device.",
+          "The Aharonov-Ben-Or-Impagliazzo-Nisan 1996 theorem is cited as context only."
+        ],
+        "evidence": [
+          "dag/research/quantum_computation_self_obstruction.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/QcEntropySink.lean\nsource_sha256: 8a774367c6cf4319e0db4d7614515f4ef5a297cb3432bc27f0295f8c19591a4d\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:qc-self-obstruction:8a774367c6cf4319e0db\nsymbols:\n- Admissible\n- Bloch\n- RatRot\n- blochMat\n- blochMat_sq\n- decay_below\n- decay_le_inv\n- depol\n- depolB\n- depol_dist\n- noisyStep\n- noisyStep_dist\n- pairingSet\n- pairingSet_bddAbove\n- rot_dot\n- run\n- runB\n- run_dist\n- run_dist_le\n- sqDist\n- sqDist_nonneg\n- sqDist_runB\n- sqDist_runB_le\n- sqDist_stepB\n- stepB\n- tn\n- tn_conj\n- tn_nonneg\n- tn_smul\n- tn_zero\n- trace_conj\n- trace_depol\n- trace_noisyStep\n- trace_run\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel or native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- The trace norm is the variational form; its equality with the Schatten-1 norm is cited.\n- The noise is global depolarizing at a declared rate per step; it is not a model of independent per-qubit\n  noise or of any device.\n- The Aharonov-Ben-Or-Impagliazzo-Nisan 1996 theorem is cited as context only.\nevidence:\n- dag/research/quantum_computation_self_obstruction.md\n",
+      "original_paths": [
+        "lean4/QcEntropySink.lean.contract.yaml"
+      ]
+    },
+    {
+      "sha256": "4276c2c1a21e7ea05cbc5b81445db339d148d85e87f437e4354ca8a65cafcd56",
+      "bytes": 1278,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/QcEntropySink.lean",
+        "source_sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2",
+        "authority_effect": "None",
+        "contract_urn": "urn:finite-qm:pfp:qc-self-obstruction:361f4c3df7c3ef3ffa91",
+        "symbols": [
+          "Admissible",
+          "Bloch",
+          "RatRot",
+          "blochMat",
+          "blochMat_sq",
+          "decay_below",
+          "decay_le_inv",
+          "depol",
+          "depolB",
+          "depol_dist",
+          "noisyStep",
+          "noisyStep_dist",
+          "pairingSet",
+          "pairingSet_bddAbove",
+          "rot_dot",
+          "run",
+          "runB",
+          "run_dist",
+          "run_dist_le",
+          "sqDist",
+          "sqDist_nonneg",
+          "sqDist_runB",
+          "sqDist_runB_le",
+          "sqDist_stepB",
+          "stepB",
+          "tn",
+          "tn_conj",
+          "tn_nonneg",
+          "tn_smul",
+          "tn_zero",
+          "trace_conj",
+          "trace_depol",
+          "trace_noisyStep",
+          "trace_run"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel or native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "boundaries": [
+          "The trace norm is the variational form; its equality with the Schatten-1 norm is cited.",
+          "The noise is global depolarizing at a declared rate per step; it is not a model of independent per-qubit noise or of any device.",
+          "The Aharonov-Ben-Or-Impagliazzo-Nisan 1996 theorem is cited as context only."
+        ],
+        "evidence": [
+          "dag/research/quantum_computation_self_obstruction.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/QcEntropySink.lean\nsource_sha256: 361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:qc-self-obstruction:361f4c3df7c3ef3ffa91\nsymbols:\n- Admissible\n- Bloch\n- RatRot\n- blochMat\n- blochMat_sq\n- decay_below\n- decay_le_inv\n- depol\n- depolB\n- depol_dist\n- noisyStep\n- noisyStep_dist\n- pairingSet\n- pairingSet_bddAbove\n- rot_dot\n- run\n- runB\n- run_dist\n- run_dist_le\n- sqDist\n- sqDist_nonneg\n- sqDist_runB\n- sqDist_runB_le\n- sqDist_stepB\n- stepB\n- tn\n- tn_conj\n- tn_nonneg\n- tn_smul\n- tn_zero\n- trace_conj\n- trace_depol\n- trace_noisyStep\n- trace_run\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel or native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- The trace norm is the variational form; its equality with the Schatten-1 norm is cited.\n- The noise is global depolarizing at a declared rate per step; it is not a model of independent per-qubit\n  noise or of any device.\n- The Aharonov-Ben-Or-Impagliazzo-Nisan 1996 theorem is cited as context only.\nevidence:\n- dag/research/quantum_computation_self_obstruction.md\n",
+      "original_paths": [
+        "lean4/QcEntropySink.lean.contract.yaml"
+      ]
+    },
+    {
+      "sha256": "04ec6622537ae886500f32bc8390c2a3dd6b280d9285e0387a38afabe18dba74",
+      "bytes": 1586,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/QcEntropySink.lean",
+          "sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:QcEntropySink",
+        "symbols": [
+          "pairingSet",
+          "tn",
+          "pairingSet_bddAbove",
+          "tn_nonneg",
+          "tn_zero",
+          "tn_smul",
+          "tn_conj",
+          "depol",
+          "noisyStep",
+          "trace_conj",
+          "trace_depol",
+          "trace_noisyStep",
+          "depol_dist",
+          "noisyStep_dist",
+          "run",
+          "Admissible",
+          "trace_run",
+          "run_dist",
+          "run_dist_le",
+          "decay_le_inv",
+          "decay_below",
+          "Bloch",
+          "depolB",
+          "RatRot",
+          "sqDist",
+          "sqDist_nonneg",
+          "rot_dot",
+          "stepB",
+          "sqDist_stepB",
+          "runB",
+          "sqDist_runB",
+          "sqDist_runB_le",
+          "blochMat",
+          "blochMat_sq"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/QcEntropySink.lean at sha256 361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/QcEntropySink.lean",
+            "sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/QcEntropySink.lean\",\n    \"sha256\": \"361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:QcEntropySink\",\n  \"symbols\": [\n    \"pairingSet\",\n    \"tn\",\n    \"pairingSet_bddAbove\",\n    \"tn_nonneg\",\n    \"tn_zero\",\n    \"tn_smul\",\n    \"tn_conj\",\n    \"depol\",\n    \"noisyStep\",\n    \"trace_conj\",\n    \"trace_depol\",\n    \"trace_noisyStep\",\n    \"depol_dist\",\n    \"noisyStep_dist\",\n    \"run\",\n    \"Admissible\",\n    \"trace_run\",\n    \"run_dist\",\n    \"run_dist_le\",\n    \"decay_le_inv\",\n    \"decay_below\",\n    \"Bloch\",\n    \"depolB\",\n    \"RatRot\",\n    \"sqDist\",\n    \"sqDist_nonneg\",\n    \"rot_dot\",\n    \"stepB\",\n    \"sqDist_stepB\",\n    \"runB\",\n    \"sqDist_runB\",\n    \"sqDist_runB_le\",\n    \"blochMat\",\n    \"blochMat_sq\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/QcEntropySink.lean at sha256 361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/QcEntropySink.lean\",\n      \"sha256\": \"361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/QcEntropySink.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "efca6bfbbdd0b4b22111bcc799f665bfd44409c240f09d5b302bc296b0f8385b",
+      "bytes": 873,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/QcEntropySink.lean",
+        "source_sha256": "8a774367c6cf4319e0db4d7614515f4ef5a297cb3432bc27f0295f8c19591a4d",
+        "authority_effect": "None",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "capability_level": null,
+        "engineering_grade": null,
+        "composite_score": null,
+        "assessment_status": "formal_scoring_not_performed",
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "evidence": [
+          "dag/research/quantum_computation_self_obstruction.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/QcEntropySink.lean\nsource_sha256: 8a774367c6cf4319e0db4d7614515f4ef5a297cb3432bc27f0295f8c19591a4d\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/research/quantum_computation_self_obstruction.md\n",
+      "original_paths": [
+        "lean4/QcEntropySink.lean.score.yaml"
+      ]
+    },
+    {
+      "sha256": "b4957b59d15df227e76aadf91f1b8adee77c04780a9246b763f9e9e258335d8a",
+      "bytes": 873,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/QcEntropySink.lean",
+        "source_sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2",
+        "authority_effect": "None",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "capability_level": null,
+        "engineering_grade": null,
+        "composite_score": null,
+        "assessment_status": "formal_scoring_not_performed",
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "evidence": [
+          "dag/research/quantum_computation_self_obstruction.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/QcEntropySink.lean\nsource_sha256: 361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/research/quantum_computation_self_obstruction.md\n",
+      "original_paths": [
+        "lean4/QcEntropySink.lean.score.yaml"
+      ]
+    },
+    {
+      "sha256": "26a5a0de3134b09eee669e1539e55b66c00d03236e828c46398a75edbdd9c470",
+      "bytes": 1133,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/QcEntropySink.lean",
+          "sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 356,
+          "size_bytes": 16849,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 34
+        },
+        "evidence": [
+          {
+            "path": "lean4/QcEntropySink.lean",
+            "sha256": "361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/QcEntropySink.lean\",\n    \"sha256\": \"361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 356,\n    \"size_bytes\": 16849,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 34\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/QcEntropySink.lean\",\n      \"sha256\": \"361f4c3df7c3ef3ffa91793a3d1756a51a2c051ed83d2a3f86be65db06923bf2\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/QcEntropySink.lean"
+      ]
+    }
+  ],
+  "legacy_paths": {
+    "lean4/QcEntropySink.lean.contract.yaml": "4276c2c1a21e7ea05cbc5b81445db339d148d85e87f437e4354ca8a65cafcd56",
+    "lean4/QcEntropySink.lean.score.yaml": "b4957b59d15df227e76aadf91f1b8adee77c04780a9246b763f9e9e258335d8a"
+  },
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "assurance": "Storage migration only; imported grades and claims are not independently verified or promoted."
+}

@@ -1,0 +1,155 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/blind_source.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/blind_source.rs",
+      "sha256": "c2398ecc59c565731ccaaf9b650da2e1bc8e36779768e0c686bea455d962905c"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/blind_source.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:blind_source",
+    "evidence": [
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/blind_source_strong_control.rs",
+        "sha256": "cc8199cbac8e835cac85a2bd4087ab2d66edd13a26334fa0781725020bacdcfc"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Blind incoming-source discovery, outbound self-audit and comparator experiment (Paper 009 `blind_source_experiment`). Submissions carry no truth, oracle or witness labels. Hidden answers, counterfactual samples and verified process traces are reachable only through a budget-enforcing `ProbeSession`.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Result",
+      "DEFAULT_SEED",
+      "FORBIDDEN_SUBMISSION_KEYS",
+      "ProbeSession",
+      "ProbeOracle",
+      "build_acceptance_corpus",
+      "matched_budget_competent_checklist",
+      "warrant_audited_evaluator",
+      "grade_predictions",
+      "verify_longitudinal_trusted_misreport_baseline",
+      "run_experiment"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1645,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/blind_source.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/blind_source.rs\",\n    \"sha256\": \"c2398ecc59c565731ccaaf9b650da2e1bc8e36779768e0c686bea455d962905c\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/blind_source.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:blind_source\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Blind incoming-source discovery, outbound self-audit and comparator experiment (Paper 009 `blind_source_experiment`). Submissions carry no truth, oracle or witness labels. Hidden answers, counterfactual samples and verified process traces are reachable only through a budget-enforcing `ProbeSession`.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Result\",\n    \"DEFAULT_SEED\",\n    \"FORBIDDEN_SUBMISSION_KEYS\",\n    \"ProbeSession\",\n    \"ProbeOracle\",\n    \"build_acceptance_corpus\",\n    \"matched_budget_competent_checklist\",\n    \"warrant_audited_evaluator\",\n    \"grade_predictions\",\n    \"verify_longitudinal_trusted_misreport_baseline\",\n    \"run_experiment\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/blind_source_strong_control.rs\",\n      \"sha256\": \"cc8199cbac8e835cac85a2bd4087ab2d66edd13a26334fa0781725020bacdcfc\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/blind_source.rs",
+          "sha256": "c2398ecc59c565731ccaaf9b650da2e1bc8e36779768e0c686bea455d962905c"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/blind_source.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:blind_source",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/blind_source_strong_control.rs",
+            "sha256": "cc8199cbac8e835cac85a2bd4087ab2d66edd13a26334fa0781725020bacdcfc"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Blind incoming-source discovery, outbound self-audit and comparator experiment (Paper 009 `blind_source_experiment`). Submissions carry no truth, oracle or witness labels. Hidden answers, counterfactual samples and verified process traces are reachable only through a budget-enforcing `ProbeSession`.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Result",
+          "DEFAULT_SEED",
+          "FORBIDDEN_SUBMISSION_KEYS",
+          "ProbeSession",
+          "ProbeOracle",
+          "build_acceptance_corpus",
+          "matched_budget_competent_checklist",
+          "warrant_audited_evaluator",
+          "grade_predictions",
+          "verify_longitudinal_trusted_misreport_baseline",
+          "run_experiment"
+        ]
+      },
+      "sha256": "8a001d4e46e482594b82b2f13dd1e2fb240a5ea095390b19d3b08d5efbe8431f"
+    }
+  ],
+  "current_contract": "8a001d4e46e482594b82b2f13dd1e2fb240a5ea095390b19d3b08d5efbe8431f",
+  "current_scoring": "ed51eb593c624a86abd6eb2c31f0ba8518bd48a0b204846b1717c43ed8066e1a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1660,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/blind_source.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/blind_source.rs\",\n    \"sha256\": \"c2398ecc59c565731ccaaf9b650da2e1bc8e36779768e0c686bea455d962905c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=0, external=1) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=40, cognitive_upper_bound=131, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/blind_source_strong_control.rs\",\n      \"sha256\": \"cc8199cbac8e835cac85a2bd4087ab2d66edd13a26334fa0781725020bacdcfc\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=1535, methods=27, public_symbols=11).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 131,\n    \"file_max_ccn\": 40,\n    \"file_nloc\": 1535,\n    \"max_nesting\": 5,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 1\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/blind_source.rs",
+          "sha256": "c2398ecc59c565731ccaaf9b650da2e1bc8e36779768e0c686bea455d962905c"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=0, external=1) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=40, cognitive_upper_bound=131, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/blind_source_strong_control.rs",
+            "sha256": "cc8199cbac8e835cac85a2bd4087ab2d66edd13a26334fa0781725020bacdcfc"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=1535, methods=27, public_symbols=11).",
+        "metrics": {
+          "attributed_external_tests": 1,
+          "cognitive_upper_bound": 131,
+          "file_max_ccn": 40,
+          "file_nloc": 1535,
+          "max_nesting": 5,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "ed51eb593c624a86abd6eb2c31f0ba8518bd48a0b204846b1717c43ed8066e1a"
+    }
+  ]
+}

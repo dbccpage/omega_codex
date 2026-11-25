@@ -1,0 +1,234 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/finite_correspondence_gate.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/finite_correspondence_gate.rs",
+      "sha256": "95922830aa4fd9ea30a3f7a984c58835b58252b0171e22e3b2aecde05d26580a"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-finite_correspondence_gate.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-15009. Gate 0 (`H_correspondence`) finite correspondence audit: finite translation maps, report-descent collision verification, nonabelian frame-curvature vs abelian shadow collisions (`DE...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_TRANSLATION_CARRIER",
+      "MAX_REGGE_HINGES",
+      "MAX_BOUQUET_GRID_BOUND",
+      "Refused",
+      "ck_add_i128",
+      "ck_sub_i128",
+      "ck_mul_i128",
+      "ck_div_i128",
+      "ck_neg_i128",
+      "ck_abs_i128",
+      "ck_add_usize",
+      "ck_sub_usize",
+      "ck_mul_usize",
+      "ck_i128_from_usize",
+      "ck_usize_from_u8",
+      "ck_get",
+      "ck_gcd_i128",
+      "CheckedRat",
+      "CollisionWitness",
+      "FiniteTranslationAudit",
+      "audit_finite_translation",
+      "Perm5",
+      "all_perm5",
+      "V4",
+      "fold_turn4",
+      "fold_turn4_commutator_apply",
+      "verify_commutator_plaquette_exact_shadow",
+      "NonabelianShadowCollisionAudit",
+      "audit_nonabelian_shadow_collisions",
+      "TriSqLinks",
+      "cmp",
+      "partial_cmp",
+      "new",
+      "from_i128",
+      "num",
+      "den",
+      "is_zero",
+      "is_pos",
+      "cmp_checked",
+      "neg",
+      "add",
+      "sub",
+      "mul",
+      "div",
+      "validate",
+      "trans",
+      "inv",
+      "commutator",
+      "parity",
+      "scale",
+      "dot",
+      "heron16_area_sq",
+      "area_sq",
+      "apex_dot",
+      "total_area_sq",
+      "apex_dot_sum",
+      "uniform_action",
+      "compute_hex_wheel_mincut_profile",
+      "compute_pentatope_k5_mincut_profile",
+      "sq_area_subdivision_sum",
+      "sq_area_subdivision_defect",
+      "audit_regge_to_cut_correspondence"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2380,
+      "original_paths": [
+        "code/rust/src/spine/information/finite_correspondence_gate.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/finite_correspondence_gate.rs\",\n    \"sha256\": \"95922830aa4fd9ea30a3f7a984c58835b58252b0171e22e3b2aecde05d26580a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-finite_correspondence_gate.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-15009. Gate 0 (`H_correspondence`) finite correspondence audit: finite translation maps, report-descent collision verification, nonabelian frame-curvature vs abelian shadow collisions (`DE...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_TRANSLATION_CARRIER\",\n    \"MAX_REGGE_HINGES\",\n    \"MAX_BOUQUET_GRID_BOUND\",\n    \"Refused\",\n    \"ck_add_i128\",\n    \"ck_sub_i128\",\n    \"ck_mul_i128\",\n    \"ck_div_i128\",\n    \"ck_neg_i128\",\n    \"ck_abs_i128\",\n    \"ck_add_usize\",\n    \"ck_sub_usize\",\n    \"ck_mul_usize\",\n    \"ck_i128_from_usize\",\n    \"ck_usize_from_u8\",\n    \"ck_get\",\n    \"ck_gcd_i128\",\n    \"CheckedRat\",\n    \"CollisionWitness\",\n    \"FiniteTranslationAudit\",\n    \"audit_finite_translation\",\n    \"Perm5\",\n    \"all_perm5\",\n    \"V4\",\n    \"fold_turn4\",\n    \"fold_turn4_commutator_apply\",\n    \"verify_commutator_plaquette_exact_shadow\",\n    \"NonabelianShadowCollisionAudit\",\n    \"audit_nonabelian_shadow_collisions\",\n    \"TriSqLinks\",\n    \"cmp\",\n    \"partial_cmp\",\n    \"new\",\n    \"from_i128\",\n    \"num\",\n    \"den\",\n    \"is_zero\",\n    \"is_pos\",\n    \"cmp_checked\",\n    \"neg\",\n    \"add\",\n    \"sub\",\n    \"mul\",\n    \"div\",\n    \"validate\",\n    \"trans\",\n    \"inv\",\n    \"commutator\",\n    \"parity\",\n    \"scale\",\n    \"dot\",\n    \"heron16_area_sq\",\n    \"area_sq\",\n    \"apex_dot\",\n    \"total_area_sq\",\n    \"apex_dot_sum\",\n    \"uniform_action\",\n    \"compute_hex_wheel_mincut_profile\",\n    \"compute_pentatope_k5_mincut_profile\",\n    \"sq_area_subdivision_sum\",\n    \"sq_area_subdivision_defect\",\n    \"audit_regge_to_cut_correspondence\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/finite_correspondence_gate.rs",
+          "sha256": "95922830aa4fd9ea30a3f7a984c58835b58252b0171e22e3b2aecde05d26580a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-finite_correspondence_gate.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-15009. Gate 0 (`H_correspondence`) finite correspondence audit: finite translation maps, report-descent collision verification, nonabelian frame-curvature vs abelian shadow collisions (`DE...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_TRANSLATION_CARRIER",
+          "MAX_REGGE_HINGES",
+          "MAX_BOUQUET_GRID_BOUND",
+          "Refused",
+          "ck_add_i128",
+          "ck_sub_i128",
+          "ck_mul_i128",
+          "ck_div_i128",
+          "ck_neg_i128",
+          "ck_abs_i128",
+          "ck_add_usize",
+          "ck_sub_usize",
+          "ck_mul_usize",
+          "ck_i128_from_usize",
+          "ck_usize_from_u8",
+          "ck_get",
+          "ck_gcd_i128",
+          "CheckedRat",
+          "CollisionWitness",
+          "FiniteTranslationAudit",
+          "audit_finite_translation",
+          "Perm5",
+          "all_perm5",
+          "V4",
+          "fold_turn4",
+          "fold_turn4_commutator_apply",
+          "verify_commutator_plaquette_exact_shadow",
+          "NonabelianShadowCollisionAudit",
+          "audit_nonabelian_shadow_collisions",
+          "TriSqLinks",
+          "cmp",
+          "partial_cmp",
+          "new",
+          "from_i128",
+          "num",
+          "den",
+          "is_zero",
+          "is_pos",
+          "cmp_checked",
+          "neg",
+          "add",
+          "sub",
+          "mul",
+          "div",
+          "validate",
+          "trans",
+          "inv",
+          "commutator",
+          "parity",
+          "scale",
+          "dot",
+          "heron16_area_sq",
+          "area_sq",
+          "apex_dot",
+          "total_area_sq",
+          "apex_dot_sum",
+          "uniform_action",
+          "compute_hex_wheel_mincut_profile",
+          "compute_pentatope_k5_mincut_profile",
+          "sq_area_subdivision_sum",
+          "sq_area_subdivision_defect",
+          "audit_regge_to_cut_correspondence"
+        ]
+      },
+      "sha256": "d562272cf09d3a0dd225d74b6603065147f9d94ca0c47cf60ad729757346afc0"
+    }
+  ],
+  "current_contract": "d562272cf09d3a0dd225d74b6603065147f9d94ca0c47cf60ad729757346afc0",
+  "current_scoring": "978e16acac5d6f600ca53d9cd3bd8a52e4933c4ae1ad53ed4aac80dd5eaf9c0f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1535,
+      "original_paths": [
+        "code/rust/src/spine/information/finite_correspondence_gate.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/finite_correspondence_gate.rs\",\n    \"sha256\": \"95922830aa4fd9ea30a3f7a984c58835b58252b0171e22e3b2aecde05d26580a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=4; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=53, cognitive_upper_bound=155, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_finite_correspondence_gate.rs\",\n      \"sha256\": \"e0fc62c1d120210ffdbd2ae009b2c14cc1e247f91ff0d2df32104518c1b71182\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/finite_correspondence_gate.rs",
+          "sha256": "95922830aa4fd9ea30a3f7a984c58835b58252b0171e22e3b2aecde05d26580a"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=4; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=53, cognitive_upper_bound=155, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_finite_correspondence_gate.rs",
+            "sha256": "e0fc62c1d120210ffdbd2ae009b2c14cc1e247f91ff0d2df32104518c1b71182"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "978e16acac5d6f600ca53d9cd3bd8a52e4933c4ae1ad53ed4aac80dd5eaf9c0f"
+    }
+  ]
+}

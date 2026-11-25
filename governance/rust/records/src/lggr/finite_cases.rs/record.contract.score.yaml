@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/lggr/finite_cases.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/lggr/finite_cases.rs",
+      "sha256": "8abfa411ecf7dded718a405c01650691b9c401f06a4502d29b4678a5497ccafa"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/lggr/finite_cases.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:lggr:finite_cases",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Finite mathematical cases retained from the retired learn and lggr_guard trees. DAG node IDs are also the Atlas claim IDs in this repository: LGGR-C01/C02/C05/C07/C08/C10/C11/C22/C23/C29/C31/C32/C34. Source disposition: dag/derivations/07_host_and_evidence/component_retirement.md. AuthorityEffect: N",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "handoff_rows",
+      "defect_panel",
+      "prefix_case",
+      "coarse_errors",
+      "composition_case",
+      "threshold_excursion",
+      "selection_space",
+      "CHECKS",
+      "selection_case",
+      "refinement_floors",
+      "boundary_history"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1318,
+      "original_paths": [
+        "code/rust/src/lggr/finite_cases.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lggr/finite_cases.rs\",\n    \"sha256\": \"8abfa411ecf7dded718a405c01650691b9c401f06a4502d29b4678a5497ccafa\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/lggr/finite_cases.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:lggr:finite_cases\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Finite mathematical cases retained from the retired learn and lggr_guard trees. DAG node IDs are also the Atlas claim IDs in this repository: LGGR-C01/C02/C05/C07/C08/C10/C11/C22/C23/C29/C31/C32/C34. Source disposition: dag/derivations/07_host_and_evidence/component_retirement.md. AuthorityEffect: N\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"handoff_rows\",\n    \"defect_panel\",\n    \"prefix_case\",\n    \"coarse_errors\",\n    \"composition_case\",\n    \"threshold_excursion\",\n    \"selection_space\",\n    \"CHECKS\",\n    \"selection_case\",\n    \"refinement_floors\",\n    \"boundary_history\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lggr/finite_cases.rs",
+          "sha256": "8abfa411ecf7dded718a405c01650691b9c401f06a4502d29b4678a5497ccafa"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/lggr/finite_cases.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:lggr:finite_cases",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Finite mathematical cases retained from the retired learn and lggr_guard trees. DAG node IDs are also the Atlas claim IDs in this repository: LGGR-C01/C02/C05/C07/C08/C10/C11/C22/C23/C29/C31/C32/C34. Source disposition: dag/derivations/07_host_and_evidence/component_retirement.md. AuthorityEffect: N",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "handoff_rows",
+          "defect_panel",
+          "prefix_case",
+          "coarse_errors",
+          "composition_case",
+          "threshold_excursion",
+          "selection_space",
+          "CHECKS",
+          "selection_case",
+          "refinement_floors",
+          "boundary_history"
+        ]
+      },
+      "sha256": "484d6224a3e5a39ca9a222e2585ff8a8eb2675f8c5e61451fcc1f4920b2f64b5"
+    }
+  ],
+  "current_contract": "484d6224a3e5a39ca9a222e2585ff8a8eb2675f8c5e61451fcc1f4920b2f64b5",
+  "current_scoring": "708a5ef8e61af26ed0ee82966bbc4ee432af9eb19cb3a778d6689d7d11e33034",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1458,
+      "original_paths": [
+        "code/rust/src/lggr/finite_cases.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lggr/finite_cases.rs\",\n    \"sha256\": \"8abfa411ecf7dded718a405c01650691b9c401f06a4502d29b4678a5497ccafa\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=1, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=3, cognitive_upper_bound=10, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=101, methods=10, public_symbols=11).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 10,\n    \"file_max_ccn\": 3,\n    \"file_nloc\": 101,\n    \"max_nesting\": 2,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lggr/finite_cases.rs",
+          "sha256": "8abfa411ecf7dded718a405c01650691b9c401f06a4502d29b4678a5497ccafa"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Reachable production path contains prod_unwrap_count=1, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=3, cognitive_upper_bound=10, max_nesting=2 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=101, methods=10, public_symbols=11).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 10,
+          "file_max_ccn": 3,
+          "file_nloc": 101,
+          "max_nesting": 2,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "708a5ef8e61af26ed0ee82966bbc4ee432af9eb19cb3a778d6689d7d11e33034"
+    }
+  ]
+}

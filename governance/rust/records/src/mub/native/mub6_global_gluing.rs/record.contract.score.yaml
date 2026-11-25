@@ -3,40 +3,51 @@
   "artifact": "code/rust/src/mub/native/mub6_global_gluing.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/native/mub6_global_gluing.rs",
-      "sha256": "8209e5339861fc411c5616f1169a605289a418e623e28835ded85d159d0d6f74"
+      "sha256": "f981301187c439723f774ed0813ea83ec9464349522ebaa843f3d59fe3f70c78"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/native/mub6_global_gluing.rs",
-        "sha256": "8209e5339861fc411c5616f1169a605289a418e623e28835ded85d159d0d6f74"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_global_gluing.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/native/mub6_global_gluing.rs and live SHA-256 f981301187c439723f774ed0813ea83ec9464349522ebaa843f3d59fe3f70c78.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/native/mub6_global_gluing.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "8209e5339861fc411c5616f1169a605289a418e623e28835ded85d159d0d6f74",
-    "subject": "code/rust/src/mub/native/mub6_global_gluing.rs"
+    "symbols": [
+      "NUM_CHARTS",
+      "AMBIENT_DIM",
+      "circulation_gamma_threshold",
+      "ModuliChart5",
+      "is_nerve1",
+      "is_nerve2",
+      "enumerate_nerve1_edges",
+      "enumerate_nerve2_triples",
+      "is_matrix_identity",
+      "is_matrix_unitary",
+      "Unitary6",
+      "canonical_gauge_for_chart",
+      "TransitionCocycleFamily",
+      "CechVerificationReport",
+      "ModuliLoop",
+      "path_holonomy",
+      "loop_holonomy",
+      "is_holonomy_non_trivial",
+      "LoopCirculationReport",
+      "solve_loop_circulation",
+      "ModuliPoint6",
+      "verify_pointwise_obstruction",
+      "verify_global_cross_section_obstruction",
+      "GlobalGluingReport",
+      "evaluate_target_b2_global_gluing",
+      "GlobalGluingError"
+    ]
   },
   "contract_history": [
     {
@@ -566,10 +577,65 @@
         "subject": "code/rust/src/mub/native/mub6_global_gluing.rs"
       },
       "sha256": "7a10a29398097b56367ba4d5a6e4df1573e4cc868a1fc684c5ce432b23066ae9"
+    },
+    {
+      "bytes": 1720,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_global_gluing.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_global_gluing.rs\",\n    \"sha256\": \"f981301187c439723f774ed0813ea83ec9464349522ebaa843f3d59fe3f70c78\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:native:mub6_global_gluing.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/native/mub6_global_gluing.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"NUM_CHARTS\",\n    \"AMBIENT_DIM\",\n    \"circulation_gamma_threshold\",\n    \"ModuliChart5\",\n    \"is_nerve1\",\n    \"is_nerve2\",\n    \"enumerate_nerve1_edges\",\n    \"enumerate_nerve2_triples\",\n    \"is_matrix_identity\",\n    \"is_matrix_unitary\",\n    \"Unitary6\",\n    \"canonical_gauge_for_chart\",\n    \"TransitionCocycleFamily\",\n    \"CechVerificationReport\",\n    \"ModuliLoop\",\n    \"path_holonomy\",\n    \"loop_holonomy\",\n    \"is_holonomy_non_trivial\",\n    \"LoopCirculationReport\",\n    \"solve_loop_circulation\",\n    \"ModuliPoint6\",\n    \"verify_pointwise_obstruction\",\n    \"verify_global_cross_section_obstruction\",\n    \"GlobalGluingReport\",\n    \"evaluate_target_b2_global_gluing\",\n    \"GlobalGluingError\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/native/mub6_global_gluing.rs and live SHA-256 f981301187c439723f774ed0813ea83ec9464349522ebaa843f3d59fe3f70c78.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_global_gluing.rs",
+          "sha256": "f981301187c439723f774ed0813ea83ec9464349522ebaa843f3d59fe3f70c78"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_global_gluing.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/native/mub6_global_gluing.rs and live SHA-256 f981301187c439723f774ed0813ea83ec9464349522ebaa843f3d59fe3f70c78.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/native/mub6_global_gluing.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "NUM_CHARTS",
+          "AMBIENT_DIM",
+          "circulation_gamma_threshold",
+          "ModuliChart5",
+          "is_nerve1",
+          "is_nerve2",
+          "enumerate_nerve1_edges",
+          "enumerate_nerve2_triples",
+          "is_matrix_identity",
+          "is_matrix_unitary",
+          "Unitary6",
+          "canonical_gauge_for_chart",
+          "TransitionCocycleFamily",
+          "CechVerificationReport",
+          "ModuliLoop",
+          "path_holonomy",
+          "loop_holonomy",
+          "is_holonomy_non_trivial",
+          "LoopCirculationReport",
+          "solve_loop_circulation",
+          "ModuliPoint6",
+          "verify_pointwise_obstruction",
+          "verify_global_cross_section_obstruction",
+          "GlobalGluingReport",
+          "evaluate_target_b2_global_gluing",
+          "GlobalGluingError"
+        ]
+      },
+      "sha256": "4c8068d1b3391c895b0d12a7ff9a16a4c4d6b65894ba79cdc5def2c8f777f0c4"
     }
   ],
-  "current_contract": "7a10a29398097b56367ba4d5a6e4df1573e4cc868a1fc684c5ce432b23066ae9",
-  "current_scoring": "b9e17854ad87ae31753e08cceec85cffbe0761b39d08286602dbe02c7279bf7b",
+  "current_contract": "4c8068d1b3391c895b0d12a7ff9a16a4c4d6b65894ba79cdc5def2c8f777f0c4",
+  "current_scoring": "0382a27f9eb333d54ba338e98775a78dab209c5fed139267811688ca8a5e9de5",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/omega_native/mub6_global_gluing.rs.contract.yaml": "d19e7564665fca023ae104a0dc2da4f1616771122e4262b07f58c1830a2d098d",
@@ -2276,6 +2342,58 @@
         "score_token": null
       },
       "sha256": "b9e17854ad87ae31753e08cceec85cffbe0761b39d08286602dbe02c7279bf7b"
+    },
+    {
+      "bytes": 1608,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_global_gluing.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_global_gluing.rs\",\n    \"sha256\": \"f981301187c439723f774ed0813ea83ec9464349522ebaa843f3d59fe3f70c78\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_global_gluing.rs, AuthorityEffect=None, and 26 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=80, max_nesting=3 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 746,\n    \"file_total_ccn\": 142,\n    \"file_max_ccn\": 10,\n    \"cognitive_upper_bound\": 80,\n    \"max_nesting\": 3,\n    \"method_count\": 50\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_global_gluing.rs",
+          "sha256": "f981301187c439723f774ed0813ea83ec9464349522ebaa843f3d59fe3f70c78"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_global_gluing.rs, AuthorityEffect=None, and 26 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=80, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 80,
+          "file_max_ccn": 10,
+          "file_nloc": 746,
+          "file_total_ccn": 142,
+          "max_nesting": 3,
+          "method_count": 50
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "0382a27f9eb333d54ba338e98775a78dab209c5fed139267811688ca8a5e9de5"
     }
   ]
 }

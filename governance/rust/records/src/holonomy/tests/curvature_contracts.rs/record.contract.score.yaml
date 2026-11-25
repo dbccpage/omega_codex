@@ -3,40 +3,30 @@
   "artifact": "code/rust/src/holonomy/tests/curvature_contracts.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/holonomy/tests/curvature_contracts.rs",
-      "sha256": "c80d32fc23dd58bfde827b8e0df76f0159e84784f978f3bc97843c9a115c7c25"
+      "sha256": "fe139f68f95468fbb2437a26f1a6bc64a9900e38ab8dd2e1ed1c6c9b09d90b30"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/holonomy/tests/curvature_contracts.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
+    "contract_urn": "urn:tfqm:source:src:holonomy:tests:curvature_contracts",
     "evidence": [
       {
         "path": "code/rust/src/holonomy/tests/curvature_contracts.rs",
-        "sha256": "c80d32fc23dd58bfde827b8e0df76f0159e84784f978f3bc97843c9a115c7c25"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        "sha256": "fe139f68f95468fbb2437a26f1a6bc64a9900e38ab8dd2e1ed1c6c9b09d90b30"
       }
     ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "test or verification harness",
+    "purpose": "Independent exact arithmetic and public-storage boundary challenges. AuthorityEffect: None.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "c80d32fc23dd58bfde827b8e0df76f0159e84784f978f3bc97843c9a115c7c25",
-    "subject": "code/rust/src/holonomy/tests/curvature_contracts.rs"
+    "symbols": []
   },
   "contract_history": [
     {
@@ -172,10 +162,44 @@
         "subject": "code/rust/src/holonomy/tests/curvature_contracts.rs"
       },
       "sha256": "f20e79055e85d36264e5fb2a1be6242cf781013f45ff77f27f5acf64f4f663e4"
+    },
+    {
+      "bytes": 1104,
+      "original_paths": [
+        "code/rust/src/holonomy/tests/curvature_contracts.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/tests/curvature_contracts.rs\",\n    \"sha256\": \"fe139f68f95468fbb2437a26f1a6bc64a9900e38ab8dd2e1ed1c6c9b09d90b30\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/holonomy/tests/curvature_contracts.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:holonomy:tests:curvature_contracts\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Independent exact arithmetic and public-storage boundary challenges. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/holonomy/tests/curvature_contracts.rs\",\n      \"sha256\": \"fe139f68f95468fbb2437a26f1a6bc64a9900e38ab8dd2e1ed1c6c9b09d90b30\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/tests/curvature_contracts.rs",
+          "sha256": "fe139f68f95468fbb2437a26f1a6bc64a9900e38ab8dd2e1ed1c6c9b09d90b30"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/holonomy/tests/curvature_contracts.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:holonomy:tests:curvature_contracts",
+        "evidence": [
+          {
+            "path": "code/rust/src/holonomy/tests/curvature_contracts.rs",
+            "sha256": "fe139f68f95468fbb2437a26f1a6bc64a9900e38ab8dd2e1ed1c6c9b09d90b30"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Independent exact arithmetic and public-storage boundary challenges. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "ebc3c03f141cbe570abafc2d95090ea6640cddc80933d801736ee9ee616ef296"
     }
   ],
-  "current_contract": "f20e79055e85d36264e5fb2a1be6242cf781013f45ff77f27f5acf64f4f663e4",
-  "current_scoring": "755abfc19d3a5dfdc8556449d2703422734f460a3d10109f8ea73da88146be0b",
+  "current_contract": "ebc3c03f141cbe570abafc2d95090ea6640cddc80933d801736ee9ee616ef296",
+  "current_scoring": "a52dab93921b4b0c47f2306a3d18bd2e0a5a742527f0f7dfc18386552789e1b3",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/holonomy/tests/curvature_contracts.rs.contract.yaml": "6fdd57eeb11a53669c65dd983f8416c7a56f0e2e45002a5db32f8ccb1e079ffe",
@@ -559,6 +583,63 @@
         "score_token": null
       },
       "sha256": "755abfc19d3a5dfdc8556449d2703422734f460a3d10109f8ea73da88146be0b"
+    },
+    {
+      "bytes": 1629,
+      "original_paths": [
+        "code/rust/src/holonomy/tests/curvature_contracts.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/tests/curvature_contracts.rs\",\n    \"sha256\": \"fe139f68f95468fbb2437a26f1a6bc64a9900e38ab8dd2e1ed1c6c9b09d90b30\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Rust test module; test-scope panics/assertions do not violate production panic freedom.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=3, cognitive_upper_bound=2, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/holonomy/tests/curvature_contracts.rs\",\n      \"sha256\": \"fe139f68f95468fbb2437a26f1a6bc64a9900e38ab8dd2e1ed1c6c9b09d90b30\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Substantial test/verification suite (nloc=161, proptests=0).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 2,\n    \"file_max_ccn\": 3,\n    \"file_nloc\": 161,\n    \"max_nesting\": 1,\n    \"own_tests\": 5\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/tests/curvature_contracts.rs",
+          "sha256": "fe139f68f95468fbb2437a26f1a6bc64a9900e38ab8dd2e1ed1c6c9b09d90b30"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Rust test module; test-scope panics/assertions do not violate production panic freedom.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=3, cognitive_upper_bound=2, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/holonomy/tests/curvature_contracts.rs",
+            "sha256": "fe139f68f95468fbb2437a26f1a6bc64a9900e38ab8dd2e1ed1c6c9b09d90b30"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Substantial test/verification suite (nloc=161, proptests=0).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 2,
+          "file_max_ccn": 3,
+          "file_nloc": 161,
+          "max_nesting": 1,
+          "own_tests": 5
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "a52dab93921b4b0c47f2306a3d18bd2e0a5a742527f0f7dfc18386552789e1b3"
     }
   ]
 }

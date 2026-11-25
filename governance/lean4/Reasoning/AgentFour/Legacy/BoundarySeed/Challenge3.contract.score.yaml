@@ -1,0 +1,170 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean",
+      "sha256": "a87d05ea9b3008ea3526964803dea4b25b488abad80bc468f74a4dea556297b5"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean",
+        "sha256": "a87d05ea9b3008ea3526964803dea4b25b488abad80bc468f74a4dea556297b5"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean (203 lines, 9429 bytes): 21 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "composite",
+      "composite_retained",
+      "exchangeFirstTwo_zero",
+      "exchangeFirstTwo_one",
+      "retained_U_requirement_fails",
+      "no_invariant_mark_property_separates_retained",
+      "mark_form_is_not_invariant_under_the_composite",
+      "countOn",
+      "countOn_nil",
+      "countOn_cons",
+      "countOn_map_not",
+      "countOn_perm",
+      "reflect_not_undone_by_renaming",
+      "retainedPlus",
+      "retainedPlus_eq",
+      "retainedPlus_reading",
+      "retainedPlus_initialDatum",
+      "retainedPlus_placement",
+      "retained_placement",
+      "retainedPlus_counts_differ",
+      "retainedPlus_reflection_is_not_an_automorphism",
+      "retained_counts_equal",
+      "retainedPlus_judgments_survive",
+      "no_event_follows_retainedPlus"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1827,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean\",\n    \"sha256\": \"a87d05ea9b3008ea3526964803dea4b25b488abad80bc468f74a4dea556297b5\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean\",\n      \"sha256\": \"a87d05ea9b3008ea3526964803dea4b25b488abad80bc468f74a4dea556297b5\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean (203 lines, 9429 bytes): 21 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"composite\",\n    \"composite_retained\",\n    \"exchangeFirstTwo_zero\",\n    \"exchangeFirstTwo_one\",\n    \"retained_U_requirement_fails\",\n    \"no_invariant_mark_property_separates_retained\",\n    \"mark_form_is_not_invariant_under_the_composite\",\n    \"countOn\",\n    \"countOn_nil\",\n    \"countOn_cons\",\n    \"countOn_map_not\",\n    \"countOn_perm\",\n    \"reflect_not_undone_by_renaming\",\n    \"retainedPlus\",\n    \"retainedPlus_eq\",\n    \"retainedPlus_reading\",\n    \"retainedPlus_initialDatum\",\n    \"retainedPlus_placement\",\n    \"retained_placement\",\n    \"retainedPlus_counts_differ\",\n    \"retainedPlus_reflection_is_not_an_automorphism\",\n    \"retained_counts_equal\",\n    \"retainedPlus_judgments_survive\",\n    \"no_event_follows_retainedPlus\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean",
+          "sha256": "a87d05ea9b3008ea3526964803dea4b25b488abad80bc468f74a4dea556297b5"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean",
+            "sha256": "a87d05ea9b3008ea3526964803dea4b25b488abad80bc468f74a4dea556297b5"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean (203 lines, 9429 bytes): 21 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "composite",
+          "composite_retained",
+          "exchangeFirstTwo_zero",
+          "exchangeFirstTwo_one",
+          "retained_U_requirement_fails",
+          "no_invariant_mark_property_separates_retained",
+          "mark_form_is_not_invariant_under_the_composite",
+          "countOn",
+          "countOn_nil",
+          "countOn_cons",
+          "countOn_map_not",
+          "countOn_perm",
+          "reflect_not_undone_by_renaming",
+          "retainedPlus",
+          "retainedPlus_eq",
+          "retainedPlus_reading",
+          "retainedPlus_initialDatum",
+          "retainedPlus_placement",
+          "retained_placement",
+          "retainedPlus_counts_differ",
+          "retainedPlus_reflection_is_not_an_automorphism",
+          "retained_counts_equal",
+          "retainedPlus_judgments_survive",
+          "no_event_follows_retainedPlus"
+        ]
+      },
+      "sha256": "55eeab14ad9760ce71f79be1b7c937a31cfff28ab84da782b0a20b438a184e46"
+    }
+  ],
+  "current_contract": "55eeab14ad9760ce71f79be1b7c937a31cfff28ab84da782b0a20b438a184e46",
+  "current_scoring": "40ef124a82c2fecda9d6ba0515432f4bea5889dfa848912e1424675b9add2f10",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1060,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean\",\n    \"sha256\": \"a87d05ea9b3008ea3526964803dea4b25b488abad80bc468f74a4dea556297b5\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean\",\n      \"sha256\": \"a87d05ea9b3008ea3526964803dea4b25b488abad80bc468f74a4dea556297b5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 3,\n    \"line_count\": 203,\n    \"size_bytes\": 9429,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 21\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean",
+          "sha256": "a87d05ea9b3008ea3526964803dea4b25b488abad80bc468f74a4dea556297b5"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Challenge3.lean",
+            "sha256": "a87d05ea9b3008ea3526964803dea4b25b488abad80bc468f74a4dea556297b5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 3,
+          "line_count": 203,
+          "size_bytes": 9429,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 21
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "40ef124a82c2fecda9d6ba0515432f4bea5889dfa848912e1424675b9add2f10"
+    }
+  ]
+}

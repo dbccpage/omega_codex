@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/mub/tests/test_mub6_audit_remediations.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/mub/tests/test_mub6_audit_remediations.rs",
+      "sha256": "5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:tests:test_mub6_audit_remediations.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/mub/tests/test_mub6_audit_remediations.rs and live SHA-256 5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Comprehensive falsifying regression and exact-invariant suite for `omega_mub` audit remediations (Milestone M3, Features F6 & F7). AuthorityEffect: None. Verifies on terms of exact `Q(zeta_24)` and `BigRational` arithmetic that: 1. `verify_",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "test_f6_crate_invariants_and_mod_rs_non_identical_parity",
+      "test_f6_fourier_landing_and_rectangular_fixture_honesty",
+      "test_cyc24_pure_irrational_elements_have_zero_a0_and_nonzero_norms",
+      "test_zerorel_and_smale_sentry_reject_zero_a0_irrational_defects",
+      "test_g1_variety_conjecture2_irrational_enclosure_and_circulation_quarantine",
+      "test_szollosi_transition_never_reports_zero_delta_on_irrational_violation",
+      "test_tao_and_haagerup_covers_enforce_pairwise_mu_prechecks",
+      "test_orbit_exhaustiveness_and_grand_synthesis_reject_non_hadamard_and_unclassified_inputs",
+      "test_all_mub6_constants_consumers_quarantine_unverified_premises_and_zero_float_covers"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1902,
+      "original_paths": [
+        "code/rust/src/mub/tests/test_mub6_audit_remediations.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/tests/test_mub6_audit_remediations.rs\",\n    \"sha256\": \"5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:tests:test_mub6_audit_remediations.rs\",\n  \"purpose\": \"Comprehensive falsifying regression and exact-invariant suite for `omega_mub` audit remediations (Milestone M3, Features F6 & F7). AuthorityEffect: None. Verifies on terms of exact `Q(zeta_24)` and `BigRational` arithmetic that: 1. `verify_\",\n  \"symbols\": [\n    \"test_f6_crate_invariants_and_mod_rs_non_identical_parity\",\n    \"test_f6_fourier_landing_and_rectangular_fixture_honesty\",\n    \"test_cyc24_pure_irrational_elements_have_zero_a0_and_nonzero_norms\",\n    \"test_zerorel_and_smale_sentry_reject_zero_a0_irrational_defects\",\n    \"test_g1_variety_conjecture2_irrational_enclosure_and_circulation_quarantine\",\n    \"test_szollosi_transition_never_reports_zero_delta_on_irrational_violation\",\n    \"test_tao_and_haagerup_covers_enforce_pairwise_mu_prechecks\",\n    \"test_orbit_exhaustiveness_and_grand_synthesis_reject_non_hadamard_and_unclassified_inputs\",\n    \"test_all_mub6_constants_consumers_quarantine_unverified_premises_and_zero_float_covers\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/tests/test_mub6_audit_remediations.rs and live SHA-256 5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/tests/test_mub6_audit_remediations.rs",
+          "sha256": "5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:tests:test_mub6_audit_remediations.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/tests/test_mub6_audit_remediations.rs and live SHA-256 5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Comprehensive falsifying regression and exact-invariant suite for `omega_mub` audit remediations (Milestone M3, Features F6 & F7). AuthorityEffect: None. Verifies on terms of exact `Q(zeta_24)` and `BigRational` arithmetic that: 1. `verify_",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "test_f6_crate_invariants_and_mod_rs_non_identical_parity",
+          "test_f6_fourier_landing_and_rectangular_fixture_honesty",
+          "test_cyc24_pure_irrational_elements_have_zero_a0_and_nonzero_norms",
+          "test_zerorel_and_smale_sentry_reject_zero_a0_irrational_defects",
+          "test_g1_variety_conjecture2_irrational_enclosure_and_circulation_quarantine",
+          "test_szollosi_transition_never_reports_zero_delta_on_irrational_violation",
+          "test_tao_and_haagerup_covers_enforce_pairwise_mu_prechecks",
+          "test_orbit_exhaustiveness_and_grand_synthesis_reject_non_hadamard_and_unclassified_inputs",
+          "test_all_mub6_constants_consumers_quarantine_unverified_premises_and_zero_float_covers"
+        ]
+      },
+      "sha256": "87cb6c65944ffe2767602b4d560399544c93fdcdc81a1d5989b97f06cf4e8eca"
+    }
+  ],
+  "current_contract": "87cb6c65944ffe2767602b4d560399544c93fdcdc81a1d5989b97f06cf4e8eca",
+  "current_scoring": "e7b8ccb5bf194dda37bdd440cb1da07b366e7c99c7532c686c1b52a3fd2ca397",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1753,
+      "original_paths": [
+        "code/rust/src/mub/tests/test_mub6_audit_remediations.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/mub/tests/test_mub6_audit_remediations.rs\",\n    \"sha256\": \"5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:tests:test_mub6_audit_remediations.rs, AuthorityEffect=None, and 9 extracted symbols.\",\n    \"G2\": \"Non-Numeric profile checked against structural/wiring role; no arithmetic claims.\",\n    \"G3\": \"Test harness module; test assertions excluded from production panic restriction.\",\n    \"G4\": \"Static test inventory counts own_tests=9, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/mub/tests/test_mub6_audit_remediations.rs\",\n      \"sha256\": \"5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Verification test or example harness module.\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 0,\n    \"file_max_ccn\": 7,\n    \"file_nloc\": 684,\n    \"file_total_ccn\": 0,\n    \"max_nesting\": 0,\n    \"method_count\": 9\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/tests/test_mub6_audit_remediations.rs",
+          "sha256": "5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:tests:test_mub6_audit_remediations.rs, AuthorityEffect=None, and 9 extracted symbols.",
+          "G2": "Non-Numeric profile checked against structural/wiring role; no arithmetic claims.",
+          "G3": "Test harness module; test assertions excluded from production panic restriction.",
+          "G4": "Static test inventory counts own_tests=9, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/mub/tests/test_mub6_audit_remediations.rs",
+            "sha256": "5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Verification test or example harness module.",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 7,
+          "file_nloc": 684,
+          "file_total_ccn": 0,
+          "max_nesting": 0,
+          "method_count": 9
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "e7b8ccb5bf194dda37bdd440cb1da07b366e7c99c7532c686c1b52a3fd2ca397"
+    }
+  ]
+}

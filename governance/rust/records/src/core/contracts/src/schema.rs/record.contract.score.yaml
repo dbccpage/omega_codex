@@ -1,0 +1,194 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/contracts/src/schema.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/contracts/src/schema.rs",
+      "sha256": "cd58a5ba9bf09d06d30227b1a013df501d642d60d21a29b0af52232e7227669b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-schema.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module schema.rs in crate engine_contracts.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ArtifactFamily",
+      "OperatorClass",
+      "UrosSystem",
+      "RegistryKind",
+      "ExpressivityCoordinate",
+      "UrosBlock",
+      "AuthorityLayer",
+      "ConstitutionalBlock",
+      "SignatureBlock",
+      "RequiresBlock",
+      "ValidationBlock",
+      "WitnessesBlock",
+      "ReplayBlock",
+      "LawRequirementsBlock",
+      "PhiLawDecl",
+      "StructureLawDecl",
+      "EffectLawDecl",
+      "LawPresence",
+      "LawBlock",
+      "ConstraintBlock",
+      "ProofObligationRef",
+      "TerminalPolicy",
+      "RefusalPolicy",
+      "OperatorClassPolicy",
+      "RustBinding",
+      "ContractDescriptor",
+      "BoundaryRecorda2887260",
+      "BoundaryErrora2887260",
+      "is_required",
+      "as_option",
+      "from",
+      "as_str",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "policy_types_default_empty",
+      "proof_obligation_ref_is_transparent_string",
+      "rust_binding_renames_crate_field",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1922,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/schema.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/schema.rs\",\n    \"sha256\": \"cd58a5ba9bf09d06d30227b1a013df501d642d60d21a29b0af52232e7227669b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-schema.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module schema.rs in crate engine_contracts.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ArtifactFamily\",\n    \"OperatorClass\",\n    \"UrosSystem\",\n    \"RegistryKind\",\n    \"ExpressivityCoordinate\",\n    \"UrosBlock\",\n    \"AuthorityLayer\",\n    \"ConstitutionalBlock\",\n    \"SignatureBlock\",\n    \"RequiresBlock\",\n    \"ValidationBlock\",\n    \"WitnessesBlock\",\n    \"ReplayBlock\",\n    \"LawRequirementsBlock\",\n    \"PhiLawDecl\",\n    \"StructureLawDecl\",\n    \"EffectLawDecl\",\n    \"LawPresence\",\n    \"LawBlock\",\n    \"ConstraintBlock\",\n    \"ProofObligationRef\",\n    \"TerminalPolicy\",\n    \"RefusalPolicy\",\n    \"OperatorClassPolicy\",\n    \"RustBinding\",\n    \"ContractDescriptor\",\n    \"BoundaryRecorda2887260\",\n    \"BoundaryErrora2887260\",\n    \"is_required\",\n    \"as_option\",\n    \"from\",\n    \"as_str\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"policy_types_default_empty\",\n    \"proof_obligation_ref_is_transparent_string\",\n    \"rust_binding_renames_crate_field\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/schema.rs",
+          "sha256": "cd58a5ba9bf09d06d30227b1a013df501d642d60d21a29b0af52232e7227669b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-schema.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module schema.rs in crate engine_contracts.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ArtifactFamily",
+          "OperatorClass",
+          "UrosSystem",
+          "RegistryKind",
+          "ExpressivityCoordinate",
+          "UrosBlock",
+          "AuthorityLayer",
+          "ConstitutionalBlock",
+          "SignatureBlock",
+          "RequiresBlock",
+          "ValidationBlock",
+          "WitnessesBlock",
+          "ReplayBlock",
+          "LawRequirementsBlock",
+          "PhiLawDecl",
+          "StructureLawDecl",
+          "EffectLawDecl",
+          "LawPresence",
+          "LawBlock",
+          "ConstraintBlock",
+          "ProofObligationRef",
+          "TerminalPolicy",
+          "RefusalPolicy",
+          "OperatorClassPolicy",
+          "RustBinding",
+          "ContractDescriptor",
+          "BoundaryRecorda2887260",
+          "BoundaryErrora2887260",
+          "is_required",
+          "as_option",
+          "from",
+          "as_str",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "policy_types_default_empty",
+          "proof_obligation_ref_is_transparent_string",
+          "rust_binding_renames_crate_field",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "9c2d42989d556874001a4f1c5df336dbc756565fe25f6fb4432f11ad6a9b508a"
+    }
+  ],
+  "current_contract": "9c2d42989d556874001a4f1c5df336dbc756565fe25f6fb4432f11ad6a9b508a",
+  "current_scoring": "1c51c10a78c43802e345a1ca902451dc863fb1effd2b29346d9896a4c7098fb3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1445,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/schema.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/schema.rs\",\n    \"sha256\": \"cd58a5ba9bf09d06d30227b1a013df501d642d60d21a29b0af52232e7227669b\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=6, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/contracts/src/schema.rs\",\n      \"sha256\": \"cd58a5ba9bf09d06d30227b1a013df501d642d60d21a29b0af52232e7227669b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/schema.rs",
+          "sha256": "cd58a5ba9bf09d06d30227b1a013df501d642d60d21a29b0af52232e7227669b"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=6, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/contracts/src/schema.rs",
+            "sha256": "cd58a5ba9bf09d06d30227b1a013df501d642d60d21a29b0af52232e7227669b"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "1c51c10a78c43802e345a1ca902451dc863fb1effd2b29346d9896a4c7098fb3"
+    }
+  ]
+}

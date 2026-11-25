@@ -3,40 +3,51 @@
   "artifact": "code/rust/src/mub/native/mub6_quad_sdp.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/native/mub6_quad_sdp.rs",
-      "sha256": "310a7e562883e0aeb81901448c83c1add9c0b7871bdd35975f59d1f94d145926"
+      "sha256": "57e1408adea991a9dae4bbf310f8c38f38b6c0b919b5844376ddfa0f6a6d216b"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/native/mub6_quad_sdp.rs",
-        "sha256": "310a7e562883e0aeb81901448c83c1add9c0b7871bdd35975f59d1f94d145926"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_quad_sdp.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/native/mub6_quad_sdp.rs and live SHA-256 57e1408adea991a9dae4bbf310f8c38f38b6c0b919b5844376ddfa0f6a6d216b.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/native/mub6_quad_sdp.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "310a7e562883e0aeb81901448c83c1add9c0b7871bdd35975f59d1f94d145926",
-    "subject": "code/rust/src/mub/native/mub6_quad_sdp.rs"
+    "symbols": [
+      "DIM_HILBERT",
+      "NUM_BASES",
+      "GRAMIAN_DIM",
+      "TAO_PHASES",
+      "tao_s6_block",
+      "canonical_quad_gramian",
+      "dual_witness_vector",
+      "dual_certificate_matrix",
+      "trace_inner_product",
+      "checked_trace_inner_product",
+      "GramianStructureReport",
+      "verify_gramian_structure",
+      "ldlt_pivots_rational",
+      "DualWitnessCyc",
+      "canonical_dual_witness_rank1",
+      "canonical_dual_witness_strict",
+      "compute_gram_matrix_cyc",
+      "is_psd_cyc",
+      "MubQuadSdpCertificate",
+      "solve_quad_sdp_certificate",
+      "get_basis_pairs",
+      "get_basis_triples",
+      "get_basis_quadruples",
+      "cyc_real_rational",
+      "cyc_real_constant_coefficient",
+      "exact_rational"
+    ]
   },
   "contract_history": [
     {
@@ -416,10 +427,65 @@
         "subject": "code/rust/src/mub/native/mub6_quad_sdp.rs"
       },
       "sha256": "6904971479665d770661b599b22e8ec2b604a993804c43b0da8ce3af851916ec"
+    },
+    {
+      "bytes": 1707,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_quad_sdp.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_quad_sdp.rs\",\n    \"sha256\": \"57e1408adea991a9dae4bbf310f8c38f38b6c0b919b5844376ddfa0f6a6d216b\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:native:mub6_quad_sdp.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/native/mub6_quad_sdp.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"DIM_HILBERT\",\n    \"NUM_BASES\",\n    \"GRAMIAN_DIM\",\n    \"TAO_PHASES\",\n    \"tao_s6_block\",\n    \"canonical_quad_gramian\",\n    \"dual_witness_vector\",\n    \"dual_certificate_matrix\",\n    \"trace_inner_product\",\n    \"checked_trace_inner_product\",\n    \"GramianStructureReport\",\n    \"verify_gramian_structure\",\n    \"ldlt_pivots_rational\",\n    \"DualWitnessCyc\",\n    \"canonical_dual_witness_rank1\",\n    \"canonical_dual_witness_strict\",\n    \"compute_gram_matrix_cyc\",\n    \"is_psd_cyc\",\n    \"MubQuadSdpCertificate\",\n    \"solve_quad_sdp_certificate\",\n    \"get_basis_pairs\",\n    \"get_basis_triples\",\n    \"get_basis_quadruples\",\n    \"cyc_real_rational\",\n    \"cyc_real_constant_coefficient\",\n    \"exact_rational\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/native/mub6_quad_sdp.rs and live SHA-256 57e1408adea991a9dae4bbf310f8c38f38b6c0b919b5844376ddfa0f6a6d216b.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_quad_sdp.rs",
+          "sha256": "57e1408adea991a9dae4bbf310f8c38f38b6c0b919b5844376ddfa0f6a6d216b"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_quad_sdp.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/native/mub6_quad_sdp.rs and live SHA-256 57e1408adea991a9dae4bbf310f8c38f38b6c0b919b5844376ddfa0f6a6d216b.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/native/mub6_quad_sdp.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DIM_HILBERT",
+          "NUM_BASES",
+          "GRAMIAN_DIM",
+          "TAO_PHASES",
+          "tao_s6_block",
+          "canonical_quad_gramian",
+          "dual_witness_vector",
+          "dual_certificate_matrix",
+          "trace_inner_product",
+          "checked_trace_inner_product",
+          "GramianStructureReport",
+          "verify_gramian_structure",
+          "ldlt_pivots_rational",
+          "DualWitnessCyc",
+          "canonical_dual_witness_rank1",
+          "canonical_dual_witness_strict",
+          "compute_gram_matrix_cyc",
+          "is_psd_cyc",
+          "MubQuadSdpCertificate",
+          "solve_quad_sdp_certificate",
+          "get_basis_pairs",
+          "get_basis_triples",
+          "get_basis_quadruples",
+          "cyc_real_rational",
+          "cyc_real_constant_coefficient",
+          "exact_rational"
+        ]
+      },
+      "sha256": "ccf0a0b821fff543b89d79f50795061c364ad1cfc97246e6697c043c16f25183"
     }
   ],
-  "current_contract": "6904971479665d770661b599b22e8ec2b604a993804c43b0da8ce3af851916ec",
-  "current_scoring": "a10b5470582132829664e5820fe90adce3ab4e5aea0d9abe2253c48d52ce4ec2",
+  "current_contract": "ccf0a0b821fff543b89d79f50795061c364ad1cfc97246e6697c043c16f25183",
+  "current_scoring": "ca793ab149446c3acbecb3611d3deadc186a85e87589af05fa1c8feef2b5593c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/omega_native/mub6_quad_sdp.rs.contract.yaml": "15b453e269847074dc7408d77b0f3d5ee81467045eb6cfe2cfb015b6b34b6030",
@@ -1838,6 +1904,58 @@
         "score_token": null
       },
       "sha256": "a10b5470582132829664e5820fe90adce3ab4e5aea0d9abe2253c48d52ce4ec2"
+    },
+    {
+      "bytes": 1598,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_quad_sdp.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_quad_sdp.rs\",\n    \"sha256\": \"57e1408adea991a9dae4bbf310f8c38f38b6c0b919b5844376ddfa0f6a6d216b\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_quad_sdp.rs, AuthorityEffect=None, and 26 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=149, max_nesting=3 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 564,\n    \"file_total_ccn\": 143,\n    \"file_max_ccn\": 7,\n    \"cognitive_upper_bound\": 149,\n    \"max_nesting\": 3,\n    \"method_count\": 38\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_quad_sdp.rs",
+          "sha256": "57e1408adea991a9dae4bbf310f8c38f38b6c0b919b5844376ddfa0f6a6d216b"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_quad_sdp.rs, AuthorityEffect=None, and 26 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=149, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 149,
+          "file_max_ccn": 7,
+          "file_nloc": 564,
+          "file_total_ccn": 143,
+          "max_nesting": 3,
+          "method_count": 38
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "ca793ab149446c3acbecb3611d3deadc186a85e87589af05fa1c8feef2b5593c"
     }
   ]
 }

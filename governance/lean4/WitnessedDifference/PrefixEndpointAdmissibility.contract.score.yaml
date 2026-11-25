@@ -1,0 +1,224 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+      "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PrefixEndpointAdmissibility.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+        "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean (545 lines, 26315 bytes): 31 theorems/lemmas, 20 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "endpoint",
+      "EndpointBounded",
+      "PrefixBounded",
+      "decEndpointBounded",
+      "decPrefixBounded",
+      "endpoint_mem",
+      "prefix_implies_endpoint",
+      "endpoint_not_implies_prefix",
+      "endpoint_take_mem",
+      "mem_endpoint_take",
+      "prefixBounded_iff_every_prefix_endpoint",
+      "prefix_breach_persists",
+      "endpoint_breach_not_persistent",
+      "StepsBounded",
+      "decStepsBounded",
+      "steps_endpoint_bound",
+      "steps_not_endpoint",
+      "rampTail",
+      "ramp_steps_endpoint",
+      "steps_endpoint_bound_attained",
+      "endpoint_splice",
+      "splice_endpoint_add",
+      "splice_breach",
+      "unsignedSteps",
+      "unsignedReport",
+      "signedSteps",
+      "signedReport",
+      "sumInt",
+      "endpointQuery",
+      "unsigned_report_collision",
+      "unsigned_report_not_fiber_constant",
+      "sum_signedSteps",
+      "signed_report_fiber_constant",
+      "signed_report_negative_budget",
+      "stateAt",
+      "CheckpointBounded",
+      "decCheckpointBounded",
+      "stateAt_mem_or_default",
+      "mem_stateAt",
+      "prefix_implies_checkpoint",
+      "checkpoint_cover_implies_prefix",
+      "coarsened_stage_masks_breach",
+      "regrouping_prefix_scope",
+      "TriExact",
+      "ChainExact",
+      "chordDrop",
+      "triExact_iff",
+      "chainExact_all",
+      "chord_drop_masks",
+      "chord_drop_exactness_collision",
+      "chord_drop_no_left_inverse"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2429,
+      "original_paths": [
+        "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean\",\n    \"sha256\": \"c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/PrefixEndpointAdmissibility.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean\",\n      \"sha256\": \"c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean (545 lines, 26315 bytes): 31 theorems/lemmas, 20 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"endpoint\",\n    \"EndpointBounded\",\n    \"PrefixBounded\",\n    \"decEndpointBounded\",\n    \"decPrefixBounded\",\n    \"endpoint_mem\",\n    \"prefix_implies_endpoint\",\n    \"endpoint_not_implies_prefix\",\n    \"endpoint_take_mem\",\n    \"mem_endpoint_take\",\n    \"prefixBounded_iff_every_prefix_endpoint\",\n    \"prefix_breach_persists\",\n    \"endpoint_breach_not_persistent\",\n    \"StepsBounded\",\n    \"decStepsBounded\",\n    \"steps_endpoint_bound\",\n    \"steps_not_endpoint\",\n    \"rampTail\",\n    \"ramp_steps_endpoint\",\n    \"steps_endpoint_bound_attained\",\n    \"endpoint_splice\",\n    \"splice_endpoint_add\",\n    \"splice_breach\",\n    \"unsignedSteps\",\n    \"unsignedReport\",\n    \"signedSteps\",\n    \"signedReport\",\n    \"sumInt\",\n    \"endpointQuery\",\n    \"unsigned_report_collision\",\n    \"unsigned_report_not_fiber_constant\",\n    \"sum_signedSteps\",\n    \"signed_report_fiber_constant\",\n    \"signed_report_negative_budget\",\n    \"stateAt\",\n    \"CheckpointBounded\",\n    \"decCheckpointBounded\",\n    \"stateAt_mem_or_default\",\n    \"mem_stateAt\",\n    \"prefix_implies_checkpoint\",\n    \"checkpoint_cover_implies_prefix\",\n    \"coarsened_stage_masks_breach\",\n    \"regrouping_prefix_scope\",\n    \"TriExact\",\n    \"ChainExact\",\n    \"chordDrop\",\n    \"triExact_iff\",\n    \"chainExact_all\",\n    \"chord_drop_masks\",\n    \"chord_drop_exactness_collision\",\n    \"chord_drop_no_left_inverse\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+          "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PrefixEndpointAdmissibility.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+            "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean (545 lines, 26315 bytes): 31 theorems/lemmas, 20 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "endpoint",
+          "EndpointBounded",
+          "PrefixBounded",
+          "decEndpointBounded",
+          "decPrefixBounded",
+          "endpoint_mem",
+          "prefix_implies_endpoint",
+          "endpoint_not_implies_prefix",
+          "endpoint_take_mem",
+          "mem_endpoint_take",
+          "prefixBounded_iff_every_prefix_endpoint",
+          "prefix_breach_persists",
+          "endpoint_breach_not_persistent",
+          "StepsBounded",
+          "decStepsBounded",
+          "steps_endpoint_bound",
+          "steps_not_endpoint",
+          "rampTail",
+          "ramp_steps_endpoint",
+          "steps_endpoint_bound_attained",
+          "endpoint_splice",
+          "splice_endpoint_add",
+          "splice_breach",
+          "unsignedSteps",
+          "unsignedReport",
+          "signedSteps",
+          "signedReport",
+          "sumInt",
+          "endpointQuery",
+          "unsigned_report_collision",
+          "unsigned_report_not_fiber_constant",
+          "sum_signedSteps",
+          "signed_report_fiber_constant",
+          "signed_report_negative_budget",
+          "stateAt",
+          "CheckpointBounded",
+          "decCheckpointBounded",
+          "stateAt_mem_or_default",
+          "mem_stateAt",
+          "prefix_implies_checkpoint",
+          "checkpoint_cover_implies_prefix",
+          "coarsened_stage_masks_breach",
+          "regrouping_prefix_scope",
+          "TriExact",
+          "ChainExact",
+          "chordDrop",
+          "triExact_iff",
+          "chainExact_all",
+          "chord_drop_masks",
+          "chord_drop_exactness_collision",
+          "chord_drop_no_left_inverse"
+        ]
+      },
+      "sha256": "74f935a1930cb63f59fe2399db8600ec1ddc22863b5d6e94c0176b369ae97875"
+    }
+  ],
+  "current_contract": "74f935a1930cb63f59fe2399db8600ec1ddc22863b5d6e94c0176b369ae97875",
+  "current_scoring": "20d378ae5803c0885a35d28a8e27aeb5475e7c8ffa4f26848412078d087abc77",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1056,
+      "original_paths": [
+        "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean\",\n    \"sha256\": \"c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean\",\n      \"sha256\": \"c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 20,\n    \"line_count\": 545,\n    \"size_bytes\": 26315,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 31\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+          "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+            "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 20,
+          "line_count": 545,
+          "size_bytes": 26315,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 31
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "20d378ae5803c0885a35d28a8e27aeb5475e7c8ffa4f26848412078d087abc77"
+    }
+  ]
+}

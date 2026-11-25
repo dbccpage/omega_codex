@@ -1,0 +1,211 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean",
+      "sha256": "47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:FspPachnerInvarianceClaim",
+    "symbols": [
+      "contract.fsp_pachner_invariance_claim."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean at sha256 47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean",
+        "sha256": "47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "0132809ca717e7e12b40725567a8d0373c2d58f170450db003c9d2cb220899fe",
+      "bytes": 2038,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/fsp_pachner_invariance_claim.lean",
+          "sha256": "47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/fsp_pachner_invariance_claim",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.face_is_in_a_facet»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.local_facets_have_five_vertices»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.facet_counts»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.one_boundary_skeleton»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.two_boundary_skeleton»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.three_boundary_skeleton»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.nonflat_boundary_has_no_extension»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.pachner_one_five»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.pachner_two_four»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.pachner_three_three»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.glued_one_five»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.glued_two_four»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.glued_three_three»",
+          "contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.unnormalized_one_five_iff»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/fsp_pachner_invariance_claim.lean\",\n    \"sha256\": \"47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/fsp_pachner_invariance_claim\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.face_is_in_a_facet»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.local_facets_have_five_vertices»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.facet_counts»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.one_boundary_skeleton»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.two_boundary_skeleton»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.three_boundary_skeleton»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.nonflat_boundary_has_no_extension»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.pachner_one_five»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.pachner_two_four»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.pachner_three_three»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.glued_one_five»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.glued_two_four»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.glued_three_three»\",\n    \"contract.fsp_pachner_invariance_claim.«FiniteGroupPachner.unnormalized_one_five_iff»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/fsp_pachner_invariance_claim.lean"
+      ]
+    },
+    {
+      "sha256": "c834f96dc0decc56fe22a6033cf1d0612661819fe28243e53a48ba6a25617db0",
+      "bytes": 1197,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean",
+          "sha256": "47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:FspPachnerInvarianceClaim",
+        "symbols": [
+          "contract.fsp_pachner_invariance_claim."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean at sha256 47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean",
+            "sha256": "47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean\",\n    \"sha256\": \"47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:FspPachnerInvarianceClaim\",\n  \"symbols\": [\n    \"contract.fsp_pachner_invariance_claim.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean at sha256 47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean\",\n      \"sha256\": \"47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean"
+      ]
+    }
+  ],
+  "current_contract": "c834f96dc0decc56fe22a6033cf1d0612661819fe28243e53a48ba6a25617db0",
+  "current_scoring": "8d45dc10e13612c278342516da5d91bd6f3d58aa5cafa27851a4b109dc525483",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "c60d8e40739e079bd507b7d3f9537a4cc9e9a7c8fa69efe3c756e497232f2f72",
+      "bytes": 867,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/fsp_pachner_invariance_claim.lean",
+          "sha256": "47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 213,
+          "size_bytes": 12713,
+          "sorry_count": 14,
+          "theorem_count": 14
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/fsp_pachner_invariance_claim.lean\",\n    \"sha256\": \"47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 213,\n    \"size_bytes\": 12713,\n    \"sorry_count\": 14,\n    \"theorem_count\": 14\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/fsp_pachner_invariance_claim.lean"
+      ]
+    },
+    {
+      "sha256": "8d45dc10e13612c278342516da5d91bd6f3d58aa5cafa27851a4b109dc525483",
+      "bytes": 1242,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean",
+          "sha256": "47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L3E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 213,
+          "size_bytes": 12713,
+          "theorem_count": 14,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean",
+            "sha256": "47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean\",\n    \"sha256\": \"47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 213,\n    \"size_bytes\": 12713,\n    \"theorem_count\": 14,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean\",\n      \"sha256\": \"47037c2fca5801ea6f499c9e162f18acf4633af086393335af04b8cc4495fc24\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/FspPachnerInvarianceClaim.lean"
+      ]
+    }
+  ]
+}

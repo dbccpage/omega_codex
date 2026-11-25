@@ -1,0 +1,139 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/normal_forms/src/composition/transport_hops.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/normal_forms/src/composition/transport_hops.rs",
+      "sha256": "6815d4192c8f92b6ddff9165e5bef22ec8be9738c45d40586fc0c9ad839ba949"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/composition/transport_hops.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Hops 3 and 4 of the multi-hop pipeline (CODA_MUR representation transport and the observer freshness poset) and the two end-to-end pipelines. Ports `CodaMurHopSpec`, `CodaMurTransportStageReceipt`, `ObserverPosetStageReceipt`, `MultiHopComp",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CodaMurHopSpec",
+      "CodaMurTransportStageReceipt",
+      "evaluate_stage3_coda_mur_chain",
+      "ObserverPosetStageReceipt",
+      "evaluate_stage4_observer_freshness_poset",
+      "MultiHopCompositionReceipt",
+      "run_multi_hop_pipeline",
+      "ExtendedMultiHopCompositionReceipt",
+      "composite_amount_totals",
+      "cached_totals",
+      "run_extended_multi_hop_pipeline"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1561,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/composition/transport_hops.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/composition/transport_hops.rs\",\n    \"sha256\": \"6815d4192c8f92b6ddff9165e5bef22ec8be9738c45d40586fc0c9ad839ba949\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/normal_forms/src/composition/transport_hops.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Hops 3 and 4 of the multi-hop pipeline (CODA_MUR representation transport and the observer freshness poset) and the two end-to-end pipelines. Ports `CodaMurHopSpec`, `CodaMurTransportStageReceipt`, `ObserverPosetStageReceipt`, `MultiHopComp\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CodaMurHopSpec\",\n    \"CodaMurTransportStageReceipt\",\n    \"evaluate_stage3_coda_mur_chain\",\n    \"ObserverPosetStageReceipt\",\n    \"evaluate_stage4_observer_freshness_poset\",\n    \"MultiHopCompositionReceipt\",\n    \"run_multi_hop_pipeline\",\n    \"ExtendedMultiHopCompositionReceipt\",\n    \"composite_amount_totals\",\n    \"cached_totals\",\n    \"run_extended_multi_hop_pipeline\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/composition/transport_hops.rs",
+          "sha256": "6815d4192c8f92b6ddff9165e5bef22ec8be9738c45d40586fc0c9ad839ba949"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/composition/transport_hops.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Hops 3 and 4 of the multi-hop pipeline (CODA_MUR representation transport and the observer freshness poset) and the two end-to-end pipelines. Ports `CodaMurHopSpec`, `CodaMurTransportStageReceipt`, `ObserverPosetStageReceipt`, `MultiHopComp",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CodaMurHopSpec",
+          "CodaMurTransportStageReceipt",
+          "evaluate_stage3_coda_mur_chain",
+          "ObserverPosetStageReceipt",
+          "evaluate_stage4_observer_freshness_poset",
+          "MultiHopCompositionReceipt",
+          "run_multi_hop_pipeline",
+          "ExtendedMultiHopCompositionReceipt",
+          "composite_amount_totals",
+          "cached_totals",
+          "run_extended_multi_hop_pipeline"
+        ]
+      },
+      "sha256": "56162733aec1639982528143eb88a4b74a409980b08d8686b9b9db8b937325ab"
+    }
+  ],
+  "current_contract": "56162733aec1639982528143eb88a4b74a409980b08d8686b9b9db8b937325ab",
+  "current_scoring": "1b5bed21d2f675e71e7cfc8539cd5d1e78fb8b531036607b7a2995e4485e6c63",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1267,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/composition/transport_hops.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/composition/transport_hops.rs\",\n    \"sha256\": \"6815d4192c8f92b6ddff9165e5bef22ec8be9738c45d40586fc0c9ad839ba949\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Numerical static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"zero own and attributed external tests in M1 extraction\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=30, cognitive_upper_bound=81, max_nesting=4\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 81,\n    \"file_max_ccn\": 30,\n    \"file_nloc\": 444,\n    \"max_nesting\": 4,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 0,\n    \"tests_total\": 0\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/composition/transport_hops.rs",
+          "sha256": "6815d4192c8f92b6ddff9165e5bef22ec8be9738c45d40586fc0c9ad839ba949"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Numerical static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "zero own and attributed external tests in M1 extraction",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=30, cognitive_upper_bound=81, max_nesting=4"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 81,
+          "file_max_ccn": 30,
+          "file_nloc": 444,
+          "max_nesting": 4,
+          "tests_attributed_external": 0,
+          "tests_own": 0,
+          "tests_total": 0
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "1b5bed21d2f675e71e7cfc8539cd5d1e78fb8b531036607b7a2995e4485e6c63"
+    }
+  ]
+}

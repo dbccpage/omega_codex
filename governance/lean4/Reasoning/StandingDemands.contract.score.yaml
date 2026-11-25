@@ -1,0 +1,174 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/StandingDemands.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/StandingDemands.lean",
+      "sha256": "958fd3fe03ed6da7551bf6b2644c34c4d82f0d19a6a48103f7e9570bc0730938"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/StandingDemands.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/StandingDemands.lean",
+        "sha256": "958fd3fe03ed6da7551bf6b2644c34c4d82f0d19a6a48103f7e9570bc0730938"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/StandingDemands.lean (151 lines, 5363 bytes): 14 theorems/lemmas, 10 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "View",
+      "Req",
+      "World",
+      "genesis",
+      "sepB",
+      "satB",
+      "pairsOf",
+      "pairsOf_cons",
+      "pairsOf_mem",
+      "pairsOf_length_cons",
+      "Commitment",
+      "total",
+      "empty",
+      "demands",
+      "demands_congr",
+      "grow",
+      "satB_grow",
+      "demands_grow",
+      "demands_persist_under_growth",
+      "growth_generates",
+      "demand_count_grows",
+      "filter_of_false",
+      "empty_commitment_has_no_demand",
+      "empty_commitment_generates_nothing",
+      "accounting_instance",
+      "demand_equations"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1523,
+      "original_paths": [
+        "lean4/Reasoning/StandingDemands.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/StandingDemands.lean\",\n    \"sha256\": \"958fd3fe03ed6da7551bf6b2644c34c4d82f0d19a6a48103f7e9570bc0730938\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/StandingDemands.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/StandingDemands.lean\",\n      \"sha256\": \"958fd3fe03ed6da7551bf6b2644c34c4d82f0d19a6a48103f7e9570bc0730938\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/StandingDemands.lean (151 lines, 5363 bytes): 14 theorems/lemmas, 10 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"View\",\n    \"Req\",\n    \"World\",\n    \"genesis\",\n    \"sepB\",\n    \"satB\",\n    \"pairsOf\",\n    \"pairsOf_cons\",\n    \"pairsOf_mem\",\n    \"pairsOf_length_cons\",\n    \"Commitment\",\n    \"total\",\n    \"empty\",\n    \"demands\",\n    \"demands_congr\",\n    \"grow\",\n    \"satB_grow\",\n    \"demands_grow\",\n    \"demands_persist_under_growth\",\n    \"growth_generates\",\n    \"demand_count_grows\",\n    \"filter_of_false\",\n    \"empty_commitment_has_no_demand\",\n    \"empty_commitment_generates_nothing\",\n    \"accounting_instance\",\n    \"demand_equations\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/StandingDemands.lean",
+          "sha256": "958fd3fe03ed6da7551bf6b2644c34c4d82f0d19a6a48103f7e9570bc0730938"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/StandingDemands.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/StandingDemands.lean",
+            "sha256": "958fd3fe03ed6da7551bf6b2644c34c4d82f0d19a6a48103f7e9570bc0730938"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/StandingDemands.lean (151 lines, 5363 bytes): 14 theorems/lemmas, 10 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "View",
+          "Req",
+          "World",
+          "genesis",
+          "sepB",
+          "satB",
+          "pairsOf",
+          "pairsOf_cons",
+          "pairsOf_mem",
+          "pairsOf_length_cons",
+          "Commitment",
+          "total",
+          "empty",
+          "demands",
+          "demands_congr",
+          "grow",
+          "satB_grow",
+          "demands_grow",
+          "demands_persist_under_growth",
+          "growth_generates",
+          "demand_count_grows",
+          "filter_of_false",
+          "empty_commitment_has_no_demand",
+          "empty_commitment_generates_nothing",
+          "accounting_instance",
+          "demand_equations"
+        ]
+      },
+      "sha256": "24710fa30630146453ab63b2a574c152afd01df0b3c7252af0b580778e1519c3"
+    }
+  ],
+  "current_contract": "24710fa30630146453ab63b2a574c152afd01df0b3c7252af0b580778e1519c3",
+  "current_scoring": "9118e1c2b8ece6fbda189a13f87331f7ff070168e78e8add53c93b1b4a84ee16",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1011,
+      "original_paths": [
+        "lean4/Reasoning/StandingDemands.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/StandingDemands.lean\",\n    \"sha256\": \"958fd3fe03ed6da7551bf6b2644c34c4d82f0d19a6a48103f7e9570bc0730938\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/StandingDemands.lean\",\n      \"sha256\": \"958fd3fe03ed6da7551bf6b2644c34c4d82f0d19a6a48103f7e9570bc0730938\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 10,\n    \"line_count\": 151,\n    \"size_bytes\": 5363,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 14\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/StandingDemands.lean",
+          "sha256": "958fd3fe03ed6da7551bf6b2644c34c4d82f0d19a6a48103f7e9570bc0730938"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/StandingDemands.lean",
+            "sha256": "958fd3fe03ed6da7551bf6b2644c34c4d82f0d19a6a48103f7e9570bc0730938"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 10,
+          "line_count": 151,
+          "size_bytes": 5363,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 14
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "9118e1c2b8ece6fbda189a13f87331f7ff070168e78e8add53c93b1b4a84ee16"
+    }
+  ]
+}

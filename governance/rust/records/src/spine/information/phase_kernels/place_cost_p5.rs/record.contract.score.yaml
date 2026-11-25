@@ -1,0 +1,129 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/phase_kernels/place_cost_p5.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/phase_kernels/place_cost_p5.rs",
+      "sha256": "886904c4e24b8ad5f93932b53fa4f2f3101d449cd4d62e57649cb2bb2a041533"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-place_cost_p5.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-11505. Place-dependent costs at `p = 5`: kernels that keep mass outside the fixed-coordinate quadratic family, and the complete `p = 5` census. Lean module mirrored: `PhaseKernels.PlaceCos...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Table",
+      "SIGMA",
+      "sigma_table",
+      "keeps_mass",
+      "mixed",
+      "square_counts",
+      "self_composes",
+      "perms",
+      "conjugated_quadratic_table",
+      "all_dephased_mass_tables_p5",
+      "go",
+      "extend"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1321,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_kernels/place_cost_p5.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_kernels/place_cost_p5.rs\",\n    \"sha256\": \"886904c4e24b8ad5f93932b53fa4f2f3101d449cd4d62e57649cb2bb2a041533\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-place_cost_p5.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-11505. Place-dependent costs at `p = 5`: kernels that keep mass outside the fixed-coordinate quadratic family, and the complete `p = 5` census. Lean module mirrored: `PhaseKernels.PlaceCos...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Table\",\n    \"SIGMA\",\n    \"sigma_table\",\n    \"keeps_mass\",\n    \"mixed\",\n    \"square_counts\",\n    \"self_composes\",\n    \"perms\",\n    \"conjugated_quadratic_table\",\n    \"all_dephased_mass_tables_p5\",\n    \"go\",\n    \"extend\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_kernels/place_cost_p5.rs",
+          "sha256": "886904c4e24b8ad5f93932b53fa4f2f3101d449cd4d62e57649cb2bb2a041533"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-place_cost_p5.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-11505. Place-dependent costs at `p = 5`: kernels that keep mass outside the fixed-coordinate quadratic family, and the complete `p = 5` census. Lean module mirrored: `PhaseKernels.PlaceCos...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Table",
+          "SIGMA",
+          "sigma_table",
+          "keeps_mass",
+          "mixed",
+          "square_counts",
+          "self_composes",
+          "perms",
+          "conjugated_quadratic_table",
+          "all_dephased_mass_tables_p5",
+          "go",
+          "extend"
+        ]
+      },
+      "sha256": "21608047096d62e979ca4d03d3c5e1abda79686add1875f5f8d2986df6406604"
+    }
+  ],
+  "current_contract": "21608047096d62e979ca4d03d3c5e1abda79686add1875f5f8d2986df6406604",
+  "current_scoring": "fdeec9c03907b7766fa961eb60c8dc24844d0913c9a75b3fea15d17c7cfdebc8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1286,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_kernels/place_cost_p5.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_kernels/place_cost_p5.rs\",\n    \"sha256\": \"886904c4e24b8ad5f93932b53fa4f2f3101d449cd4d62e57649cb2bb2a041533\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=28, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_kernels/place_cost_p5.rs",
+          "sha256": "886904c4e24b8ad5f93932b53fa4f2f3101d449cd4d62e57649cb2bb2a041533"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=28, max_nesting=3 -> D."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "D"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "fdeec9c03907b7766fa961eb60c8dc24844d0913c9a75b3fea15d17c7cfdebc8"
+    }
+  ]
+}

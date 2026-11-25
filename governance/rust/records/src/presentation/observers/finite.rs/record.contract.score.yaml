@@ -1,0 +1,128 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/presentation/observers/finite.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/presentation/observers/finite.rs",
+      "sha256": "689bb88f6868518118c3c3d0550d3e7fb57efbf68ca0895a4cf6af759a0c6f24"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-observers-finite.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Shared finite helpers (new): partitions as label vectors, fibre constancy, factorisation through a map, and bounded enumeration of finite maps.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Res",
+      "canonical",
+      "fiber_constant",
+      "same_kernel",
+      "factor_through",
+      "check_table",
+      "all_maps",
+      "merge",
+      "rank"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1171,
+      "original_paths": [
+        "code/rust/src/presentation/observers/finite.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/observers/finite.rs\",\n    \"sha256\": \"689bb88f6868518118c3c3d0550d3e7fb57efbf68ca0895a4cf6af759a0c6f24\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:presentation:code-rust-src-presentation-observers-finite.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Shared finite helpers (new): partitions as label vectors, fibre constancy, factorisation through a map, and bounded enumeration of finite maps.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Res\",\n    \"canonical\",\n    \"fiber_constant\",\n    \"same_kernel\",\n    \"factor_through\",\n    \"check_table\",\n    \"all_maps\",\n    \"merge\",\n    \"rank\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/observers/finite.rs",
+          "sha256": "689bb88f6868518118c3c3d0550d3e7fb57efbf68ca0895a4cf6af759a0c6f24"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-observers-finite.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Shared finite helpers (new): partitions as label vectors, fibre constancy, factorisation through a map, and bounded enumeration of finite maps.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Res",
+          "canonical",
+          "fiber_constant",
+          "same_kernel",
+          "factor_through",
+          "check_table",
+          "all_maps",
+          "merge",
+          "rank"
+        ]
+      },
+      "sha256": "5f64ec9bfb41e24fdb0426b867f57c6ce50357f80253d5d9b6befa64aea69b5f"
+    }
+  ],
+  "current_contract": "5f64ec9bfb41e24fdb0426b867f57c6ce50357f80253d5d9b6befa64aea69b5f",
+  "current_scoring": "65d414c14fe6403cd107dbd7ccdac363482ccefb5ceb3ba9139060aa0b98d32b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1482,
+      "original_paths": [
+        "code/rust/src/presentation/observers/finite.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/observers/finite.rs\",\n    \"sha256\": \"689bb88f6868518118c3c3d0550d3e7fb57efbf68ca0895a4cf6af759a0c6f24\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=5; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=57, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_observer_census.rs\",\n      \"sha256\": \"dd834e6946b5d182ac6d0442a7aca531f5d63855af4c4a4f8771f4514bc4b4dc\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/observers/finite.rs",
+          "sha256": "689bb88f6868518118c3c3d0550d3e7fb57efbf68ca0895a4cf6af759a0c6f24"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=5; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=57, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_observer_census.rs",
+            "sha256": "dd834e6946b5d182ac6d0442a7aca531f5d63855af4c4a4f8771f4514bc4b4dc"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "65d414c14fe6403cd107dbd7ccdac363482ccefb5ceb3ba9139060aa0b98d32b"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/solvers/src/solver_sat_unsat_core.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/solvers/src/solver_sat_unsat_core.rs",
+      "sha256": "69320ecfd6da93537a36e25335a0e5330dd0e84e6d4642c13e3122831c63bea1"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/solvers/src/solver_sat_unsat_core.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:solvers:src:solver_sat_unsat_core",
+    "evidence": [
+      {
+        "path": "code/rust/src/solvers/src/solver_sat_unsat_core.rs",
+        "sha256": "69320ecfd6da93537a36e25335a0e5330dd0e84e6d4642c13e3122831c63bea1"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/solvers/src/solver_sat_unsat_core.rs in crate engine_solvers.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "UnsatCoreLocalization",
+      "SolverStatus",
+      "CadicalUnsatCoreLocalizer",
+      "BoundaryRecord101bb173",
+      "BoundaryError101bb173"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1241,
+      "original_paths": [
+        "code/rust/src/solvers/src/solver_sat_unsat_core.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/solvers/src/solver_sat_unsat_core.rs\",\n    \"sha256\": \"69320ecfd6da93537a36e25335a0e5330dd0e84e6d4642c13e3122831c63bea1\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/solvers/src/solver_sat_unsat_core.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:solvers:src:solver_sat_unsat_core\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/solvers/src/solver_sat_unsat_core.rs in crate engine_solvers.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"UnsatCoreLocalization\",\n    \"SolverStatus\",\n    \"CadicalUnsatCoreLocalizer\",\n    \"BoundaryRecord101bb173\",\n    \"BoundaryError101bb173\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/solvers/src/solver_sat_unsat_core.rs\",\n      \"sha256\": \"69320ecfd6da93537a36e25335a0e5330dd0e84e6d4642c13e3122831c63bea1\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/solvers/src/solver_sat_unsat_core.rs",
+          "sha256": "69320ecfd6da93537a36e25335a0e5330dd0e84e6d4642c13e3122831c63bea1"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/solvers/src/solver_sat_unsat_core.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:solvers:src:solver_sat_unsat_core",
+        "evidence": [
+          {
+            "path": "code/rust/src/solvers/src/solver_sat_unsat_core.rs",
+            "sha256": "69320ecfd6da93537a36e25335a0e5330dd0e84e6d4642c13e3122831c63bea1"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/solvers/src/solver_sat_unsat_core.rs in crate engine_solvers.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "UnsatCoreLocalization",
+          "SolverStatus",
+          "CadicalUnsatCoreLocalizer",
+          "BoundaryRecord101bb173",
+          "BoundaryError101bb173"
+        ]
+      },
+      "sha256": "95e67edbb2a32806a5c40d3953abec36d35620561217efff71bba5719b3f1746"
+    }
+  ],
+  "current_contract": "95e67edbb2a32806a5c40d3953abec36d35620561217efff71bba5719b3f1746",
+  "current_scoring": "02bb3645406771c335fa8a123c6b378d97dcb8da872b68cf7e620755a9b6e944",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1630,
+      "original_paths": [
+        "code/rust/src/solvers/src/solver_sat_unsat_core.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/solvers/src/solver_sat_unsat_core.rs\",\n    \"sha256\": \"69320ecfd6da93537a36e25335a0e5330dd0e84e6d4642c13e3122831c63bea1\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=4, cognitive_upper_bound=7, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/solvers/src/solver_sat_unsat_core.rs\",\n      \"sha256\": \"69320ecfd6da93537a36e25335a0e5330dd0e84e6d4642c13e3122831c63bea1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=176, methods=21, public_symbols=5).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 7,\n    \"file_max_ccn\": 4,\n    \"file_nloc\": 176,\n    \"max_nesting\": 1,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/solvers/src/solver_sat_unsat_core.rs",
+          "sha256": "69320ecfd6da93537a36e25335a0e5330dd0e84e6d4642c13e3122831c63bea1"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=4, cognitive_upper_bound=7, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/solvers/src/solver_sat_unsat_core.rs",
+            "sha256": "69320ecfd6da93537a36e25335a0e5330dd0e84e6d4642c13e3122831c63bea1"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=176, methods=21, public_symbols=5).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 7,
+          "file_max_ccn": 4,
+          "file_nloc": 176,
+          "max_nesting": 1,
+          "own_tests": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "02bb3645406771c335fa8a123c6b378d97dcb8da872b68cf7e620755a9b6e944"
+    }
+  ]
+}

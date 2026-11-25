@@ -1,0 +1,148 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs",
+      "sha256": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:stabilizer_code_distance.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/stabilizer_code_distance.rs and live SHA-256 7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/quantum_physics/src/stabilizer_code_distance.rs in crate engine_quantum_physics.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AUTHORITY_FENCE",
+      "DEFAULT_CANDIDATE_BUDGET",
+      "FULL_ALPHABET",
+      "StabilizerCodeError",
+      "pauli_string",
+      "pauli_weight",
+      "product",
+      "strings_of_weight",
+      "StabilizerCode",
+      "CodeDistance",
+      "LookupDecoder",
+      "SignedStabilizerState"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1388,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/stabilizer_code_distance.rs\",\n    \"sha256\": \"7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:stabilizer_code_distance.rs\",\n  \"purpose\": \"Rust source module code/rust/src/quantum_physics/src/stabilizer_code_distance.rs in crate engine_quantum_physics.\",\n  \"symbols\": [\n    \"AUTHORITY_FENCE\",\n    \"DEFAULT_CANDIDATE_BUDGET\",\n    \"FULL_ALPHABET\",\n    \"StabilizerCodeError\",\n    \"pauli_string\",\n    \"pauli_weight\",\n    \"product\",\n    \"strings_of_weight\",\n    \"StabilizerCode\",\n    \"CodeDistance\",\n    \"LookupDecoder\",\n    \"SignedStabilizerState\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/stabilizer_code_distance.rs and live SHA-256 7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs",
+          "sha256": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:stabilizer_code_distance.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/stabilizer_code_distance.rs and live SHA-256 7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/quantum_physics/src/stabilizer_code_distance.rs in crate engine_quantum_physics.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AUTHORITY_FENCE",
+          "DEFAULT_CANDIDATE_BUDGET",
+          "FULL_ALPHABET",
+          "StabilizerCodeError",
+          "pauli_string",
+          "pauli_weight",
+          "product",
+          "strings_of_weight",
+          "StabilizerCode",
+          "CodeDistance",
+          "LookupDecoder",
+          "SignedStabilizerState"
+        ]
+      },
+      "sha256": "7e9e10164c57d1adda09c97504698d2b6b1d66e3c42fb3f49d8eb0df01c8dd2c"
+    }
+  ],
+  "current_contract": "7e9e10164c57d1adda09c97504698d2b6b1d66e3c42fb3f49d8eb0df01c8dd2c",
+  "current_scoring": "277a8df4134db52e26f26ef3ffd6b7e62388a5e77615fae7c1581c9d6850568c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2036,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/stabilizer_code_distance.rs\",\n    \"sha256\": \"7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:stabilizer_code_distance.rs, AuthorityEffect=None, and 12 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=14, attributed_external_tests=6; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=15, cognitive_upper_bound=125, max_nesting=4 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 1031,\n    \"file_total_ccn\": 188,\n    \"file_max_ccn\": 15,\n    \"cognitive_upper_bound\": 125,\n    \"max_nesting\": 4,\n    \"method_count\": 67\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/stabilizer_code_distance.rs\",\n      \"sha256\": \"7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80\"\n    },\n    {\n      \"path\": \"code/rust/tests/ready_intake.rs\",\n      \"sha256\": \"10c26acda4245b6eaa63279e7c272daf4b2d539e7dde5b7e6406ff27ae47195e\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs",
+          "sha256": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:stabilizer_code_distance.rs, AuthorityEffect=None, and 12 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=14, attributed_external_tests=6; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=15, cognitive_upper_bound=125, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs",
+            "sha256": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80"
+          },
+          {
+            "path": "code/rust/tests/ready_intake.rs",
+            "sha256": "10c26acda4245b6eaa63279e7c272daf4b2d539e7dde5b7e6406ff27ae47195e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 125,
+          "file_max_ccn": 15,
+          "file_nloc": 1031,
+          "file_total_ccn": 188,
+          "max_nesting": 4,
+          "method_count": 67
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "277a8df4134db52e26f26ef3ffd6b7e62388a5e77615fae7c1581c9d6850568c"
+    }
+  ]
+}

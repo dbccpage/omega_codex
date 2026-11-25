@@ -1,0 +1,128 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/finite_carrier_core.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/finite_carrier_core.rs",
+      "sha256": "174ac97637f0782242e2af57c3066ea36bab8360e03d177ba1a264ac3fd6113b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-finite_carrier_core.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "TFQ-0689 (WDP-CORE-FINITE-CARRIER-PRIMITIVES) and TFQ-0693 (WDP-CORE-HISTORY-DECOMPOSITION). Lean modules mirrored on finite instances: * `lean4/WitnessedDifference/Core.lean`: `swapCore_swapC...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "swap_core",
+      "int_div",
+      "sum_univ",
+      "decompose_at",
+      "history_weight",
+      "swap_core_is_an_involution",
+      "decompose_reconstructs_and_weight_is_additive",
+      "div_self_and_count_div_nonneg",
+      "sum_div_field_holds_only_on_small_carriers"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1343,
+      "original_paths": [
+        "code/rust/src/spine/succession/finite_carrier_core.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/finite_carrier_core.rs\",\n    \"sha256\": \"174ac97637f0782242e2af57c3066ea36bab8360e03d177ba1a264ac3fd6113b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-finite_carrier_core.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"TFQ-0689 (WDP-CORE-FINITE-CARRIER-PRIMITIVES) and TFQ-0693 (WDP-CORE-HISTORY-DECOMPOSITION). Lean modules mirrored on finite instances: * `lean4/WitnessedDifference/Core.lean`: `swapCore_swapC...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"swap_core\",\n    \"int_div\",\n    \"sum_univ\",\n    \"decompose_at\",\n    \"history_weight\",\n    \"swap_core_is_an_involution\",\n    \"decompose_reconstructs_and_weight_is_additive\",\n    \"div_self_and_count_div_nonneg\",\n    \"sum_div_field_holds_only_on_small_carriers\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/finite_carrier_core.rs",
+          "sha256": "174ac97637f0782242e2af57c3066ea36bab8360e03d177ba1a264ac3fd6113b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-finite_carrier_core.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "TFQ-0689 (WDP-CORE-FINITE-CARRIER-PRIMITIVES) and TFQ-0693 (WDP-CORE-HISTORY-DECOMPOSITION). Lean modules mirrored on finite instances: * `lean4/WitnessedDifference/Core.lean`: `swapCore_swapC...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "swap_core",
+          "int_div",
+          "sum_univ",
+          "decompose_at",
+          "history_weight",
+          "swap_core_is_an_involution",
+          "decompose_reconstructs_and_weight_is_additive",
+          "div_self_and_count_div_nonneg",
+          "sum_div_field_holds_only_on_small_carriers"
+        ]
+      },
+      "sha256": "b6bb9c7a4c190e95d50585c31589833f31caea0fdcfd62759f17d9c65070b21c"
+    }
+  ],
+  "current_contract": "b6bb9c7a4c190e95d50585c31589833f31caea0fdcfd62759f17d9c65070b21c",
+  "current_scoring": "ad3d3f18f9013807470dd61e995132753063d5522ec152f51efb1c679c150791",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1505,
+      "original_paths": [
+        "code/rust/src/spine/succession/finite_carrier_core.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/finite_carrier_core.rs\",\n    \"sha256\": \"174ac97637f0782242e2af57c3066ea36bab8360e03d177ba1a264ac3fd6113b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=3, cognitive_upper_bound=6, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/finite_carrier_core.rs\",\n      \"sha256\": \"174ac97637f0782242e2af57c3066ea36bab8360e03d177ba1a264ac3fd6113b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/finite_carrier_core.rs",
+          "sha256": "174ac97637f0782242e2af57c3066ea36bab8360e03d177ba1a264ac3fd6113b"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=3, cognitive_upper_bound=6, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/finite_carrier_core.rs",
+            "sha256": "174ac97637f0782242e2af57c3066ea36bab8360e03d177ba1a264ac3fd6113b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "ad3d3f18f9013807470dd61e995132753063d5522ec152f51efb1c679c150791"
+    }
+  ]
+}

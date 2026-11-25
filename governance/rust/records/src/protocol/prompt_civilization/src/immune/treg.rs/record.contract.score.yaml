@@ -1,0 +1,146 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/prompt_civilization/src/immune/treg.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/prompt_civilization/src/immune/treg.rs",
+      "sha256": "c7a55edf7452fb4b1fdc5768beb8e26ddcf57d2709f0c935b110b395d9cede58"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-immune-treg.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Regulatory T-Cell (Treg) Suppression and Self-Tolerance Maintenance (U16). Suppresses hyper-activation when global defect is zero (Phi_1 = 0). When the system is in an un-obstructed ground sta...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "TregStatus",
+      "TregEvaluation",
+      "TregRegulator",
+      "TregBatch",
+      "try_treg_batch",
+      "BoundaryRecord3c199cd0",
+      "BoundaryError3c199cd0",
+      "new",
+      "evaluate",
+      "record_treg_row",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "one_zero_defect_and_one_positive_defect_split_the_batch",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1562,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/src/immune/treg.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/src/immune/treg.rs\",\n    \"sha256\": \"c7a55edf7452fb4b1fdc5768beb8e26ddcf57d2709f0c935b110b395d9cede58\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-immune-treg.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Regulatory T-Cell (Treg) Suppression and Self-Tolerance Maintenance (U16). Suppresses hyper-activation when global defect is zero (Phi_1 = 0). When the system is in an un-obstructed ground sta...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"TregStatus\",\n    \"TregEvaluation\",\n    \"TregRegulator\",\n    \"TregBatch\",\n    \"try_treg_batch\",\n    \"BoundaryRecord3c199cd0\",\n    \"BoundaryError3c199cd0\",\n    \"new\",\n    \"evaluate\",\n    \"record_treg_row\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"one_zero_defect_and_one_positive_defect_split_the_batch\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/src/immune/treg.rs",
+          "sha256": "c7a55edf7452fb4b1fdc5768beb8e26ddcf57d2709f0c935b110b395d9cede58"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-immune-treg.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Regulatory T-Cell (Treg) Suppression and Self-Tolerance Maintenance (U16). Suppresses hyper-activation when global defect is zero (Phi_1 = 0). When the system is in an un-obstructed ground sta...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "TregStatus",
+          "TregEvaluation",
+          "TregRegulator",
+          "TregBatch",
+          "try_treg_batch",
+          "BoundaryRecord3c199cd0",
+          "BoundaryError3c199cd0",
+          "new",
+          "evaluate",
+          "record_treg_row",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "one_zero_defect_and_one_positive_defect_split_the_batch",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "75bd75851f0bcbd7664279b49f6ab21b882b088ca906de60981cca696a6183c5"
+    }
+  ],
+  "current_contract": "75bd75851f0bcbd7664279b49f6ab21b882b088ca906de60981cca696a6183c5",
+  "current_scoring": "170eafcdf04c235dde8a698cd19c474c89d172c710482545f3a5e42ad8c0b3dd",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1496,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/src/immune/treg.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/src/immune/treg.rs\",\n    \"sha256\": \"c7a55edf7452fb4b1fdc5768beb8e26ddcf57d2709f0c935b110b395d9cede58\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=19, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/src/immune/treg.rs\",\n      \"sha256\": \"c7a55edf7452fb4b1fdc5768beb8e26ddcf57d2709f0c935b110b395d9cede58\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/src/immune/treg.rs",
+          "sha256": "c7a55edf7452fb4b1fdc5768beb8e26ddcf57d2709f0c935b110b395d9cede58"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=19, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/src/immune/treg.rs",
+            "sha256": "c7a55edf7452fb4b1fdc5768beb8e26ddcf57d2709f0c935b110b395d9cede58"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "170eafcdf04c235dde8a698cd19c474c89d172c710482545f3a5e42ad8c0b3dd"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/lie_theory/src/lorentz.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/lie_theory/src/lorentz.rs",
+      "sha256": "a5918313a120f87eee2021b30fba1e842a9eecdf89431a76cdd1341848dea021"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/lie_theory/src/lorentz.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:lie_theory:src:lorentz",
+    "evidence": [
+      {
+        "path": "code/rust/src/lie_theory/src/lorentz.rs",
+        "sha256": "a5918313a120f87eee2021b30fba1e842a9eecdf89431a76cdd1341848dea021"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "The Lorentz group `SO+(1, d; Q)` over the rationals: boosts, rotations, the polar decomposition and the Thomas-Wigner rotation, exactly. Coordinates are `(t, x_1, .., x_d)` with the form `eta = diag(1, -1, .., -1)`. - A boost is determined by a rational point `(gamma, w)` of the future hyperboloid `",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_SPACE_DIMENSION",
+      "MAX_POWER",
+      "MAX_CENSUS_M",
+      "LorentzError",
+      "minkowski_form",
+      "space_dimension",
+      "preserves_form",
+      "is_orthochronous",
+      "check_proper_orthochronous",
+      "boost_from_point",
+      "boost",
+      "boost_point",
+      "spatial_rotation",
+      "RapidityPoint",
+      "rational_hyperbola_points",
+      "rational_unit_vector_2d",
+      "rational_unit_vector_3d",
+      "PolarDecomposition",
+      "polar_decompose",
+      "thomas_wigner_rotation",
+      "composed_gamma",
+      "wigner_cosine_closed_form",
+      "perpendicular_wigner_cosine",
+      "rotation_cosine",
+      "collinear_power_entries",
+      "lorentz_power",
+      "height",
+      "ElementClass",
+      "classify_so21",
+      "adjoint_of_gl2"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1993,
+      "original_paths": [
+        "code/rust/src/lie_theory/src/lorentz.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lie_theory/src/lorentz.rs\",\n    \"sha256\": \"a5918313a120f87eee2021b30fba1e842a9eecdf89431a76cdd1341848dea021\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/lie_theory/src/lorentz.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:lie_theory:src:lorentz\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"The Lorentz group `SO+(1, d; Q)` over the rationals: boosts, rotations, the polar decomposition and the Thomas-Wigner rotation, exactly. Coordinates are `(t, x_1, .., x_d)` with the form `eta = diag(1, -1, .., -1)`. - A boost is determined by a rational point `(gamma, w)` of the future hyperboloid `\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_SPACE_DIMENSION\",\n    \"MAX_POWER\",\n    \"MAX_CENSUS_M\",\n    \"LorentzError\",\n    \"minkowski_form\",\n    \"space_dimension\",\n    \"preserves_form\",\n    \"is_orthochronous\",\n    \"check_proper_orthochronous\",\n    \"boost_from_point\",\n    \"boost\",\n    \"boost_point\",\n    \"spatial_rotation\",\n    \"RapidityPoint\",\n    \"rational_hyperbola_points\",\n    \"rational_unit_vector_2d\",\n    \"rational_unit_vector_3d\",\n    \"PolarDecomposition\",\n    \"polar_decompose\",\n    \"thomas_wigner_rotation\",\n    \"composed_gamma\",\n    \"wigner_cosine_closed_form\",\n    \"perpendicular_wigner_cosine\",\n    \"rotation_cosine\",\n    \"collinear_power_entries\",\n    \"lorentz_power\",\n    \"height\",\n    \"ElementClass\",\n    \"classify_so21\",\n    \"adjoint_of_gl2\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lie_theory/src/lorentz.rs\",\n      \"sha256\": \"a5918313a120f87eee2021b30fba1e842a9eecdf89431a76cdd1341848dea021\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lie_theory/src/lorentz.rs",
+          "sha256": "a5918313a120f87eee2021b30fba1e842a9eecdf89431a76cdd1341848dea021"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/lie_theory/src/lorentz.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:lie_theory:src:lorentz",
+        "evidence": [
+          {
+            "path": "code/rust/src/lie_theory/src/lorentz.rs",
+            "sha256": "a5918313a120f87eee2021b30fba1e842a9eecdf89431a76cdd1341848dea021"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "The Lorentz group `SO+(1, d; Q)` over the rationals: boosts, rotations, the polar decomposition and the Thomas-Wigner rotation, exactly. Coordinates are `(t, x_1, .., x_d)` with the form `eta = diag(1, -1, .., -1)`. - A boost is determined by a rational point `(gamma, w)` of the future hyperboloid `",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_SPACE_DIMENSION",
+          "MAX_POWER",
+          "MAX_CENSUS_M",
+          "LorentzError",
+          "minkowski_form",
+          "space_dimension",
+          "preserves_form",
+          "is_orthochronous",
+          "check_proper_orthochronous",
+          "boost_from_point",
+          "boost",
+          "boost_point",
+          "spatial_rotation",
+          "RapidityPoint",
+          "rational_hyperbola_points",
+          "rational_unit_vector_2d",
+          "rational_unit_vector_3d",
+          "PolarDecomposition",
+          "polar_decompose",
+          "thomas_wigner_rotation",
+          "composed_gamma",
+          "wigner_cosine_closed_form",
+          "perpendicular_wigner_cosine",
+          "rotation_cosine",
+          "collinear_power_entries",
+          "lorentz_power",
+          "height",
+          "ElementClass",
+          "classify_so21",
+          "adjoint_of_gl2"
+        ]
+      },
+      "sha256": "cf028af634551a1834f73401beede6e2e61f94fde041c64a985401d5f27be715"
+    }
+  ],
+  "current_contract": "cf028af634551a1834f73401beede6e2e61f94fde041c64a985401d5f27be715",
+  "current_scoring": "fd497b1819ea60b60e5c1296b334959df093f2681a5d17264c1dc4e066782657",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1609,
+      "original_paths": [
+        "code/rust/src/lie_theory/src/lorentz.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lie_theory/src/lorentz.rs\",\n    \"sha256\": \"a5918313a120f87eee2021b30fba1e842a9eecdf89431a76cdd1341848dea021\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=11, cognitive_upper_bound=69, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lie_theory/src/lorentz.rs\",\n      \"sha256\": \"a5918313a120f87eee2021b30fba1e842a9eecdf89431a76cdd1341848dea021\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=468, methods=34, public_symbols=30).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 69,\n    \"file_max_ccn\": 11,\n    \"file_nloc\": 468,\n    \"max_nesting\": 3,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lie_theory/src/lorentz.rs",
+          "sha256": "a5918313a120f87eee2021b30fba1e842a9eecdf89431a76cdd1341848dea021"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=11, cognitive_upper_bound=69, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/lie_theory/src/lorentz.rs",
+            "sha256": "a5918313a120f87eee2021b30fba1e842a9eecdf89431a76cdd1341848dea021"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=468, methods=34, public_symbols=30).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 69,
+          "file_max_ccn": 11,
+          "file_nloc": 468,
+          "max_nesting": 3,
+          "own_tests": 1
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "fd497b1819ea60b60e5c1296b334959df093f2681a5d17264c1dc4e066782657"
+    }
+  ]
+}

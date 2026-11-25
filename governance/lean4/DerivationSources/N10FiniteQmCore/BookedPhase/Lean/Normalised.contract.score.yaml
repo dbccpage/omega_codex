@@ -1,0 +1,225 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean",
+      "sha256": "44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:N10FiniteQmCore:BookedPhase:Lean:Normalised",
+    "symbols": [
+      "projEquivU",
+      "nrm_scale",
+      "projEquivU_correct",
+      "hh_id_U",
+      "sh3_id_U",
+      "s_vs_id_U"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean at sha256 44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean",
+        "sha256": "44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9"
+      }
+    ]
+  },
+  "current_contract": "a62bf078e14f466bd064b9f3aab69a6ca4b96284a0d514ac0eb1c8a20a97a76f",
+  "current_scoring": "de8bbbe6a34cf14394d51c9a4e1d367e44ca31c5f9be2c1be71f7fcdbd9bb1ee",
+  "contract_history": [
+    {
+      "sha256": "09273ebcb4d03665cae62f71faf2a2b8ce0d5e91b58d437f767db8f7a82cb5b5",
+      "bytes": 1320,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Normalised.lean",
+          "sha256": "44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:10_finite_qm_core:booked_phase:lean:Normalised",
+        "symbols": [
+          "projEquivU",
+          "nrm_scale",
+          "projEquivU_correct",
+          "hh_id_U",
+          "sh3_id_U",
+          "s_vs_id_U"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Normalised.lean at sha256 44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Normalised.lean",
+            "sha256": "44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Normalised.lean\",\n    \"sha256\": \"44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:10_finite_qm_core:booked_phase:lean:Normalised\",\n  \"symbols\": [\n    \"projEquivU\",\n    \"nrm_scale\",\n    \"projEquivU_correct\",\n    \"hh_id_U\",\n    \"sh3_id_U\",\n    \"s_vs_id_U\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Normalised.lean at sha256 44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Normalised.lean\",\n      \"sha256\": \"44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Normalised.lean"
+      ]
+    },
+    {
+      "sha256": "a62bf078e14f466bd064b9f3aab69a6ca4b96284a0d514ac0eb1c8a20a97a76f",
+      "bytes": 1308,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean",
+          "sha256": "44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N10FiniteQmCore:BookedPhase:Lean:Normalised",
+        "symbols": [
+          "projEquivU",
+          "nrm_scale",
+          "projEquivU_correct",
+          "hh_id_U",
+          "sh3_id_U",
+          "s_vs_id_U"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean at sha256 44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean",
+            "sha256": "44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean\",\n    \"sha256\": \"44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N10FiniteQmCore:BookedPhase:Lean:Normalised\",\n  \"symbols\": [\n    \"projEquivU\",\n    \"nrm_scale\",\n    \"projEquivU_correct\",\n    \"hh_id_U\",\n    \"sh3_id_U\",\n    \"s_vs_id_U\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean at sha256 44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean\",\n      \"sha256\": \"44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "3b9609500a1a9684e6bdbac2389d1585896b4193dde611140619db8c4b8b2daa",
+      "bytes": 1232,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Normalised.lean",
+          "sha256": "44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 112,
+          "size_bytes": 5267,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 6
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Normalised.lean",
+            "sha256": "44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Normalised.lean\",\n    \"sha256\": \"44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 112,\n    \"size_bytes\": 5267,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 6\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Normalised.lean\",\n      \"sha256\": \"44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Normalised.lean"
+      ]
+    },
+    {
+      "sha256": "de8bbbe6a34cf14394d51c9a4e1d367e44ca31c5f9be2c1be71f7fcdbd9bb1ee",
+      "bytes": 1226,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean",
+          "sha256": "44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 112,
+          "size_bytes": 5267,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 6
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean",
+            "sha256": "44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean\",\n    \"sha256\": \"44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 112,\n    \"size_bytes\": 5267,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 6\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean\",\n      \"sha256\": \"44f9966e9fc9431561558a0487d9880c66cb0bcc789c05d2c99a7dd8efd0c3d9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Normalised.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/majorana/src/holonomy.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/majorana/src/holonomy.rs",
+      "sha256": "c92e189bc196ef2d906b18c220ea45844a8d1e8aa85f72430df4d58294cee2af"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/majorana/src/holonomy.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:majorana:src:holonomy",
+    "evidence": [
+      {
+        "path": "code/rust/src/majorana/src/holonomy.rs",
+        "sha256": "c92e189bc196ef2d906b18c220ea45844a8d1e8aa85f72430df4d58294cee2af"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Discrete holonomy residual on a declared face (CODE_DEMO). # What this is (only this) Given a **declared** finite complex and a **declared** edge cochain (connection data in a **declared** coefficient monoid), each face has a **holonomy** equal to the ordered product of edge values around that face ",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "HOLONOMY_RECEIPT_TAG",
+      "AUTHORITY_FENCE",
+      "HolonomyReceiptGf2",
+      "HolonomyReceiptCyclotomic",
+      "face_holonomy_residual_gf2",
+      "holonomy_receipt_gf2",
+      "gauge_transform_gf2",
+      "face_edge_support",
+      "holonomy_receipt_cyclotomic_face0",
+      "connect_to_schedule_class",
+      "BoundaryRecord6cb5e9b4",
+      "BoundaryError6cb5e9b4"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1620,
+      "original_paths": [
+        "code/rust/src/majorana/src/holonomy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/majorana/src/holonomy.rs\",\n    \"sha256\": \"c92e189bc196ef2d906b18c220ea45844a8d1e8aa85f72430df4d58294cee2af\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/majorana/src/holonomy.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:majorana:src:holonomy\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Discrete holonomy residual on a declared face (CODE_DEMO). # What this is (only this) Given a **declared** finite complex and a **declared** edge cochain (connection data in a **declared** coefficient monoid), each face has a **holonomy** equal to the ordered product of edge values around that face \",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"HOLONOMY_RECEIPT_TAG\",\n    \"AUTHORITY_FENCE\",\n    \"HolonomyReceiptGf2\",\n    \"HolonomyReceiptCyclotomic\",\n    \"face_holonomy_residual_gf2\",\n    \"holonomy_receipt_gf2\",\n    \"gauge_transform_gf2\",\n    \"face_edge_support\",\n    \"holonomy_receipt_cyclotomic_face0\",\n    \"connect_to_schedule_class\",\n    \"BoundaryRecord6cb5e9b4\",\n    \"BoundaryError6cb5e9b4\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/majorana/src/holonomy.rs\",\n      \"sha256\": \"c92e189bc196ef2d906b18c220ea45844a8d1e8aa85f72430df4d58294cee2af\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/majorana/src/holonomy.rs",
+          "sha256": "c92e189bc196ef2d906b18c220ea45844a8d1e8aa85f72430df4d58294cee2af"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/majorana/src/holonomy.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:majorana:src:holonomy",
+        "evidence": [
+          {
+            "path": "code/rust/src/majorana/src/holonomy.rs",
+            "sha256": "c92e189bc196ef2d906b18c220ea45844a8d1e8aa85f72430df4d58294cee2af"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Discrete holonomy residual on a declared face (CODE_DEMO). # What this is (only this) Given a **declared** finite complex and a **declared** edge cochain (connection data in a **declared** coefficient monoid), each face has a **holonomy** equal to the ordered product of edge values around that face ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "HOLONOMY_RECEIPT_TAG",
+          "AUTHORITY_FENCE",
+          "HolonomyReceiptGf2",
+          "HolonomyReceiptCyclotomic",
+          "face_holonomy_residual_gf2",
+          "holonomy_receipt_gf2",
+          "gauge_transform_gf2",
+          "face_edge_support",
+          "holonomy_receipt_cyclotomic_face0",
+          "connect_to_schedule_class",
+          "BoundaryRecord6cb5e9b4",
+          "BoundaryError6cb5e9b4"
+        ]
+      },
+      "sha256": "673ba7f0d96f277980eb6b5cef1311be3158825dacfce6bda9e5b66fb445ec45"
+    }
+  ],
+  "current_contract": "673ba7f0d96f277980eb6b5cef1311be3158825dacfce6bda9e5b66fb445ec45",
+  "current_scoring": "0697150291b1d195397cf046f27a712cf7660cc0025e62a8175a9b333befa629",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1613,
+      "original_paths": [
+        "code/rust/src/majorana/src/holonomy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/majorana/src/holonomy.rs\",\n    \"sha256\": \"c92e189bc196ef2d906b18c220ea45844a8d1e8aa85f72430df4d58294cee2af\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=11, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=21, max_nesting=2 -> C.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/majorana/src/holonomy.rs\",\n      \"sha256\": \"c92e189bc196ef2d906b18c220ea45844a8d1e8aa85f72430df4d58294cee2af\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=355, methods=23, public_symbols=12).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 21,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 355,\n    \"max_nesting\": 2,\n    \"own_tests\": 11,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/majorana/src/holonomy.rs",
+          "sha256": "c92e189bc196ef2d906b18c220ea45844a8d1e8aa85f72430df4d58294cee2af"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=11, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=21, max_nesting=2 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/majorana/src/holonomy.rs",
+            "sha256": "c92e189bc196ef2d906b18c220ea45844a8d1e8aa85f72430df4d58294cee2af"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=355, methods=23, public_symbols=12).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 21,
+          "file_max_ccn": 6,
+          "file_nloc": 355,
+          "max_nesting": 2,
+          "own_tests": 11
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "0697150291b1d195397cf046f27a712cf7660cc0025e62a8175a9b333befa629"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/state/src/coda2_degree_shift.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/state/src/coda2_degree_shift.rs",
+      "sha256": "811814aad12ef6d694d1d07ce9d76bac1f1697635d47704892b59b1d02a7dfcc"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/state/src/coda2_degree_shift.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:state:src:coda2_degree_shift",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/state/src/coda2_degree_shift.rs",
+        "sha256": "811814aad12ef6d694d1d07ce9d76bac1f1697635d47704892b59b1d02a7dfcc"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Bounded CODA-2 degree-label transport for admitted CODA-1 windows. This module proves an executable bijection only for represented `u16` windows with base degrees 1 through 65533. It preserves the sealed CODA-1 admission and classification bytes and never promotes authority. The unrestricted natural",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CODA2_ADMISSION_SCHEMA_VERSION",
+      "CODA2_PACKET_SCHEMA_VERSION",
+      "CODA2_CLASSIFICATION_SCHEMA_VERSION",
+      "CODA2_RECEIPT_SCHEMA_VERSION",
+      "CODA2_OBSERVER_DOMAIN",
+      "CODA2_STATE_DOMAIN",
+      "CODA2_EVIDENCE_CEILING",
+      "CODA2_MIN_BASE_DEGREE",
+      "CODA2_MAX_BASE_DEGREE",
+      "DegreeShiftV1",
+      "DegreeBijectionWitnessV1",
+      "Coda2PacketV1",
+      "Coda2AdmissionV1",
+      "Coda2ClassificationV1",
+      "Coda2ProducerReceiptV1",
+      "Coda2EvaluationReceiptV1",
+      "Coda2AuthorityWitnessAttestationV1",
+      "Coda2ReplayReceiptV1",
+      "Coda2TerminalReceiptV1",
+      "Coda2ReceiptBundleV1",
+      "Coda2ExecutionV1",
+      "classify_coda2_v1",
+      "execute_and_evaluate_coda2_v1",
+      "evaluate_coda2_v1",
+      "coda2_sha256_json_v1",
+      "coda2_packet_sha256_v1",
+      "coda2_observer_sha256_v1",
+      "Coda2Error"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2154,
+      "original_paths": [
+        "code/rust/src/runtime/state/src/coda2_degree_shift.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/state/src/coda2_degree_shift.rs\",\n    \"sha256\": \"811814aad12ef6d694d1d07ce9d76bac1f1697635d47704892b59b1d02a7dfcc\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/state/src/coda2_degree_shift.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:state:src:coda2_degree_shift\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Bounded CODA-2 degree-label transport for admitted CODA-1 windows. This module proves an executable bijection only for represented `u16` windows with base degrees 1 through 65533. It preserves the sealed CODA-1 admission and classification bytes and never promotes authority. The unrestricted natural\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CODA2_ADMISSION_SCHEMA_VERSION\",\n    \"CODA2_PACKET_SCHEMA_VERSION\",\n    \"CODA2_CLASSIFICATION_SCHEMA_VERSION\",\n    \"CODA2_RECEIPT_SCHEMA_VERSION\",\n    \"CODA2_OBSERVER_DOMAIN\",\n    \"CODA2_STATE_DOMAIN\",\n    \"CODA2_EVIDENCE_CEILING\",\n    \"CODA2_MIN_BASE_DEGREE\",\n    \"CODA2_MAX_BASE_DEGREE\",\n    \"DegreeShiftV1\",\n    \"DegreeBijectionWitnessV1\",\n    \"Coda2PacketV1\",\n    \"Coda2AdmissionV1\",\n    \"Coda2ClassificationV1\",\n    \"Coda2ProducerReceiptV1\",\n    \"Coda2EvaluationReceiptV1\",\n    \"Coda2AuthorityWitnessAttestationV1\",\n    \"Coda2ReplayReceiptV1\",\n    \"Coda2TerminalReceiptV1\",\n    \"Coda2ReceiptBundleV1\",\n    \"Coda2ExecutionV1\",\n    \"classify_coda2_v1\",\n    \"execute_and_evaluate_coda2_v1\",\n    \"evaluate_coda2_v1\",\n    \"coda2_sha256_json_v1\",\n    \"coda2_packet_sha256_v1\",\n    \"coda2_observer_sha256_v1\",\n    \"Coda2Error\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/state/src/coda2_degree_shift.rs\",\n      \"sha256\": \"811814aad12ef6d694d1d07ce9d76bac1f1697635d47704892b59b1d02a7dfcc\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/state/src/coda2_degree_shift.rs",
+          "sha256": "811814aad12ef6d694d1d07ce9d76bac1f1697635d47704892b59b1d02a7dfcc"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/state/src/coda2_degree_shift.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:state:src:coda2_degree_shift",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/state/src/coda2_degree_shift.rs",
+            "sha256": "811814aad12ef6d694d1d07ce9d76bac1f1697635d47704892b59b1d02a7dfcc"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Bounded CODA-2 degree-label transport for admitted CODA-1 windows. This module proves an executable bijection only for represented `u16` windows with base degrees 1 through 65533. It preserves the sealed CODA-1 admission and classification bytes and never promotes authority. The unrestricted natural",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CODA2_ADMISSION_SCHEMA_VERSION",
+          "CODA2_PACKET_SCHEMA_VERSION",
+          "CODA2_CLASSIFICATION_SCHEMA_VERSION",
+          "CODA2_RECEIPT_SCHEMA_VERSION",
+          "CODA2_OBSERVER_DOMAIN",
+          "CODA2_STATE_DOMAIN",
+          "CODA2_EVIDENCE_CEILING",
+          "CODA2_MIN_BASE_DEGREE",
+          "CODA2_MAX_BASE_DEGREE",
+          "DegreeShiftV1",
+          "DegreeBijectionWitnessV1",
+          "Coda2PacketV1",
+          "Coda2AdmissionV1",
+          "Coda2ClassificationV1",
+          "Coda2ProducerReceiptV1",
+          "Coda2EvaluationReceiptV1",
+          "Coda2AuthorityWitnessAttestationV1",
+          "Coda2ReplayReceiptV1",
+          "Coda2TerminalReceiptV1",
+          "Coda2ReceiptBundleV1",
+          "Coda2ExecutionV1",
+          "classify_coda2_v1",
+          "execute_and_evaluate_coda2_v1",
+          "evaluate_coda2_v1",
+          "coda2_sha256_json_v1",
+          "coda2_packet_sha256_v1",
+          "coda2_observer_sha256_v1",
+          "Coda2Error"
+        ]
+      },
+      "sha256": "79f26ce0683c30f5a946d3069c7e3a27b3e8b1d252e07e56dff2c762fd2f56c8"
+    }
+  ],
+  "current_contract": "79f26ce0683c30f5a946d3069c7e3a27b3e8b1d252e07e56dff2c762fd2f56c8",
+  "current_scoring": "c88be17ec9446fb7ac692bc00e6af2126b6a7d18085d46abc52d35734f4e9d2b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1643,
+      "original_paths": [
+        "code/rust/src/runtime/state/src/coda2_degree_shift.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/state/src/coda2_degree_shift.rs\",\n    \"sha256\": \"811814aad12ef6d694d1d07ce9d76bac1f1697635d47704892b59b1d02a7dfcc\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=27, cognitive_upper_bound=93, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/state/src/coda2_degree_shift.rs\",\n      \"sha256\": \"811814aad12ef6d694d1d07ce9d76bac1f1697635d47704892b59b1d02a7dfcc\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=987, methods=48, public_symbols=28).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 93,\n    \"file_max_ccn\": 27,\n    \"file_nloc\": 987,\n    \"max_nesting\": 3,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/state/src/coda2_degree_shift.rs",
+          "sha256": "811814aad12ef6d694d1d07ce9d76bac1f1697635d47704892b59b1d02a7dfcc"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=27, cognitive_upper_bound=93, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/state/src/coda2_degree_shift.rs",
+            "sha256": "811814aad12ef6d694d1d07ce9d76bac1f1697635d47704892b59b1d02a7dfcc"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=987, methods=48, public_symbols=28).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 93,
+          "file_max_ccn": 27,
+          "file_nloc": 987,
+          "max_nesting": 3,
+          "own_tests": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "c88be17ec9446fb7ac692bc00e6af2126b6a7d18085d46abc52d35734f4e9d2b"
+    }
+  ]
+}

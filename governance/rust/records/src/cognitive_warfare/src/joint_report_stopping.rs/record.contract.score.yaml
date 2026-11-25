@@ -1,0 +1,143 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/joint_report_stopping.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/joint_report_stopping.rs",
+      "sha256": "ce682d1bee5280ea85804f0ee431dad7a8cd15b4899e17862512d029683a9918"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/joint_report_stopping.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:joint_report_stopping",
+    "evidence": [
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/joint_report_stopping.rs",
+        "sha256": "22fab2d62dc63ac15d94880ac42242f139b289d6b851028a091df4c70cdbaa38"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/cognitive_warfare/src/joint_report_stopping.rs in crate inquiry-boundary.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "JointObservation",
+      "JointStop",
+      "ReportOutsideCarrier",
+      "first_joint_stop",
+      "verify_joint_stop"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1272,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/joint_report_stopping.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/joint_report_stopping.rs\",\n    \"sha256\": \"ce682d1bee5280ea85804f0ee431dad7a8cd15b4899e17862512d029683a9918\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/joint_report_stopping.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:joint_report_stopping\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/cognitive_warfare/src/joint_report_stopping.rs in crate inquiry-boundary.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"JointObservation\",\n    \"JointStop\",\n    \"ReportOutsideCarrier\",\n    \"first_joint_stop\",\n    \"verify_joint_stop\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/joint_report_stopping.rs\",\n      \"sha256\": \"22fab2d62dc63ac15d94880ac42242f139b289d6b851028a091df4c70cdbaa38\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/joint_report_stopping.rs",
+          "sha256": "ce682d1bee5280ea85804f0ee431dad7a8cd15b4899e17862512d029683a9918"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/joint_report_stopping.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:joint_report_stopping",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/joint_report_stopping.rs",
+            "sha256": "22fab2d62dc63ac15d94880ac42242f139b289d6b851028a091df4c70cdbaa38"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/cognitive_warfare/src/joint_report_stopping.rs in crate inquiry-boundary.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "JointObservation",
+          "JointStop",
+          "ReportOutsideCarrier",
+          "first_joint_stop",
+          "verify_joint_stop"
+        ]
+      },
+      "sha256": "9772cf088fe45642c3a08158c8fa1e900359c1a3897d7cb173e0b1d6b086b9a7"
+    }
+  ],
+  "current_contract": "9772cf088fe45642c3a08158c8fa1e900359c1a3897d7cb173e0b1d6b086b9a7",
+  "current_scoring": "1c93bce040cf1bda16eb48f33f375fd0540f8ea73be096d0a7dff8bd143b7e3b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1653,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/joint_report_stopping.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/joint_report_stopping.rs\",\n    \"sha256\": \"ce682d1bee5280ea85804f0ee431dad7a8cd15b4899e17862512d029683a9918\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=0, external=3) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=12, cognitive_upper_bound=18, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/joint_report_stopping.rs\",\n      \"sha256\": \"22fab2d62dc63ac15d94880ac42242f139b289d6b851028a091df4c70cdbaa38\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=77, methods=2, public_symbols=5).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 18,\n    \"file_max_ccn\": 12,\n    \"file_nloc\": 77,\n    \"max_nesting\": 2,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 3\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/joint_report_stopping.rs",
+          "sha256": "ce682d1bee5280ea85804f0ee431dad7a8cd15b4899e17862512d029683a9918"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=0, external=3) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=12, cognitive_upper_bound=18, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/joint_report_stopping.rs",
+            "sha256": "22fab2d62dc63ac15d94880ac42242f139b289d6b851028a091df4c70cdbaa38"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=77, methods=2, public_symbols=5).",
+        "metrics": {
+          "attributed_external_tests": 3,
+          "cognitive_upper_bound": 18,
+          "file_max_ccn": 12,
+          "file_nloc": 77,
+          "max_nesting": 2,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "1c93bce040cf1bda16eb48f33f375fd0540f8ea73be096d0a7dff8bd143b7e3b"
+    }
+  ]
+}

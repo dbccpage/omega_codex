@@ -7,74 +7,26 @@
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/governance/src/bin/governance-check.rs",
-      "sha256": "ba43d53b53aa57b736b7a3d0e916dc2023213939de1f7efb7d8c5d8b77615594"
+      "sha256": "5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370"
     },
     "boundaries": [
-      "Human-readable output only; there is no machine-readable report format."
+      "Static extraction and complexity binding for code/rust/src/governance/src/bin/governance-check.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "consumers": [
-      "Standalone governance manifest and the existing build-hook/CLI integration. The full optional workspace was not rebuilt."
-    ],
-    "contract_urn": "urn:tfqm:governance:cli:v1",
+    "contract_urn": "urn:tfqm:source:src:governance:src:bin:governance-check",
     "evidence": [
       {
-        "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
-        "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
-      },
-      {
-        "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
-        "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
-      },
-      {
-        "path": "governance/policy.json",
-        "sha256": "39552f35ec58b01879c128e2b42356be8c6f83c3f879336eb2de26ce04fcdecb"
+        "path": "code/rust/src/governance/src/bin/governance-check.rs",
+        "sha256": "5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370"
       }
     ],
     "owned_invariants": [
-      "Exit status 0 clean, 1 violations, 2 usage or configuration error.",
-      "check --changed-since REF verifies changed sources and the sources of changed companions (everything when policy.json or baseline.json changed) and fails on baseline entries added since the merge base without a reason.",
-      "baseline keeps failing entries with unchanged bytes and drops all others; it adds entries only with --allow-add --reason (or --initial when no baseline exists).",
-      "Unknown options and malformed command lines are usage errors."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Build-time and CI enforcement of the contract acceptance rule (SCORING.md section 1.5).",
-    "requirements": {
-      "R5-baseline": {
-        "symbols": [
-          "cmd_baseline",
-          "plan_baseline",
-          "baseline_growth",
-          "growth"
-        ],
-        "text": "grandfathering by unchanged sha256; a changed file loses it; the baseline only shrinks"
-      },
-      "R8-cli": {
-        "symbols": [
-          "main",
-          "parse_args",
-          "cmd_check",
-          "cmd_explain",
-          "cmd_list",
-          "affected_sources"
-        ],
-        "text": "governance-check check [--changed-since], baseline [--write] [--allow-add --reason], explain, list"
-      }
-    },
-    "role": "governance crate source module",
+    "purpose": "`governance-check`: repository-wide contract governance for Rust, Python and Lean. ```text governance-check [--root DIR] check [--changed-since REF] governance-check [--root DIR] baseline [--write] [--initial | --allow-add --reason TEXT] governance-check [--root DIR] explain PATH governance-check [-",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "ba43d53b53aa57b736b7a3d0e916dc2023213939de1f7efb7d8c5d8b77615594",
-    "subject": "code/rust/src/governance/src/bin/governance-check.rs",
-    "symbols": [
-      "main",
-      "parse_args",
-      "cmd_check",
-      "cmd_explain",
-      "cmd_list",
-      "affected_sources",
-      "cmd_baseline",
-      "plan_baseline",
-      "baseline_growth",
-      "growth"
-    ]
+    "symbols": []
   },
   "contract_history": [
     {
@@ -1078,10 +1030,78 @@
         ]
       },
       "sha256": "933ad6a71a35fea6805b926b7ecd334a5ea2f54d4a2f4fdedca23e5b21e3f768"
+    },
+    {
+      "bytes": 1317,
+      "original_paths": [
+        "code/rust/src/governance/src/bin/governance-check.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/bin/governance-check.rs\",\n    \"sha256\": \"21696870fda78f959140014b9beae23f840cf39b23be7f330a69534628dcfd1b\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/governance/src/bin/governance-check.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:governance:src:bin:governance-check\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"`governance-check`: repository-wide contract governance for Rust, Python and Lean. ```text governance-check [--root DIR] check [--changed-since REF] governance-check [--root DIR] baseline [--write] [--initial | --allow-add --reason TEXT] governance-check [--root DIR] explain PATH governance-check [-\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/governance/src/bin/governance-check.rs\",\n      \"sha256\": \"21696870fda78f959140014b9beae23f840cf39b23be7f330a69534628dcfd1b\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/bin/governance-check.rs",
+          "sha256": "21696870fda78f959140014b9beae23f840cf39b23be7f330a69534628dcfd1b"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/governance/src/bin/governance-check.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:governance:src:bin:governance-check",
+        "evidence": [
+          {
+            "path": "code/rust/src/governance/src/bin/governance-check.rs",
+            "sha256": "21696870fda78f959140014b9beae23f840cf39b23be7f330a69534628dcfd1b"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "`governance-check`: repository-wide contract governance for Rust, Python and Lean. ```text governance-check [--root DIR] check [--changed-since REF] governance-check [--root DIR] baseline [--write] [--initial | --allow-add --reason TEXT] governance-check [--root DIR] explain PATH governance-check [-",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "6a6eec6ee78e2b5bb639931374e90905dcd4698ac51a62fbb020a5db2ff96dfe"
+    },
+    {
+      "bytes": 1317,
+      "original_paths": [
+        "code/rust/src/governance/src/bin/governance-check.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/bin/governance-check.rs\",\n    \"sha256\": \"5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/governance/src/bin/governance-check.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:governance:src:bin:governance-check\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/governance/src/bin/governance-check.rs\",\n      \"sha256\": \"5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"`governance-check`: repository-wide contract governance for Rust, Python and Lean. ```text governance-check [--root DIR] check [--changed-since REF] governance-check [--root DIR] baseline [--write] [--initial | --allow-add --reason TEXT] governance-check [--root DIR] explain PATH governance-check [-\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/bin/governance-check.rs",
+          "sha256": "5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/governance/src/bin/governance-check.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:governance:src:bin:governance-check",
+        "evidence": [
+          {
+            "path": "code/rust/src/governance/src/bin/governance-check.rs",
+            "sha256": "5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "`governance-check`: repository-wide contract governance for Rust, Python and Lean. ```text governance-check [--root DIR] check [--changed-since REF] governance-check [--root DIR] baseline [--write] [--initial | --allow-add --reason TEXT] governance-check [--root DIR] explain PATH governance-check [-",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "8a8a880529c02882f792fe8c4ee52a7b6d6fa8a4b823d7828761e6ec6c9b511b"
     }
   ],
-  "current_contract": "933ad6a71a35fea6805b926b7ecd334a5ea2f54d4a2f4fdedca23e5b21e3f768",
-  "current_scoring": "2eeba585e0cb340d609db5d5946f687dc4aab69d2bcf2578db617a83782ff144",
+  "current_contract": "8a8a880529c02882f792fe8c4ee52a7b6d6fa8a4b823d7828761e6ec6c9b511b",
+  "current_scoring": "853b2a897f8c28ff6720af28ab7c0447b6157f03e09ee1c326d2a52814b5a295",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -2043,16 +2063,187 @@
         "open_higher_grade_findings": [
           "Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade."
         ],
+        "previous_assessment_sha256": "1d40c786620ccbc3c59fdd9c5b9e8b9eeb2bea1106d131157c7626dea32f0017",
         "profile": "Non-Numeric",
         "rubric": {
           "path": "governance/tfqm/SCORING.md",
           "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
         },
         "schema_version": "2.0.0",
-        "score_token": "L4D",
-        "previous_assessment_sha256": "1d40c786620ccbc3c59fdd9c5b9e8b9eeb2bea1106d131157c7626dea32f0017"
+        "score_token": "L4D"
       },
       "sha256": "2eeba585e0cb340d609db5d5946f687dc4aab69d2bcf2578db617a83782ff144"
+    },
+    {
+      "bytes": 1640,
+      "original_paths": [
+        "code/rust/src/governance/src/bin/governance-check.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/bin/governance-check.rs\",\n    \"sha256\": \"21696870fda78f959140014b9beae23f840cf39b23be7f330a69534628dcfd1b\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=11, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=12, cognitive_upper_bound=74, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/governance/src/bin/governance-check.rs\",\n      \"sha256\": \"21696870fda78f959140014b9beae23f840cf39b23be7f330a69534628dcfd1b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=567, methods=38, public_symbols=0).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 74,\n    \"file_max_ccn\": 12,\n    \"file_nloc\": 567,\n    \"max_nesting\": 3,\n    \"own_tests\": 11,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/bin/governance-check.rs",
+          "sha256": "21696870fda78f959140014b9beae23f840cf39b23be7f330a69534628dcfd1b"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=11, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=12, cognitive_upper_bound=74, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/governance/src/bin/governance-check.rs",
+            "sha256": "21696870fda78f959140014b9beae23f840cf39b23be7f330a69534628dcfd1b"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=567, methods=38, public_symbols=0).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 74,
+          "file_max_ccn": 12,
+          "file_nloc": 567,
+          "max_nesting": 3,
+          "own_tests": 11
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "88f751b3b061c18508ccb67d2831faa5e86428744a40f74777eff94650e1219f"
+    },
+    {
+      "bytes": 1613,
+      "original_paths": [
+        "code/rust/src/governance/src/bin/governance-check.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/bin/governance-check.rs\",\n    \"sha256\": \"5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=11, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=11, eff_ccn=11, cognitive_upper_bound=13, max_nesting=5 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/governance/src/bin/governance-check.rs\",\n      \"sha256\": \"5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=555, methods=38, public_symbols=0).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 13,\n    \"file_max_ccn\": 11,\n    \"file_nloc\": 555,\n    \"max_nesting\": 5,\n    \"own_tests\": 11\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/bin/governance-check.rs",
+          "sha256": "5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=11, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=11, eff_ccn=11, cognitive_upper_bound=13, max_nesting=5 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/governance/src/bin/governance-check.rs",
+            "sha256": "5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=555, methods=38, public_symbols=0).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 13,
+          "file_max_ccn": 11,
+          "file_nloc": 555,
+          "max_nesting": 5,
+          "own_tests": 11
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "cfe6b8c6fec6956a851c2be571c100c7537060e70fe192406203ad4997a76e5f"
+    },
+    {
+      "bytes": 1601,
+      "original_paths": [
+        "code/rust/src/governance/src/bin/governance-check.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/bin/governance-check.rs\",\n    \"sha256\": \"5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=11, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=12, cognitive_upper_bound=74, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/governance/src/bin/governance-check.rs\",\n      \"sha256\": \"5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=555, methods=38, public_symbols=0).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 74,\n    \"file_max_ccn\": 12,\n    \"file_nloc\": 555,\n    \"max_nesting\": 3,\n    \"own_tests\": 11\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/bin/governance-check.rs",
+          "sha256": "5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=11, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=12, cognitive_upper_bound=74, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/governance/src/bin/governance-check.rs",
+            "sha256": "5d75a41bf1aa1cf4f290aa2cf7e0f0bff6945db7c17999be769cfdd665648370"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=555, methods=38, public_symbols=0).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 74,
+          "file_max_ccn": 12,
+          "file_nloc": 555,
+          "max_nesting": 3,
+          "own_tests": 11
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "853b2a897f8c28ff6720af28ab7c0447b6157f03e09ee1c326d2a52814b5a295"
     }
   ]
 }

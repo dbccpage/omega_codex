@@ -1,0 +1,430 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/FiniteWignerSimilarity.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/FiniteWignerSimilarity.lean",
+      "sha256": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:FiniteWignerSimilarity",
+    "symbols": [
+      "Unitary",
+      "unitary_iff_similarity_one",
+      "Unitary.ip_mulVec",
+      "Unitary.mul_conjTranspose",
+      "qsmul_eq_smul",
+      "conjTranspose_gsmul",
+      "similarity_of_unitary",
+      "unitary_of_norm",
+      "exists_unitary_iff",
+      "norm_iff_sum_two_sq",
+      "three_dvd_of_sq_add_sq",
+      "descent_three",
+      "int_sq_add_sq_eq_three_mul_sq",
+      "three_not_sum_two_sq",
+      "three_not_norm",
+      "mulVec_e_apply",
+      "eq_smul_one_of_rays",
+      "mulVec_e_eq_zero_of_antilinear_rays",
+      "F3",
+      "F3_apply_00",
+      "F3_apply_01",
+      "F3_apply_10",
+      "F3_apply_11",
+      "F3_similarity",
+      "F3_tpPreserving",
+      "F3_mulVec_e_ne_zero",
+      "F3_not_induced_by_unitary",
+      "F3_not_induced_by_antiunitary",
+      "permMatrix",
+      "permMatrix_apply",
+      "permMatrix_mulVec",
+      "permMatrix_unitary",
+      "permMatrix_ip",
+      "tpPreserving_iff_born",
+      "Unitary.vnorm_mulVec",
+      "similarity_hf_one_mulVec"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/FiniteWignerSimilarity.lean at sha256 1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/FiniteWignerSimilarity.lean",
+        "sha256": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e"
+      },
+      {
+        "path": "lean4/FiniteWignerSimilarity.lean.doc.yaml",
+        "sha256": "359ee62d0e2b514db1d2cd24e1b96a9cca18fe8455cef9593a9f3bd482160fc7"
+      }
+    ]
+  },
+  "current_contract": "3432c7896b65d424766973c21439b0b99a810b99b56e060869b221b699b87fba",
+  "current_scoring": "9c753c207c8b4cd0ebed2f8ba8d07b30c5a47d27e18dc8aebb512b97c037010c",
+  "contract_history": [
+    {
+      "sha256": "cdda9a2148670150c6e172fcb5745b62034e75988f776d9624a59143c719fcb6",
+      "bytes": 1481,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/FiniteWignerSimilarity.lean",
+        "source_sha256": "e6dc4cdc10c2a700cb0805d027c5dd14ce0151bf0aea6b2abd7cdb9d7b00374d",
+        "authority_effect": "None",
+        "contract_urn": "urn:finite-qm:pfp:finite-wigner:e6dc4cdc10c2a700cb08",
+        "symbols": [
+          "F3",
+          "F3_apply_00",
+          "F3_apply_01",
+          "F3_apply_10",
+          "F3_apply_11",
+          "F3_mulVec_e_ne_zero",
+          "F3_not_induced_by_antiunitary",
+          "F3_not_induced_by_unitary",
+          "F3_similarity",
+          "F3_tpPreserving",
+          "Unitary",
+          "Unitary.ip_mulVec",
+          "Unitary.mul_conjTranspose",
+          "Unitary.vnorm_mulVec",
+          "conjTranspose_gsmul",
+          "descent_three",
+          "eq_smul_one_of_rays",
+          "exists_unitary_iff",
+          "int_sq_add_sq_eq_three_mul_sq",
+          "mulVec_e_apply",
+          "mulVec_e_eq_zero_of_antilinear_rays",
+          "norm_iff_sum_two_sq",
+          "permMatrix",
+          "permMatrix_apply",
+          "permMatrix_ip",
+          "permMatrix_mulVec",
+          "permMatrix_unitary",
+          "qsmul_eq_smul",
+          "similarity_hf_one_mulVec",
+          "similarity_of_unitary",
+          "three_dvd_of_sq_add_sq",
+          "three_not_norm",
+          "three_not_sum_two_sq",
+          "tpPreserving_iff_born",
+          "unitary_iff_similarity_one",
+          "unitary_of_norm"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "boundaries": [
+          "Imports SectorFormHermitian only for the coordinate action permute of the sector permutations.",
+          "Exact arithmetic over Z, Q and Q(i)."
+        ],
+        "evidence": [
+          "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/FiniteWignerSimilarity.lean\nsource_sha256: e6dc4cdc10c2a700cb0805d027c5dd14ce0151bf0aea6b2abd7cdb9d7b00374d\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:finite-wigner:e6dc4cdc10c2a700cb08\nsymbols:\n- F3\n- F3_apply_00\n- F3_apply_01\n- F3_apply_10\n- F3_apply_11\n- F3_mulVec_e_ne_zero\n- F3_not_induced_by_antiunitary\n- F3_not_induced_by_unitary\n- F3_similarity\n- F3_tpPreserving\n- Unitary\n- Unitary.ip_mulVec\n- Unitary.mul_conjTranspose\n- Unitary.vnorm_mulVec\n- conjTranspose_gsmul\n- descent_three\n- eq_smul_one_of_rays\n- exists_unitary_iff\n- int_sq_add_sq_eq_three_mul_sq\n- mulVec_e_apply\n- mulVec_e_eq_zero_of_antilinear_rays\n- norm_iff_sum_two_sq\n- permMatrix\n- permMatrix_apply\n- permMatrix_ip\n- permMatrix_mulVec\n- permMatrix_unitary\n- qsmul_eq_smul\n- similarity_hf_one_mulVec\n- similarity_of_unitary\n- three_dvd_of_sq_add_sq\n- three_not_norm\n- three_not_sum_two_sq\n- tpPreserving_iff_born\n- unitary_iff_similarity_one\n- unitary_of_norm\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Imports SectorFormHermitian only for the coordinate action permute of the sector permutations.\n- Exact arithmetic over Z, Q and Q(i).\nevidence:\n- dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md\n",
+      "original_paths": [
+        "lean4/FiniteWignerSimilarity.lean.contract.yaml"
+      ]
+    },
+    {
+      "sha256": "8f52cc46c95739355717c1fd564597728ae724f3d578a6f7f8bcfd3bc9abdfb9",
+      "bytes": 1481,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/FiniteWignerSimilarity.lean",
+        "source_sha256": "d4244d574e5710133144d985426b646c1f7ed4d18ffc489d6f1605be5483cb37",
+        "authority_effect": "None",
+        "contract_urn": "urn:finite-qm:pfp:finite-wigner:d4244d574e5710133144",
+        "symbols": [
+          "F3",
+          "F3_apply_00",
+          "F3_apply_01",
+          "F3_apply_10",
+          "F3_apply_11",
+          "F3_mulVec_e_ne_zero",
+          "F3_not_induced_by_antiunitary",
+          "F3_not_induced_by_unitary",
+          "F3_similarity",
+          "F3_tpPreserving",
+          "Unitary",
+          "Unitary.ip_mulVec",
+          "Unitary.mul_conjTranspose",
+          "Unitary.vnorm_mulVec",
+          "conjTranspose_gsmul",
+          "descent_three",
+          "eq_smul_one_of_rays",
+          "exists_unitary_iff",
+          "int_sq_add_sq_eq_three_mul_sq",
+          "mulVec_e_apply",
+          "mulVec_e_eq_zero_of_antilinear_rays",
+          "norm_iff_sum_two_sq",
+          "permMatrix",
+          "permMatrix_apply",
+          "permMatrix_ip",
+          "permMatrix_mulVec",
+          "permMatrix_unitary",
+          "qsmul_eq_smul",
+          "similarity_hf_one_mulVec",
+          "similarity_of_unitary",
+          "three_dvd_of_sq_add_sq",
+          "three_not_norm",
+          "three_not_sum_two_sq",
+          "tpPreserving_iff_born",
+          "unitary_iff_similarity_one",
+          "unitary_of_norm"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "boundaries": [
+          "Imports SectorFormHermitian only for the coordinate action permute of the sector permutations.",
+          "Exact arithmetic over Z, Q and Q(i)."
+        ],
+        "evidence": [
+          "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/FiniteWignerSimilarity.lean\nsource_sha256: d4244d574e5710133144d985426b646c1f7ed4d18ffc489d6f1605be5483cb37\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:finite-wigner:d4244d574e5710133144\nsymbols:\n- F3\n- F3_apply_00\n- F3_apply_01\n- F3_apply_10\n- F3_apply_11\n- F3_mulVec_e_ne_zero\n- F3_not_induced_by_antiunitary\n- F3_not_induced_by_unitary\n- F3_similarity\n- F3_tpPreserving\n- Unitary\n- Unitary.ip_mulVec\n- Unitary.mul_conjTranspose\n- Unitary.vnorm_mulVec\n- conjTranspose_gsmul\n- descent_three\n- eq_smul_one_of_rays\n- exists_unitary_iff\n- int_sq_add_sq_eq_three_mul_sq\n- mulVec_e_apply\n- mulVec_e_eq_zero_of_antilinear_rays\n- norm_iff_sum_two_sq\n- permMatrix\n- permMatrix_apply\n- permMatrix_ip\n- permMatrix_mulVec\n- permMatrix_unitary\n- qsmul_eq_smul\n- similarity_hf_one_mulVec\n- similarity_of_unitary\n- three_dvd_of_sq_add_sq\n- three_not_norm\n- three_not_sum_two_sq\n- tpPreserving_iff_born\n- unitary_iff_similarity_one\n- unitary_of_norm\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Imports SectorFormHermitian only for the coordinate action permute of the sector permutations.\n- Exact arithmetic over Z, Q and Q(i).\nevidence:\n- dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md\n",
+      "original_paths": [
+        "lean4/FiniteWignerSimilarity.lean.contract.yaml"
+      ]
+    },
+    {
+      "sha256": "3432c7896b65d424766973c21439b0b99a810b99b56e060869b221b699b87fba",
+      "bytes": 2119,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/FiniteWignerSimilarity.lean",
+          "sha256": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:FiniteWignerSimilarity",
+        "symbols": [
+          "Unitary",
+          "unitary_iff_similarity_one",
+          "Unitary.ip_mulVec",
+          "Unitary.mul_conjTranspose",
+          "qsmul_eq_smul",
+          "conjTranspose_gsmul",
+          "similarity_of_unitary",
+          "unitary_of_norm",
+          "exists_unitary_iff",
+          "norm_iff_sum_two_sq",
+          "three_dvd_of_sq_add_sq",
+          "descent_three",
+          "int_sq_add_sq_eq_three_mul_sq",
+          "three_not_sum_two_sq",
+          "three_not_norm",
+          "mulVec_e_apply",
+          "eq_smul_one_of_rays",
+          "mulVec_e_eq_zero_of_antilinear_rays",
+          "F3",
+          "F3_apply_00",
+          "F3_apply_01",
+          "F3_apply_10",
+          "F3_apply_11",
+          "F3_similarity",
+          "F3_tpPreserving",
+          "F3_mulVec_e_ne_zero",
+          "F3_not_induced_by_unitary",
+          "F3_not_induced_by_antiunitary",
+          "permMatrix",
+          "permMatrix_apply",
+          "permMatrix_mulVec",
+          "permMatrix_unitary",
+          "permMatrix_ip",
+          "tpPreserving_iff_born",
+          "Unitary.vnorm_mulVec",
+          "similarity_hf_one_mulVec"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/FiniteWignerSimilarity.lean at sha256 1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/FiniteWignerSimilarity.lean",
+            "sha256": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e"
+          },
+          {
+            "path": "lean4/FiniteWignerSimilarity.lean.doc.yaml",
+            "sha256": "359ee62d0e2b514db1d2cd24e1b96a9cca18fe8455cef9593a9f3bd482160fc7"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/FiniteWignerSimilarity.lean\",\n    \"sha256\": \"1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:FiniteWignerSimilarity\",\n  \"symbols\": [\n    \"Unitary\",\n    \"unitary_iff_similarity_one\",\n    \"Unitary.ip_mulVec\",\n    \"Unitary.mul_conjTranspose\",\n    \"qsmul_eq_smul\",\n    \"conjTranspose_gsmul\",\n    \"similarity_of_unitary\",\n    \"unitary_of_norm\",\n    \"exists_unitary_iff\",\n    \"norm_iff_sum_two_sq\",\n    \"three_dvd_of_sq_add_sq\",\n    \"descent_three\",\n    \"int_sq_add_sq_eq_three_mul_sq\",\n    \"three_not_sum_two_sq\",\n    \"three_not_norm\",\n    \"mulVec_e_apply\",\n    \"eq_smul_one_of_rays\",\n    \"mulVec_e_eq_zero_of_antilinear_rays\",\n    \"F3\",\n    \"F3_apply_00\",\n    \"F3_apply_01\",\n    \"F3_apply_10\",\n    \"F3_apply_11\",\n    \"F3_similarity\",\n    \"F3_tpPreserving\",\n    \"F3_mulVec_e_ne_zero\",\n    \"F3_not_induced_by_unitary\",\n    \"F3_not_induced_by_antiunitary\",\n    \"permMatrix\",\n    \"permMatrix_apply\",\n    \"permMatrix_mulVec\",\n    \"permMatrix_unitary\",\n    \"permMatrix_ip\",\n    \"tpPreserving_iff_born\",\n    \"Unitary.vnorm_mulVec\",\n    \"similarity_hf_one_mulVec\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/FiniteWignerSimilarity.lean at sha256 1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/FiniteWignerSimilarity.lean\",\n      \"sha256\": \"1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e\"\n    },\n    {\n      \"path\": \"lean4/FiniteWignerSimilarity.lean.doc.yaml\",\n      \"sha256\": \"359ee62d0e2b514db1d2cd24e1b96a9cca18fe8455cef9593a9f3bd482160fc7\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/FiniteWignerSimilarity.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "8a714f74341a763f37f713542d0f62025485a788c2cb70229ea5aa3c932ea300",
+      "bytes": 920,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/FiniteWignerSimilarity.lean",
+        "source_sha256": "e6dc4cdc10c2a700cb0805d027c5dd14ce0151bf0aea6b2abd7cdb9d7b00374d",
+        "authority_effect": "None",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "capability_level": null,
+        "engineering_grade": null,
+        "composite_score": null,
+        "assessment_status": "formal_scoring_not_performed",
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "evidence": [
+          "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/FiniteWignerSimilarity.lean\nsource_sha256: e6dc4cdc10c2a700cb0805d027c5dd14ce0151bf0aea6b2abd7cdb9d7b00374d\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md\n",
+      "original_paths": [
+        "lean4/FiniteWignerSimilarity.lean.score.yaml"
+      ]
+    },
+    {
+      "sha256": "413551824b757203e981bc6e16a07c5d9e6fd0deae108ce7cb737c7f01cf4dac",
+      "bytes": 920,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/FiniteWignerSimilarity.lean",
+        "source_sha256": "d4244d574e5710133144d985426b646c1f7ed4d18ffc489d6f1605be5483cb37",
+        "authority_effect": "None",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "capability_level": null,
+        "engineering_grade": null,
+        "composite_score": null,
+        "assessment_status": "formal_scoring_not_performed",
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "evidence": [
+          "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/FiniteWignerSimilarity.lean\nsource_sha256: d4244d574e5710133144d985426b646c1f7ed4d18ffc489d6f1605be5483cb37\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md\n",
+      "original_paths": [
+        "lean4/FiniteWignerSimilarity.lean.score.yaml"
+      ]
+    },
+    {
+      "sha256": "9c753c207c8b4cd0ebed2f8ba8d07b30c5a47d27e18dc8aebb512b97c037010c",
+      "bytes": 1307,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/FiniteWignerSimilarity.lean",
+          "sha256": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 474,
+          "size_bytes": 20991,
+          "theorem_count": 33,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 36
+        },
+        "evidence": [
+          {
+            "path": "lean4/FiniteWignerSimilarity.lean",
+            "sha256": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e"
+          },
+          {
+            "path": "lean4/FiniteWignerSimilarity.lean.doc.yaml",
+            "sha256": "359ee62d0e2b514db1d2cd24e1b96a9cca18fe8455cef9593a9f3bd482160fc7"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/FiniteWignerSimilarity.lean\",\n    \"sha256\": \"1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 474,\n    \"size_bytes\": 20991,\n    \"theorem_count\": 33,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 36\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/FiniteWignerSimilarity.lean\",\n      \"sha256\": \"1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e\"\n    },\n    {\n      \"path\": \"lean4/FiniteWignerSimilarity.lean.doc.yaml\",\n      \"sha256\": \"359ee62d0e2b514db1d2cd24e1b96a9cca18fe8455cef9593a9f3bd482160fc7\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/FiniteWignerSimilarity.lean"
+      ]
+    }
+  ],
+  "legacy_paths": {
+    "lean4/FiniteWignerSimilarity.lean.contract.yaml": "8f52cc46c95739355717c1fd564597728ae724f3d578a6f7f8bcfd3bc9abdfb9",
+    "lean4/FiniteWignerSimilarity.lean.score.yaml": "413551824b757203e981bc6e16a07c5d9e6fd0deae108ce7cb737c7f01cf4dac"
+  },
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "assurance": "Storage migration only; imported grades and claims are not independently verified or promoted."
+}

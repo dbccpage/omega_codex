@@ -1,0 +1,188 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/ooutwire_primitives/src/canonical.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/ooutwire_primitives/src/canonical.rs",
+      "sha256": "7c8c22a7146b0cadc9f5df93dd26597cad5047a2da290131f6fe6a218c57a53b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-canonical.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Primitive — **canonical key**: `⌊Γ⌋`, and `≅` defined as equal keys. Crate boundary: coda-iso. Source: `iso.py::canonical`, `canonical_witness`, `canonical_bruteforce`, `find_iso`, `_refine`,...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "PERM_BUDGET",
+      "IsoBudgetError",
+      "refine",
+      "canonical_witness",
+      "canonical",
+      "try_canonical",
+      "canonical_bruteforce",
+      "portable_key_v1",
+      "PortableKeyError",
+      "encode_structural_key_v1",
+      "decode_portable_key_v1",
+      "isomorphic",
+      "find_iso",
+      "try_find_iso",
+      "checked_invariant_2334e088",
+      "fmt",
+      "rank",
+      "class_perms",
+      "perm_count",
+      "is_strictly_sorted",
+      "is_valid_portable_instance",
+      "validate_portable_key",
+      "write_portable_word",
+      "write_portable_slice",
+      "write_portable_insts",
+      "write_portable_reqs",
+      "from_input",
+      "remaining",
+      "word",
+      "counted",
+      "read_insts",
+      "read_reqs",
+      "population",
+      "the_key_is_invariant_under_every_renaming",
+      "refined_key_equality_agrees_with_brute_force",
+      "find_iso_returns_a_verified_witness_exactly_when_isomorphic",
+      "the_budget_raises_rather_than_truncating",
+      "portable_keys_preserve_renaming_and_refuse_exhaustion",
+      "portable_wire_boundaries_and_malformed_inputs"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2158,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/src/canonical.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/src/canonical.rs\",\n    \"sha256\": \"7c8c22a7146b0cadc9f5df93dd26597cad5047a2da290131f6fe6a218c57a53b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-canonical.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Primitive — **canonical key**: `⌊Γ⌋`, and `≅` defined as equal keys. Crate boundary: coda-iso. Source: `iso.py::canonical`, `canonical_witness`, `canonical_bruteforce`, `find_iso`, `_refine`,...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"PERM_BUDGET\",\n    \"IsoBudgetError\",\n    \"refine\",\n    \"canonical_witness\",\n    \"canonical\",\n    \"try_canonical\",\n    \"canonical_bruteforce\",\n    \"portable_key_v1\",\n    \"PortableKeyError\",\n    \"encode_structural_key_v1\",\n    \"decode_portable_key_v1\",\n    \"isomorphic\",\n    \"find_iso\",\n    \"try_find_iso\",\n    \"checked_invariant_2334e088\",\n    \"fmt\",\n    \"rank\",\n    \"class_perms\",\n    \"perm_count\",\n    \"is_strictly_sorted\",\n    \"is_valid_portable_instance\",\n    \"validate_portable_key\",\n    \"write_portable_word\",\n    \"write_portable_slice\",\n    \"write_portable_insts\",\n    \"write_portable_reqs\",\n    \"from_input\",\n    \"remaining\",\n    \"word\",\n    \"counted\",\n    \"read_insts\",\n    \"read_reqs\",\n    \"population\",\n    \"the_key_is_invariant_under_every_renaming\",\n    \"refined_key_equality_agrees_with_brute_force\",\n    \"find_iso_returns_a_verified_witness_exactly_when_isomorphic\",\n    \"the_budget_raises_rather_than_truncating\",\n    \"portable_keys_preserve_renaming_and_refuse_exhaustion\",\n    \"portable_wire_boundaries_and_malformed_inputs\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/src/canonical.rs",
+          "sha256": "7c8c22a7146b0cadc9f5df93dd26597cad5047a2da290131f6fe6a218c57a53b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-canonical.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Primitive — **canonical key**: `⌊Γ⌋`, and `≅` defined as equal keys. Crate boundary: coda-iso. Source: `iso.py::canonical`, `canonical_witness`, `canonical_bruteforce`, `find_iso`, `_refine`,...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "PERM_BUDGET",
+          "IsoBudgetError",
+          "refine",
+          "canonical_witness",
+          "canonical",
+          "try_canonical",
+          "canonical_bruteforce",
+          "portable_key_v1",
+          "PortableKeyError",
+          "encode_structural_key_v1",
+          "decode_portable_key_v1",
+          "isomorphic",
+          "find_iso",
+          "try_find_iso",
+          "checked_invariant_2334e088",
+          "fmt",
+          "rank",
+          "class_perms",
+          "perm_count",
+          "is_strictly_sorted",
+          "is_valid_portable_instance",
+          "validate_portable_key",
+          "write_portable_word",
+          "write_portable_slice",
+          "write_portable_insts",
+          "write_portable_reqs",
+          "from_input",
+          "remaining",
+          "word",
+          "counted",
+          "read_insts",
+          "read_reqs",
+          "population",
+          "the_key_is_invariant_under_every_renaming",
+          "refined_key_equality_agrees_with_brute_force",
+          "find_iso_returns_a_verified_witness_exactly_when_isomorphic",
+          "the_budget_raises_rather_than_truncating",
+          "portable_keys_preserve_renaming_and_refuse_exhaustion",
+          "portable_wire_boundaries_and_malformed_inputs"
+        ]
+      },
+      "sha256": "4cfdc6c9f44b20ff36278e2feec410eb8be8045e1f2523b21f197389fc016061"
+    }
+  ],
+  "current_contract": "4cfdc6c9f44b20ff36278e2feec410eb8be8045e1f2523b21f197389fc016061",
+  "current_scoring": "771fd028344ce7eacd906c6ec2d9209a0b306ddb0cede3949f6405f9c8035422",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1510,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/src/canonical.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/src/canonical.rs\",\n    \"sha256\": \"7c8c22a7146b0cadc9f5df93dd26597cad5047a2da290131f6fe6a218c57a53b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=63, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/ooutwire_primitives/src/canonical.rs\",\n      \"sha256\": \"7c8c22a7146b0cadc9f5df93dd26597cad5047a2da290131f6fe6a218c57a53b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/src/canonical.rs",
+          "sha256": "7c8c22a7146b0cadc9f5df93dd26597cad5047a2da290131f6fe6a218c57a53b"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=63, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/ooutwire_primitives/src/canonical.rs",
+            "sha256": "7c8c22a7146b0cadc9f5df93dd26597cad5047a2da290131f6fe6a218c57a53b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "771fd028344ce7eacd906c6ec2d9209a0b306ddb0cede3949f6405f9c8035422"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/graph.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/graph.rs",
+      "sha256": "1ae8a80bea26da530a412ee1ab347560f5c23a833c06d2b1eb950ab10fb6d32a"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-graph.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Graphs with oriented edges: reading, the breadth-first forest, fundamental cycles, and rational values on edges and vertices. AuthorityEffect: None. Contract: urn:pfp-operads:graph-tests:v1",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "graph",
+      "unread",
+      "q",
+      "whole",
+      "vertices_are_numbered_in_the_order_the_edges_name_them",
+      "a_graph_of_named_pairs_is_the_graph_read_from_the_same_pairs",
+      "an_empty_edge_list_is_a_graph_with_nothing_in_it",
+      "a_vertex_may_be_any_exact_integer",
+      "only_a_list_of_pairs_of_exact_integers_is_a_graph",
+      "a_graph_is_numbered_when_its_names_are_zero_up_to_the_vertex_count",
+      "the_forest_takes_roots_in_vertex_order_and_neighbours_in_edge_order",
+      "the_forest_is_breadth_first",
+      "each_component_gets_its_own_root",
+      "a_loop_and_a_second_edge_between_two_vertices_are_chords",
+      "a_fundamental_cycle_is_its_chord_then_the_two_forest_paths",
+      "a_fundamental_cycle_leaves_out_the_forest_edges_both_paths_share",
+      "every_fundamental_cycle_closes",
+      "a_coboundary_is_head_less_tail_on_each_edge",
+      "a_potential_shorter_than_the_vertices_ends_in_zeros",
+      "the_forest_potential_is_zero_at_each_root_and_follows_the_forest",
+      "a_potential_follows_a_path_that_runs_deeper_than_one_edge",
+      "the_residual_is_what_the_coboundary_of_a_potential_leaves",
+      "values_shorter_than_the_edges_end_in_zeros",
+      "the_defect_is_zero_exactly_for_a_coboundary",
+      "a_walk_sum_counts_each_edge_with_its_sign",
+      "a_value_is_a_coboundary_exactly_when_every_fundamental_cycle_sums_to_zero"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2411,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/graph.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/graph.rs\",\n    \"sha256\": \"1ae8a80bea26da530a412ee1ab347560f5c23a833c06d2b1eb950ab10fb6d32a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-graph.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Graphs with oriented edges: reading, the breadth-first forest, fundamental cycles, and rational values on edges and vertices. AuthorityEffect: None. Contract: urn:pfp-operads:graph-tests:v1\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"graph\",\n    \"unread\",\n    \"q\",\n    \"whole\",\n    \"vertices_are_numbered_in_the_order_the_edges_name_them\",\n    \"a_graph_of_named_pairs_is_the_graph_read_from_the_same_pairs\",\n    \"an_empty_edge_list_is_a_graph_with_nothing_in_it\",\n    \"a_vertex_may_be_any_exact_integer\",\n    \"only_a_list_of_pairs_of_exact_integers_is_a_graph\",\n    \"a_graph_is_numbered_when_its_names_are_zero_up_to_the_vertex_count\",\n    \"the_forest_takes_roots_in_vertex_order_and_neighbours_in_edge_order\",\n    \"the_forest_is_breadth_first\",\n    \"each_component_gets_its_own_root\",\n    \"a_loop_and_a_second_edge_between_two_vertices_are_chords\",\n    \"a_fundamental_cycle_is_its_chord_then_the_two_forest_paths\",\n    \"a_fundamental_cycle_leaves_out_the_forest_edges_both_paths_share\",\n    \"every_fundamental_cycle_closes\",\n    \"a_coboundary_is_head_less_tail_on_each_edge\",\n    \"a_potential_shorter_than_the_vertices_ends_in_zeros\",\n    \"the_forest_potential_is_zero_at_each_root_and_follows_the_forest\",\n    \"a_potential_follows_a_path_that_runs_deeper_than_one_edge\",\n    \"the_residual_is_what_the_coboundary_of_a_potential_leaves\",\n    \"values_shorter_than_the_edges_end_in_zeros\",\n    \"the_defect_is_zero_exactly_for_a_coboundary\",\n    \"a_walk_sum_counts_each_edge_with_its_sign\",\n    \"a_value_is_a_coboundary_exactly_when_every_fundamental_cycle_sums_to_zero\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/graph.rs",
+          "sha256": "1ae8a80bea26da530a412ee1ab347560f5c23a833c06d2b1eb950ab10fb6d32a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-graph.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Graphs with oriented edges: reading, the breadth-first forest, fundamental cycles, and rational values on edges and vertices. AuthorityEffect: None. Contract: urn:pfp-operads:graph-tests:v1",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "graph",
+          "unread",
+          "q",
+          "whole",
+          "vertices_are_numbered_in_the_order_the_edges_name_them",
+          "a_graph_of_named_pairs_is_the_graph_read_from_the_same_pairs",
+          "an_empty_edge_list_is_a_graph_with_nothing_in_it",
+          "a_vertex_may_be_any_exact_integer",
+          "only_a_list_of_pairs_of_exact_integers_is_a_graph",
+          "a_graph_is_numbered_when_its_names_are_zero_up_to_the_vertex_count",
+          "the_forest_takes_roots_in_vertex_order_and_neighbours_in_edge_order",
+          "the_forest_is_breadth_first",
+          "each_component_gets_its_own_root",
+          "a_loop_and_a_second_edge_between_two_vertices_are_chords",
+          "a_fundamental_cycle_is_its_chord_then_the_two_forest_paths",
+          "a_fundamental_cycle_leaves_out_the_forest_edges_both_paths_share",
+          "every_fundamental_cycle_closes",
+          "a_coboundary_is_head_less_tail_on_each_edge",
+          "a_potential_shorter_than_the_vertices_ends_in_zeros",
+          "the_forest_potential_is_zero_at_each_root_and_follows_the_forest",
+          "a_potential_follows_a_path_that_runs_deeper_than_one_edge",
+          "the_residual_is_what_the_coboundary_of_a_potential_leaves",
+          "values_shorter_than_the_edges_end_in_zeros",
+          "the_defect_is_zero_exactly_for_a_coboundary",
+          "a_walk_sum_counts_each_edge_with_its_sign",
+          "a_value_is_a_coboundary_exactly_when_every_fundamental_cycle_sums_to_zero"
+        ]
+      },
+      "sha256": "5c428a70e13f2ba53042b164232b8703e675e011a699fa96eb651dbd4b2bc5bb"
+    }
+  ],
+  "current_contract": "5c428a70e13f2ba53042b164232b8703e675e011a699fa96eb651dbd4b2bc5bb",
+  "current_scoring": "be290709a55f77ffa34dfc0f7c965e4330339cd43bcb059cc849970f67c4929e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1522,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/graph.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/graph.rs\",\n    \"sha256\": \"1ae8a80bea26da530a412ee1ab347560f5c23a833c06d2b1eb950ab10fb6d32a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=22 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=0, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/graph.rs\",\n      \"sha256\": \"1ae8a80bea26da530a412ee1ab347560f5c23a833c06d2b1eb950ab10fb6d32a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/graph.rs",
+          "sha256": "1ae8a80bea26da530a412ee1ab347560f5c23a833c06d2b1eb950ab10fb6d32a"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=22 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=0, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/graph.rs",
+            "sha256": "1ae8a80bea26da530a412ee1ab347560f5c23a833c06d2b1eb950ab10fb6d32a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "be290709a55f77ffa34dfc0f7c965e4330339cd43bcb059cc849970f67c4929e"
+    }
+  ]
+}

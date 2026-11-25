@@ -1,0 +1,211 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean",
+      "sha256": "df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgWdpGrowthNoRepair",
+    "symbols": [
+      "contract.pg_wdp_growth_no_repair."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean at sha256 df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean",
+        "sha256": "df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "40f2b1a3aef58533fef1c8eae4b99bb11047d55eb2f0d999bf767b323dccdb22",
+      "bytes": 1993,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pg_wdp_growth_no_repair.lean",
+          "sha256": "df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/pg_wdp_growth_no_repair",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pg_wdp_growth_no_repair.«QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone»",
+          "contract.pg_wdp_growth_no_repair.«QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1»",
+          "contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.phi_restrict_le»",
+          "contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.phi_growth_not_lower»",
+          "contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.phi_le_unrepaired»",
+          "contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.phi_attach_iff»",
+          "contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.gamma2_attach»",
+          "contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.gamma2_attach_ge»",
+          "contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.closed_attach»",
+          "contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.gamma2_repair»",
+          "contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.triangle_row_closed»",
+          "contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.incompatible_d0_instance»",
+          "contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.rescaled_weights_instance»",
+          "contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.nonmonotone_norm_instance»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pg_wdp_growth_no_repair.lean\",\n    \"sha256\": \"df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/pg_wdp_growth_no_repair\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pg_wdp_growth_no_repair.«QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone»\",\n    \"contract.pg_wdp_growth_no_repair.«QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1»\",\n    \"contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.phi_restrict_le»\",\n    \"contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.phi_growth_not_lower»\",\n    \"contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.phi_le_unrepaired»\",\n    \"contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.phi_attach_iff»\",\n    \"contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.gamma2_attach»\",\n    \"contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.gamma2_attach_ge»\",\n    \"contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.closed_attach»\",\n    \"contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.gamma2_repair»\",\n    \"contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.triangle_row_closed»\",\n    \"contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.incompatible_d0_instance»\",\n    \"contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.rescaled_weights_instance»\",\n    \"contract.pg_wdp_growth_no_repair.«WdpGrowthNoRepair.nonmonotone_norm_instance»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pg_wdp_growth_no_repair.lean"
+      ]
+    },
+    {
+      "sha256": "8bf6afe606360449f2aeef0d065236f422c295f813945dcd3b93fa39f2ec3b49",
+      "bytes": 1168,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean",
+          "sha256": "df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgWdpGrowthNoRepair",
+        "symbols": [
+          "contract.pg_wdp_growth_no_repair."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean at sha256 df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean",
+            "sha256": "df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean\",\n    \"sha256\": \"df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:PgWdpGrowthNoRepair\",\n  \"symbols\": [\n    \"contract.pg_wdp_growth_no_repair.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean at sha256 df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean\",\n      \"sha256\": \"df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean"
+      ]
+    }
+  ],
+  "current_contract": "8bf6afe606360449f2aeef0d065236f422c295f813945dcd3b93fa39f2ec3b49",
+  "current_scoring": "39c34cf92cfc5b13cfba733e7df0b4dde5362ea3644c8c5e57c77c3bc503f157",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "a82c7eae8837c7a790768a95a846435bfacee5ffc30191dd1935177222ee4736",
+      "bytes": 861,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pg_wdp_growth_no_repair.lean",
+          "sha256": "df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 155,
+          "size_bytes": 8356,
+          "sorry_count": 14,
+          "theorem_count": 14
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pg_wdp_growth_no_repair.lean\",\n    \"sha256\": \"df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 155,\n    \"size_bytes\": 8356,\n    \"sorry_count\": 14,\n    \"theorem_count\": 14\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pg_wdp_growth_no_repair.lean"
+      ]
+    },
+    {
+      "sha256": "39c34cf92cfc5b13cfba733e7df0b4dde5362ea3644c8c5e57c77c3bc503f157",
+      "bytes": 1223,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean",
+          "sha256": "df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L3E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 155,
+          "size_bytes": 8356,
+          "theorem_count": 14,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean",
+            "sha256": "df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean\",\n    \"sha256\": \"df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 155,\n    \"size_bytes\": 8356,\n    \"theorem_count\": 14,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean\",\n      \"sha256\": \"df50c9a599d13e6b696b141a197d00a94d95874a28192b1b48e9aa6646efb47f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgWdpGrowthNoRepair.lean"
+      ]
+    }
+  ]
+}

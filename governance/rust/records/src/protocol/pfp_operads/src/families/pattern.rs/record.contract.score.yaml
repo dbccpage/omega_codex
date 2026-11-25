@@ -1,0 +1,184 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/src/families/pattern.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/src/families/pattern.rs",
+      "sha256": "a170e7c2d10ac009f14045eb12dbcce4500913e612c3cca2c5d82092a760c8dd"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-pattern.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The detector-pattern dialect: which patterns a rule may use, and how one is matched. AuthorityEffect: None. Contract: urn:pfp-operads:families-pattern:v1 A detector rule carries a regular expr...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_LENGTH",
+      "MAX_BOUND",
+      "MAX_PRODUCT",
+      "Rejected",
+      "is_space",
+      "Pattern",
+      "Hit",
+      "compile",
+      "read",
+      "written",
+      "same",
+      "assemble",
+      "unique",
+      "refused",
+      "unread",
+      "peek",
+      "take",
+      "eat",
+      "alternatives",
+      "sequence",
+      "group",
+      "digits",
+      "braces",
+      "escape",
+      "point",
+      "hex",
+      "set_atom",
+      "set",
+      "item",
+      "repeat",
+      "multiply",
+      "admit",
+      "narrowest",
+      "written_point",
+      "written_item",
+      "write_nodes",
+      "find"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1641,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/families/pattern.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/families/pattern.rs\",\n    \"sha256\": \"a170e7c2d10ac009f14045eb12dbcce4500913e612c3cca2c5d82092a760c8dd\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-pattern.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The detector-pattern dialect: which patterns a rule may use, and how one is matched. AuthorityEffect: None. Contract: urn:pfp-operads:families-pattern:v1 A detector rule carries a regular expr...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_LENGTH\",\n    \"MAX_BOUND\",\n    \"MAX_PRODUCT\",\n    \"Rejected\",\n    \"is_space\",\n    \"Pattern\",\n    \"Hit\",\n    \"compile\",\n    \"read\",\n    \"written\",\n    \"same\",\n    \"assemble\",\n    \"unique\",\n    \"refused\",\n    \"unread\",\n    \"peek\",\n    \"take\",\n    \"eat\",\n    \"alternatives\",\n    \"sequence\",\n    \"group\",\n    \"digits\",\n    \"braces\",\n    \"escape\",\n    \"point\",\n    \"hex\",\n    \"set_atom\",\n    \"set\",\n    \"item\",\n    \"repeat\",\n    \"multiply\",\n    \"admit\",\n    \"narrowest\",\n    \"written_point\",\n    \"written_item\",\n    \"write_nodes\",\n    \"find\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/families/pattern.rs",
+          "sha256": "a170e7c2d10ac009f14045eb12dbcce4500913e612c3cca2c5d82092a760c8dd"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-pattern.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The detector-pattern dialect: which patterns a rule may use, and how one is matched. AuthorityEffect: None. Contract: urn:pfp-operads:families-pattern:v1 A detector rule carries a regular expr...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_LENGTH",
+          "MAX_BOUND",
+          "MAX_PRODUCT",
+          "Rejected",
+          "is_space",
+          "Pattern",
+          "Hit",
+          "compile",
+          "read",
+          "written",
+          "same",
+          "assemble",
+          "unique",
+          "refused",
+          "unread",
+          "peek",
+          "take",
+          "eat",
+          "alternatives",
+          "sequence",
+          "group",
+          "digits",
+          "braces",
+          "escape",
+          "point",
+          "hex",
+          "set_atom",
+          "set",
+          "item",
+          "repeat",
+          "multiply",
+          "admit",
+          "narrowest",
+          "written_point",
+          "written_item",
+          "write_nodes",
+          "find"
+        ]
+      },
+      "sha256": "2aaa4df9347138e072e05794240950b1fff343935f80f4f1f125ab39db5d9c1e"
+    }
+  ],
+  "current_contract": "2aaa4df9347138e072e05794240950b1fff343935f80f4f1f125ab39db5d9c1e",
+  "current_scoring": "3ecb1d38a551782075158b4e859f4fb6d7f852c6894cb1c4c116181f3988803e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1486,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/families/pattern.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/families/pattern.rs\",\n    \"sha256\": \"a170e7c2d10ac009f14045eb12dbcce4500913e612c3cca2c5d82092a760c8dd\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=13; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=25, cognitive_upper_bound=140, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/pattern.rs\",\n      \"sha256\": \"7077a6bf9bab2cc0724d627ddb81d29557e2cedf82a9e7a7953931ffdd7d201b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/families/pattern.rs",
+          "sha256": "a170e7c2d10ac009f14045eb12dbcce4500913e612c3cca2c5d82092a760c8dd"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=13; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=25, cognitive_upper_bound=140, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/pattern.rs",
+            "sha256": "7077a6bf9bab2cc0724d627ddb81d29557e2cedf82a9e7a7953931ffdd7d201b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "3ecb1d38a551782075158b4e859f4fb6d7f852c6894cb1c4c116181f3988803e"
+    }
+  ]
+}

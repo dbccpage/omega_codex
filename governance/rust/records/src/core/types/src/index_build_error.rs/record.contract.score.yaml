@@ -1,0 +1,128 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/index_build_error.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/index_build_error.rs",
+      "sha256": "f188eb1f851367a73d7223bfaee50d13d32562df5eb2b3c676310f4a98ce89e4"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-index_build_error.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module index_build_error.rs in crate engine_types.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "IndexBuildError",
+      "NamespaceAdmissionError",
+      "DisjointIndexIds",
+      "fmt",
+      "take_ids",
+      "try_admit",
+      "count",
+      "four_namespaces_can_share_no_identifier",
+      "one_identifier_in_two_namespaces_is_refused"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1178,
+      "original_paths": [
+        "code/rust/src/core/types/src/index_build_error.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/index_build_error.rs\",\n    \"sha256\": \"f188eb1f851367a73d7223bfaee50d13d32562df5eb2b3c676310f4a98ce89e4\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-index_build_error.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module index_build_error.rs in crate engine_types.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"IndexBuildError\",\n    \"NamespaceAdmissionError\",\n    \"DisjointIndexIds\",\n    \"fmt\",\n    \"take_ids\",\n    \"try_admit\",\n    \"count\",\n    \"four_namespaces_can_share_no_identifier\",\n    \"one_identifier_in_two_namespaces_is_refused\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/index_build_error.rs",
+          "sha256": "f188eb1f851367a73d7223bfaee50d13d32562df5eb2b3c676310f4a98ce89e4"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-index_build_error.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module index_build_error.rs in crate engine_types.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "IndexBuildError",
+          "NamespaceAdmissionError",
+          "DisjointIndexIds",
+          "fmt",
+          "take_ids",
+          "try_admit",
+          "count",
+          "four_namespaces_can_share_no_identifier",
+          "one_identifier_in_two_namespaces_is_refused"
+        ]
+      },
+      "sha256": "5fc8a0da75750a3c2e028e97b6bea2942548dccc943b3891d127c0028a812a5e"
+    }
+  ],
+  "current_contract": "5fc8a0da75750a3c2e028e97b6bea2942548dccc943b3891d127c0028a812a5e",
+  "current_scoring": "31bd307d2941da747c1e6b10d8830bd29d03253637d9de34e59216d77b414dcc",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1486,
+      "original_paths": [
+        "code/rust/src/core/types/src/index_build_error.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/index_build_error.rs\",\n    \"sha256\": \"f188eb1f851367a73d7223bfaee50d13d32562df5eb2b3c676310f4a98ce89e4\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=8, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/index_build_error.rs\",\n      \"sha256\": \"f188eb1f851367a73d7223bfaee50d13d32562df5eb2b3c676310f4a98ce89e4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/index_build_error.rs",
+          "sha256": "f188eb1f851367a73d7223bfaee50d13d32562df5eb2b3c676310f4a98ce89e4"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=8, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/index_build_error.rs",
+            "sha256": "f188eb1f851367a73d7223bfaee50d13d32562df5eb2b3c676310f4a98ce89e4"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "31bd307d2941da747c1e6b10d8830bd29d03253637d9de34e59216d77b414dcc"
+    }
+  ]
+}

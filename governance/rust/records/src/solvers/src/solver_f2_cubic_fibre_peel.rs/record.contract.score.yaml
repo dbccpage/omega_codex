@@ -1,0 +1,147 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs",
+      "sha256": "95ea252877987d8eb0bab87864d2d003e5002353e49b46337e1a934ff853874f"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:solvers:src:solver_f2_cubic_fibre_peel",
+    "evidence": [
+      {
+        "path": "code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs",
+        "sha256": "95ea252877987d8eb0bab87864d2d003e5002353e49b46337e1a934ff853874f"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Exact search over F2 for a linear map that lowers a cubic to degree two on every fibre. The input is the list of cubic monomials of a Boolean polynomial `p` on at most 64 variables. Terms of degree two or less do not change the answer and are not part of the input. A linear map `L` of rank `k` leave",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_VARIABLES",
+      "CubicFibreError",
+      "NoMapScope",
+      "NullKernelReceipt",
+      "CubicFibreOutcome",
+      "CubicFibreProblem",
+      "branch_bound"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1488,
+      "original_paths": [
+        "code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs\",\n    \"sha256\": \"95ea252877987d8eb0bab87864d2d003e5002353e49b46337e1a934ff853874f\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:solvers:src:solver_f2_cubic_fibre_peel\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact search over F2 for a linear map that lowers a cubic to degree two on every fibre. The input is the list of cubic monomials of a Boolean polynomial `p` on at most 64 variables. Terms of degree two or less do not change the answer and are not part of the input. A linear map `L` of rank `k` leave\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_VARIABLES\",\n    \"CubicFibreError\",\n    \"NoMapScope\",\n    \"NullKernelReceipt\",\n    \"CubicFibreOutcome\",\n    \"CubicFibreProblem\",\n    \"branch_bound\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs\",\n      \"sha256\": \"95ea252877987d8eb0bab87864d2d003e5002353e49b46337e1a934ff853874f\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs",
+          "sha256": "95ea252877987d8eb0bab87864d2d003e5002353e49b46337e1a934ff853874f"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:solvers:src:solver_f2_cubic_fibre_peel",
+        "evidence": [
+          {
+            "path": "code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs",
+            "sha256": "95ea252877987d8eb0bab87864d2d003e5002353e49b46337e1a934ff853874f"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact search over F2 for a linear map that lowers a cubic to degree two on every fibre. The input is the list of cubic monomials of a Boolean polynomial `p` on at most 64 variables. Terms of degree two or less do not change the answer and are not part of the input. A linear map `L` of rank `k` leave",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_VARIABLES",
+          "CubicFibreError",
+          "NoMapScope",
+          "NullKernelReceipt",
+          "CubicFibreOutcome",
+          "CubicFibreProblem",
+          "branch_bound"
+        ]
+      },
+      "sha256": "8f47d4c11995e2f2e76bc0ec96aaeca06584c4cf045c56ae9c1dc9b27d632b78"
+    }
+  ],
+  "current_contract": "8f47d4c11995e2f2e76bc0ec96aaeca06584c4cf045c56ae9c1dc9b27d632b78",
+  "current_scoring": "48e5283ed528ac3f7445967660aaab96475281f1ab069ec5ec9e41e0f2e67c20",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1648,
+      "original_paths": [
+        "code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs\",\n    \"sha256\": \"95ea252877987d8eb0bab87864d2d003e5002353e49b46337e1a934ff853874f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=14, cognitive_upper_bound=159, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs\",\n      \"sha256\": \"95ea252877987d8eb0bab87864d2d003e5002353e49b46337e1a934ff853874f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=598, methods=41, public_symbols=7).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 159,\n    \"file_max_ccn\": 14,\n    \"file_nloc\": 598,\n    \"max_nesting\": 4,\n    \"own_tests\": 4,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs",
+          "sha256": "95ea252877987d8eb0bab87864d2d003e5002353e49b46337e1a934ff853874f"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=14, cognitive_upper_bound=159, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/solvers/src/solver_f2_cubic_fibre_peel.rs",
+            "sha256": "95ea252877987d8eb0bab87864d2d003e5002353e49b46337e1a934ff853874f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=598, methods=41, public_symbols=7).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 159,
+          "file_max_ccn": 14,
+          "file_nloc": 598,
+          "max_nesting": 4,
+          "own_tests": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "48e5283ed528ac3f7445967660aaab96475281f1ab069ec5ec9e41e0f2e67c20"
+    }
+  ]
+}

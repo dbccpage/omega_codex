@@ -1,0 +1,134 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/binary_window_cost.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/binary_window_cost.rs",
+      "sha256": "10223a47dd9d94afdb241eaabb004ebddaa3b0b16aa8a1b7f58564e061fb9bef"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-binary_window_cost.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16117 (`BINARY-WINDOW-COST`). Finite census of `lean4/WitnessedDifference/BinaryWindowCost.lean`: `minimum_two_fields` (`ThreeReadings n ↔ 2 ≤ n`) and `invariant_alternating_face_zero`. Ta...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CENSUS_WIDTH_MAX",
+      "FACE_BOUND",
+      "pair_window_reading",
+      "words",
+      "padded_witness",
+      "padding_covers",
+      "reading_misses_a_label",
+      "invariant_alternating_only_at_zero",
+      "both_face_equations",
+      "widths_below_two_have_no_three_reading",
+      "pair_quotient_padding_covers_widths_two_through_sixteen",
+      "reflection_invariant_alternating_value_is_zero_on_the_census"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1483,
+      "original_paths": [
+        "code/rust/src/spine/succession/binary_window_cost.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/binary_window_cost.rs\",\n    \"sha256\": \"10223a47dd9d94afdb241eaabb004ebddaa3b0b16aa8a1b7f58564e061fb9bef\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-binary_window_cost.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16117 (`BINARY-WINDOW-COST`). Finite census of `lean4/WitnessedDifference/BinaryWindowCost.lean`: `minimum_two_fields` (`ThreeReadings n ↔ 2 ≤ n`) and `invariant_alternating_face_zero`. Ta...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CENSUS_WIDTH_MAX\",\n    \"FACE_BOUND\",\n    \"pair_window_reading\",\n    \"words\",\n    \"padded_witness\",\n    \"padding_covers\",\n    \"reading_misses_a_label\",\n    \"invariant_alternating_only_at_zero\",\n    \"both_face_equations\",\n    \"widths_below_two_have_no_three_reading\",\n    \"pair_quotient_padding_covers_widths_two_through_sixteen\",\n    \"reflection_invariant_alternating_value_is_zero_on_the_census\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/binary_window_cost.rs",
+          "sha256": "10223a47dd9d94afdb241eaabb004ebddaa3b0b16aa8a1b7f58564e061fb9bef"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-binary_window_cost.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16117 (`BINARY-WINDOW-COST`). Finite census of `lean4/WitnessedDifference/BinaryWindowCost.lean`: `minimum_two_fields` (`ThreeReadings n ↔ 2 ≤ n`) and `invariant_alternating_face_zero`. Ta...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CENSUS_WIDTH_MAX",
+          "FACE_BOUND",
+          "pair_window_reading",
+          "words",
+          "padded_witness",
+          "padding_covers",
+          "reading_misses_a_label",
+          "invariant_alternating_only_at_zero",
+          "both_face_equations",
+          "widths_below_two_have_no_three_reading",
+          "pair_quotient_padding_covers_widths_two_through_sixteen",
+          "reflection_invariant_alternating_value_is_zero_on_the_census"
+        ]
+      },
+      "sha256": "56e1ca47f1b5d98a50129aa86a555716bb1ca89d06b901a1c5cf55953b81aee2"
+    }
+  ],
+  "current_contract": "56e1ca47f1b5d98a50129aa86a555716bb1ca89d06b901a1c5cf55953b81aee2",
+  "current_scoring": "f154be14e84e0bc06f93b8e5b5cf5c99627a4136f1a86d6ae87e8bb5a43c2adb",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1504,
+      "original_paths": [
+        "code/rust/src/spine/succession/binary_window_cost.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/binary_window_cost.rs\",\n    \"sha256\": \"10223a47dd9d94afdb241eaabb004ebddaa3b0b16aa8a1b7f58564e061fb9bef\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=12, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/binary_window_cost.rs\",\n      \"sha256\": \"10223a47dd9d94afdb241eaabb004ebddaa3b0b16aa8a1b7f58564e061fb9bef\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/binary_window_cost.rs",
+          "sha256": "10223a47dd9d94afdb241eaabb004ebddaa3b0b16aa8a1b7f58564e061fb9bef"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=12, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/binary_window_cost.rs",
+            "sha256": "10223a47dd9d94afdb241eaabb004ebddaa3b0b16aa8a1b7f58564e061fb9bef"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "f154be14e84e0bc06f93b8e5b5cf5c99627a4136f1a86d6ae87e8bb5a43c2adb"
+    }
+  ]
+}

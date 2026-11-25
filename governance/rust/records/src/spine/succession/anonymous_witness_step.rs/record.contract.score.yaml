@@ -1,0 +1,152 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/anonymous_witness_step.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/anonymous_witness_step.rs",
+      "sha256": "1a33c1fdd4f0db0ece52581b0bf7f54a74a919d752f6de05060985746d0e8f0d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-anonymous_witness_step.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16118 (`ANONYMOUS-WITNESS-STEP`). Finite census of `lean4/WitnessedDifference/AnonymousWitnessStep.lean`: `swap_twice`, `fixed_of_third_site`, `no_new_observation`, and `bool_escape_ends`....",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CENSUS_SITES_MAX",
+      "RUN_STEPS_MAX",
+      "OBSERVATION_LABELS",
+      "swap",
+      "swap_twice_holds",
+      "has_third_site",
+      "identity",
+      "transposition",
+      "commutes_with_every_transposition",
+      "fixes_every_site",
+      "each_step",
+      "each_binary_observation",
+      "commuting_steps_fix_sites",
+      "run",
+      "observation_unchanged",
+      "observations_stay",
+      "bool_escape_ends",
+      "swap_twice_returns_the_point",
+      "commuting_step_with_a_third_site_fixes_every_site",
+      "observations_along_the_run_stay_at_the_initial_value",
+      "bool_second_iterate_equals_the_start_or_the_first_iterate"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1704,
+      "original_paths": [
+        "code/rust/src/spine/succession/anonymous_witness_step.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/anonymous_witness_step.rs\",\n    \"sha256\": \"1a33c1fdd4f0db0ece52581b0bf7f54a74a919d752f6de05060985746d0e8f0d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-anonymous_witness_step.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16118 (`ANONYMOUS-WITNESS-STEP`). Finite census of `lean4/WitnessedDifference/AnonymousWitnessStep.lean`: `swap_twice`, `fixed_of_third_site`, `no_new_observation`, and `bool_escape_ends`....\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CENSUS_SITES_MAX\",\n    \"RUN_STEPS_MAX\",\n    \"OBSERVATION_LABELS\",\n    \"swap\",\n    \"swap_twice_holds\",\n    \"has_third_site\",\n    \"identity\",\n    \"transposition\",\n    \"commutes_with_every_transposition\",\n    \"fixes_every_site\",\n    \"each_step\",\n    \"each_binary_observation\",\n    \"commuting_steps_fix_sites\",\n    \"run\",\n    \"observation_unchanged\",\n    \"observations_stay\",\n    \"bool_escape_ends\",\n    \"swap_twice_returns_the_point\",\n    \"commuting_step_with_a_third_site_fixes_every_site\",\n    \"observations_along_the_run_stay_at_the_initial_value\",\n    \"bool_second_iterate_equals_the_start_or_the_first_iterate\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/anonymous_witness_step.rs",
+          "sha256": "1a33c1fdd4f0db0ece52581b0bf7f54a74a919d752f6de05060985746d0e8f0d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-anonymous_witness_step.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16118 (`ANONYMOUS-WITNESS-STEP`). Finite census of `lean4/WitnessedDifference/AnonymousWitnessStep.lean`: `swap_twice`, `fixed_of_third_site`, `no_new_observation`, and `bool_escape_ends`....",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CENSUS_SITES_MAX",
+          "RUN_STEPS_MAX",
+          "OBSERVATION_LABELS",
+          "swap",
+          "swap_twice_holds",
+          "has_third_site",
+          "identity",
+          "transposition",
+          "commutes_with_every_transposition",
+          "fixes_every_site",
+          "each_step",
+          "each_binary_observation",
+          "commuting_steps_fix_sites",
+          "run",
+          "observation_unchanged",
+          "observations_stay",
+          "bool_escape_ends",
+          "swap_twice_returns_the_point",
+          "commuting_step_with_a_third_site_fixes_every_site",
+          "observations_along_the_run_stay_at_the_initial_value",
+          "bool_second_iterate_equals_the_start_or_the_first_iterate"
+        ]
+      },
+      "sha256": "8e901e7be020ecd7c99f8c1a3a9293a568d71b5450544816ab6808b22f094aa3"
+    }
+  ],
+  "current_contract": "8e901e7be020ecd7c99f8c1a3a9293a568d71b5450544816ab6808b22f094aa3",
+  "current_scoring": "96638b3d56d31ddb8276730f4c53128d843f5c57942844003ca0b7d69c0a13b3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1513,
+      "original_paths": [
+        "code/rust/src/spine/succession/anonymous_witness_step.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/anonymous_witness_step.rs\",\n    \"sha256\": \"1a33c1fdd4f0db0ece52581b0bf7f54a74a919d752f6de05060985746d0e8f0d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=103, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/anonymous_witness_step.rs\",\n      \"sha256\": \"1a33c1fdd4f0db0ece52581b0bf7f54a74a919d752f6de05060985746d0e8f0d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/anonymous_witness_step.rs",
+          "sha256": "1a33c1fdd4f0db0ece52581b0bf7f54a74a919d752f6de05060985746d0e8f0d"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=103, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/anonymous_witness_step.rs",
+            "sha256": "1a33c1fdd4f0db0ece52581b0bf7f54a74a919d752f6de05060985746d0e8f0d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "96638b3d56d31ddb8276730f4c53128d843f5c57942844003ca0b7d69c0a13b3"
+    }
+  ]
+}

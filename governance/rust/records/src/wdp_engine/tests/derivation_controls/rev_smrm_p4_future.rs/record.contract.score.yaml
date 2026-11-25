@@ -1,0 +1,129 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p4_future.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p4_future.rs",
+      "sha256": "cc35f4677cfe3540e3f891f2d53a616401d321231b6819a19af9539b81d855a0"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-rev_smrm_p4_future.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Realizable Future-Distinction Observation Design (REV-SMRM-P4-FUTURE) exact verifier.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "separates_future_divergent_pairs",
+      "test_future_distinction_coverage_and_savings",
+      "fmt",
+      "validate_selected_sensors",
+      "pair_separated_by_sensors",
+      "certify_separation",
+      "one_sensor_separates_three_distinct_futures",
+      "a_sensor_that_ties_two_futures_is_refused"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1307,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p4_future.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p4_future.rs\",\n    \"sha256\": \"cc35f4677cfe3540e3f891f2d53a616401d321231b6819a19af9539b81d855a0\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-rev_smrm_p4_future.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Realizable Future-Distinction Observation Design (REV-SMRM-P4-FUTURE) exact verifier.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"separates_future_divergent_pairs\",\n    \"test_future_distinction_coverage_and_savings\",\n    \"fmt\",\n    \"validate_selected_sensors\",\n    \"pair_separated_by_sensors\",\n    \"certify_separation\",\n    \"one_sensor_separates_three_distinct_futures\",\n    \"a_sensor_that_ties_two_futures_is_refused\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p4_future.rs",
+          "sha256": "cc35f4677cfe3540e3f891f2d53a616401d321231b6819a19af9539b81d855a0"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-rev_smrm_p4_future.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Realizable Future-Distinction Observation Design (REV-SMRM-P4-FUTURE) exact verifier.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "separates_future_divergent_pairs",
+          "test_future_distinction_coverage_and_savings",
+          "fmt",
+          "validate_selected_sensors",
+          "pair_separated_by_sensors",
+          "certify_separation",
+          "one_sensor_separates_three_distinct_futures",
+          "a_sensor_that_ties_two_futures_is_refused"
+        ]
+      },
+      "sha256": "50e4fd5a67b0e40c2dffcd200f52de8457b684325896106182dc215469073925"
+    }
+  ],
+  "current_contract": "50e4fd5a67b0e40c2dffcd200f52de8457b684325896106182dc215469073925",
+  "current_scoring": "d5c6022dd787d50007df8eff8ea52a234bf053c22e7d5d7f3e887f7cbbc47151",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1568,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p4_future.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p4_future.rs\",\n    \"sha256\": \"cc35f4677cfe3540e3f891f2d53a616401d321231b6819a19af9539b81d855a0\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=25, max_nesting=4 -> C.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p4_future.rs\",\n      \"sha256\": \"cc35f4677cfe3540e3f891f2d53a616401d321231b6819a19af9539b81d855a0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 7\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p4_future.rs",
+          "sha256": "cc35f4677cfe3540e3f891f2d53a616401d321231b6819a19af9539b81d855a0"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=25, max_nesting=4 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p4_future.rs",
+            "sha256": "cc35f4677cfe3540e3f891f2d53a616401d321231b6819a19af9539b81d855a0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 7
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "d5c6022dd787d50007df8eff8ea52a234bf053c22e7d5d7f3e887f7cbbc47151"
+    }
+  ]
+}

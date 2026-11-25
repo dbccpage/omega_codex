@@ -3,40 +3,31 @@
   "artifact": "code/rust/src/holonomy/curvature.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/holonomy/curvature.rs",
-      "sha256": "41ca6b0c55f6d98fbace6f25ba46530cb57f40903755cc55de98bf75f1fac5cb"
+      "sha256": "bd34638e6763fc8bcd90b6318341cb02341c60b5573c7fa7935b43ff087ee6f9"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/holonomy/curvature.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/holonomy/curvature.rs",
-        "sha256": "41ca6b0c55f6d98fbace6f25ba46530cb57f40903755cc55de98bf75f1fac5cb"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:source:src:holonomy:curvature",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Plaquette curvature defect F_Box = U(partial Box) - I and Lie bracket commutators. AuthorityEffect: None. Governing Rule: RULE[user_global] (Exact rational curvature defect, Bianchi identity).",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "41ca6b0c55f6d98fbace6f25ba46530cb57f40903755cc55de98bf75f1fac5cb",
-    "subject": "code/rust/src/holonomy/curvature.rs"
+    "symbols": [
+      "curvature_commutator",
+      "curvature_commutator_vanishes",
+      "group_commutator",
+      "plaquette_curvature",
+      "verify_discrete_bianchi_identity",
+      "CurvatureEngine"
+    ]
   },
   "contract_history": [
     {
@@ -816,10 +807,45 @@
         "subject": "code/rust/src/holonomy/curvature.rs"
       },
       "sha256": "0e88ab3201ae4223c657a546b05ccaa60bb890805a91b6a751c1fadd18c22817"
+    },
+    {
+      "bytes": 1153,
+      "original_paths": [
+        "code/rust/src/holonomy/curvature.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/curvature.rs\",\n    \"sha256\": \"bd34638e6763fc8bcd90b6318341cb02341c60b5573c7fa7935b43ff087ee6f9\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/holonomy/curvature.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:holonomy:curvature\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Plaquette curvature defect F_Box = U(partial Box) - I and Lie bracket commutators. AuthorityEffect: None. Governing Rule: RULE[user_global] (Exact rational curvature defect, Bianchi identity).\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"curvature_commutator\",\n    \"curvature_commutator_vanishes\",\n    \"group_commutator\",\n    \"plaquette_curvature\",\n    \"verify_discrete_bianchi_identity\",\n    \"CurvatureEngine\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/curvature.rs",
+          "sha256": "bd34638e6763fc8bcd90b6318341cb02341c60b5573c7fa7935b43ff087ee6f9"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/holonomy/curvature.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:holonomy:curvature",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Plaquette curvature defect F_Box = U(partial Box) - I and Lie bracket commutators. AuthorityEffect: None. Governing Rule: RULE[user_global] (Exact rational curvature defect, Bianchi identity).",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "curvature_commutator",
+          "curvature_commutator_vanishes",
+          "group_commutator",
+          "plaquette_curvature",
+          "verify_discrete_bianchi_identity",
+          "CurvatureEngine"
+        ]
+      },
+      "sha256": "435a20fa91d0c93f57b37bd5ab19e70c8549fd66c6120c69aed527806fb07ce8"
     }
   ],
-  "current_contract": "0e88ab3201ae4223c657a546b05ccaa60bb890805a91b6a751c1fadd18c22817",
-  "current_scoring": "752f21914f9f7fdc932ef81bf0af0e0002b3f69a87f3134d5e03c19bbb3674b0",
+  "current_contract": "435a20fa91d0c93f57b37bd5ab19e70c8549fd66c6120c69aed527806fb07ce8",
+  "current_scoring": "abbcb2b222f6e8e66fa4f5481d2b23f9c574fc8921b9594fee2859f6d845bd0c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/holonomy/curvature.rs.contract.yaml": "fc9b0b7a3485f5646f71b25137f73f9f012c84601f45aba3704e807e79bcfca5",
@@ -2220,6 +2246,58 @@
         "score_token": null
       },
       "sha256": "752f21914f9f7fdc932ef81bf0af0e0002b3f69a87f3134d5e03c19bbb3674b0"
+    },
+    {
+      "bytes": 1440,
+      "original_paths": [
+        "code/rust/src/holonomy/curvature.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/curvature.rs\",\n    \"sha256\": \"bd34638e6763fc8bcd90b6318341cb02341c60b5573c7fa7935b43ff087ee6f9\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=14, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=139, methods=10, public_symbols=6).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 14,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 139,\n    \"max_nesting\": 2,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/curvature.rs",
+          "sha256": "bd34638e6763fc8bcd90b6318341cb02341c60b5573c7fa7935b43ff087ee6f9"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=14, max_nesting=2 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=139, methods=10, public_symbols=6).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 14,
+          "file_max_ccn": 9,
+          "file_nloc": 139,
+          "max_nesting": 2,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "abbcb2b222f6e8e66fa4f5481d2b23f9c574fc8921b9594fee2859f6d845bd0c"
     }
   ]
 }

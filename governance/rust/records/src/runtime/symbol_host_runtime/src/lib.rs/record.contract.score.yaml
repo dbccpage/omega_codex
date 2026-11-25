@@ -1,0 +1,176 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/symbol_host_runtime/src/lib.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/symbol_host_runtime/src/lib.rs",
+      "sha256": "ed0e87ea4f4e7f0b4ffb62e52d3bdd1f65fa9154b38dc8b9bc1da798b1f3afd7"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/lib.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:lib",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "the symbol host round loop and its exact domain adapters. the symbol host is not a cochain engine. It is a typed search protocol that repeatedly asks an untrusted generator for one candidate move, parses and replays that candidate outside the model, and advances an immutable frontier. The mathematic",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "aggregate_rules",
+      "answer",
+      "canonical",
+      "catalog",
+      "cochain",
+      "code_change",
+      "curriculum",
+      "decode_control",
+      "density",
+      "diff_parser",
+      "driver",
+      "f2",
+      "homology_holonomy",
+      "interface",
+      "immune_fence",
+      "jcs",
+      "lean_verify",
+      "mine",
+      "modular",
+      "operand",
+      "operad",
+      "packet_wire",
+      "packets",
+      "paper_rules",
+      "pfp_gate",
+      "pfp_task_turn",
+      "prompt_artifact",
+      "prompt_turn",
+      "rational",
+      "refusal"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1645,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/lib.rs\",\n    \"sha256\": \"ed0e87ea4f4e7f0b4ffb62e52d3bdd1f65fa9154b38dc8b9bc1da798b1f3afd7\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/lib.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:symbol_host_runtime:src:lib\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"the symbol host round loop and its exact domain adapters. the symbol host is not a cochain engine. It is a typed search protocol that repeatedly asks an untrusted generator for one candidate move, parses and replays that candidate outside the model, and advances an immutable frontier. The mathematic\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"aggregate_rules\",\n    \"answer\",\n    \"canonical\",\n    \"catalog\",\n    \"cochain\",\n    \"code_change\",\n    \"curriculum\",\n    \"decode_control\",\n    \"density\",\n    \"diff_parser\",\n    \"driver\",\n    \"f2\",\n    \"homology_holonomy\",\n    \"interface\",\n    \"immune_fence\",\n    \"jcs\",\n    \"lean_verify\",\n    \"mine\",\n    \"modular\",\n    \"operand\",\n    \"operad\",\n    \"packet_wire\",\n    \"packets\",\n    \"paper_rules\",\n    \"pfp_gate\",\n    \"pfp_task_turn\",\n    \"prompt_artifact\",\n    \"prompt_turn\",\n    \"rational\",\n    \"refusal\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/lib.rs",
+          "sha256": "ed0e87ea4f4e7f0b4ffb62e52d3bdd1f65fa9154b38dc8b9bc1da798b1f3afd7"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/lib.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:lib",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "the symbol host round loop and its exact domain adapters. the symbol host is not a cochain engine. It is a typed search protocol that repeatedly asks an untrusted generator for one candidate move, parses and replays that candidate outside the model, and advances an immutable frontier. The mathematic",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "aggregate_rules",
+          "answer",
+          "canonical",
+          "catalog",
+          "cochain",
+          "code_change",
+          "curriculum",
+          "decode_control",
+          "density",
+          "diff_parser",
+          "driver",
+          "f2",
+          "homology_holonomy",
+          "interface",
+          "immune_fence",
+          "jcs",
+          "lean_verify",
+          "mine",
+          "modular",
+          "operand",
+          "operad",
+          "packet_wire",
+          "packets",
+          "paper_rules",
+          "pfp_gate",
+          "pfp_task_turn",
+          "prompt_artifact",
+          "prompt_turn",
+          "rational",
+          "refusal"
+        ]
+      },
+      "sha256": "303d9ede649e0e1525977422ce242ad43598a83b8ecafee9f726447aead086e6"
+    }
+  ],
+  "current_contract": "303d9ede649e0e1525977422ce242ad43598a83b8ecafee9f726447aead086e6",
+  "current_scoring": "cd544c00b48ac2e6336d6af989fa4a8217b4f09d88fca8f28f6490208e9d4c19",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1455,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/lib.rs\",\n    \"sha256\": \"ed0e87ea4f4e7f0b4ffb62e52d3bdd1f65fa9154b38dc8b9bc1da798b1f3afd7\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=5, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=222, methods=9, public_symbols=30).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 5,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 222,\n    \"max_nesting\": 1,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/lib.rs",
+          "sha256": "ed0e87ea4f4e7f0b4ffb62e52d3bdd1f65fa9154b38dc8b9bc1da798b1f3afd7"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=5, max_nesting=1 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=222, methods=9, public_symbols=30).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 5,
+          "file_max_ccn": 8,
+          "file_nloc": 222,
+          "max_nesting": 1,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "cd544c00b48ac2e6336d6af989fa4a8217b4f09d88fca8f28f6490208e9d4c19"
+    }
+  ]
+}

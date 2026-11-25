@@ -1,0 +1,140 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/replay/src/t3_authority.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/replay/src/t3_authority.rs",
+      "sha256": "ac12f41adaf8c1779e65fb20024ec16265e001e715920b6994eb15ad6f4ce8c8"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-t3_authority.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "--- Math Contract: AUTH-023 — T3 / primal-dual identity replay → authority --- Family-local adapter wiring an **Admitted** [`T3Verifier`] replay result into the SOLE authority constructor [`en...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError_8aa33b6b",
+      "BoundaryResult_8aa33b6b",
+      "witness_from_t3_replay",
+      "T3Authority",
+      "t3_replay_hash",
+      "witness_from_t3_audit",
+      "q",
+      "admitted_packet",
+      "rejected_packet",
+      "expected_hash",
+      "auth_023_admitted_replay_creates_witness",
+      "auth_023_rejected_replay_creates_no_witness",
+      "auth_023_inconclusive_replay_creates_no_witness",
+      "auth_023_replay_hash_is_preserved_in_emitted_witness",
+      "auth_023_no_alternate_constructor_path"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1572,
+      "original_paths": [
+        "code/rust/src/core/replay/src/t3_authority.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/t3_authority.rs\",\n    \"sha256\": \"ac12f41adaf8c1779e65fb20024ec16265e001e715920b6994eb15ad6f4ce8c8\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_replay:code-rust-src-core-replay-src-t3_authority.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"--- Math Contract: AUTH-023 — T3 / primal-dual identity replay → authority --- Family-local adapter wiring an **Admitted** [`T3Verifier`] replay result into the SOLE authority constructor [`en...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryError_8aa33b6b\",\n    \"BoundaryResult_8aa33b6b\",\n    \"witness_from_t3_replay\",\n    \"T3Authority\",\n    \"t3_replay_hash\",\n    \"witness_from_t3_audit\",\n    \"q\",\n    \"admitted_packet\",\n    \"rejected_packet\",\n    \"expected_hash\",\n    \"auth_023_admitted_replay_creates_witness\",\n    \"auth_023_rejected_replay_creates_no_witness\",\n    \"auth_023_inconclusive_replay_creates_no_witness\",\n    \"auth_023_replay_hash_is_preserved_in_emitted_witness\",\n    \"auth_023_no_alternate_constructor_path\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/t3_authority.rs",
+          "sha256": "ac12f41adaf8c1779e65fb20024ec16265e001e715920b6994eb15ad6f4ce8c8"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-t3_authority.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "--- Math Contract: AUTH-023 — T3 / primal-dual identity replay → authority --- Family-local adapter wiring an **Admitted** [`T3Verifier`] replay result into the SOLE authority constructor [`en...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError_8aa33b6b",
+          "BoundaryResult_8aa33b6b",
+          "witness_from_t3_replay",
+          "T3Authority",
+          "t3_replay_hash",
+          "witness_from_t3_audit",
+          "q",
+          "admitted_packet",
+          "rejected_packet",
+          "expected_hash",
+          "auth_023_admitted_replay_creates_witness",
+          "auth_023_rejected_replay_creates_no_witness",
+          "auth_023_inconclusive_replay_creates_no_witness",
+          "auth_023_replay_hash_is_preserved_in_emitted_witness",
+          "auth_023_no_alternate_constructor_path"
+        ]
+      },
+      "sha256": "f56058f2a644c1c76ea60dc143244f9a69a0b15c93b655bb70b2881265d64d9f"
+    }
+  ],
+  "current_contract": "f56058f2a644c1c76ea60dc143244f9a69a0b15c93b655bb70b2881265d64d9f",
+  "current_scoring": "f251c8f7a38cb149fd7ac34b6b3abc1c36088b71052da494c2854f96c81481ff",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1463,
+      "original_paths": [
+        "code/rust/src/core/replay/src/t3_authority.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/t3_authority.rs\",\n    \"sha256\": \"ac12f41adaf8c1779e65fb20024ec16265e001e715920b6994eb15ad6f4ce8c8\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=2, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/replay/src/t3_authority.rs\",\n      \"sha256\": \"ac12f41adaf8c1779e65fb20024ec16265e001e715920b6994eb15ad6f4ce8c8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/t3_authority.rs",
+          "sha256": "ac12f41adaf8c1779e65fb20024ec16265e001e715920b6994eb15ad6f4ce8c8"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=2, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/replay/src/t3_authority.rs",
+            "sha256": "ac12f41adaf8c1779e65fb20024ec16265e001e715920b6994eb15ad6f4ce8c8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "f251c8f7a38cb149fd7ac34b6b3abc1c36088b71052da494c2854f96c81481ff"
+    }
+  ]
+}

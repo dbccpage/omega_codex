@@ -1,0 +1,273 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Research/UnnamedStructure/C4/QuantumFork.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Research/UnnamedStructure/C4/QuantumFork.lean",
+      "sha256": "ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Research:UnnamedStructure:C4:QuantumFork",
+    "symbols": [
+      "no_internal_half_exchange",
+      "fourCycle",
+      "diagonalBit",
+      "four_point_half_exchange",
+      "half_exchange_needs_four",
+      "antisymmetric_square",
+      "scalar_half_exchange_requires_root",
+      "scalar_half_exchange_of_root",
+      "field_half_exchange_iff",
+      "gaussian_half_exchange",
+      "MassPair",
+      "HermitianMass",
+      "embed",
+      "dephase",
+      "diagonal_retract",
+      "density",
+      "sign_average_gives_retraction",
+      "equalMass",
+      "phasePlus",
+      "phaseMinus",
+      "phase_lost",
+      "no_full_recovery_from_retraction"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Research/UnnamedStructure/C4/QuantumFork.lean at sha256 ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Research/UnnamedStructure/C4/QuantumFork.lean",
+        "sha256": "ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527"
+      }
+    ]
+  },
+  "current_contract": "09a06ab51f3e11080c95687f67fa937a0df81e14673ae2dec536bd1bb6133f13",
+  "current_scoring": "11e23469f1a3e2b7b9d0398ae86f98e85c960e143a01e439167ff063a338f084",
+  "contract_history": [
+    {
+      "sha256": "69f07f85206d85bf61bcf891bbd8a946f59b8b2bff7bf51ae440036d1083c4a7",
+      "bytes": 1670,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/research/unnamed_structure/C4/QuantumFork.lean",
+          "sha256": "42a4e4139966b6d998abcd27f323cbc2567339f2a3b12f34b35ad8d1f0e8f697",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:research:unnamed_structure:C4:QuantumFork",
+        "symbols": [
+          "no_internal_half_exchange",
+          "fourCycle",
+          "diagonalBit",
+          "four_point_half_exchange",
+          "half_exchange_needs_four",
+          "antisymmetric_square",
+          "scalar_half_exchange_requires_root",
+          "scalar_half_exchange_of_root",
+          "field_half_exchange_iff",
+          "gaussian_half_exchange",
+          "MassPair",
+          "HermitianMass",
+          "embed",
+          "dephase",
+          "diagonal_retract",
+          "density",
+          "sign_average_gives_retraction",
+          "equalMass",
+          "phasePlus",
+          "phaseMinus",
+          "phase_lost",
+          "no_full_recovery_from_retraction"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/research/unnamed_structure/C4/QuantumFork.lean at sha256 42a4e4139966b6d998abcd27f323cbc2567339f2a3b12f34b35ad8d1f0e8f697.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/research/unnamed_structure/C4/QuantumFork.lean",
+            "sha256": "42a4e4139966b6d998abcd27f323cbc2567339f2a3b12f34b35ad8d1f0e8f697"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/research/unnamed_structure/C4/QuantumFork.lean\",\n    \"sha256\": \"42a4e4139966b6d998abcd27f323cbc2567339f2a3b12f34b35ad8d1f0e8f697\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:research:unnamed_structure:C4:QuantumFork\",\n  \"symbols\": [\n    \"no_internal_half_exchange\",\n    \"fourCycle\",\n    \"diagonalBit\",\n    \"four_point_half_exchange\",\n    \"half_exchange_needs_four\",\n    \"antisymmetric_square\",\n    \"scalar_half_exchange_requires_root\",\n    \"scalar_half_exchange_of_root\",\n    \"field_half_exchange_iff\",\n    \"gaussian_half_exchange\",\n    \"MassPair\",\n    \"HermitianMass\",\n    \"embed\",\n    \"dephase\",\n    \"diagonal_retract\",\n    \"density\",\n    \"sign_average_gives_retraction\",\n    \"equalMass\",\n    \"phasePlus\",\n    \"phaseMinus\",\n    \"phase_lost\",\n    \"no_full_recovery_from_retraction\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/research/unnamed_structure/C4/QuantumFork.lean at sha256 42a4e4139966b6d998abcd27f323cbc2567339f2a3b12f34b35ad8d1f0e8f697.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/research/unnamed_structure/C4/QuantumFork.lean\",\n      \"sha256\": \"42a4e4139966b6d998abcd27f323cbc2567339f2a3b12f34b35ad8d1f0e8f697\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/research/unnamed_structure/C4/QuantumFork.lean"
+      ]
+    },
+    {
+      "sha256": "09a06ab51f3e11080c95687f67fa937a0df81e14673ae2dec536bd1bb6133f13",
+      "bytes": 1666,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Research/UnnamedStructure/C4/QuantumFork.lean",
+          "sha256": "ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Research:UnnamedStructure:C4:QuantumFork",
+        "symbols": [
+          "no_internal_half_exchange",
+          "fourCycle",
+          "diagonalBit",
+          "four_point_half_exchange",
+          "half_exchange_needs_four",
+          "antisymmetric_square",
+          "scalar_half_exchange_requires_root",
+          "scalar_half_exchange_of_root",
+          "field_half_exchange_iff",
+          "gaussian_half_exchange",
+          "MassPair",
+          "HermitianMass",
+          "embed",
+          "dephase",
+          "diagonal_retract",
+          "density",
+          "sign_average_gives_retraction",
+          "equalMass",
+          "phasePlus",
+          "phaseMinus",
+          "phase_lost",
+          "no_full_recovery_from_retraction"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Research/UnnamedStructure/C4/QuantumFork.lean at sha256 ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Research/UnnamedStructure/C4/QuantumFork.lean",
+            "sha256": "ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Research/UnnamedStructure/C4/QuantumFork.lean\",\n    \"sha256\": \"ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Research:UnnamedStructure:C4:QuantumFork\",\n  \"symbols\": [\n    \"no_internal_half_exchange\",\n    \"fourCycle\",\n    \"diagonalBit\",\n    \"four_point_half_exchange\",\n    \"half_exchange_needs_four\",\n    \"antisymmetric_square\",\n    \"scalar_half_exchange_requires_root\",\n    \"scalar_half_exchange_of_root\",\n    \"field_half_exchange_iff\",\n    \"gaussian_half_exchange\",\n    \"MassPair\",\n    \"HermitianMass\",\n    \"embed\",\n    \"dephase\",\n    \"diagonal_retract\",\n    \"density\",\n    \"sign_average_gives_retraction\",\n    \"equalMass\",\n    \"phasePlus\",\n    \"phaseMinus\",\n    \"phase_lost\",\n    \"no_full_recovery_from_retraction\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Research/UnnamedStructure/C4/QuantumFork.lean at sha256 ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Research/UnnamedStructure/C4/QuantumFork.lean\",\n      \"sha256\": \"ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Research/UnnamedStructure/C4/QuantumFork.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "fc58d44f32ff135ff1d5c371a8d011ab40c17bf4530dd6da64d40bdd434cfa7b",
+      "bytes": 1189,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/research/unnamed_structure/C4/QuantumFork.lean",
+          "sha256": "42a4e4139966b6d998abcd27f323cbc2567339f2a3b12f34b35ad8d1f0e8f697",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 251,
+          "size_bytes": 11898,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 22
+        },
+        "evidence": [
+          {
+            "path": "lean4/research/unnamed_structure/C4/QuantumFork.lean",
+            "sha256": "42a4e4139966b6d998abcd27f323cbc2567339f2a3b12f34b35ad8d1f0e8f697"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/research/unnamed_structure/C4/QuantumFork.lean\",\n    \"sha256\": \"42a4e4139966b6d998abcd27f323cbc2567339f2a3b12f34b35ad8d1f0e8f697\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 251,\n    \"size_bytes\": 11898,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 22\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/research/unnamed_structure/C4/QuantumFork.lean\",\n      \"sha256\": \"42a4e4139966b6d998abcd27f323cbc2567339f2a3b12f34b35ad8d1f0e8f697\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/research/unnamed_structure/C4/QuantumFork.lean"
+      ]
+    },
+    {
+      "sha256": "11e23469f1a3e2b7b9d0398ae86f98e85c960e143a01e439167ff063a338f084",
+      "bytes": 1187,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Research/UnnamedStructure/C4/QuantumFork.lean",
+          "sha256": "ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 251,
+          "size_bytes": 11897,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 22
+        },
+        "evidence": [
+          {
+            "path": "lean4/Research/UnnamedStructure/C4/QuantumFork.lean",
+            "sha256": "ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Research/UnnamedStructure/C4/QuantumFork.lean\",\n    \"sha256\": \"ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 251,\n    \"size_bytes\": 11897,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 22\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Research/UnnamedStructure/C4/QuantumFork.lean\",\n      \"sha256\": \"ee348e6ea38074ef35db73c62f5852935aa4d6d0e146e8626066e0b90fdb4527\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Research/UnnamedStructure/C4/QuantumFork.lean"
+      ]
+    }
+  ]
+}

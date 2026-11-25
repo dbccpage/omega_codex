@@ -1,0 +1,144 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/report_descent.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/report_descent.rs",
+      "sha256": "26b6365a00b3230e33d7d482b85dda4b93239502b6f06ab1a24fefd2cd756b07"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-report_descent.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Report descent and additive transport (Milestone 10.3, DER-13002, DER-13003). Rust form of `lean4/Reasoning/ReportDescent.lean` and `lean4/Reasoning/WalkHolonomy.lean`. Exact integers only; no...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DescentFailure",
+      "LengthMismatch",
+      "DescentRefusal",
+      "descent_check",
+      "joint_states_needed",
+      "memory_states_needed",
+      "Link",
+      "Step",
+      "GraphRefusal",
+      "Exactness",
+      "walk_tally",
+      "transport",
+      "exactness",
+      "reunion_graph",
+      "same_domain",
+      "validate",
+      "signed"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1396,
+      "original_paths": [
+        "code/rust/src/spine/information/report_descent.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/report_descent.rs\",\n    \"sha256\": \"26b6365a00b3230e33d7d482b85dda4b93239502b6f06ab1a24fefd2cd756b07\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-report_descent.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Report descent and additive transport (Milestone 10.3, DER-13002, DER-13003). Rust form of `lean4/Reasoning/ReportDescent.lean` and `lean4/Reasoning/WalkHolonomy.lean`. Exact integers only; no...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DescentFailure\",\n    \"LengthMismatch\",\n    \"DescentRefusal\",\n    \"descent_check\",\n    \"joint_states_needed\",\n    \"memory_states_needed\",\n    \"Link\",\n    \"Step\",\n    \"GraphRefusal\",\n    \"Exactness\",\n    \"walk_tally\",\n    \"transport\",\n    \"exactness\",\n    \"reunion_graph\",\n    \"same_domain\",\n    \"validate\",\n    \"signed\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/report_descent.rs",
+          "sha256": "26b6365a00b3230e33d7d482b85dda4b93239502b6f06ab1a24fefd2cd756b07"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-report_descent.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Report descent and additive transport (Milestone 10.3, DER-13002, DER-13003). Rust form of `lean4/Reasoning/ReportDescent.lean` and `lean4/Reasoning/WalkHolonomy.lean`. Exact integers only; no...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DescentFailure",
+          "LengthMismatch",
+          "DescentRefusal",
+          "descent_check",
+          "joint_states_needed",
+          "memory_states_needed",
+          "Link",
+          "Step",
+          "GraphRefusal",
+          "Exactness",
+          "walk_tally",
+          "transport",
+          "exactness",
+          "reunion_graph",
+          "same_domain",
+          "validate",
+          "signed"
+        ]
+      },
+      "sha256": "c5aa45aec7bf4efcb78c1ff63e09d80a85c08d9a64b6318b818401d7a0fe54a4"
+    }
+  ],
+  "current_contract": "c5aa45aec7bf4efcb78c1ff63e09d80a85c08d9a64b6318b818401d7a0fe54a4",
+  "current_scoring": "048e028b3ab564763ea224426ad0f67e2446ac71261f9ee6151fac84332d1820",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1510,
+      "original_paths": [
+        "code/rust/src/spine/information/report_descent.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/report_descent.rs\",\n    \"sha256\": \"26b6365a00b3230e33d7d482b85dda4b93239502b6f06ab1a24fefd2cd756b07\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=8; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=38, max_nesting=6 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g03/tests/test_report_descent.rs\",\n      \"sha256\": \"55a26c8d668f3671f352eb98e74cc92cbb68674e59363d462c4d9bdfdad1c926\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/report_descent.rs",
+          "sha256": "26b6365a00b3230e33d7d482b85dda4b93239502b6f06ab1a24fefd2cd756b07"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=8; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=38, max_nesting=6 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g03/tests/test_report_descent.rs",
+            "sha256": "55a26c8d668f3671f352eb98e74cc92cbb68674e59363d462c4d9bdfdad1c926"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "048e028b3ab564763ea224426ad0f67e2446ac71261f9ee6151fac84332d1820"
+    }
+  ]
+}

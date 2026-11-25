@@ -1,0 +1,156 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/legacy_six_observer.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/legacy_six_observer.rs",
+      "sha256": "c046c204e39addac1b9887d77afdf0daebdb10045e15cb87207122462addf195"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-legacy_six_observer.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Selected education-source six-tuple, not recovered original Genesis custody. Finite proof-carrying verifier domain; no total verifier or policy inferred.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SixObserverAdapter",
+      "BoundaryRecordaa3c3b4d",
+      "BoundaryErroraa3c3b4d",
+      "validate_six_observer_shapes",
+      "valid_rows_and_unique_labels",
+      "verify_receipts_and_pairs",
+      "verify_pair_entry",
+      "build_equivalence_classes",
+      "try_new",
+      "presentation",
+      "carrier",
+      "terms",
+      "receipts",
+      "pair_receipts",
+      "relation",
+      "terminal",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1593,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/legacy_six_observer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/legacy_six_observer.rs\",\n    \"sha256\": \"c046c204e39addac1b9887d77afdf0daebdb10045e15cb87207122462addf195\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-legacy_six_observer.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Selected education-source six-tuple, not recovered original Genesis custody. Finite proof-carrying verifier domain; no total verifier or policy inferred.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SixObserverAdapter\",\n    \"BoundaryRecordaa3c3b4d\",\n    \"BoundaryErroraa3c3b4d\",\n    \"validate_six_observer_shapes\",\n    \"valid_rows_and_unique_labels\",\n    \"verify_receipts_and_pairs\",\n    \"verify_pair_entry\",\n    \"build_equivalence_classes\",\n    \"try_new\",\n    \"presentation\",\n    \"carrier\",\n    \"terms\",\n    \"receipts\",\n    \"pair_receipts\",\n    \"relation\",\n    \"terminal\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/legacy_six_observer.rs",
+          "sha256": "c046c204e39addac1b9887d77afdf0daebdb10045e15cb87207122462addf195"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-legacy_six_observer.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Selected education-source six-tuple, not recovered original Genesis custody. Finite proof-carrying verifier domain; no total verifier or policy inferred.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SixObserverAdapter",
+          "BoundaryRecordaa3c3b4d",
+          "BoundaryErroraa3c3b4d",
+          "validate_six_observer_shapes",
+          "valid_rows_and_unique_labels",
+          "verify_receipts_and_pairs",
+          "verify_pair_entry",
+          "build_equivalence_classes",
+          "try_new",
+          "presentation",
+          "carrier",
+          "terms",
+          "receipts",
+          "pair_receipts",
+          "relation",
+          "terminal",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "803eef3c62f648c806e9d1d40a76e6e478d9738a7486910da2a6da3949306c53"
+    }
+  ],
+  "current_contract": "803eef3c62f648c806e9d1d40a76e6e478d9738a7486910da2a6da3949306c53",
+  "current_scoring": "42bf55dfb5fc0b59320a9b123ad1d7d283e94de04625cbfb35dff9a6889571da",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1502,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/legacy_six_observer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/legacy_six_observer.rs\",\n    \"sha256\": \"c046c204e39addac1b9887d77afdf0daebdb10045e15cb87207122462addf195\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=39, max_nesting=4 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/legacy_six_observer.rs\",\n      \"sha256\": \"c046c204e39addac1b9887d77afdf0daebdb10045e15cb87207122462addf195\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/legacy_six_observer.rs",
+          "sha256": "c046c204e39addac1b9887d77afdf0daebdb10045e15cb87207122462addf195"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=39, max_nesting=4 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/legacy_six_observer.rs",
+            "sha256": "c046c204e39addac1b9887d77afdf0daebdb10045e15cb87207122462addf195"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "42bf55dfb5fc0b59320a9b123ad1d7d283e94de04625cbfb35dff9a6889571da"
+    }
+  ]
+}

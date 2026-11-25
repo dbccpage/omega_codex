@@ -1,0 +1,123 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs",
+      "sha256": "79ac1918cd9bc5bce55a03c4257178fea6b762d5d592bcac5cd41ea4b7c7f270"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Read the current editions of the files in the historical LGGR custody manifests.",
+    "role": "test or verification harness",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "input_path",
+      "check_text",
+      "check_bytes"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1065,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs\",\n    \"sha256\": \"79ac1918cd9bc5bce55a03c4257178fea6b762d5d592bcac5cd41ea4b7c7f270\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Read the current editions of the files in the historical LGGR custody manifests.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"input_path\",\n    \"check_text\",\n    \"check_bytes\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs",
+          "sha256": "79ac1918cd9bc5bce55a03c4257178fea6b762d5d592bcac5cd41ea4b7c7f270"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Read the current editions of the files in the historical LGGR custody manifests.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "input_path",
+          "check_text",
+          "check_bytes"
+        ]
+      },
+      "sha256": "4ee87592623af3304cb74cfc8f9664e45cba03cc47b7742b9f303cc2b041fd00"
+    }
+  ],
+  "current_contract": "4ee87592623af3304cb74cfc8f9664e45cba03cc47b7742b9f303cc2b041fd00",
+  "current_scoring": "43cfc314aae5f68b81a1ab2f9466e7633ecad7d6f3c40ed2d5b226092c7cfc05",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1262,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs\",\n    \"sha256\": \"79ac1918cd9bc5bce55a03c4257178fea6b762d5d592bcac5cd41ea4b7c7f270\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"zero own and attributed external tests in M1 extraction\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=6, cognitive_upper_bound=15, max_nesting=3\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 15,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 61,\n    \"max_nesting\": 3,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 0,\n    \"tests_total\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs",
+          "sha256": "79ac1918cd9bc5bce55a03c4257178fea6b762d5d592bcac5cd41ea4b7c7f270"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "zero own and attributed external tests in M1 extraction",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=6, cognitive_upper_bound=15, max_nesting=3"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "cognitive_upper_bound": 15,
+          "file_max_ccn": 6,
+          "file_nloc": 61,
+          "max_nesting": 3,
+          "tests_attributed_external": 0,
+          "tests_own": 0,
+          "tests_total": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "sha256": "43cfc314aae5f68b81a1ab2f9466e7633ecad7d6f3c40ed2d5b226092c7cfc05"
+    }
+  ]
+}

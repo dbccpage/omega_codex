@@ -1,0 +1,146 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/operator_signature.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/operator_signature.rs",
+      "sha256": "3fbb289d83e3528d79c8ff51e8d23c3acaad399778eda3998cb131370eeb0687"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-operator_signature.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module operator_signature.rs in crate engine_types.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "FEAT_LINEAR",
+      "FEAT_MULTIPLICATIVE",
+      "FEAT_DIGIT",
+      "FEAT_NONLINEAR",
+      "FEAT_SIGN_SENSITIVE",
+      "MorphismType",
+      "OperatorSignature",
+      "ADMITTED_FEATURE_MASK",
+      "FeatureMaskWitness",
+      "FeatureMaskWitnessError",
+      "new",
+      "arity",
+      "complexity",
+      "phi_profile",
+      "feature_flags",
+      "fmt",
+      "certify",
+      "exact_witness_holds"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1327,
+      "original_paths": [
+        "code/rust/src/core/types/src/operator_signature.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/operator_signature.rs\",\n    \"sha256\": \"3fbb289d83e3528d79c8ff51e8d23c3acaad399778eda3998cb131370eeb0687\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-operator_signature.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module operator_signature.rs in crate engine_types.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"FEAT_LINEAR\",\n    \"FEAT_MULTIPLICATIVE\",\n    \"FEAT_DIGIT\",\n    \"FEAT_NONLINEAR\",\n    \"FEAT_SIGN_SENSITIVE\",\n    \"MorphismType\",\n    \"OperatorSignature\",\n    \"ADMITTED_FEATURE_MASK\",\n    \"FeatureMaskWitness\",\n    \"FeatureMaskWitnessError\",\n    \"new\",\n    \"arity\",\n    \"complexity\",\n    \"phi_profile\",\n    \"feature_flags\",\n    \"fmt\",\n    \"certify\",\n    \"exact_witness_holds\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/operator_signature.rs",
+          "sha256": "3fbb289d83e3528d79c8ff51e8d23c3acaad399778eda3998cb131370eeb0687"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-operator_signature.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module operator_signature.rs in crate engine_types.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FEAT_LINEAR",
+          "FEAT_MULTIPLICATIVE",
+          "FEAT_DIGIT",
+          "FEAT_NONLINEAR",
+          "FEAT_SIGN_SENSITIVE",
+          "MorphismType",
+          "OperatorSignature",
+          "ADMITTED_FEATURE_MASK",
+          "FeatureMaskWitness",
+          "FeatureMaskWitnessError",
+          "new",
+          "arity",
+          "complexity",
+          "phi_profile",
+          "feature_flags",
+          "fmt",
+          "certify",
+          "exact_witness_holds"
+        ]
+      },
+      "sha256": "4dcb2754ff15111597eccf187d1f55a03b3447351efd0f2e9d8ebd23226ee5d9"
+    }
+  ],
+  "current_contract": "4dcb2754ff15111597eccf187d1f55a03b3447351efd0f2e9d8ebd23226ee5d9",
+  "current_scoring": "94f19ccf452e4d4af1a5e9f333cfc1e5b0def761b91206fb6a7caa449d63ad79",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1436,
+      "original_paths": [
+        "code/rust/src/core/types/src/operator_signature.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/operator_signature.rs\",\n    \"sha256\": \"3fbb289d83e3528d79c8ff51e8d23c3acaad399778eda3998cb131370eeb0687\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Floating-point calculations include finiteness/range guards.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=7, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/operator_signature.rs\",\n      \"sha256\": \"3fbb289d83e3528d79c8ff51e8d23c3acaad399778eda3998cb131370eeb0687\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/operator_signature.rs",
+          "sha256": "3fbb289d83e3528d79c8ff51e8d23c3acaad399778eda3998cb131370eeb0687"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Floating-point calculations include finiteness/range guards.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=7, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/operator_signature.rs",
+            "sha256": "3fbb289d83e3528d79c8ff51e8d23c3acaad399778eda3998cb131370eeb0687"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "94f19ccf452e4d4af1a5e9f333cfc1e5b0def761b91206fb6a7caa449d63ad79"
+    }
+  ]
+}

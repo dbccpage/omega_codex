@@ -1,0 +1,182 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/prompt_civilization/src/forge.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/prompt_civilization/src/forge.rs",
+      "sha256": "9d161a2f53076878e7fc9ec31f8f5cffa8f405b60a3e33ac118df754805b7231"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-forge.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Forge, mutation operators, protected spans, and population policy. Enforces: - F-PROMPT-03: A mutation operator cannot admit (has no admission field, proposal only). - F-BIO-03: Protected span...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "PromptMutationEngineV1",
+      "organize_prompt",
+      "verify_organization",
+      "MutationOperatorCandidateV1",
+      "PopulationPolicyV1",
+      "MetaProposalRefusal",
+      "MetaProposalRegistryV1",
+      "BoundaryRecord813c1a8d",
+      "BoundaryError813c1a8d",
+      "apply_mutation",
+      "extract_organize_request_bytes",
+      "append_organized_section",
+      "append_serialized_section",
+      "append_declared_fields",
+      "allocate_reserves",
+      "code",
+      "new",
+      "register_proposal",
+      "enact_epoch",
+      "get_active_checker_set",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "organize_keeps_original_utf8_and_declared_sections",
+      "organize_does_not_infer_missing_fields",
+      "organization_verification_rejects_changed_sections_and_bindings",
+      "organization_binds_exact_transport_json_including_number_encoding",
+      "organize_refuses_unknown_or_malformed_fields_and_oversize",
+      "test_f_bio_03_protected_span_mutation_refused",
+      "test_f_bio_05_largest_remainder_allocation",
+      "test_f_meta_01_future_epoch_requires_enactment",
+      "test_f_meta_02_proposal_for_enacted_epoch_is_refused",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2342,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/src/forge.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/src/forge.rs\",\n    \"sha256\": \"9d161a2f53076878e7fc9ec31f8f5cffa8f405b60a3e33ac118df754805b7231\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-forge.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Forge, mutation operators, protected spans, and population policy. Enforces: - F-PROMPT-03: A mutation operator cannot admit (has no admission field, proposal only). - F-BIO-03: Protected span...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"PromptMutationEngineV1\",\n    \"organize_prompt\",\n    \"verify_organization\",\n    \"MutationOperatorCandidateV1\",\n    \"PopulationPolicyV1\",\n    \"MetaProposalRefusal\",\n    \"MetaProposalRegistryV1\",\n    \"BoundaryRecord813c1a8d\",\n    \"BoundaryError813c1a8d\",\n    \"apply_mutation\",\n    \"extract_organize_request_bytes\",\n    \"append_organized_section\",\n    \"append_serialized_section\",\n    \"append_declared_fields\",\n    \"allocate_reserves\",\n    \"code\",\n    \"new\",\n    \"register_proposal\",\n    \"enact_epoch\",\n    \"get_active_checker_set\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"organize_keeps_original_utf8_and_declared_sections\",\n    \"organize_does_not_infer_missing_fields\",\n    \"organization_verification_rejects_changed_sections_and_bindings\",\n    \"organization_binds_exact_transport_json_including_number_encoding\",\n    \"organize_refuses_unknown_or_malformed_fields_and_oversize\",\n    \"test_f_bio_03_protected_span_mutation_refused\",\n    \"test_f_bio_05_largest_remainder_allocation\",\n    \"test_f_meta_01_future_epoch_requires_enactment\",\n    \"test_f_meta_02_proposal_for_enacted_epoch_is_refused\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/src/forge.rs",
+          "sha256": "9d161a2f53076878e7fc9ec31f8f5cffa8f405b60a3e33ac118df754805b7231"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-forge.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Forge, mutation operators, protected spans, and population policy. Enforces: - F-PROMPT-03: A mutation operator cannot admit (has no admission field, proposal only). - F-BIO-03: Protected span...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "PromptMutationEngineV1",
+          "organize_prompt",
+          "verify_organization",
+          "MutationOperatorCandidateV1",
+          "PopulationPolicyV1",
+          "MetaProposalRefusal",
+          "MetaProposalRegistryV1",
+          "BoundaryRecord813c1a8d",
+          "BoundaryError813c1a8d",
+          "apply_mutation",
+          "extract_organize_request_bytes",
+          "append_organized_section",
+          "append_serialized_section",
+          "append_declared_fields",
+          "allocate_reserves",
+          "code",
+          "new",
+          "register_proposal",
+          "enact_epoch",
+          "get_active_checker_set",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "organize_keeps_original_utf8_and_declared_sections",
+          "organize_does_not_infer_missing_fields",
+          "organization_verification_rejects_changed_sections_and_bindings",
+          "organization_binds_exact_transport_json_including_number_encoding",
+          "organize_refuses_unknown_or_malformed_fields_and_oversize",
+          "test_f_bio_03_protected_span_mutation_refused",
+          "test_f_bio_05_largest_remainder_allocation",
+          "test_f_meta_01_future_epoch_requires_enactment",
+          "test_f_meta_02_proposal_for_enacted_epoch_is_refused",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "3e95b9aa167bd10181a381cb85e8703862f5a732ab8ebed94f10e686e9a90206"
+    }
+  ],
+  "current_contract": "3e95b9aa167bd10181a381cb85e8703862f5a732ab8ebed94f10e686e9a90206",
+  "current_scoring": "eb6e47a99e60a45c38b816aee16747475602c58a8a9bf916f23a70bea5fce161",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1486,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/src/forge.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/src/forge.rs\",\n    \"sha256\": \"9d161a2f53076878e7fc9ec31f8f5cffa8f405b60a3e33ac118df754805b7231\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=47, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/src/forge.rs\",\n      \"sha256\": \"9d161a2f53076878e7fc9ec31f8f5cffa8f405b60a3e33ac118df754805b7231\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/src/forge.rs",
+          "sha256": "9d161a2f53076878e7fc9ec31f8f5cffa8f405b60a3e33ac118df754805b7231"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=47, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/src/forge.rs",
+            "sha256": "9d161a2f53076878e7fc9ec31f8f5cffa8f405b60a3e33ac118df754805b7231"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "eb6e47a99e60a45c38b816aee16747475602c58a8a9bf916f23a70bea5fce161"
+    }
+  ]
+}

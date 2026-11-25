@@ -1,0 +1,399 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean",
+      "sha256": "c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:N10FiniteQmCore:BookedPhase:Lean:BookedPhase",
+    "symbols": [
+      "GI",
+      "gadd",
+      "gzero",
+      "gadd_zero",
+      "gadd_assoc",
+      "ipow",
+      "gsum",
+      "gsum_append",
+      "gsum_map",
+      "gsum_congr",
+      "allVecs",
+      "length_allVecs",
+      "length_of_mem_allVecs",
+      "gsum_allVecs_add",
+      "getB",
+      "monoVal",
+      "Poly",
+      "peval",
+      "Row",
+      "parity",
+      "supp",
+      "Pres",
+      "term",
+      "amp",
+      "getB_append",
+      "isFree",
+      "restrictMono",
+      "restrictPoly",
+      "restrictRow",
+      "restrict",
+      "monoVal_restrict",
+      "peval_restrict",
+      "parity_restrict",
+      "supp_restrict",
+      "term_restrict",
+      "branch_decomposition",
+      "monoAQ",
+      "isAQ",
+      "monoAQ_zero",
+      "bookedAQ",
+      "bookedAQ_sound",
+      "bookedEval",
+      "calls",
+      "kernel",
+      "idxOK",
+      "wf",
+      "idxOK_restrict",
+      "wf_restrict",
+      "kernel_wf",
+      "calls_length",
+      "calls_size",
+      "ccz",
+      "ccz_amp",
+      "ccz_not_AQ",
+      "ccz_booked_one",
+      "ccz_branch_values",
+      "ccz_branch_is_cz",
+      "cs",
+      "cs_amp",
+      "cs_not_AQ"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean at sha256 c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean",
+        "sha256": "c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9"
+      }
+    ]
+  },
+  "current_contract": "3a3237a74cff652187fbe8d4434133b28ef376f9ff21ebdaf8e6f73cc3875424",
+  "current_scoring": "e566f20ec73725adfb0ea9a30d183743a90a2ab0a9b65c06f11593a0304ed678",
+  "contract_history": [
+    {
+      "sha256": "a1f4cd83b9420a4d7e9225a945cffd5445841c8f202705fbbf938cfc83711e34",
+      "bytes": 2462,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/BookedPhase.lean",
+          "sha256": "c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:10_finite_qm_core:booked_phase:lean:BookedPhase",
+        "symbols": [
+          "GI",
+          "gadd",
+          "gzero",
+          "gadd_zero",
+          "gadd_assoc",
+          "ipow",
+          "gsum",
+          "gsum_append",
+          "gsum_map",
+          "gsum_congr",
+          "allVecs",
+          "length_allVecs",
+          "length_of_mem_allVecs",
+          "gsum_allVecs_add",
+          "getB",
+          "monoVal",
+          "Poly",
+          "peval",
+          "Row",
+          "parity",
+          "supp",
+          "Pres",
+          "term",
+          "amp",
+          "getB_append",
+          "isFree",
+          "restrictMono",
+          "restrictPoly",
+          "restrictRow",
+          "restrict",
+          "monoVal_restrict",
+          "peval_restrict",
+          "parity_restrict",
+          "supp_restrict",
+          "term_restrict",
+          "branch_decomposition",
+          "monoAQ",
+          "isAQ",
+          "monoAQ_zero",
+          "bookedAQ",
+          "bookedAQ_sound",
+          "bookedEval",
+          "calls",
+          "kernel",
+          "idxOK",
+          "wf",
+          "idxOK_restrict",
+          "wf_restrict",
+          "kernel_wf",
+          "calls_length",
+          "calls_size",
+          "ccz",
+          "ccz_amp",
+          "ccz_not_AQ",
+          "ccz_booked_one",
+          "ccz_branch_values",
+          "ccz_branch_is_cz",
+          "cs",
+          "cs_amp",
+          "cs_not_AQ",
+          "cs_booked_one",
+          "zeroSupp",
+          "zeroSupp_amp",
+          "cancel",
+          "cancel_amp",
+          "cczPinned",
+          "cczPinned_amp",
+          "cczPinned_zero_branch",
+          "E0",
+          "E0_exact_on_AQ",
+          "needs_certificate",
+          "needs_dimension"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/BookedPhase.lean at sha256 c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/BookedPhase.lean",
+            "sha256": "c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/BookedPhase.lean\",\n    \"sha256\": \"c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:10_finite_qm_core:booked_phase:lean:BookedPhase\",\n  \"symbols\": [\n    \"GI\",\n    \"gadd\",\n    \"gzero\",\n    \"gadd_zero\",\n    \"gadd_assoc\",\n    \"ipow\",\n    \"gsum\",\n    \"gsum_append\",\n    \"gsum_map\",\n    \"gsum_congr\",\n    \"allVecs\",\n    \"length_allVecs\",\n    \"length_of_mem_allVecs\",\n    \"gsum_allVecs_add\",\n    \"getB\",\n    \"monoVal\",\n    \"Poly\",\n    \"peval\",\n    \"Row\",\n    \"parity\",\n    \"supp\",\n    \"Pres\",\n    \"term\",\n    \"amp\",\n    \"getB_append\",\n    \"isFree\",\n    \"restrictMono\",\n    \"restrictPoly\",\n    \"restrictRow\",\n    \"restrict\",\n    \"monoVal_restrict\",\n    \"peval_restrict\",\n    \"parity_restrict\",\n    \"supp_restrict\",\n    \"term_restrict\",\n    \"branch_decomposition\",\n    \"monoAQ\",\n    \"isAQ\",\n    \"monoAQ_zero\",\n    \"bookedAQ\",\n    \"bookedAQ_sound\",\n    \"bookedEval\",\n    \"calls\",\n    \"kernel\",\n    \"idxOK\",\n    \"wf\",\n    \"idxOK_restrict\",\n    \"wf_restrict\",\n    \"kernel_wf\",\n    \"calls_length\",\n    \"calls_size\",\n    \"ccz\",\n    \"ccz_amp\",\n    \"ccz_not_AQ\",\n    \"ccz_booked_one\",\n    \"ccz_branch_values\",\n    \"ccz_branch_is_cz\",\n    \"cs\",\n    \"cs_amp\",\n    \"cs_not_AQ\",\n    \"cs_booked_one\",\n    \"zeroSupp\",\n    \"zeroSupp_amp\",\n    \"cancel\",\n    \"cancel_amp\",\n    \"cczPinned\",\n    \"cczPinned_amp\",\n    \"cczPinned_zero_branch\",\n    \"E0\",\n    \"E0_exact_on_AQ\",\n    \"needs_certificate\",\n    \"needs_dimension\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/BookedPhase.lean at sha256 c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/BookedPhase.lean\",\n      \"sha256\": \"c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/BookedPhase.lean"
+      ]
+    },
+    {
+      "sha256": "3a3237a74cff652187fbe8d4434133b28ef376f9ff21ebdaf8e6f73cc3875424",
+      "bytes": 2214,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean",
+          "sha256": "c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N10FiniteQmCore:BookedPhase:Lean:BookedPhase",
+        "symbols": [
+          "GI",
+          "gadd",
+          "gzero",
+          "gadd_zero",
+          "gadd_assoc",
+          "ipow",
+          "gsum",
+          "gsum_append",
+          "gsum_map",
+          "gsum_congr",
+          "allVecs",
+          "length_allVecs",
+          "length_of_mem_allVecs",
+          "gsum_allVecs_add",
+          "getB",
+          "monoVal",
+          "Poly",
+          "peval",
+          "Row",
+          "parity",
+          "supp",
+          "Pres",
+          "term",
+          "amp",
+          "getB_append",
+          "isFree",
+          "restrictMono",
+          "restrictPoly",
+          "restrictRow",
+          "restrict",
+          "monoVal_restrict",
+          "peval_restrict",
+          "parity_restrict",
+          "supp_restrict",
+          "term_restrict",
+          "branch_decomposition",
+          "monoAQ",
+          "isAQ",
+          "monoAQ_zero",
+          "bookedAQ",
+          "bookedAQ_sound",
+          "bookedEval",
+          "calls",
+          "kernel",
+          "idxOK",
+          "wf",
+          "idxOK_restrict",
+          "wf_restrict",
+          "kernel_wf",
+          "calls_length",
+          "calls_size",
+          "ccz",
+          "ccz_amp",
+          "ccz_not_AQ",
+          "ccz_booked_one",
+          "ccz_branch_values",
+          "ccz_branch_is_cz",
+          "cs",
+          "cs_amp",
+          "cs_not_AQ"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean at sha256 c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean",
+            "sha256": "c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean\",\n    \"sha256\": \"c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N10FiniteQmCore:BookedPhase:Lean:BookedPhase\",\n  \"symbols\": [\n    \"GI\",\n    \"gadd\",\n    \"gzero\",\n    \"gadd_zero\",\n    \"gadd_assoc\",\n    \"ipow\",\n    \"gsum\",\n    \"gsum_append\",\n    \"gsum_map\",\n    \"gsum_congr\",\n    \"allVecs\",\n    \"length_allVecs\",\n    \"length_of_mem_allVecs\",\n    \"gsum_allVecs_add\",\n    \"getB\",\n    \"monoVal\",\n    \"Poly\",\n    \"peval\",\n    \"Row\",\n    \"parity\",\n    \"supp\",\n    \"Pres\",\n    \"term\",\n    \"amp\",\n    \"getB_append\",\n    \"isFree\",\n    \"restrictMono\",\n    \"restrictPoly\",\n    \"restrictRow\",\n    \"restrict\",\n    \"monoVal_restrict\",\n    \"peval_restrict\",\n    \"parity_restrict\",\n    \"supp_restrict\",\n    \"term_restrict\",\n    \"branch_decomposition\",\n    \"monoAQ\",\n    \"isAQ\",\n    \"monoAQ_zero\",\n    \"bookedAQ\",\n    \"bookedAQ_sound\",\n    \"bookedEval\",\n    \"calls\",\n    \"kernel\",\n    \"idxOK\",\n    \"wf\",\n    \"idxOK_restrict\",\n    \"wf_restrict\",\n    \"kernel_wf\",\n    \"calls_length\",\n    \"calls_size\",\n    \"ccz\",\n    \"ccz_amp\",\n    \"ccz_not_AQ\",\n    \"ccz_booked_one\",\n    \"ccz_branch_values\",\n    \"ccz_branch_is_cz\",\n    \"cs\",\n    \"cs_amp\",\n    \"cs_not_AQ\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean at sha256 c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean\",\n      \"sha256\": \"c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "e10618023773656865d72963b0125395f4260480f3fbf5b1cdb3b1994e6c2f9a",
+      "bytes": 1237,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/BookedPhase.lean",
+          "sha256": "c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 378,
+          "size_bytes": 14451,
+          "theorem_count": 38,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 72
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/BookedPhase.lean",
+            "sha256": "c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/BookedPhase.lean\",\n    \"sha256\": \"c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 378,\n    \"size_bytes\": 14451,\n    \"theorem_count\": 38,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 72\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/BookedPhase.lean\",\n      \"sha256\": \"c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/BookedPhase.lean"
+      ]
+    },
+    {
+      "sha256": "e566f20ec73725adfb0ea9a30d183743a90a2ab0a9b65c06f11593a0304ed678",
+      "bytes": 1231,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean",
+          "sha256": "c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 378,
+          "size_bytes": 14451,
+          "theorem_count": 38,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 72
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean",
+            "sha256": "c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean\",\n    \"sha256\": \"c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 378,\n    \"size_bytes\": 14451,\n    \"theorem_count\": 38,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 72\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean\",\n      \"sha256\": \"c2c5a26ea024c88b1519f2740a84a4ecf0cc0be4dc607341582a9244f66818c9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/BookedPhase.lean"
+      ]
+    }
+  ]
+}

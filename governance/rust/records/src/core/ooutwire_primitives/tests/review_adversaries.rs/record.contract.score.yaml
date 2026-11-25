@@ -1,0 +1,153 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/ooutwire_primitives/tests/review_adversaries.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/ooutwire_primitives/tests/review_adversaries.rs",
+      "sha256": "b2db80d54e0b9e4ac63899afcc52a342e396bc1a46946b19c9009912366c5ec9"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-tests-review_adversaries.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust test module review_adversaries.rs for crate omega_ooutwire_primitives.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryRecordf56857a2",
+      "BoundaryErrorf56857a2",
+      "transfer_rechecks_the_recorded_premise_and_lower_bound",
+      "coboundary_certificate_cannot_issue_from_a_forged_holds_bit",
+      "uniform_family_rejects_empty_and_corrupted_member_evidence",
+      "passivity_recomputes_inequalities_from_row_values",
+      "three_patch_replays_the_actual_observer_maps",
+      "malformed_exactness_packet_is_refused_without_panicking",
+      "malformed_quotient_packet_is_refused_without_panicking",
+      "numerical_eigen_refuses_empty_and_unbounded_tolerance",
+      "rational_absolute_value_refuses_release_overflow",
+      "observer_packets_bind_rank_and_kernel_reports_to_maps",
+      "audit_certificate_names_the_actual_scalar_population",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "l4_boundary_admits_and_refuses_f56857a2"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1902,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/tests/review_adversaries.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/tests/review_adversaries.rs\",\n    \"sha256\": \"b2db80d54e0b9e4ac63899afcc52a342e396bc1a46946b19c9009912366c5ec9\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-tests-review_adversaries.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust test module review_adversaries.rs for crate omega_ooutwire_primitives.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryRecordf56857a2\",\n    \"BoundaryErrorf56857a2\",\n    \"transfer_rechecks_the_recorded_premise_and_lower_bound\",\n    \"coboundary_certificate_cannot_issue_from_a_forged_holds_bit\",\n    \"uniform_family_rejects_empty_and_corrupted_member_evidence\",\n    \"passivity_recomputes_inequalities_from_row_values\",\n    \"three_patch_replays_the_actual_observer_maps\",\n    \"malformed_exactness_packet_is_refused_without_panicking\",\n    \"malformed_quotient_packet_is_refused_without_panicking\",\n    \"numerical_eigen_refuses_empty_and_unbounded_tolerance\",\n    \"rational_absolute_value_refuses_release_overflow\",\n    \"observer_packets_bind_rank_and_kernel_reports_to_maps\",\n    \"audit_certificate_names_the_actual_scalar_population\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"l4_boundary_admits_and_refuses_f56857a2\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/tests/review_adversaries.rs",
+          "sha256": "b2db80d54e0b9e4ac63899afcc52a342e396bc1a46946b19c9009912366c5ec9"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-tests-review_adversaries.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust test module review_adversaries.rs for crate omega_ooutwire_primitives.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryRecordf56857a2",
+          "BoundaryErrorf56857a2",
+          "transfer_rechecks_the_recorded_premise_and_lower_bound",
+          "coboundary_certificate_cannot_issue_from_a_forged_holds_bit",
+          "uniform_family_rejects_empty_and_corrupted_member_evidence",
+          "passivity_recomputes_inequalities_from_row_values",
+          "three_patch_replays_the_actual_observer_maps",
+          "malformed_exactness_packet_is_refused_without_panicking",
+          "malformed_quotient_packet_is_refused_without_panicking",
+          "numerical_eigen_refuses_empty_and_unbounded_tolerance",
+          "rational_absolute_value_refuses_release_overflow",
+          "observer_packets_bind_rank_and_kernel_reports_to_maps",
+          "audit_certificate_names_the_actual_scalar_population",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "l4_boundary_admits_and_refuses_f56857a2"
+        ]
+      },
+      "sha256": "8a92d204ed370d21ed5f73a31a567fe5e02102cd543580a2c478e2a9191de40f"
+    }
+  ],
+  "current_contract": "8a92d204ed370d21ed5f73a31a567fe5e02102cd543580a2c478e2a9191de40f",
+  "current_scoring": "41e325a876fda013ea756dec5f05f5cab5ed7529ae8ab1556f59bad27170a371",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1544,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/tests/review_adversaries.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/tests/review_adversaries.rs\",\n    \"sha256\": \"b2db80d54e0b9e4ac63899afcc52a342e396bc1a46946b19c9009912366c5ec9\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=12 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/ooutwire_primitives/tests/review_adversaries.rs\",\n      \"sha256\": \"b2db80d54e0b9e4ac63899afcc52a342e396bc1a46946b19c9009912366c5ec9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/tests/review_adversaries.rs",
+          "sha256": "b2db80d54e0b9e4ac63899afcc52a342e396bc1a46946b19c9009912366c5ec9"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=12 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/ooutwire_primitives/tests/review_adversaries.rs",
+            "sha256": "b2db80d54e0b9e4ac63899afcc52a342e396bc1a46946b19c9009912366c5ec9"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "41e325a876fda013ea756dec5f05f5cab5ed7529ae8ab1556f59bad27170a371"
+    }
+  ]
+}

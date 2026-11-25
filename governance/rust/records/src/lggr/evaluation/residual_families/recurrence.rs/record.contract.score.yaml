@@ -1,0 +1,141 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/lggr/evaluation/residual_families/recurrence.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/lggr/evaluation/residual_families/recurrence.rs",
+      "sha256": "4090499f67651e014924496356929524c418eb1626a593566a29818acb9dbd6c"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/lggr/evaluation/residual_families/recurrence.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:lggr:evaluation:residual_families:recurrence",
+    "evidence": [
+      {
+        "path": "code/rust/src/lggr/evaluation/residual_families/recurrence.rs",
+        "sha256": "4090499f67651e014924496356929524c418eb1626a593566a29818acb9dbd6c"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Registry-exercise accounting. [`registry_hit_recurrence`] counts distinct shape keys with `hits >= 2`. NOT a Phi_1 measurement — the system-wide $\\Phi_1$ closure for the packet's $Q^1$ depends on consumer-side wiring (`engine_solvers`, `lggr_evaluation`, `omega_symbol_game` consulting [`crate::resid",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "registry_hit_recurrence",
+      "RegistryExercisePartition",
+      "ExerciseError",
+      "partition_registry_exercise"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1478,
+      "original_paths": [
+        "code/rust/src/lggr/evaluation/residual_families/recurrence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lggr/evaluation/residual_families/recurrence.rs\",\n    \"sha256\": \"4090499f67651e014924496356929524c418eb1626a593566a29818acb9dbd6c\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/lggr/evaluation/residual_families/recurrence.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:lggr:evaluation:residual_families:recurrence\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Registry-exercise accounting. [`registry_hit_recurrence`] counts distinct shape keys with `hits >= 2`. NOT a Phi_1 measurement — the system-wide $\\\\Phi_1$ closure for the packet's $Q^1$ depends on consumer-side wiring (`engine_solvers`, `lggr_evaluation`, `omega_symbol_game` consulting [`crate::resid\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"registry_hit_recurrence\",\n    \"RegistryExercisePartition\",\n    \"ExerciseError\",\n    \"partition_registry_exercise\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lggr/evaluation/residual_families/recurrence.rs\",\n      \"sha256\": \"4090499f67651e014924496356929524c418eb1626a593566a29818acb9dbd6c\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lggr/evaluation/residual_families/recurrence.rs",
+          "sha256": "4090499f67651e014924496356929524c418eb1626a593566a29818acb9dbd6c"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/lggr/evaluation/residual_families/recurrence.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:lggr:evaluation:residual_families:recurrence",
+        "evidence": [
+          {
+            "path": "code/rust/src/lggr/evaluation/residual_families/recurrence.rs",
+            "sha256": "4090499f67651e014924496356929524c418eb1626a593566a29818acb9dbd6c"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Registry-exercise accounting. [`registry_hit_recurrence`] counts distinct shape keys with `hits >= 2`. NOT a Phi_1 measurement — the system-wide $\\Phi_1$ closure for the packet's $Q^1$ depends on consumer-side wiring (`engine_solvers`, `lggr_evaluation`, `omega_symbol_game` consulting [`crate::resid",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "registry_hit_recurrence",
+          "RegistryExercisePartition",
+          "ExerciseError",
+          "partition_registry_exercise"
+        ]
+      },
+      "sha256": "42206b9a0ff4ec9fd54b7ac13a11d3014a98b21eb6619ad469b374fa036ccc3a"
+    }
+  ],
+  "current_contract": "42206b9a0ff4ec9fd54b7ac13a11d3014a98b21eb6619ad469b374fa036ccc3a",
+  "current_scoring": "cd8c84e45d7ea02b2ba8b51a92592ade0a920cbc39e921f369b7ea3f40adaad1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1651,
+      "original_paths": [
+        "code/rust/src/lggr/evaluation/residual_families/recurrence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lggr/evaluation/residual_families/recurrence.rs\",\n    \"sha256\": \"4090499f67651e014924496356929524c418eb1626a593566a29818acb9dbd6c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=7, cognitive_upper_bound=8, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lggr/evaluation/residual_families/recurrence.rs\",\n      \"sha256\": \"4090499f67651e014924496356929524c418eb1626a593566a29818acb9dbd6c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=78, methods=7, public_symbols=4).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 8,\n    \"file_max_ccn\": 7,\n    \"file_nloc\": 78,\n    \"max_nesting\": 2,\n    \"own_tests\": 2,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lggr/evaluation/residual_families/recurrence.rs",
+          "sha256": "4090499f67651e014924496356929524c418eb1626a593566a29818acb9dbd6c"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=7, cognitive_upper_bound=8, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/lggr/evaluation/residual_families/recurrence.rs",
+            "sha256": "4090499f67651e014924496356929524c418eb1626a593566a29818acb9dbd6c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=78, methods=7, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 8,
+          "file_max_ccn": 7,
+          "file_nloc": 78,
+          "max_nesting": 2,
+          "own_tests": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "cd8c84e45d7ea02b2ba8b51a92592ade0a920cbc39e921f369b7ea3f40adaad1"
+    }
+  ]
+}

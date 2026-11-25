@@ -1,0 +1,409 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+      "sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N004DegreeWiseDsl:Lean4:DegreeSeparation",
+    "symbols": [
+      "C0C3",
+      "C1C3",
+      "C2C3",
+      "c3d0",
+      "c3d1",
+      "c3_d1_d0_zero",
+      "DegreeModel",
+      "HasGamma2Readout",
+      "gamma2",
+      "DSLState",
+      "diagnosticConstructible",
+      "acceptanceAuthorized",
+      "no_eval_no_acceptance",
+      "DeclaredProjection",
+      "declaredProjection_idempotent",
+      "declaredProjection_kills_exact",
+      "c3GraphOnly",
+      "c3WithTwoCell",
+      "typedDiagnosticNoEval",
+      "typedDiagnosticWithEval",
+      "gamma2_graphOnly_undefined",
+      "gamma2_withTwoCell_one",
+      "withTwoCell_has_gamma2_readout",
+      "gamma2_readout_requires_twoCell",
+      "no_twoCell_blocks_gamma2_readout",
+      "graphOnly_has_no_gamma2_readout",
+      "graphOnly_gamma2_not_zero_readout",
+      "c1L1",
+      "c1Sub",
+      "c3_residual_sums_to_one",
+      "c3_phi1_lower",
+      "c3_phi1_attained",
+      "c3_degree_separation_instance",
+      "squaredAggregate",
+      "colWitness1",
+      "colWitness2",
+      "squaredAggregate_sign_collision_distinct",
+      "squaredAggregate_sign_collision",
+      "triple_sub_self",
+      "triple_symm",
+      "triple_trans",
+      "bool_beq_refl",
+      "bool_beq_symm",
+      "bool_beq_trans",
+      "PrimitiveDifference",
+      "ZeroRel",
+      "zeroSetoid",
+      "ResidualQuotient",
+      "contextExtensionPD",
+      "localGreenGlobalRed_context_obstruction_of_witness",
+      "c1LocalPD",
+      "c1_data_invariant",
+      "c3_models_zero_related",
+      "c3_models_gamma2_differs",
+      "c1_local_green_not_gamma2_global",
+      "dslLocalPD",
+      "diagnostic_constructible_invariant",
+      "dsl_acceptance_witness_zero_related",
+      "dsl_acceptance_witness_differs",
+      "diagnostic_local_green_not_acceptance_authority"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean at sha256 b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+        "sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc"
+      }
+    ]
+  },
+  "current_contract": "3159f3e156a63fa5b2020bf501963a450cac0f35f79c24590a8cf5a86f012b07",
+  "current_scoring": "bcb148ad9284eb3ecbc4fafa1338aa798651d4a23c10dc3644d87d5a868ac208",
+  "contract_history": [
+    {
+      "sha256": "523d1b6c6faac77f9c029f1a05a4d28df7eee118c3679d1fb007cea38f0166b3",
+      "bytes": 3773,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean",
+          "sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:004_degree_wise_dsl:lean4:DegreeSeparation",
+        "symbols": [
+          "C0C3",
+          "C1C3",
+          "C2C3",
+          "c3d0",
+          "c3d1",
+          "c3_d1_d0_zero",
+          "DegreeModel",
+          "HasGamma2Readout",
+          "gamma2",
+          "DSLState",
+          "diagnosticConstructible",
+          "acceptanceAuthorized",
+          "no_eval_no_acceptance",
+          "DeclaredProjection",
+          "declaredProjection_idempotent",
+          "declaredProjection_kills_exact",
+          "c3GraphOnly",
+          "c3WithTwoCell",
+          "typedDiagnosticNoEval",
+          "typedDiagnosticWithEval",
+          "gamma2_graphOnly_undefined",
+          "gamma2_withTwoCell_one",
+          "withTwoCell_has_gamma2_readout",
+          "gamma2_readout_requires_twoCell",
+          "no_twoCell_blocks_gamma2_readout",
+          "graphOnly_has_no_gamma2_readout",
+          "graphOnly_gamma2_not_zero_readout",
+          "c1L1",
+          "c1Sub",
+          "c3_residual_sums_to_one",
+          "c3_phi1_lower",
+          "c3_phi1_attained",
+          "c3_degree_separation_instance",
+          "squaredAggregate",
+          "colWitness1",
+          "colWitness2",
+          "squaredAggregate_sign_collision_distinct",
+          "squaredAggregate_sign_collision",
+          "triple_sub_self",
+          "triple_symm",
+          "triple_trans",
+          "bool_beq_refl",
+          "bool_beq_symm",
+          "bool_beq_trans",
+          "PrimitiveDifference",
+          "ZeroRel",
+          "zeroSetoid",
+          "ResidualQuotient",
+          "contextExtensionPD",
+          "localGreenGlobalRed_context_obstruction_of_witness",
+          "c1LocalPD",
+          "c1_data_invariant",
+          "c3_models_zero_related",
+          "c3_models_gamma2_differs",
+          "c1_local_green_not_gamma2_global",
+          "dslLocalPD",
+          "diagnostic_constructible_invariant",
+          "dsl_acceptance_witness_zero_related",
+          "dsl_acceptance_witness_differs",
+          "diagnostic_local_green_not_acceptance_authority",
+          "DegreeDSLState",
+          "compositeLocalFingerprint",
+          "compositeGlobalGate",
+          "degreeDslLocalPD",
+          "degreeDsl_local_fingerprint_invariant",
+          "compWitnessA",
+          "compWitnessB",
+          "degreeDsl_witness_zero_related",
+          "degreeDsl_global_gate_differs",
+          "degreeDsl_local_green_not_global_gate",
+          "ContextualDegreeDSLState",
+          "contextualLocalFingerprint",
+          "contextualGlobalGate",
+          "replaceContext",
+          "contextual_local_fingerprint_ignores_context_replacement",
+          "contextual_global_gate_ignores_context_replacement",
+          "contextualWitnessA",
+          "contextualWitnessB",
+          "contextualLocalPD",
+          "contextual_witness_zero_related",
+          "contextual_global_gate_differs",
+          "contextual_local_green_not_global_gate"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean at sha256 b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean",
+            "sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean\",\n    \"sha256\": \"b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:004_degree_wise_dsl:lean4:DegreeSeparation\",\n  \"symbols\": [\n    \"C0C3\",\n    \"C1C3\",\n    \"C2C3\",\n    \"c3d0\",\n    \"c3d1\",\n    \"c3_d1_d0_zero\",\n    \"DegreeModel\",\n    \"HasGamma2Readout\",\n    \"gamma2\",\n    \"DSLState\",\n    \"diagnosticConstructible\",\n    \"acceptanceAuthorized\",\n    \"no_eval_no_acceptance\",\n    \"DeclaredProjection\",\n    \"declaredProjection_idempotent\",\n    \"declaredProjection_kills_exact\",\n    \"c3GraphOnly\",\n    \"c3WithTwoCell\",\n    \"typedDiagnosticNoEval\",\n    \"typedDiagnosticWithEval\",\n    \"gamma2_graphOnly_undefined\",\n    \"gamma2_withTwoCell_one\",\n    \"withTwoCell_has_gamma2_readout\",\n    \"gamma2_readout_requires_twoCell\",\n    \"no_twoCell_blocks_gamma2_readout\",\n    \"graphOnly_has_no_gamma2_readout\",\n    \"graphOnly_gamma2_not_zero_readout\",\n    \"c1L1\",\n    \"c1Sub\",\n    \"c3_residual_sums_to_one\",\n    \"c3_phi1_lower\",\n    \"c3_phi1_attained\",\n    \"c3_degree_separation_instance\",\n    \"squaredAggregate\",\n    \"colWitness1\",\n    \"colWitness2\",\n    \"squaredAggregate_sign_collision_distinct\",\n    \"squaredAggregate_sign_collision\",\n    \"triple_sub_self\",\n    \"triple_symm\",\n    \"triple_trans\",\n    \"bool_beq_refl\",\n    \"bool_beq_symm\",\n    \"bool_beq_trans\",\n    \"PrimitiveDifference\",\n    \"ZeroRel\",\n    \"zeroSetoid\",\n    \"ResidualQuotient\",\n    \"contextExtensionPD\",\n    \"localGreenGlobalRed_context_obstruction_of_witness\",\n    \"c1LocalPD\",\n    \"c1_data_invariant\",\n    \"c3_models_zero_related\",\n    \"c3_models_gamma2_differs\",\n    \"c1_local_green_not_gamma2_global\",\n    \"dslLocalPD\",\n    \"diagnostic_constructible_invariant\",\n    \"dsl_acceptance_witness_zero_related\",\n    \"dsl_acceptance_witness_differs\",\n    \"diagnostic_local_green_not_acceptance_authority\",\n    \"DegreeDSLState\",\n    \"compositeLocalFingerprint\",\n    \"compositeGlobalGate\",\n    \"degreeDslLocalPD\",\n    \"degreeDsl_local_fingerprint_invariant\",\n    \"compWitnessA\",\n    \"compWitnessB\",\n    \"degreeDsl_witness_zero_related\",\n    \"degreeDsl_global_gate_differs\",\n    \"degreeDsl_local_green_not_global_gate\",\n    \"ContextualDegreeDSLState\",\n    \"contextualLocalFingerprint\",\n    \"contextualGlobalGate\",\n    \"replaceContext\",\n    \"contextual_local_fingerprint_ignores_context_replacement\",\n    \"contextual_global_gate_ignores_context_replacement\",\n    \"contextualWitnessA\",\n    \"contextualWitnessB\",\n    \"contextualLocalPD\",\n    \"contextual_witness_zero_related\",\n    \"contextual_global_gate_differs\",\n    \"contextual_local_green_not_global_gate\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean at sha256 b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean\",\n      \"sha256\": \"b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean"
+      ]
+    },
+    {
+      "sha256": "3159f3e156a63fa5b2020bf501963a450cac0f35f79c24590a8cf5a86f012b07",
+      "bytes": 3004,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+          "sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N004DegreeWiseDsl:Lean4:DegreeSeparation",
+        "symbols": [
+          "C0C3",
+          "C1C3",
+          "C2C3",
+          "c3d0",
+          "c3d1",
+          "c3_d1_d0_zero",
+          "DegreeModel",
+          "HasGamma2Readout",
+          "gamma2",
+          "DSLState",
+          "diagnosticConstructible",
+          "acceptanceAuthorized",
+          "no_eval_no_acceptance",
+          "DeclaredProjection",
+          "declaredProjection_idempotent",
+          "declaredProjection_kills_exact",
+          "c3GraphOnly",
+          "c3WithTwoCell",
+          "typedDiagnosticNoEval",
+          "typedDiagnosticWithEval",
+          "gamma2_graphOnly_undefined",
+          "gamma2_withTwoCell_one",
+          "withTwoCell_has_gamma2_readout",
+          "gamma2_readout_requires_twoCell",
+          "no_twoCell_blocks_gamma2_readout",
+          "graphOnly_has_no_gamma2_readout",
+          "graphOnly_gamma2_not_zero_readout",
+          "c1L1",
+          "c1Sub",
+          "c3_residual_sums_to_one",
+          "c3_phi1_lower",
+          "c3_phi1_attained",
+          "c3_degree_separation_instance",
+          "squaredAggregate",
+          "colWitness1",
+          "colWitness2",
+          "squaredAggregate_sign_collision_distinct",
+          "squaredAggregate_sign_collision",
+          "triple_sub_self",
+          "triple_symm",
+          "triple_trans",
+          "bool_beq_refl",
+          "bool_beq_symm",
+          "bool_beq_trans",
+          "PrimitiveDifference",
+          "ZeroRel",
+          "zeroSetoid",
+          "ResidualQuotient",
+          "contextExtensionPD",
+          "localGreenGlobalRed_context_obstruction_of_witness",
+          "c1LocalPD",
+          "c1_data_invariant",
+          "c3_models_zero_related",
+          "c3_models_gamma2_differs",
+          "c1_local_green_not_gamma2_global",
+          "dslLocalPD",
+          "diagnostic_constructible_invariant",
+          "dsl_acceptance_witness_zero_related",
+          "dsl_acceptance_witness_differs",
+          "diagnostic_local_green_not_acceptance_authority"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean at sha256 b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+            "sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean\",\n    \"sha256\": \"b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N004DegreeWiseDsl:Lean4:DegreeSeparation\",\n  \"symbols\": [\n    \"C0C3\",\n    \"C1C3\",\n    \"C2C3\",\n    \"c3d0\",\n    \"c3d1\",\n    \"c3_d1_d0_zero\",\n    \"DegreeModel\",\n    \"HasGamma2Readout\",\n    \"gamma2\",\n    \"DSLState\",\n    \"diagnosticConstructible\",\n    \"acceptanceAuthorized\",\n    \"no_eval_no_acceptance\",\n    \"DeclaredProjection\",\n    \"declaredProjection_idempotent\",\n    \"declaredProjection_kills_exact\",\n    \"c3GraphOnly\",\n    \"c3WithTwoCell\",\n    \"typedDiagnosticNoEval\",\n    \"typedDiagnosticWithEval\",\n    \"gamma2_graphOnly_undefined\",\n    \"gamma2_withTwoCell_one\",\n    \"withTwoCell_has_gamma2_readout\",\n    \"gamma2_readout_requires_twoCell\",\n    \"no_twoCell_blocks_gamma2_readout\",\n    \"graphOnly_has_no_gamma2_readout\",\n    \"graphOnly_gamma2_not_zero_readout\",\n    \"c1L1\",\n    \"c1Sub\",\n    \"c3_residual_sums_to_one\",\n    \"c3_phi1_lower\",\n    \"c3_phi1_attained\",\n    \"c3_degree_separation_instance\",\n    \"squaredAggregate\",\n    \"colWitness1\",\n    \"colWitness2\",\n    \"squaredAggregate_sign_collision_distinct\",\n    \"squaredAggregate_sign_collision\",\n    \"triple_sub_self\",\n    \"triple_symm\",\n    \"triple_trans\",\n    \"bool_beq_refl\",\n    \"bool_beq_symm\",\n    \"bool_beq_trans\",\n    \"PrimitiveDifference\",\n    \"ZeroRel\",\n    \"zeroSetoid\",\n    \"ResidualQuotient\",\n    \"contextExtensionPD\",\n    \"localGreenGlobalRed_context_obstruction_of_witness\",\n    \"c1LocalPD\",\n    \"c1_data_invariant\",\n    \"c3_models_zero_related\",\n    \"c3_models_gamma2_differs\",\n    \"c1_local_green_not_gamma2_global\",\n    \"dslLocalPD\",\n    \"diagnostic_constructible_invariant\",\n    \"dsl_acceptance_witness_zero_related\",\n    \"dsl_acceptance_witness_differs\",\n    \"diagnostic_local_green_not_acceptance_authority\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean at sha256 b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean\",\n      \"sha256\": \"b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "46e361ffe1116e76464f392a2278d92d716781fa961a4c06aa1140d33ef1ed17",
+      "bytes": 1329,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean",
+          "sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 473,
+          "size_bytes": 18694,
+          "theorem_count": 41,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 82
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean",
+            "sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean\",\n    \"sha256\": \"b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 473,\n    \"size_bytes\": 18694,\n    \"theorem_count\": 41,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 82\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean\",\n      \"sha256\": \"b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean"
+      ]
+    },
+    {
+      "sha256": "bcb148ad9284eb3ecbc4fafa1338aa798651d4a23c10dc3644d87d5a868ac208",
+      "bytes": 1319,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+          "sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 473,
+          "size_bytes": 18694,
+          "theorem_count": 41,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 82
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+            "sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean\",\n    \"sha256\": \"b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 473,\n    \"size_bytes\": 18694,\n    \"theorem_count\": 41,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 82\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean\",\n      \"sha256\": \"b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean"
+      ]
+    }
+  ]
+}

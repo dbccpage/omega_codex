@@ -1,0 +1,144 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+      "sha256": "f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WolandAcceptanceSuccessor.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+        "sha256": "f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean (95 lines, 3293 bytes): 4 theorems/lemmas, 3 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Acceptance",
+      "AcceptanceMismatch",
+      "Verdict",
+      "Ending",
+      "acceptanceFields",
+      "mismatchWithOriginal",
+      "verdict",
+      "pass_iff_current_and_final",
+      "successor_precedes_manifest",
+      "no_exact_acceptance_only_decoder",
+      "no_exact_manifest_only_decoder"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1362,
+      "original_paths": [
+        "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean\",\n    \"sha256\": \"f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/WolandAcceptanceSuccessor.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean\",\n      \"sha256\": \"f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean (95 lines, 3293 bytes): 4 theorems/lemmas, 3 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Acceptance\",\n    \"AcceptanceMismatch\",\n    \"Verdict\",\n    \"Ending\",\n    \"acceptanceFields\",\n    \"mismatchWithOriginal\",\n    \"verdict\",\n    \"pass_iff_current_and_final\",\n    \"successor_precedes_manifest\",\n    \"no_exact_acceptance_only_decoder\",\n    \"no_exact_manifest_only_decoder\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+          "sha256": "f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WolandAcceptanceSuccessor.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+            "sha256": "f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean (95 lines, 3293 bytes): 4 theorems/lemmas, 3 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Acceptance",
+          "AcceptanceMismatch",
+          "Verdict",
+          "Ending",
+          "acceptanceFields",
+          "mismatchWithOriginal",
+          "verdict",
+          "pass_iff_current_and_final",
+          "successor_precedes_manifest",
+          "no_exact_acceptance_only_decoder",
+          "no_exact_manifest_only_decoder"
+        ]
+      },
+      "sha256": "1c01c4cc08a062b5ade84f7ee37146f4f796a37f553b1372d7a085050a2eefa5"
+    }
+  ],
+  "current_contract": "1c01c4cc08a062b5ade84f7ee37146f4f796a37f553b1372d7a085050a2eefa5",
+  "current_scoring": "32fe9629c35b81f27b1d992369fe1f0d115873dbe3aa2bffc23bc5e8c80c5610",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1048,
+      "original_paths": [
+        "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean\",\n    \"sha256\": \"f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean\",\n      \"sha256\": \"f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 3,\n    \"line_count\": 95,\n    \"size_bytes\": 3293,\n    \"sorry_count\": 0,\n    \"struct_count\": 4,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+          "sha256": "f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/WolandAcceptanceSuccessor.lean",
+            "sha256": "f62c299310fe600f077f1b541e18841c865423e277a2a86fc84bbdc80785c34c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 3,
+          "line_count": 95,
+          "size_bytes": 3293,
+          "sorry_count": 0,
+          "struct_count": 4,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "32fe9629c35b81f27b1d992369fe1f0d115873dbe3aa2bffc23bc5e8c80c5610"
+    }
+  ]
+}

@@ -191,7 +191,7 @@
     }
   ],
   "current_contract": "f319f2e69dabd25530c342b2850333d7ce21e8aa77afb15290a017b96b5fac22",
-  "current_scoring": "3643ee1e49a698fb5ad169577df20161a6a1b98a317f1906350759bc4f1b8d31",
+  "current_scoring": "f3b5a17716debc04c439174c6a7fb2834f78c04de6395b1dc5e24aca8a559961",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -392,6 +392,78 @@
         "score_token": "L4D"
       },
       "sha256": "3643ee1e49a698fb5ad169577df20161a6a1b98a317f1906350759bc4f1b8d31"
+    },
+    {
+      "bytes": 3994,
+      "original_paths": [
+        "code/rust/src/gleason_checks/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/gleason_checks/src/lib.rs\",\n    \"sha256\": \"7c4556d10ceee64ab511b742871b2c7d9ec8a7a53353b0561dc6e8d6a3151c2f\"\n  },\n  \"assessment_id\": \"gleason-checks-2026-11-17c-lib.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Crate doc names the four receipts, the Lean audit, and that only the receipt checkers do exact arithmetic.\",\n    \"G2\": \"The receipt checkers use BigRational and Gaussian rationals only; the Lean audit is text, regular expressions and sha256.\",\n    \"G3\": \"This file has no unwrap, expect or panic outside tests. Crate-wide the claim does not hold: ks_no_colouring.rs, lean_source.rs, spine.rs, tfq_0307.rs, tfq_1057_s9.rs, tfq_1057_s10.rs and tfq_1057_s12.rs keep 12 panicking calls outside tests (11 expect, 1 unreachable).\",\n    \"G4\": \"88 tests in the crate, 87 run by default (41 unit, 29 of the 30 Lean audit tests, 12 negative controls, 5 receipt parity: 4 receipts byte-identical to the committed files and 1 negative). Of the 30 Lean audit tests, 20 port the 20 test functions of the Python suite and 10 are new: the format of the committed expectation, the committed expectation byte for byte against the current sources (ignored by default, because it fails after any edit to a pinned file until update is rerun with real Lean output), update refusal, dotted identifiers, two tables with output recorded from the Python audit (57 sources, 24 verify inputs), universal newlines (2 outputs), the expectation checks this port adds, argument parsing, and exit codes through the binary. On the committed tree and the listed inputs the audit reproduces the Python inventory, emitted file and verify summaries byte for byte; verify differs by design where the expectation widens the allowlist, changes the module or dependency lists or is not plain JSON, and characters assigned after the Python's Unicode tables can be classified differently. 45 hand mutants across the crate, 45 killed, rerun by ops/mutation/gleason_checks_mutants.py --check (receipt reproduced: 45/45).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0 -> A+.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-17T21:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/gleason_checks/src/lib.rs\",\n      \"sha256\": \"7c4556d10ceee64ab511b742871b2c7d9ec8a7a53353b0561dc6e8d6a3151c2f\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/gleason_checks/mutation_receipt.json\",\n      \"sha256\": \"8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Typed CheckError, byte-for-byte receipt parity, and the crate's 45/45 hand mutation campaign; exact arithmetic is claimed for the receipt checkers only.\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 0,\n    \"file_max_ccn\": 1,\n    \"file_nloc\": 43,\n    \"max_nesting\": 0\n  },\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"Parity with the Python audit is tested on listed inputs, not proved; a random differential run was done in a scratch harness that is not in the repository.\",\n    \"Lean text checks are string checks on source files; they do not replay the Lean kernel.\",\n    \"The Lean audit was checked against synthetic Lean output; this change ran no real lake build or #print axioms pass.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/gleason_checks/src/lib.rs",
+          "sha256": "7c4556d10ceee64ab511b742871b2c7d9ec8a7a53353b0561dc6e8d6a3151c2f"
+        },
+        "assessment_id": "gleason-checks-2026-11-17c-lib.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Crate doc names the four receipts, the Lean audit, and that only the receipt checkers do exact arithmetic.",
+          "G2": "The receipt checkers use BigRational and Gaussian rationals only; the Lean audit is text, regular expressions and sha256.",
+          "G3": "This file has no unwrap, expect or panic outside tests. Crate-wide the claim does not hold: ks_no_colouring.rs, lean_source.rs, spine.rs, tfq_0307.rs, tfq_1057_s9.rs, tfq_1057_s10.rs and tfq_1057_s12.rs keep 12 panicking calls outside tests (11 expect, 1 unreachable).",
+          "G4": "88 tests in the crate, 87 run by default (41 unit, 29 of the 30 Lean audit tests, 12 negative controls, 5 receipt parity: 4 receipts byte-identical to the committed files and 1 negative). Of the 30 Lean audit tests, 20 port the 20 test functions of the Python suite and 10 are new: the format of the committed expectation, the committed expectation byte for byte against the current sources (ignored by default, because it fails after any edit to a pinned file until update is rerun with real Lean output), update refusal, dotted identifiers, two tables with output recorded from the Python audit (57 sources, 24 verify inputs), universal newlines (2 outputs), the expectation checks this port adds, argument parsing, and exit codes through the binary. On the committed tree and the listed inputs the audit reproduces the Python inventory, emitted file and verify summaries byte for byte; verify differs by design where the expectation widens the allowlist, changes the module or dependency lists or is not plain JSON, and characters assigned after the Python's Unicode tables can be classified differently. 45 hand mutants across the crate, 45 killed, rerun by ops/mutation/gleason_checks_mutants.py --check (receipt reproduced: 45/45).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0 -> A+."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-17T21:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/gleason_checks/src/lib.rs",
+            "sha256": "7c4556d10ceee64ab511b742871b2c7d9ec8a7a53353b0561dc6e8d6a3151c2f"
+          },
+          {
+            "path": "dag/derivations/evidence/gleason_checks/mutation_receipt.json",
+            "sha256": "8ec53e7d3667d17874bef051d22edb542da854e4c1dfcfe4bf29123601f44f9f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Typed CheckError, byte-for-byte receipt parity, and the crate's 45/45 hand mutation campaign; exact arithmetic is claimed for the receipt checkers only.",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 1,
+          "file_nloc": 43,
+          "max_nesting": 0
+        },
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "Parity with the Python audit is tested on listed inputs, not proved; a random differential run was done in a scratch harness that is not in the repository.",
+          "Lean text checks are string checks on source files; they do not replay the Lean kernel.",
+          "The Lean audit was checked against synthetic Lean output; this change ran no real lake build or #print axioms pass."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "f3b5a17716debc04c439174c6a7fb2834f78c04de6395b1dc5e24aca8a559961"
     }
   ]
 }

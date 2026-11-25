@@ -1,0 +1,165 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession.rs",
+      "sha256": "c621b3e7a7ec216ee297fb9ce12177288ee912f7d6e04a5dd167a0e21535c311"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rung 3. Succession. One submodule per DAG node or node group; each names its DAG id, the Lean module it mirrors, and the legacy source it was ported from.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "regime4_no_return",
+      "relational_retention",
+      "naturals",
+      "additive_reach_containment",
+      "additive_tensor_completion",
+      "succession_paths",
+      "semiring_lumpability",
+      "finite_carrier_core",
+      "rejection_reuse",
+      "relation_laws",
+      "retention_choices",
+      "finite_distinction",
+      "pair_quotient",
+      "demand_closure",
+      "history_compression",
+      "certified_progress",
+      "finite_process_composition",
+      "cancellation",
+      "prefix_endpoint",
+      "prefix_threads",
+      "generator_trace",
+      "primitive_passage",
+      "sink_totalised",
+      "simulation_cycle",
+      "rung_counts",
+      "two_ness_floor",
+      "carrying_map",
+      "path_action",
+      "path_sum",
+      "quadratic_path_sum"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1720,
+      "original_paths": [
+        "code/rust/src/spine/succession.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession.rs\",\n    \"sha256\": \"c621b3e7a7ec216ee297fb9ce12177288ee912f7d6e04a5dd167a0e21535c311\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rung 3. Succession. One submodule per DAG node or node group; each names its DAG id, the Lean module it mirrors, and the legacy source it was ported from.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"regime4_no_return\",\n    \"relational_retention\",\n    \"naturals\",\n    \"additive_reach_containment\",\n    \"additive_tensor_completion\",\n    \"succession_paths\",\n    \"semiring_lumpability\",\n    \"finite_carrier_core\",\n    \"rejection_reuse\",\n    \"relation_laws\",\n    \"retention_choices\",\n    \"finite_distinction\",\n    \"pair_quotient\",\n    \"demand_closure\",\n    \"history_compression\",\n    \"certified_progress\",\n    \"finite_process_composition\",\n    \"cancellation\",\n    \"prefix_endpoint\",\n    \"prefix_threads\",\n    \"generator_trace\",\n    \"primitive_passage\",\n    \"sink_totalised\",\n    \"simulation_cycle\",\n    \"rung_counts\",\n    \"two_ness_floor\",\n    \"carrying_map\",\n    \"path_action\",\n    \"path_sum\",\n    \"quadratic_path_sum\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession.rs",
+          "sha256": "c621b3e7a7ec216ee297fb9ce12177288ee912f7d6e04a5dd167a0e21535c311"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rung 3. Succession. One submodule per DAG node or node group; each names its DAG id, the Lean module it mirrors, and the legacy source it was ported from.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "regime4_no_return",
+          "relational_retention",
+          "naturals",
+          "additive_reach_containment",
+          "additive_tensor_completion",
+          "succession_paths",
+          "semiring_lumpability",
+          "finite_carrier_core",
+          "rejection_reuse",
+          "relation_laws",
+          "retention_choices",
+          "finite_distinction",
+          "pair_quotient",
+          "demand_closure",
+          "history_compression",
+          "certified_progress",
+          "finite_process_composition",
+          "cancellation",
+          "prefix_endpoint",
+          "prefix_threads",
+          "generator_trace",
+          "primitive_passage",
+          "sink_totalised",
+          "simulation_cycle",
+          "rung_counts",
+          "two_ness_floor",
+          "carrying_map",
+          "path_action",
+          "path_sum",
+          "quadratic_path_sum"
+        ]
+      },
+      "sha256": "15c700abe49cc5e308a8cfa526b8d412b002a82914cf7531dbb4ad7ba6c42f0a"
+    }
+  ],
+  "current_contract": "15c700abe49cc5e308a8cfa526b8d412b002a82914cf7531dbb4ad7ba6c42f0a",
+  "current_scoring": "49edbafcbe6d066ee69cd1323980041a71b9f4cf627a342d51090dbaa73878b5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1256,
+      "original_paths": [
+        "code/rust/src/spine/succession.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession.rs\",\n    \"sha256\": \"c621b3e7a7ec216ee297fb9ce12177288ee912f7d6e04a5dd167a0e21535c311\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession.rs",
+          "sha256": "c621b3e7a7ec216ee297fb9ce12177288ee912f7d6e04a5dd167a0e21535c311"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "49edbafcbe6d066ee69cd1323980041a71b9f4cf627a342d51090dbaa73878b5"
+    }
+  ]
+}

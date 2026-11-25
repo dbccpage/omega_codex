@@ -1,0 +1,152 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/obstruction_mass.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/obstruction_mass.rs",
+      "sha256": "c76763155db4987396f651b3a1277520fb38c8099f1ac3d969c340cd70f40a8c"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-obstruction_mass.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Certificate-backed obstruction mass, never an authority grant. The versioned wire contains the complete exact primal-dual certificate. Every deserialization replays it; a scalar and plausible...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "EvidenceBindings",
+      "ObstructionMass",
+      "ObstructionMassError",
+      "from_certificate",
+      "from_verified_phi1",
+      "value",
+      "certificate",
+      "bindings",
+      "value_diagnostic",
+      "try_from",
+      "from",
+      "r",
+      "wire",
+      "verified_mass_roundtrip_retains_certificate_and_labels",
+      "tampered_mass_certificate_is_replayed_and_refused",
+      "certified_mass_requires_both_matching_witnesses",
+      "negative_mass_cannot_be_certified",
+      "scalar_only_legacy_wire_and_missing_certificate_are_refused",
+      "future_schema_and_forged_authority_are_refused",
+      "zero_carrier_is_refused_on_both_construction_paths",
+      "huge_exact_mass_is_not_rejected_or_rounded_to_zero_for_display"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1785,
+      "original_paths": [
+        "code/rust/src/core/types/src/obstruction_mass.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/obstruction_mass.rs\",\n    \"sha256\": \"c76763155db4987396f651b3a1277520fb38c8099f1ac3d969c340cd70f40a8c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-obstruction_mass.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Certificate-backed obstruction mass, never an authority grant. The versioned wire contains the complete exact primal-dual certificate. Every deserialization replays it; a scalar and plausible...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"EvidenceBindings\",\n    \"ObstructionMass\",\n    \"ObstructionMassError\",\n    \"from_certificate\",\n    \"from_verified_phi1\",\n    \"value\",\n    \"certificate\",\n    \"bindings\",\n    \"value_diagnostic\",\n    \"try_from\",\n    \"from\",\n    \"r\",\n    \"wire\",\n    \"verified_mass_roundtrip_retains_certificate_and_labels\",\n    \"tampered_mass_certificate_is_replayed_and_refused\",\n    \"certified_mass_requires_both_matching_witnesses\",\n    \"negative_mass_cannot_be_certified\",\n    \"scalar_only_legacy_wire_and_missing_certificate_are_refused\",\n    \"future_schema_and_forged_authority_are_refused\",\n    \"zero_carrier_is_refused_on_both_construction_paths\",\n    \"huge_exact_mass_is_not_rejected_or_rounded_to_zero_for_display\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/obstruction_mass.rs",
+          "sha256": "c76763155db4987396f651b3a1277520fb38c8099f1ac3d969c340cd70f40a8c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-obstruction_mass.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Certificate-backed obstruction mass, never an authority grant. The versioned wire contains the complete exact primal-dual certificate. Every deserialization replays it; a scalar and plausible...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "EvidenceBindings",
+          "ObstructionMass",
+          "ObstructionMassError",
+          "from_certificate",
+          "from_verified_phi1",
+          "value",
+          "certificate",
+          "bindings",
+          "value_diagnostic",
+          "try_from",
+          "from",
+          "r",
+          "wire",
+          "verified_mass_roundtrip_retains_certificate_and_labels",
+          "tampered_mass_certificate_is_replayed_and_refused",
+          "certified_mass_requires_both_matching_witnesses",
+          "negative_mass_cannot_be_certified",
+          "scalar_only_legacy_wire_and_missing_certificate_are_refused",
+          "future_schema_and_forged_authority_are_refused",
+          "zero_carrier_is_refused_on_both_construction_paths",
+          "huge_exact_mass_is_not_rejected_or_rounded_to_zero_for_display"
+        ]
+      },
+      "sha256": "72752e5d64f202aad5a7305bfeffcabb52796c5f64221b8f8efc024e155d3ba7"
+    }
+  ],
+  "current_contract": "72752e5d64f202aad5a7305bfeffcabb52796c5f64221b8f8efc024e155d3ba7",
+  "current_scoring": "57b7ff47bb85cd5ca5f08419e7b630e47b66c6086ea1bb1efeeda268d0f91902",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1489,
+      "original_paths": [
+        "code/rust/src/core/types/src/obstruction_mass.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/obstruction_mass.rs\",\n    \"sha256\": \"c76763155db4987396f651b3a1277520fb38c8099f1ac3d969c340cd70f40a8c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=8 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/obstruction_mass.rs\",\n      \"sha256\": \"c76763155db4987396f651b3a1277520fb38c8099f1ac3d969c340cd70f40a8c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/obstruction_mass.rs",
+          "sha256": "c76763155db4987396f651b3a1277520fb38c8099f1ac3d969c340cd70f40a8c"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=8 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/obstruction_mass.rs",
+            "sha256": "c76763155db4987396f651b3a1277520fb38c8099f1ac3d969c340cd70f40a8c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "57b7ff47bb85cd5ca5f08419e7b630e47b66c6086ea1bb1efeeda268d0f91902"
+    }
+  ]
+}

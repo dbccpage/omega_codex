@@ -1,0 +1,170 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/wdp_rust_routes.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/wdp_rust_routes.rs",
+      "sha256": "e117b4fa2e56a4ec6431696ba0ea32bf167d41ba7ce72de8bdd4ceb2e9a28bd1"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-wdp_rust_routes.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Structural and source-bound checks for the WDP-to-code ownership DAG. A checked route names its exact owner, contracts, test and negative control. Validation checks graph structure and artifac...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DAG_SCHEMA_V1",
+      "MAX_DAG_ROWS",
+      "MAX_DAG_METADATA_BYTES",
+      "DagValidationLimits",
+      "NodeKind",
+      "EdgeKind",
+      "ArtifactBinding",
+      "DagNode",
+      "BridgePremises",
+      "DagEdge",
+      "DagRecord",
+      "DagError",
+      "DagReceipt",
+      "validate_dag",
+      "validate_dag_with_limits",
+      "validate_artifact",
+      "repository_path",
+      "default",
+      "collect_dag_nodes_and_edges",
+      "validate_dag_node",
+      "validate_and_index_edges",
+      "validate_single_dag_edge",
+      "validate_dag_edge_kind",
+      "validate_implemented_route_edge",
+      "valid_implemented_route_target",
+      "topological_sort_dag",
+      "count_metadata",
+      "count_artifact_metadata",
+      "validate_metadata_size",
+      "identifier"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1803,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/wdp_rust_routes.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/wdp_rust_routes.rs\",\n    \"sha256\": \"e117b4fa2e56a4ec6431696ba0ea32bf167d41ba7ce72de8bdd4ceb2e9a28bd1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-wdp_rust_routes.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Structural and source-bound checks for the WDP-to-code ownership DAG. A checked route names its exact owner, contracts, test and negative control. Validation checks graph structure and artifac...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DAG_SCHEMA_V1\",\n    \"MAX_DAG_ROWS\",\n    \"MAX_DAG_METADATA_BYTES\",\n    \"DagValidationLimits\",\n    \"NodeKind\",\n    \"EdgeKind\",\n    \"ArtifactBinding\",\n    \"DagNode\",\n    \"BridgePremises\",\n    \"DagEdge\",\n    \"DagRecord\",\n    \"DagError\",\n    \"DagReceipt\",\n    \"validate_dag\",\n    \"validate_dag_with_limits\",\n    \"validate_artifact\",\n    \"repository_path\",\n    \"default\",\n    \"collect_dag_nodes_and_edges\",\n    \"validate_dag_node\",\n    \"validate_and_index_edges\",\n    \"validate_single_dag_edge\",\n    \"validate_dag_edge_kind\",\n    \"validate_implemented_route_edge\",\n    \"valid_implemented_route_target\",\n    \"topological_sort_dag\",\n    \"count_metadata\",\n    \"count_artifact_metadata\",\n    \"validate_metadata_size\",\n    \"identifier\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/wdp_rust_routes.rs",
+          "sha256": "e117b4fa2e56a4ec6431696ba0ea32bf167d41ba7ce72de8bdd4ceb2e9a28bd1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-wdp_rust_routes.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Structural and source-bound checks for the WDP-to-code ownership DAG. A checked route names its exact owner, contracts, test and negative control. Validation checks graph structure and artifac...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DAG_SCHEMA_V1",
+          "MAX_DAG_ROWS",
+          "MAX_DAG_METADATA_BYTES",
+          "DagValidationLimits",
+          "NodeKind",
+          "EdgeKind",
+          "ArtifactBinding",
+          "DagNode",
+          "BridgePremises",
+          "DagEdge",
+          "DagRecord",
+          "DagError",
+          "DagReceipt",
+          "validate_dag",
+          "validate_dag_with_limits",
+          "validate_artifact",
+          "repository_path",
+          "default",
+          "collect_dag_nodes_and_edges",
+          "validate_dag_node",
+          "validate_and_index_edges",
+          "validate_single_dag_edge",
+          "validate_dag_edge_kind",
+          "validate_implemented_route_edge",
+          "valid_implemented_route_target",
+          "topological_sort_dag",
+          "count_metadata",
+          "count_artifact_metadata",
+          "validate_metadata_size",
+          "identifier"
+        ]
+      },
+      "sha256": "08e93a84f446074f6103488f8b71f7ce7e81c60b27a303134b2788e5bea7cdb2"
+    }
+  ],
+  "current_contract": "08e93a84f446074f6103488f8b71f7ce7e81c60b27a303134b2788e5bea7cdb2",
+  "current_scoring": "0853480f6e43770fc4cbdd7cb1c32136e959d0a6395ab7e2442b9006c5801b18",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1496,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/wdp_rust_routes.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/wdp_rust_routes.rs\",\n    \"sha256\": \"e117b4fa2e56a4ec6431696ba0ea32bf167d41ba7ce72de8bdd4ceb2e9a28bd1\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=84, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/wdp_rust_routes.rs\",\n      \"sha256\": \"e117b4fa2e56a4ec6431696ba0ea32bf167d41ba7ce72de8bdd4ceb2e9a28bd1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/wdp_rust_routes.rs",
+          "sha256": "e117b4fa2e56a4ec6431696ba0ea32bf167d41ba7ce72de8bdd4ceb2e9a28bd1"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=84, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/wdp_rust_routes.rs",
+            "sha256": "e117b4fa2e56a4ec6431696ba0ea32bf167d41ba7ce72de8bdd4ceb2e9a28bd1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "0853480f6e43770fc4cbdd7cb1c32136e959d0a6395ab7e2442b9006c5801b18"
+    }
+  ]
+}

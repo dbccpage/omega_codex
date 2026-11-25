@@ -1,0 +1,216 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/Legacy/Translation.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/Legacy/Translation.lean",
+      "sha256": "77d3b86c7fc93748807c69b9f70c3e89f26c80ae952885f7cb6c07bd331cc879"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Translation.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/Legacy/Translation.lean",
+        "sha256": "77d3b86c7fc93748807c69b9f70c3e89f26c80ae952885f7cb6c07bd331cc879"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/Legacy/Translation.lean (496 lines, 20067 bytes): 33 theorems/lemmas, 13 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "FiniteSetting",
+      "toSetting",
+      "getD_mem",
+      "getD_of_all_two",
+      "list_two_inj",
+      "pairs",
+      "mem_pairs",
+      "storeInsts",
+      "mem_storeInsts",
+      "storesFrom",
+      "mem_storesFrom",
+      "graphInsts",
+      "mem_graphInsts",
+      "graphsFrom",
+      "mem_graphsFrom",
+      "encode",
+      "encode_rules",
+      "encode_reqs",
+      "encode_forms_length",
+      "encode_forms_two",
+      "encode_forms_getD",
+      "mem_encode_insts",
+      "two_args_lt",
+      "encode_wf",
+      "derivable_encode",
+      "derivable_store",
+      "derivable_rel",
+      "derivable_ret",
+      "derivable_prot",
+      "derivable_op",
+      "Witnessed",
+      "NoSelf",
+      "Symmetric",
+      "Splitting",
+      "Retained",
+      "Protected",
+      "W_iff",
+      "irrefl_iff",
+      "symm_iff",
+      "cotrans_iff",
+      "A_iff",
+      "Bs_iff",
+      "Bc_iff",
+      "Bl_iff",
+      "C_iff",
+      "D_iff",
+      "F_iff"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1916,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/Translation.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/Translation.lean\",\n    \"sha256\": \"77d3b86c7fc93748807c69b9f70c3e89f26c80ae952885f7cb6c07bd331cc879\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Translation.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/Translation.lean\",\n      \"sha256\": \"77d3b86c7fc93748807c69b9f70c3e89f26c80ae952885f7cb6c07bd331cc879\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/Legacy/Translation.lean (496 lines, 20067 bytes): 33 theorems/lemmas, 13 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"FiniteSetting\",\n    \"toSetting\",\n    \"getD_mem\",\n    \"getD_of_all_two\",\n    \"list_two_inj\",\n    \"pairs\",\n    \"mem_pairs\",\n    \"storeInsts\",\n    \"mem_storeInsts\",\n    \"storesFrom\",\n    \"mem_storesFrom\",\n    \"graphInsts\",\n    \"mem_graphInsts\",\n    \"graphsFrom\",\n    \"mem_graphsFrom\",\n    \"encode\",\n    \"encode_rules\",\n    \"encode_reqs\",\n    \"encode_forms_length\",\n    \"encode_forms_two\",\n    \"encode_forms_getD\",\n    \"mem_encode_insts\",\n    \"two_args_lt\",\n    \"encode_wf\",\n    \"derivable_encode\",\n    \"derivable_store\",\n    \"derivable_rel\",\n    \"derivable_ret\",\n    \"derivable_prot\",\n    \"derivable_op\",\n    \"Witnessed\",\n    \"NoSelf\",\n    \"Symmetric\",\n    \"Splitting\",\n    \"Retained\",\n    \"Protected\",\n    \"W_iff\",\n    \"irrefl_iff\",\n    \"symm_iff\",\n    \"cotrans_iff\",\n    \"A_iff\",\n    \"Bs_iff\",\n    \"Bc_iff\",\n    \"Bl_iff\",\n    \"C_iff\",\n    \"D_iff\",\n    \"F_iff\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/Translation.lean",
+          "sha256": "77d3b86c7fc93748807c69b9f70c3e89f26c80ae952885f7cb6c07bd331cc879"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Translation.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/Translation.lean",
+            "sha256": "77d3b86c7fc93748807c69b9f70c3e89f26c80ae952885f7cb6c07bd331cc879"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/Legacy/Translation.lean (496 lines, 20067 bytes): 33 theorems/lemmas, 13 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FiniteSetting",
+          "toSetting",
+          "getD_mem",
+          "getD_of_all_two",
+          "list_two_inj",
+          "pairs",
+          "mem_pairs",
+          "storeInsts",
+          "mem_storeInsts",
+          "storesFrom",
+          "mem_storesFrom",
+          "graphInsts",
+          "mem_graphInsts",
+          "graphsFrom",
+          "mem_graphsFrom",
+          "encode",
+          "encode_rules",
+          "encode_reqs",
+          "encode_forms_length",
+          "encode_forms_two",
+          "encode_forms_getD",
+          "mem_encode_insts",
+          "two_args_lt",
+          "encode_wf",
+          "derivable_encode",
+          "derivable_store",
+          "derivable_rel",
+          "derivable_ret",
+          "derivable_prot",
+          "derivable_op",
+          "Witnessed",
+          "NoSelf",
+          "Symmetric",
+          "Splitting",
+          "Retained",
+          "Protected",
+          "W_iff",
+          "irrefl_iff",
+          "symm_iff",
+          "cotrans_iff",
+          "A_iff",
+          "Bs_iff",
+          "Bc_iff",
+          "Bl_iff",
+          "C_iff",
+          "D_iff",
+          "F_iff"
+        ]
+      },
+      "sha256": "8cd166ca5baa3386005514a259235f13b780532a617eafd8f17e11bd091ca19f"
+    }
+  ],
+  "current_contract": "8cd166ca5baa3386005514a259235f13b780532a617eafd8f17e11bd091ca19f",
+  "current_scoring": "f97ae114e33ee76b1e29f4d3db2a729aba1c1f7e4c30213915fb570a7b2bf6d9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1038,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/Translation.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/Translation.lean\",\n    \"sha256\": \"77d3b86c7fc93748807c69b9f70c3e89f26c80ae952885f7cb6c07bd331cc879\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/Translation.lean\",\n      \"sha256\": \"77d3b86c7fc93748807c69b9f70c3e89f26c80ae952885f7cb6c07bd331cc879\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 13,\n    \"line_count\": 496,\n    \"size_bytes\": 20067,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 33\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/Translation.lean",
+          "sha256": "77d3b86c7fc93748807c69b9f70c3e89f26c80ae952885f7cb6c07bd331cc879"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/Translation.lean",
+            "sha256": "77d3b86c7fc93748807c69b9f70c3e89f26c80ae952885f7cb6c07bd331cc879"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 13,
+          "line_count": 496,
+          "size_bytes": 20067,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 33
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "f97ae114e33ee76b1e29f4d3db2a729aba1c1f7e4c30213915fb570a7b2bf6d9"
+    }
+  ]
+}

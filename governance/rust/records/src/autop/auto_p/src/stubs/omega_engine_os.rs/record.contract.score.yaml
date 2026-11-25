@@ -1,0 +1,137 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs",
+      "sha256": "cff931f89d4a1565854c4882425c9ffea9573825dfb9715d3ba69f6fc056d4a8"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:autop:auto_p:src:stubs:omega_engine_os",
+    "evidence": [
+      {
+        "path": "code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs",
+        "sha256": "cff931f89d4a1565854c4882425c9ffea9573825dfb9715d3ba69f6fc056d4a8"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "STUB — `omega_engine_os` subsystem (DELETED from omega_core). Scaffolding for AP-0 build wiring ONLY. Reproduces just the surface referenced by the extracted AutoP compiler (TQC types + compiler, ℓ¹ stable-norm, sheaf-edge / sheaf-SVD spectral analysis, constructor forge, cognitive state). These are",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "types",
+      "engine"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1363,
+      "original_paths": [
+        "code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs\",\n    \"sha256\": \"cff931f89d4a1565854c4882425c9ffea9573825dfb9715d3ba69f6fc056d4a8\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:autop:auto_p:src:stubs:omega_engine_os\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"STUB — `omega_engine_os` subsystem (DELETED from omega_core). Scaffolding for AP-0 build wiring ONLY. Reproduces just the surface referenced by the extracted AutoP compiler (TQC types + compiler, ℓ¹ stable-norm, sheaf-edge / sheaf-SVD spectral analysis, constructor forge, cognitive state). These are\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"types\",\n    \"engine\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs\",\n      \"sha256\": \"cff931f89d4a1565854c4882425c9ffea9573825dfb9715d3ba69f6fc056d4a8\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs",
+          "sha256": "cff931f89d4a1565854c4882425c9ffea9573825dfb9715d3ba69f6fc056d4a8"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:autop:auto_p:src:stubs:omega_engine_os",
+        "evidence": [
+          {
+            "path": "code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs",
+            "sha256": "cff931f89d4a1565854c4882425c9ffea9573825dfb9715d3ba69f6fc056d4a8"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "STUB — `omega_engine_os` subsystem (DELETED from omega_core). Scaffolding for AP-0 build wiring ONLY. Reproduces just the surface referenced by the extracted AutoP compiler (TQC types + compiler, ℓ¹ stable-norm, sheaf-edge / sheaf-SVD spectral analysis, constructor forge, cognitive state). These are",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "types",
+          "engine"
+        ]
+      },
+      "sha256": "a0f3f8f6ea2aa0c62a48ffa5466fd50cdaa25a1c6523726728e210bb57e41013"
+    }
+  ],
+  "current_contract": "a0f3f8f6ea2aa0c62a48ffa5466fd50cdaa25a1c6523726728e210bb57e41013",
+  "current_scoring": "453e1889f34c397fcc6c5913fb888407b9772464279c9b2b214fecbc2a3ffdf9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1640,
+      "original_paths": [
+        "code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs\",\n    \"sha256\": \"cff931f89d4a1565854c4882425c9ffea9573825dfb9715d3ba69f6fc056d4a8\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Floating-point types used without formal numerical error-bound verification.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=13, cognitive_upper_bound=16, max_nesting=3 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs\",\n      \"sha256\": \"cff931f89d4a1565854c4882425c9ffea9573825dfb9715d3ba69f6fc056d4a8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=287, methods=11, public_symbols=2).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 16,\n    \"file_max_ccn\": 13,\n    \"file_nloc\": 287,\n    \"max_nesting\": 3,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs",
+          "sha256": "cff931f89d4a1565854c4882425c9ffea9573825dfb9715d3ba69f6fc056d4a8"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Floating-point types used without formal numerical error-bound verification.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=13, cognitive_upper_bound=16, max_nesting=3 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/autop/auto_p/src/stubs/omega_engine_os.rs",
+            "sha256": "cff931f89d4a1565854c4882425c9ffea9573825dfb9715d3ba69f6fc056d4a8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=287, methods=11, public_symbols=2).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 16,
+          "file_max_ccn": 13,
+          "file_nloc": 287,
+          "max_nesting": 3,
+          "own_tests": 1
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "453e1889f34c397fcc6c5913fb888407b9772464279c9b2b214fecbc2a3ffdf9"
+    }
+  ]
+}

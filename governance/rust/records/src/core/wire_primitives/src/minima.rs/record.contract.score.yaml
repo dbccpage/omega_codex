@@ -1,0 +1,154 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/wire_primitives/src/minima.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/wire_primitives/src/minima.rs",
+      "sha256": "71035dd0047ee8c490c81ef59fd4001febd84b4a636cd859705846b3eba5e994"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-minima.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Primitive — **minimum responses**, quotiented into **classes**. Never a choice. Crate boundary: coda-price. Source: `candidates.py::min_responses`, `MinResponses`; `engine.py::_quotient`, `cha...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MinResponses",
+      "Class",
+      "min_responses",
+      "quotient",
+      "try_quotient",
+      "Challenge3",
+      "challenge3",
+      "BoundaryRecord9530fa72",
+      "BoundaryError9530fa72",
+      "checked_invariant_9530fa72",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "labels",
+      "sealed_challenge3_reading_l",
+      "sealed_challenge3_reading_f",
+      "nothing_below_two_items_separates_the_target",
+      "classes_partition_the_raw_minima",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1658,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/minima.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/minima.rs\",\n    \"sha256\": \"71035dd0047ee8c490c81ef59fd4001febd84b4a636cd859705846b3eba5e994\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-minima.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Primitive — **minimum responses**, quotiented into **classes**. Never a choice. Crate boundary: coda-price. Source: `candidates.py::min_responses`, `MinResponses`; `engine.py::_quotient`, `cha...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MinResponses\",\n    \"Class\",\n    \"min_responses\",\n    \"quotient\",\n    \"try_quotient\",\n    \"Challenge3\",\n    \"challenge3\",\n    \"BoundaryRecord9530fa72\",\n    \"BoundaryError9530fa72\",\n    \"checked_invariant_9530fa72\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"labels\",\n    \"sealed_challenge3_reading_l\",\n    \"sealed_challenge3_reading_f\",\n    \"nothing_below_two_items_separates_the_target\",\n    \"classes_partition_the_raw_minima\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/minima.rs",
+          "sha256": "71035dd0047ee8c490c81ef59fd4001febd84b4a636cd859705846b3eba5e994"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-minima.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Primitive — **minimum responses**, quotiented into **classes**. Never a choice. Crate boundary: coda-price. Source: `candidates.py::min_responses`, `MinResponses`; `engine.py::_quotient`, `cha...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MinResponses",
+          "Class",
+          "min_responses",
+          "quotient",
+          "try_quotient",
+          "Challenge3",
+          "challenge3",
+          "BoundaryRecord9530fa72",
+          "BoundaryError9530fa72",
+          "checked_invariant_9530fa72",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "labels",
+          "sealed_challenge3_reading_l",
+          "sealed_challenge3_reading_f",
+          "nothing_below_two_items_separates_the_target",
+          "classes_partition_the_raw_minima",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "c55af6aa3bd2e97d11c0bf28cff3f4b747a74be2806d3aaa4619d3c7d9c2bd84"
+    }
+  ],
+  "current_contract": "c55af6aa3bd2e97d11c0bf28cff3f4b747a74be2806d3aaa4619d3c7d9c2bd84",
+  "current_scoring": "079d3734cd88011f05f459e905c4a29edfa8f461b7d13bc75ec3b1afde9b3019",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1470,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/minima.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/minima.rs\",\n    \"sha256\": \"71035dd0047ee8c490c81ef59fd4001febd84b4a636cd859705846b3eba5e994\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=17, max_nesting=3 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/wire_primitives/src/minima.rs\",\n      \"sha256\": \"71035dd0047ee8c490c81ef59fd4001febd84b4a636cd859705846b3eba5e994\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/minima.rs",
+          "sha256": "71035dd0047ee8c490c81ef59fd4001febd84b4a636cd859705846b3eba5e994"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=17, max_nesting=3 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/wire_primitives/src/minima.rs",
+            "sha256": "71035dd0047ee8c490c81ef59fd4001febd84b4a636cd859705846b3eba5e994"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "079d3734cd88011f05f459e905c4a29edfa8f461b7d13bc75ec3b1afde9b3019"
+    }
+  ]
+}

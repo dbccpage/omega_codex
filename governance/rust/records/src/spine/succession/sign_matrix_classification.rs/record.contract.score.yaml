@@ -1,0 +1,220 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/sign_matrix_classification.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/sign_matrix_classification.rs",
+      "sha256": "10163e048b67d9d3dd1bf6720547a334a8972653144d485fd93bcdbd5d7ffb9c"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-sign_matrix_classification.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16218 (`SIGNMATRIXCLASSIFICATION`). Finite census of `lean4/WitnessedDifference/SignMatrixClassification.lean`. `MixingClassification.lean` is unchanged, and so is the classification file....",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ORDER_2",
+      "ORDER_3",
+      "SIGN_MATRICES_2",
+      "SIGN_MATRICES_3",
+      "COLUMN_DOTS_2",
+      "COLUMN_DOTS_3",
+      "ORTHOGONAL_2",
+      "ORTHOGONAL_3",
+      "IMAGE_PAIRS_2",
+      "IMAGE_PAIRS_3",
+      "WEIGHT_STATES_2",
+      "WEIGHT_STATES_3",
+      "SECOND_DIGIT_SUM_2",
+      "SECOND_DIGIT_SUM_3",
+      "COEFFICIENT_TRIPLES",
+      "PSD_TRIPLES",
+      "QF_EVALUATIONS",
+      "THREE_POINT_NOT_PSD",
+      "SYLVESTER_DOTS_4",
+      "SYLVESTER_DOTS_8",
+      "WITNESS_DOT",
+      "WITNESS_LEFT",
+      "WITNESS_RIGHT",
+      "WITNESS_P",
+      "WITNESS_Q",
+      "Multiplier",
+      "Census",
+      "exhaustive_sign_order",
+      "sign_class_size",
+      "admits_sign_entries",
+      "exhaustive_sign_row",
+      "weight_multiplier",
+      "pow_u32",
+      "entry",
+      "column_dot",
+      "apply_row",
+      "image",
+      "dot_n",
+      "fill_vector",
+      "fill_state",
+      "square_sums",
+      "check_images",
+      "check_weights",
+      "scan_order",
+      "orthogonal_sign_count",
+      "low_three_sign",
+      "sylvester_column_dots",
+      "qf",
+      "is_psd",
+      "witness",
+      "coefficients",
+      "refused_rows",
+      "sign_matrix_classification_census",
+      "sign_matrix_classification_census_counts",
+      "sign_matrix_outside_rows_are_not_counted"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2291,
+      "original_paths": [
+        "code/rust/src/spine/succession/sign_matrix_classification.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/sign_matrix_classification.rs\",\n    \"sha256\": \"10163e048b67d9d3dd1bf6720547a334a8972653144d485fd93bcdbd5d7ffb9c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-sign_matrix_classification.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16218 (`SIGNMATRIXCLASSIFICATION`). Finite census of `lean4/WitnessedDifference/SignMatrixClassification.lean`. `MixingClassification.lean` is unchanged, and so is the classification file....\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ORDER_2\",\n    \"ORDER_3\",\n    \"SIGN_MATRICES_2\",\n    \"SIGN_MATRICES_3\",\n    \"COLUMN_DOTS_2\",\n    \"COLUMN_DOTS_3\",\n    \"ORTHOGONAL_2\",\n    \"ORTHOGONAL_3\",\n    \"IMAGE_PAIRS_2\",\n    \"IMAGE_PAIRS_3\",\n    \"WEIGHT_STATES_2\",\n    \"WEIGHT_STATES_3\",\n    \"SECOND_DIGIT_SUM_2\",\n    \"SECOND_DIGIT_SUM_3\",\n    \"COEFFICIENT_TRIPLES\",\n    \"PSD_TRIPLES\",\n    \"QF_EVALUATIONS\",\n    \"THREE_POINT_NOT_PSD\",\n    \"SYLVESTER_DOTS_4\",\n    \"SYLVESTER_DOTS_8\",\n    \"WITNESS_DOT\",\n    \"WITNESS_LEFT\",\n    \"WITNESS_RIGHT\",\n    \"WITNESS_P\",\n    \"WITNESS_Q\",\n    \"Multiplier\",\n    \"Census\",\n    \"exhaustive_sign_order\",\n    \"sign_class_size\",\n    \"admits_sign_entries\",\n    \"exhaustive_sign_row\",\n    \"weight_multiplier\",\n    \"pow_u32\",\n    \"entry\",\n    \"column_dot\",\n    \"apply_row\",\n    \"image\",\n    \"dot_n\",\n    \"fill_vector\",\n    \"fill_state\",\n    \"square_sums\",\n    \"check_images\",\n    \"check_weights\",\n    \"scan_order\",\n    \"orthogonal_sign_count\",\n    \"low_three_sign\",\n    \"sylvester_column_dots\",\n    \"qf\",\n    \"is_psd\",\n    \"witness\",\n    \"coefficients\",\n    \"refused_rows\",\n    \"sign_matrix_classification_census\",\n    \"sign_matrix_classification_census_counts\",\n    \"sign_matrix_outside_rows_are_not_counted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/sign_matrix_classification.rs",
+          "sha256": "10163e048b67d9d3dd1bf6720547a334a8972653144d485fd93bcdbd5d7ffb9c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-sign_matrix_classification.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16218 (`SIGNMATRIXCLASSIFICATION`). Finite census of `lean4/WitnessedDifference/SignMatrixClassification.lean`. `MixingClassification.lean` is unchanged, and so is the classification file....",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ORDER_2",
+          "ORDER_3",
+          "SIGN_MATRICES_2",
+          "SIGN_MATRICES_3",
+          "COLUMN_DOTS_2",
+          "COLUMN_DOTS_3",
+          "ORTHOGONAL_2",
+          "ORTHOGONAL_3",
+          "IMAGE_PAIRS_2",
+          "IMAGE_PAIRS_3",
+          "WEIGHT_STATES_2",
+          "WEIGHT_STATES_3",
+          "SECOND_DIGIT_SUM_2",
+          "SECOND_DIGIT_SUM_3",
+          "COEFFICIENT_TRIPLES",
+          "PSD_TRIPLES",
+          "QF_EVALUATIONS",
+          "THREE_POINT_NOT_PSD",
+          "SYLVESTER_DOTS_4",
+          "SYLVESTER_DOTS_8",
+          "WITNESS_DOT",
+          "WITNESS_LEFT",
+          "WITNESS_RIGHT",
+          "WITNESS_P",
+          "WITNESS_Q",
+          "Multiplier",
+          "Census",
+          "exhaustive_sign_order",
+          "sign_class_size",
+          "admits_sign_entries",
+          "exhaustive_sign_row",
+          "weight_multiplier",
+          "pow_u32",
+          "entry",
+          "column_dot",
+          "apply_row",
+          "image",
+          "dot_n",
+          "fill_vector",
+          "fill_state",
+          "square_sums",
+          "check_images",
+          "check_weights",
+          "scan_order",
+          "orthogonal_sign_count",
+          "low_three_sign",
+          "sylvester_column_dots",
+          "qf",
+          "is_psd",
+          "witness",
+          "coefficients",
+          "refused_rows",
+          "sign_matrix_classification_census",
+          "sign_matrix_classification_census_counts",
+          "sign_matrix_outside_rows_are_not_counted"
+        ]
+      },
+      "sha256": "f228b4d2b22f7282482ac277281cad0f3d7217c03e54afc7ea86d5b893389332"
+    }
+  ],
+  "current_contract": "f228b4d2b22f7282482ac277281cad0f3d7217c03e54afc7ea86d5b893389332",
+  "current_scoring": "f0d9d9f362168a001adca78ae9ae43aaddc3bf2f1367806a48b2c7acd7d22eec",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1522,
+      "original_paths": [
+        "code/rust/src/spine/succession/sign_matrix_classification.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/sign_matrix_classification.rs\",\n    \"sha256\": \"10163e048b67d9d3dd1bf6720547a334a8972653144d485fd93bcdbd5d7ffb9c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=33, cognitive_upper_bound=163, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/sign_matrix_classification.rs\",\n      \"sha256\": \"10163e048b67d9d3dd1bf6720547a334a8972653144d485fd93bcdbd5d7ffb9c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/sign_matrix_classification.rs",
+          "sha256": "10163e048b67d9d3dd1bf6720547a334a8972653144d485fd93bcdbd5d7ffb9c"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=33, cognitive_upper_bound=163, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/sign_matrix_classification.rs",
+            "sha256": "10163e048b67d9d3dd1bf6720547a334a8972653144d485fd93bcdbd5d7ffb9c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "f0d9d9f362168a001adca78ae9ae43aaddc3bf2f1367806a48b2c7acd7d22eec"
+    }
+  ]
+}

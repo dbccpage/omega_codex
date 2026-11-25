@@ -1,0 +1,204 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean",
+      "sha256": "2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Tfqm:Derivations:Evidence:Results:FQGAPBORNUNIQUENESSGLEASON:Runs:N20261020T162715ZJordanClassicalQubit:Verification:Signatures01:CatalogueSignatures",
+    "symbols": [],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean at sha256 2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean",
+        "sha256": "2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be"
+      }
+    ]
+  },
+  "current_contract": "98ebc4104d1e3437a0f7063d956291da2e23d614682d539514c51846c9e2bd05",
+  "current_scoring": "04ca4d5c7e5ef205621014c93c553c1695058194a95c8901399ccf921f198eca",
+  "contract_history": [
+    {
+      "sha256": "17893c92ff9207419d01c441dc16af18a70f9cbadb01b0c926de9865e2104fe8",
+      "bytes": 1649,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/verification/signatures_01/CatalogueSignatures.lean",
+          "sha256": "2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:tfqm:derivations:evidence:results:FQ-GAP-BORN-UNIQUENESS-GLEASON:runs:20261020T162715Z_jordan_classical_qubit:verification:signatures_01:CatalogueSignatures",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/verification/signatures_01/CatalogueSignatures.lean at sha256 2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/verification/signatures_01/CatalogueSignatures.lean",
+            "sha256": "2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/verification/signatures_01/CatalogueSignatures.lean\",\n    \"sha256\": \"2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:tfqm:derivations:evidence:results:FQ-GAP-BORN-UNIQUENESS-GLEASON:runs:20261020T162715Z_jordan_classical_qubit:verification:signatures_01:CatalogueSignatures\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/verification/signatures_01/CatalogueSignatures.lean at sha256 2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/verification/signatures_01/CatalogueSignatures.lean\",\n      \"sha256\": \"2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/verification/signatures_01/CatalogueSignatures.lean"
+      ]
+    },
+    {
+      "sha256": "98ebc4104d1e3437a0f7063d956291da2e23d614682d539514c51846c9e2bd05",
+      "bytes": 1621,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean",
+          "sha256": "2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Tfqm:Derivations:Evidence:Results:FQGAPBORNUNIQUENESSGLEASON:Runs:N20261020T162715ZJordanClassicalQubit:Verification:Signatures01:CatalogueSignatures",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean at sha256 2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean",
+            "sha256": "2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean\",\n    \"sha256\": \"2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Tfqm:Derivations:Evidence:Results:FQGAPBORNUNIQUENESSGLEASON:Runs:N20261020T162715ZJordanClassicalQubit:Verification:Signatures01:CatalogueSignatures\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean at sha256 2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean\",\n      \"sha256\": \"2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "e102cc9a5e7cf5c1529eaa8d4e5135e9facac93d711466781b288ddbe360ff1e",
+      "bytes": 1452,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/verification/signatures_01/CatalogueSignatures.lean",
+          "sha256": "2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 131,
+          "size_bytes": 7514,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/verification/signatures_01/CatalogueSignatures.lean",
+            "sha256": "2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/verification/signatures_01/CatalogueSignatures.lean\",\n    \"sha256\": \"2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 131,\n    \"size_bytes\": 7514,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/verification/signatures_01/CatalogueSignatures.lean\",\n      \"sha256\": \"2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/verification/signatures_01/CatalogueSignatures.lean"
+      ]
+    },
+    {
+      "sha256": "04ca4d5c7e5ef205621014c93c553c1695058194a95c8901399ccf921f198eca",
+      "bytes": 1438,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean",
+          "sha256": "2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 131,
+          "size_bytes": 7514,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean",
+            "sha256": "2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean\",\n    \"sha256\": \"2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 131,\n    \"size_bytes\": 7514,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean\",\n      \"sha256\": \"2cee2f1e750da1ffac45d91064a01d852551fb9ae4fb053ca03ed1e42f5291be\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/Verification/Signatures01/CatalogueSignatures.lean"
+      ]
+    }
+  ]
+}

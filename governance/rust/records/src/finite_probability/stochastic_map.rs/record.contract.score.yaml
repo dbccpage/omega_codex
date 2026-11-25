@@ -3,40 +3,34 @@
   "artifact": "code/rust/src/finite_probability/stochastic_map.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/stochastic_map.rs",
-      "sha256": "3f3dc76bf2798c5aecd2ed73ff7c8750c37984e03cb32affd8d361f3dfaf6fc6"
+      "sha256": "a6dc7f8bfb566c41273ae38db1835ebba8396ae696c06f73b585976331cd119b"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/stochastic_map.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
+    "contract_urn": "urn:tfqm:source:src:finite_probability:stochastic_map",
     "evidence": [
       {
         "path": "code/rust/src/finite_probability/stochastic_map.rs",
-        "sha256": "3f3dc76bf2798c5aecd2ed73ff7c8750c37984e03cb32affd8d361f3dfaf6fc6"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        "sha256": "a6dc7f8bfb566c41273ae38db1835ebba8396ae696c06f73b585976331cd119b"
       }
     ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Row-stochastic maps between finite carriers: the category of finite stochastic kernels. A [`StochasticMap`] `Fin(source) -> Fin(target)` is a nonnegative rational matrix whose rows each sum to exactly one, with `entries[i][j] = P(target = j | source = i)`. Its fields are private: a value exists only",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "3f3dc76bf2798c5aecd2ed73ff7c8750c37984e03cb32affd8d361f3dfaf6fc6",
-    "subject": "code/rust/src/finite_probability/stochastic_map.rs"
+    "symbols": [
+      "StochasticMap",
+      "BoundaryRecord89a7df8b",
+      "BoundaryError89a7df8b"
+    ]
   },
   "contract_history": [
     {
@@ -202,10 +196,48 @@
         "subject": "code/rust/src/finite_probability/stochastic_map.rs"
       },
       "sha256": "d4d4be93f2d3749538ef21f584bbd742924e7eff646b3fe20e6c144086c6d1c0"
+    },
+    {
+      "bytes": 1391,
+      "original_paths": [
+        "code/rust/src/finite_probability/stochastic_map.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/stochastic_map.rs\",\n    \"sha256\": \"a6dc7f8bfb566c41273ae38db1835ebba8396ae696c06f73b585976331cd119b\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/stochastic_map.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:stochastic_map\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Row-stochastic maps between finite carriers: the category of finite stochastic kernels. A [`StochasticMap`] `Fin(source) -> Fin(target)` is a nonnegative rational matrix whose rows each sum to exactly one, with `entries[i][j] = P(target = j | source = i)`. Its fields are private: a value exists only\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"StochasticMap\",\n    \"BoundaryRecord89a7df8b\",\n    \"BoundaryError89a7df8b\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/stochastic_map.rs\",\n      \"sha256\": \"a6dc7f8bfb566c41273ae38db1835ebba8396ae696c06f73b585976331cd119b\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/stochastic_map.rs",
+          "sha256": "a6dc7f8bfb566c41273ae38db1835ebba8396ae696c06f73b585976331cd119b"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/stochastic_map.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:stochastic_map",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/stochastic_map.rs",
+            "sha256": "a6dc7f8bfb566c41273ae38db1835ebba8396ae696c06f73b585976331cd119b"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Row-stochastic maps between finite carriers: the category of finite stochastic kernels. A [`StochasticMap`] `Fin(source) -> Fin(target)` is a nonnegative rational matrix whose rows each sum to exactly one, with `entries[i][j] = P(target = j | source = i)`. Its fields are private: a value exists only",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "StochasticMap",
+          "BoundaryRecord89a7df8b",
+          "BoundaryError89a7df8b"
+        ]
+      },
+      "sha256": "6055bc15acf84c8be8fc78ed0d83efa3143ead39731082966af23f47adda6ce6"
     }
   ],
-  "current_contract": "d4d4be93f2d3749538ef21f584bbd742924e7eff646b3fe20e6c144086c6d1c0",
-  "current_scoring": "270f48303f8c4c2e7f296aba0f65e20d8a5d7d60e2f36167373cdc1615966593",
+  "current_contract": "6055bc15acf84c8be8fc78ed0d83efa3143ead39731082966af23f47adda6ce6",
+  "current_scoring": "c1bc5cb543d0360bc586d708d9f94511140fc54ccda93e06a00d0f20ea66ddbf",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/stochastic_map.rs.contract.yaml": "550dc5a0caa5918c6f5a6b7b89349fde06b50a9cca306a48d6bdba046bed72d8",
@@ -541,6 +573,63 @@
         "score_token": null
       },
       "sha256": "270f48303f8c4c2e7f296aba0f65e20d8a5d7d60e2f36167373cdc1615966593"
+    },
+    {
+      "bytes": 1640,
+      "original_paths": [
+        "code/rust/src/finite_probability/stochastic_map.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/stochastic_map.rs\",\n    \"sha256\": \"a6dc7f8bfb566c41273ae38db1835ebba8396ae696c06f73b585976331cd119b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=32, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=91, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/stochastic_map.rs\",\n      \"sha256\": \"a6dc7f8bfb566c41273ae38db1835ebba8396ae696c06f73b585976331cd119b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=1128, methods=78, public_symbols=3).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 91,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 1128,\n    \"max_nesting\": 4,\n    \"own_tests\": 32,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/stochastic_map.rs",
+          "sha256": "a6dc7f8bfb566c41273ae38db1835ebba8396ae696c06f73b585976331cd119b"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=32, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=91, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/stochastic_map.rs",
+            "sha256": "a6dc7f8bfb566c41273ae38db1835ebba8396ae696c06f73b585976331cd119b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=1128, methods=78, public_symbols=3).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 91,
+          "file_max_ccn": 10,
+          "file_nloc": 1128,
+          "max_nesting": 4,
+          "own_tests": 32
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "c1bc5cb543d0360bc586d708d9f94511140fc54ccda93e06a00d0f20ea66ddbf"
     }
   ]
 }

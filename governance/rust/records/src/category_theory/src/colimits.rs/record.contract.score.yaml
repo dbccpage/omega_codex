@@ -1,0 +1,144 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/category_theory/src/colimits.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/category_theory/src/colimits.rs",
+      "sha256": "aae6c7e47ee872647401aacb5173dcebdc4e64e0ef15202052bb47600e464558"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:colimits.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/category_theory/src/colimits.rs and live SHA-256 aae6c7e47ee872647401aacb5173dcebdc4e64e0ef15202052bb47600e464558.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Finite colimits — shared categorical infrastructure. Provides reusable finite cocones and universal-property checks for: coproducts, coequalizers, pushouts, and initial objects. All structures are declarative records validated against a `De",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ColimitValidation",
+      "DeclaredFiniteCocone",
+      "validate_cocone",
+      "DeclaredFiniteCoproduct",
+      "DeclaredFiniteCoequalizer",
+      "DeclaredFinitePushout",
+      "validate_coproduct",
+      "validate_coequalizer",
+      "validate_pushout",
+      "check_initial",
+      "BoundaryRecord24d30418",
+      "BoundaryError24d30418"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1521,
+      "original_paths": [
+        "code/rust/src/category_theory/src/colimits.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/colimits.rs\",\n    \"sha256\": \"aae6c7e47ee872647401aacb5173dcebdc4e64e0ef15202052bb47600e464558\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_category_theory:src:category_theory:src:colimits.rs\",\n  \"purpose\": \"Finite colimits — shared categorical infrastructure. Provides reusable finite cocones and universal-property checks for: coproducts, coequalizers, pushouts, and initial objects. All structures are declarative records validated against a `De\",\n  \"symbols\": [\n    \"ColimitValidation\",\n    \"DeclaredFiniteCocone\",\n    \"validate_cocone\",\n    \"DeclaredFiniteCoproduct\",\n    \"DeclaredFiniteCoequalizer\",\n    \"DeclaredFinitePushout\",\n    \"validate_coproduct\",\n    \"validate_coequalizer\",\n    \"validate_pushout\",\n    \"check_initial\",\n    \"BoundaryRecord24d30418\",\n    \"BoundaryError24d30418\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/category_theory/src/colimits.rs and live SHA-256 aae6c7e47ee872647401aacb5173dcebdc4e64e0ef15202052bb47600e464558.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/colimits.rs",
+          "sha256": "aae6c7e47ee872647401aacb5173dcebdc4e64e0ef15202052bb47600e464558"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:colimits.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/category_theory/src/colimits.rs and live SHA-256 aae6c7e47ee872647401aacb5173dcebdc4e64e0ef15202052bb47600e464558.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Finite colimits — shared categorical infrastructure. Provides reusable finite cocones and universal-property checks for: coproducts, coequalizers, pushouts, and initial objects. All structures are declarative records validated against a `De",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ColimitValidation",
+          "DeclaredFiniteCocone",
+          "validate_cocone",
+          "DeclaredFiniteCoproduct",
+          "DeclaredFiniteCoequalizer",
+          "DeclaredFinitePushout",
+          "validate_coproduct",
+          "validate_coequalizer",
+          "validate_pushout",
+          "check_initial",
+          "BoundaryRecord24d30418",
+          "BoundaryError24d30418"
+        ]
+      },
+      "sha256": "d506a11ffef9b6e53205eb3d5992157c6e61880e2d2dfcaf836f05de9fedfd0c"
+    }
+  ],
+  "current_contract": "d506a11ffef9b6e53205eb3d5992157c6e61880e2d2dfcaf836f05de9fedfd0c",
+  "current_scoring": "94d90d875400412a67a471035a1899aef69065f42dcdf66398f89cb20a1984c7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1836,
+      "original_paths": [
+        "code/rust/src/category_theory/src/colimits.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/colimits.rs\",\n    \"sha256\": \"aae6c7e47ee872647401aacb5173dcebdc4e64e0ef15202052bb47600e464558\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:colimits.rs, AuthorityEffect=None, and 12 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=67, max_nesting=4 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 492,\n    \"file_total_ccn\": 71,\n    \"file_max_ccn\": 7,\n    \"cognitive_upper_bound\": 67,\n    \"max_nesting\": 4,\n    \"method_count\": 19\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/category_theory/src/colimits.rs\",\n      \"sha256\": \"aae6c7e47ee872647401aacb5173dcebdc4e64e0ef15202052bb47600e464558\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/colimits.rs",
+          "sha256": "aae6c7e47ee872647401aacb5173dcebdc4e64e0ef15202052bb47600e464558"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:colimits.rs, AuthorityEffect=None, and 12 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=67, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/category_theory/src/colimits.rs",
+            "sha256": "aae6c7e47ee872647401aacb5173dcebdc4e64e0ef15202052bb47600e464558"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 67,
+          "file_max_ccn": 7,
+          "file_nloc": 492,
+          "file_total_ccn": 71,
+          "max_nesting": 4,
+          "method_count": 19
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "94d90d875400412a67a471035a1899aef69065f42dcdf66398f89cb20a1984c7"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/comparison_propagation.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/comparison_propagation.rs",
+      "sha256": "be7da7f8c3fd8ed3a4d59e8d35c5e8cff08c311bc49b14de05aa010966724415"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_codex_kernels:code-rust-src-comparison_propagation.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact finite closed-carrier comparison propagation. No physical or unseen- preparation claim follows from a receipt. See dag/derivations/29_computation/comparison_propagation.md.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Fraction",
+      "Scope",
+      "Input",
+      "Validity",
+      "FailureWitness",
+      "Receipt",
+      "psd_factor",
+      "verify_factor",
+      "consolidate",
+      "push",
+      "quadratic",
+      "verify_failure",
+      "check",
+      "verify_relation",
+      "from",
+      "decode"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1314,
+      "original_paths": [
+        "code/rust/src/comparison_propagation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/comparison_propagation.rs\",\n    \"sha256\": \"be7da7f8c3fd8ed3a4d59e8d35c5e8cff08c311bc49b14de05aa010966724415\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_codex_kernels:code-rust-src-comparison_propagation.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact finite closed-carrier comparison propagation. No physical or unseen- preparation claim follows from a receipt. See dag/derivations/29_computation/comparison_propagation.md.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Fraction\",\n    \"Scope\",\n    \"Input\",\n    \"Validity\",\n    \"FailureWitness\",\n    \"Receipt\",\n    \"psd_factor\",\n    \"verify_factor\",\n    \"consolidate\",\n    \"push\",\n    \"quadratic\",\n    \"verify_failure\",\n    \"check\",\n    \"verify_relation\",\n    \"from\",\n    \"decode\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/comparison_propagation.rs",
+          "sha256": "be7da7f8c3fd8ed3a4d59e8d35c5e8cff08c311bc49b14de05aa010966724415"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_codex_kernels:code-rust-src-comparison_propagation.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact finite closed-carrier comparison propagation. No physical or unseen- preparation claim follows from a receipt. See dag/derivations/29_computation/comparison_propagation.md.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Fraction",
+          "Scope",
+          "Input",
+          "Validity",
+          "FailureWitness",
+          "Receipt",
+          "psd_factor",
+          "verify_factor",
+          "consolidate",
+          "push",
+          "quadratic",
+          "verify_failure",
+          "check",
+          "verify_relation",
+          "from",
+          "decode"
+        ]
+      },
+      "sha256": "7abe419cd81726b56d40211f90c48bde7cba396101f68fe88398db67224ae1eb"
+    }
+  ],
+  "current_contract": "7abe419cd81726b56d40211f90c48bde7cba396101f68fe88398db67224ae1eb",
+  "current_scoring": "1c28629393e9da5ecd792fac91520dff4a00bbcb5eb3352c1036775212cd3f94",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1458,
+      "original_paths": [
+        "code/rust/src/comparison_propagation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/comparison_propagation.rs\",\n    \"sha256\": \"be7da7f8c3fd8ed3a4d59e8d35c5e8cff08c311bc49b14de05aa010966724415\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Non-test Rust source contains prod_unwrap_count=5, prod_panic_count=0 (SCORING.md s3.3 E).\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=11; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=18, cognitive_upper_bound=67, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/comparison_propagation.rs\",\n      \"sha256\": \"1cae24a7e234e6404aee6370d22ce517060b93c3d6f0f934fb0da2ff842e0e39\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/comparison_propagation.rs",
+          "sha256": "be7da7f8c3fd8ed3a4d59e8d35c5e8cff08c311bc49b14de05aa010966724415"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Non-test Rust source contains prod_unwrap_count=5, prod_panic_count=0 (SCORING.md s3.3 E).",
+          "G4": "M1 static test inventory records own=0 and attributed_external=11; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=18, cognitive_upper_bound=67, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/comparison_propagation.rs",
+            "sha256": "1cae24a7e234e6404aee6370d22ce517060b93c3d6f0f934fb0da2ff842e0e39"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "1c28629393e9da5ecd792fac91520dff4a00bbcb5eb3352c1036775212cd3f94"
+    }
+  ]
+}

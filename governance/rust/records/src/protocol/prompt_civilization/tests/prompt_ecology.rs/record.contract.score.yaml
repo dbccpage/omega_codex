@@ -1,0 +1,183 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/prompt_civilization/tests/prompt_ecology.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/prompt_civilization/tests/prompt_ecology.rs",
+      "sha256": "d468b1223354894b583d6746c6b06913bd52d4cd9a54de6e0bb28aa0a0254d94"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-tests-prompt_ecology.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust test module prompt_ecology.rs for crate omega_prompt_civilization.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryRecorde4747b4e",
+      "BoundaryErrore4747b4e",
+      "strings",
+      "parent",
+      "blocks",
+      "witness",
+      "crossover_preserves_core_two_parents_and_ancestry_without_admission",
+      "crossover_refuses_core_changes_missing_witnesses_and_immunity_conflicts",
+      "genome_identity_binds_protected_boundaries",
+      "candidate",
+      "island",
+      "policy",
+      "migration_is_periodic_bounded_disjoint_and_one_hop",
+      "migration_preserves_capacity_objective_and_diversity_boundaries",
+      "duplicate_island_members_are_refused",
+      "snapshot",
+      "plateau_freezes_and_requires_new_external_epoch",
+      "nonconverging_population_still_terminates_at_exact_budget",
+      "frozen_runtime_refuses_mutation_and_migration_without_changing_population",
+      "approximate_search_cannot_prune_exact_candidates",
+      "verify",
+      "frozen_recovery_requires_external_epoch_and_real_diversity",
+      "reboot_shelves_previous_population_and_obeys_new_budget",
+      "raf_requires_food_generation_and_closed_catalysis",
+      "descendant_evaluation_requires_external_anchor_and_distinct_actors",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "l4_boundary_admits_and_refuses_e4747b4e",
+      "test_adversarial_witness_tampering_matrix_refused_fail_closed",
+      "test_adversarial_topological_invariants_and_side_effect_freedom",
+      "test_adversarial_generation_accounting_under_stress"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2457,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/tests/prompt_ecology.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/tests/prompt_ecology.rs\",\n    \"sha256\": \"d468b1223354894b583d6746c6b06913bd52d4cd9a54de6e0bb28aa0a0254d94\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-tests-prompt_ecology.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust test module prompt_ecology.rs for crate omega_prompt_civilization.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryRecorde4747b4e\",\n    \"BoundaryErrore4747b4e\",\n    \"strings\",\n    \"parent\",\n    \"blocks\",\n    \"witness\",\n    \"crossover_preserves_core_two_parents_and_ancestry_without_admission\",\n    \"crossover_refuses_core_changes_missing_witnesses_and_immunity_conflicts\",\n    \"genome_identity_binds_protected_boundaries\",\n    \"candidate\",\n    \"island\",\n    \"policy\",\n    \"migration_is_periodic_bounded_disjoint_and_one_hop\",\n    \"migration_preserves_capacity_objective_and_diversity_boundaries\",\n    \"duplicate_island_members_are_refused\",\n    \"snapshot\",\n    \"plateau_freezes_and_requires_new_external_epoch\",\n    \"nonconverging_population_still_terminates_at_exact_budget\",\n    \"frozen_runtime_refuses_mutation_and_migration_without_changing_population\",\n    \"approximate_search_cannot_prune_exact_candidates\",\n    \"verify\",\n    \"frozen_recovery_requires_external_epoch_and_real_diversity\",\n    \"reboot_shelves_previous_population_and_obeys_new_budget\",\n    \"raf_requires_food_generation_and_closed_catalysis\",\n    \"descendant_evaluation_requires_external_anchor_and_distinct_actors\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"l4_boundary_admits_and_refuses_e4747b4e\",\n    \"test_adversarial_witness_tampering_matrix_refused_fail_closed\",\n    \"test_adversarial_topological_invariants_and_side_effect_freedom\",\n    \"test_adversarial_generation_accounting_under_stress\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/tests/prompt_ecology.rs",
+          "sha256": "d468b1223354894b583d6746c6b06913bd52d4cd9a54de6e0bb28aa0a0254d94"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-tests-prompt_ecology.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust test module prompt_ecology.rs for crate omega_prompt_civilization.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryRecorde4747b4e",
+          "BoundaryErrore4747b4e",
+          "strings",
+          "parent",
+          "blocks",
+          "witness",
+          "crossover_preserves_core_two_parents_and_ancestry_without_admission",
+          "crossover_refuses_core_changes_missing_witnesses_and_immunity_conflicts",
+          "genome_identity_binds_protected_boundaries",
+          "candidate",
+          "island",
+          "policy",
+          "migration_is_periodic_bounded_disjoint_and_one_hop",
+          "migration_preserves_capacity_objective_and_diversity_boundaries",
+          "duplicate_island_members_are_refused",
+          "snapshot",
+          "plateau_freezes_and_requires_new_external_epoch",
+          "nonconverging_population_still_terminates_at_exact_budget",
+          "frozen_runtime_refuses_mutation_and_migration_without_changing_population",
+          "approximate_search_cannot_prune_exact_candidates",
+          "verify",
+          "frozen_recovery_requires_external_epoch_and_real_diversity",
+          "reboot_shelves_previous_population_and_obeys_new_budget",
+          "raf_requires_food_generation_and_closed_catalysis",
+          "descendant_evaluation_requires_external_anchor_and_distinct_actors",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "l4_boundary_admits_and_refuses_e4747b4e",
+          "test_adversarial_witness_tampering_matrix_refused_fail_closed",
+          "test_adversarial_topological_invariants_and_side_effect_freedom",
+          "test_adversarial_generation_accounting_under_stress"
+        ]
+      },
+      "sha256": "b801557995656bf3803a6c8b50538be3c4d68e96dbce78046fdd88cb3ed0312e"
+    }
+  ],
+  "current_contract": "b801557995656bf3803a6c8b50538be3c4d68e96dbce78046fdd88cb3ed0312e",
+  "current_scoring": "44b8806d99676955ff78d8d33a7e42974c4cce99acddd44fc458dc22ee2e5f2d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1544,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/tests/prompt_ecology.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/tests/prompt_ecology.rs\",\n    \"sha256\": \"d468b1223354894b583d6746c6b06913bd52d4cd9a54de6e0bb28aa0a0254d94\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=21 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/tests/prompt_ecology.rs\",\n      \"sha256\": \"d468b1223354894b583d6746c6b06913bd52d4cd9a54de6e0bb28aa0a0254d94\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 7\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/tests/prompt_ecology.rs",
+          "sha256": "d468b1223354894b583d6746c6b06913bd52d4cd9a54de6e0bb28aa0a0254d94"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=21 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/tests/prompt_ecology.rs",
+            "sha256": "d468b1223354894b583d6746c6b06913bd52d4cd9a54de6e0bb28aa0a0254d94"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 7
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "44b8806d99676955ff78d8d33a7e42974c4cce99acddd44fc458dc22ee2e5f2d"
+    }
+  ]
+}

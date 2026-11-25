@@ -1,0 +1,170 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g02/src/lib.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g02/src/lib.rs",
+      "sha256": "bc309179acb8154ac42a60a7d45e6a01c81e777082c580fa3dad4262d930a00a"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g02/src/lib.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Repository checks, group 02. * [`lean_checker`]: build one scoped Lean module and census the axiom dependencies of each of its theorems; compare the result with a reviewed receipt. * [`trotter`]: exact rational response matrices of the L=4 ",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "lean_checker",
+      "box_regge_action",
+      "corner_holonomy",
+      "rational_boost_group",
+      "cone_dilation",
+      "scalar_walk_no_mixing",
+      "shift_sum_phi_one",
+      "six_j",
+      "ruler_transport",
+      "unordered_pointing",
+      "one_way_reading",
+      "rebuild_oneway",
+      "label_exchange",
+      "link_census",
+      "tagged_carrier",
+      "pyjson",
+      "tempdir",
+      "trotter"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1521,
+      "original_paths": [
+        "code/rust/src/checks/checks_g02/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g02/src/lib.rs\",\n    \"sha256\": \"bc309179acb8154ac42a60a7d45e6a01c81e777082c580fa3dad4262d930a00a\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g02/src/lib.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Repository checks, group 02. * [`lean_checker`]: build one scoped Lean module and census the axiom dependencies of each of its theorems; compare the result with a reviewed receipt. * [`trotter`]: exact rational response matrices of the L=4 \",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"lean_checker\",\n    \"box_regge_action\",\n    \"corner_holonomy\",\n    \"rational_boost_group\",\n    \"cone_dilation\",\n    \"scalar_walk_no_mixing\",\n    \"shift_sum_phi_one\",\n    \"six_j\",\n    \"ruler_transport\",\n    \"unordered_pointing\",\n    \"one_way_reading\",\n    \"rebuild_oneway\",\n    \"label_exchange\",\n    \"link_census\",\n    \"tagged_carrier\",\n    \"pyjson\",\n    \"tempdir\",\n    \"trotter\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g02/src/lib.rs",
+          "sha256": "bc309179acb8154ac42a60a7d45e6a01c81e777082c580fa3dad4262d930a00a"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g02/src/lib.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Repository checks, group 02. * [`lean_checker`]: build one scoped Lean module and census the axiom dependencies of each of its theorems; compare the result with a reviewed receipt. * [`trotter`]: exact rational response matrices of the L=4 ",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "lean_checker",
+          "box_regge_action",
+          "corner_holonomy",
+          "rational_boost_group",
+          "cone_dilation",
+          "scalar_walk_no_mixing",
+          "shift_sum_phi_one",
+          "six_j",
+          "ruler_transport",
+          "unordered_pointing",
+          "one_way_reading",
+          "rebuild_oneway",
+          "label_exchange",
+          "link_census",
+          "tagged_carrier",
+          "pyjson",
+          "tempdir",
+          "trotter"
+        ]
+      },
+      "sha256": "f5e7ff17a252ff5bbab159db94f9e51860f366d3b20fbbc7a1ddd62ee5eb0650"
+    }
+  ],
+  "current_contract": "f5e7ff17a252ff5bbab159db94f9e51860f366d3b20fbbc7a1ddd62ee5eb0650",
+  "current_scoring": "51f5fdcbfc372c6547a06af0ff34a1758a8a3cc577aca66a61a65f3643029942",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1971,
+      "original_paths": [
+        "code/rust/src/checks/checks_g02/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g02/src/lib.rs\",\n    \"sha256\": \"bc309179acb8154ac42a60a7d45e6a01c81e777082c580fa3dad4262d930a00a\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=0, attributed_external_tests=9; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g02/src/lib.rs\",\n      \"sha256\": \"bc309179acb8154ac42a60a7d45e6a01c81e777082c580fa3dad4262d930a00a\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g02/tests/grade_two_ladder.rs\",\n      \"sha256\": \"647c36f050ad09a1d3798478eb2e70988f3ddeda49657fcaf869db2fef70ee7b\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g02/tests/test_fermat_witness.rs\",\n      \"sha256\": \"3e8859586f4f661085917696a02fbf9f9bb655575df87b031cc4f0f011e55b75\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g02/tests/test_source_realization_boundary.rs\",\n      \"sha256\": \"42fdc8f91ae1d282e78217962e96a973de1f87833317735e2358798ce4b8d213\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 0,\n    \"file_max_ccn\": 0,\n    \"file_nloc\": 18,\n    \"max_nesting\": 0,\n    \"tests_attributed_external\": 9,\n    \"tests_own\": 0,\n    \"tests_total\": 9\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g02/src/lib.rs",
+          "sha256": "bc309179acb8154ac42a60a7d45e6a01c81e777082c580fa3dad4262d930a00a"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=0, attributed_external_tests=9; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g02/src/lib.rs",
+            "sha256": "bc309179acb8154ac42a60a7d45e6a01c81e777082c580fa3dad4262d930a00a"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g02/tests/grade_two_ladder.rs",
+            "sha256": "647c36f050ad09a1d3798478eb2e70988f3ddeda49657fcaf869db2fef70ee7b"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g02/tests/test_fermat_witness.rs",
+            "sha256": "3e8859586f4f661085917696a02fbf9f9bb655575df87b031cc4f0f011e55b75"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g02/tests/test_source_realization_boundary.rs",
+            "sha256": "42fdc8f91ae1d282e78217962e96a973de1f87833317735e2358798ce4b8d213"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L1",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 0,
+          "file_nloc": 18,
+          "max_nesting": 0,
+          "tests_attributed_external": 9,
+          "tests_own": 0,
+          "tests_total": 9
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1D"
+      },
+      "sha256": "51f5fdcbfc372c6547a06af0ff34a1758a8a3cc577aca66a61a65f3643029942"
+    }
+  ]
+}

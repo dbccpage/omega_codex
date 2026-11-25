@@ -1,0 +1,119 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g06/src/bin/check_exchange_sign_index.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g06/src/bin/check_exchange_sign_index.rs",
+      "sha256": "bab53d97158c470b98bf0842034692c65ae7a86387d19b3cd11d7709f2bd8bd6"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g06/src/bin/check_exchange_sign_index.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Two-occupant exchange sign index on the 1,098 labelled graphs with 2 to 5 sites: prints the counts as one JSON line (sorted keys) and PASS or FAIL; exits 0 exactly when every count agrees with the expected ones.",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "main"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1172,
+      "original_paths": [
+        "code/rust/src/checks/checks_g06/src/bin/check_exchange_sign_index.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g06/src/bin/check_exchange_sign_index.rs\",\n    \"sha256\": \"bab53d97158c470b98bf0842034692c65ae7a86387d19b3cd11d7709f2bd8bd6\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g06/src/bin/check_exchange_sign_index.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Two-occupant exchange sign index on the 1,098 labelled graphs with 2 to 5 sites: prints the counts as one JSON line (sorted keys) and PASS or FAIL; exits 0 exactly when every count agrees with the expected ones.\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g06/src/bin/check_exchange_sign_index.rs",
+          "sha256": "bab53d97158c470b98bf0842034692c65ae7a86387d19b3cd11d7709f2bd8bd6"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g06/src/bin/check_exchange_sign_index.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Two-occupant exchange sign index on the 1,098 labelled graphs with 2 to 5 sites: prints the counts as one JSON line (sorted keys) and PASS or FAIL; exits 0 exactly when every count agrees with the expected ones.",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "main"
+        ]
+      },
+      "sha256": "812be63865a53ad8230321babfe4fcfc15e7f74c72f80ffdeb1d8725097225c3"
+    }
+  ],
+  "current_contract": "812be63865a53ad8230321babfe4fcfc15e7f74c72f80ffdeb1d8725097225c3",
+  "current_scoring": "1422447fa60d8eb431f5995a9bdeccb99120e8f5df89138ea93df38057d240b9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1266,
+      "original_paths": [
+        "code/rust/src/checks/checks_g06/src/bin/check_exchange_sign_index.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g06/src/bin/check_exchange_sign_index.rs\",\n    \"sha256\": \"bab53d97158c470b98bf0842034692c65ae7a86387d19b3cd11d7709f2bd8bd6\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"zero own and attributed external tests in M1 extraction\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 0,\n    \"file_max_ccn\": 1,\n    \"file_nloc\": 4,\n    \"max_nesting\": 0,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 0,\n    \"tests_total\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g06/src/bin/check_exchange_sign_index.rs",
+          "sha256": "bab53d97158c470b98bf0842034692c65ae7a86387d19b3cd11d7709f2bd8bd6"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "zero own and attributed external tests in M1 extraction",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 1,
+          "file_nloc": 4,
+          "max_nesting": 0,
+          "tests_attributed_external": 0,
+          "tests_own": 0,
+          "tests_total": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "1422447fa60d8eb431f5995a9bdeccb99120e8f5df89138ea93df38057d240b9"
+    }
+  ]
+}

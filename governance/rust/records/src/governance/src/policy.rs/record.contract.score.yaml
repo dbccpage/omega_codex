@@ -7,52 +7,67 @@
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/governance/src/policy.rs",
-      "sha256": "d23ce4bd1fcf4a85bad915ea5b964bcd896e0766aab668eb1bf727d83a1ca4da"
+      "sha256": "beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4"
     },
     "boundaries": [
-      "AuthorityEffect None. Exact current governance source has the scoped hosted unit evidence cited here; the earlier bootstrap record remains unchanged historical evidence.",
-      "The bootstrap run/job concluded failure because these two records then had G4=null. Successful unit/build steps are not an overall passing acceptance run; subsequent enforcing CI remains required.",
-      "No full Rust workspace, optional native dependency, publication, physical correctness or complete mutation-campaign result is established.",
-      "Rebound 2026-11-17 for the maintainer-authorized ops/ move (Jeremy, thread 'Combine repo tooling into one ops suite'): only comments, test-fixture strings or the artifact path changed; behaviour and score unchanged."
+      "Static extraction and complexity binding for code/rust/src/governance/src/policy.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "pr401-category-admission-hosted-unit-review-20261026",
+    "contract_urn": "urn:tfqm:source:src:governance:src:policy",
     "evidence": [
       {
-        "language": "Rust",
         "path": "code/rust/src/governance/src/policy.rs",
-        "sha256": "e859abdf9b1c494c75dca2d5d503fca3db0bc14ae746fa0ef7dadf848050cd02"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      },
-      {
-        "path": "evidence/quality/code_2026_10_26/admission_bootstrap_status.json",
-        "sha256": "9bd9a1c996930a4ab2eca195dfdd8c3851aee901e801bd5a55bc94486c602aa0"
-      },
-      {
-        "path": "evidence/quality/code_2026_10_26/approved_scoped_exceptions_20261026.json",
-        "sha256": "8ab6446cb6a52ad82baa294db43b47993dd1a2e2dfcef619d94da056b565c093"
-      },
-      {
-        "path": "evidence/quality/code_2026_10_26/hosted_governance_bootstrap_40361237504.receipt.json",
-        "sha256": "c826b0bbc7190a28e4042eaf0f2b5ff40f7a1c233fd50e694c382bdfdbb3209e"
-      },
-      {
-        "path": "evidence/quality/code_2026_10_26/hosted_governance_bootstrap_40361237504.log",
-        "sha256": "3efe8cb4b438962865d7690f3cee8f299e08b00f1d666521c629bce8478be80a"
+        "sha256": "beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4"
       }
     ],
     "owned_invariants": [
-      "Exact path and source digest still select support floor; changed hashes and unlisted paths fall back to unchanged global floor.",
-      "Schema, binding, completeness, gate minimum, token and grade-E refusal mechanisms are unchanged.",
-      "Global floor, grandfather baseline, population and old support pins are not broadened.",
-      "New parser/verification sources have no support exception; their existing L4 control-plane assessment is completed only using actual current-source scoped hosted evidence."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Extend only the existing parser allowlist by three human-approved exact-source support categories.",
+    "purpose": "`governance/policy.json` and `governance/baseline.json`: the single source of truth for the floor, the source populations (\"build kinds\"), the exclusions, the companion naming rule, pinned boilerplate and the grandfather list. Cost: parsing is linear in the file; [`glob_match`] is O(P x S) (no backt",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "d23ce4bd1fcf4a85bad915ea5b964bcd896e0766aab668eb1bf727d83a1ca4da",
-    "subject": "code/rust/src/governance/src/policy.rs"
+    "symbols": [
+      "POLICY_PATH",
+      "BASELINE_PATH",
+      "POLICY_SCHEMA",
+      "BASELINE_SCHEMA",
+      "MODE_ENV",
+      "RUST_RECORDS_DIR",
+      "LEAN_RECORDS_DIR",
+      "CANONICAL_RECORD_NAME",
+      "CompanionResolution",
+      "ArtifactKind",
+      "from_key",
+      "key",
+      "Exclusions",
+      "excludes",
+      "ArtifactKindSpec",
+      "PopulationSpec",
+      "CompanionRules",
+      "PinnedBoilerplate",
+      "SupportException",
+      "Policy",
+      "from_json",
+      "load",
+      "spec_for",
+      "pinned_for",
+      "floor_for",
+      "companion_path",
+      "canonical_rust_record_path",
+      "canonical_lean_record_path",
+      "resolve_companion",
+      "source_of_canonical_rust_record",
+      "canonical_lean_companion_to_legacy",
+      "BaselineEntry",
+      "Baseline",
+      "grandfathers",
+      "to_json_text",
+      "PolicyError",
+      "is_sha256",
+      "glob_match",
+      "tests",
+      "POLICY"
+    ]
   },
   "contract_history": [
     {
@@ -553,10 +568,143 @@
         "subject": "code/rust/src/governance/src/policy.rs"
       },
       "sha256": "e35e101428a49a44dfe931c4214c3ea75dce408313972f7e3846e7ce2f713729"
+    },
+    {
+      "bytes": 1742,
+      "original_paths": [
+        "code/rust/src/governance/src/policy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/policy.rs\",\n    \"sha256\": \"b8fb4c806d8ad8a26428ee47a8ec438511a610a59d0930e2cdd4d69620c7d656\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/governance/src/policy.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:governance:src:policy\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"`governance/policy.json` and `governance/baseline.json`: the single source of truth for the floor, the source populations (\\\"build kinds\\\"), the exclusions, the companion naming rule, pinned boilerplate and the grandfather list. Cost: parsing is linear in the file; [`glob_match`] is O(P x S) (no backt\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"POLICY_PATH\",\n    \"BASELINE_PATH\",\n    \"POLICY_SCHEMA\",\n    \"BASELINE_SCHEMA\",\n    \"MODE_ENV\",\n    \"RUST_RECORDS_DIR\",\n    \"LEAN_RECORDS_DIR\",\n    \"CANONICAL_RECORD_NAME\",\n    \"CompanionResolution\",\n    \"ArtifactKind\",\n    \"Exclusions\",\n    \"ArtifactKindSpec\",\n    \"PopulationSpec\",\n    \"CompanionRules\",\n    \"PinnedBoilerplate\",\n    \"SupportException\",\n    \"Policy\",\n    \"BaselineEntry\",\n    \"Baseline\",\n    \"PolicyError\",\n    \"is_sha256\",\n    \"glob_match\",\n    \"tests\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/governance/src/policy.rs\",\n      \"sha256\": \"b8fb4c806d8ad8a26428ee47a8ec438511a610a59d0930e2cdd4d69620c7d656\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/policy.rs",
+          "sha256": "b8fb4c806d8ad8a26428ee47a8ec438511a610a59d0930e2cdd4d69620c7d656"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/governance/src/policy.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:governance:src:policy",
+        "evidence": [
+          {
+            "path": "code/rust/src/governance/src/policy.rs",
+            "sha256": "b8fb4c806d8ad8a26428ee47a8ec438511a610a59d0930e2cdd4d69620c7d656"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "`governance/policy.json` and `governance/baseline.json`: the single source of truth for the floor, the source populations (\"build kinds\"), the exclusions, the companion naming rule, pinned boilerplate and the grandfather list. Cost: parsing is linear in the file; [`glob_match`] is O(P x S) (no backt",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "POLICY_PATH",
+          "BASELINE_PATH",
+          "POLICY_SCHEMA",
+          "BASELINE_SCHEMA",
+          "MODE_ENV",
+          "RUST_RECORDS_DIR",
+          "LEAN_RECORDS_DIR",
+          "CANONICAL_RECORD_NAME",
+          "CompanionResolution",
+          "ArtifactKind",
+          "Exclusions",
+          "ArtifactKindSpec",
+          "PopulationSpec",
+          "CompanionRules",
+          "PinnedBoilerplate",
+          "SupportException",
+          "Policy",
+          "BaselineEntry",
+          "Baseline",
+          "PolicyError",
+          "is_sha256",
+          "glob_match",
+          "tests"
+        ]
+      },
+      "sha256": "bfe2b7d3b5c9723d0e8c9b5f999130b1b3cab6cd92589dbf6dc7cfac46997e0d"
+    },
+    {
+      "bytes": 2115,
+      "original_paths": [
+        "code/rust/src/governance/src/policy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/policy.rs\",\n    \"sha256\": \"beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/governance/src/policy.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:governance:src:policy\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/governance/src/policy.rs\",\n      \"sha256\": \"beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"`governance/policy.json` and `governance/baseline.json`: the single source of truth for the floor, the source populations (\\\"build kinds\\\"), the exclusions, the companion naming rule, pinned boilerplate and the grandfather list. Cost: parsing is linear in the file; [`glob_match`] is O(P x S) (no backt\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"POLICY_PATH\",\n    \"BASELINE_PATH\",\n    \"POLICY_SCHEMA\",\n    \"BASELINE_SCHEMA\",\n    \"MODE_ENV\",\n    \"RUST_RECORDS_DIR\",\n    \"LEAN_RECORDS_DIR\",\n    \"CANONICAL_RECORD_NAME\",\n    \"CompanionResolution\",\n    \"ArtifactKind\",\n    \"from_key\",\n    \"key\",\n    \"Exclusions\",\n    \"excludes\",\n    \"ArtifactKindSpec\",\n    \"PopulationSpec\",\n    \"CompanionRules\",\n    \"PinnedBoilerplate\",\n    \"SupportException\",\n    \"Policy\",\n    \"from_json\",\n    \"load\",\n    \"spec_for\",\n    \"pinned_for\",\n    \"floor_for\",\n    \"companion_path\",\n    \"canonical_rust_record_path\",\n    \"canonical_lean_record_path\",\n    \"resolve_companion\",\n    \"source_of_canonical_rust_record\",\n    \"canonical_lean_companion_to_legacy\",\n    \"BaselineEntry\",\n    \"Baseline\",\n    \"grandfathers\",\n    \"to_json_text\",\n    \"PolicyError\",\n    \"is_sha256\",\n    \"glob_match\",\n    \"tests\",\n    \"POLICY\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/policy.rs",
+          "sha256": "beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/governance/src/policy.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:governance:src:policy",
+        "evidence": [
+          {
+            "path": "code/rust/src/governance/src/policy.rs",
+            "sha256": "beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "`governance/policy.json` and `governance/baseline.json`: the single source of truth for the floor, the source populations (\"build kinds\"), the exclusions, the companion naming rule, pinned boilerplate and the grandfather list. Cost: parsing is linear in the file; [`glob_match`] is O(P x S) (no backt",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "POLICY_PATH",
+          "BASELINE_PATH",
+          "POLICY_SCHEMA",
+          "BASELINE_SCHEMA",
+          "MODE_ENV",
+          "RUST_RECORDS_DIR",
+          "LEAN_RECORDS_DIR",
+          "CANONICAL_RECORD_NAME",
+          "CompanionResolution",
+          "ArtifactKind",
+          "from_key",
+          "key",
+          "Exclusions",
+          "excludes",
+          "ArtifactKindSpec",
+          "PopulationSpec",
+          "CompanionRules",
+          "PinnedBoilerplate",
+          "SupportException",
+          "Policy",
+          "from_json",
+          "load",
+          "spec_for",
+          "pinned_for",
+          "floor_for",
+          "companion_path",
+          "canonical_rust_record_path",
+          "canonical_lean_record_path",
+          "resolve_companion",
+          "source_of_canonical_rust_record",
+          "canonical_lean_companion_to_legacy",
+          "BaselineEntry",
+          "Baseline",
+          "grandfathers",
+          "to_json_text",
+          "PolicyError",
+          "is_sha256",
+          "glob_match",
+          "tests",
+          "POLICY"
+        ]
+      },
+      "sha256": "e8a3bedf11d94143164fa1d1e20d0d8163bc883db49dd78dc280219ae102d09a"
     }
   ],
-  "current_contract": "e35e101428a49a44dfe931c4214c3ea75dce408313972f7e3846e7ce2f713729",
-  "current_scoring": "021fff08a7ea731eefacf953e0b4da5c55cbd3e7f7cab2b9b13217db52dfe8d7",
+  "current_contract": "e8a3bedf11d94143164fa1d1e20d0d8163bc883db49dd78dc280219ae102d09a",
+  "current_scoring": "809ccf46c699a316ded9e813d59b277fac6e9a58e28d5e3e07dfae3e65339fce",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -1029,6 +1177,7 @@
         },
         "assessment_id": "pr401-category-admission-hosted-unit-review-20261026",
         "assessment_status": "completed_current_source_scoped_hosted_unit_review",
+        "assessor": "ops move rebind 2026-11-17 (score carried unchanged)",
         "basis": {
           "G1": "Exact delta and direct human authorization mapped; prior histories retained, no broad claim promotion.",
           "G2": "Non-Numeric parser/verifier vocabulary and equality behavior; no arithmetic or scientific semantics changed.",
@@ -1096,8 +1245,7 @@
           "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
         },
         "schema_version": "2.0.0",
-        "score_token": "L4D",
-        "assessor": "ops move rebind 2026-11-17 (score carried unchanged)"
+        "score_token": "L4D"
       },
       "sha256": "6cc6d433706b19733cd58f4eb51d0c63731986aa28a6ba6174a593a024799ba1"
     },
@@ -1170,6 +1318,7 @@
           "One documentation example was explicitly ignored.",
           "Subsequent enforcing CI for the appended assessments is required; bootstrap job overall failure is not rewritten as success."
         ],
+        "previous_assessment_sha256": "6cc6d433706b19733cd58f4eb51d0c63731986aa28a6ba6174a593a024799ba1",
         "prior_current_score_digest": "fff05126a679657104152c40ce1c24a0d9c5ee08d71bbc918a4ea43ddd8f30f9",
         "prior_score_token": null,
         "profile": "Non-Numeric",
@@ -1184,10 +1333,180 @@
           "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
         },
         "schema_version": "2.0.0",
-        "score_token": "L4D",
-        "previous_assessment_sha256": "6cc6d433706b19733cd58f4eb51d0c63731986aa28a6ba6174a593a024799ba1"
+        "score_token": "L4D"
       },
       "sha256": "021fff08a7ea731eefacf953e0b4da5c55cbd3e7f7cab2b9b13217db52dfe8d7"
+    },
+    {
+      "bytes": 1615,
+      "original_paths": [
+        "code/rust/src/governance/src/policy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/policy.rs\",\n    \"sha256\": \"b8fb4c806d8ad8a26428ee47a8ec438511a610a59d0930e2cdd4d69620c7d656\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=13, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=16, cognitive_upper_bound=56, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/governance/src/policy.rs\",\n      \"sha256\": \"b8fb4c806d8ad8a26428ee47a8ec438511a610a59d0930e2cdd4d69620c7d656\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=725, methods=67, public_symbols=23).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 56,\n    \"file_max_ccn\": 16,\n    \"file_nloc\": 725,\n    \"max_nesting\": 3,\n    \"own_tests\": 13,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/policy.rs",
+          "sha256": "b8fb4c806d8ad8a26428ee47a8ec438511a610a59d0930e2cdd4d69620c7d656"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=13, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=16, cognitive_upper_bound=56, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/governance/src/policy.rs",
+            "sha256": "b8fb4c806d8ad8a26428ee47a8ec438511a610a59d0930e2cdd4d69620c7d656"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=725, methods=67, public_symbols=23).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 56,
+          "file_max_ccn": 16,
+          "file_nloc": 725,
+          "max_nesting": 3,
+          "own_tests": 13
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "7a7254304691084b01e861a74d3764e45e43869a29618cda4adcea8a4adbdad6"
+    },
+    {
+      "bytes": 1626,
+      "original_paths": [
+        "code/rust/src/governance/src/policy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/policy.rs\",\n    \"sha256\": \"beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=13, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=17, eff_ccn=17, cognitive_upper_bound=16, max_nesting=6 -> C.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/governance/src/policy.rs\",\n      \"sha256\": \"beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=718, methods=64, public_symbols=40).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 16,\n    \"file_max_ccn\": 17,\n    \"file_nloc\": 718,\n    \"max_nesting\": 6,\n    \"own_tests\": 13\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/policy.rs",
+          "sha256": "beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=13, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=17, eff_ccn=17, cognitive_upper_bound=16, max_nesting=6 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/governance/src/policy.rs",
+            "sha256": "beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=718, methods=64, public_symbols=40).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 16,
+          "file_max_ccn": 17,
+          "file_nloc": 718,
+          "max_nesting": 6,
+          "own_tests": 13
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "b87b9ba464817fa5d2fbf3f97e763700677ed4ed32ce062b79709bda51af2c8b"
+    },
+    {
+      "bytes": 1614,
+      "original_paths": [
+        "code/rust/src/governance/src/policy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/governance/src/policy.rs\",\n    \"sha256\": \"beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=13, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=16, cognitive_upper_bound=55, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/governance/src/policy.rs\",\n      \"sha256\": \"beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=718, methods=64, public_symbols=40).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 55,\n    \"file_max_ccn\": 16,\n    \"file_nloc\": 718,\n    \"max_nesting\": 3,\n    \"own_tests\": 13\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/governance/src/policy.rs",
+          "sha256": "beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=13, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=16, cognitive_upper_bound=55, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/governance/src/policy.rs",
+            "sha256": "beb97b44c2c1dd3dacc410780531cf45d0a2e8b6015a9af11aa80e916c9d3cd4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=718, methods=64, public_symbols=40).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 55,
+          "file_max_ccn": 16,
+          "file_nloc": 718,
+          "max_nesting": 3,
+          "own_tests": 13
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "809ccf46c699a316ded9e813d59b277fac6e9a58e28d5e3e07dfae3e65339fce"
     }
   ]
 }

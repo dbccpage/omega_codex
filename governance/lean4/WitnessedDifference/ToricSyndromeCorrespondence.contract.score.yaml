@@ -1,0 +1,168 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+      "sha256": "8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ToricSyndromeCorrespondence.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+        "sha256": "8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean (146 lines, 7539 bytes): 9 theorems/lemmas, 14 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "bitGet",
+      "bitZip",
+      "findPivot",
+      "swapRows",
+      "clearColumn",
+      "rankFuel",
+      "matrixRank",
+      "dot",
+      "mulVec",
+      "weight",
+      "commutation_quotient_dimension",
+      "quotient_at_L3",
+      "faceRows",
+      "starRows",
+      "logicalZ1",
+      "rowZeroHorizontalMask",
+      "face_rank",
+      "star_rank",
+      "logical_z1_in_face_kernel",
+      "logical_z1_not_in_star_span",
+      "logical_z1_weight",
+      "row_flux_of_logical",
+      "stars_have_zero_row_flux"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1562,
+      "original_paths": [
+        "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean\",\n    \"sha256\": \"8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ToricSyndromeCorrespondence.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean\",\n      \"sha256\": \"8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean (146 lines, 7539 bytes): 9 theorems/lemmas, 14 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"bitGet\",\n    \"bitZip\",\n    \"findPivot\",\n    \"swapRows\",\n    \"clearColumn\",\n    \"rankFuel\",\n    \"matrixRank\",\n    \"dot\",\n    \"mulVec\",\n    \"weight\",\n    \"commutation_quotient_dimension\",\n    \"quotient_at_L3\",\n    \"faceRows\",\n    \"starRows\",\n    \"logicalZ1\",\n    \"rowZeroHorizontalMask\",\n    \"face_rank\",\n    \"star_rank\",\n    \"logical_z1_in_face_kernel\",\n    \"logical_z1_not_in_star_span\",\n    \"logical_z1_weight\",\n    \"row_flux_of_logical\",\n    \"stars_have_zero_row_flux\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+          "sha256": "8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ToricSyndromeCorrespondence.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+            "sha256": "8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean (146 lines, 7539 bytes): 9 theorems/lemmas, 14 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "bitGet",
+          "bitZip",
+          "findPivot",
+          "swapRows",
+          "clearColumn",
+          "rankFuel",
+          "matrixRank",
+          "dot",
+          "mulVec",
+          "weight",
+          "commutation_quotient_dimension",
+          "quotient_at_L3",
+          "faceRows",
+          "starRows",
+          "logicalZ1",
+          "rowZeroHorizontalMask",
+          "face_rank",
+          "star_rank",
+          "logical_z1_in_face_kernel",
+          "logical_z1_not_in_star_span",
+          "logical_z1_weight",
+          "row_flux_of_logical",
+          "stars_have_zero_row_flux"
+        ]
+      },
+      "sha256": "6cc7aebeab213dc7a2ab3880c32166e6ee951403c75d693e446a635abede5b04"
+    }
+  ],
+  "current_contract": "6cc7aebeab213dc7a2ab3880c32166e6ee951403c75d693e446a635abede5b04",
+  "current_scoring": "ee2820982275d93b0356f3b655bc0a98d441dc00070ee4b004977118b4f46a3a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1054,
+      "original_paths": [
+        "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean\",\n    \"sha256\": \"8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean\",\n      \"sha256\": \"8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 14,\n    \"line_count\": 146,\n    \"size_bytes\": 7539,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 9\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+          "sha256": "8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+            "sha256": "8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 14,
+          "line_count": 146,
+          "size_bytes": 7539,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 9
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ee2820982275d93b0356f3b655bc0a98d441dc00070ee4b004977118b4f46a3a"
+    }
+  ]
+}

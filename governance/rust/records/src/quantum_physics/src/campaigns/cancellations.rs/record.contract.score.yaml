@@ -1,0 +1,148 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/campaigns/cancellations.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/campaigns/cancellations.rs",
+      "sha256": "b0493f227e5ab7834cbb07dc0fcb5757dc811373b91ace635ec344ea50f66405"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:campaigns:cancellations.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/campaigns/cancellations.rs and live SHA-256 b0493f227e5ab7834cbb07dc0fcb5757dc811373b91ace635ec344ea50f66405.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/quantum_physics/src/campaigns/cancellations.rs in crate engine_quantum_physics.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ConductorCancellationClassification",
+      "classify_conductor_cancellations",
+      "TARGET_CONDUCTOR_MAP",
+      "CancellationCensusItem",
+      "CancellationCensusReport",
+      "audit_target_cancellations",
+      "SorkinI3CancellationReport",
+      "evaluate_sorkin_i3_cancellation",
+      "EstateCertificateCorrespondence",
+      "record_estate_certificate_correspondence",
+      "Block08CancellationReport",
+      "run_block_08_execution"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1539,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/campaigns/cancellations.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/campaigns/cancellations.rs\",\n    \"sha256\": \"b0493f227e5ab7834cbb07dc0fcb5757dc811373b91ace635ec344ea50f66405\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:campaigns:cancellations.rs\",\n  \"purpose\": \"Rust source module code/rust/src/quantum_physics/src/campaigns/cancellations.rs in crate engine_quantum_physics.\",\n  \"symbols\": [\n    \"ConductorCancellationClassification\",\n    \"classify_conductor_cancellations\",\n    \"TARGET_CONDUCTOR_MAP\",\n    \"CancellationCensusItem\",\n    \"CancellationCensusReport\",\n    \"audit_target_cancellations\",\n    \"SorkinI3CancellationReport\",\n    \"evaluate_sorkin_i3_cancellation\",\n    \"EstateCertificateCorrespondence\",\n    \"record_estate_certificate_correspondence\",\n    \"Block08CancellationReport\",\n    \"run_block_08_execution\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/campaigns/cancellations.rs and live SHA-256 b0493f227e5ab7834cbb07dc0fcb5757dc811373b91ace635ec344ea50f66405.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/campaigns/cancellations.rs",
+          "sha256": "b0493f227e5ab7834cbb07dc0fcb5757dc811373b91ace635ec344ea50f66405"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:campaigns:cancellations.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/campaigns/cancellations.rs and live SHA-256 b0493f227e5ab7834cbb07dc0fcb5757dc811373b91ace635ec344ea50f66405.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/quantum_physics/src/campaigns/cancellations.rs in crate engine_quantum_physics.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ConductorCancellationClassification",
+          "classify_conductor_cancellations",
+          "TARGET_CONDUCTOR_MAP",
+          "CancellationCensusItem",
+          "CancellationCensusReport",
+          "audit_target_cancellations",
+          "SorkinI3CancellationReport",
+          "evaluate_sorkin_i3_cancellation",
+          "EstateCertificateCorrespondence",
+          "record_estate_certificate_correspondence",
+          "Block08CancellationReport",
+          "run_block_08_execution"
+        ]
+      },
+      "sha256": "d436572f3a5041b62eb04223dcc05f441a60aedcbd1f2a256bfe3b5b9a88dca7"
+    }
+  ],
+  "current_contract": "d436572f3a5041b62eb04223dcc05f441a60aedcbd1f2a256bfe3b5b9a88dca7",
+  "current_scoring": "4e6d0fe16c15b8fa444a374cf8f21a60f3a869ec40ef37718059bb30b1e707da",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2032,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/campaigns/cancellations.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/campaigns/cancellations.rs\",\n    \"sha256\": \"b0493f227e5ab7834cbb07dc0fcb5757dc811373b91ace635ec344ea50f66405\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:campaigns:cancellations.rs, AuthorityEffect=None, and 12 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=6, attributed_external_tests=4; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=5, cognitive_upper_bound=7, max_nesting=2 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 267,\n    \"file_total_ccn\": 11,\n    \"file_max_ccn\": 5,\n    \"cognitive_upper_bound\": 7,\n    \"max_nesting\": 2,\n    \"method_count\": 11\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/campaigns/cancellations.rs\",\n      \"sha256\": \"b0493f227e5ab7834cbb07dc0fcb5757dc811373b91ace635ec344ea50f66405\"\n    },\n    {\n      \"path\": \"code/rust/tests/physics_route_parity.rs\",\n      \"sha256\": \"9267f952c351a651549501341832afb13e2028de4c2946c0126763c4def23df6\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/campaigns/cancellations.rs",
+          "sha256": "b0493f227e5ab7834cbb07dc0fcb5757dc811373b91ace635ec344ea50f66405"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:campaigns:cancellations.rs, AuthorityEffect=None, and 12 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=6, attributed_external_tests=4; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=5, cognitive_upper_bound=7, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/campaigns/cancellations.rs",
+            "sha256": "b0493f227e5ab7834cbb07dc0fcb5757dc811373b91ace635ec344ea50f66405"
+          },
+          {
+            "path": "code/rust/tests/physics_route_parity.rs",
+            "sha256": "9267f952c351a651549501341832afb13e2028de4c2946c0126763c4def23df6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 7,
+          "file_max_ccn": 5,
+          "file_nloc": 267,
+          "file_total_ccn": 11,
+          "max_nesting": 2,
+          "method_count": 11
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "4e6d0fe16c15b8fa444a374cf8f21a60f3a869ec40ef37718059bb30b1e707da"
+    }
+  ]
+}

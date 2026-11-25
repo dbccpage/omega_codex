@@ -1,0 +1,246 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean",
+      "sha256": "024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects:Lean4:PrimitiveDifferenceLggr",
+    "symbols": [
+      "CurvaturePacket",
+      "payloadPrimitiveDifference",
+      "payloadCurvaturePrimitiveDifference",
+      "packetPayload",
+      "packetCurvature",
+      "payload_relation_ignores_curvature",
+      "payload_classifier_invariant",
+      "payload_classifier_factors",
+      "curvature_classifier_not_invariant_when_curvature_differs",
+      "curvature_not_factor_through_payload_quotient",
+      "payload_green_curvature_red",
+      "curvature_invariant_when_preserved",
+      "curvature_factors_when_preserved"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean at sha256 024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean",
+        "sha256": "024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7"
+      }
+    ]
+  },
+  "current_contract": "d00e596f13c14ae696ac93d623385c747d536ded419cb3560c8bfcd5c3e59530",
+  "current_scoring": "d6905ff9305f8cfbdc2c1d2caa72bbb4a072c3672cfcae74d66e2a8b36d13059",
+  "contract_history": [
+    {
+      "sha256": "b3a7fa0c4e1067f141da52a78aa6d294a5c263b368b812c1c1fe09c48a64e239",
+      "bytes": 2190,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean",
+          "sha256": "024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects:lean4:PrimitiveDifferenceLggr",
+        "symbols": [
+          "CurvaturePacket",
+          "payloadPrimitiveDifference",
+          "payloadCurvaturePrimitiveDifference",
+          "packetPayload",
+          "packetCurvature",
+          "payload_relation_ignores_curvature",
+          "payload_classifier_invariant",
+          "payload_classifier_factors",
+          "curvature_classifier_not_invariant_when_curvature_differs",
+          "curvature_not_factor_through_payload_quotient",
+          "payload_green_curvature_red",
+          "curvature_invariant_when_preserved",
+          "curvature_factors_when_preserved"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean at sha256 024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean",
+            "sha256": "024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean\",\n    \"sha256\": \"024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects:lean4:PrimitiveDifferenceLggr\",\n  \"symbols\": [\n    \"CurvaturePacket\",\n    \"payloadPrimitiveDifference\",\n    \"payloadCurvaturePrimitiveDifference\",\n    \"packetPayload\",\n    \"packetCurvature\",\n    \"payload_relation_ignores_curvature\",\n    \"payload_classifier_invariant\",\n    \"payload_classifier_factors\",\n    \"curvature_classifier_not_invariant_when_curvature_differs\",\n    \"curvature_not_factor_through_payload_quotient\",\n    \"payload_green_curvature_red\",\n    \"curvature_invariant_when_preserved\",\n    \"curvature_factors_when_preserved\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean at sha256 024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean\",\n      \"sha256\": \"024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean"
+      ]
+    },
+    {
+      "sha256": "d00e596f13c14ae696ac93d623385c747d536ded419cb3560c8bfcd5c3e59530",
+      "bytes": 2138,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean",
+          "sha256": "024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects:Lean4:PrimitiveDifferenceLggr",
+        "symbols": [
+          "CurvaturePacket",
+          "payloadPrimitiveDifference",
+          "payloadCurvaturePrimitiveDifference",
+          "packetPayload",
+          "packetCurvature",
+          "payload_relation_ignores_curvature",
+          "payload_classifier_invariant",
+          "payload_classifier_factors",
+          "curvature_classifier_not_invariant_when_curvature_differs",
+          "curvature_not_factor_through_payload_quotient",
+          "payload_green_curvature_red",
+          "curvature_invariant_when_preserved",
+          "curvature_factors_when_preserved"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean at sha256 024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean",
+            "sha256": "024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean\",\n    \"sha256\": \"024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects:Lean4:PrimitiveDifferenceLggr\",\n  \"symbols\": [\n    \"CurvaturePacket\",\n    \"payloadPrimitiveDifference\",\n    \"payloadCurvaturePrimitiveDifference\",\n    \"packetPayload\",\n    \"packetCurvature\",\n    \"payload_relation_ignores_curvature\",\n    \"payload_classifier_invariant\",\n    \"payload_classifier_factors\",\n    \"curvature_classifier_not_invariant_when_curvature_differs\",\n    \"curvature_not_factor_through_payload_quotient\",\n    \"payload_green_curvature_red\",\n    \"curvature_invariant_when_preserved\",\n    \"curvature_factors_when_preserved\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean at sha256 024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean\",\n      \"sha256\": \"024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "f8de9d9726b758cbde4161a0372f937f291879fe47a69dcc2fd7edab476c89b1",
+      "bytes": 1477,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean",
+          "sha256": "024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 182,
+          "size_bytes": 6527,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean",
+            "sha256": "024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean\",\n    \"sha256\": \"024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 182,\n    \"size_bytes\": 6527,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean\",\n      \"sha256\": \"024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/PrimitiveDifferenceLggr.lean"
+      ]
+    },
+    {
+      "sha256": "d6905ff9305f8cfbdc2c1d2caa72bbb4a072c3672cfcae74d66e2a8b36d13059",
+      "bytes": 1451,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean",
+          "sha256": "024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 182,
+          "size_bytes": 6527,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean",
+            "sha256": "024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean\",\n    \"sha256\": \"024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 182,\n    \"size_bytes\": 6527,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean\",\n      \"sha256\": \"024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean"
+      ]
+    }
+  ]
+}

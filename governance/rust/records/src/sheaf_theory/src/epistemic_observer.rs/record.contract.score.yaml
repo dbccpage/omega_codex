@@ -1,0 +1,173 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/sheaf_theory/src/epistemic_observer.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/sheaf_theory/src/epistemic_observer.rs",
+      "sha256": "d613feca874b4d2cf7838e27fd013605c4d774e9b5e8301ae268cb43cff788ba"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/sheaf_theory/src/epistemic_observer.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:sheaf_theory:src:epistemic_observer",
+    "evidence": [
+      {
+        "path": "code/rust/src/sheaf_theory/src/epistemic_observer.rs",
+        "sha256": "d613feca874b4d2cf7838e27fd013605c4d774e9b5e8301ae268cb43cff788ba"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Epistemic observer kernel for the companion note `WDP-DOC-EPIS-NOGO-001`. This module is a thin terminalising layer over [`crate::empirical_presheaf`], which owns the empirical model, the support presheaf, the descent bridge and the exact LP receipts. What is added here: - [`evaluate_epistemic_conte",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "rational_string",
+      "parse_rational",
+      "TableRow",
+      "EpistemicError",
+      "model_from_rows",
+      "ParityCut",
+      "ParityStatus",
+      "parity_analysis",
+      "nerve_h1_dimension",
+      "LocalSection",
+      "GlobalSection",
+      "ContextualObstruction",
+      "ContextualityVerdict",
+      "verify_joint",
+      "evaluate_epistemic_contextuality",
+      "BoundaryProjection",
+      "Terminal",
+      "LedgerEntry",
+      "ObserverError",
+      "EpistemicObserver"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1776,
+      "original_paths": [
+        "code/rust/src/sheaf_theory/src/epistemic_observer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/sheaf_theory/src/epistemic_observer.rs\",\n    \"sha256\": \"d613feca874b4d2cf7838e27fd013605c4d774e9b5e8301ae268cb43cff788ba\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/sheaf_theory/src/epistemic_observer.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:sheaf_theory:src:epistemic_observer\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Epistemic observer kernel for the companion note `WDP-DOC-EPIS-NOGO-001`. This module is a thin terminalising layer over [`crate::empirical_presheaf`], which owns the empirical model, the support presheaf, the descent bridge and the exact LP receipts. What is added here: - [`evaluate_epistemic_conte\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rational_string\",\n    \"parse_rational\",\n    \"TableRow\",\n    \"EpistemicError\",\n    \"model_from_rows\",\n    \"ParityCut\",\n    \"ParityStatus\",\n    \"parity_analysis\",\n    \"nerve_h1_dimension\",\n    \"LocalSection\",\n    \"GlobalSection\",\n    \"ContextualObstruction\",\n    \"ContextualityVerdict\",\n    \"verify_joint\",\n    \"evaluate_epistemic_contextuality\",\n    \"BoundaryProjection\",\n    \"Terminal\",\n    \"LedgerEntry\",\n    \"ObserverError\",\n    \"EpistemicObserver\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/sheaf_theory/src/epistemic_observer.rs\",\n      \"sha256\": \"d613feca874b4d2cf7838e27fd013605c4d774e9b5e8301ae268cb43cff788ba\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/sheaf_theory/src/epistemic_observer.rs",
+          "sha256": "d613feca874b4d2cf7838e27fd013605c4d774e9b5e8301ae268cb43cff788ba"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/sheaf_theory/src/epistemic_observer.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:sheaf_theory:src:epistemic_observer",
+        "evidence": [
+          {
+            "path": "code/rust/src/sheaf_theory/src/epistemic_observer.rs",
+            "sha256": "d613feca874b4d2cf7838e27fd013605c4d774e9b5e8301ae268cb43cff788ba"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Epistemic observer kernel for the companion note `WDP-DOC-EPIS-NOGO-001`. This module is a thin terminalising layer over [`crate::empirical_presheaf`], which owns the empirical model, the support presheaf, the descent bridge and the exact LP receipts. What is added here: - [`evaluate_epistemic_conte",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rational_string",
+          "parse_rational",
+          "TableRow",
+          "EpistemicError",
+          "model_from_rows",
+          "ParityCut",
+          "ParityStatus",
+          "parity_analysis",
+          "nerve_h1_dimension",
+          "LocalSection",
+          "GlobalSection",
+          "ContextualObstruction",
+          "ContextualityVerdict",
+          "verify_joint",
+          "evaluate_epistemic_contextuality",
+          "BoundaryProjection",
+          "Terminal",
+          "LedgerEntry",
+          "ObserverError",
+          "EpistemicObserver"
+        ]
+      },
+      "sha256": "72f88948e267b016b1b5b891ad0cd2d2ac4d091deda472b689718e79e6462831"
+    }
+  ],
+  "current_contract": "72f88948e267b016b1b5b891ad0cd2d2ac4d091deda472b689718e79e6462831",
+  "current_scoring": "6c9880f0ca193bb916d57d6c9e4f279e1663c39e46ac0b13db1992c5bcd59eac",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1641,
+      "original_paths": [
+        "code/rust/src/sheaf_theory/src/epistemic_observer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/sheaf_theory/src/epistemic_observer.rs\",\n    \"sha256\": \"d613feca874b4d2cf7838e27fd013605c4d774e9b5e8301ae268cb43cff788ba\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=81, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/sheaf_theory/src/epistemic_observer.rs\",\n      \"sha256\": \"d613feca874b4d2cf7838e27fd013605c4d774e9b5e8301ae268cb43cff788ba\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=732, methods=51, public_symbols=20).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 81,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 732,\n    \"max_nesting\": 3,\n    \"own_tests\": 5,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/sheaf_theory/src/epistemic_observer.rs",
+          "sha256": "d613feca874b4d2cf7838e27fd013605c4d774e9b5e8301ae268cb43cff788ba"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=81, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/sheaf_theory/src/epistemic_observer.rs",
+            "sha256": "d613feca874b4d2cf7838e27fd013605c4d774e9b5e8301ae268cb43cff788ba"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=732, methods=51, public_symbols=20).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 81,
+          "file_max_ccn": 10,
+          "file_nloc": 732,
+          "max_nesting": 3,
+          "own_tests": 5
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "6c9880f0ca193bb916d57d6c9e4f279e1663c39e46ac0b13db1992c5bcd59eac"
+    }
+  ]
+}

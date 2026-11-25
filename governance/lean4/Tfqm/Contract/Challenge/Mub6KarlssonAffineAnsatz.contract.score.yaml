@@ -1,0 +1,198 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean",
+      "sha256": "b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:Mub6KarlssonAffineAnsatz",
+    "symbols": [
+      "contract.mub6_karlsson_affine_ansatz."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean at sha256 b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean",
+        "sha256": "b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "ecf52f3c52afff7d80fc16414d902b0a0134ccf4dc2a7a4dcec34845f8b44c0e",
+      "bytes": 884,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/mub6_karlsson_affine_ansatz.lean",
+          "sha256": "b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/mub6_karlsson_affine_ansatz",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.mub6_karlsson_affine_ansatz.«MUB.MasterClassification.karlssonMatrix_isCH6»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/mub6_karlsson_affine_ansatz.lean\",\n    \"sha256\": \"b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/mub6_karlsson_affine_ansatz\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.mub6_karlsson_affine_ansatz.«MUB.MasterClassification.karlssonMatrix_isCH6»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/mub6_karlsson_affine_ansatz.lean"
+      ]
+    },
+    {
+      "sha256": "31052aaa95a3278a3849215bd8069f19d39e30d8d0e92940b888e794385310d1",
+      "bytes": 1192,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean",
+          "sha256": "b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:Mub6KarlssonAffineAnsatz",
+        "symbols": [
+          "contract.mub6_karlsson_affine_ansatz."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean at sha256 b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean",
+            "sha256": "b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean\",\n    \"sha256\": \"b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:Mub6KarlssonAffineAnsatz\",\n  \"symbols\": [\n    \"contract.mub6_karlsson_affine_ansatz.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean at sha256 b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean\",\n      \"sha256\": \"b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean"
+      ]
+    }
+  ],
+  "current_contract": "31052aaa95a3278a3849215bd8069f19d39e30d8d0e92940b888e794385310d1",
+  "current_scoring": "095d7f4dea74be2582bcda132d20c63b3f0e35ba530e8fde93b556eed36ba823",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "f276be3ef000168843958bc4557a0ce732653e9b89b2398135fbc27bee727fd0",
+      "bytes": 861,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/mub6_karlsson_affine_ansatz.lean",
+          "sha256": "b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 12,
+          "size_bytes": 604,
+          "sorry_count": 1,
+          "theorem_count": 1
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/mub6_karlsson_affine_ansatz.lean\",\n    \"sha256\": \"b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 12,\n    \"size_bytes\": 604,\n    \"sorry_count\": 1,\n    \"theorem_count\": 1\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/mub6_karlsson_affine_ansatz.lean"
+      ]
+    },
+    {
+      "sha256": "095d7f4dea74be2582bcda132d20c63b3f0e35ba530e8fde93b556eed36ba823",
+      "bytes": 1235,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean",
+          "sha256": "b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 12,
+          "size_bytes": 604,
+          "theorem_count": 1,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean",
+            "sha256": "b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean\",\n    \"sha256\": \"b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 12,\n    \"size_bytes\": 604,\n    \"theorem_count\": 1,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean\",\n      \"sha256\": \"b7bcb9bf46317c6f0ac1db775cd33a689d6c95bf855fcce06f21f4673e994193\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/Mub6KarlssonAffineAnsatz.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/lie_theory/src/cayley.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/lie_theory/src/cayley.rs",
+      "sha256": "3060283e6228598018030849d8cc95b96ad8810d5dbc3351775ba1585c9c0bba"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/lie_theory/src/cayley.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:lie_theory:src:cayley",
+    "evidence": [
+      {
+        "path": "code/rust/src/lie_theory/src/cayley.rs",
+        "sha256": "3060283e6228598018030849d8cc95b96ad8810d5dbc3351775ba1585c9c0bba"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Cayley charts: rational parametrisations of rotation and unit-phase groups. For a skew-symmetric rational matrix `X` and a rational `tau`, the Cayley transform `C_tau(X) = (I - tau X)(I + tau X)^(-1)` is an orthogonal matrix of determinant 1 with rational entries, and every rotation without the eige",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_DIMENSION",
+      "MAX_UNIT_EXPONENT",
+      "CayleyError",
+      "skew_defect",
+      "is_orthogonal",
+      "is_special_orthogonal",
+      "cayley_transform",
+      "cayley_inverse",
+      "compose_steps",
+      "so_basis",
+      "cross_product_matrix",
+      "compose_circle_parameters",
+      "is_unit",
+      "unit_from_parameter",
+      "parameter_of_unit",
+      "unit_pow",
+      "gaussian_unit_order",
+      "compactified_circle_composition"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1690,
+      "original_paths": [
+        "code/rust/src/lie_theory/src/cayley.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lie_theory/src/cayley.rs\",\n    \"sha256\": \"3060283e6228598018030849d8cc95b96ad8810d5dbc3351775ba1585c9c0bba\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/lie_theory/src/cayley.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:lie_theory:src:cayley\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Cayley charts: rational parametrisations of rotation and unit-phase groups. For a skew-symmetric rational matrix `X` and a rational `tau`, the Cayley transform `C_tau(X) = (I - tau X)(I + tau X)^(-1)` is an orthogonal matrix of determinant 1 with rational entries, and every rotation without the eige\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_DIMENSION\",\n    \"MAX_UNIT_EXPONENT\",\n    \"CayleyError\",\n    \"skew_defect\",\n    \"is_orthogonal\",\n    \"is_special_orthogonal\",\n    \"cayley_transform\",\n    \"cayley_inverse\",\n    \"compose_steps\",\n    \"so_basis\",\n    \"cross_product_matrix\",\n    \"compose_circle_parameters\",\n    \"is_unit\",\n    \"unit_from_parameter\",\n    \"parameter_of_unit\",\n    \"unit_pow\",\n    \"gaussian_unit_order\",\n    \"compactified_circle_composition\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lie_theory/src/cayley.rs\",\n      \"sha256\": \"3060283e6228598018030849d8cc95b96ad8810d5dbc3351775ba1585c9c0bba\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lie_theory/src/cayley.rs",
+          "sha256": "3060283e6228598018030849d8cc95b96ad8810d5dbc3351775ba1585c9c0bba"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/lie_theory/src/cayley.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:lie_theory:src:cayley",
+        "evidence": [
+          {
+            "path": "code/rust/src/lie_theory/src/cayley.rs",
+            "sha256": "3060283e6228598018030849d8cc95b96ad8810d5dbc3351775ba1585c9c0bba"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Cayley charts: rational parametrisations of rotation and unit-phase groups. For a skew-symmetric rational matrix `X` and a rational `tau`, the Cayley transform `C_tau(X) = (I - tau X)(I + tau X)^(-1)` is an orthogonal matrix of determinant 1 with rational entries, and every rotation without the eige",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_DIMENSION",
+          "MAX_UNIT_EXPONENT",
+          "CayleyError",
+          "skew_defect",
+          "is_orthogonal",
+          "is_special_orthogonal",
+          "cayley_transform",
+          "cayley_inverse",
+          "compose_steps",
+          "so_basis",
+          "cross_product_matrix",
+          "compose_circle_parameters",
+          "is_unit",
+          "unit_from_parameter",
+          "parameter_of_unit",
+          "unit_pow",
+          "gaussian_unit_order",
+          "compactified_circle_composition"
+        ]
+      },
+      "sha256": "cca4ffc29fb5d8444f1b71f77a1a3eb573634564b6eb9dab990b4bcd5a3473c7"
+    }
+  ],
+  "current_contract": "cca4ffc29fb5d8444f1b71f77a1a3eb573634564b6eb9dab990b4bcd5a3473c7",
+  "current_scoring": "a0ee7bc9fb5ddf0adf00069349cf98ec1d295c0702639462cc822b7da2a0e908",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1607,
+      "original_paths": [
+        "code/rust/src/lie_theory/src/cayley.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lie_theory/src/cayley.rs\",\n    \"sha256\": \"3060283e6228598018030849d8cc95b96ad8810d5dbc3351775ba1585c9c0bba\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=11, cognitive_upper_bound=38, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lie_theory/src/cayley.rs\",\n      \"sha256\": \"3060283e6228598018030849d8cc95b96ad8810d5dbc3351775ba1585c9c0bba\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=246, methods=19, public_symbols=18).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 38,\n    \"file_max_ccn\": 11,\n    \"file_nloc\": 246,\n    \"max_nesting\": 3,\n    \"own_tests\": 2,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lie_theory/src/cayley.rs",
+          "sha256": "3060283e6228598018030849d8cc95b96ad8810d5dbc3351775ba1585c9c0bba"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=11, cognitive_upper_bound=38, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/lie_theory/src/cayley.rs",
+            "sha256": "3060283e6228598018030849d8cc95b96ad8810d5dbc3351775ba1585c9c0bba"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=246, methods=19, public_symbols=18).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 38,
+          "file_max_ccn": 11,
+          "file_nloc": 246,
+          "max_nesting": 3,
+          "own_tests": 2
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "a0ee7bc9fb5ddf0adf00069349cf98ec1d295c0702639462cc822b7da2a0e908"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/tools/archive/speculative_source_packet_2026_11_10/014 - noname/master_l1_derivation.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/tools/archive/speculative_source_packet_2026_11_10/014 - noname/master_l1_derivation.rs",
+      "sha256": "a14f6edfafecd240774e30dcaa19f461ffc2a105a64e3a94d2374fd8ad6e70e4"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/tools/archive/speculative_source_packet_2026_11_10/014 - noname/master_l1_derivation.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:tools:archive:speculative_source_packet_2026_11_10:014 - noname:master_l1_derivation",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "=========================================================================== MASTER L1 DERIVATION (RUST ENGINE) Paper 008: Topological Derivation of Wave Mechanics and an ℓ¹ Selection Principle Contains the full topology constraint solver, defect evaluation metrics, and empirical JSON synthesis repor",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AUDIT_REPORT_JSON",
+      "SYNTHESIS_REPORT_JSON",
+      "anomalon_selection_engine",
+      "run_anomalon_test",
+      "run_complex_anomalon",
+      "test_gauge"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1441,
+      "original_paths": [
+        "code/rust/src/tools/archive/speculative_source_packet_2026_11_10/014 - noname/master_l1_derivation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/tools/archive/speculative_source_packet_2026_11_10/014 - noname/master_l1_derivation.rs\",\n    \"sha256\": \"a14f6edfafecd240774e30dcaa19f461ffc2a105a64e3a94d2374fd8ad6e70e4\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/tools/archive/speculative_source_packet_2026_11_10/014 - noname/master_l1_derivation.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:tools:archive:speculative_source_packet_2026_11_10:014 - noname:master_l1_derivation\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"=========================================================================== MASTER L1 DERIVATION (RUST ENGINE) Paper 008: Topological Derivation of Wave Mechanics and an ℓ¹ Selection Principle Contains the full topology constraint solver, defect evaluation metrics, and empirical JSON synthesis repor\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"AUDIT_REPORT_JSON\",\n    \"SYNTHESIS_REPORT_JSON\",\n    \"anomalon_selection_engine\",\n    \"run_anomalon_test\",\n    \"run_complex_anomalon\",\n    \"test_gauge\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/tools/archive/speculative_source_packet_2026_11_10/014 - noname/master_l1_derivation.rs",
+          "sha256": "a14f6edfafecd240774e30dcaa19f461ffc2a105a64e3a94d2374fd8ad6e70e4"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/tools/archive/speculative_source_packet_2026_11_10/014 - noname/master_l1_derivation.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:tools:archive:speculative_source_packet_2026_11_10:014 - noname:master_l1_derivation",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "=========================================================================== MASTER L1 DERIVATION (RUST ENGINE) Paper 008: Topological Derivation of Wave Mechanics and an ℓ¹ Selection Principle Contains the full topology constraint solver, defect evaluation metrics, and empirical JSON synthesis repor",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AUDIT_REPORT_JSON",
+          "SYNTHESIS_REPORT_JSON",
+          "anomalon_selection_engine",
+          "run_anomalon_test",
+          "run_complex_anomalon",
+          "test_gauge"
+        ]
+      },
+      "sha256": "40dd30d43095d769126bf91366a0200da80158945e7edece9ac87cc6c2608d0e"
+    }
+  ],
+  "current_contract": "40dd30d43095d769126bf91366a0200da80158945e7edece9ac87cc6c2608d0e",
+  "current_scoring": "db73eb68397dff65024b3ebb9c54ae9591d919a8e9340a17eece4fbece5b1721",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1530,
+      "original_paths": [
+        "code/rust/src/tools/archive/speculative_source_packet_2026_11_10/014 - noname/master_l1_derivation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/tools/archive/speculative_source_packet_2026_11_10/014 - noname/master_l1_derivation.rs\",\n    \"sha256\": \"a14f6edfafecd240774e30dcaa19f461ffc2a105a64e3a94d2374fd8ad6e70e4\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=8, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=29, cognitive_upper_bound=278, max_nesting=6 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=1656, methods=55, public_symbols=6).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 278,\n    \"file_max_ccn\": 29,\n    \"file_nloc\": 1656,\n    \"max_nesting\": 6,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/tools/archive/speculative_source_packet_2026_11_10/014 - noname/master_l1_derivation.rs",
+          "sha256": "a14f6edfafecd240774e30dcaa19f461ffc2a105a64e3a94d2374fd8ad6e70e4"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Reachable production path contains prod_unwrap_count=8, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=29, cognitive_upper_bound=278, max_nesting=6 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=1656, methods=55, public_symbols=6).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 278,
+          "file_max_ccn": 29,
+          "file_nloc": 1656,
+          "max_nesting": 6,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "db73eb68397dff65024b3ebb9c54ae9591d919a8e9340a17eece4fbece5b1721"
+    }
+  ]
+}

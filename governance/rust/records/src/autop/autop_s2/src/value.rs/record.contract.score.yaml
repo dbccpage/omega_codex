@@ -1,0 +1,136 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/autop/autop_s2/src/value.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/autop/autop_s2/src/value.rs",
+      "sha256": "95a9d1ad1a27fe90bd2c0b673b67f61effedb618c7a6daf77462bae57b44ac16"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/autop/autop_s2/src/value.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:autop:autop_s2:src:value",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/autop/autop_s2/src/value.rs in crate omega_autop_s2.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Val",
+      "Value",
+      "node",
+      "compare",
+      "insert",
+      "compare_tuple",
+      "validate",
+      "from_json",
+      "read_json",
+      "json"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1028,
+      "original_paths": [
+        "code/rust/src/autop/autop_s2/src/value.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/autop/autop_s2/src/value.rs\",\n    \"sha256\": \"95a9d1ad1a27fe90bd2c0b673b67f61effedb618c7a6daf77462bae57b44ac16\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/autop/autop_s2/src/value.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:autop:autop_s2:src:value\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/autop/autop_s2/src/value.rs in crate omega_autop_s2.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Val\",\n    \"Value\",\n    \"node\",\n    \"compare\",\n    \"insert\",\n    \"compare_tuple\",\n    \"validate\",\n    \"from_json\",\n    \"read_json\",\n    \"json\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/autop/autop_s2/src/value.rs",
+          "sha256": "95a9d1ad1a27fe90bd2c0b673b67f61effedb618c7a6daf77462bae57b44ac16"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/autop/autop_s2/src/value.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:autop:autop_s2:src:value",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/autop/autop_s2/src/value.rs in crate omega_autop_s2.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Val",
+          "Value",
+          "node",
+          "compare",
+          "insert",
+          "compare_tuple",
+          "validate",
+          "from_json",
+          "read_json",
+          "json"
+        ]
+      },
+      "sha256": "f2da5b1f17343c77194cf49b616868b2553c4509dd8a2044fb95593749875f89"
+    }
+  ],
+  "current_contract": "f2da5b1f17343c77194cf49b616868b2553c4509dd8a2044fb95593749875f89",
+  "current_scoring": "a66a686d33d4afe25c408352421d3082b4a4fd8222c9bf6f3631d201c8d6e89c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1461,
+      "original_paths": [
+        "code/rust/src/autop/autop_s2/src/value.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/autop/autop_s2/src/value.rs\",\n    \"sha256\": \"95a9d1ad1a27fe90bd2c0b673b67f61effedb618c7a6daf77462bae57b44ac16\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Floating-point types used without formal numerical error-bound verification.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=39, cognitive_upper_bound=153, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=488, methods=27, public_symbols=10).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 153,\n    \"file_max_ccn\": 39,\n    \"file_nloc\": 488,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/autop/autop_s2/src/value.rs",
+          "sha256": "95a9d1ad1a27fe90bd2c0b673b67f61effedb618c7a6daf77462bae57b44ac16"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Floating-point types used without formal numerical error-bound verification.",
+          "G3": "Reachable production path contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=39, cognitive_upper_bound=153, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "E",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=488, methods=27, public_symbols=10).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 153,
+          "file_max_ccn": 39,
+          "file_nloc": 488,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a66a686d33d4afe25c408352421d3082b4a4fd8222c9bf6f3631d201c8d6e89c"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/discrete_time_stone.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/discrete_time_stone.rs",
+      "sha256": "0b772c04cf99875cae878b4b1aab2be0daaf2a4e4fb797702cb3b2f144e5c71d"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:discrete_time_stone.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/discrete_time_stone.rs and live SHA-256 0b772c04cf99875cae878b4b1aab2be0daaf2a4e4fb797702cb3b2f144e5c71d.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Discrete time on the finite carrier: the ℤ-action `k ↦ Uᵏ` of one rational rotation step, and the exact obstruction to a ℚ-parameter group through it. Replays in exact rational arithmetic the Lean specification `dag/results/FQ-GAP-STONE-CON",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AUTHORITY_FENCE",
+      "PROVENANCE",
+      "Matrix",
+      "DiscreteTimeStoneError",
+      "matrix2",
+      "identity",
+      "zero",
+      "mul",
+      "transpose",
+      "neg",
+      "trace",
+      "det",
+      "is_orthogonal",
+      "rotation",
+      "rotation_point",
+      "r345",
+      "zpow",
+      "DiscreteEvolution",
+      "discrete_evolution",
+      "rational_sqrt",
+      "is_rational_square",
+      "half_step",
+      "has_rational_half_step",
+      "RootChain",
+      "qparam_necessary_roots",
+      "irreducible_char_poly",
+      "CommutantHalfStepCandidates",
+      "commutant_half_step_candidates",
+      "NoRationalHalfStepCertificate",
+      "no_rational_half_step_certificate"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1879,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/discrete_time_stone.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/discrete_time_stone.rs\",\n    \"sha256\": \"0b772c04cf99875cae878b4b1aab2be0daaf2a4e4fb797702cb3b2f144e5c71d\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:discrete_time_stone.rs\",\n  \"purpose\": \"Discrete time on the finite carrier: the ℤ-action `k ↦ Uᵏ` of one rational rotation step, and the exact obstruction to a ℚ-parameter group through it. Replays in exact rational arithmetic the Lean specification `dag/results/FQ-GAP-STONE-CON\",\n  \"symbols\": [\n    \"AUTHORITY_FENCE\",\n    \"PROVENANCE\",\n    \"Matrix\",\n    \"DiscreteTimeStoneError\",\n    \"matrix2\",\n    \"identity\",\n    \"zero\",\n    \"mul\",\n    \"transpose\",\n    \"neg\",\n    \"trace\",\n    \"det\",\n    \"is_orthogonal\",\n    \"rotation\",\n    \"rotation_point\",\n    \"r345\",\n    \"zpow\",\n    \"DiscreteEvolution\",\n    \"discrete_evolution\",\n    \"rational_sqrt\",\n    \"is_rational_square\",\n    \"half_step\",\n    \"has_rational_half_step\",\n    \"RootChain\",\n    \"qparam_necessary_roots\",\n    \"irreducible_char_poly\",\n    \"CommutantHalfStepCandidates\",\n    \"commutant_half_step_candidates\",\n    \"NoRationalHalfStepCertificate\",\n    \"no_rational_half_step_certificate\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/discrete_time_stone.rs and live SHA-256 0b772c04cf99875cae878b4b1aab2be0daaf2a4e4fb797702cb3b2f144e5c71d.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/discrete_time_stone.rs",
+          "sha256": "0b772c04cf99875cae878b4b1aab2be0daaf2a4e4fb797702cb3b2f144e5c71d"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:discrete_time_stone.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/discrete_time_stone.rs and live SHA-256 0b772c04cf99875cae878b4b1aab2be0daaf2a4e4fb797702cb3b2f144e5c71d.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Discrete time on the finite carrier: the ℤ-action `k ↦ Uᵏ` of one rational rotation step, and the exact obstruction to a ℚ-parameter group through it. Replays in exact rational arithmetic the Lean specification `dag/results/FQ-GAP-STONE-CON",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AUTHORITY_FENCE",
+          "PROVENANCE",
+          "Matrix",
+          "DiscreteTimeStoneError",
+          "matrix2",
+          "identity",
+          "zero",
+          "mul",
+          "transpose",
+          "neg",
+          "trace",
+          "det",
+          "is_orthogonal",
+          "rotation",
+          "rotation_point",
+          "r345",
+          "zpow",
+          "DiscreteEvolution",
+          "discrete_evolution",
+          "rational_sqrt",
+          "is_rational_square",
+          "half_step",
+          "has_rational_half_step",
+          "RootChain",
+          "qparam_necessary_roots",
+          "irreducible_char_poly",
+          "CommutantHalfStepCandidates",
+          "commutant_half_step_candidates",
+          "NoRationalHalfStepCertificate",
+          "no_rational_half_step_certificate"
+        ]
+      },
+      "sha256": "4b51504e4abceafd8ca06a82b115596224ef2d7478b7ccb7e92936745955e173"
+    }
+  ],
+  "current_contract": "4b51504e4abceafd8ca06a82b115596224ef2d7478b7ccb7e92936745955e173",
+  "current_scoring": "262f5fbe610ca69b991a8e22eba4300e30d94df451a6caf8492f4bd345b6508d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1873,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/discrete_time_stone.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/discrete_time_stone.rs\",\n    \"sha256\": \"0b772c04cf99875cae878b4b1aab2be0daaf2a4e4fb797702cb3b2f144e5c71d\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:discrete_time_stone.rs, AuthorityEffect=None, and 30 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=11, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=18, cognitive_upper_bound=74, max_nesting=5 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 734,\n    \"file_total_ccn\": 122,\n    \"file_max_ccn\": 18,\n    \"cognitive_upper_bound\": 74,\n    \"max_nesting\": 5,\n    \"method_count\": 41\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/discrete_time_stone.rs\",\n      \"sha256\": \"0b772c04cf99875cae878b4b1aab2be0daaf2a4e4fb797702cb3b2f144e5c71d\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/discrete_time_stone.rs",
+          "sha256": "0b772c04cf99875cae878b4b1aab2be0daaf2a4e4fb797702cb3b2f144e5c71d"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:discrete_time_stone.rs, AuthorityEffect=None, and 30 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=11, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=18, cognitive_upper_bound=74, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/discrete_time_stone.rs",
+            "sha256": "0b772c04cf99875cae878b4b1aab2be0daaf2a4e4fb797702cb3b2f144e5c71d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 74,
+          "file_max_ccn": 18,
+          "file_nloc": 734,
+          "file_total_ccn": 122,
+          "max_nesting": 5,
+          "method_count": 41
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "262f5fbe610ca69b991a8e22eba4300e30d94df451a6caf8492f4bd345b6508d"
+    }
+  ]
+}

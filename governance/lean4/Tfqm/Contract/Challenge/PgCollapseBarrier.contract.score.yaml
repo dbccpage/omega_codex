@@ -1,0 +1,211 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean",
+      "sha256": "57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgCollapseBarrier",
+    "symbols": [
+      "contract.pg_collapse_barrier."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean at sha256 57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean",
+        "sha256": "57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "5aa18e7fb16059da505472f00cc7c6e201f5ed0131be4a4d71ce14369c58528a",
+      "bytes": 1887,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pg_collapse_barrier.lean",
+          "sha256": "57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/pg_collapse_barrier",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pg_collapse_barrier.«PreMssn.collapsed_observation_barrier»",
+          "contract.pg_collapse_barrier.«QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed»",
+          "contract.pg_collapse_barrier.«CollapseBarrier.barrier»",
+          "contract.pg_collapse_barrier.«CollapseBarrier.factors_iff_of_nonempty»",
+          "contract.pg_collapse_barrier.«CollapseBarrier.factors_iff_exact»",
+          "contract.pg_collapse_barrier.«CollapseBarrier.factors_iff_fails_without_nonempty»",
+          "contract.pg_collapse_barrier.«CollapseBarrier.factorsImage_iff»",
+          "contract.pg_collapse_barrier.«CollapseBarrier.refine_separates»",
+          "contract.pg_collapse_barrier.«CollapseBarrier.tag_separates»",
+          "contract.pg_collapse_barrier.«CollapseBarrier.tag_card_lower_bound»",
+          "contract.pg_collapse_barrier.«CollapseBarrier.tag_exists»",
+          "contract.pg_collapse_barrier.«CollapseBarrier.tag_alphabet_iff»",
+          "contract.pg_collapse_barrier.«CollapseBarrier.two_point_one_bit»",
+          "contract.pg_collapse_barrier.«CollapseBarrier.two_point_no_factor»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pg_collapse_barrier.lean\",\n    \"sha256\": \"57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/pg_collapse_barrier\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pg_collapse_barrier.«PreMssn.collapsed_observation_barrier»\",\n    \"contract.pg_collapse_barrier.«QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed»\",\n    \"contract.pg_collapse_barrier.«CollapseBarrier.barrier»\",\n    \"contract.pg_collapse_barrier.«CollapseBarrier.factors_iff_of_nonempty»\",\n    \"contract.pg_collapse_barrier.«CollapseBarrier.factors_iff_exact»\",\n    \"contract.pg_collapse_barrier.«CollapseBarrier.factors_iff_fails_without_nonempty»\",\n    \"contract.pg_collapse_barrier.«CollapseBarrier.factorsImage_iff»\",\n    \"contract.pg_collapse_barrier.«CollapseBarrier.refine_separates»\",\n    \"contract.pg_collapse_barrier.«CollapseBarrier.tag_separates»\",\n    \"contract.pg_collapse_barrier.«CollapseBarrier.tag_card_lower_bound»\",\n    \"contract.pg_collapse_barrier.«CollapseBarrier.tag_exists»\",\n    \"contract.pg_collapse_barrier.«CollapseBarrier.tag_alphabet_iff»\",\n    \"contract.pg_collapse_barrier.«CollapseBarrier.two_point_one_bit»\",\n    \"contract.pg_collapse_barrier.«CollapseBarrier.two_point_no_factor»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pg_collapse_barrier.lean"
+      ]
+    },
+    {
+      "sha256": "86016f568cd4633cde0952d515cb6a2f73b86649eda0222b1833e38949f80d03",
+      "bytes": 1156,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean",
+          "sha256": "57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgCollapseBarrier",
+        "symbols": [
+          "contract.pg_collapse_barrier."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean at sha256 57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean",
+            "sha256": "57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean\",\n    \"sha256\": \"57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:PgCollapseBarrier\",\n  \"symbols\": [\n    \"contract.pg_collapse_barrier.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean at sha256 57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean\",\n      \"sha256\": \"57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean"
+      ]
+    }
+  ],
+  "current_contract": "86016f568cd4633cde0952d515cb6a2f73b86649eda0222b1833e38949f80d03",
+  "current_scoring": "fcf85cfc4e39ccb29d03ded661d3f69ad4579612b4906ddc7c192cdfbeb17449",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "d0e71d7fe43c38d9dfdc0175b14c661b9d8e54613b39f0d2c7e7301222bf14ec",
+      "bytes": 856,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pg_collapse_barrier.lean",
+          "sha256": "57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 88,
+          "size_bytes": 4761,
+          "sorry_count": 14,
+          "theorem_count": 14
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pg_collapse_barrier.lean\",\n    \"sha256\": \"57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 88,\n    \"size_bytes\": 4761,\n    \"sorry_count\": 14,\n    \"theorem_count\": 14\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pg_collapse_barrier.lean"
+      ]
+    },
+    {
+      "sha256": "fcf85cfc4e39ccb29d03ded661d3f69ad4579612b4906ddc7c192cdfbeb17449",
+      "bytes": 1216,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean",
+          "sha256": "57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L3E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 88,
+          "size_bytes": 4761,
+          "theorem_count": 14,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean",
+            "sha256": "57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean\",\n    \"sha256\": \"57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 88,\n    \"size_bytes\": 4761,\n    \"theorem_count\": 14,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean\",\n      \"sha256\": \"57f2e71a8a66f2afe7bbef8f5540da68a8327a50005a40987779397b112dca32\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgCollapseBarrier.lean"
+      ]
+    }
+  ]
+}

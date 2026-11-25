@@ -1,0 +1,206 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean",
+      "sha256": "eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:QcvNoisyHistoryTraceDistanceDecay",
+    "symbols": [
+      "contract.qcv_noisy_history_trace_distance_decay."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean at sha256 eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean",
+        "sha256": "eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "29563c2bb2606190f84318fa0af2eb79e08fa983911ac49913641a871bf279fe",
+      "bytes": 1613,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/qcv_noisy_history_trace_distance_decay.lean",
+          "sha256": "eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/qcv_noisy_history_trace_distance_decay",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.tn_smul»",
+          "contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.tn_conj»",
+          "contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.pairingSet_bddAbove»",
+          "contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.depol_dist»",
+          "contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.noisyStep_dist»",
+          "contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.run_dist»",
+          "contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.run_dist_le»",
+          "contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.decay_le_inv»",
+          "contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.decay_below»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/qcv_noisy_history_trace_distance_decay.lean\",\n    \"sha256\": \"eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/qcv_noisy_history_trace_distance_decay\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.tn_smul»\",\n    \"contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.tn_conj»\",\n    \"contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.pairingSet_bddAbove»\",\n    \"contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.depol_dist»\",\n    \"contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.noisyStep_dist»\",\n    \"contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.run_dist»\",\n    \"contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.run_dist_le»\",\n    \"contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.decay_le_inv»\",\n    \"contract.qcv_noisy_history_trace_distance_decay.«QcSelfObstruction.decay_below»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/qcv_noisy_history_trace_distance_decay.lean"
+      ]
+    },
+    {
+      "sha256": "b96ee70d383896a21cd4255c401904ab87f7701af03973d206c28c17e40b96f8",
+      "bytes": 1239,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean",
+          "sha256": "eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:QcvNoisyHistoryTraceDistanceDecay",
+        "symbols": [
+          "contract.qcv_noisy_history_trace_distance_decay."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean at sha256 eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean",
+            "sha256": "eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean\",\n    \"sha256\": \"eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:QcvNoisyHistoryTraceDistanceDecay\",\n  \"symbols\": [\n    \"contract.qcv_noisy_history_trace_distance_decay.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean at sha256 eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean\",\n      \"sha256\": \"eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean"
+      ]
+    }
+  ],
+  "current_contract": "b96ee70d383896a21cd4255c401904ab87f7701af03973d206c28c17e40b96f8",
+  "current_scoring": "1a0d268626d4ddb8c6dfe1f9526c26869b3aa0a32b3bb423206145863e992e99",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "dfc5fa41a710139073774f96a3896f0cf904c912785d8080ba4b74c036e7cb0f",
+      "bytes": 873,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/qcv_noisy_history_trace_distance_decay.lean",
+          "sha256": "eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 85,
+          "size_bytes": 4261,
+          "sorry_count": 9,
+          "theorem_count": 9
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/qcv_noisy_history_trace_distance_decay.lean\",\n    \"sha256\": \"eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 85,\n    \"size_bytes\": 4261,\n    \"sorry_count\": 9,\n    \"theorem_count\": 9\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/qcv_noisy_history_trace_distance_decay.lean"
+      ]
+    },
+    {
+      "sha256": "1a0d268626d4ddb8c6dfe1f9526c26869b3aa0a32b3bb423206145863e992e99",
+      "bytes": 1263,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean",
+          "sha256": "eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L3E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 85,
+          "size_bytes": 4261,
+          "theorem_count": 9,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean",
+            "sha256": "eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean\",\n    \"sha256\": \"eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 85,\n    \"size_bytes\": 4261,\n    \"theorem_count\": 9,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean\",\n      \"sha256\": \"eb6a25358c61cb37d51f3af99514600a1580a8c540c3ada4c8b7f8d2c93135f1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/QcvNoisyHistoryTraceDistanceDecay.lean"
+      ]
+    }
+  ]
+}

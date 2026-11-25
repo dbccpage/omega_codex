@@ -1,0 +1,144 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs",
+      "sha256": "33e24e37c5eb6230f750a7f09cab53a873b97af3ab722dfd96ecceb862dc56c7"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:pfp_gate:mod",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "PFP fail-closed refusal gate for the pilot checkers. AuthorityEffect: None. Ported from the Python `FailClosedRefusalGate`: prompt token audit, candidate payload evaluation for the PFP-01..05 checkers plus graph facts and observer visibility, negative mutation fixtures and the intermediate witness a",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "host_stages",
+      "pyval",
+      "text",
+      "ACCEPTED",
+      "WRONG_ANSWER",
+      "FALSE_CERTAINTY",
+      "MALFORMED",
+      "REFUSED",
+      "GateResult",
+      "audit_prompt_tokens",
+      "evaluate_candidate_payload",
+      "evaluate_negative_fixture",
+      "verify_intermediate_witness",
+      "execute"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1457,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs\",\n    \"sha256\": \"33e24e37c5eb6230f750a7f09cab53a873b97af3ab722dfd96ecceb862dc56c7\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:symbol_host_runtime:src:pfp_gate:mod\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"PFP fail-closed refusal gate for the pilot checkers. AuthorityEffect: None. Ported from the Python `FailClosedRefusalGate`: prompt token audit, candidate payload evaluation for the PFP-01..05 checkers plus graph facts and observer visibility, negative mutation fixtures and the intermediate witness a\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"host_stages\",\n    \"pyval\",\n    \"text\",\n    \"ACCEPTED\",\n    \"WRONG_ANSWER\",\n    \"FALSE_CERTAINTY\",\n    \"MALFORMED\",\n    \"REFUSED\",\n    \"GateResult\",\n    \"audit_prompt_tokens\",\n    \"evaluate_candidate_payload\",\n    \"evaluate_negative_fixture\",\n    \"verify_intermediate_witness\",\n    \"execute\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs",
+          "sha256": "33e24e37c5eb6230f750a7f09cab53a873b97af3ab722dfd96ecceb862dc56c7"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:pfp_gate:mod",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "PFP fail-closed refusal gate for the pilot checkers. AuthorityEffect: None. Ported from the Python `FailClosedRefusalGate`: prompt token audit, candidate payload evaluation for the PFP-01..05 checkers plus graph facts and observer visibility, negative mutation fixtures and the intermediate witness a",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "host_stages",
+          "pyval",
+          "text",
+          "ACCEPTED",
+          "WRONG_ANSWER",
+          "FALSE_CERTAINTY",
+          "MALFORMED",
+          "REFUSED",
+          "GateResult",
+          "audit_prompt_tokens",
+          "evaluate_candidate_payload",
+          "evaluate_negative_fixture",
+          "verify_intermediate_witness",
+          "execute"
+        ]
+      },
+      "sha256": "1d370d41eeff634e7bfd4d2d69216584fd181b78ced85b1b5887673b124b7116"
+    }
+  ],
+  "current_contract": "1d370d41eeff634e7bfd4d2d69216584fd181b78ced85b1b5887673b124b7116",
+  "current_scoring": "f6585e207e1e5a58e1df0bd6f386866ee5a0e91dd0b8636666b415a0d5e0a313",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1471,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs\",\n    \"sha256\": \"33e24e37c5eb6230f750a7f09cab53a873b97af3ab722dfd96ecceb862dc56c7\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=26, cognitive_upper_bound=130, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=903, methods=25, public_symbols=14).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 130,\n    \"file_max_ccn\": 26,\n    \"file_nloc\": 903,\n    \"max_nesting\": 4,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs",
+          "sha256": "33e24e37c5eb6230f750a7f09cab53a873b97af3ab722dfd96ecceb862dc56c7"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=26, cognitive_upper_bound=130, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=903, methods=25, public_symbols=14).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 130,
+          "file_max_ccn": 26,
+          "file_nloc": 903,
+          "max_nesting": 4,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "f6585e207e1e5a58e1df0bd6f386866ee5a0e91dd0b8636666b415a0d5e0a313"
+    }
+  ]
+}

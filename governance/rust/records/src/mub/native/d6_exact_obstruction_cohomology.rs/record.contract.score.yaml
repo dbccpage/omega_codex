@@ -3,40 +3,29 @@
   "artifact": "code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs",
-      "sha256": "18fe3ac1ebb6df2f0112acaee7699bff78829b256bb3b450a6f8fb3839466665"
+      "sha256": "544638cc42c83f28b237f06d405bc5b3dc6cff6f38845678ab696905805ebe52"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs",
-        "sha256": "18fe3ac1ebb6df2f0112acaee7699bff78829b256bb3b450a6f8fb3839466665"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:d6_exact_obstruction_cohomology.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs and live SHA-256 544638cc42c83f28b237f06d405bc5b3dc6cff6f38845678ab696905805ebe52.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "18fe3ac1ebb6df2f0112acaee7699bff78829b256bb3b450a6f8fb3839466665",
-    "subject": "code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs"
+    "symbols": [
+      "C2_DIM",
+      "bianchi_d1",
+      "ObstructionCohomology",
+      "obstruction_cohomology"
+    ]
   },
   "contract_history": [
     {
@@ -242,10 +231,43 @@
         "subject": "code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs"
       },
       "sha256": "dfcaebb6d09f468f593cbb482cac06ad82cd95fd6509852b26c72dec665c414e"
+    },
+    {
+      "bytes": 1170,
+      "original_paths": [
+        "code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs\",\n    \"sha256\": \"544638cc42c83f28b237f06d405bc5b3dc6cff6f38845678ab696905805ebe52\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:native:d6_exact_obstruction_cohomology.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"C2_DIM\",\n    \"bianchi_d1\",\n    \"ObstructionCohomology\",\n    \"obstruction_cohomology\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs and live SHA-256 544638cc42c83f28b237f06d405bc5b3dc6cff6f38845678ab696905805ebe52.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs",
+          "sha256": "544638cc42c83f28b237f06d405bc5b3dc6cff6f38845678ab696905805ebe52"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:d6_exact_obstruction_cohomology.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs and live SHA-256 544638cc42c83f28b237f06d405bc5b3dc6cff6f38845678ab696905805ebe52.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "C2_DIM",
+          "bianchi_d1",
+          "ObstructionCohomology",
+          "obstruction_cohomology"
+        ]
+      },
+      "sha256": "24b9a1c1eaff119cd9f22cde2af5ca3c97ab35ce884a8bafc350a0d26db12557"
     }
   ],
-  "current_contract": "dfcaebb6d09f468f593cbb482cac06ad82cd95fd6509852b26c72dec665c414e",
-  "current_scoring": "50f79fb20720908608dfaefa15139e12e305a45d79b3617d69e676b2bd932c86",
+  "current_contract": "24b9a1c1eaff119cd9f22cde2af5ca3c97ab35ce884a8bafc350a0d26db12557",
+  "current_scoring": "1956696cc92bfde99505e0b341169e1d3689bbc8569a08b8f68ad5d954ae066d",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/omega_native/d6_exact_obstruction_cohomology.rs.contract.yaml": "c5ad8f6fb742de3f4006a77ca9e5b924c58bb5bfa8a5ac6e35cc853262073310",
@@ -800,6 +822,63 @@
         "score_token": null
       },
       "sha256": "50f79fb20720908608dfaefa15139e12e305a45d79b3617d69e676b2bd932c86"
+    },
+    {
+      "bytes": 1860,
+      "original_paths": [
+        "code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs\",\n    \"sha256\": \"544638cc42c83f28b237f06d405bc5b3dc6cff6f38845678ab696905805ebe52\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:d6_exact_obstruction_cohomology.rs, AuthorityEffect=None, and 4 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=4, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=4, cognitive_upper_bound=8, max_nesting=3 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 124,\n    \"file_total_ccn\": 8,\n    \"file_max_ccn\": 4,\n    \"cognitive_upper_bound\": 8,\n    \"max_nesting\": 3,\n    \"method_count\": 8\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs\",\n      \"sha256\": \"544638cc42c83f28b237f06d405bc5b3dc6cff6f38845678ab696905805ebe52\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs",
+          "sha256": "544638cc42c83f28b237f06d405bc5b3dc6cff6f38845678ab696905805ebe52"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:d6_exact_obstruction_cohomology.rs, AuthorityEffect=None, and 4 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=4, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=4, cognitive_upper_bound=8, max_nesting=3 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs",
+            "sha256": "544638cc42c83f28b237f06d405bc5b3dc6cff6f38845678ab696905805ebe52"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 8,
+          "file_max_ccn": 4,
+          "file_nloc": 124,
+          "file_total_ccn": 8,
+          "max_nesting": 3,
+          "method_count": 8
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "1956696cc92bfde99505e0b341169e1d3689bbc8569a08b8f68ad5d954ae066d"
     }
   ]
 }

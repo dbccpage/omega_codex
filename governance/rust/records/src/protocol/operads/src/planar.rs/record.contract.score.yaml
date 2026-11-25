@@ -1,0 +1,178 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/operads/src/planar.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/operads/src/planar.rs",
+      "sha256": "480f45e49cbcec4edad7242a323dd12f028eaa2923b60a402aa0479eee107492"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_operads:code-rust-src-protocol-operads-src-planar.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Python workflow signatures with substitution delegated to the existing operad owner.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "OPERAD_COLOURS",
+      "repr",
+      "OperadOperation",
+      "substitute",
+      "is_admissible",
+      "associativity_witness",
+      "admissible_substitutions",
+      "BoundaryRecordd82282cd",
+      "BoundaryErrord82282cd",
+      "push_escaped_char",
+      "new",
+      "arity",
+      "name",
+      "source_colours",
+      "target_colour",
+      "parse_source_colours",
+      "from_json",
+      "deserialize",
+      "index",
+      "core_operation",
+      "substitute_index",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1576,
+      "original_paths": [
+        "code/rust/src/protocol/operads/src/planar.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/operads/src/planar.rs\",\n    \"sha256\": \"480f45e49cbcec4edad7242a323dd12f028eaa2923b60a402aa0479eee107492\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_operads:code-rust-src-protocol-operads-src-planar.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Python workflow signatures with substitution delegated to the existing operad owner.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"OPERAD_COLOURS\",\n    \"repr\",\n    \"OperadOperation\",\n    \"substitute\",\n    \"is_admissible\",\n    \"associativity_witness\",\n    \"admissible_substitutions\",\n    \"BoundaryRecordd82282cd\",\n    \"BoundaryErrord82282cd\",\n    \"push_escaped_char\",\n    \"new\",\n    \"arity\",\n    \"name\",\n    \"source_colours\",\n    \"target_colour\",\n    \"parse_source_colours\",\n    \"from_json\",\n    \"deserialize\",\n    \"index\",\n    \"core_operation\",\n    \"substitute_index\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/operads/src/planar.rs",
+          "sha256": "480f45e49cbcec4edad7242a323dd12f028eaa2923b60a402aa0479eee107492"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_operads:code-rust-src-protocol-operads-src-planar.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Python workflow signatures with substitution delegated to the existing operad owner.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "OPERAD_COLOURS",
+          "repr",
+          "OperadOperation",
+          "substitute",
+          "is_admissible",
+          "associativity_witness",
+          "admissible_substitutions",
+          "BoundaryRecordd82282cd",
+          "BoundaryErrord82282cd",
+          "push_escaped_char",
+          "new",
+          "arity",
+          "name",
+          "source_colours",
+          "target_colour",
+          "parse_source_colours",
+          "from_json",
+          "deserialize",
+          "index",
+          "core_operation",
+          "substitute_index",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "0bb09fccf17154b15c785f47cb240a071192cbe652760db48334ca509ad50381"
+    }
+  ],
+  "current_contract": "0bb09fccf17154b15c785f47cb240a071192cbe652760db48334ca509ad50381",
+  "current_scoring": "39732925f0b6e3691468de004db54ccddb2e50941ce637fc43ce5ab10faa397a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1975,
+      "original_paths": [
+        "code/rust/src/protocol/operads/src/planar.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/operads/src/planar.rs\",\n    \"sha256\": \"480f45e49cbcec4edad7242a323dd12f028eaa2923b60a402aa0479eee107492\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=9; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=37, max_nesting=4 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/operads/src/planar.rs\",\n      \"sha256\": \"480f45e49cbcec4edad7242a323dd12f028eaa2923b60a402aa0479eee107492\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/operads/tests/planar_parity.rs\",\n      \"sha256\": \"62e7b23e479ee309b1ab2a3ad9e2fba6aafd395d0be4669de72a6e4de15272be\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/operads/tests/workflow_parity.rs\",\n      \"sha256\": \"d72adf5e8ac14c6c2504b844a49947ab7427eff12c9caf78c44a197da123c0bc\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/operads/tests/workflow_step_contract.rs\",\n      \"sha256\": \"acda3683414f3fbab7a72768daf81b553edf93407c5135ba1236d2847f3dc1d4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/operads/src/planar.rs",
+          "sha256": "480f45e49cbcec4edad7242a323dd12f028eaa2923b60a402aa0479eee107492"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=9; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=37, max_nesting=4 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/operads/src/planar.rs",
+            "sha256": "480f45e49cbcec4edad7242a323dd12f028eaa2923b60a402aa0479eee107492"
+          },
+          {
+            "path": "code/rust/src/protocol/operads/tests/planar_parity.rs",
+            "sha256": "62e7b23e479ee309b1ab2a3ad9e2fba6aafd395d0be4669de72a6e4de15272be"
+          },
+          {
+            "path": "code/rust/src/protocol/operads/tests/workflow_parity.rs",
+            "sha256": "d72adf5e8ac14c6c2504b844a49947ab7427eff12c9caf78c44a197da123c0bc"
+          },
+          {
+            "path": "code/rust/src/protocol/operads/tests/workflow_step_contract.rs",
+            "sha256": "acda3683414f3fbab7a72768daf81b553edf93407c5135ba1236d2847f3dc1d4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "39732925f0b6e3691468de004db54ccddb2e50941ce637fc43ce5ab10faa397a"
+    }
+  ]
+}

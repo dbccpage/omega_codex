@@ -1,0 +1,186 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs",
+      "sha256": "2ae64faebcf14608825dd0d40db6ea64f75d70f5bd6512deb80e44e03731afb8"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Exact finite check: the two record_reading lifts. No program of the source rung writes the demand tape, and the minimal programs of the next rung, counted by enablements, are 2 at cost 3 (step0) and 16 at cost 5 (step1). Setting (transcribe",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LABEL",
+      "SOURCE",
+      "N",
+      "OPS",
+      "DEMAND0",
+      "DEMAND1",
+      "DUAL0",
+      "DUAL1",
+      "DATA_SHA256",
+      "Table",
+      "answer0",
+      "answer1",
+      "Refusal",
+      "transcription",
+      "own_transcription",
+      "data_digest",
+      "admit_transcription",
+      "admit_setting",
+      "admit_demand",
+      "key_at",
+      "run",
+      "key_index",
+      "run_coded",
+      "Writers",
+      "writers",
+      "run_keys",
+      "minima_on_run_keys",
+      "dual_witness",
+      "check_answer",
+      "preservation"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1685,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs\",\n    \"sha256\": \"2ae64faebcf14608825dd0d40db6ea64f75d70f5bd6512deb80e44e03731afb8\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact finite check: the two record_reading lifts. No program of the source rung writes the demand tape, and the minimal programs of the next rung, counted by enablements, are 2 at cost 3 (step0) and 16 at cost 5 (step1). Setting (transcribe\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LABEL\",\n    \"SOURCE\",\n    \"N\",\n    \"OPS\",\n    \"DEMAND0\",\n    \"DEMAND1\",\n    \"DUAL0\",\n    \"DUAL1\",\n    \"DATA_SHA256\",\n    \"Table\",\n    \"answer0\",\n    \"answer1\",\n    \"Refusal\",\n    \"transcription\",\n    \"own_transcription\",\n    \"data_digest\",\n    \"admit_transcription\",\n    \"admit_setting\",\n    \"admit_demand\",\n    \"key_at\",\n    \"run\",\n    \"key_index\",\n    \"run_coded\",\n    \"Writers\",\n    \"writers\",\n    \"run_keys\",\n    \"minima_on_run_keys\",\n    \"dual_witness\",\n    \"check_answer\",\n    \"preservation\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs",
+          "sha256": "2ae64faebcf14608825dd0d40db6ea64f75d70f5bd6512deb80e44e03731afb8"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact finite check: the two record_reading lifts. No program of the source rung writes the demand tape, and the minimal programs of the next rung, counted by enablements, are 2 at cost 3 (step0) and 16 at cost 5 (step1). Setting (transcribe",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LABEL",
+          "SOURCE",
+          "N",
+          "OPS",
+          "DEMAND0",
+          "DEMAND1",
+          "DUAL0",
+          "DUAL1",
+          "DATA_SHA256",
+          "Table",
+          "answer0",
+          "answer1",
+          "Refusal",
+          "transcription",
+          "own_transcription",
+          "data_digest",
+          "admit_transcription",
+          "admit_setting",
+          "admit_demand",
+          "key_at",
+          "run",
+          "key_index",
+          "run_coded",
+          "Writers",
+          "writers",
+          "run_keys",
+          "minima_on_run_keys",
+          "dual_witness",
+          "check_answer",
+          "preservation"
+        ]
+      },
+      "sha256": "17c7785089a89bd0c63b7bd0bc8112e0636303b5fedad1fe75a8296a1d5fe5e0"
+    }
+  ],
+  "current_contract": "17c7785089a89bd0c63b7bd0bc8112e0636303b5fedad1fe75a8296a1d5fe5e0",
+  "current_scoring": "d00092721c0925d1d657e6a86640b0897a29433fef14d9da49162ea7fa412f2e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1648,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs\",\n    \"sha256\": \"2ae64faebcf14608825dd0d40db6ea64f75d70f5bd6512deb80e44e03731afb8\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"prod_panic_count=2 on non-test path\",\n    \"G4\": \"own_tests=0, attributed_external_tests=8; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=15, cognitive_upper_bound=70, max_nesting=3\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs\",\n      \"sha256\": \"2ae64faebcf14608825dd0d40db6ea64f75d70f5bd6512deb80e44e03731afb8\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_check_record_reading_lift.rs\",\n      \"sha256\": \"dafcb1a8aef982d9dbb84f1f73ab9362c03cc6805281526fece9312a4626e184\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 70,\n    \"file_max_ccn\": 15,\n    \"file_nloc\": 410,\n    \"max_nesting\": 3,\n    \"tests_attributed_external\": 8,\n    \"tests_own\": 0,\n    \"tests_total\": 8\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs",
+          "sha256": "2ae64faebcf14608825dd0d40db6ea64f75d70f5bd6512deb80e44e03731afb8"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "prod_panic_count=2 on non-test path",
+          "G4": "own_tests=0, attributed_external_tests=8; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=15, cognitive_upper_bound=70, max_nesting=3"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs",
+            "sha256": "2ae64faebcf14608825dd0d40db6ea64f75d70f5bd6512deb80e44e03731afb8"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_check_record_reading_lift.rs",
+            "sha256": "dafcb1a8aef982d9dbb84f1f73ab9362c03cc6805281526fece9312a4626e184"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 70,
+          "file_max_ccn": 15,
+          "file_nloc": 410,
+          "max_nesting": 3,
+          "tests_attributed_external": 8,
+          "tests_own": 0,
+          "tests_total": 8
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "d00092721c0925d1d657e6a86640b0897a29433fef14d9da49162ea7fa412f2e"
+    }
+  ]
+}

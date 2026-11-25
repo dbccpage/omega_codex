@@ -1,0 +1,238 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/detector_adequacy.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/detector_adequacy.rs",
+      "sha256": "1e3cb7e23f56b1777d6883371df35ea669445d1f3db6e7c759b5571e6d9a800e"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-detector_adequacy.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Solver-neutral declarations and numerical-evidence DTOs for EPK detector adequacy. Declarations are data, not verdicts. Incomplete declarations are allowed so `engine_epk` can return exact str...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DETECTOR_ADEQUACY_DECLARATION_SCHEMA",
+      "DETECTOR_CAPACITY_EVIDENCE_SCHEMA",
+      "DETECTOR_CAPACITY_SCOPE",
+      "DETECTOR_CAPACITY_RANK_TOLERANCE",
+      "DETECTOR_CAPACITY_RESIDUAL_ACCEPTANCE_TOLERANCE",
+      "DETECTOR_CAPACITY_COMPARISON_TOLERANCE",
+      "detector_capacity_rank_tolerance_rational",
+      "detector_capacity_rank_tolerance_exact_rational",
+      "detector_capacity_residual_acceptance_tolerance_rational",
+      "detector_capacity_residual_acceptance_tolerance_exact_rational",
+      "detector_capacity_comparison_tolerance_rational",
+      "detector_capacity_comparison_tolerance_exact_rational",
+      "MIN_DETECTOR_SAFE_NONZERO_MAGNITUDE",
+      "MAX_DETECTOR_SAFE_MAGNITUDE",
+      "detector_magnitude_is_in_policy",
+      "DetectorEvaluatorRole",
+      "DetectorAdequacyDtoError",
+      "ProtectedDistinctionDeclaration",
+      "DetectorEvaluatorDeclaration",
+      "DetectorDeploymentDeclaration",
+      "DetectorCapacityWitness",
+      "DetectorCapacityResiduals",
+      "DetectorCapacityEvidenceKind",
+      "DetectorCapacityEvidence",
+      "digest_tag",
+      "identifier",
+      "nonnegative",
+      "positive",
+      "finite_slice",
+      "new",
+      "distinction_id",
+      "evaluator",
+      "positive_record_id",
+      "negative_record_id",
+      "section_direction",
+      "role",
+      "carrier_record_ids",
+      "projected_observations",
+      "projected_value",
+      "known_blind_spots",
+      "blind_spot_declaration_complete",
+      "schema",
+      "deployment_id",
+      "corpus_id",
+      "boundary_name",
+      "boundary_states",
+      "capacity_model_digest",
+      "epsilon",
+      "epsilon_rational",
+      "evaluators",
+      "protected_distinctions",
+      "declaration_digest",
+      "protected_coordinate_dimension",
+      "protected_subspace_digest",
+      "evaluator_digest",
+      "digest_string",
+      "finish_digest",
+      "section",
+      "defect",
+      "section_l2",
+      "defect_l2",
+      "all_green_constraint",
+      "all_green_orthonormality",
+      "protected_span_basis"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3011,
+      "original_paths": [
+        "code/rust/src/core/types/src/detector_adequacy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/detector_adequacy.rs\",\n    \"sha256\": \"1e3cb7e23f56b1777d6883371df35ea669445d1f3db6e7c759b5571e6d9a800e\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-detector_adequacy.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Solver-neutral declarations and numerical-evidence DTOs for EPK detector adequacy. Declarations are data, not verdicts. Incomplete declarations are allowed so `engine_epk` can return exact str...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DETECTOR_ADEQUACY_DECLARATION_SCHEMA\",\n    \"DETECTOR_CAPACITY_EVIDENCE_SCHEMA\",\n    \"DETECTOR_CAPACITY_SCOPE\",\n    \"DETECTOR_CAPACITY_RANK_TOLERANCE\",\n    \"DETECTOR_CAPACITY_RESIDUAL_ACCEPTANCE_TOLERANCE\",\n    \"DETECTOR_CAPACITY_COMPARISON_TOLERANCE\",\n    \"detector_capacity_rank_tolerance_rational\",\n    \"detector_capacity_rank_tolerance_exact_rational\",\n    \"detector_capacity_residual_acceptance_tolerance_rational\",\n    \"detector_capacity_residual_acceptance_tolerance_exact_rational\",\n    \"detector_capacity_comparison_tolerance_rational\",\n    \"detector_capacity_comparison_tolerance_exact_rational\",\n    \"MIN_DETECTOR_SAFE_NONZERO_MAGNITUDE\",\n    \"MAX_DETECTOR_SAFE_MAGNITUDE\",\n    \"detector_magnitude_is_in_policy\",\n    \"DetectorEvaluatorRole\",\n    \"DetectorAdequacyDtoError\",\n    \"ProtectedDistinctionDeclaration\",\n    \"DetectorEvaluatorDeclaration\",\n    \"DetectorDeploymentDeclaration\",\n    \"DetectorCapacityWitness\",\n    \"DetectorCapacityResiduals\",\n    \"DetectorCapacityEvidenceKind\",\n    \"DetectorCapacityEvidence\",\n    \"digest_tag\",\n    \"identifier\",\n    \"nonnegative\",\n    \"positive\",\n    \"finite_slice\",\n    \"new\",\n    \"distinction_id\",\n    \"evaluator\",\n    \"positive_record_id\",\n    \"negative_record_id\",\n    \"section_direction\",\n    \"role\",\n    \"carrier_record_ids\",\n    \"projected_observations\",\n    \"projected_value\",\n    \"known_blind_spots\",\n    \"blind_spot_declaration_complete\",\n    \"schema\",\n    \"deployment_id\",\n    \"corpus_id\",\n    \"boundary_name\",\n    \"boundary_states\",\n    \"capacity_model_digest\",\n    \"epsilon\",\n    \"epsilon_rational\",\n    \"evaluators\",\n    \"protected_distinctions\",\n    \"declaration_digest\",\n    \"protected_coordinate_dimension\",\n    \"protected_subspace_digest\",\n    \"evaluator_digest\",\n    \"digest_string\",\n    \"finish_digest\",\n    \"section\",\n    \"defect\",\n    \"section_l2\",\n    \"defect_l2\",\n    \"all_green_constraint\",\n    \"all_green_orthonormality\",\n    \"protected_span_basis\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/detector_adequacy.rs",
+          "sha256": "1e3cb7e23f56b1777d6883371df35ea669445d1f3db6e7c759b5571e6d9a800e"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-detector_adequacy.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Solver-neutral declarations and numerical-evidence DTOs for EPK detector adequacy. Declarations are data, not verdicts. Incomplete declarations are allowed so `engine_epk` can return exact str...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DETECTOR_ADEQUACY_DECLARATION_SCHEMA",
+          "DETECTOR_CAPACITY_EVIDENCE_SCHEMA",
+          "DETECTOR_CAPACITY_SCOPE",
+          "DETECTOR_CAPACITY_RANK_TOLERANCE",
+          "DETECTOR_CAPACITY_RESIDUAL_ACCEPTANCE_TOLERANCE",
+          "DETECTOR_CAPACITY_COMPARISON_TOLERANCE",
+          "detector_capacity_rank_tolerance_rational",
+          "detector_capacity_rank_tolerance_exact_rational",
+          "detector_capacity_residual_acceptance_tolerance_rational",
+          "detector_capacity_residual_acceptance_tolerance_exact_rational",
+          "detector_capacity_comparison_tolerance_rational",
+          "detector_capacity_comparison_tolerance_exact_rational",
+          "MIN_DETECTOR_SAFE_NONZERO_MAGNITUDE",
+          "MAX_DETECTOR_SAFE_MAGNITUDE",
+          "detector_magnitude_is_in_policy",
+          "DetectorEvaluatorRole",
+          "DetectorAdequacyDtoError",
+          "ProtectedDistinctionDeclaration",
+          "DetectorEvaluatorDeclaration",
+          "DetectorDeploymentDeclaration",
+          "DetectorCapacityWitness",
+          "DetectorCapacityResiduals",
+          "DetectorCapacityEvidenceKind",
+          "DetectorCapacityEvidence",
+          "digest_tag",
+          "identifier",
+          "nonnegative",
+          "positive",
+          "finite_slice",
+          "new",
+          "distinction_id",
+          "evaluator",
+          "positive_record_id",
+          "negative_record_id",
+          "section_direction",
+          "role",
+          "carrier_record_ids",
+          "projected_observations",
+          "projected_value",
+          "known_blind_spots",
+          "blind_spot_declaration_complete",
+          "schema",
+          "deployment_id",
+          "corpus_id",
+          "boundary_name",
+          "boundary_states",
+          "capacity_model_digest",
+          "epsilon",
+          "epsilon_rational",
+          "evaluators",
+          "protected_distinctions",
+          "declaration_digest",
+          "protected_coordinate_dimension",
+          "protected_subspace_digest",
+          "evaluator_digest",
+          "digest_string",
+          "finish_digest",
+          "section",
+          "defect",
+          "section_l2",
+          "defect_l2",
+          "all_green_constraint",
+          "all_green_orthonormality",
+          "protected_span_basis"
+        ]
+      },
+      "sha256": "3856865f2bdbda87b3cdbf3e34b79b41f41538c1868175703aa9a3b5419774ab"
+    }
+  ],
+  "current_contract": "3856865f2bdbda87b3cdbf3e34b79b41f41538c1868175703aa9a3b5419774ab",
+  "current_scoring": "7ed4e24027a5c03372fdd497cfaa40df580fa08402f7a42df0d10bf16ae73cec",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1447,
+      "original_paths": [
+        "code/rust/src/core/types/src/detector_adequacy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/detector_adequacy.rs\",\n    \"sha256\": \"1e3cb7e23f56b1777d6883371df35ea669445d1f3db6e7c759b5571e6d9a800e\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Floating-point calculations include finiteness/range guards.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=39, max_nesting=2 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/detector_adequacy.rs\",\n      \"sha256\": \"1e3cb7e23f56b1777d6883371df35ea669445d1f3db6e7c759b5571e6d9a800e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/detector_adequacy.rs",
+          "sha256": "1e3cb7e23f56b1777d6883371df35ea669445d1f3db6e7c759b5571e6d9a800e"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Floating-point calculations include finiteness/range guards.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=39, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/detector_adequacy.rs",
+            "sha256": "1e3cb7e23f56b1777d6883371df35ea669445d1f3db6e7c759b5571e6d9a800e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "7ed4e24027a5c03372fdd497cfaa40df580fa08402f7a42df0d10bf16ae73cec"
+    }
+  ]
+}

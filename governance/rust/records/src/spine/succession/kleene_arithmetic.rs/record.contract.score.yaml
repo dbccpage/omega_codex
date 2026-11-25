@@ -1,0 +1,204 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/kleene_arithmetic.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/kleene_arithmetic.rs",
+      "sha256": "82ffa823e0b9e76234383f80100c6178dff9b0eeae38c7eaeeda0893ed74b2a9"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-kleene_arithmetic.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16227 (`KLEENEARITHMETIC`). Finite census of `lean4/Computation/KleeneArithmetic.lean`. The Lean file is unchanged. It imports `Computation.KleeneDeciders`. This census does not redo that...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "PAIR_COORD_MAX",
+      "UNPAIR_MAX",
+      "ADD_MAX",
+      "MUL_MAX",
+      "BRANCH_MAX",
+      "HALF_MAX",
+      "CONST_MAX",
+      "CONST_INPUT",
+      "PAIR_ROWS",
+      "NEXT_ROWS",
+      "UNPAIR_ROWS",
+      "ADD_ROWS",
+      "MUL_ROWS",
+      "BRANCH_ROWS",
+      "HALF_ROWS",
+      "CONST_ROWS",
+      "CODE_ROWS",
+      "SELF_HALTING_ROWS",
+      "EVERY_INPUT_ROWS",
+      "SEQUENCING_ROWS",
+      "COST",
+      "Census",
+      "pair",
+      "next",
+      "unpair_iter",
+      "kleene_arithmetic_census",
+      "unpair_shell",
+      "recur",
+      "add_tick",
+      "mul_tick",
+      "branch_tick",
+      "half_step",
+      "add_recur",
+      "mul_recur",
+      "branch_recur",
+      "half_iter",
+      "const_succ",
+      "pair_coord_row",
+      "unpair_row",
+      "add_row",
+      "mul_row",
+      "branch_row",
+      "half_row",
+      "const_row",
+      "row_cost",
+      "kleene_arithmetic_census_counts",
+      "kleene_arithmetic_outside_rows_are_not_counted"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1963,
+      "original_paths": [
+        "code/rust/src/spine/succession/kleene_arithmetic.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/kleene_arithmetic.rs\",\n    \"sha256\": \"82ffa823e0b9e76234383f80100c6178dff9b0eeae38c7eaeeda0893ed74b2a9\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-kleene_arithmetic.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16227 (`KLEENEARITHMETIC`). Finite census of `lean4/Computation/KleeneArithmetic.lean`. The Lean file is unchanged. It imports `Computation.KleeneDeciders`. This census does not redo that...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"PAIR_COORD_MAX\",\n    \"UNPAIR_MAX\",\n    \"ADD_MAX\",\n    \"MUL_MAX\",\n    \"BRANCH_MAX\",\n    \"HALF_MAX\",\n    \"CONST_MAX\",\n    \"CONST_INPUT\",\n    \"PAIR_ROWS\",\n    \"NEXT_ROWS\",\n    \"UNPAIR_ROWS\",\n    \"ADD_ROWS\",\n    \"MUL_ROWS\",\n    \"BRANCH_ROWS\",\n    \"HALF_ROWS\",\n    \"CONST_ROWS\",\n    \"CODE_ROWS\",\n    \"SELF_HALTING_ROWS\",\n    \"EVERY_INPUT_ROWS\",\n    \"SEQUENCING_ROWS\",\n    \"COST\",\n    \"Census\",\n    \"pair\",\n    \"next\",\n    \"unpair_iter\",\n    \"kleene_arithmetic_census\",\n    \"unpair_shell\",\n    \"recur\",\n    \"add_tick\",\n    \"mul_tick\",\n    \"branch_tick\",\n    \"half_step\",\n    \"add_recur\",\n    \"mul_recur\",\n    \"branch_recur\",\n    \"half_iter\",\n    \"const_succ\",\n    \"pair_coord_row\",\n    \"unpair_row\",\n    \"add_row\",\n    \"mul_row\",\n    \"branch_row\",\n    \"half_row\",\n    \"const_row\",\n    \"row_cost\",\n    \"kleene_arithmetic_census_counts\",\n    \"kleene_arithmetic_outside_rows_are_not_counted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/kleene_arithmetic.rs",
+          "sha256": "82ffa823e0b9e76234383f80100c6178dff9b0eeae38c7eaeeda0893ed74b2a9"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-kleene_arithmetic.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16227 (`KLEENEARITHMETIC`). Finite census of `lean4/Computation/KleeneArithmetic.lean`. The Lean file is unchanged. It imports `Computation.KleeneDeciders`. This census does not redo that...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "PAIR_COORD_MAX",
+          "UNPAIR_MAX",
+          "ADD_MAX",
+          "MUL_MAX",
+          "BRANCH_MAX",
+          "HALF_MAX",
+          "CONST_MAX",
+          "CONST_INPUT",
+          "PAIR_ROWS",
+          "NEXT_ROWS",
+          "UNPAIR_ROWS",
+          "ADD_ROWS",
+          "MUL_ROWS",
+          "BRANCH_ROWS",
+          "HALF_ROWS",
+          "CONST_ROWS",
+          "CODE_ROWS",
+          "SELF_HALTING_ROWS",
+          "EVERY_INPUT_ROWS",
+          "SEQUENCING_ROWS",
+          "COST",
+          "Census",
+          "pair",
+          "next",
+          "unpair_iter",
+          "kleene_arithmetic_census",
+          "unpair_shell",
+          "recur",
+          "add_tick",
+          "mul_tick",
+          "branch_tick",
+          "half_step",
+          "add_recur",
+          "mul_recur",
+          "branch_recur",
+          "half_iter",
+          "const_succ",
+          "pair_coord_row",
+          "unpair_row",
+          "add_row",
+          "mul_row",
+          "branch_row",
+          "half_row",
+          "const_row",
+          "row_cost",
+          "kleene_arithmetic_census_counts",
+          "kleene_arithmetic_outside_rows_are_not_counted"
+        ]
+      },
+      "sha256": "81ac31be9b8ccb925e91cc2430c78e2ee753052015b81004f4545d8f5da21b5e"
+    }
+  ],
+  "current_contract": "81ac31be9b8ccb925e91cc2430c78e2ee753052015b81004f4545d8f5da21b5e",
+  "current_scoring": "b3f85a131a3c3daef453dbf805e2431338adf3a9da5d537146781a6eeabeb586",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1503,
+      "original_paths": [
+        "code/rust/src/spine/succession/kleene_arithmetic.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/kleene_arithmetic.rs\",\n    \"sha256\": \"82ffa823e0b9e76234383f80100c6178dff9b0eeae38c7eaeeda0893ed74b2a9\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=55, cognitive_upper_bound=83, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/kleene_arithmetic.rs\",\n      \"sha256\": \"82ffa823e0b9e76234383f80100c6178dff9b0eeae38c7eaeeda0893ed74b2a9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/kleene_arithmetic.rs",
+          "sha256": "82ffa823e0b9e76234383f80100c6178dff9b0eeae38c7eaeeda0893ed74b2a9"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=55, cognitive_upper_bound=83, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/kleene_arithmetic.rs",
+            "sha256": "82ffa823e0b9e76234383f80100c6178dff9b0eeae38c7eaeeda0893ed74b2a9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "b3f85a131a3c3daef453dbf805e2431338adf3a9da5d537146781a6eeabeb586"
+    }
+  ]
+}

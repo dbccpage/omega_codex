@@ -1,0 +1,146 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/contracts/src/in_code_contracts.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/contracts/src/in_code_contracts.rs",
+      "sha256": "218bae1ac330054b8ff6907c6b7951ca8b38f5c2ed444149b7c92327a7077d38"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-in_code_contracts.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Sovereign in-code contract engine (V1). Provides native in-code contract primitives that replace external human meta-files with compiler-enforced invariants and type-state transitions: 1. **Ze...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "State",
+      "Unverified",
+      "Verified",
+      "Admitted",
+      "ViolationKind",
+      "ContractViolation",
+      "InCodeContract",
+      "fmt",
+      "new",
+      "verify",
+      "admit",
+      "payload",
+      "into_inner",
+      "tested_divide",
+      "test_precondition_success",
+      "test_precondition_failure_fails_closed",
+      "test_typestate_progression",
+      "test_typestate_verification_failure"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1480,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/in_code_contracts.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/in_code_contracts.rs\",\n    \"sha256\": \"218bae1ac330054b8ff6907c6b7951ca8b38f5c2ed444149b7c92327a7077d38\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-in_code_contracts.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Sovereign in-code contract engine (V1). Provides native in-code contract primitives that replace external human meta-files with compiler-enforced invariants and type-state transitions: 1. **Ze...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"State\",\n    \"Unverified\",\n    \"Verified\",\n    \"Admitted\",\n    \"ViolationKind\",\n    \"ContractViolation\",\n    \"InCodeContract\",\n    \"fmt\",\n    \"new\",\n    \"verify\",\n    \"admit\",\n    \"payload\",\n    \"into_inner\",\n    \"tested_divide\",\n    \"test_precondition_success\",\n    \"test_precondition_failure_fails_closed\",\n    \"test_typestate_progression\",\n    \"test_typestate_verification_failure\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/in_code_contracts.rs",
+          "sha256": "218bae1ac330054b8ff6907c6b7951ca8b38f5c2ed444149b7c92327a7077d38"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-in_code_contracts.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Sovereign in-code contract engine (V1). Provides native in-code contract primitives that replace external human meta-files with compiler-enforced invariants and type-state transitions: 1. **Ze...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "State",
+          "Unverified",
+          "Verified",
+          "Admitted",
+          "ViolationKind",
+          "ContractViolation",
+          "InCodeContract",
+          "fmt",
+          "new",
+          "verify",
+          "admit",
+          "payload",
+          "into_inner",
+          "tested_divide",
+          "test_precondition_success",
+          "test_precondition_failure_fails_closed",
+          "test_typestate_progression",
+          "test_typestate_verification_failure"
+        ]
+      },
+      "sha256": "029f04988655215af1e92651301b0c4baa1419e9afb115774dc786f94c1d738a"
+    }
+  ],
+  "current_contract": "029f04988655215af1e92651301b0c4baa1419e9afb115774dc786f94c1d738a",
+  "current_scoring": "54a7c37374ce531043bf90db821cedb708923e38c46cbb887ed6db5bb4e847f7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1479,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/in_code_contracts.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/in_code_contracts.rs\",\n    \"sha256\": \"218bae1ac330054b8ff6907c6b7951ca8b38f5c2ed444149b7c92327a7077d38\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=1, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/contracts/src/in_code_contracts.rs\",\n      \"sha256\": \"218bae1ac330054b8ff6907c6b7951ca8b38f5c2ed444149b7c92327a7077d38\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/in_code_contracts.rs",
+          "sha256": "218bae1ac330054b8ff6907c6b7951ca8b38f5c2ed444149b7c92327a7077d38"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=1, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/contracts/src/in_code_contracts.rs",
+            "sha256": "218bae1ac330054b8ff6907c6b7951ca8b38f5c2ed444149b7c92327a7077d38"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "54a7c37374ce531043bf90db821cedb708923e38c46cbb887ed6db5bb4e847f7"
+    }
+  ]
+}

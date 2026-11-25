@@ -1,0 +1,226 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/lggr_signed_balance.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+      "sha256": "08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lggr_signed_balance.rs",
+    "evidence": [
+      {
+        "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+        "sha256": "08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "E8: count Boolean defect classes separately from the signed per-trace sum.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SignedBalance",
+      "Refusal",
+      "validate_counts",
+      "balance"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1265,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_signed_balance.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_signed_balance.rs\",\n    \"sha256\": \"894dc323fd3c019885334c4544c1cb5c6c50ce711ad8f33fddd0e66e6388511f\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-lggr_signed_balance.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"E8: count Boolean defect classes separately from the signed per-trace sum.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SignedBalance\",\n    \"Refusal\",\n    \"validate_counts\",\n    \"balance\",\n    \"point\",\n    \"sample\",\n    \"e8_empty_singletons_signs_and_cancellation\",\n    \"e8_exhaustive_balance_reversal_and_concatenation\",\n    \"e8_supplied_signed_equations_preserve_negatives_and_scope\",\n    \"e8_actual_lean_comparison\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+          "sha256": "894dc323fd3c019885334c4544c1cb5c6c50ce711ad8f33fddd0e66e6388511f"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lggr_signed_balance.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "E8: count Boolean defect classes separately from the signed per-trace sum.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SignedBalance",
+          "Refusal",
+          "validate_counts",
+          "balance",
+          "point",
+          "sample",
+          "e8_empty_singletons_signs_and_cancellation",
+          "e8_exhaustive_balance_reversal_and_concatenation",
+          "e8_supplied_signed_equations_preserve_negatives_and_scope",
+          "e8_actual_lean_comparison"
+        ]
+      },
+      "sha256": "ce83a7d3a0b8fbdbd818a24fb53581be2ec693a173e34bfcaed38c3720146d84"
+    },
+    {
+      "bytes": 1222,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_signed_balance.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_signed_balance.rs\",\n    \"sha256\": \"08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-lggr_signed_balance.rs\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_signed_balance.rs\",\n      \"sha256\": \"08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"E8: count Boolean defect classes separately from the signed per-trace sum.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SignedBalance\",\n    \"Refusal\",\n    \"validate_counts\",\n    \"balance\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+          "sha256": "08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lggr_signed_balance.rs",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+            "sha256": "08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "E8: count Boolean defect classes separately from the signed per-trace sum.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SignedBalance",
+          "Refusal",
+          "validate_counts",
+          "balance"
+        ]
+      },
+      "sha256": "66d93f36b2da7c6c4a60346e1e4b4505adc7113bc38fbfb0d500886c7be34b05"
+    }
+  ],
+  "current_contract": "66d93f36b2da7c6c4a60346e1e4b4505adc7113bc38fbfb0d500886c7be34b05",
+  "current_scoring": "cfcfee7507297f48a0dd887eba6c0a9103e5c4ebd26fbb3784317cf4cbb82531",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1507,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_signed_balance.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_signed_balance.rs\",\n    \"sha256\": \"894dc323fd3c019885334c4544c1cb5c6c50ce711ad8f33fddd0e66e6388511f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=7, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_signed_balance.rs\",\n      \"sha256\": \"894dc323fd3c019885334c4544c1cb5c6c50ce711ad8f33fddd0e66e6388511f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+          "sha256": "894dc323fd3c019885334c4544c1cb5c6c50ce711ad8f33fddd0e66e6388511f"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=7, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+            "sha256": "894dc323fd3c019885334c4544c1cb5c6c50ce711ad8f33fddd0e66e6388511f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "f0aa81313252c01d4e19a3d0481ae658b7371efdaa9e9cbe3c4585a422664218"
+    },
+    {
+      "bytes": 1639,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_signed_balance.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_signed_balance.rs\",\n    \"sha256\": \"08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, eff_ccn=9, cognitive_upper_bound=9, max_nesting=2 -> A+.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_signed_balance.rs\",\n      \"sha256\": \"08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=426, methods=8, public_symbols=4).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 9,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 426,\n    \"max_nesting\": 2,\n    \"own_tests\": 4\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+          "sha256": "08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, eff_ccn=9, cognitive_upper_bound=9, max_nesting=2 -> A+."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+            "sha256": "08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=426, methods=8, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 9,
+          "file_max_ccn": 9,
+          "file_nloc": 426,
+          "max_nesting": 2,
+          "own_tests": 4
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "cfcfee7507297f48a0dd887eba6c0a9103e5c4ebd26fbb3784317cf4cbb82531"
+    }
+  ]
+}

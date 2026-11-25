@@ -1,0 +1,151 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs",
+      "sha256": "206009fc3cd6301138113f22d6c01ee7c2380f396d94ebf5eb14f267062dc7d3"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:runtime:src:quantum:gomc_diagnostics",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs",
+        "sha256": "206009fc3cd6301138113f22d6c01ee7c2380f396d94ebf5eb14f267062dc7d3"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Executable diagnostics for the General Obstruction Management Calculus. This module composes the residual-density bridge into one code-facing report: global residual density, optional observer quotient, optional stochastic channel pushforward, optional branch proposal ranking, and an LGGR flag. It i",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "GomcDiagnosticConfig",
+      "GomcDiagnosticReport",
+      "LocalGreenGlobalRedDiagnostic",
+      "edge_gomc_diagnostic_report",
+      "incidence_gomc_diagnostic_report",
+      "build_gomc_diagnostic_report",
+      "local_green_global_red_diagnostic",
+      "BoundaryRecord0797b147",
+      "BoundaryError0797b147"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1659,
+      "original_paths": [
+        "code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs\",\n    \"sha256\": \"206009fc3cd6301138113f22d6c01ee7c2380f396d94ebf5eb14f267062dc7d3\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:runtime:src:quantum:gomc_diagnostics\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Executable diagnostics for the General Obstruction Management Calculus. This module composes the residual-density bridge into one code-facing report: global residual density, optional observer quotient, optional stochastic channel pushforward, optional branch proposal ranking, and an LGGR flag. It i\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"GomcDiagnosticConfig\",\n    \"GomcDiagnosticReport\",\n    \"LocalGreenGlobalRedDiagnostic\",\n    \"edge_gomc_diagnostic_report\",\n    \"incidence_gomc_diagnostic_report\",\n    \"build_gomc_diagnostic_report\",\n    \"local_green_global_red_diagnostic\",\n    \"BoundaryRecord0797b147\",\n    \"BoundaryError0797b147\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs\",\n      \"sha256\": \"206009fc3cd6301138113f22d6c01ee7c2380f396d94ebf5eb14f267062dc7d3\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs",
+          "sha256": "206009fc3cd6301138113f22d6c01ee7c2380f396d94ebf5eb14f267062dc7d3"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:runtime:src:quantum:gomc_diagnostics",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs",
+            "sha256": "206009fc3cd6301138113f22d6c01ee7c2380f396d94ebf5eb14f267062dc7d3"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Executable diagnostics for the General Obstruction Management Calculus. This module composes the residual-density bridge into one code-facing report: global residual density, optional observer quotient, optional stochastic channel pushforward, optional branch proposal ranking, and an LGGR flag. It i",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GomcDiagnosticConfig",
+          "GomcDiagnosticReport",
+          "LocalGreenGlobalRedDiagnostic",
+          "edge_gomc_diagnostic_report",
+          "incidence_gomc_diagnostic_report",
+          "build_gomc_diagnostic_report",
+          "local_green_global_red_diagnostic",
+          "BoundaryRecord0797b147",
+          "BoundaryError0797b147"
+        ]
+      },
+      "sha256": "68175f55383d285a08dc8fafd46a49666dc758d522d40acaa3590eff720944fd"
+    }
+  ],
+  "current_contract": "68175f55383d285a08dc8fafd46a49666dc758d522d40acaa3590eff720944fd",
+  "current_scoring": "4fb769d7a8769bd129c645b13fbb5cb904c59c30de58a1b192dc1897c30a13a7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1652,
+      "original_paths": [
+        "code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs\",\n    \"sha256\": \"206009fc3cd6301138113f22d6c01ee7c2380f396d94ebf5eb14f267062dc7d3\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Floating-point types used without formal numerical error-bound verification.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=6, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=19, max_nesting=1 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs\",\n      \"sha256\": \"206009fc3cd6301138113f22d6c01ee7c2380f396d94ebf5eb14f267062dc7d3\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=361, methods=19, public_symbols=9).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 19,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 361,\n    \"max_nesting\": 1,\n    \"own_tests\": 6,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs",
+          "sha256": "206009fc3cd6301138113f22d6c01ee7c2380f396d94ebf5eb14f267062dc7d3"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Floating-point types used without formal numerical error-bound verification.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=6, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=19, max_nesting=1 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/runtime/src/quantum/gomc_diagnostics.rs",
+            "sha256": "206009fc3cd6301138113f22d6c01ee7c2380f396d94ebf5eb14f267062dc7d3"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=361, methods=19, public_symbols=9).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 19,
+          "file_max_ccn": 10,
+          "file_nloc": 361,
+          "max_nesting": 1,
+          "own_tests": 6
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "4fb769d7a8769bd129c645b13fbb5cb904c59c30de58a1b192dc1897c30a13a7"
+    }
+  ]
+}

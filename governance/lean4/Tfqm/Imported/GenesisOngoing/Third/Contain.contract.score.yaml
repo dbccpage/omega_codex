@@ -1,0 +1,365 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean",
+      "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:GenesisOngoing:Third:Contain",
+    "symbols": [
+      "Contains",
+      "Contains.refl",
+      "Contains.trans",
+      "Contains.antisymm",
+      "Step2.contains",
+      "Reach2.contains",
+      "Contains.carries",
+      "Reach2.term_persists",
+      "Reach2.asserted_persists",
+      "Reach2.name_a",
+      "Reach2.name_b",
+      "Reach2.arb_persists",
+      "Reach2.bra_persists",
+      "Reach2.names_apart",
+      "Reach2.two_terms",
+      "Reach2.card_T_le",
+      "Reach2.card_A_le",
+      "Reach2.obstruction_persists",
+      "Reach2.xrx_still_obstructed",
+      "Reach2.split_mono"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean at sha256 b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean",
+        "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1639,
+      "original_paths": [
+        "lean4/Imported/GenesisOngoing/Third/Contain.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/GenesisOngoing/Third/Contain.lean\",\n    \"sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/GenesisOngoing/Third/Contain.lean\",\n      \"sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\",\n  \"subject\": \"lean4/Imported/GenesisOngoing/Third/Contain.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/GenesisOngoing/Third/Contain.lean",
+          "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/Imported/GenesisOngoing/Third/Contain.lean",
+            "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d",
+        "subject": "lean4/Imported/GenesisOngoing/Third/Contain.lean"
+      },
+      "sha256": "9063fc75686a0a6a657a8b83683edc5e2d2f2929895d936a992b9ac7671789a4"
+    },
+    {
+      "bytes": 1567,
+      "original_paths": [
+        "lean4/tfqm/Imported/GenesisOngoing/Third/Contain.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Imported/GenesisOngoing/Third/Contain.lean\",\n    \"sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/Imported/GenesisOngoing/Third/Contain.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Imported/GenesisOngoing/Third/Contain.lean\",\n      \"sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/tfqm/Imported/GenesisOngoing/Third/Contain.lean (149 lines, 6814 bytes): 19 theorems/lemmas, 0 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Contains\",\n    \"Contains.refl\",\n    \"Contains.trans\",\n    \"Contains.antisymm\",\n    \"Step2.contains\",\n    \"Reach2.contains\",\n    \"Contains.carries\",\n    \"Reach2.term_persists\",\n    \"Reach2.asserted_persists\",\n    \"Reach2.name_a\",\n    \"Reach2.name_b\",\n    \"Reach2.arb_persists\",\n    \"Reach2.bra_persists\",\n    \"Reach2.names_apart\",\n    \"Reach2.two_terms\",\n    \"Reach2.card_T_le\",\n    \"Reach2.card_A_le\",\n    \"Reach2.obstruction_persists\",\n    \"Reach2.xrx_still_obstructed\",\n    \"Reach2.split_mono\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Imported/GenesisOngoing/Third/Contain.lean",
+          "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/Imported/GenesisOngoing/Third/Contain.lean",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Imported/GenesisOngoing/Third/Contain.lean",
+            "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/tfqm/Imported/GenesisOngoing/Third/Contain.lean (149 lines, 6814 bytes): 19 theorems/lemmas, 0 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Contains",
+          "Contains.refl",
+          "Contains.trans",
+          "Contains.antisymm",
+          "Step2.contains",
+          "Reach2.contains",
+          "Contains.carries",
+          "Reach2.term_persists",
+          "Reach2.asserted_persists",
+          "Reach2.name_a",
+          "Reach2.name_b",
+          "Reach2.arb_persists",
+          "Reach2.bra_persists",
+          "Reach2.names_apart",
+          "Reach2.two_terms",
+          "Reach2.card_T_le",
+          "Reach2.card_A_le",
+          "Reach2.obstruction_persists",
+          "Reach2.xrx_still_obstructed",
+          "Reach2.split_mono"
+        ]
+      },
+      "sha256": "b75682d2b3877ca480a028177c30c39e8801025b883d94923c35b803e26ce25a"
+    },
+    {
+      "sha256": "050d886a385fb3b5fb2592f0754b6459e279e0a4d07c64ebd26aa3708f987694",
+      "bytes": 1625,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean",
+          "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:GenesisOngoing:Third:Contain",
+        "symbols": [
+          "Contains",
+          "Contains.refl",
+          "Contains.trans",
+          "Contains.antisymm",
+          "Step2.contains",
+          "Reach2.contains",
+          "Contains.carries",
+          "Reach2.term_persists",
+          "Reach2.asserted_persists",
+          "Reach2.name_a",
+          "Reach2.name_b",
+          "Reach2.arb_persists",
+          "Reach2.bra_persists",
+          "Reach2.names_apart",
+          "Reach2.two_terms",
+          "Reach2.card_T_le",
+          "Reach2.card_A_le",
+          "Reach2.obstruction_persists",
+          "Reach2.xrx_still_obstructed",
+          "Reach2.split_mono"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean at sha256 b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean",
+            "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean\",\n    \"sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Imported:GenesisOngoing:Third:Contain\",\n  \"symbols\": [\n    \"Contains\",\n    \"Contains.refl\",\n    \"Contains.trans\",\n    \"Contains.antisymm\",\n    \"Step2.contains\",\n    \"Reach2.contains\",\n    \"Contains.carries\",\n    \"Reach2.term_persists\",\n    \"Reach2.asserted_persists\",\n    \"Reach2.name_a\",\n    \"Reach2.name_b\",\n    \"Reach2.arb_persists\",\n    \"Reach2.bra_persists\",\n    \"Reach2.names_apart\",\n    \"Reach2.two_terms\",\n    \"Reach2.card_T_le\",\n    \"Reach2.card_A_le\",\n    \"Reach2.obstruction_persists\",\n    \"Reach2.xrx_still_obstructed\",\n    \"Reach2.split_mono\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean at sha256 b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean\",\n      \"sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean"
+      ]
+    }
+  ],
+  "current_contract": "050d886a385fb3b5fb2592f0754b6459e279e0a4d07c64ebd26aa3708f987694",
+  "current_scoring": "a1a7e1e2f040013eeb555949421c7e4dd5a3a47ba78b0513f808873d1d3bde82",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1616,
+      "original_paths": [
+        "lean4/Imported/GenesisOngoing/Third/Contain.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/GenesisOngoing/Third/Contain.lean\",\n    \"sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/GenesisOngoing/Third/Contain.lean\",\n      \"sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/GenesisOngoing/Third/Contain.lean",
+          "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Imported/GenesisOngoing/Third/Contain.lean",
+            "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "8eea3df26a046a541f1dcb5a7d7be45cdec9e5e23aafc3fce347f9a8c1ac8f10"
+    },
+    {
+      "bytes": 1044,
+      "original_paths": [
+        "lean4/tfqm/Imported/GenesisOngoing/Third/Contain.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Imported/GenesisOngoing/Third/Contain.lean\",\n    \"sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Imported/GenesisOngoing/Third/Contain.lean\",\n      \"sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 149,\n    \"size_bytes\": 6814,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 19\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Imported/GenesisOngoing/Third/Contain.lean",
+          "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Imported/GenesisOngoing/Third/Contain.lean",
+            "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 149,
+          "size_bytes": 6814,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 19
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "33ba38a35f8e9a784d3d1d2d399c3995769b2235cbd7230a1f367f9a80b6d045"
+    },
+    {
+      "sha256": "a1a7e1e2f040013eeb555949421c7e4dd5a3a47ba78b0513f808873d1d3bde82",
+      "bytes": 1190,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean",
+          "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 149,
+          "size_bytes": 6814,
+          "theorem_count": 19,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 20
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean",
+            "sha256": "b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean\",\n    \"sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 149,\n    \"size_bytes\": 6814,\n    \"theorem_count\": 19,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 20\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean\",\n      \"sha256\": \"b08445ca46826a5fe2d881363d9c07d83ce525a803203d5e1e7120ee3315919d\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Imported/GenesisOngoing/Third/Contain.lean"
+      ]
+    }
+  ]
+}

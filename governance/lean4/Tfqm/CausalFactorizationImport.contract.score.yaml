@@ -1,0 +1,526 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/CausalFactorizationImport.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/CausalFactorizationImport.lean",
+      "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:CausalFactorizationImport",
+    "symbols": [
+      "bogoliubovV",
+      "bogoliubovV_zero",
+      "bogoliubovV_cocycle_telescoping",
+      "bogoliubovV_factorization_iff_background_shift_invariance",
+      "bogoliubovV_causal_factorization_at_zero_iff",
+      "noInCausalPast",
+      "allSpacelikeBetween",
+      "c2_epstein_glaser_separation_asymmetry",
+      "extN0",
+      "extN1",
+      "extN2",
+      "extN3",
+      "extN4",
+      "posetN_all_spacelike_pairs",
+      "posetN_exact_five_linear_extensions",
+      "posetN_all_five_extensions_swap_connected",
+      "posetN_all_five_ordered_products_eq",
+      "assignCommN",
+      "assignAnticommN",
+      "posetN_pauli_commuting_vs_anticommuting_witness",
+      "egCountertermDim4D",
+      "twoPointKernelWithCounterterm",
+      "coincident_diagonal_not_spacelike_and_counterterm_dim",
+      "diagonal_counterterm_preserves_off_diagonal_factorization",
+      "l5aProvenance"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/CausalFactorizationImport.lean at sha256 2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/CausalFactorizationImport.lean",
+        "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1968,
+      "original_paths": [
+        "#merge-cqft-causal-factorization-registration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignCqftCausalFactorizationImport.lean\",\n    \"sha256\": \"5dd49f73d783b5d3b3f732ac46e4431428eb7054132e27bd37e111901cb0549f\"\n  },\n  \"boundaries\": [\n    \"Continuum causal QFT and the physical Epstein-Glaser renormalization stay open. The recorded bound is the abstract relative S-matrix cocycle, the 4-element N poset, and the diagonal contact fence.\"\n  ],\n  \"contract_id\": \"merge-cqft-causal-factorization-registration\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_cqft-causal-factorization-import_lean_replay.json\",\n      \"sha256\": \"33151041a91b005377ae8d776dda04de4f52afabc9a8cb3d84fcf3a082e826c0\"\n    },\n    {\n      \"path\": \"dag/research/campaign_cqft-causal-factorization-import_lean_mutation.json\",\n      \"sha256\": \"693354ca7bbafb511b4d1eb037d36c6b00d4327cde352fd98b4cde678b086f46\"\n    },\n    {\n      \"path\": \"dag/research/campaign_cqft-causal-factorization-import_independent.json\",\n      \"sha256\": \"19c321367f561844ae66fa948beabf696dde1c3c9ab13d87d38e325d30054f64\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_campaign-cqft-causal-factorization-import-precommit.md\",\n      \"sha256\": \"ddff5930f937d23c428e9fd2280fbf9b651f208b0f6a77f2727c111765e8c97c\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"The abstract Bogoliubov cocycle telescopes, and causal factorization is equivalent to background-shift invariance.\",\n    \"Among 24 permutations, the N poset has five linear extensions and adjacent spacelike swaps connect them.\",\n    \"Off-diagonal two-point values ignore the diagonal contact term. Lean records counterterm dimensions at omega 0 through 4.\"\n  ],\n  \"purpose\": \"Abstract Bogoliubov cocycle, N-poset swap connectivity, and diagonal counterterm fence for TFQ-2109.\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignCqftCausalFactorizationImport.lean",
+          "sha256": "5dd49f73d783b5d3b3f732ac46e4431428eb7054132e27bd37e111901cb0549f"
+        },
+        "boundaries": [
+          "Continuum causal QFT and the physical Epstein-Glaser renormalization stay open. The recorded bound is the abstract relative S-matrix cocycle, the 4-element N poset, and the diagonal contact fence."
+        ],
+        "contract_id": "merge-cqft-causal-factorization-registration",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_cqft-causal-factorization-import_lean_replay.json",
+            "sha256": "33151041a91b005377ae8d776dda04de4f52afabc9a8cb3d84fcf3a082e826c0"
+          },
+          {
+            "path": "dag/research/campaign_cqft-causal-factorization-import_lean_mutation.json",
+            "sha256": "693354ca7bbafb511b4d1eb037d36c6b00d4327cde352fd98b4cde678b086f46"
+          },
+          {
+            "path": "dag/research/campaign_cqft-causal-factorization-import_independent.json",
+            "sha256": "19c321367f561844ae66fa948beabf696dde1c3c9ab13d87d38e325d30054f64"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_campaign-cqft-causal-factorization-import-precommit.md",
+            "sha256": "ddff5930f937d23c428e9fd2280fbf9b651f208b0f6a77f2727c111765e8c97c"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "owned_invariants": [
+          "The abstract Bogoliubov cocycle telescopes, and causal factorization is equivalent to background-shift invariance.",
+          "Among 24 permutations, the N poset has five linear extensions and adjacent spacelike swaps connect them.",
+          "Off-diagonal two-point values ignore the diagonal contact term. Lean records counterterm dimensions at omega 0 through 4."
+        ],
+        "purpose": "Abstract Bogoliubov cocycle, N-poset swap connectivity, and diagonal counterterm fence for TFQ-2109.",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "81706fa4056c848c6f4da89617d6eb9491fb866450285d6ddd7a3202f1322efc"
+    },
+    {
+      "bytes": 1956,
+      "original_paths": [
+        "lean4/CausalFactorizationImport.contract.score.yaml#merge-cqft-causal-factorization-registration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CausalFactorizationImport.lean\",\n    \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\"\n  },\n  \"boundaries\": [\n    \"Continuum causal QFT and the physical Epstein-Glaser renormalization stay open. The recorded bound is the abstract relative S-matrix cocycle, the 4-element N poset, and the diagonal contact fence.\"\n  ],\n  \"contract_id\": \"merge-cqft-causal-factorization-registration\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_cqft-causal-factorization-import_lean_replay.json\",\n      \"sha256\": \"a55585b8e48413f82354c4b16fe3ba3a8d593ec713cd61a136fad45db2d4f0ff\"\n    },\n    {\n      \"path\": \"dag/research/campaign_cqft-causal-factorization-import_lean_mutation.json\",\n      \"sha256\": \"85adf51447dcd250001afd49a539853979f52e9c39083cf8a530167b8d7d568d\"\n    },\n    {\n      \"path\": \"dag/research/campaign_cqft-causal-factorization-import_independent.json\",\n      \"sha256\": \"19c321367f561844ae66fa948beabf696dde1c3c9ab13d87d38e325d30054f64\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_campaign-cqft-causal-factorization-import-precommit.md\",\n      \"sha256\": \"ddff5930f937d23c428e9fd2280fbf9b651f208b0f6a77f2727c111765e8c97c\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"The abstract Bogoliubov cocycle telescopes, and causal factorization is equivalent to background-shift invariance.\",\n    \"Among 24 permutations, the N poset has five linear extensions and adjacent spacelike swaps connect them.\",\n    \"Off-diagonal two-point values ignore the diagonal contact term. Lean records counterterm dimensions at omega 0 through 4.\"\n  ],\n  \"purpose\": \"Abstract Bogoliubov cocycle, N-poset swap connectivity, and diagonal counterterm fence for TFQ-2109.\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CausalFactorizationImport.lean",
+          "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc"
+        },
+        "boundaries": [
+          "Continuum causal QFT and the physical Epstein-Glaser renormalization stay open. The recorded bound is the abstract relative S-matrix cocycle, the 4-element N poset, and the diagonal contact fence."
+        ],
+        "contract_id": "merge-cqft-causal-factorization-registration",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_cqft-causal-factorization-import_lean_replay.json",
+            "sha256": "a55585b8e48413f82354c4b16fe3ba3a8d593ec713cd61a136fad45db2d4f0ff"
+          },
+          {
+            "path": "dag/research/campaign_cqft-causal-factorization-import_lean_mutation.json",
+            "sha256": "85adf51447dcd250001afd49a539853979f52e9c39083cf8a530167b8d7d568d"
+          },
+          {
+            "path": "dag/research/campaign_cqft-causal-factorization-import_independent.json",
+            "sha256": "19c321367f561844ae66fa948beabf696dde1c3c9ab13d87d38e325d30054f64"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_campaign-cqft-causal-factorization-import-precommit.md",
+            "sha256": "ddff5930f937d23c428e9fd2280fbf9b651f208b0f6a77f2727c111765e8c97c"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "owned_invariants": [
+          "The abstract Bogoliubov cocycle telescopes, and causal factorization is equivalent to background-shift invariance.",
+          "Among 24 permutations, the N poset has five linear extensions and adjacent spacelike swaps connect them.",
+          "Off-diagonal two-point values ignore the diagonal contact term. Lean records counterterm dimensions at omega 0 through 4."
+        ],
+        "purpose": "Abstract Bogoliubov cocycle, N-poset swap connectivity, and diagonal counterterm fence for TFQ-2109.",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "e4de149f89b5085c62a3f91e056561e12eba6146352001d0654f70df00c83bfd"
+    },
+    {
+      "sha256": "63b7ba330cfea271e801f60ceaf15ba15bbc17968d17b02ef4f2ddb48d7c81e3",
+      "bytes": 1598,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/CausalFactorizationImport.lean",
+          "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/CausalFactorizationImport",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "bogoliubovV",
+          "bogoliubovV_zero",
+          "bogoliubovV_cocycle_telescoping",
+          "bogoliubovV_factorization_iff_background_shift_invariance",
+          "bogoliubovV_causal_factorization_at_zero_iff",
+          "noInCausalPast",
+          "allSpacelikeBetween",
+          "c2_epstein_glaser_separation_asymmetry",
+          "extN0",
+          "extN1",
+          "extN2",
+          "extN3",
+          "extN4",
+          "posetN_all_spacelike_pairs",
+          "posetN_exact_five_linear_extensions",
+          "posetN_all_five_extensions_swap_connected",
+          "posetN_all_five_ordered_products_eq",
+          "assignCommN",
+          "assignAnticommN",
+          "posetN_pauli_commuting_vs_anticommuting_witness",
+          "egCountertermDim4D",
+          "twoPointKernelWithCounterterm",
+          "coincident_diagonal_not_spacelike_and_counterterm_dim",
+          "diagonal_counterterm_preserves_off_diagonal_factorization",
+          "l5aProvenance"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/CausalFactorizationImport.lean\",\n    \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/CausalFactorizationImport\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"bogoliubovV\",\n    \"bogoliubovV_zero\",\n    \"bogoliubovV_cocycle_telescoping\",\n    \"bogoliubovV_factorization_iff_background_shift_invariance\",\n    \"bogoliubovV_causal_factorization_at_zero_iff\",\n    \"noInCausalPast\",\n    \"allSpacelikeBetween\",\n    \"c2_epstein_glaser_separation_asymmetry\",\n    \"extN0\",\n    \"extN1\",\n    \"extN2\",\n    \"extN3\",\n    \"extN4\",\n    \"posetN_all_spacelike_pairs\",\n    \"posetN_exact_five_linear_extensions\",\n    \"posetN_all_five_extensions_swap_connected\",\n    \"posetN_all_five_ordered_products_eq\",\n    \"assignCommN\",\n    \"assignAnticommN\",\n    \"posetN_pauli_commuting_vs_anticommuting_witness\",\n    \"egCountertermDim4D\",\n    \"twoPointKernelWithCounterterm\",\n    \"coincident_diagonal_not_spacelike_and_counterterm_dim\",\n    \"diagonal_counterterm_preserves_off_diagonal_factorization\",\n    \"l5aProvenance\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/CausalFactorizationImport.lean"
+      ]
+    },
+    {
+      "sha256": "1758a521ff335a618e93ca1703af2f637fca82398f8463339f6b260100de42bd",
+      "bytes": 1910,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/CausalFactorizationImport.lean",
+          "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CausalFactorizationImport",
+        "symbols": [
+          "bogoliubovV",
+          "bogoliubovV_zero",
+          "bogoliubovV_cocycle_telescoping",
+          "bogoliubovV_factorization_iff_background_shift_invariance",
+          "bogoliubovV_causal_factorization_at_zero_iff",
+          "noInCausalPast",
+          "allSpacelikeBetween",
+          "c2_epstein_glaser_separation_asymmetry",
+          "extN0",
+          "extN1",
+          "extN2",
+          "extN3",
+          "extN4",
+          "posetN_all_spacelike_pairs",
+          "posetN_exact_five_linear_extensions",
+          "posetN_all_five_extensions_swap_connected",
+          "posetN_all_five_ordered_products_eq",
+          "assignCommN",
+          "assignAnticommN",
+          "posetN_pauli_commuting_vs_anticommuting_witness",
+          "egCountertermDim4D",
+          "twoPointKernelWithCounterterm",
+          "coincident_diagonal_not_spacelike_and_counterterm_dim",
+          "diagonal_counterterm_preserves_off_diagonal_factorization",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/CausalFactorizationImport.lean at sha256 2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/CausalFactorizationImport.lean",
+            "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/CausalFactorizationImport.lean\",\n    \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CausalFactorizationImport\",\n  \"symbols\": [\n    \"bogoliubovV\",\n    \"bogoliubovV_zero\",\n    \"bogoliubovV_cocycle_telescoping\",\n    \"bogoliubovV_factorization_iff_background_shift_invariance\",\n    \"bogoliubovV_causal_factorization_at_zero_iff\",\n    \"noInCausalPast\",\n    \"allSpacelikeBetween\",\n    \"c2_epstein_glaser_separation_asymmetry\",\n    \"extN0\",\n    \"extN1\",\n    \"extN2\",\n    \"extN3\",\n    \"extN4\",\n    \"posetN_all_spacelike_pairs\",\n    \"posetN_exact_five_linear_extensions\",\n    \"posetN_all_five_extensions_swap_connected\",\n    \"posetN_all_five_ordered_products_eq\",\n    \"assignCommN\",\n    \"assignAnticommN\",\n    \"posetN_pauli_commuting_vs_anticommuting_witness\",\n    \"egCountertermDim4D\",\n    \"twoPointKernelWithCounterterm\",\n    \"coincident_diagonal_not_spacelike_and_counterterm_dim\",\n    \"diagonal_counterterm_preserves_off_diagonal_factorization\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/CausalFactorizationImport.lean at sha256 2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/CausalFactorizationImport.lean\",\n      \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/CausalFactorizationImport.lean"
+      ]
+    }
+  ],
+  "current_contract": "1758a521ff335a618e93ca1703af2f637fca82398f8463339f6b260100de42bd",
+  "current_scoring": "2bede0d67f95266398615baaf7175a26e082fed747c439a6447cafc19ba68348",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "#merge-cqft-causal-factorization-registration": "81706fa4056c848c6f4da89617d6eb9491fb866450285d6ddd7a3202f1322efc",
+    "#merge-cqft-causal-factorization-scoring": "b2a398880768916165b422796c659a17dc8e00e7b2a1338ddad9f17cb38735c5"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2602,
+      "original_paths": [
+        "#merge-cqft-causal-factorization-scoring"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignCqftCausalFactorizationImport.lean\",\n    \"sha256\": \"5dd49f73d783b5d3b3f732ac46e4431428eb7054132e27bd37e111901cb0549f\"\n  },\n  \"assessment_id\": \"merge-cqft-causal-factorization-registration\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"The abstract cocycle, the five-extension census, and the diagonal contact fence are the stated bounds. Continuum causal QFT stays open.\",\n    \"G2\": \"The existing replay receipt records a Lake build of CampaignCqftCausalFactorizationImport on Lean 4.35.0. This merge did not run a new Lake build.\",\n    \"G3\": \"The finite algebraic fences stay separate from continuum causal factorization.\",\n    \"G4\": \"The recorded mutation receipt is 6 of 6. The independent checker is rerun at this merge.\",\n    \"G5\": \"Uses the existing Lean module.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-24T05:12:33.677930+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_cqft-causal-factorization-import_lean_replay.json\",\n      \"sha256\": \"33151041a91b005377ae8d776dda04de4f52afabc9a8cb3d84fcf3a082e826c0\"\n    },\n    {\n      \"path\": \"dag/research/campaign_cqft-causal-factorization-import_lean_mutation.json\",\n      \"sha256\": \"693354ca7bbafb511b4d1eb037d36c6b00d4327cde352fd98b4cde678b086f46\"\n    },\n    {\n      \"path\": \"dag/research/campaign_cqft-causal-factorization-import_independent.json\",\n      \"sha256\": \"19c321367f561844ae66fa948beabf696dde1c3c9ab13d87d38e325d30054f64\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_campaign-cqft-causal-factorization-import-precommit.md\",\n      \"sha256\": \"ddff5930f937d23c428e9fd2280fbf9b651f208b0f6a77f2727c111765e8c97c\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Abstract relative S-matrix cocycle, exact N-poset linear-extension connectivity, and a finite diagonal counterterm fence, with continuum causal QFT left open.\",\n  \"open_higher_grade_findings\": [\n    \"Continuum causal factorization and the physical Epstein-Glaser renormalization are not constructed.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignCqftCausalFactorizationImport.lean",
+          "sha256": "5dd49f73d783b5d3b3f732ac46e4431428eb7054132e27bd37e111901cb0549f"
+        },
+        "assessment_id": "merge-cqft-causal-factorization-registration",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "The abstract cocycle, the five-extension census, and the diagonal contact fence are the stated bounds. Continuum causal QFT stays open.",
+          "G2": "The existing replay receipt records a Lake build of CampaignCqftCausalFactorizationImport on Lean 4.35.0. This merge did not run a new Lake build.",
+          "G3": "The finite algebraic fences stay separate from continuum causal factorization.",
+          "G4": "The recorded mutation receipt is 6 of 6. The independent checker is rerun at this merge.",
+          "G5": "Uses the existing Lean module."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-24T05:12:33.677930+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_cqft-causal-factorization-import_lean_replay.json",
+            "sha256": "33151041a91b005377ae8d776dda04de4f52afabc9a8cb3d84fcf3a082e826c0"
+          },
+          {
+            "path": "dag/research/campaign_cqft-causal-factorization-import_lean_mutation.json",
+            "sha256": "693354ca7bbafb511b4d1eb037d36c6b00d4327cde352fd98b4cde678b086f46"
+          },
+          {
+            "path": "dag/research/campaign_cqft-causal-factorization-import_independent.json",
+            "sha256": "19c321367f561844ae66fa948beabf696dde1c3c9ab13d87d38e325d30054f64"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_campaign-cqft-causal-factorization-import-precommit.md",
+            "sha256": "ddff5930f937d23c428e9fd2280fbf9b651f208b0f6a77f2727c111765e8c97c"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Abstract relative S-matrix cocycle, exact N-poset linear-extension connectivity, and a finite diagonal counterterm fence, with continuum causal QFT left open.",
+        "open_higher_grade_findings": [
+          "Continuum causal factorization and the physical Epstein-Glaser renormalization are not constructed."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "b2a398880768916165b422796c659a17dc8e00e7b2a1338ddad9f17cb38735c5"
+    },
+    {
+      "bytes": 3028,
+      "original_paths": [
+        "lean4/CausalFactorizationImport.contract.score.yaml#merge-cqft-causal-factorization-registration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CausalFactorizationImport.lean\",\n    \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\"\n  },\n  \"assessment_id\": \"merge-cqft-causal-factorization-registration\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"The abstract cocycle, the five-extension census, and the diagonal contact fence are the stated bounds. Continuum causal QFT stays open.\",\n    \"G2\": \"The existing replay receipt records a Lake build of CausalFactorizationImport on Lean 4.35.0. This merge did not run a new Lake build.\",\n    \"G3\": \"The finite algebraic fences stay separate from continuum causal factorization.\",\n    \"G4\": \"The recorded mutation receipt is 6 of 6. The independent checker is rerun at this merge.\",\n    \"G5\": \"Uses the existing Lean module.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-24T05:12:33.677930+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_cqft-causal-factorization-import_lean_replay.json\",\n      \"sha256\": \"a55585b8e48413f82354c4b16fe3ba3a8d593ec713cd61a136fad45db2d4f0ff\"\n    },\n    {\n      \"path\": \"dag/research/campaign_cqft-causal-factorization-import_lean_mutation.json\",\n      \"sha256\": \"85adf51447dcd250001afd49a539853979f52e9c39083cf8a530167b8d7d568d\"\n    },\n    {\n      \"path\": \"dag/research/campaign_cqft-causal-factorization-import_independent.json\",\n      \"sha256\": \"19c321367f561844ae66fa948beabf696dde1c3c9ab13d87d38e325d30054f64\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_campaign-cqft-causal-factorization-import-precommit.md\",\n      \"sha256\": \"ddff5930f937d23c428e9fd2280fbf9b651f208b0f6a77f2727c111765e8c97c\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Abstract relative S-matrix cocycle, exact N-poset linear-extension connectivity, and a finite diagonal counterterm fence, with continuum causal QFT left open.\",\n  \"open_higher_grade_findings\": [\n    \"Continuum causal factorization and the physical Epstein-Glaser renormalization are not constructed.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/CampaignCqftCausalFactorizationImport.lean\",\n    \"from_sha256\": \"5dd49f73d783b5d3b3f732ac46e4431428eb7054132e27bd37e111901cb0549f\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CausalFactorizationImport.lean",
+          "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc"
+        },
+        "assessment_id": "merge-cqft-causal-factorization-registration",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "The abstract cocycle, the five-extension census, and the diagonal contact fence are the stated bounds. Continuum causal QFT stays open.",
+          "G2": "The existing replay receipt records a Lake build of CausalFactorizationImport on Lean 4.35.0. This merge did not run a new Lake build.",
+          "G3": "The finite algebraic fences stay separate from continuum causal factorization.",
+          "G4": "The recorded mutation receipt is 6 of 6. The independent checker is rerun at this merge.",
+          "G5": "Uses the existing Lean module."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-24T05:12:33.677930+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_cqft-causal-factorization-import_lean_replay.json",
+            "sha256": "a55585b8e48413f82354c4b16fe3ba3a8d593ec713cd61a136fad45db2d4f0ff"
+          },
+          {
+            "path": "dag/research/campaign_cqft-causal-factorization-import_lean_mutation.json",
+            "sha256": "85adf51447dcd250001afd49a539853979f52e9c39083cf8a530167b8d7d568d"
+          },
+          {
+            "path": "dag/research/campaign_cqft-causal-factorization-import_independent.json",
+            "sha256": "19c321367f561844ae66fa948beabf696dde1c3c9ab13d87d38e325d30054f64"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_campaign-cqft-causal-factorization-import-precommit.md",
+            "sha256": "ddff5930f937d23c428e9fd2280fbf9b651f208b0f6a77f2727c111765e8c97c"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Abstract relative S-matrix cocycle, exact N-poset linear-extension connectivity, and a finite diagonal counterterm fence, with continuum causal QFT left open.",
+        "open_higher_grade_findings": [
+          "Continuum causal factorization and the physical Epstein-Glaser renormalization are not constructed."
+        ],
+        "profile": "Symbolic/Formal",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/CampaignCqftCausalFactorizationImport.lean",
+          "from_sha256": "5dd49f73d783b5d3b3f732ac46e4431428eb7054132e27bd37e111901cb0549f",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "2fb7c0bb375a7365b4bd25186b8e714fa3823ba43ba9901b337937ea95a4174c"
+    },
+    {
+      "sha256": "5a08bd363109140aa1858ad253e1f9ac0d258aa63615363481dad11da1639565",
+      "bytes": 1003,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/CausalFactorizationImport.lean",
+          "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/CausalFactorizationImport.lean",
+            "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 290,
+          "size_bytes": 16856,
+          "sorry_count": 0,
+          "theorem_count": 12
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/CausalFactorizationImport.lean\",\n    \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/CausalFactorizationImport.lean\",\n      \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 290,\n    \"size_bytes\": 16856,\n    \"sorry_count\": 0,\n    \"theorem_count\": 12\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/CausalFactorizationImport.lean"
+      ]
+    },
+    {
+      "sha256": "2bede0d67f95266398615baaf7175a26e082fed747c439a6447cafc19ba68348",
+      "bytes": 1167,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/CausalFactorizationImport.lean",
+          "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 290,
+          "size_bytes": 16856,
+          "theorem_count": 12,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 25
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/CausalFactorizationImport.lean",
+            "sha256": "2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/CausalFactorizationImport.lean\",\n    \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 290,\n    \"size_bytes\": 16856,\n    \"theorem_count\": 12,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 25\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/CausalFactorizationImport.lean\",\n      \"sha256\": \"2fed601873ae5ac48008d255f5e1e4c3d0273b5c4cfa82e4aed6bc059b994efc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/CausalFactorizationImport.lean"
+      ]
+    }
+  ]
+}

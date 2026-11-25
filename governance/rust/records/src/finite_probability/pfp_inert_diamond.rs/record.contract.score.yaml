@@ -3,25 +3,33 @@
   "artifact": "code/rust/src/finite_probability/pfp_inert_diamond.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/pfp_inert_diamond.rs",
+      "sha256": "4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9"
+    },
     "boundaries": [
       "No full refined-carrier operad or blanket original-target closure.",
       "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
     ],
     "contract_urn": "urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:6af2d655288420e2d292",
     "evidence": [
-      "dag/results/batches/20261021T132245Z_prompts_152_164/README.md"
+      {
+        "path": "code/rust/src/finite_probability/pfp_inert_diamond.rs",
+        "sha256": "4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9"
+      }
     ],
     "owned_invariants": [
       "Only the literal definitions and declared bounded replay contract of this source are claimed.",
       "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9",
-    "subject": "code/rust/src/finite_probability/pfp_inert_diamond.rs",
+    "purpose": "The inert inscription <>: exhaustive event traces of a finite admission model. Exact integer replay of `code/python/src/qm/pfp_inert_diamond.py` for PFP batch 01, node PG-INERT-DIAMOND (a definition node: the result is consistency and independence of the definition). Tokens 0 = \"<>\", 1 = a Differenc",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "step",
       "rival_step",
+      "FIELDS",
       "record",
       "line",
       "replay"
@@ -60,10 +68,51 @@
         ]
       },
       "sha256": "37ed532cadca13913eb0a70c40d8feb12e0345ebd5cc2a5b2d17c4959670dd8a"
+    },
+    {
+      "bytes": 1455,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_inert_diamond.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_inert_diamond.rs\",\n    \"sha256\": \"4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9\"\n  },\n  \"boundaries\": [\n    \"No full refined-carrier operad or blanket original-target closure.\",\n    \"No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:6af2d655288420e2d292\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_inert_diamond.rs\",\n      \"sha256\": \"4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and declared bounded replay contract of this source are claimed.\",\n    \"Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target.\"\n  ],\n  \"purpose\": \"The inert inscription <>: exhaustive event traces of a finite admission model. Exact integer replay of `code/python/src/qm/pfp_inert_diamond.py` for PFP batch 01, node PG-INERT-DIAMOND (a definition node: the result is consistency and independence of the definition). Tokens 0 = \\\"<>\\\", 1 = a Differenc\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"step\",\n    \"rival_step\",\n    \"FIELDS\",\n    \"record\",\n    \"line\",\n    \"replay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_inert_diamond.rs",
+          "sha256": "4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9"
+        },
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:6af2d655288420e2d292",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_inert_diamond.rs",
+            "sha256": "4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9"
+          }
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "purpose": "The inert inscription <>: exhaustive event traces of a finite admission model. Exact integer replay of `code/python/src/qm/pfp_inert_diamond.py` for PFP batch 01, node PG-INERT-DIAMOND (a definition node: the result is consistency and independence of the definition). Tokens 0 = \"<>\", 1 = a Differenc",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "step",
+          "rival_step",
+          "FIELDS",
+          "record",
+          "line",
+          "replay"
+        ]
+      },
+      "sha256": "dce75df7af7f45cd4dd35f112ebea0d18cdc03a5a8810b60ec9d854e10227c67"
     }
   ],
-  "current_contract": "37ed532cadca13913eb0a70c40d8feb12e0345ebd5cc2a5b2d17c4959670dd8a",
-  "current_scoring": "2eaa4efff2fd757d2bc2cdb82798a70adfa8bd6b93891475b4c849529b4db25d",
+  "current_contract": "dce75df7af7f45cd4dd35f112ebea0d18cdc03a5a8810b60ec9d854e10227c67",
+  "current_scoring": "95244b8398a6fb7dae4ff3f42e9b154e1cbf1994d1486e81fd0f732af4c884c2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/pfp_inert_diamond.rs.contract.yaml": "37ed532cadca13913eb0a70c40d8feb12e0345ebd5cc2a5b2d17c4959670dd8a",
@@ -169,6 +218,120 @@
         "score_token": null
       },
       "sha256": "2eaa4efff2fd757d2bc2cdb82798a70adfa8bd6b93891475b4c849529b4db25d"
+    },
+    {
+      "bytes": 1632,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_inert_diamond.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_inert_diamond.rs\",\n    \"sha256\": \"4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 unsafe, 0 panic!, 2 unwrap/expect -> E.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=1, eff_ccn=0, cognitive_upper_bound=0, max_nesting=5 -> A+.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_inert_diamond.rs\",\n      \"sha256\": \"4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"level_basis\": \"Static Rust inspection (nloc=210, methods=1, public_symbols=6).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 0,\n    \"file_max_ccn\": 1,\n    \"file_nloc\": 210,\n    \"max_nesting\": 5,\n    \"own_tests\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_inert_diamond.rs",
+          "sha256": "4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 unsafe, 0 panic!, 2 unwrap/expect -> E.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=1, eff_ccn=0, cognitive_upper_bound=0, max_nesting=5 -> A+."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_inert_diamond.rs",
+            "sha256": "4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "level_basis": "Static Rust inspection (nloc=210, methods=1, public_symbols=6).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 1,
+          "file_nloc": 210,
+          "max_nesting": 5,
+          "own_tests": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "eaf05066c6ceb1e61018dce0b9a19dc804d8ef89397dba1f67f1debfd22d4108"
+    },
+    {
+      "bytes": 1623,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_inert_diamond.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_inert_diamond.rs\",\n    \"sha256\": \"4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 unsafe, 0 panic!, 2 unwrap/expect -> E.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=28, cognitive_upper_bound=83, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_inert_diamond.rs\",\n      \"sha256\": \"4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"level_basis\": \"Static Rust inspection (nloc=210, methods=1, public_symbols=6).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 83,\n    \"file_max_ccn\": 28,\n    \"file_nloc\": 210,\n    \"max_nesting\": 4,\n    \"own_tests\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_inert_diamond.rs",
+          "sha256": "4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 unsafe, 0 panic!, 2 unwrap/expect -> E.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=28, cognitive_upper_bound=83, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_inert_diamond.rs",
+            "sha256": "4854d9cb94816eccb096ce56bda4744e22ef03dce42ac22d30e4b365bcc51ab9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "level_basis": "Static Rust inspection (nloc=210, methods=1, public_symbols=6).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 83,
+          "file_max_ccn": 28,
+          "file_nloc": 210,
+          "max_nesting": 4,
+          "own_tests": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "95244b8398a6fb7dae4ff3f42e9b154e1cbf1994d1486e81fd0f732af4c884c2"
     }
   ]
 }

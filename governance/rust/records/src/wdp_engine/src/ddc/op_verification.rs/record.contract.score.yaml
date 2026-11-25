@@ -1,0 +1,234 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/ddc/op_verification.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/ddc/op_verification.rs",
+      "sha256": "dc64478ddc25dd8cdbe6d1b9308b411eefe0ee94b6dd50d2636bd0d479572c15"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-ddc-op_verification.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Op-level verification — binding each `DdaOp` to a **checked law** on cochain state. Closes the obligation logged by `packets/omega_definite_integral_packet.md` v0.2 §10: `dda_alphabet` records...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CochainState",
+      "OpViolation",
+      "StepWitness",
+      "StepEvidence",
+      "verify_step",
+      "verify_step_with_witness",
+      "ControlStatus",
+      "VerifiedTrace",
+      "new",
+      "with_adequacy_state",
+      "with_adequacy",
+      "diagnose",
+      "same_carrier",
+      "code_primary",
+      "code_secondary",
+      "code_tertiary",
+      "code",
+      "fmt",
+      "from",
+      "verify_exact_repair_op",
+      "verify_residual_projection_op",
+      "verify_inert_op",
+      "verify_lift_witness",
+      "verify_carrier_changing_op",
+      "dispatch_step_op_verification",
+      "as_str",
+      "control",
+      "step",
+      "check_control_allows_op",
+      "next_control_status",
+      "step_with_witness",
+      "step_inert",
+      "step_inert_with_witness",
+      "import",
+      "trace",
+      "evidence",
+      "state",
+      "letters",
+      "authority_effect",
+      "segment",
+      "other_carrier",
+      "diagnoses_match_the_trichotomy",
+      "honest_exact_repair_verifies",
+      "exact_repair_from_non_exact_class_is_rejected",
+      "lying_exact_repair_is_rejected",
+      "survivor_segment",
+      "partial_repair_to_a_survivor_is_not_an_exact_repair",
+      "a_survivor_may_legitimately_terminalize",
+      "exact_repair_may_not_restructure_the_carrier",
+      "residual_projection_that_repairs_is_rejected",
+      "ledger_append_that_mutates_is_rejected",
+      "refusal_is_vacuously_verified_but_must_not_mutate",
+      "terminalizing_an_open_residual_is_rejected",
+      "terminalizing_exact_is_allowed",
+      "restructuring_op_that_restructures_nothing_is_rejected",
+      "verified_trace_threads_state_and_still_mints_nothing",
+      "verified_trace_rejects_the_lie_and_leaves_state_untouched",
+      "omitted_witness_refuses_lift_descent_and_integration",
+      "licensed_steps_accept_a_real_witness",
+      "explicit_inadequate_exact_repair_is_blind",
+      "new_does_not_store_adequate_true",
+      "zero_source_d1_survivor_lift_keeps_licence_and_refuses_no_witness"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2982,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/ddc/op_verification.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/ddc/op_verification.rs\",\n    \"sha256\": \"dc64478ddc25dd8cdbe6d1b9308b411eefe0ee94b6dd50d2636bd0d479572c15\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-ddc-op_verification.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Op-level verification — binding each `DdaOp` to a **checked law** on cochain state. Closes the obligation logged by `packets/omega_definite_integral_packet.md` v0.2 §10: `dda_alphabet` records...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CochainState\",\n    \"OpViolation\",\n    \"StepWitness\",\n    \"StepEvidence\",\n    \"verify_step\",\n    \"verify_step_with_witness\",\n    \"ControlStatus\",\n    \"VerifiedTrace\",\n    \"new\",\n    \"with_adequacy_state\",\n    \"with_adequacy\",\n    \"diagnose\",\n    \"same_carrier\",\n    \"code_primary\",\n    \"code_secondary\",\n    \"code_tertiary\",\n    \"code\",\n    \"fmt\",\n    \"from\",\n    \"verify_exact_repair_op\",\n    \"verify_residual_projection_op\",\n    \"verify_inert_op\",\n    \"verify_lift_witness\",\n    \"verify_carrier_changing_op\",\n    \"dispatch_step_op_verification\",\n    \"as_str\",\n    \"control\",\n    \"step\",\n    \"check_control_allows_op\",\n    \"next_control_status\",\n    \"step_with_witness\",\n    \"step_inert\",\n    \"step_inert_with_witness\",\n    \"import\",\n    \"trace\",\n    \"evidence\",\n    \"state\",\n    \"letters\",\n    \"authority_effect\",\n    \"segment\",\n    \"other_carrier\",\n    \"diagnoses_match_the_trichotomy\",\n    \"honest_exact_repair_verifies\",\n    \"exact_repair_from_non_exact_class_is_rejected\",\n    \"lying_exact_repair_is_rejected\",\n    \"survivor_segment\",\n    \"partial_repair_to_a_survivor_is_not_an_exact_repair\",\n    \"a_survivor_may_legitimately_terminalize\",\n    \"exact_repair_may_not_restructure_the_carrier\",\n    \"residual_projection_that_repairs_is_rejected\",\n    \"ledger_append_that_mutates_is_rejected\",\n    \"refusal_is_vacuously_verified_but_must_not_mutate\",\n    \"terminalizing_an_open_residual_is_rejected\",\n    \"terminalizing_exact_is_allowed\",\n    \"restructuring_op_that_restructures_nothing_is_rejected\",\n    \"verified_trace_threads_state_and_still_mints_nothing\",\n    \"verified_trace_rejects_the_lie_and_leaves_state_untouched\",\n    \"omitted_witness_refuses_lift_descent_and_integration\",\n    \"licensed_steps_accept_a_real_witness\",\n    \"explicit_inadequate_exact_repair_is_blind\",\n    \"new_does_not_store_adequate_true\",\n    \"zero_source_d1_survivor_lift_keeps_licence_and_refuses_no_witness\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/ddc/op_verification.rs",
+          "sha256": "dc64478ddc25dd8cdbe6d1b9308b411eefe0ee94b6dd50d2636bd0d479572c15"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-ddc-op_verification.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Op-level verification — binding each `DdaOp` to a **checked law** on cochain state. Closes the obligation logged by `packets/omega_definite_integral_packet.md` v0.2 §10: `dda_alphabet` records...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CochainState",
+          "OpViolation",
+          "StepWitness",
+          "StepEvidence",
+          "verify_step",
+          "verify_step_with_witness",
+          "ControlStatus",
+          "VerifiedTrace",
+          "new",
+          "with_adequacy_state",
+          "with_adequacy",
+          "diagnose",
+          "same_carrier",
+          "code_primary",
+          "code_secondary",
+          "code_tertiary",
+          "code",
+          "fmt",
+          "from",
+          "verify_exact_repair_op",
+          "verify_residual_projection_op",
+          "verify_inert_op",
+          "verify_lift_witness",
+          "verify_carrier_changing_op",
+          "dispatch_step_op_verification",
+          "as_str",
+          "control",
+          "step",
+          "check_control_allows_op",
+          "next_control_status",
+          "step_with_witness",
+          "step_inert",
+          "step_inert_with_witness",
+          "import",
+          "trace",
+          "evidence",
+          "state",
+          "letters",
+          "authority_effect",
+          "segment",
+          "other_carrier",
+          "diagnoses_match_the_trichotomy",
+          "honest_exact_repair_verifies",
+          "exact_repair_from_non_exact_class_is_rejected",
+          "lying_exact_repair_is_rejected",
+          "survivor_segment",
+          "partial_repair_to_a_survivor_is_not_an_exact_repair",
+          "a_survivor_may_legitimately_terminalize",
+          "exact_repair_may_not_restructure_the_carrier",
+          "residual_projection_that_repairs_is_rejected",
+          "ledger_append_that_mutates_is_rejected",
+          "refusal_is_vacuously_verified_but_must_not_mutate",
+          "terminalizing_an_open_residual_is_rejected",
+          "terminalizing_exact_is_allowed",
+          "restructuring_op_that_restructures_nothing_is_rejected",
+          "verified_trace_threads_state_and_still_mints_nothing",
+          "verified_trace_rejects_the_lie_and_leaves_state_untouched",
+          "omitted_witness_refuses_lift_descent_and_integration",
+          "licensed_steps_accept_a_real_witness",
+          "explicit_inadequate_exact_repair_is_blind",
+          "new_does_not_store_adequate_true",
+          "zero_source_d1_survivor_lift_keeps_licence_and_refuses_no_witness"
+        ]
+      },
+      "sha256": "860de768a38ff550aa33861c1e8ac237bc1021feb1d4feb9efb38b3b6cf2e984"
+    }
+  ],
+  "current_contract": "860de768a38ff550aa33861c1e8ac237bc1021feb1d4feb9efb38b3b6cf2e984",
+  "current_scoring": "3bbe6cc23826e69b8d17738a8a186b5584b6e8d8b58ea356bef1ec0e951076f9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1504,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/ddc/op_verification.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/ddc/op_verification.rs\",\n    \"sha256\": \"dc64478ddc25dd8cdbe6d1b9308b411eefe0ee94b6dd50d2636bd0d479572c15\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=20 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=64, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/ddc/op_verification.rs\",\n      \"sha256\": \"dc64478ddc25dd8cdbe6d1b9308b411eefe0ee94b6dd50d2636bd0d479572c15\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/ddc/op_verification.rs",
+          "sha256": "dc64478ddc25dd8cdbe6d1b9308b411eefe0ee94b6dd50d2636bd0d479572c15"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=20 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=64, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/ddc/op_verification.rs",
+            "sha256": "dc64478ddc25dd8cdbe6d1b9308b411eefe0ee94b6dd50d2636bd0d479572c15"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "3bbe6cc23826e69b8d17738a8a186b5584b6e8d8b58ea356bef1ec0e951076f9"
+    }
+  ]
+}

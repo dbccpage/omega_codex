@@ -1,0 +1,122 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp/canonical_chapters.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp/canonical_chapters.rs",
+      "sha256": "dc37e620e651bb36aafb3f7b4eb5b517d9ee5e410a7a23fb4a6d8a67123453e1"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:wdp:code-rust-src-wdp-canonical_chapters.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Registry of the 22 canonical chapters and dispatch by chapter number. Port of `code/python/src/wdp/canonical_chapters.py` (reconstructed from the Python). The `lean` field records the Lean mod...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ChapterEntry",
+      "CANONICAL_CHAPTER_REGISTRY",
+      "chapter_evaluator",
+      "evaluate_canonical_chapter",
+      "evaluate_all_canonical_chapters",
+      "e"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1210,
+      "original_paths": [
+        "code/rust/src/wdp/canonical_chapters.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/canonical_chapters.rs\",\n    \"sha256\": \"dc37e620e651bb36aafb3f7b4eb5b517d9ee5e410a7a23fb4a6d8a67123453e1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:wdp:code-rust-src-wdp-canonical_chapters.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Registry of the 22 canonical chapters and dispatch by chapter number. Port of `code/python/src/wdp/canonical_chapters.py` (reconstructed from the Python). The `lean` field records the Lean mod...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ChapterEntry\",\n    \"CANONICAL_CHAPTER_REGISTRY\",\n    \"chapter_evaluator\",\n    \"evaluate_canonical_chapter\",\n    \"evaluate_all_canonical_chapters\",\n    \"e\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/canonical_chapters.rs",
+          "sha256": "dc37e620e651bb36aafb3f7b4eb5b517d9ee5e410a7a23fb4a6d8a67123453e1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:wdp:code-rust-src-wdp-canonical_chapters.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Registry of the 22 canonical chapters and dispatch by chapter number. Port of `code/python/src/wdp/canonical_chapters.py` (reconstructed from the Python). The `lean` field records the Lean mod...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ChapterEntry",
+          "CANONICAL_CHAPTER_REGISTRY",
+          "chapter_evaluator",
+          "evaluate_canonical_chapter",
+          "evaluate_all_canonical_chapters",
+          "e"
+        ]
+      },
+      "sha256": "90ded307a7725fb9effb74fad539d02f1a0cdc8bacb9ca68903ba9e4bcca654e"
+    }
+  ],
+  "current_contract": "90ded307a7725fb9effb74fad539d02f1a0cdc8bacb9ca68903ba9e4bcca654e",
+  "current_scoring": "7118b3b40937d47c4707c043e68be8581e785f575459c5efeb6e24ed3c43d70f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1475,
+      "original_paths": [
+        "code/rust/src/wdp/canonical_chapters.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/canonical_chapters.rs\",\n    \"sha256\": \"dc37e620e651bb36aafb3f7b4eb5b517d9ee5e410a7a23fb4a6d8a67123453e1\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=24; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=3, cognitive_upper_bound=3, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/port/wdp/chapters.rs\",\n      \"sha256\": \"a06cea8ba6130fe21719f0150be9bc1f8c6450780cc20768ede8a37b170af32d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/canonical_chapters.rs",
+          "sha256": "dc37e620e651bb36aafb3f7b4eb5b517d9ee5e410a7a23fb4a6d8a67123453e1"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=24; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=3, cognitive_upper_bound=3, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/port/wdp/chapters.rs",
+            "sha256": "a06cea8ba6130fe21719f0150be9bc1f8c6450780cc20768ede8a37b170af32d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "7118b3b40937d47c4707c043e68be8581e785f575459c5efeb6e24ed3c43d70f"
+    }
+  ]
+}

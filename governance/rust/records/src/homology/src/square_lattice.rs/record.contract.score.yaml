@@ -1,0 +1,134 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/homology/src/square_lattice.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/homology/src/square_lattice.rs",
+      "sha256": "69b2bd95abe513c66a386628210cf8a864b2f3332e4bfd191d619ecbdb795a0e"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_homology:src:homology:src:square_lattice.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/homology/src/square_lattice.rs and live SHA-256 69b2bd95abe513c66a386628210cf8a864b2f3332e4bfd191d619ecbdb795a0e.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Cell complexes of square lattices: the periodic `l1 x l2` torus, the open disk and the cylinder, with boundary maps over `Z` and over GF(2). A lattice of `rows x cols` plaquettes has vertices on a grid of `Rv x Cv` sites, where `Rv = rows` ",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_LATTICE_PLAQUETTES",
+      "LatticeError",
+      "Boundary",
+      "SquareLattice",
+      "periodic_square_complex",
+      "open_square_complex",
+      "cylinder_square_complex"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1358,
+      "original_paths": [
+        "code/rust/src/homology/src/square_lattice.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/homology/src/square_lattice.rs\",\n    \"sha256\": \"69b2bd95abe513c66a386628210cf8a864b2f3332e4bfd191d619ecbdb795a0e\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_homology:src:homology:src:square_lattice.rs\",\n  \"purpose\": \"Cell complexes of square lattices: the periodic `l1 x l2` torus, the open disk and the cylinder, with boundary maps over `Z` and over GF(2). A lattice of `rows x cols` plaquettes has vertices on a grid of `Rv x Cv` sites, where `Rv = rows` \",\n  \"symbols\": [\n    \"MAX_LATTICE_PLAQUETTES\",\n    \"LatticeError\",\n    \"Boundary\",\n    \"SquareLattice\",\n    \"periodic_square_complex\",\n    \"open_square_complex\",\n    \"cylinder_square_complex\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/homology/src/square_lattice.rs and live SHA-256 69b2bd95abe513c66a386628210cf8a864b2f3332e4bfd191d619ecbdb795a0e.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/homology/src/square_lattice.rs",
+          "sha256": "69b2bd95abe513c66a386628210cf8a864b2f3332e4bfd191d619ecbdb795a0e"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_homology:src:homology:src:square_lattice.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/homology/src/square_lattice.rs and live SHA-256 69b2bd95abe513c66a386628210cf8a864b2f3332e4bfd191d619ecbdb795a0e.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Cell complexes of square lattices: the periodic `l1 x l2` torus, the open disk and the cylinder, with boundary maps over `Z` and over GF(2). A lattice of `rows x cols` plaquettes has vertices on a grid of `Rv x Cv` sites, where `Rv = rows` ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_LATTICE_PLAQUETTES",
+          "LatticeError",
+          "Boundary",
+          "SquareLattice",
+          "periodic_square_complex",
+          "open_square_complex",
+          "cylinder_square_complex"
+        ]
+      },
+      "sha256": "11da021567b6fa3466a8e4872f120074cdb048d01ea8e614fb3156632a39a190"
+    }
+  ],
+  "current_contract": "11da021567b6fa3466a8e4872f120074cdb048d01ea8e614fb3156632a39a190",
+  "current_scoring": "82069b5624693c79ffdc29c77323aa4ae9f43090b47d0559e1baf60154330762",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1825,
+      "original_paths": [
+        "code/rust/src/homology/src/square_lattice.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/homology/src/square_lattice.rs\",\n    \"sha256\": \"69b2bd95abe513c66a386628210cf8a864b2f3332e4bfd191d619ecbdb795a0e\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_homology:src:homology:src:square_lattice.rs, AuthorityEffect=None, and 7 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=34, max_nesting=2 -> D.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 261,\n    \"file_total_ccn\": 59,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 34,\n    \"max_nesting\": 2,\n    \"method_count\": 24\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/homology/src/square_lattice.rs\",\n      \"sha256\": \"69b2bd95abe513c66a386628210cf8a864b2f3332e4bfd191d619ecbdb795a0e\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/homology/src/square_lattice.rs",
+          "sha256": "69b2bd95abe513c66a386628210cf8a864b2f3332e4bfd191d619ecbdb795a0e"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_homology:src:homology:src:square_lattice.rs, AuthorityEffect=None, and 7 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=34, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/homology/src/square_lattice.rs",
+            "sha256": "69b2bd95abe513c66a386628210cf8a864b2f3332e4bfd191d619ecbdb795a0e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 34,
+          "file_max_ccn": 9,
+          "file_nloc": 261,
+          "file_total_ccn": 59,
+          "max_nesting": 2,
+          "method_count": 24
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "82069b5624693c79ffdc29c77323aa4ae9f43090b47d0559e1baf60154330762"
+    }
+  ]
+}

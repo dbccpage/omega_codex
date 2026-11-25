@@ -1,0 +1,160 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/ReadyIntake.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/ReadyIntake.lean",
+      "sha256": "a464f4669241f1ac07bc8dc1c4e44ba710006d041a21a975cc980f22b3d9c2a0"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/ReadyIntake.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/ReadyIntake.lean",
+        "sha256": "a464f4669241f1ac07bc8dc1c4e44ba710006d041a21a975cc980f22b3d9c2a0"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/ReadyIntake.lean (118 lines, 5486 bytes): 11 theorems/lemmas, 7 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "OneQuery",
+      "OneQuery.run",
+      "raw_parity_lower",
+      "presented_parity",
+      "basisVector",
+      "overlap",
+      "gramCheck",
+      "half_chirp_bases",
+      "chirp_bases",
+      "phasePoint",
+      "phase_point_completeness",
+      "fourier_phase_points",
+      "onLine",
+      "affine_line_tables",
+      "magic_negativity_conventions",
+      "opposite_overlap_counterexample",
+      "additive_weights_need_not_be_born",
+      "plug",
+      "one_hole"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1421,
+      "original_paths": [
+        "lean4/Reasoning/ReadyIntake.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/ReadyIntake.lean\",\n    \"sha256\": \"a464f4669241f1ac07bc8dc1c4e44ba710006d041a21a975cc980f22b3d9c2a0\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/ReadyIntake.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/ReadyIntake.lean\",\n      \"sha256\": \"a464f4669241f1ac07bc8dc1c4e44ba710006d041a21a975cc980f22b3d9c2a0\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/ReadyIntake.lean (118 lines, 5486 bytes): 11 theorems/lemmas, 7 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"OneQuery\",\n    \"OneQuery.run\",\n    \"raw_parity_lower\",\n    \"presented_parity\",\n    \"basisVector\",\n    \"overlap\",\n    \"gramCheck\",\n    \"half_chirp_bases\",\n    \"chirp_bases\",\n    \"phasePoint\",\n    \"phase_point_completeness\",\n    \"fourier_phase_points\",\n    \"onLine\",\n    \"affine_line_tables\",\n    \"magic_negativity_conventions\",\n    \"opposite_overlap_counterexample\",\n    \"additive_weights_need_not_be_born\",\n    \"plug\",\n    \"one_hole\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/ReadyIntake.lean",
+          "sha256": "a464f4669241f1ac07bc8dc1c4e44ba710006d041a21a975cc980f22b3d9c2a0"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/ReadyIntake.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/ReadyIntake.lean",
+            "sha256": "a464f4669241f1ac07bc8dc1c4e44ba710006d041a21a975cc980f22b3d9c2a0"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/ReadyIntake.lean (118 lines, 5486 bytes): 11 theorems/lemmas, 7 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "OneQuery",
+          "OneQuery.run",
+          "raw_parity_lower",
+          "presented_parity",
+          "basisVector",
+          "overlap",
+          "gramCheck",
+          "half_chirp_bases",
+          "chirp_bases",
+          "phasePoint",
+          "phase_point_completeness",
+          "fourier_phase_points",
+          "onLine",
+          "affine_line_tables",
+          "magic_negativity_conventions",
+          "opposite_overlap_counterexample",
+          "additive_weights_need_not_be_born",
+          "plug",
+          "one_hole"
+        ]
+      },
+      "sha256": "07a27e508a4f695318f57b2346c88a07ca8bda0c6f9d9d8f93423754bde7a6c1"
+    }
+  ],
+  "current_contract": "07a27e508a4f695318f57b2346c88a07ca8bda0c6f9d9d8f93423754bde7a6c1",
+  "current_scoring": "9b2613daa9bf28c117bda841637875ecdc8cd77ab860be2e2fc0648af2aa3096",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1002,
+      "original_paths": [
+        "lean4/Reasoning/ReadyIntake.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/ReadyIntake.lean\",\n    \"sha256\": \"a464f4669241f1ac07bc8dc1c4e44ba710006d041a21a975cc980f22b3d9c2a0\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/ReadyIntake.lean\",\n      \"sha256\": \"a464f4669241f1ac07bc8dc1c4e44ba710006d041a21a975cc980f22b3d9c2a0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 7,\n    \"line_count\": 118,\n    \"size_bytes\": 5486,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 11\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/ReadyIntake.lean",
+          "sha256": "a464f4669241f1ac07bc8dc1c4e44ba710006d041a21a975cc980f22b3d9c2a0"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/ReadyIntake.lean",
+            "sha256": "a464f4669241f1ac07bc8dc1c4e44ba710006d041a21a975cc980f22b3d9c2a0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 7,
+          "line_count": 118,
+          "size_bytes": 5486,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 11
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "9b2613daa9bf28c117bda841637875ecdc8cd77ab860be2e2fc0648af2aa3096"
+    }
+  ]
+}

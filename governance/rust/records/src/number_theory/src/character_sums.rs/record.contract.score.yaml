@@ -1,0 +1,161 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/number_theory/src/character_sums.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/number_theory/src/character_sums.rs",
+      "sha256": "0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/number_theory/src/character_sums.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:number_theory:src:character_sums",
+    "evidence": [
+      {
+        "path": "code/rust/src/number_theory/src/character_sums.rs",
+        "sha256": "0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48"
+      },
+      {
+        "path": "code/rust/src/checks/checks_g07/tests/test_trace_character_gauss.rs",
+        "sha256": "a90841f0713766c0129b4c4c2c94ac25a8b235fa987f4a3c89dff61ced0e8f2a"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/number_theory/src/character_sums.rs in crate engine_number_theory.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CyclotomicField",
+      "additive_character",
+      "linear_character_sum",
+      "quadratic_gauss_sum",
+      "CharacterSumCertificate",
+      "verify_character_sum_identities",
+      "BoundaryRecordaa1a516b",
+      "BoundaryErroraa1a516b"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1515,
+      "original_paths": [
+        "code/rust/src/number_theory/src/character_sums.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/character_sums.rs\",\n    \"sha256\": \"0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/number_theory/src/character_sums.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:number_theory:src:character_sums\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/number_theory/src/character_sums.rs in crate engine_number_theory.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CyclotomicField\",\n    \"additive_character\",\n    \"linear_character_sum\",\n    \"quadratic_gauss_sum\",\n    \"CharacterSumCertificate\",\n    \"verify_character_sum_identities\",\n    \"BoundaryRecordaa1a516b\",\n    \"BoundaryErroraa1a516b\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/character_sums.rs\",\n      \"sha256\": \"0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_trace_character_gauss.rs\",\n      \"sha256\": \"a90841f0713766c0129b4c4c2c94ac25a8b235fa987f4a3c89dff61ced0e8f2a\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/character_sums.rs",
+          "sha256": "0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/number_theory/src/character_sums.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:number_theory:src:character_sums",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/character_sums.rs",
+            "sha256": "0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_trace_character_gauss.rs",
+            "sha256": "a90841f0713766c0129b4c4c2c94ac25a8b235fa987f4a3c89dff61ced0e8f2a"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/number_theory/src/character_sums.rs in crate engine_number_theory.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CyclotomicField",
+          "additive_character",
+          "linear_character_sum",
+          "quadratic_gauss_sum",
+          "CharacterSumCertificate",
+          "verify_character_sum_identities",
+          "BoundaryRecordaa1a516b",
+          "BoundaryErroraa1a516b"
+        ]
+      },
+      "sha256": "63b43cea517b968358031eba3f10f6cbf111b811c7bf896d62f635c13ea468f9"
+    }
+  ],
+  "current_contract": "63b43cea517b968358031eba3f10f6cbf111b811c7bf896d62f635c13ea468f9",
+  "current_scoring": "4f0759f20d9d2ca143e9dca392fbe81f3570a302f77835436ec53c44deb88eb8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1805,
+      "original_paths": [
+        "code/rust/src/number_theory/src/character_sums.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/character_sums.rs\",\n    \"sha256\": \"0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=4) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=15, max_nesting=3 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/character_sums.rs\",\n      \"sha256\": \"0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_trace_character_gauss.rs\",\n      \"sha256\": \"a90841f0713766c0129b4c4c2c94ac25a8b235fa987f4a3c89dff61ced0e8f2a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=195, methods=13, public_symbols=8).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 15,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 195,\n    \"max_nesting\": 3,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 4\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/character_sums.rs",
+          "sha256": "0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=4) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=15, max_nesting=3 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/character_sums.rs",
+            "sha256": "0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_trace_character_gauss.rs",
+            "sha256": "a90841f0713766c0129b4c4c2c94ac25a8b235fa987f4a3c89dff61ced0e8f2a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=195, methods=13, public_symbols=8).",
+        "metrics": {
+          "attributed_external_tests": 4,
+          "cognitive_upper_bound": 15,
+          "file_max_ccn": 8,
+          "file_nloc": 195,
+          "max_nesting": 3,
+          "own_tests": 1
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "4f0759f20d9d2ca143e9dca392fbe81f3570a302f77835436ec53c44deb88eb8"
+    }
+  ]
+}

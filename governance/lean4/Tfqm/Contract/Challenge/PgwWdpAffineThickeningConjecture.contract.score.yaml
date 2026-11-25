@@ -1,0 +1,202 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean",
+      "sha256": "cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwWdpAffineThickeningConjecture",
+    "symbols": [
+      "contract.pgw_wdp_affine_thickening_conjecture."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean at sha256 cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean",
+        "sha256": "cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "097b305950bfc3174dae1d660a4c99c37b1104b636cd8d826d24a1172cc70460",
+      "bytes": 1413,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pgw_wdp_affine_thickening_conjecture.lean",
+          "sha256": "cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/pgw_wdp_affine_thickening_conjecture",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pgw_wdp_affine_thickening_conjecture.«WitnessedDifference.WdpBatch6.thickened_affine_cell_soundness»",
+          "contract.pgw_wdp_affine_thickening_conjecture.«WitnessedDifference.WdpBatch6.thickened_affine_boundary_abstains»",
+          "contract.pgw_wdp_affine_thickening_conjecture.«WitnessedDifference.WdpBatch6.thickened_affine_no_false_verdict»",
+          "contract.pgw_wdp_affine_thickening_conjecture.«WitnessedDifference.WdpBatch6.thickened_fiber_not_singleton»",
+          "contract.pgw_wdp_affine_thickening_conjecture.«WitnessedDifference.WdpBatch6.thickened_affine_dyadic_covering_bound»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pgw_wdp_affine_thickening_conjecture.lean\",\n    \"sha256\": \"cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/pgw_wdp_affine_thickening_conjecture\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pgw_wdp_affine_thickening_conjecture.«WitnessedDifference.WdpBatch6.thickened_affine_cell_soundness»\",\n    \"contract.pgw_wdp_affine_thickening_conjecture.«WitnessedDifference.WdpBatch6.thickened_affine_boundary_abstains»\",\n    \"contract.pgw_wdp_affine_thickening_conjecture.«WitnessedDifference.WdpBatch6.thickened_affine_no_false_verdict»\",\n    \"contract.pgw_wdp_affine_thickening_conjecture.«WitnessedDifference.WdpBatch6.thickened_fiber_not_singleton»\",\n    \"contract.pgw_wdp_affine_thickening_conjecture.«WitnessedDifference.WdpBatch6.thickened_affine_dyadic_covering_bound»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pgw_wdp_affine_thickening_conjecture.lean"
+      ]
+    },
+    {
+      "sha256": "40aaa244ad57727a78bcf8431cee67448f92f81b44d84bb09575d88b3aec4766",
+      "bytes": 1233,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean",
+          "sha256": "cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwWdpAffineThickeningConjecture",
+        "symbols": [
+          "contract.pgw_wdp_affine_thickening_conjecture."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean at sha256 cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean",
+            "sha256": "cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean\",\n    \"sha256\": \"cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwWdpAffineThickeningConjecture\",\n  \"symbols\": [\n    \"contract.pgw_wdp_affine_thickening_conjecture.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean at sha256 cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean\",\n      \"sha256\": \"cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean"
+      ]
+    }
+  ],
+  "current_contract": "40aaa244ad57727a78bcf8431cee67448f92f81b44d84bb09575d88b3aec4766",
+  "current_scoring": "1be984482da29062487ea66fb6ad5da362d037b4d1d3e5d7633afb7959a45416",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "f0ae7c3feb68dffd5cbab4cdd61b841f22c1c033ad83e5c79e3512ae242dc2e3",
+      "bytes": 871,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pgw_wdp_affine_thickening_conjecture.lean",
+          "sha256": "cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 48,
+          "size_bytes": 2431,
+          "sorry_count": 5,
+          "theorem_count": 5
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pgw_wdp_affine_thickening_conjecture.lean\",\n    \"sha256\": \"cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 48,\n    \"size_bytes\": 2431,\n    \"sorry_count\": 5,\n    \"theorem_count\": 5\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pgw_wdp_affine_thickening_conjecture.lean"
+      ]
+    },
+    {
+      "sha256": "1be984482da29062487ea66fb6ad5da362d037b4d1d3e5d7633afb7959a45416",
+      "bytes": 1260,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean",
+          "sha256": "cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 48,
+          "size_bytes": 2431,
+          "theorem_count": 5,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean",
+            "sha256": "cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean\",\n    \"sha256\": \"cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 48,\n    \"size_bytes\": 2431,\n    \"theorem_count\": 5,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean\",\n      \"sha256\": \"cbcfb6251aeaa59053e0b2e634b0901e6b5d05ceb451531a48f0757114f1cab9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgwWdpAffineThickeningConjecture.lean"
+      ]
+    }
+  ]
+}

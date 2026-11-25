@@ -1,0 +1,157 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/turns.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/turns.rs",
+      "sha256": "5e3077f7da4ddbb11916be4eb812b35b20ddbcbcc45c2df6eaf08c212db275a3"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-turns.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Stored model turns, read and judged by the host: failures from runs, trials from fair pairs. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha256",
+      "turn",
+      "total",
+      "witnessed",
+      "case_name",
+      "a_stored_turn_the_judge_rejects_becomes_a_failure_named_after_its_case",
+      "a_case_is_named_by_its_checker_and_integers_not_by_how_they_are_written",
+      "a_full_slot_reply_is_judged_on_its_task_result_and_keeps_its_ddc_word",
+      "an_answer_that_is_not_an_object_is_judged_as_written",
+      "a_turn_the_host_cannot_judge_is_refused",
+      "record",
+      "proposed",
+      "text",
+      "seed",
+      "pair",
+      "scored",
+      "a_rule_is_admitted_on_a_trial_the_host_scored_from_fair_pairs",
+      "a_turn_without_an_answer_is_wrong_and_a_broken_clean_case_is_counted",
+      "a_trial_on_the_case_the_rule_came_from_is_refused_by_the_ledger",
+      "a_pair_that_is_not_fair_is_refused",
+      "the_baseline_carries_the_admitted_rules_and_an_admitted_rule_is_not_retried",
+      "an_edited_ledger_or_an_open_request_is_refused"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1886,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/turns.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/turns.rs\",\n    \"sha256\": \"5e3077f7da4ddbb11916be4eb812b35b20ddbcbcc45c2df6eaf08c212db275a3\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-turns.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Stored model turns, read and judged by the host: failures from runs, trials from fair pairs. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha256\",\n    \"turn\",\n    \"total\",\n    \"witnessed\",\n    \"case_name\",\n    \"a_stored_turn_the_judge_rejects_becomes_a_failure_named_after_its_case\",\n    \"a_case_is_named_by_its_checker_and_integers_not_by_how_they_are_written\",\n    \"a_full_slot_reply_is_judged_on_its_task_result_and_keeps_its_ddc_word\",\n    \"an_answer_that_is_not_an_object_is_judged_as_written\",\n    \"a_turn_the_host_cannot_judge_is_refused\",\n    \"record\",\n    \"proposed\",\n    \"text\",\n    \"seed\",\n    \"pair\",\n    \"scored\",\n    \"a_rule_is_admitted_on_a_trial_the_host_scored_from_fair_pairs\",\n    \"a_turn_without_an_answer_is_wrong_and_a_broken_clean_case_is_counted\",\n    \"a_trial_on_the_case_the_rule_came_from_is_refused_by_the_ledger\",\n    \"a_pair_that_is_not_fair_is_refused\",\n    \"the_baseline_carries_the_admitted_rules_and_an_admitted_rule_is_not_retried\",\n    \"an_edited_ledger_or_an_open_request_is_refused\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/turns.rs",
+          "sha256": "5e3077f7da4ddbb11916be4eb812b35b20ddbcbcc45c2df6eaf08c212db275a3"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-turns.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Stored model turns, read and judged by the host: failures from runs, trials from fair pairs. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha256",
+          "turn",
+          "total",
+          "witnessed",
+          "case_name",
+          "a_stored_turn_the_judge_rejects_becomes_a_failure_named_after_its_case",
+          "a_case_is_named_by_its_checker_and_integers_not_by_how_they_are_written",
+          "a_full_slot_reply_is_judged_on_its_task_result_and_keeps_its_ddc_word",
+          "an_answer_that_is_not_an_object_is_judged_as_written",
+          "a_turn_the_host_cannot_judge_is_refused",
+          "record",
+          "proposed",
+          "text",
+          "seed",
+          "pair",
+          "scored",
+          "a_rule_is_admitted_on_a_trial_the_host_scored_from_fair_pairs",
+          "a_turn_without_an_answer_is_wrong_and_a_broken_clean_case_is_counted",
+          "a_trial_on_the_case_the_rule_came_from_is_refused_by_the_ledger",
+          "a_pair_that_is_not_fair_is_refused",
+          "the_baseline_carries_the_admitted_rules_and_an_admitted_rule_is_not_retried",
+          "an_edited_ledger_or_an_open_request_is_refused"
+        ]
+      },
+      "sha256": "57ee6029085f36e1b03dcb7a1908e8b0a5fcf4458d770aa2bf6fd3a308899ddf"
+    }
+  ],
+  "current_contract": "57ee6029085f36e1b03dcb7a1908e8b0a5fcf4458d770aa2bf6fd3a308899ddf",
+  "current_scoring": "a1efbcd7a950bbf2e3083db38ef79b27e2276fb5800aa4125b671e76d04faac6",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1522,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/turns.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/turns.rs\",\n    \"sha256\": \"5e3077f7da4ddbb11916be4eb812b35b20ddbcbcc45c2df6eaf08c212db275a3\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=11 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=3, cognitive_upper_bound=1, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/turns.rs\",\n      \"sha256\": \"5e3077f7da4ddbb11916be4eb812b35b20ddbcbcc45c2df6eaf08c212db275a3\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 3\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/turns.rs",
+          "sha256": "5e3077f7da4ddbb11916be4eb812b35b20ddbcbcc45c2df6eaf08c212db275a3"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=11 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=3, cognitive_upper_bound=1, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/turns.rs",
+            "sha256": "5e3077f7da4ddbb11916be4eb812b35b20ddbcbcc45c2df6eaf08c212db275a3"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 3
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "a1efbcd7a950bbf2e3083db38ef79b27e2276fb5800aa4125b671e76d04faac6"
+    }
+  ]
+}

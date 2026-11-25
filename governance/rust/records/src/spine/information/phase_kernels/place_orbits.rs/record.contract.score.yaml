@@ -1,0 +1,119 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/phase_kernels/place_orbits.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/phase_kernels/place_orbits.rs",
+      "sha256": "0c63d04f4b351ea592089d040af399f31333bd30a0c5360cbff87611da2ab0fe"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-place_orbits.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Canonical representatives of mass-preserving, self-composing kernels on prime fields. The equivalence uses one permutation of the sites, diagonal conjugation and a global phase.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "representative",
+      "visit_representatives",
+      "prime",
+      "next_permutation",
+      "normalize",
+      "visit_profiles",
+      "visit_rows"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1222,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_kernels/place_orbits.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_kernels/place_orbits.rs\",\n    \"sha256\": \"0c63d04f4b351ea592089d040af399f31333bd30a0c5360cbff87611da2ab0fe\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-place_orbits.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Canonical representatives of mass-preserving, self-composing kernels on prime fields. The equivalence uses one permutation of the sites, diagonal conjugation and a global phase.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"representative\",\n    \"visit_representatives\",\n    \"prime\",\n    \"next_permutation\",\n    \"normalize\",\n    \"visit_profiles\",\n    \"visit_rows\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_kernels/place_orbits.rs",
+          "sha256": "0c63d04f4b351ea592089d040af399f31333bd30a0c5360cbff87611da2ab0fe"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-place_orbits.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Canonical representatives of mass-preserving, self-composing kernels on prime fields. The equivalence uses one permutation of the sites, diagonal conjugation and a global phase.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "representative",
+          "visit_representatives",
+          "prime",
+          "next_permutation",
+          "normalize",
+          "visit_profiles",
+          "visit_rows"
+        ]
+      },
+      "sha256": "9699638e67fb76d7da43e520cfec5c8c461a5f43d25d6d02288478e574680811"
+    }
+  ],
+  "current_contract": "9699638e67fb76d7da43e520cfec5c8c461a5f43d25d6d02288478e574680811",
+  "current_scoring": "bbf1e729cf5a34da4bddcda501ff4cbf776c91dbd481fdd6d70d59d71a167983",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1287,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_kernels/place_orbits.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_kernels/place_orbits.rs\",\n    \"sha256\": \"0c63d04f4b351ea592089d040af399f31333bd30a0c5360cbff87611da2ab0fe\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Non-test Rust source contains prod_unwrap_count=1, prod_panic_count=0 (SCORING.md s3.3 E).\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=20, max_nesting=4 -> B.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_kernels/place_orbits.rs",
+          "sha256": "0c63d04f4b351ea592089d040af399f31333bd30a0c5360cbff87611da2ab0fe"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Non-test Rust source contains prod_unwrap_count=1, prod_panic_count=0 (SCORING.md s3.3 E).",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=20, max_nesting=4 -> B."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "E",
+          "G5": "B"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "bbf1e729cf5a34da4bddcda501ff4cbf776c91dbd481fdd6d70d59d71a167983"
+    }
+  ]
+}

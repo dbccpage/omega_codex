@@ -1,0 +1,148 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs",
+      "sha256": "0d4775d571bf254d0ec27776168ba73632f60c331fb16e9bccf6ce628be96b00"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:omega_chemistry:src:sciences:chemistry:src:quantum_chemistry_chain.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs and live SHA-256 0d4775d571bf254d0ec27776168ba73632f60c331fb16e9bccf6ce628be96b00.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs in crate omega_chemistry.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AtomicOrbital",
+      "build_minimal_basis",
+      "sto_overlap",
+      "sto_kinetic",
+      "sto_nuclear_attraction",
+      "build_matrices",
+      "ScfResult",
+      "solve_generalized_eigenproblem",
+      "fermion_exchange_sign",
+      "slater_overlap",
+      "run_scf",
+      "composition_proof",
+      "BoundaryRecord6e338dc5",
+      "BoundaryError6e338dc5"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1450,
+      "original_paths": [
+        "code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs\",\n    \"sha256\": \"0d4775d571bf254d0ec27776168ba73632f60c331fb16e9bccf6ce628be96b00\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_chemistry:src:sciences:chemistry:src:quantum_chemistry_chain.rs\",\n  \"purpose\": \"Rust source module code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs in crate omega_chemistry.\",\n  \"symbols\": [\n    \"AtomicOrbital\",\n    \"build_minimal_basis\",\n    \"sto_overlap\",\n    \"sto_kinetic\",\n    \"sto_nuclear_attraction\",\n    \"build_matrices\",\n    \"ScfResult\",\n    \"solve_generalized_eigenproblem\",\n    \"fermion_exchange_sign\",\n    \"slater_overlap\",\n    \"run_scf\",\n    \"composition_proof\",\n    \"BoundaryRecord6e338dc5\",\n    \"BoundaryError6e338dc5\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs and live SHA-256 0d4775d571bf254d0ec27776168ba73632f60c331fb16e9bccf6ce628be96b00.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs",
+          "sha256": "0d4775d571bf254d0ec27776168ba73632f60c331fb16e9bccf6ce628be96b00"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_chemistry:src:sciences:chemistry:src:quantum_chemistry_chain.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs and live SHA-256 0d4775d571bf254d0ec27776168ba73632f60c331fb16e9bccf6ce628be96b00.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs in crate omega_chemistry.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AtomicOrbital",
+          "build_minimal_basis",
+          "sto_overlap",
+          "sto_kinetic",
+          "sto_nuclear_attraction",
+          "build_matrices",
+          "ScfResult",
+          "solve_generalized_eigenproblem",
+          "fermion_exchange_sign",
+          "slater_overlap",
+          "run_scf",
+          "composition_proof",
+          "BoundaryRecord6e338dc5",
+          "BoundaryError6e338dc5"
+        ]
+      },
+      "sha256": "c9717a4bf055cdff99f4c613e617656d39fe1497bcb162afc110570a0a48528d"
+    }
+  ],
+  "current_contract": "c9717a4bf055cdff99f4c613e617656d39fe1497bcb162afc110570a0a48528d",
+  "current_scoring": "a54d2eaaef6e0ab0d694064d945d61f893ba98bea6300ef5c61e6efc8cf96555",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1895,
+      "original_paths": [
+        "code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs\",\n    \"sha256\": \"0d4775d571bf254d0ec27776168ba73632f60c331fb16e9bccf6ce628be96b00\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Numerical\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_chemistry:src:sciences:chemistry:src:quantum_chemistry_chain.rs, AuthorityEffect=None, and 14 extracted symbols.\",\n    \"G2\": \"Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=14, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=14, cognitive_upper_bound=91, max_nesting=3 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 827,\n    \"file_total_ccn\": 117,\n    \"file_max_ccn\": 14,\n    \"cognitive_upper_bound\": 91,\n    \"max_nesting\": 3,\n    \"method_count\": 46\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs\",\n      \"sha256\": \"0d4775d571bf254d0ec27776168ba73632f60c331fb16e9bccf6ce628be96b00\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs",
+          "sha256": "0d4775d571bf254d0ec27776168ba73632f60c331fb16e9bccf6ce628be96b00"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_chemistry:src:sciences:chemistry:src:quantum_chemistry_chain.rs, AuthorityEffect=None, and 14 extracted symbols.",
+          "G2": "Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=14, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=14, cognitive_upper_bound=91, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/sciences/chemistry/src/quantum_chemistry_chain.rs",
+            "sha256": "0d4775d571bf254d0ec27776168ba73632f60c331fb16e9bccf6ce628be96b00"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 91,
+          "file_max_ccn": 14,
+          "file_nloc": 827,
+          "file_total_ccn": 117,
+          "max_nesting": 3,
+          "method_count": 46
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a54d2eaaef6e0ab0d694064d945d61f893ba98bea6300ef5c61e6efc8cf96555"
+    }
+  ]
+}

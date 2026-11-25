@@ -1,0 +1,139 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/functional/src/projection_leakage.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/functional/src/projection_leakage.rs",
+      "sha256": "c16d70da79f730de92c5cdd6fedc3669729b3f30732118b89c9a79009c176bb3"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/functional/src/projection_leakage.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:functional:src:projection_leakage",
+    "evidence": [
+      {
+        "path": "code/rust/src/functional/src/projection_leakage.rs",
+        "sha256": "c16d70da79f730de92c5cdd6fedc3669729b3f30732118b89c9a79009c176bb3"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Exact first-order leakage for declared rational idempotents and a generator. t ||(I-P) G P||_1 bounds the operator leakage of the Euler step, not the finite-time exponential without an additional remainder estimate. In particular a nonzero G^2 can contribute a nonzero t^2/2 term. Matrix arithmetic b",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ProjectionLeakageError",
+      "ProjectionLeakage",
+      "evaluate_projection_leakage"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1401,
+      "original_paths": [
+        "code/rust/src/functional/src/projection_leakage.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/functional/src/projection_leakage.rs\",\n    \"sha256\": \"c16d70da79f730de92c5cdd6fedc3669729b3f30732118b89c9a79009c176bb3\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/functional/src/projection_leakage.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:functional:src:projection_leakage\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact first-order leakage for declared rational idempotents and a generator. t ||(I-P) G P||_1 bounds the operator leakage of the Euler step, not the finite-time exponential without an additional remainder estimate. In particular a nonzero G^2 can contribute a nonzero t^2/2 term. Matrix arithmetic b\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ProjectionLeakageError\",\n    \"ProjectionLeakage\",\n    \"evaluate_projection_leakage\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/functional/src/projection_leakage.rs\",\n      \"sha256\": \"c16d70da79f730de92c5cdd6fedc3669729b3f30732118b89c9a79009c176bb3\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/functional/src/projection_leakage.rs",
+          "sha256": "c16d70da79f730de92c5cdd6fedc3669729b3f30732118b89c9a79009c176bb3"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/functional/src/projection_leakage.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:functional:src:projection_leakage",
+        "evidence": [
+          {
+            "path": "code/rust/src/functional/src/projection_leakage.rs",
+            "sha256": "c16d70da79f730de92c5cdd6fedc3669729b3f30732118b89c9a79009c176bb3"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact first-order leakage for declared rational idempotents and a generator. t ||(I-P) G P||_1 bounds the operator leakage of the Euler step, not the finite-time exponential without an additional remainder estimate. In particular a nonzero G^2 can contribute a nonzero t^2/2 term. Matrix arithmetic b",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ProjectionLeakageError",
+          "ProjectionLeakage",
+          "evaluate_projection_leakage"
+        ]
+      },
+      "sha256": "c2dd4eebeeac32fedcfa55df28ee17b03a8305f2118c00697484a944e9f345dd"
+    }
+  ],
+  "current_contract": "c2dd4eebeeac32fedcfa55df28ee17b03a8305f2118c00697484a944e9f345dd",
+  "current_scoring": "3aaf25e87d87ff9f80ceb2f5006a22d32caa810ab68a4196f252a82eb47c60ab",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1627,
+      "original_paths": [
+        "code/rust/src/functional/src/projection_leakage.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/functional/src/projection_leakage.rs\",\n    \"sha256\": \"c16d70da79f730de92c5cdd6fedc3669729b3f30732118b89c9a79009c176bb3\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=14, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/functional/src/projection_leakage.rs\",\n      \"sha256\": \"c16d70da79f730de92c5cdd6fedc3669729b3f30732118b89c9a79009c176bb3\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=163, methods=8, public_symbols=3).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 14,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 163,\n    \"max_nesting\": 2,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/functional/src/projection_leakage.rs",
+          "sha256": "c16d70da79f730de92c5cdd6fedc3669729b3f30732118b89c9a79009c176bb3"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=14, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/functional/src/projection_leakage.rs",
+            "sha256": "c16d70da79f730de92c5cdd6fedc3669729b3f30732118b89c9a79009c176bb3"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=163, methods=8, public_symbols=3).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 14,
+          "file_max_ccn": 9,
+          "file_nloc": 163,
+          "max_nesting": 2,
+          "own_tests": 1
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "3aaf25e87d87ff9f80ceb2f5006a22d32caa810ab68a4196f252a82eb47c60ab"
+    }
+  ]
+}

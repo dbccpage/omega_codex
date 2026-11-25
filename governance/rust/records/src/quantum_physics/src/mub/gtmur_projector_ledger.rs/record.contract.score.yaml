@@ -1,0 +1,132 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs",
+      "sha256": "6d4166f58770ef9baeffd6b0b02cbab39ee935f03ff7d98201986efda4c95746"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:gtmur_projector_ledger.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs and live SHA-256 6d4166f58770ef9baeffd6b0b02cbab39ee935f03ff7d98201986efda4c95746.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Finite CODA-MUR loss ledger for the characteristic-two projector path. This module audits the representation changes Weyl board -> spectral counts -> symbolic projector algebra -> Hilbert matrices. It checks that the sampled characteristic-",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "GtmurProjectorLedgerStatus",
+      "GtmurProjectorLedgerReport",
+      "verify_current_gtmur_projector_ledgers",
+      "verify_gtmur_projector_ledger",
+      "BoundaryRecordc47069e6",
+      "BoundaryErrorc47069e6"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1456,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs\",\n    \"sha256\": \"6d4166f58770ef9baeffd6b0b02cbab39ee935f03ff7d98201986efda4c95746\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:gtmur_projector_ledger.rs\",\n  \"purpose\": \"Finite CODA-MUR loss ledger for the characteristic-two projector path. This module audits the representation changes Weyl board -> spectral counts -> symbolic projector algebra -> Hilbert matrices. It checks that the sampled characteristic-\",\n  \"symbols\": [\n    \"GtmurProjectorLedgerStatus\",\n    \"GtmurProjectorLedgerReport\",\n    \"verify_current_gtmur_projector_ledgers\",\n    \"verify_gtmur_projector_ledger\",\n    \"BoundaryRecordc47069e6\",\n    \"BoundaryErrorc47069e6\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs and live SHA-256 6d4166f58770ef9baeffd6b0b02cbab39ee935f03ff7d98201986efda4c95746.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs",
+          "sha256": "6d4166f58770ef9baeffd6b0b02cbab39ee935f03ff7d98201986efda4c95746"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:gtmur_projector_ledger.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs and live SHA-256 6d4166f58770ef9baeffd6b0b02cbab39ee935f03ff7d98201986efda4c95746.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Finite CODA-MUR loss ledger for the characteristic-two projector path. This module audits the representation changes Weyl board -> spectral counts -> symbolic projector algebra -> Hilbert matrices. It checks that the sampled characteristic-",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GtmurProjectorLedgerStatus",
+          "GtmurProjectorLedgerReport",
+          "verify_current_gtmur_projector_ledgers",
+          "verify_gtmur_projector_ledger",
+          "BoundaryRecordc47069e6",
+          "BoundaryErrorc47069e6"
+        ]
+      },
+      "sha256": "bf8f4f5c7629572ff22a4b8a26395fa2f6b195ba3aac60fb3baa091f1eb434d4"
+    }
+  ],
+  "current_contract": "bf8f4f5c7629572ff22a4b8a26395fa2f6b195ba3aac60fb3baa091f1eb434d4",
+  "current_scoring": "c436fe3834bb1be3324b3aaecd768b377048d1b23cd26d5e412112c9baf3a422",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1891,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs\",\n    \"sha256\": \"6d4166f58770ef9baeffd6b0b02cbab39ee935f03ff7d98201986efda4c95746\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:gtmur_projector_ledger.rs, AuthorityEffect=None, and 6 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=30, max_nesting=2 -> D.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 472,\n    \"file_total_ccn\": 52,\n    \"file_max_ccn\": 10,\n    \"cognitive_upper_bound\": 30,\n    \"max_nesting\": 2,\n    \"method_count\": 19\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs\",\n      \"sha256\": \"6d4166f58770ef9baeffd6b0b02cbab39ee935f03ff7d98201986efda4c95746\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs",
+          "sha256": "6d4166f58770ef9baeffd6b0b02cbab39ee935f03ff7d98201986efda4c95746"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:gtmur_projector_ledger.rs, AuthorityEffect=None, and 6 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=30, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/mub/gtmur_projector_ledger.rs",
+            "sha256": "6d4166f58770ef9baeffd6b0b02cbab39ee935f03ff7d98201986efda4c95746"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 30,
+          "file_max_ccn": 10,
+          "file_nloc": 472,
+          "file_total_ccn": 52,
+          "max_nesting": 2,
+          "method_count": 19
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "c436fe3834bb1be3324b3aaecd768b377048d1b23cd26d5e412112c9baf3a422"
+    }
+  ]
+}

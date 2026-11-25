@@ -3,40 +3,29 @@
   "artifact": "code/rust/src/holonomy/laplacian.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/holonomy/laplacian.rs",
-      "sha256": "0da4394afdfef80c3ec31a752f63b3f381ca9fa7bb623d551cd3dee63b43d4b5"
+      "sha256": "8615b8ca1ce35c28bde7b70d5f8a8bbce381300fd74862454b2961f16650539f"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/holonomy/laplacian.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/holonomy/laplacian.rs",
-        "sha256": "0da4394afdfef80c3ec31a752f63b3f381ca9fa7bb623d551cd3dee63b43d4b5"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:source:src:holonomy:laplacian",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Discrete connection Laplacian Delta_U = D - A_U and spectral verification. AuthorityEffect: None. Governing Rule: RULE[user_global] (Hermiticity, PSD quadratic form, Zero-Float Law).",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "0da4394afdfef80c3ec31a752f63b3f381ca9fa7bb623d551cd3dee63b43d4b5",
-    "subject": "code/rust/src/holonomy/laplacian.rs"
+    "symbols": [
+      "ConnectionLaplacian",
+      "RealDiagonal",
+      "PerturbationCertificate",
+      "compute_connection_laplacian"
+    ]
   },
   "contract_history": [
     {
@@ -940,10 +929,43 @@
         "subject": "code/rust/src/holonomy/laplacian.rs"
       },
       "sha256": "043f3727fce05f66c64ce022f59938ae546f696c7fd671163be45d1b5288321e"
+    },
+    {
+      "bytes": 1078,
+      "original_paths": [
+        "code/rust/src/holonomy/laplacian.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/laplacian.rs\",\n    \"sha256\": \"8615b8ca1ce35c28bde7b70d5f8a8bbce381300fd74862454b2961f16650539f\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/holonomy/laplacian.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:holonomy:laplacian\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Discrete connection Laplacian Delta_U = D - A_U and spectral verification. AuthorityEffect: None. Governing Rule: RULE[user_global] (Hermiticity, PSD quadratic form, Zero-Float Law).\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ConnectionLaplacian\",\n    \"RealDiagonal\",\n    \"PerturbationCertificate\",\n    \"compute_connection_laplacian\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/laplacian.rs",
+          "sha256": "8615b8ca1ce35c28bde7b70d5f8a8bbce381300fd74862454b2961f16650539f"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/holonomy/laplacian.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:holonomy:laplacian",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Discrete connection Laplacian Delta_U = D - A_U and spectral verification. AuthorityEffect: None. Governing Rule: RULE[user_global] (Hermiticity, PSD quadratic form, Zero-Float Law).",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ConnectionLaplacian",
+          "RealDiagonal",
+          "PerturbationCertificate",
+          "compute_connection_laplacian"
+        ]
+      },
+      "sha256": "75d35aa2d84a6ff810ffd9eea7e54231d61df661e3c3e73a79b9f85bc189af68"
     }
   ],
-  "current_contract": "043f3727fce05f66c64ce022f59938ae546f696c7fd671163be45d1b5288321e",
-  "current_scoring": "545887b5339e0995cf0a1f3331ae6c4b8698781d1c74dbfd8c7c5fba52e668cf",
+  "current_contract": "75d35aa2d84a6ff810ffd9eea7e54231d61df661e3c3e73a79b9f85bc189af68",
+  "current_scoring": "99fa4a6efe3704c99d9a16405089b46cc044fe970e1083a600c77fa4e9361696",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/holonomy/laplacian.rs.contract.yaml": "6e02cbd65e7b2fcbfef19523991e91d05e82280bc44d833726741df9d9bf9de8",
@@ -2710,6 +2732,58 @@
         "score_token": null
       },
       "sha256": "545887b5339e0995cf0a1f3331ae6c4b8698781d1c74dbfd8c7c5fba52e668cf"
+    },
+    {
+      "bytes": 1436,
+      "original_paths": [
+        "code/rust/src/holonomy/laplacian.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/laplacian.rs\",\n    \"sha256\": \"8615b8ca1ce35c28bde7b70d5f8a8bbce381300fd74862454b2961f16650539f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=17, cognitive_upper_bound=55, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=265, methods=16, public_symbols=4).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 55,\n    \"file_max_ccn\": 17,\n    \"file_nloc\": 265,\n    \"max_nesting\": 5,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/laplacian.rs",
+          "sha256": "8615b8ca1ce35c28bde7b70d5f8a8bbce381300fd74862454b2961f16650539f"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=17, cognitive_upper_bound=55, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=265, methods=16, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 55,
+          "file_max_ccn": 17,
+          "file_nloc": 265,
+          "max_nesting": 5,
+          "own_tests": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "99fa4a6efe3704c99d9a16405089b46cc044fe970e1083a600c77fa4e9361696"
     }
   ]
 }

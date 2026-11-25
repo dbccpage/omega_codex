@@ -1,0 +1,242 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/authority.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/authority.rs",
+      "sha256": "f88ecaa13c328b9bb2c9916f04d1e7edc327d904f2ba0c1bb0ec5ba9b52d51c6"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-authority.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Authority effect and level types for the Omega Tower firewall. # Authority Non-Construction (firewall) Authority is produced ONLY by terminalized finite descent through the declared pipeline `...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "EvidenceStatus",
+      "NormativeEffect",
+      "OperationalEffect",
+      "ImplementationState",
+      "ReleaseAuthority",
+      "AuthorityTerminal",
+      "AuthorityRefusal",
+      "DescentWitness",
+      "CertifiedAuthority",
+      "AuthorityEffect",
+      "AuthorityLevel",
+      "RefusalSource",
+      "ScopedNegativeTerminal",
+      "ResidualTerminal",
+      "Outcome",
+      "AuthorityGuards",
+      "IsAuth",
+      "authority_from_outcome_f13",
+      "from_verified_replay",
+      "terminal",
+      "descent_ref",
+      "replay_hash",
+      "try_from",
+      "certify",
+      "witness",
+      "is_auth",
+      "is_none",
+      "is_certified",
+      "level",
+      "is_sealed_residual",
+      "is_anomalon",
+      "authority_terminal",
+      "is_refused",
+      "is_scoped_negative",
+      "scoped_negative",
+      "is_residual",
+      "residual",
+      "all_hold",
+      "decide",
+      "guards",
+      "evidence",
+      "valid_witness",
+      "valid_evidence",
+      "valid_is_auth",
+      "certify_requires_nonempty_replay_hash",
+      "certify_requires_nonempty_descent_ref",
+      "certify_rejects_terminal_mismatch",
+      "certify_accepts_matching_witness",
+      "certified_effect_requires_a_certified_authority",
+      "forged_certified_json_with_empty_hash_fails_to_deserialize",
+      "forged_certified_json_omitting_is_auth_fails_to_deserialize",
+      "forged_witness_json_with_empty_hash_fails_to_deserialize",
+      "refusal_outcome_never_yields_a_terminal",
+      "refusal_plus_valid_witness_is_still_not_authority",
+      "terminal_needs_a_witness_to_become_authority",
+      "is_auth_decides_true_only_when_all_seven_guards_hold",
+      "f13_bridge_requires_is_auth_token",
+      "f13_bridge_needs_a_witness_even_with_is_auth",
+      "f13_bridge_rejects_is_auth_for_a_different_terminal",
+      "f13_bridge_refusal_never_authorizes_even_with_witness_and_is_auth",
+      "authority_effect_projects_onto_the_canonical_lattice",
+      "scoped_negative_is_a_terminal_but_neither_authority_nor_refusal",
+      "residual_is_a_terminal_but_neither_authority_nor_refusal",
+      "the_four_arms_are_mutually_exclusive"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3077,
+      "original_paths": [
+        "code/rust/src/core/types/src/authority.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/authority.rs\",\n    \"sha256\": \"f88ecaa13c328b9bb2c9916f04d1e7edc327d904f2ba0c1bb0ec5ba9b52d51c6\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-authority.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Authority effect and level types for the Omega Tower firewall. # Authority Non-Construction (firewall) Authority is produced ONLY by terminalized finite descent through the declared pipeline `...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"EvidenceStatus\",\n    \"NormativeEffect\",\n    \"OperationalEffect\",\n    \"ImplementationState\",\n    \"ReleaseAuthority\",\n    \"AuthorityTerminal\",\n    \"AuthorityRefusal\",\n    \"DescentWitness\",\n    \"CertifiedAuthority\",\n    \"AuthorityEffect\",\n    \"AuthorityLevel\",\n    \"RefusalSource\",\n    \"ScopedNegativeTerminal\",\n    \"ResidualTerminal\",\n    \"Outcome\",\n    \"AuthorityGuards\",\n    \"IsAuth\",\n    \"authority_from_outcome_f13\",\n    \"from_verified_replay\",\n    \"terminal\",\n    \"descent_ref\",\n    \"replay_hash\",\n    \"try_from\",\n    \"certify\",\n    \"witness\",\n    \"is_auth\",\n    \"is_none\",\n    \"is_certified\",\n    \"level\",\n    \"is_sealed_residual\",\n    \"is_anomalon\",\n    \"authority_terminal\",\n    \"is_refused\",\n    \"is_scoped_negative\",\n    \"scoped_negative\",\n    \"is_residual\",\n    \"residual\",\n    \"all_hold\",\n    \"decide\",\n    \"guards\",\n    \"evidence\",\n    \"valid_witness\",\n    \"valid_evidence\",\n    \"valid_is_auth\",\n    \"certify_requires_nonempty_replay_hash\",\n    \"certify_requires_nonempty_descent_ref\",\n    \"certify_rejects_terminal_mismatch\",\n    \"certify_accepts_matching_witness\",\n    \"certified_effect_requires_a_certified_authority\",\n    \"forged_certified_json_with_empty_hash_fails_to_deserialize\",\n    \"forged_certified_json_omitting_is_auth_fails_to_deserialize\",\n    \"forged_witness_json_with_empty_hash_fails_to_deserialize\",\n    \"refusal_outcome_never_yields_a_terminal\",\n    \"refusal_plus_valid_witness_is_still_not_authority\",\n    \"terminal_needs_a_witness_to_become_authority\",\n    \"is_auth_decides_true_only_when_all_seven_guards_hold\",\n    \"f13_bridge_requires_is_auth_token\",\n    \"f13_bridge_needs_a_witness_even_with_is_auth\",\n    \"f13_bridge_rejects_is_auth_for_a_different_terminal\",\n    \"f13_bridge_refusal_never_authorizes_even_with_witness_and_is_auth\",\n    \"authority_effect_projects_onto_the_canonical_lattice\",\n    \"scoped_negative_is_a_terminal_but_neither_authority_nor_refusal\",\n    \"residual_is_a_terminal_but_neither_authority_nor_refusal\",\n    \"the_four_arms_are_mutually_exclusive\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/authority.rs",
+          "sha256": "f88ecaa13c328b9bb2c9916f04d1e7edc327d904f2ba0c1bb0ec5ba9b52d51c6"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-authority.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Authority effect and level types for the Omega Tower firewall. # Authority Non-Construction (firewall) Authority is produced ONLY by terminalized finite descent through the declared pipeline `...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "EvidenceStatus",
+          "NormativeEffect",
+          "OperationalEffect",
+          "ImplementationState",
+          "ReleaseAuthority",
+          "AuthorityTerminal",
+          "AuthorityRefusal",
+          "DescentWitness",
+          "CertifiedAuthority",
+          "AuthorityEffect",
+          "AuthorityLevel",
+          "RefusalSource",
+          "ScopedNegativeTerminal",
+          "ResidualTerminal",
+          "Outcome",
+          "AuthorityGuards",
+          "IsAuth",
+          "authority_from_outcome_f13",
+          "from_verified_replay",
+          "terminal",
+          "descent_ref",
+          "replay_hash",
+          "try_from",
+          "certify",
+          "witness",
+          "is_auth",
+          "is_none",
+          "is_certified",
+          "level",
+          "is_sealed_residual",
+          "is_anomalon",
+          "authority_terminal",
+          "is_refused",
+          "is_scoped_negative",
+          "scoped_negative",
+          "is_residual",
+          "residual",
+          "all_hold",
+          "decide",
+          "guards",
+          "evidence",
+          "valid_witness",
+          "valid_evidence",
+          "valid_is_auth",
+          "certify_requires_nonempty_replay_hash",
+          "certify_requires_nonempty_descent_ref",
+          "certify_rejects_terminal_mismatch",
+          "certify_accepts_matching_witness",
+          "certified_effect_requires_a_certified_authority",
+          "forged_certified_json_with_empty_hash_fails_to_deserialize",
+          "forged_certified_json_omitting_is_auth_fails_to_deserialize",
+          "forged_witness_json_with_empty_hash_fails_to_deserialize",
+          "refusal_outcome_never_yields_a_terminal",
+          "refusal_plus_valid_witness_is_still_not_authority",
+          "terminal_needs_a_witness_to_become_authority",
+          "is_auth_decides_true_only_when_all_seven_guards_hold",
+          "f13_bridge_requires_is_auth_token",
+          "f13_bridge_needs_a_witness_even_with_is_auth",
+          "f13_bridge_rejects_is_auth_for_a_different_terminal",
+          "f13_bridge_refusal_never_authorizes_even_with_witness_and_is_auth",
+          "authority_effect_projects_onto_the_canonical_lattice",
+          "scoped_negative_is_a_terminal_but_neither_authority_nor_refusal",
+          "residual_is_a_terminal_but_neither_authority_nor_refusal",
+          "the_four_arms_are_mutually_exclusive"
+        ]
+      },
+      "sha256": "de034922dffc13cda88e0a3da35cde4bf2087eceb7e199956804e5f66e9bacac"
+    }
+  ],
+  "current_contract": "de034922dffc13cda88e0a3da35cde4bf2087eceb7e199956804e5f66e9bacac",
+  "current_scoring": "9f114a545f49c3b62376b1b9a8dccc22bee89db7bef6acac4ebd5f7b6d528bd7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1668,
+      "original_paths": [
+        "code/rust/src/core/types/src/authority.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/authority.rs\",\n    \"sha256\": \"f88ecaa13c328b9bb2c9916f04d1e7edc327d904f2ba0c1bb0ec5ba9b52d51c6\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=23 and attributed_external=2; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=20, max_nesting=1 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/authority.rs\",\n      \"sha256\": \"f88ecaa13c328b9bb2c9916f04d1e7edc327d904f2ba0c1bb0ec5ba9b52d51c6\"\n    },\n    {\n      \"path\": \"code/rust/src/runtime/state/tests/support/synthetic_program_boundary.rs\",\n      \"sha256\": \"de7d4be5d16e1b20d0c46a9995ea6a49ee4335b31a9357c59d5c4128e841b475\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/authority.rs",
+          "sha256": "f88ecaa13c328b9bb2c9916f04d1e7edc327d904f2ba0c1bb0ec5ba9b52d51c6"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=23 and attributed_external=2; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=20, max_nesting=1 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/authority.rs",
+            "sha256": "f88ecaa13c328b9bb2c9916f04d1e7edc327d904f2ba0c1bb0ec5ba9b52d51c6"
+          },
+          {
+            "path": "code/rust/src/runtime/state/tests/support/synthetic_program_boundary.rs",
+            "sha256": "de7d4be5d16e1b20d0c46a9995ea6a49ee4335b31a9357c59d5c4128e841b475"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "9f114a545f49c3b62376b1b9a8dccc22bee89db7bef6acac4ebd5f7b6d528bd7"
+    }
+  ]
+}

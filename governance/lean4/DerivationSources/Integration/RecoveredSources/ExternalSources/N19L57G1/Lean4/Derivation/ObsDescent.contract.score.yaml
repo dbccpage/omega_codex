@@ -1,0 +1,342 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean",
+      "sha256": "d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:ObsDescent",
+    "symbols": [
+      "obsQuotient_exact",
+      "obsQuotient_mk_eq_iff",
+      "obsQuotient_mk_surjective",
+      "ClassConstant",
+      "descend",
+      "descend_mk",
+      "descend_exists_iff",
+      "descend_unique",
+      "descend_blocked_of_witness",
+      "DeltaConstant",
+      "deltaDescend",
+      "deltaDescend_mk",
+      "deltaDescend_exists_iff",
+      "deltaDescend_unique",
+      "deltaDescend_blocked_of_witness",
+      "classConstant_pair_iff",
+      "pair_descend_exists_iff",
+      "view_descends_pair_blocked",
+      "coarsenMap",
+      "coarsenMap_mk",
+      "classConstant_comp_mk_iff",
+      "descendMod_exists_iff",
+      "deltaDescendMod_exists_iff",
+      "pairSetoid",
+      "pairSetoid_mk_eq_iff",
+      "descendMod_exists_of_coarsen",
+      "tag_view_zeroRel",
+      "intDiffObs",
+      "intDiffObs_zeroRel",
+      "int_sub_ne_zero_iff",
+      "int_sub_ne_zero_of_gt",
+      "int_shift_cancel",
+      "int_two_mul_eq_zero_iff",
+      "int_add_sub_cancel",
+      "value_orientation_survives",
+      "collapseAllObs",
+      "collapseAllObs_all_zero",
+      "collapseAllObs_not_deltaConstant",
+      "collapseAllObs_no_delta_descend",
+      "collapseAllObs_id_not_classConstant",
+      "collapseAllObs_no_view_descend",
+      "classConstant_iff_fiberConstant_all",
+      "descend_iff_factorsOn_all",
+      "fiberConstant_fixed_D_not_classConstant",
+      "sigEq_append_iff"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean at sha256 d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean",
+        "sha256": "d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4"
+      }
+    ]
+  },
+  "current_contract": "e63c1e5a5d910cef49203c33e0edc039e6e9f42672ca4e26d382d97f6b0c02cf",
+  "current_scoring": "dba2951c5fcbc51db1248e5084ddbe50910bff63c267021d99ae3bd7e60c3ce8",
+  "contract_history": [
+    {
+      "sha256": "0272e325977bb1287cb08da5711973f8f6e4fc32c80ca7ba1b824bceb22e5730",
+      "bytes": 2650,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean",
+          "sha256": "d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:ObsDescent",
+        "symbols": [
+          "obsQuotient_exact",
+          "obsQuotient_mk_eq_iff",
+          "obsQuotient_mk_surjective",
+          "ClassConstant",
+          "descend",
+          "descend_mk",
+          "descend_exists_iff",
+          "descend_unique",
+          "descend_blocked_of_witness",
+          "DeltaConstant",
+          "deltaDescend",
+          "deltaDescend_mk",
+          "deltaDescend_exists_iff",
+          "deltaDescend_unique",
+          "deltaDescend_blocked_of_witness",
+          "classConstant_pair_iff",
+          "pair_descend_exists_iff",
+          "view_descends_pair_blocked",
+          "coarsenMap",
+          "coarsenMap_mk",
+          "classConstant_comp_mk_iff",
+          "descendMod_exists_iff",
+          "deltaDescendMod_exists_iff",
+          "pairSetoid",
+          "pairSetoid_mk_eq_iff",
+          "descendMod_exists_of_coarsen",
+          "tag_view_zeroRel",
+          "intDiffObs",
+          "intDiffObs_zeroRel",
+          "int_sub_ne_zero_iff",
+          "int_sub_ne_zero_of_gt",
+          "int_shift_cancel",
+          "int_two_mul_eq_zero_iff",
+          "int_add_sub_cancel",
+          "value_orientation_survives",
+          "collapseAllObs",
+          "collapseAllObs_all_zero",
+          "collapseAllObs_not_deltaConstant",
+          "collapseAllObs_no_delta_descend",
+          "collapseAllObs_id_not_classConstant",
+          "collapseAllObs_no_view_descend",
+          "classConstant_iff_fiberConstant_all",
+          "descend_iff_factorsOn_all",
+          "fiberConstant_fixed_D_not_classConstant",
+          "sigEq_append_iff"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean at sha256 d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean",
+            "sha256": "d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean\",\n    \"sha256\": \"d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:ObsDescent\",\n  \"symbols\": [\n    \"obsQuotient_exact\",\n    \"obsQuotient_mk_eq_iff\",\n    \"obsQuotient_mk_surjective\",\n    \"ClassConstant\",\n    \"descend\",\n    \"descend_mk\",\n    \"descend_exists_iff\",\n    \"descend_unique\",\n    \"descend_blocked_of_witness\",\n    \"DeltaConstant\",\n    \"deltaDescend\",\n    \"deltaDescend_mk\",\n    \"deltaDescend_exists_iff\",\n    \"deltaDescend_unique\",\n    \"deltaDescend_blocked_of_witness\",\n    \"classConstant_pair_iff\",\n    \"pair_descend_exists_iff\",\n    \"view_descends_pair_blocked\",\n    \"coarsenMap\",\n    \"coarsenMap_mk\",\n    \"classConstant_comp_mk_iff\",\n    \"descendMod_exists_iff\",\n    \"deltaDescendMod_exists_iff\",\n    \"pairSetoid\",\n    \"pairSetoid_mk_eq_iff\",\n    \"descendMod_exists_of_coarsen\",\n    \"tag_view_zeroRel\",\n    \"intDiffObs\",\n    \"intDiffObs_zeroRel\",\n    \"int_sub_ne_zero_iff\",\n    \"int_sub_ne_zero_of_gt\",\n    \"int_shift_cancel\",\n    \"int_two_mul_eq_zero_iff\",\n    \"int_add_sub_cancel\",\n    \"value_orientation_survives\",\n    \"collapseAllObs\",\n    \"collapseAllObs_all_zero\",\n    \"collapseAllObs_not_deltaConstant\",\n    \"collapseAllObs_no_delta_descend\",\n    \"collapseAllObs_id_not_classConstant\",\n    \"collapseAllObs_no_view_descend\",\n    \"classConstant_iff_fiberConstant_all\",\n    \"descend_iff_factorsOn_all\",\n    \"fiberConstant_fixed_D_not_classConstant\",\n    \"sigEq_append_iff\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean at sha256 d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean\",\n      \"sha256\": \"d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean"
+      ]
+    },
+    {
+      "sha256": "e63c1e5a5d910cef49203c33e0edc039e6e9f42672ca4e26d382d97f6b0c02cf",
+      "bytes": 2646,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean",
+          "sha256": "d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:ObsDescent",
+        "symbols": [
+          "obsQuotient_exact",
+          "obsQuotient_mk_eq_iff",
+          "obsQuotient_mk_surjective",
+          "ClassConstant",
+          "descend",
+          "descend_mk",
+          "descend_exists_iff",
+          "descend_unique",
+          "descend_blocked_of_witness",
+          "DeltaConstant",
+          "deltaDescend",
+          "deltaDescend_mk",
+          "deltaDescend_exists_iff",
+          "deltaDescend_unique",
+          "deltaDescend_blocked_of_witness",
+          "classConstant_pair_iff",
+          "pair_descend_exists_iff",
+          "view_descends_pair_blocked",
+          "coarsenMap",
+          "coarsenMap_mk",
+          "classConstant_comp_mk_iff",
+          "descendMod_exists_iff",
+          "deltaDescendMod_exists_iff",
+          "pairSetoid",
+          "pairSetoid_mk_eq_iff",
+          "descendMod_exists_of_coarsen",
+          "tag_view_zeroRel",
+          "intDiffObs",
+          "intDiffObs_zeroRel",
+          "int_sub_ne_zero_iff",
+          "int_sub_ne_zero_of_gt",
+          "int_shift_cancel",
+          "int_two_mul_eq_zero_iff",
+          "int_add_sub_cancel",
+          "value_orientation_survives",
+          "collapseAllObs",
+          "collapseAllObs_all_zero",
+          "collapseAllObs_not_deltaConstant",
+          "collapseAllObs_no_delta_descend",
+          "collapseAllObs_id_not_classConstant",
+          "collapseAllObs_no_view_descend",
+          "classConstant_iff_fiberConstant_all",
+          "descend_iff_factorsOn_all",
+          "fiberConstant_fixed_D_not_classConstant",
+          "sigEq_append_iff"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean at sha256 d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean",
+            "sha256": "d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean\",\n    \"sha256\": \"d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:ObsDescent\",\n  \"symbols\": [\n    \"obsQuotient_exact\",\n    \"obsQuotient_mk_eq_iff\",\n    \"obsQuotient_mk_surjective\",\n    \"ClassConstant\",\n    \"descend\",\n    \"descend_mk\",\n    \"descend_exists_iff\",\n    \"descend_unique\",\n    \"descend_blocked_of_witness\",\n    \"DeltaConstant\",\n    \"deltaDescend\",\n    \"deltaDescend_mk\",\n    \"deltaDescend_exists_iff\",\n    \"deltaDescend_unique\",\n    \"deltaDescend_blocked_of_witness\",\n    \"classConstant_pair_iff\",\n    \"pair_descend_exists_iff\",\n    \"view_descends_pair_blocked\",\n    \"coarsenMap\",\n    \"coarsenMap_mk\",\n    \"classConstant_comp_mk_iff\",\n    \"descendMod_exists_iff\",\n    \"deltaDescendMod_exists_iff\",\n    \"pairSetoid\",\n    \"pairSetoid_mk_eq_iff\",\n    \"descendMod_exists_of_coarsen\",\n    \"tag_view_zeroRel\",\n    \"intDiffObs\",\n    \"intDiffObs_zeroRel\",\n    \"int_sub_ne_zero_iff\",\n    \"int_sub_ne_zero_of_gt\",\n    \"int_shift_cancel\",\n    \"int_two_mul_eq_zero_iff\",\n    \"int_add_sub_cancel\",\n    \"value_orientation_survives\",\n    \"collapseAllObs\",\n    \"collapseAllObs_all_zero\",\n    \"collapseAllObs_not_deltaConstant\",\n    \"collapseAllObs_no_delta_descend\",\n    \"collapseAllObs_id_not_classConstant\",\n    \"collapseAllObs_no_view_descend\",\n    \"classConstant_iff_fiberConstant_all\",\n    \"descend_iff_factorsOn_all\",\n    \"fiberConstant_fixed_D_not_classConstant\",\n    \"sigEq_append_iff\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean at sha256 d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean\",\n      \"sha256\": \"d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "ec9ab5700e6b2df7e732916dbef135c082279584cf687a6bb76bdd90c1c7f08f",
+      "bytes": 1307,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean",
+          "sha256": "d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 539,
+          "size_bytes": 23016,
+          "theorem_count": 37,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 45
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean",
+            "sha256": "d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean\",\n    \"sha256\": \"d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 539,\n    \"size_bytes\": 23016,\n    \"theorem_count\": 37,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 45\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean\",\n      \"sha256\": \"d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean"
+      ]
+    },
+    {
+      "sha256": "dba2951c5fcbc51db1248e5084ddbe50910bff63c267021d99ae3bd7e60c3ce8",
+      "bytes": 1305,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean",
+          "sha256": "d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 539,
+          "size_bytes": 23016,
+          "theorem_count": 37,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 45
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean",
+            "sha256": "d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean\",\n    \"sha256\": \"d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 539,\n    \"size_bytes\": 23016,\n    \"theorem_count\": 37,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 45\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean\",\n      \"sha256\": \"d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean"
+      ]
+    }
+  ]
+}

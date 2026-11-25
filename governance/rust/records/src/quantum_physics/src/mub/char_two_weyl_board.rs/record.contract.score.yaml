@@ -1,0 +1,132 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs",
+      "sha256": "ad456ff843419d8577c09acabc121b386c722035b38cd8069dee1fcd12c80219"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:char_two_weyl_board.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs and live SHA-256 ad456ff843419d8577c09acabc121b386c722035b38cd8069dee1fcd12c80219.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Characteristic-two Weyl-board spread schema. Odd-characteristic quadratic-basis formulas use division by two. This module records the characteristic-two replacement at the finite incidence layer: a symplectic spread of `GF(2^k)^2` by `q + 1",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CharTwoWeylBoardStatus",
+      "CharTwoWeylBoardReport",
+      "verify_current_char_two_weyl_board_schemas",
+      "verify_char_two_weyl_board_schema",
+      "BoundaryRecord37d0a5a3",
+      "BoundaryError37d0a5a3"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1447,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs\",\n    \"sha256\": \"ad456ff843419d8577c09acabc121b386c722035b38cd8069dee1fcd12c80219\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:char_two_weyl_board.rs\",\n  \"purpose\": \"Characteristic-two Weyl-board spread schema. Odd-characteristic quadratic-basis formulas use division by two. This module records the characteristic-two replacement at the finite incidence layer: a symplectic spread of `GF(2^k)^2` by `q + 1\",\n  \"symbols\": [\n    \"CharTwoWeylBoardStatus\",\n    \"CharTwoWeylBoardReport\",\n    \"verify_current_char_two_weyl_board_schemas\",\n    \"verify_char_two_weyl_board_schema\",\n    \"BoundaryRecord37d0a5a3\",\n    \"BoundaryError37d0a5a3\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs and live SHA-256 ad456ff843419d8577c09acabc121b386c722035b38cd8069dee1fcd12c80219.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs",
+          "sha256": "ad456ff843419d8577c09acabc121b386c722035b38cd8069dee1fcd12c80219"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:char_two_weyl_board.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs and live SHA-256 ad456ff843419d8577c09acabc121b386c722035b38cd8069dee1fcd12c80219.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Characteristic-two Weyl-board spread schema. Odd-characteristic quadratic-basis formulas use division by two. This module records the characteristic-two replacement at the finite incidence layer: a symplectic spread of `GF(2^k)^2` by `q + 1",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CharTwoWeylBoardStatus",
+          "CharTwoWeylBoardReport",
+          "verify_current_char_two_weyl_board_schemas",
+          "verify_char_two_weyl_board_schema",
+          "BoundaryRecord37d0a5a3",
+          "BoundaryError37d0a5a3"
+        ]
+      },
+      "sha256": "06fa76af80269be812e1bd582a5cd534a9e9ed049fdb0dc8ac07155d65539878"
+    }
+  ],
+  "current_contract": "06fa76af80269be812e1bd582a5cd534a9e9ed049fdb0dc8ac07155d65539878",
+  "current_scoring": "37bc144bf137c9918876ced539377e87a7821c90173bd79844a19e9d6096a941",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1882,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs\",\n    \"sha256\": \"ad456ff843419d8577c09acabc121b386c722035b38cd8069dee1fcd12c80219\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:char_two_weyl_board.rs, AuthorityEffect=None, and 6 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=4, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=41, max_nesting=4 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 358,\n    \"file_total_ccn\": 44,\n    \"file_max_ccn\": 10,\n    \"cognitive_upper_bound\": 41,\n    \"max_nesting\": 4,\n    \"method_count\": 18\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs\",\n      \"sha256\": \"ad456ff843419d8577c09acabc121b386c722035b38cd8069dee1fcd12c80219\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs",
+          "sha256": "ad456ff843419d8577c09acabc121b386c722035b38cd8069dee1fcd12c80219"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:char_two_weyl_board.rs, AuthorityEffect=None, and 6 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=4, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=41, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/mub/char_two_weyl_board.rs",
+            "sha256": "ad456ff843419d8577c09acabc121b386c722035b38cd8069dee1fcd12c80219"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 41,
+          "file_max_ccn": 10,
+          "file_nloc": 358,
+          "file_total_ccn": 44,
+          "max_nesting": 4,
+          "method_count": 18
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "37bc144bf137c9918876ced539377e87a7821c90173bd79844a19e9d6096a941"
+    }
+  ]
+}

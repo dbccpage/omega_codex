@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ContextualFractionCertificates.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ContextualFractionCertificates.lean",
+      "sha256": "fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ContextualFractionCertificates.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ContextualFractionCertificates.lean",
+        "sha256": "fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ContextualFractionCertificates.lean (1551 lines, 76427 bytes): 85 theorems/lemmas, 55 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sumL_append",
+      "sumL_range_succ",
+      "sumL_add",
+      "sumL_sub",
+      "sumL_zero",
+      "sumL_nonneg",
+      "single_le_sumL",
+      "sumL_mul_right",
+      "negPart_nonneg",
+      "posPart_nonneg",
+      "negPart_add_le",
+      "greedy_split",
+      "packing_from_signed",
+      "cf_certificate_le_signed_mass",
+      "column_sum_eight",
+      "packing_table_nonneg",
+      "signed_total",
+      "cf_le_seven_negmass",
+      "cf_le_seven_nmin",
+      "pstar_total",
+      "q58_total",
+      "pstar_cf_le_seven_nmin",
+      "q58_cf_le_seven_nmin",
+      "PackFeasibleOn",
+      "SignedExtOn",
+      "negMassOn",
+      "negMassOn_nonneg",
+      "spread",
+      "indicator_sum",
+      "spread_sum",
+      "spread_total",
+      "spread_nonneg",
+      "negPart_sumL_le",
+      "spread_negMass_le",
+      "bit5",
+      "inc5",
+      "fiveL",
+      "fiveQid",
+      "fiveQval",
+      "fiveHid",
+      "fiveHval",
+      "fiveYid",
+      "fiveYval",
+      "fiveZid",
+      "fiveZval",
+      "five",
+      "five_is_table",
+      "fiveH_ids",
+      "fiveQ_ids",
+      "fiveY_ids",
+      "fiveZ_ids",
+      "five_packing_feasible",
+      "five_nmin_lower",
+      "five_cover_bound",
+      "five_extension",
+      "five_cf_le_seven_nmin",
+      "five_four_fails",
+      "bit3",
+      "inc3",
+      "chainCL",
+      "plusL",
+      "minusL",
+      "chainC",
+      "plusF"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2350,
+      "original_paths": [
+        "lean4/WitnessedDifference/ContextualFractionCertificates.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ContextualFractionCertificates.lean\",\n    \"sha256\": \"fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ContextualFractionCertificates.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ContextualFractionCertificates.lean\",\n      \"sha256\": \"fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ContextualFractionCertificates.lean (1551 lines, 76427 bytes): 85 theorems/lemmas, 55 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sumL_append\",\n    \"sumL_range_succ\",\n    \"sumL_add\",\n    \"sumL_sub\",\n    \"sumL_zero\",\n    \"sumL_nonneg\",\n    \"single_le_sumL\",\n    \"sumL_mul_right\",\n    \"negPart_nonneg\",\n    \"posPart_nonneg\",\n    \"negPart_add_le\",\n    \"greedy_split\",\n    \"packing_from_signed\",\n    \"cf_certificate_le_signed_mass\",\n    \"column_sum_eight\",\n    \"packing_table_nonneg\",\n    \"signed_total\",\n    \"cf_le_seven_negmass\",\n    \"cf_le_seven_nmin\",\n    \"pstar_total\",\n    \"q58_total\",\n    \"pstar_cf_le_seven_nmin\",\n    \"q58_cf_le_seven_nmin\",\n    \"PackFeasibleOn\",\n    \"SignedExtOn\",\n    \"negMassOn\",\n    \"negMassOn_nonneg\",\n    \"spread\",\n    \"indicator_sum\",\n    \"spread_sum\",\n    \"spread_total\",\n    \"spread_nonneg\",\n    \"negPart_sumL_le\",\n    \"spread_negMass_le\",\n    \"bit5\",\n    \"inc5\",\n    \"fiveL\",\n    \"fiveQid\",\n    \"fiveQval\",\n    \"fiveHid\",\n    \"fiveHval\",\n    \"fiveYid\",\n    \"fiveYval\",\n    \"fiveZid\",\n    \"fiveZval\",\n    \"five\",\n    \"five_is_table\",\n    \"fiveH_ids\",\n    \"fiveQ_ids\",\n    \"fiveY_ids\",\n    \"fiveZ_ids\",\n    \"five_packing_feasible\",\n    \"five_nmin_lower\",\n    \"five_cover_bound\",\n    \"five_extension\",\n    \"five_cf_le_seven_nmin\",\n    \"five_four_fails\",\n    \"bit3\",\n    \"inc3\",\n    \"chainCL\",\n    \"plusL\",\n    \"minusL\",\n    \"chainC\",\n    \"plusF\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ContextualFractionCertificates.lean",
+          "sha256": "fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ContextualFractionCertificates.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ContextualFractionCertificates.lean",
+            "sha256": "fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ContextualFractionCertificates.lean (1551 lines, 76427 bytes): 85 theorems/lemmas, 55 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sumL_append",
+          "sumL_range_succ",
+          "sumL_add",
+          "sumL_sub",
+          "sumL_zero",
+          "sumL_nonneg",
+          "single_le_sumL",
+          "sumL_mul_right",
+          "negPart_nonneg",
+          "posPart_nonneg",
+          "negPart_add_le",
+          "greedy_split",
+          "packing_from_signed",
+          "cf_certificate_le_signed_mass",
+          "column_sum_eight",
+          "packing_table_nonneg",
+          "signed_total",
+          "cf_le_seven_negmass",
+          "cf_le_seven_nmin",
+          "pstar_total",
+          "q58_total",
+          "pstar_cf_le_seven_nmin",
+          "q58_cf_le_seven_nmin",
+          "PackFeasibleOn",
+          "SignedExtOn",
+          "negMassOn",
+          "negMassOn_nonneg",
+          "spread",
+          "indicator_sum",
+          "spread_sum",
+          "spread_total",
+          "spread_nonneg",
+          "negPart_sumL_le",
+          "spread_negMass_le",
+          "bit5",
+          "inc5",
+          "fiveL",
+          "fiveQid",
+          "fiveQval",
+          "fiveHid",
+          "fiveHval",
+          "fiveYid",
+          "fiveYval",
+          "fiveZid",
+          "fiveZval",
+          "five",
+          "five_is_table",
+          "fiveH_ids",
+          "fiveQ_ids",
+          "fiveY_ids",
+          "fiveZ_ids",
+          "five_packing_feasible",
+          "five_nmin_lower",
+          "five_cover_bound",
+          "five_extension",
+          "five_cf_le_seven_nmin",
+          "five_four_fails",
+          "bit3",
+          "inc3",
+          "chainCL",
+          "plusL",
+          "minusL",
+          "chainC",
+          "plusF"
+        ]
+      },
+      "sha256": "4db106f8c6179a4401942fd2d391c7b67dc1a8a3e38f86f5155689c8a104637d"
+    }
+  ],
+  "current_contract": "4db106f8c6179a4401942fd2d391c7b67dc1a8a3e38f86f5155689c8a104637d",
+  "current_scoring": "6b3ce7af7b9e57d7486da0acf72c1cc0a559fbc04679ed55833e37bcb9a801c9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1063,
+      "original_paths": [
+        "lean4/WitnessedDifference/ContextualFractionCertificates.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ContextualFractionCertificates.lean\",\n    \"sha256\": \"fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ContextualFractionCertificates.lean\",\n      \"sha256\": \"fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 55,\n    \"line_count\": 1551,\n    \"size_bytes\": 76427,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 85\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ContextualFractionCertificates.lean",
+          "sha256": "fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ContextualFractionCertificates.lean",
+            "sha256": "fb661ddb5c6ecc61c1d302e8a45674ab09e2d08dc1cae9707518532713109c1b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 55,
+          "line_count": 1551,
+          "size_bytes": 76427,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 85
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "6b3ce7af7b9e57d7486da0acf72c1cc0a559fbc04679ed55833e37bcb9a801c9"
+    }
+  ]
+}

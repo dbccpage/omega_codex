@@ -1,0 +1,125 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/presentation/observers.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/presentation/observers.rs",
+      "sha256": "cf05ba5e6a14ec78d1eaee6bd659cca302e540cfcbb5efdd51ed1fa9044a623f"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-observers.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rung 5 observer, quotient and normal-form kernels. Each submodule mirrors one group of rung-5 DAG nodes; every section names the node id(s), the Lean module and theorems it mirrors, and its pr...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "finite",
+      "behavioral",
+      "reflection",
+      "faithful",
+      "rewriting",
+      "kernels",
+      "adapters",
+      "genesis",
+      "pair_transport",
+      "histories"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1226,
+      "original_paths": [
+        "code/rust/src/presentation/observers.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/observers.rs\",\n    \"sha256\": \"cf05ba5e6a14ec78d1eaee6bd659cca302e540cfcbb5efdd51ed1fa9044a623f\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:presentation:code-rust-src-presentation-observers.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rung 5 observer, quotient and normal-form kernels. Each submodule mirrors one group of rung-5 DAG nodes; every section names the node id(s), the Lean module and theorems it mirrors, and its pr...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"finite\",\n    \"behavioral\",\n    \"reflection\",\n    \"faithful\",\n    \"rewriting\",\n    \"kernels\",\n    \"adapters\",\n    \"genesis\",\n    \"pair_transport\",\n    \"histories\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/observers.rs",
+          "sha256": "cf05ba5e6a14ec78d1eaee6bd659cca302e540cfcbb5efdd51ed1fa9044a623f"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-observers.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rung 5 observer, quotient and normal-form kernels. Each submodule mirrors one group of rung-5 DAG nodes; every section names the node id(s), the Lean module and theorems it mirrors, and its pr...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "finite",
+          "behavioral",
+          "reflection",
+          "faithful",
+          "rewriting",
+          "kernels",
+          "adapters",
+          "genesis",
+          "pair_transport",
+          "histories"
+        ]
+      },
+      "sha256": "9d1d182d021229123d980a3bde75b12ce0cf68cd680585769b0cff75af35a2cc"
+    }
+  ],
+  "current_contract": "9d1d182d021229123d980a3bde75b12ce0cf68cd680585769b0cff75af35a2cc",
+  "current_scoring": "461f567db060b3f0810fefae99870d0104f29ce4021a78a89a34ad8510caf19f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1236,
+      "original_paths": [
+        "code/rust/src/presentation/observers.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/observers.rs\",\n    \"sha256\": \"cf05ba5e6a14ec78d1eaee6bd659cca302e540cfcbb5efdd51ed1fa9044a623f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/observers.rs",
+          "sha256": "cf05ba5e6a14ec78d1eaee6bd659cca302e540cfcbb5efdd51ed1fa9044a623f"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "461f567db060b3f0810fefae99870d0104f29ce4021a78a89a34ad8510caf19f"
+    }
+  ]
+}

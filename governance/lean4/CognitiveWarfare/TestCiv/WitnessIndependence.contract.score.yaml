@@ -1,0 +1,218 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+      "sha256": "a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:TestCiv:WitnessIndependence",
+    "symbols": [
+      "Civ",
+      "reach",
+      "upto",
+      "allFin",
+      "origins",
+      "witnessCount",
+      "civOrigins",
+      "civWitnessCount",
+      "mem_upto",
+      "length_upto",
+      "any_congr_mem",
+      "filter_congr_mem",
+      "any_false",
+      "filter_false",
+      "any_upto_eq",
+      "filter_upto_zero",
+      "filter_upto_all",
+      "length_filter_upto_lt",
+      "map_map_own",
+      "allFin_val",
+      "any_map_own",
+      "length_filter_map_own",
+      "count_allFin",
+      "decide_fin_eq",
+      "relay_inherits",
+      "unsourced_has_no_origin",
+      "no_observer_no_origin",
+      "no_observer_count_zero",
+      "ring",
+      "ring_voices_without_witness",
+      "authority_not_counted",
+      "authority_same_origins",
+      "star_source",
+      "star_repeater",
+      "star_one_witness",
+      "embed",
+      "outlet",
+      "fan_source",
+      "fan_outlet",
+      "fan_repeater",
+      "fan_count",
+      "fan_k_witnesses",
+      "fan_outlet_k_witnesses",
+      "six_sources_thousand_repeaters",
+      "threeObservers",
+      "star2_count",
+      "threeObservers_count",
+      "no_witness_count_from_voices"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean at sha256 a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+        "sha256": "a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa"
+      }
+    ]
+  },
+  "current_contract": "3b0f54e8ecabcb3378761ca6a9c80cfbd2476a9e7e83e11f97b446bec89d59f5",
+  "current_scoring": "70e66d65ee5e4c913ac7ab55e91e09cdbd0f20a46080c24e08939c6f556b0ad0",
+  "contract_history": [
+    {
+      "sha256": "3b0f54e8ecabcb3378761ca6a9c80cfbd2476a9e7e83e11f97b446bec89d59f5",
+      "bytes": 2173,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+          "sha256": "a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:TestCiv:WitnessIndependence",
+        "symbols": [
+          "Civ",
+          "reach",
+          "upto",
+          "allFin",
+          "origins",
+          "witnessCount",
+          "civOrigins",
+          "civWitnessCount",
+          "mem_upto",
+          "length_upto",
+          "any_congr_mem",
+          "filter_congr_mem",
+          "any_false",
+          "filter_false",
+          "any_upto_eq",
+          "filter_upto_zero",
+          "filter_upto_all",
+          "length_filter_upto_lt",
+          "map_map_own",
+          "allFin_val",
+          "any_map_own",
+          "length_filter_map_own",
+          "count_allFin",
+          "decide_fin_eq",
+          "relay_inherits",
+          "unsourced_has_no_origin",
+          "no_observer_no_origin",
+          "no_observer_count_zero",
+          "ring",
+          "ring_voices_without_witness",
+          "authority_not_counted",
+          "authority_same_origins",
+          "star_source",
+          "star_repeater",
+          "star_one_witness",
+          "embed",
+          "outlet",
+          "fan_source",
+          "fan_outlet",
+          "fan_repeater",
+          "fan_count",
+          "fan_k_witnesses",
+          "fan_outlet_k_witnesses",
+          "six_sources_thousand_repeaters",
+          "threeObservers",
+          "star2_count",
+          "threeObservers_count",
+          "no_witness_count_from_voices"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean at sha256 a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+            "sha256": "a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean\",\n    \"sha256\": \"a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:TestCiv:WitnessIndependence\",\n  \"symbols\": [\n    \"Civ\",\n    \"reach\",\n    \"upto\",\n    \"allFin\",\n    \"origins\",\n    \"witnessCount\",\n    \"civOrigins\",\n    \"civWitnessCount\",\n    \"mem_upto\",\n    \"length_upto\",\n    \"any_congr_mem\",\n    \"filter_congr_mem\",\n    \"any_false\",\n    \"filter_false\",\n    \"any_upto_eq\",\n    \"filter_upto_zero\",\n    \"filter_upto_all\",\n    \"length_filter_upto_lt\",\n    \"map_map_own\",\n    \"allFin_val\",\n    \"any_map_own\",\n    \"length_filter_map_own\",\n    \"count_allFin\",\n    \"decide_fin_eq\",\n    \"relay_inherits\",\n    \"unsourced_has_no_origin\",\n    \"no_observer_no_origin\",\n    \"no_observer_count_zero\",\n    \"ring\",\n    \"ring_voices_without_witness\",\n    \"authority_not_counted\",\n    \"authority_same_origins\",\n    \"star_source\",\n    \"star_repeater\",\n    \"star_one_witness\",\n    \"embed\",\n    \"outlet\",\n    \"fan_source\",\n    \"fan_outlet\",\n    \"fan_repeater\",\n    \"fan_count\",\n    \"fan_k_witnesses\",\n    \"fan_outlet_k_witnesses\",\n    \"six_sources_thousand_repeaters\",\n    \"threeObservers\",\n    \"star2_count\",\n    \"threeObservers_count\",\n    \"no_witness_count_from_voices\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean at sha256 a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean\",\n      \"sha256\": \"a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "70e66d65ee5e4c913ac7ab55e91e09cdbd0f20a46080c24e08939c6f556b0ad0",
+      "bytes": 1195,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+          "sha256": "a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 383,
+          "size_bytes": 17515,
+          "theorem_count": 36,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 48
+        },
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean",
+            "sha256": "a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean\",\n    \"sha256\": \"a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 383,\n    \"size_bytes\": 17515,\n    \"theorem_count\": 36,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 48\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean\",\n      \"sha256\": \"a695181c36387c092ccacbf5c421881db822b79b0ded9deb02f9a42e1af7aaaa\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/TestCiv/WitnessIndependence.lean"
+      ]
+    }
+  ]
+}

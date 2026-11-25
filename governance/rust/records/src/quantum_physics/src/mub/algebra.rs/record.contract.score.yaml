@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/mub/algebra.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/mub/algebra.rs",
+      "sha256": "6d8c688fb71ae79eafd5b0c7c43a4082a820307f88441111b11694549f4f8344"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:algebra.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/mub/algebra.rs and live SHA-256 6d8c688fb71ae79eafd5b0c7c43a4082a820307f88441111b11694549f4f8344.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Exact finite MUB projector-algebra verification on the canonical matrix carrier.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ProjectorAlgebraStatus",
+      "ProjectorAlgebraReport",
+      "verify_mub_projector_algebra",
+      "BoundaryRecord249c910d",
+      "BoundaryError249c910d"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1196,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/mub/algebra.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/mub/algebra.rs\",\n    \"sha256\": \"6d8c688fb71ae79eafd5b0c7c43a4082a820307f88441111b11694549f4f8344\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:algebra.rs\",\n  \"purpose\": \"Exact finite MUB projector-algebra verification on the canonical matrix carrier.\",\n  \"symbols\": [\n    \"ProjectorAlgebraStatus\",\n    \"ProjectorAlgebraReport\",\n    \"verify_mub_projector_algebra\",\n    \"BoundaryRecord249c910d\",\n    \"BoundaryError249c910d\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/mub/algebra.rs and live SHA-256 6d8c688fb71ae79eafd5b0c7c43a4082a820307f88441111b11694549f4f8344.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/mub/algebra.rs",
+          "sha256": "6d8c688fb71ae79eafd5b0c7c43a4082a820307f88441111b11694549f4f8344"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:algebra.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/mub/algebra.rs and live SHA-256 6d8c688fb71ae79eafd5b0c7c43a4082a820307f88441111b11694549f4f8344.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Exact finite MUB projector-algebra verification on the canonical matrix carrier.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ProjectorAlgebraStatus",
+          "ProjectorAlgebraReport",
+          "verify_mub_projector_algebra",
+          "BoundaryRecord249c910d",
+          "BoundaryError249c910d"
+        ]
+      },
+      "sha256": "bc299520584cdb0fff43605da365dc705a863bb06637c7b4f1c369a500a845cd"
+    }
+  ],
+  "current_contract": "bc299520584cdb0fff43605da365dc705a863bb06637c7b4f1c369a500a845cd",
+  "current_scoring": "1df9a4df6773e98beefd36d7741fbb8ccd0d8af120ac2221a17508d685e9560b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1844,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/mub/algebra.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/mub/algebra.rs\",\n    \"sha256\": \"6d8c688fb71ae79eafd5b0c7c43a4082a820307f88441111b11694549f4f8344\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:algebra.rs, AuthorityEffect=None, and 5 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=52, max_nesting=5 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 323,\n    \"file_total_ccn\": 53,\n    \"file_max_ccn\": 8,\n    \"cognitive_upper_bound\": 52,\n    \"max_nesting\": 5,\n    \"method_count\": 15\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/mub/algebra.rs\",\n      \"sha256\": \"6d8c688fb71ae79eafd5b0c7c43a4082a820307f88441111b11694549f4f8344\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/mub/algebra.rs",
+          "sha256": "6d8c688fb71ae79eafd5b0c7c43a4082a820307f88441111b11694549f4f8344"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:mub:algebra.rs, AuthorityEffect=None, and 5 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=52, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/mub/algebra.rs",
+            "sha256": "6d8c688fb71ae79eafd5b0c7c43a4082a820307f88441111b11694549f4f8344"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 52,
+          "file_max_ccn": 8,
+          "file_nloc": 323,
+          "file_total_ccn": 53,
+          "max_nesting": 5,
+          "method_count": 15
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "1df9a4df6773e98beefd36d7741fbb8ccd0d8af120ac2221a17508d685e9560b"
+    }
+  ]
+}

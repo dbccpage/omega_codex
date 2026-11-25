@@ -1,0 +1,214 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/IdentificationUndo.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/IdentificationUndo.lean",
+      "sha256": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/IdentificationUndo.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/IdentificationUndo.lean",
+        "sha256": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/IdentificationUndo.lean (559 lines, 25771 bytes): 33 theorems/lemmas, 12 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "swp",
+      "swp_swp",
+      "swp_lt",
+      "Iso",
+      "Renaming",
+      "Bare",
+      "Undone",
+      "Renaming.refl",
+      "ndist",
+      "ndist_perm",
+      "ndist_map_le",
+      "ndist_map_lt",
+      "ends",
+      "ends_map",
+      "ends_perm",
+      "bare_iff_not_mem_ends",
+      "glue_same",
+      "backU",
+      "fwdU",
+      "backU_glue",
+      "backV_glue",
+      "iso_swp",
+      "iso_backU",
+      "map_glue_back",
+      "undone_of_bare_left",
+      "undone_of_bare_right",
+      "undone_of_bare",
+      "undoing_step_is_addTerm",
+      "bare_of_undone",
+      "undone_identify_iff_bare",
+      "exact_undo_gives_bare",
+      "Leftover",
+      "Leftover.holds",
+      "addition_nothing_left",
+      "removal_clearable",
+      "outcomes_exclusive_nl_cl",
+      "outcomes_exclusive_cl_un",
+      "removal_only_clearable",
+      "removal_needs_wf",
+      "identify_clearable_iff",
+      "identify_uncleared_iff",
+      "identify_same_needs_distinct",
+      "twoEmpty",
+      "twoBetween",
+      "twoEmpty_identify_restored",
+      "twoBetween_not_undone"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2035,
+      "original_paths": [
+        "lean4/WitnessedDifference/IdentificationUndo.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/IdentificationUndo.lean\",\n    \"sha256\": \"df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/IdentificationUndo.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/IdentificationUndo.lean\",\n      \"sha256\": \"df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/IdentificationUndo.lean (559 lines, 25771 bytes): 33 theorems/lemmas, 12 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"swp\",\n    \"swp_swp\",\n    \"swp_lt\",\n    \"Iso\",\n    \"Renaming\",\n    \"Bare\",\n    \"Undone\",\n    \"Renaming.refl\",\n    \"ndist\",\n    \"ndist_perm\",\n    \"ndist_map_le\",\n    \"ndist_map_lt\",\n    \"ends\",\n    \"ends_map\",\n    \"ends_perm\",\n    \"bare_iff_not_mem_ends\",\n    \"glue_same\",\n    \"backU\",\n    \"fwdU\",\n    \"backU_glue\",\n    \"backV_glue\",\n    \"iso_swp\",\n    \"iso_backU\",\n    \"map_glue_back\",\n    \"undone_of_bare_left\",\n    \"undone_of_bare_right\",\n    \"undone_of_bare\",\n    \"undoing_step_is_addTerm\",\n    \"bare_of_undone\",\n    \"undone_identify_iff_bare\",\n    \"exact_undo_gives_bare\",\n    \"Leftover\",\n    \"Leftover.holds\",\n    \"addition_nothing_left\",\n    \"removal_clearable\",\n    \"outcomes_exclusive_nl_cl\",\n    \"outcomes_exclusive_cl_un\",\n    \"removal_only_clearable\",\n    \"removal_needs_wf\",\n    \"identify_clearable_iff\",\n    \"identify_uncleared_iff\",\n    \"identify_same_needs_distinct\",\n    \"twoEmpty\",\n    \"twoBetween\",\n    \"twoEmpty_identify_restored\",\n    \"twoBetween_not_undone\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/IdentificationUndo.lean",
+          "sha256": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/IdentificationUndo.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/IdentificationUndo.lean",
+            "sha256": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/IdentificationUndo.lean (559 lines, 25771 bytes): 33 theorems/lemmas, 12 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "swp",
+          "swp_swp",
+          "swp_lt",
+          "Iso",
+          "Renaming",
+          "Bare",
+          "Undone",
+          "Renaming.refl",
+          "ndist",
+          "ndist_perm",
+          "ndist_map_le",
+          "ndist_map_lt",
+          "ends",
+          "ends_map",
+          "ends_perm",
+          "bare_iff_not_mem_ends",
+          "glue_same",
+          "backU",
+          "fwdU",
+          "backU_glue",
+          "backV_glue",
+          "iso_swp",
+          "iso_backU",
+          "map_glue_back",
+          "undone_of_bare_left",
+          "undone_of_bare_right",
+          "undone_of_bare",
+          "undoing_step_is_addTerm",
+          "bare_of_undone",
+          "undone_identify_iff_bare",
+          "exact_undo_gives_bare",
+          "Leftover",
+          "Leftover.holds",
+          "addition_nothing_left",
+          "removal_clearable",
+          "outcomes_exclusive_nl_cl",
+          "outcomes_exclusive_cl_un",
+          "removal_only_clearable",
+          "removal_needs_wf",
+          "identify_clearable_iff",
+          "identify_uncleared_iff",
+          "identify_same_needs_distinct",
+          "twoEmpty",
+          "twoBetween",
+          "twoEmpty_identify_restored",
+          "twoBetween_not_undone"
+        ]
+      },
+      "sha256": "73ab490e893791440b1c9c535e6f5090dd40d0b0c6e528e03971cd466bc953fc"
+    }
+  ],
+  "current_contract": "73ab490e893791440b1c9c535e6f5090dd40d0b0c6e528e03971cd466bc953fc",
+  "current_scoring": "a836da5721c6d7c21a2ffa8e025e0bbba9fb4dcfedc26ae8e513dff25144d99f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1038,
+      "original_paths": [
+        "lean4/WitnessedDifference/IdentificationUndo.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/IdentificationUndo.lean\",\n    \"sha256\": \"df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/IdentificationUndo.lean\",\n      \"sha256\": \"df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 12,\n    \"line_count\": 559,\n    \"size_bytes\": 25771,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 33\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/IdentificationUndo.lean",
+          "sha256": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/IdentificationUndo.lean",
+            "sha256": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 12,
+          "line_count": 559,
+          "size_bytes": 25771,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 33
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a836da5721c6d7c21a2ffa8e025e0bbba9fb4dcfedc26ae8e513dff25144d99f"
+    }
+  ]
+}

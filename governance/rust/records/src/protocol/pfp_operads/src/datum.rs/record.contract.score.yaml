@@ -1,0 +1,234 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/src/datum.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/src/datum.rs",
+      "sha256": "18f6f6d1fe2691e6de78820ff8932daf8760bb88b22225032e628f3cb6839733"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-datum.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact JSON: the values a workflow host reads and writes, with nothing rounded. AuthorityEffect: None. Contract: urn:pfp-operads:datum:v1 A [`Datum`] is read from JSON text. An integer is read...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_DEPTH",
+      "Datum",
+      "expecting",
+      "visit_map",
+      "deserialize",
+      "bad",
+      "decode",
+      "integer",
+      "read_map",
+      "read",
+      "write_text",
+      "parse",
+      "map",
+      "text",
+      "get",
+      "as_list",
+      "as_int",
+      "as_text",
+      "is_map",
+      "as_count",
+      "write",
+      "canonical",
+      "to_json",
+      "from"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1419,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/datum.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/datum.rs\",\n    \"sha256\": \"18f6f6d1fe2691e6de78820ff8932daf8760bb88b22225032e628f3cb6839733\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-datum.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact JSON: the values a workflow host reads and writes, with nothing rounded. AuthorityEffect: None. Contract: urn:pfp-operads:datum:v1 A [`Datum`] is read from JSON text. An integer is read...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_DEPTH\",\n    \"Datum\",\n    \"expecting\",\n    \"visit_map\",\n    \"deserialize\",\n    \"bad\",\n    \"decode\",\n    \"integer\",\n    \"read_map\",\n    \"read\",\n    \"write_text\",\n    \"parse\",\n    \"map\",\n    \"text\",\n    \"get\",\n    \"as_list\",\n    \"as_int\",\n    \"as_text\",\n    \"is_map\",\n    \"as_count\",\n    \"write\",\n    \"canonical\",\n    \"to_json\",\n    \"from\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/datum.rs",
+          "sha256": "18f6f6d1fe2691e6de78820ff8932daf8760bb88b22225032e628f3cb6839733"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-datum.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact JSON: the values a workflow host reads and writes, with nothing rounded. AuthorityEffect: None. Contract: urn:pfp-operads:datum:v1 A [`Datum`] is read from JSON text. An integer is read...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_DEPTH",
+          "Datum",
+          "expecting",
+          "visit_map",
+          "deserialize",
+          "bad",
+          "decode",
+          "integer",
+          "read_map",
+          "read",
+          "write_text",
+          "parse",
+          "map",
+          "text",
+          "get",
+          "as_list",
+          "as_int",
+          "as_text",
+          "is_map",
+          "as_count",
+          "write",
+          "canonical",
+          "to_json",
+          "from"
+        ]
+      },
+      "sha256": "8db675ca95e5fe4d3f413537d82649efcaad8da3626eb000a24186c834f20d73"
+    }
+  ],
+  "current_contract": "8db675ca95e5fe4d3f413537d82649efcaad8da3626eb000a24186c834f20d73",
+  "current_scoring": "54b7a2c7a3a6dc5e76bac3a949ae239fb250f0a4b1319e3f7a002e492cfeb3b3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 4585,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/datum.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/datum.rs\",\n    \"sha256\": \"18f6f6d1fe2691e6de78820ff8932daf8760bb88b22225032e628f3cb6839733\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=347; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=13, cognitive_upper_bound=38, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/attempts.rs\",\n      \"sha256\": \"8bee6f78fe191a046b058b879dfcddf68aa67c830c77f4cd1f768369e42ab7e5\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/cochain.rs\",\n      \"sha256\": \"c9351ab63a2eca3aa350ac24e3bcdc45f0a1689cc61436df552f446cb4fed404\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/datum.rs\",\n      \"sha256\": \"8e9bef2f6391cfd7f9cd7b3787b0b9ad4693760ecb499f7428e1f7478a399ec1\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/domains.rs\",\n      \"sha256\": \"b97184db61186332f05852d02192e7191247bde0f89720d7b0826fc5102e1774\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/duality.rs\",\n      \"sha256\": \"406eb8b752a7be675201a975df7cb89f2959e0dac360cb0caf99b93ecf7d47e1\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/exact.rs\",\n      \"sha256\": \"2855e9d70aa6f6b437cbf863444682305767b9b579e55ba2be0a5690bf0cc251\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/families.rs\",\n      \"sha256\": \"7864edbc51b2030364ff8207a014ed62b1b8a94976d9fda028ced641f9bfeaab\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/graph.rs\",\n      \"sha256\": \"1ae8a80bea26da530a412ee1ab347560f5c23a833c06d2b1eb950ab10fb6d32a\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/labelled.rs\",\n      \"sha256\": \"82eafa65c4a1c56edb6299cd23d60450bb89498887e60ecace9974943b2336e4\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/layer4.rs\",\n      \"sha256\": \"2764b12c32239721fb0d4e021de77da26f136218330d1165d062b025efb41be5\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/layer5.rs\",\n      \"sha256\": \"9364737590ea85b7173f5e8345035e03c129639c2b56787fd629b868c75e535e\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/layers678.rs\",\n      \"sha256\": \"4c15ef8c44ece218f382dd02f8df0597e37a3810be80a18c00499c714ab554ef\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/monic.rs\",\n      \"sha256\": \"b25ab120dc7e116381ff00dc14aaf91b9347a6d39cc4656e856b0137c9ebe41a\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/perm.rs\",\n      \"sha256\": \"e207e4ad1513191f242f7e460b205a6e898e07b3f4a55fcd5cd80eb6f3e63917\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/sealed.rs\",\n      \"sha256\": \"a353adffdcec942e79b0875a1662fd1b92f4c7c657683c41be468663a3068635\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf14.rs\",\n      \"sha256\": \"721ff0be24a8dbffa45c9a15602d82258074314156cfff57f2d7fb0ab064d7a6\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf18.rs\",\n      \"sha256\": \"0df032bb106fd38ed47af327b684bf06a001e67a5e6e7fea1c88bd002d10210d\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf20.rs\",\n      \"sha256\": \"a364fc248831438f6ae93bd63a203acdf6a3fd2d701b298dea5cbcdaf80048cf\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf35.rs\",\n      \"sha256\": \"7f03f3797cb5cbf6d8bc7ea560cbfae88ab6ebf386b92ff2d83cfed03111c372\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/xor.rs\",\n      \"sha256\": \"3516ef08b6030158541a65f67296cfef272a84454951c84a5b05b5d7fa6a3d69\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/datum.rs",
+          "sha256": "18f6f6d1fe2691e6de78820ff8932daf8760bb88b22225032e628f3cb6839733"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=347; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=13, cognitive_upper_bound=38, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/attempts.rs",
+            "sha256": "8bee6f78fe191a046b058b879dfcddf68aa67c830c77f4cd1f768369e42ab7e5"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/cochain.rs",
+            "sha256": "c9351ab63a2eca3aa350ac24e3bcdc45f0a1689cc61436df552f446cb4fed404"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/datum.rs",
+            "sha256": "8e9bef2f6391cfd7f9cd7b3787b0b9ad4693760ecb499f7428e1f7478a399ec1"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/domains.rs",
+            "sha256": "b97184db61186332f05852d02192e7191247bde0f89720d7b0826fc5102e1774"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/duality.rs",
+            "sha256": "406eb8b752a7be675201a975df7cb89f2959e0dac360cb0caf99b93ecf7d47e1"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/exact.rs",
+            "sha256": "2855e9d70aa6f6b437cbf863444682305767b9b579e55ba2be0a5690bf0cc251"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/families.rs",
+            "sha256": "7864edbc51b2030364ff8207a014ed62b1b8a94976d9fda028ced641f9bfeaab"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/graph.rs",
+            "sha256": "1ae8a80bea26da530a412ee1ab347560f5c23a833c06d2b1eb950ab10fb6d32a"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/labelled.rs",
+            "sha256": "82eafa65c4a1c56edb6299cd23d60450bb89498887e60ecace9974943b2336e4"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/layer4.rs",
+            "sha256": "2764b12c32239721fb0d4e021de77da26f136218330d1165d062b025efb41be5"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/layer5.rs",
+            "sha256": "9364737590ea85b7173f5e8345035e03c129639c2b56787fd629b868c75e535e"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/layers678.rs",
+            "sha256": "4c15ef8c44ece218f382dd02f8df0597e37a3810be80a18c00499c714ab554ef"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/monic.rs",
+            "sha256": "b25ab120dc7e116381ff00dc14aaf91b9347a6d39cc4656e856b0137c9ebe41a"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/perm.rs",
+            "sha256": "e207e4ad1513191f242f7e460b205a6e898e07b3f4a55fcd5cd80eb6f3e63917"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/sealed.rs",
+            "sha256": "a353adffdcec942e79b0875a1662fd1b92f4c7c657683c41be468663a3068635"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf14.rs",
+            "sha256": "721ff0be24a8dbffa45c9a15602d82258074314156cfff57f2d7fb0ab064d7a6"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf18.rs",
+            "sha256": "0df032bb106fd38ed47af327b684bf06a001e67a5e6e7fea1c88bd002d10210d"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf20.rs",
+            "sha256": "a364fc248831438f6ae93bd63a203acdf6a3fd2d701b298dea5cbcdaf80048cf"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf35.rs",
+            "sha256": "7f03f3797cb5cbf6d8bc7ea560cbfae88ab6ebf386b92ff2d83cfed03111c372"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/xor.rs",
+            "sha256": "3516ef08b6030158541a65f67296cfef272a84454951c84a5b05b5d7fa6a3d69"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "54b7a2c7a3a6dc5e76bac3a949ae239fb250f0a4b1319e3f7a002e492cfeb3b3"
+    }
+  ]
+}

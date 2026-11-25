@@ -1,0 +1,228 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
+      "sha256": "cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:HigherCell:Theorem42Isolation",
+    "symbols": [
+      "sumTangent_iota_ge",
+      "sumTangent_iota_lt",
+      "theorem42_P_sigma_one_local",
+      "theorem42_one_local_isolation",
+      "IsTangentVector",
+      "theorem42_tangent_isolation",
+      "theorem42_tangent_fixed"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean at sha256 cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
+        "sha256": "cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a"
+      }
+    ]
+  },
+  "current_contract": "e443e5e98d6eb5546a92e7d9db2aa386df45bef3e4be03b8ce725b18e3825e51",
+  "current_scoring": "a5702b1bd3c1ae191b5e6d16df64bd8c6dff3a662eb7cf89eaa51a657c69a30e",
+  "contract_history": [
+    {
+      "sha256": "29c23d99099fb3e3bb47d616c93636b5628aa68dc101f9e776bfaead23fafd87",
+      "bytes": 1376,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean",
+          "sha256": "216ae0d734c6584f1bb7e5b26841a25f8d712425af45d3e6967e74ddc83c286d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:HigherCell:Theorem42_Isolation",
+        "symbols": [
+          "sumTangent_iota_ge",
+          "sumTangent_iota_lt",
+          "theorem42_P_sigma_one_local",
+          "theorem42_one_local_isolation",
+          "IsTangentVector",
+          "theorem42_tangent_isolation",
+          "theorem42_tangent_fixed"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean at sha256 216ae0d734c6584f1bb7e5b26841a25f8d712425af45d3e6967e74ddc83c286d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean",
+            "sha256": "216ae0d734c6584f1bb7e5b26841a25f8d712425af45d3e6967e74ddc83c286d"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean\",\n    \"sha256\": \"216ae0d734c6584f1bb7e5b26841a25f8d712425af45d3e6967e74ddc83c286d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ProjectionObstruction:HigherCell:Theorem42_Isolation\",\n  \"symbols\": [\n    \"sumTangent_iota_ge\",\n    \"sumTangent_iota_lt\",\n    \"theorem42_P_sigma_one_local\",\n    \"theorem42_one_local_isolation\",\n    \"IsTangentVector\",\n    \"theorem42_tangent_isolation\",\n    \"theorem42_tangent_fixed\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean at sha256 216ae0d734c6584f1bb7e5b26841a25f8d712425af45d3e6967e74ddc83c286d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean\",\n      \"sha256\": \"216ae0d734c6584f1bb7e5b26841a25f8d712425af45d3e6967e74ddc83c286d\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean"
+      ]
+    },
+    {
+      "sha256": "e443e5e98d6eb5546a92e7d9db2aa386df45bef3e4be03b8ce725b18e3825e51",
+      "bytes": 1372,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
+          "sha256": "cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:HigherCell:Theorem42Isolation",
+        "symbols": [
+          "sumTangent_iota_ge",
+          "sumTangent_iota_lt",
+          "theorem42_P_sigma_one_local",
+          "theorem42_one_local_isolation",
+          "IsTangentVector",
+          "theorem42_tangent_isolation",
+          "theorem42_tangent_fixed"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean at sha256 cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
+            "sha256": "cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean\",\n    \"sha256\": \"cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ProjectionObstruction:HigherCell:Theorem42Isolation\",\n  \"symbols\": [\n    \"sumTangent_iota_ge\",\n    \"sumTangent_iota_lt\",\n    \"theorem42_P_sigma_one_local\",\n    \"theorem42_one_local_isolation\",\n    \"IsTangentVector\",\n    \"theorem42_tangent_isolation\",\n    \"theorem42_tangent_fixed\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean at sha256 cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean\",\n      \"sha256\": \"cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "52d88fec01932ed43bb72bd50a4f6c258426e5af03eed1b95ced65370bc3401c",
+      "bytes": 1207,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean",
+          "sha256": "216ae0d734c6584f1bb7e5b26841a25f8d712425af45d3e6967e74ddc83c286d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 90,
+          "size_bytes": 3433,
+          "theorem_count": 6,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 7
+        },
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean",
+            "sha256": "216ae0d734c6584f1bb7e5b26841a25f8d712425af45d3e6967e74ddc83c286d"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean\",\n    \"sha256\": \"216ae0d734c6584f1bb7e5b26841a25f8d712425af45d3e6967e74ddc83c286d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 90,\n    \"size_bytes\": 3433,\n    \"theorem_count\": 6,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 7\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean\",\n      \"sha256\": \"216ae0d734c6584f1bb7e5b26841a25f8d712425af45d3e6967e74ddc83c286d\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/HigherCell/Theorem42_Isolation.lean"
+      ]
+    },
+    {
+      "sha256": "a5702b1bd3c1ae191b5e6d16df64bd8c6dff3a662eb7cf89eaa51a657c69a30e",
+      "bytes": 1205,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
+          "sha256": "cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 90,
+          "size_bytes": 3432,
+          "theorem_count": 6,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 7
+        },
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
+            "sha256": "cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean\",\n    \"sha256\": \"cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 90,\n    \"size_bytes\": 3432,\n    \"theorem_count\": 6,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 7\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean\",\n      \"sha256\": \"cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean"
+      ]
+    }
+  ]
+}

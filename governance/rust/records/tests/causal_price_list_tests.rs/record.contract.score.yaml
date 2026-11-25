@@ -1,42 +1,52 @@
 {
   "AuthorityEffect": "None",
   "artifact": "code/rust/tests/causal_price_list_tests.rs",
-  "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/tests/causal_price_list_tests.rs",
-      "sha256": "3bbe59507d0c0fd210e72c91828f24e045c90fb5a295402d44fe07756956c841"
+      "sha256": "06bf239e1383f2b454269a07191d7d26ab46240fc92b30a8887f5575587ea33f"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static M1 complexity/safety/test extraction only (shard=shard_7_tests_tools_root); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/tests/causal_price_list_tests.rs",
-        "sha256": "3bbe59507d0c0fd210e72c91828f24e045c90fb5a295402d44fe07756956c841"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:omega-codex:source:code/rust/tests/causal_price_list_tests.rs",
     "owned_invariants": [
       "The companion identifies one source path and its exact current SHA-256 digest.",
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+    "purpose": "Governed Rust test or verification harness at code/rust/tests/causal_price_list_tests.rs.",
     "role": "test or verification harness",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "3bbe59507d0c0fd210e72c91828f24e045c90fb5a295402d44fe07756956c841",
-    "subject": "code/rust/tests/causal_price_list_tests.rs"
+    "symbols": [
+      "violated",
+      "require",
+      "checked_add",
+      "checked_sub",
+      "checked_mul",
+      "checked_rem",
+      "gcd_pos",
+      "dotted_token",
+      "admit_integer_text",
+      "is_float_refusal",
+      "is_violation",
+      "provenance_holds",
+      "mutated",
+      "executed_kill_count",
+      "kills_match_record",
+      "totient",
+      "degree_sum",
+      "oracle",
+      "library_agrees",
+      "discharge",
+      "negative_cases",
+      "unit_certificate",
+      "integration_library",
+      "e2e_discharge",
+      "negative_refusals"
+    ]
   },
   "contract_history": [
     {
@@ -82,10 +92,65 @@
         "subject": "code/rust/tests/causal_price_list_tests.rs"
       },
       "sha256": "ed68b41ad6921a0683bd5ad2c48b901bfcb7ad2bca3389802bee0b234be50475"
+    },
+    {
+      "bytes": 1500,
+      "original_paths": [
+        "code/rust/tests/causal_price_list_tests.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/causal_price_list_tests.rs\",\n    \"sha256\": \"06bf239e1383f2b454269a07191d7d26ab46240fc92b30a8887f5575587ea33f\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_7_tests_tools_root); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/tests/causal_price_list_tests.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Governed Rust test or verification harness at code/rust/tests/causal_price_list_tests.rs.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"violated\",\n    \"require\",\n    \"checked_add\",\n    \"checked_sub\",\n    \"checked_mul\",\n    \"checked_rem\",\n    \"gcd_pos\",\n    \"dotted_token\",\n    \"admit_integer_text\",\n    \"is_float_refusal\",\n    \"is_violation\",\n    \"provenance_holds\",\n    \"mutated\",\n    \"executed_kill_count\",\n    \"kills_match_record\",\n    \"totient\",\n    \"degree_sum\",\n    \"oracle\",\n    \"library_agrees\",\n    \"discharge\",\n    \"negative_cases\",\n    \"unit_certificate\",\n    \"integration_library\",\n    \"e2e_discharge\",\n    \"negative_refusals\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/causal_price_list_tests.rs",
+          "sha256": "06bf239e1383f2b454269a07191d7d26ab46240fc92b30a8887f5575587ea33f"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_7_tests_tools_root); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/tests/causal_price_list_tests.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Governed Rust test or verification harness at code/rust/tests/causal_price_list_tests.rs.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "violated",
+          "require",
+          "checked_add",
+          "checked_sub",
+          "checked_mul",
+          "checked_rem",
+          "gcd_pos",
+          "dotted_token",
+          "admit_integer_text",
+          "is_float_refusal",
+          "is_violation",
+          "provenance_holds",
+          "mutated",
+          "executed_kill_count",
+          "kills_match_record",
+          "totient",
+          "degree_sum",
+          "oracle",
+          "library_agrees",
+          "discharge",
+          "negative_cases",
+          "unit_certificate",
+          "integration_library",
+          "e2e_discharge",
+          "negative_refusals"
+        ]
+      },
+      "sha256": "7ce89af701d91d6721998114a21ac3273c2665cd8ac7c4409f62514c8c87a126"
     }
   ],
-  "current_contract": "ed68b41ad6921a0683bd5ad2c48b901bfcb7ad2bca3389802bee0b234be50475",
-  "current_scoring": "427401c01d77827b99660776888c7dea12b4687ca788b83410c7ca35382e715a",
+  "current_contract": "7ce89af701d91d6721998114a21ac3273c2665cd8ac7c4409f62514c8c87a126",
+  "current_scoring": "f646c91ac665f909e7893d06037f33b4823d05f9e1ceb5a2510a9732cd9ce427",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -142,6 +207,63 @@
         "score_token": null
       },
       "sha256": "427401c01d77827b99660776888c7dea12b4687ca788b83410c7ca35382e715a"
+    },
+    {
+      "bytes": 1466,
+      "original_paths": [
+        "code/rust/tests/causal_price_list_tests.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/causal_price_list_tests.rs\",\n    \"sha256\": \"06bf239e1383f2b454269a07191d7d26ab46240fc92b30a8887f5575587ea33f\"\n  },\n  \"basis\": {\n    \"G1\": \"file path and SHA-256 bound; module_doc or symbols incomplete\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=4, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=8, cognitive_upper_bound=33, max_nesting=2\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/causal_price_list_tests.rs\",\n      \"sha256\": \"06bf239e1383f2b454269a07191d7d26ab46240fc92b30a8887f5575587ea33f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 33,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 190,\n    \"max_nesting\": 2,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 4,\n    \"tests_total\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/causal_price_list_tests.rs",
+          "sha256": "06bf239e1383f2b454269a07191d7d26ab46240fc92b30a8887f5575587ea33f"
+        },
+        "basis": {
+          "G1": "file path and SHA-256 bound; module_doc or symbols incomplete",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=4, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=8, cognitive_upper_bound=33, max_nesting=2"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/causal_price_list_tests.rs",
+            "sha256": "06bf239e1383f2b454269a07191d7d26ab46240fc92b30a8887f5575587ea33f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "cognitive_upper_bound": 33,
+          "file_max_ccn": 8,
+          "file_nloc": 190,
+          "max_nesting": 2,
+          "tests_attributed_external": 0,
+          "tests_own": 4,
+          "tests_total": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "f646c91ac665f909e7893d06037f33b4823d05f9e1ceb5a2510a9732cd9ce427"
     }
   ]
 }

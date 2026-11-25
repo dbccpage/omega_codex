@@ -1,0 +1,156 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs",
+      "sha256": "989bf1b9f6e3951fa4822c19f8183bdc3ded23c664b1de75b25c20582ce58e4c"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-qi_matrix_cayley.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-11513 (`OWE-9504`). Exact Cayley unitary step over `Q(i)` for `n x n` Hermitian matrices. Mirrors `lean4/PhaseKernels/QiMatrixCayley.lean`: - for every `n x n` Hermitian matrix `H` over `Q...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Qi",
+      "qi_zero",
+      "qi_one",
+      "qi_from_i64",
+      "qi_is_zero",
+      "qi_add",
+      "qi_sub",
+      "qi_mul",
+      "qi_conj",
+      "qi_norm_sq",
+      "qi_inv",
+      "QiMat",
+      "vec_norm_sq",
+      "euler_step",
+      "assert_square",
+      "identity",
+      "adjoint",
+      "is_hermitian",
+      "mul",
+      "apply",
+      "shifted_imag",
+      "inverse",
+      "cayley_step"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1468,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs\",\n    \"sha256\": \"989bf1b9f6e3951fa4822c19f8183bdc3ded23c664b1de75b25c20582ce58e4c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-qi_matrix_cayley.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-11513 (`OWE-9504`). Exact Cayley unitary step over `Q(i)` for `n x n` Hermitian matrices. Mirrors `lean4/PhaseKernels/QiMatrixCayley.lean`: - for every `n x n` Hermitian matrix `H` over `Q...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Qi\",\n    \"qi_zero\",\n    \"qi_one\",\n    \"qi_from_i64\",\n    \"qi_is_zero\",\n    \"qi_add\",\n    \"qi_sub\",\n    \"qi_mul\",\n    \"qi_conj\",\n    \"qi_norm_sq\",\n    \"qi_inv\",\n    \"QiMat\",\n    \"vec_norm_sq\",\n    \"euler_step\",\n    \"assert_square\",\n    \"identity\",\n    \"adjoint\",\n    \"is_hermitian\",\n    \"mul\",\n    \"apply\",\n    \"shifted_imag\",\n    \"inverse\",\n    \"cayley_step\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs",
+          "sha256": "989bf1b9f6e3951fa4822c19f8183bdc3ded23c664b1de75b25c20582ce58e4c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-qi_matrix_cayley.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-11513 (`OWE-9504`). Exact Cayley unitary step over `Q(i)` for `n x n` Hermitian matrices. Mirrors `lean4/PhaseKernels/QiMatrixCayley.lean`: - for every `n x n` Hermitian matrix `H` over `Q...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Qi",
+          "qi_zero",
+          "qi_one",
+          "qi_from_i64",
+          "qi_is_zero",
+          "qi_add",
+          "qi_sub",
+          "qi_mul",
+          "qi_conj",
+          "qi_norm_sq",
+          "qi_inv",
+          "QiMat",
+          "vec_norm_sq",
+          "euler_step",
+          "assert_square",
+          "identity",
+          "adjoint",
+          "is_hermitian",
+          "mul",
+          "apply",
+          "shifted_imag",
+          "inverse",
+          "cayley_step"
+        ]
+      },
+      "sha256": "3fe27667f83d793eee7ed6c45c1142cda4679ceb5bd00b06a95cb987f1237e77"
+    }
+  ],
+  "current_contract": "3fe27667f83d793eee7ed6c45c1142cda4679ceb5bd00b06a95cb987f1237e77",
+  "current_scoring": "f2aa2f0404146506ad2bf0b4a3796c5bac4fb9601c0ac64e5fafaf54e889fb1d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1519,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs\",\n    \"sha256\": \"989bf1b9f6e3951fa4822c19f8183bdc3ded23c664b1de75b25c20582ce58e4c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=3; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=32, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/tfqm_dynamics_review/paper_controls.rs\",\n      \"sha256\": \"6143b50a6eac82e50c141bc918b09d6984148c1c2b65f0d90667c8491291c608\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs",
+          "sha256": "989bf1b9f6e3951fa4822c19f8183bdc3ded23c664b1de75b25c20582ce58e4c"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=3; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=32, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/tfqm_dynamics_review/paper_controls.rs",
+            "sha256": "6143b50a6eac82e50c141bc918b09d6984148c1c2b65f0d90667c8491291c608"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "f2aa2f0404146506ad2bf0b4a3796c5bac4fb9601c0ac64e5fafaf54e889fb1d"
+    }
+  ]
+}

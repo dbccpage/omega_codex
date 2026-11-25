@@ -1,0 +1,146 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/contracts/src/nomos_urn_golden_parity.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/contracts/src/nomos_urn_golden_parity.rs",
+      "sha256": "63d7e58b9d63f79f8848307b3d728cf3e57dbd2fa915429a24ab6dd199c3d8f8"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-nomos_urn_golden_parity.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust half of the shared Nomos URN conformance corpus. This grammar has two implementations -- `nomos_urn.py` and `nomos_urn.rs` -- and until now nothing compared them. Each had its own tests (...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryRecord473a7ace",
+      "BoundaryError473a7ace",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "kind_name",
+      "corpus",
+      "vectors",
+      "the_corpus_loads_and_is_not_empty",
+      "the_corpus_covers_every_error_kind_this_side_can_produce",
+      "every_accepted_vector_parses_to_the_recorded_parts",
+      "every_rejected_vector_refuses_with_the_recorded_kind",
+      "is_well_formed_agrees_with_parse_on_every_vector",
+      "accepted_vectors_round_trip_through_format",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1711,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/nomos_urn_golden_parity.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/nomos_urn_golden_parity.rs\",\n    \"sha256\": \"63d7e58b9d63f79f8848307b3d728cf3e57dbd2fa915429a24ab6dd199c3d8f8\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-nomos_urn_golden_parity.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust half of the shared Nomos URN conformance corpus. This grammar has two implementations -- `nomos_urn.py` and `nomos_urn.rs` -- and until now nothing compared them. Each had its own tests (...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryRecord473a7ace\",\n    \"BoundaryError473a7ace\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"kind_name\",\n    \"corpus\",\n    \"vectors\",\n    \"the_corpus_loads_and_is_not_empty\",\n    \"the_corpus_covers_every_error_kind_this_side_can_produce\",\n    \"every_accepted_vector_parses_to_the_recorded_parts\",\n    \"every_rejected_vector_refuses_with_the_recorded_kind\",\n    \"is_well_formed_agrees_with_parse_on_every_vector\",\n    \"accepted_vectors_round_trip_through_format\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/nomos_urn_golden_parity.rs",
+          "sha256": "63d7e58b9d63f79f8848307b3d728cf3e57dbd2fa915429a24ab6dd199c3d8f8"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-nomos_urn_golden_parity.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust half of the shared Nomos URN conformance corpus. This grammar has two implementations -- `nomos_urn.py` and `nomos_urn.rs` -- and until now nothing compared them. Each had its own tests (...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryRecord473a7ace",
+          "BoundaryError473a7ace",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "kind_name",
+          "corpus",
+          "vectors",
+          "the_corpus_loads_and_is_not_empty",
+          "the_corpus_covers_every_error_kind_this_side_can_produce",
+          "every_accepted_vector_parses_to_the_recorded_parts",
+          "every_rejected_vector_refuses_with_the_recorded_kind",
+          "is_well_formed_agrees_with_parse_on_every_vector",
+          "accepted_vectors_round_trip_through_format",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "f3627c801bde6b0bedd67eddedb63c8108d2b9adb2c457e6bf6df945d0e52c51"
+    }
+  ],
+  "current_contract": "f3627c801bde6b0bedd67eddedb63c8108d2b9adb2c457e6bf6df945d0e52c51",
+  "current_scoring": "38c93a3f19b64a0d418eec86c42c6f1df8952e2138f7f652de2315893b8ef9d7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1491,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/nomos_urn_golden_parity.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/nomos_urn_golden_parity.rs\",\n    \"sha256\": \"63d7e58b9d63f79f8848307b3d728cf3e57dbd2fa915429a24ab6dd199c3d8f8\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=7 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/contracts/src/nomos_urn_golden_parity.rs\",\n      \"sha256\": \"63d7e58b9d63f79f8848307b3d728cf3e57dbd2fa915429a24ab6dd199c3d8f8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/nomos_urn_golden_parity.rs",
+          "sha256": "63d7e58b9d63f79f8848307b3d728cf3e57dbd2fa915429a24ab6dd199c3d8f8"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=7 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/contracts/src/nomos_urn_golden_parity.rs",
+            "sha256": "63d7e58b9d63f79f8848307b3d728cf3e57dbd2fa915429a24ab6dd199c3d8f8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "38c93a3f19b64a0d418eec86c42c6f1df8952e2138f7f652de2315893b8ef9d7"
+    }
+  ]
+}

@@ -3,22 +3,29 @@
   "artifact": "code/rust/src/finite_probability/pfp_primdiff_axioms.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/pfp_primdiff_axioms.rs",
+      "sha256": "ef510dd5b57b691a673bae09db61ff7c4aa1b2bcfce11d9d0cb11f46aa1b037b"
+    },
     "boundaries": [
       "No full refined-carrier operad or blanket original-target closure.",
       "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
     ],
     "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:8bcff9147a0c3db9d78e",
     "evidence": [
-      "dag/results/batches/20261021T175809Z_prompts_165_177/README.md"
+      {
+        "path": "code/rust/src/finite_probability/pfp_primdiff_axioms.rs",
+        "sha256": "ef510dd5b57b691a673bae09db61ff7c4aa1b2bcfce11d9d0cb11f46aa1b037b"
+      }
     ],
     "owned_invariants": [
       "Only the literal definitions and declared bounded replay contract of this source are claimed.",
       "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "ef510dd5b57b691a673bae09db61ff7c4aa1b2bcfce11d9d0cb11f46aa1b037b",
-    "subject": "code/rust/src/finite_probability/pfp_primdiff_axioms.rs",
+    "purpose": "Primitive-difference axioms A1-A10 and the admission kernel: exhaustive finite models on carriers of 1, 2, 3 points. Exact integer replay of `code/python/src/qm/pfp_primdiff_axioms.py` for PFP batch 01, node PG-PRIMDIFF-AXIOMS. The predicates are a TRANSCRIPTION (the pinned Rust source names ten axi",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "replay"
     ]
@@ -52,10 +59,46 @@
         ]
       },
       "sha256": "a9c6c43657ec6f0ea39424ceba23ad38ad8bc9f918c0773b645a52e4317e7e87"
+    },
+    {
+      "bytes": 1387,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_primdiff_axioms.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_primdiff_axioms.rs\",\n    \"sha256\": \"ef510dd5b57b691a673bae09db61ff7c4aa1b2bcfce11d9d0cb11f46aa1b037b\"\n  },\n  \"boundaries\": [\n    \"No full refined-carrier operad or blanket original-target closure.\",\n    \"No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:8bcff9147a0c3db9d78e\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_primdiff_axioms.rs\",\n      \"sha256\": \"ef510dd5b57b691a673bae09db61ff7c4aa1b2bcfce11d9d0cb11f46aa1b037b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and declared bounded replay contract of this source are claimed.\",\n    \"Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target.\"\n  ],\n  \"purpose\": \"Primitive-difference axioms A1-A10 and the admission kernel: exhaustive finite models on carriers of 1, 2, 3 points. Exact integer replay of `code/python/src/qm/pfp_primdiff_axioms.py` for PFP batch 01, node PG-PRIMDIFF-AXIOMS. The predicates are a TRANSCRIPTION (the pinned Rust source names ten axi\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"replay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_primdiff_axioms.rs",
+          "sha256": "ef510dd5b57b691a673bae09db61ff7c4aa1b2bcfce11d9d0cb11f46aa1b037b"
+        },
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:8bcff9147a0c3db9d78e",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_primdiff_axioms.rs",
+            "sha256": "ef510dd5b57b691a673bae09db61ff7c4aa1b2bcfce11d9d0cb11f46aa1b037b"
+          }
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "purpose": "Primitive-difference axioms A1-A10 and the admission kernel: exhaustive finite models on carriers of 1, 2, 3 points. Exact integer replay of `code/python/src/qm/pfp_primdiff_axioms.py` for PFP batch 01, node PG-PRIMDIFF-AXIOMS. The predicates are a TRANSCRIPTION (the pinned Rust source names ten axi",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "replay"
+        ]
+      },
+      "sha256": "74032613fabe4d3e22c119f850ad3ba6fe43707a7ce436fbeb3a130d8b126faa"
     }
   ],
-  "current_contract": "a9c6c43657ec6f0ea39424ceba23ad38ad8bc9f918c0773b645a52e4317e7e87",
-  "current_scoring": "e73a39c2278ceb632037e15b8dc8894d1f06dba5e8c1a754d5e94784cc474fd7",
+  "current_contract": "74032613fabe4d3e22c119f850ad3ba6fe43707a7ce436fbeb3a130d8b126faa",
+  "current_scoring": "89d88d519e9734c680c555ea3f87b3ae4f9d9daa880cb787fb691add8e1eebf2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/pfp_primdiff_axioms.rs.contract.yaml": "a9c6c43657ec6f0ea39424ceba23ad38ad8bc9f918c0773b645a52e4317e7e87",
@@ -161,6 +204,63 @@
         "score_token": null
       },
       "sha256": "e73a39c2278ceb632037e15b8dc8894d1f06dba5e8c1a754d5e94784cc474fd7"
+    },
+    {
+      "bytes": 1640,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_primdiff_axioms.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_primdiff_axioms.rs\",\n    \"sha256\": \"ef510dd5b57b691a673bae09db61ff7c4aa1b2bcfce11d9d0cb11f46aa1b037b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 unsafe, 0 panic!, 5 unwrap/expect -> E.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=22, eff_ccn=22, cognitive_upper_bound=20, max_nesting=6 -> D.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_primdiff_axioms.rs\",\n      \"sha256\": \"ef510dd5b57b691a673bae09db61ff7c4aa1b2bcfce11d9d0cb11f46aa1b037b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"level_basis\": \"Static Rust inspection (nloc=625, methods=30, public_symbols=1).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 20,\n    \"file_max_ccn\": 22,\n    \"file_nloc\": 625,\n    \"max_nesting\": 6,\n    \"own_tests\": 5\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_primdiff_axioms.rs",
+          "sha256": "ef510dd5b57b691a673bae09db61ff7c4aa1b2bcfce11d9d0cb11f46aa1b037b"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 unsafe, 0 panic!, 5 unwrap/expect -> E.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=22, eff_ccn=22, cognitive_upper_bound=20, max_nesting=6 -> D."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_primdiff_axioms.rs",
+            "sha256": "ef510dd5b57b691a673bae09db61ff7c4aa1b2bcfce11d9d0cb11f46aa1b037b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "level_basis": "Static Rust inspection (nloc=625, methods=30, public_symbols=1).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 20,
+          "file_max_ccn": 22,
+          "file_nloc": 625,
+          "max_nesting": 6,
+          "own_tests": 5
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "89d88d519e9734c680c555ea3f87b3ae4f9d9daa880cb787fb691add8e1eebf2"
     }
   ]
 }

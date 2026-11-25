@@ -1,0 +1,200 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean",
+      "sha256": "d114cebe2bb6985ba306685d72f335eb248d4891ee855623bea483c359b437eb"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/ProjectiveSystem.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean",
+        "sha256": "d114cebe2bb6985ba306685d72f335eb248d4891ee855623bea483c359b437eb"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean (319 lines, 13502 bytes): 19 theorems/lemmas, 15 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MoveTransition",
+      "MoveGraph",
+      "MovePath",
+      "totalMu1",
+      "totalMu2",
+      "operationalPricing",
+      "totalMu1_append",
+      "totalMu2_append",
+      "operationalPricing_append",
+      "Node",
+      "projective_identity",
+      "projective_identity_apply",
+      "projective_composition",
+      "projective_composition_apply",
+      "projective_composition_fun",
+      "ProjectiveMovegraphSystem",
+      "canonicalProjectiveSystem",
+      "IsCoherentThread",
+      "CoherentThread",
+      "IsTruncatedCoherent",
+      "TruncatedThread",
+      "truncate",
+      "thread_coherence_preserved",
+      "thread_coherence_preserved_struct",
+      "truncated_coherence_preserved_step",
+      "streamThread",
+      "stream_thread_coherent",
+      "streamToThread",
+      "embedTransition",
+      "embedPath",
+      "embed_totalMu1",
+      "embed_totalMu2",
+      "embed_operationalPricing",
+      "operational_pricing_ambient_independent",
+      "projectTransition",
+      "projectPath",
+      "project_totalMu1",
+      "project_totalMu2",
+      "project_operationalPricing"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2091,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean\",\n    \"sha256\": \"d114cebe2bb6985ba306685d72f335eb248d4891ee855623bea483c359b437eb\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Legacy/ProjectiveSystem.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean\",\n      \"sha256\": \"d114cebe2bb6985ba306685d72f335eb248d4891ee855623bea483c359b437eb\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean (319 lines, 13502 bytes): 19 theorems/lemmas, 15 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MoveTransition\",\n    \"MoveGraph\",\n    \"MovePath\",\n    \"totalMu1\",\n    \"totalMu2\",\n    \"operationalPricing\",\n    \"totalMu1_append\",\n    \"totalMu2_append\",\n    \"operationalPricing_append\",\n    \"Node\",\n    \"projective_identity\",\n    \"projective_identity_apply\",\n    \"projective_composition\",\n    \"projective_composition_apply\",\n    \"projective_composition_fun\",\n    \"ProjectiveMovegraphSystem\",\n    \"canonicalProjectiveSystem\",\n    \"IsCoherentThread\",\n    \"CoherentThread\",\n    \"IsTruncatedCoherent\",\n    \"TruncatedThread\",\n    \"truncate\",\n    \"thread_coherence_preserved\",\n    \"thread_coherence_preserved_struct\",\n    \"truncated_coherence_preserved_step\",\n    \"streamThread\",\n    \"stream_thread_coherent\",\n    \"streamToThread\",\n    \"embedTransition\",\n    \"embedPath\",\n    \"embed_totalMu1\",\n    \"embed_totalMu2\",\n    \"embed_operationalPricing\",\n    \"operational_pricing_ambient_independent\",\n    \"projectTransition\",\n    \"projectPath\",\n    \"project_totalMu1\",\n    \"project_totalMu2\",\n    \"project_operationalPricing\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean",
+          "sha256": "d114cebe2bb6985ba306685d72f335eb248d4891ee855623bea483c359b437eb"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/ProjectiveSystem.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean",
+            "sha256": "d114cebe2bb6985ba306685d72f335eb248d4891ee855623bea483c359b437eb"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean (319 lines, 13502 bytes): 19 theorems/lemmas, 15 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MoveTransition",
+          "MoveGraph",
+          "MovePath",
+          "totalMu1",
+          "totalMu2",
+          "operationalPricing",
+          "totalMu1_append",
+          "totalMu2_append",
+          "operationalPricing_append",
+          "Node",
+          "projective_identity",
+          "projective_identity_apply",
+          "projective_composition",
+          "projective_composition_apply",
+          "projective_composition_fun",
+          "ProjectiveMovegraphSystem",
+          "canonicalProjectiveSystem",
+          "IsCoherentThread",
+          "CoherentThread",
+          "IsTruncatedCoherent",
+          "TruncatedThread",
+          "truncate",
+          "thread_coherence_preserved",
+          "thread_coherence_preserved_struct",
+          "truncated_coherence_preserved_step",
+          "streamThread",
+          "stream_thread_coherent",
+          "streamToThread",
+          "embedTransition",
+          "embedPath",
+          "embed_totalMu1",
+          "embed_totalMu2",
+          "embed_operationalPricing",
+          "operational_pricing_ambient_independent",
+          "projectTransition",
+          "projectPath",
+          "project_totalMu1",
+          "project_totalMu2",
+          "project_operationalPricing"
+        ]
+      },
+      "sha256": "30c279f52b730bade29ebd5b0b322cb997ddcb28816d15eef5de0cf581ff2377"
+    }
+  ],
+  "current_contract": "30c279f52b730bade29ebd5b0b322cb997ddcb28816d15eef5de0cf581ff2377",
+  "current_scoring": "c572a5e41b1bdbfda849e14d6a14f05ba4e7d71bbd2917cb0ab89ec3867821da",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1048,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean\",\n    \"sha256\": \"d114cebe2bb6985ba306685d72f335eb248d4891ee855623bea483c359b437eb\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean\",\n      \"sha256\": \"d114cebe2bb6985ba306685d72f335eb248d4891ee855623bea483c359b437eb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 15,\n    \"line_count\": 319,\n    \"size_bytes\": 13502,\n    \"sorry_count\": 0,\n    \"struct_count\": 5,\n    \"theorem_count\": 19\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean",
+          "sha256": "d114cebe2bb6985ba306685d72f335eb248d4891ee855623bea483c359b437eb"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean",
+            "sha256": "d114cebe2bb6985ba306685d72f335eb248d4891ee855623bea483c359b437eb"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 15,
+          "line_count": 319,
+          "size_bytes": 13502,
+          "sorry_count": 0,
+          "struct_count": 5,
+          "theorem_count": 19
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "c572a5e41b1bdbfda849e14d6a14f05ba4e7d71bbd2917cb0ab89ec3867821da"
+    }
+  ]
+}

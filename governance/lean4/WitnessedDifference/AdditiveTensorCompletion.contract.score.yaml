@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/AdditiveTensorCompletion.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+        "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/AdditiveTensorCompletion.lean (811 lines, 30314 bytes): 54 theorems/lemmas, 34 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CommMonoid",
+      "AbelianGroup",
+      "CommMonoid.interchange",
+      "evalList",
+      "evalList_append",
+      "AlternativeEq",
+      "alternativeEq_refl",
+      "alternativeEq_symm",
+      "alternativeEq_trans",
+      "alternativeEq_append",
+      "alternativeSetoid",
+      "Alternative",
+      "alternativeMk",
+      "alternativeZero",
+      "alternativeUnit",
+      "alternativeAdd",
+      "alternative_add_zero",
+      "alternative_zero_add",
+      "alternative_add_assoc",
+      "alternative_add_comm",
+      "alternativeLift",
+      "alternativeLift_zero",
+      "alternativeLift_unit",
+      "alternativeLift_add",
+      "alternativeLift_unique",
+      "evalSigned",
+      "SignedEq",
+      "signedEq_refl",
+      "signedEq_symm",
+      "signedEq_trans",
+      "signedSetoid",
+      "Signed",
+      "signedMk",
+      "signedZero",
+      "signedUnit",
+      "evalSigned_add_pair",
+      "evalSigned_neg_pair",
+      "signedEq_add",
+      "signedEq_neg",
+      "signedAdd",
+      "signedNeg",
+      "signed_zero_add",
+      "signed_add_zero",
+      "signed_add_assoc",
+      "signed_add_comm",
+      "signed_neg_zero",
+      "signed_neg_add",
+      "signed_neg_neg",
+      "signed_add_neg",
+      "signedGroup",
+      "alternativeToSigned",
+      "alternativeToSigned_zero",
+      "alternativeToSigned_unit",
+      "alternativeToSigned_add",
+      "signed_is_difference",
+      "GroupHom",
+      "GroupHom.ext",
+      "signedLift",
+      "signedLift_zero",
+      "signedLift_unit",
+      "signedLift_add",
+      "signedLift_neg",
+      "signedLiftHom",
+      "signedLift_positive_list"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2552,
+      "original_paths": [
+        "lean4/WitnessedDifference/AdditiveTensorCompletion.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/AdditiveTensorCompletion.lean\",\n    \"sha256\": \"3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/AdditiveTensorCompletion.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/AdditiveTensorCompletion.lean\",\n      \"sha256\": \"3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/AdditiveTensorCompletion.lean (811 lines, 30314 bytes): 54 theorems/lemmas, 34 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CommMonoid\",\n    \"AbelianGroup\",\n    \"CommMonoid.interchange\",\n    \"evalList\",\n    \"evalList_append\",\n    \"AlternativeEq\",\n    \"alternativeEq_refl\",\n    \"alternativeEq_symm\",\n    \"alternativeEq_trans\",\n    \"alternativeEq_append\",\n    \"alternativeSetoid\",\n    \"Alternative\",\n    \"alternativeMk\",\n    \"alternativeZero\",\n    \"alternativeUnit\",\n    \"alternativeAdd\",\n    \"alternative_add_zero\",\n    \"alternative_zero_add\",\n    \"alternative_add_assoc\",\n    \"alternative_add_comm\",\n    \"alternativeLift\",\n    \"alternativeLift_zero\",\n    \"alternativeLift_unit\",\n    \"alternativeLift_add\",\n    \"alternativeLift_unique\",\n    \"evalSigned\",\n    \"SignedEq\",\n    \"signedEq_refl\",\n    \"signedEq_symm\",\n    \"signedEq_trans\",\n    \"signedSetoid\",\n    \"Signed\",\n    \"signedMk\",\n    \"signedZero\",\n    \"signedUnit\",\n    \"evalSigned_add_pair\",\n    \"evalSigned_neg_pair\",\n    \"signedEq_add\",\n    \"signedEq_neg\",\n    \"signedAdd\",\n    \"signedNeg\",\n    \"signed_zero_add\",\n    \"signed_add_zero\",\n    \"signed_add_assoc\",\n    \"signed_add_comm\",\n    \"signed_neg_zero\",\n    \"signed_neg_add\",\n    \"signed_neg_neg\",\n    \"signed_add_neg\",\n    \"signedGroup\",\n    \"alternativeToSigned\",\n    \"alternativeToSigned_zero\",\n    \"alternativeToSigned_unit\",\n    \"alternativeToSigned_add\",\n    \"signed_is_difference\",\n    \"GroupHom\",\n    \"GroupHom.ext\",\n    \"signedLift\",\n    \"signedLift_zero\",\n    \"signedLift_unit\",\n    \"signedLift_add\",\n    \"signedLift_neg\",\n    \"signedLiftHom\",\n    \"signedLift_positive_list\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+          "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/AdditiveTensorCompletion.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+            "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/AdditiveTensorCompletion.lean (811 lines, 30314 bytes): 54 theorems/lemmas, 34 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CommMonoid",
+          "AbelianGroup",
+          "CommMonoid.interchange",
+          "evalList",
+          "evalList_append",
+          "AlternativeEq",
+          "alternativeEq_refl",
+          "alternativeEq_symm",
+          "alternativeEq_trans",
+          "alternativeEq_append",
+          "alternativeSetoid",
+          "Alternative",
+          "alternativeMk",
+          "alternativeZero",
+          "alternativeUnit",
+          "alternativeAdd",
+          "alternative_add_zero",
+          "alternative_zero_add",
+          "alternative_add_assoc",
+          "alternative_add_comm",
+          "alternativeLift",
+          "alternativeLift_zero",
+          "alternativeLift_unit",
+          "alternativeLift_add",
+          "alternativeLift_unique",
+          "evalSigned",
+          "SignedEq",
+          "signedEq_refl",
+          "signedEq_symm",
+          "signedEq_trans",
+          "signedSetoid",
+          "Signed",
+          "signedMk",
+          "signedZero",
+          "signedUnit",
+          "evalSigned_add_pair",
+          "evalSigned_neg_pair",
+          "signedEq_add",
+          "signedEq_neg",
+          "signedAdd",
+          "signedNeg",
+          "signed_zero_add",
+          "signed_add_zero",
+          "signed_add_assoc",
+          "signed_add_comm",
+          "signed_neg_zero",
+          "signed_neg_add",
+          "signed_neg_neg",
+          "signed_add_neg",
+          "signedGroup",
+          "alternativeToSigned",
+          "alternativeToSigned_zero",
+          "alternativeToSigned_unit",
+          "alternativeToSigned_add",
+          "signed_is_difference",
+          "GroupHom",
+          "GroupHom.ext",
+          "signedLift",
+          "signedLift_zero",
+          "signedLift_unit",
+          "signedLift_add",
+          "signedLift_neg",
+          "signedLiftHom",
+          "signedLift_positive_list"
+        ]
+      },
+      "sha256": "9a12d6aec8c8b77c6d14de1b655e8c51d2fc645f249977bcc587d89402cd1749"
+    }
+  ],
+  "current_contract": "9a12d6aec8c8b77c6d14de1b655e8c51d2fc645f249977bcc587d89402cd1749",
+  "current_scoring": "609c19a1cb7c29f84534f06147ecd0f5d8b244ea1c8126acd4790db06269509a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1050,
+      "original_paths": [
+        "lean4/WitnessedDifference/AdditiveTensorCompletion.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/AdditiveTensorCompletion.lean\",\n    \"sha256\": \"3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/AdditiveTensorCompletion.lean\",\n      \"sha256\": \"3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 34,\n    \"line_count\": 811,\n    \"size_bytes\": 30314,\n    \"sorry_count\": 0,\n    \"struct_count\": 4,\n    \"theorem_count\": 54\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+          "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+            "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 34,
+          "line_count": 811,
+          "size_bytes": 30314,
+          "sorry_count": 0,
+          "struct_count": 4,
+          "theorem_count": 54
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "609c19a1cb7c29f84534f06147ecd0f5d8b244ea1c8126acd4790db06269509a"
+    }
+  ]
+}

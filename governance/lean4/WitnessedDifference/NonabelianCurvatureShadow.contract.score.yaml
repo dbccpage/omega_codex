@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+      "sha256": "5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/NonabelianCurvatureShadow.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+        "sha256": "5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/NonabelianCurvatureShadow.lean (785 lines, 34208 bytes): 36 theorems/lemmas, 28 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "bij_ext",
+      "bij_trans_assoc",
+      "bij_rfl_trans",
+      "bij_trans_rfl",
+      "bij_trans_symm",
+      "bij_symm_trans",
+      "bij_symm_symm",
+      "bij_symm_trans_rev",
+      "commutatorBij",
+      "FrameGraph",
+      "FrameGauge",
+      "walkBij",
+      "walkBij_append",
+      "walkBij_reverse",
+      "gaugeTransform",
+      "walkBij_gauge_covariant",
+      "walkBij_closed_loop_conjugacy",
+      "FlatFrameGraph",
+      "ClosedLoopsId",
+      "flat_walkBij_potential",
+      "flat_iff_closed_loops_id",
+      "AbelianIntShadow",
+      "AbelianMod2Shadow",
+      "abelianShadow_rfl",
+      "abelianShadow_symm",
+      "abelianShadow_vanishes_on_commutator",
+      "abelianShadowMod2_rfl",
+      "abelianShadowMod2_symm",
+      "abelianShadowMod2_vanishes_on_commutator",
+      "shadowCochain",
+      "tallyWith_shadowCochain",
+      "squarePlaquetteGraph",
+      "commutatorPlaquetteTally",
+      "commutator_plaquette_h1_zero",
+      "squareCommutatorFrame",
+      "squareLoopWalk",
+      "walkBij_squareCommutatorFrame",
+      "shadowCochain_squareCommutatorFrame_h1_zero",
+      "twoGenBouquetGraph",
+      "twoGenBouquetFrame",
+      "bouquetCommutatorWalk",
+      "bouquet_commutator_walkBij_and_tally_zero",
+      "swap01Perm",
+      "affineFlip01Perm",
+      "swap01Perm_not_affine",
+      "affineFlip01Perm_isAffine",
+      "swap01Fun",
+      "swap01Bij",
+      "affineFlip01Fun",
+      "affineFlip01Bij",
+      "z5WitnessFun",
+      "z5WitnessBij",
+      "z5WitnessBij_matches_table",
+      "z5_commutator_nontrivial_invisible",
+      "fold01Bij",
+      "fold02Bij",
+      "fold4_commutator_nontrivial_invisible",
+      "z5PermInt",
+      "z5PermInt_involutive",
+      "z5PermInt_matches_witness",
+      "z5WitnessCost",
+      "identityRulerCost",
+      "independent_end_relabel_trivializes_z5Witness",
+      "cancel_mod5_left"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2810,
+      "original_paths": [
+        "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/NonabelianCurvatureShadow.lean\",\n    \"sha256\": \"5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/NonabelianCurvatureShadow.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/NonabelianCurvatureShadow.lean\",\n      \"sha256\": \"5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/NonabelianCurvatureShadow.lean (785 lines, 34208 bytes): 36 theorems/lemmas, 28 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"bij_ext\",\n    \"bij_trans_assoc\",\n    \"bij_rfl_trans\",\n    \"bij_trans_rfl\",\n    \"bij_trans_symm\",\n    \"bij_symm_trans\",\n    \"bij_symm_symm\",\n    \"bij_symm_trans_rev\",\n    \"commutatorBij\",\n    \"FrameGraph\",\n    \"FrameGauge\",\n    \"walkBij\",\n    \"walkBij_append\",\n    \"walkBij_reverse\",\n    \"gaugeTransform\",\n    \"walkBij_gauge_covariant\",\n    \"walkBij_closed_loop_conjugacy\",\n    \"FlatFrameGraph\",\n    \"ClosedLoopsId\",\n    \"flat_walkBij_potential\",\n    \"flat_iff_closed_loops_id\",\n    \"AbelianIntShadow\",\n    \"AbelianMod2Shadow\",\n    \"abelianShadow_rfl\",\n    \"abelianShadow_symm\",\n    \"abelianShadow_vanishes_on_commutator\",\n    \"abelianShadowMod2_rfl\",\n    \"abelianShadowMod2_symm\",\n    \"abelianShadowMod2_vanishes_on_commutator\",\n    \"shadowCochain\",\n    \"tallyWith_shadowCochain\",\n    \"squarePlaquetteGraph\",\n    \"commutatorPlaquetteTally\",\n    \"commutator_plaquette_h1_zero\",\n    \"squareCommutatorFrame\",\n    \"squareLoopWalk\",\n    \"walkBij_squareCommutatorFrame\",\n    \"shadowCochain_squareCommutatorFrame_h1_zero\",\n    \"twoGenBouquetGraph\",\n    \"twoGenBouquetFrame\",\n    \"bouquetCommutatorWalk\",\n    \"bouquet_commutator_walkBij_and_tally_zero\",\n    \"swap01Perm\",\n    \"affineFlip01Perm\",\n    \"swap01Perm_not_affine\",\n    \"affineFlip01Perm_isAffine\",\n    \"swap01Fun\",\n    \"swap01Bij\",\n    \"affineFlip01Fun\",\n    \"affineFlip01Bij\",\n    \"z5WitnessFun\",\n    \"z5WitnessBij\",\n    \"z5WitnessBij_matches_table\",\n    \"z5_commutator_nontrivial_invisible\",\n    \"fold01Bij\",\n    \"fold02Bij\",\n    \"fold4_commutator_nontrivial_invisible\",\n    \"z5PermInt\",\n    \"z5PermInt_involutive\",\n    \"z5PermInt_matches_witness\",\n    \"z5WitnessCost\",\n    \"identityRulerCost\",\n    \"independent_end_relabel_trivializes_z5Witness\",\n    \"cancel_mod5_left\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+          "sha256": "5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/NonabelianCurvatureShadow.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+            "sha256": "5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/NonabelianCurvatureShadow.lean (785 lines, 34208 bytes): 36 theorems/lemmas, 28 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "bij_ext",
+          "bij_trans_assoc",
+          "bij_rfl_trans",
+          "bij_trans_rfl",
+          "bij_trans_symm",
+          "bij_symm_trans",
+          "bij_symm_symm",
+          "bij_symm_trans_rev",
+          "commutatorBij",
+          "FrameGraph",
+          "FrameGauge",
+          "walkBij",
+          "walkBij_append",
+          "walkBij_reverse",
+          "gaugeTransform",
+          "walkBij_gauge_covariant",
+          "walkBij_closed_loop_conjugacy",
+          "FlatFrameGraph",
+          "ClosedLoopsId",
+          "flat_walkBij_potential",
+          "flat_iff_closed_loops_id",
+          "AbelianIntShadow",
+          "AbelianMod2Shadow",
+          "abelianShadow_rfl",
+          "abelianShadow_symm",
+          "abelianShadow_vanishes_on_commutator",
+          "abelianShadowMod2_rfl",
+          "abelianShadowMod2_symm",
+          "abelianShadowMod2_vanishes_on_commutator",
+          "shadowCochain",
+          "tallyWith_shadowCochain",
+          "squarePlaquetteGraph",
+          "commutatorPlaquetteTally",
+          "commutator_plaquette_h1_zero",
+          "squareCommutatorFrame",
+          "squareLoopWalk",
+          "walkBij_squareCommutatorFrame",
+          "shadowCochain_squareCommutatorFrame_h1_zero",
+          "twoGenBouquetGraph",
+          "twoGenBouquetFrame",
+          "bouquetCommutatorWalk",
+          "bouquet_commutator_walkBij_and_tally_zero",
+          "swap01Perm",
+          "affineFlip01Perm",
+          "swap01Perm_not_affine",
+          "affineFlip01Perm_isAffine",
+          "swap01Fun",
+          "swap01Bij",
+          "affineFlip01Fun",
+          "affineFlip01Bij",
+          "z5WitnessFun",
+          "z5WitnessBij",
+          "z5WitnessBij_matches_table",
+          "z5_commutator_nontrivial_invisible",
+          "fold01Bij",
+          "fold02Bij",
+          "fold4_commutator_nontrivial_invisible",
+          "z5PermInt",
+          "z5PermInt_involutive",
+          "z5PermInt_matches_witness",
+          "z5WitnessCost",
+          "identityRulerCost",
+          "independent_end_relabel_trivializes_z5Witness",
+          "cancel_mod5_left"
+        ]
+      },
+      "sha256": "30c2553e24c393f249f3400b20bb548b50a23608440b31d7361ed38fc4ff581b"
+    }
+  ],
+  "current_contract": "30c2553e24c393f249f3400b20bb548b50a23608440b31d7361ed38fc4ff581b",
+  "current_scoring": "e53be420d9cba7e86f8bc80062c1872181bf907e57b7fd1de790da9a2eecc91d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1052,
+      "original_paths": [
+        "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/NonabelianCurvatureShadow.lean\",\n    \"sha256\": \"5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/NonabelianCurvatureShadow.lean\",\n      \"sha256\": \"5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 28,\n    \"line_count\": 785,\n    \"size_bytes\": 34208,\n    \"sorry_count\": 0,\n    \"struct_count\": 3,\n    \"theorem_count\": 36\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+          "sha256": "5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+            "sha256": "5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 28,
+          "line_count": 785,
+          "size_bytes": 34208,
+          "sorry_count": 0,
+          "struct_count": 3,
+          "theorem_count": 36
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "e53be420d9cba7e86f8bc80062c1872181bf907e57b7fd1de790da9a2eecc91d"
+    }
+  ]
+}

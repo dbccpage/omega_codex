@@ -3,22 +3,29 @@
   "artifact": "code/rust/src/finite_probability/pfp_obligation_monoid.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/pfp_obligation_monoid.rs",
+      "sha256": "c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077"
+    },
     "boundaries": [
       "No full refined-carrier operad or blanket original-target closure.",
       "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
     ],
     "contract_urn": "urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:a4279c9fbca3cbe2dab3",
     "evidence": [
-      "dag/results/batches/20261021T132245Z_prompts_152_164/README.md"
+      {
+        "path": "code/rust/src/finite_probability/pfp_obligation_monoid.rs",
+        "sha256": "c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077"
+      }
     ],
     "owned_invariants": [
       "Only the literal definitions and declared bounded replay contract of this source are claimed.",
       "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077",
-    "subject": "code/rust/src/finite_probability/pfp_obligation_monoid.rs",
+    "purpose": "Obligation monoid: exact tables for counter vectors, event traces and the generate/discharge ledger. Exact replay of `code/python/src/qm/pfp_obligation_monoid.py` for PFP batch 01, node PG-OBLIGATION-MONOID. Record kinds: laws, bounded, saturating, events, ledger. Counters are u64 with checked addit",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "replay"
     ]
@@ -52,10 +59,46 @@
         ]
       },
       "sha256": "925bd68eecfa5167cae20a58f807c1f41fbeaa1055d80e4f9d7cc9d3515c1904"
+    },
+    {
+      "bytes": 1391,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_obligation_monoid.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_obligation_monoid.rs\",\n    \"sha256\": \"c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077\"\n  },\n  \"boundaries\": [\n    \"No full refined-carrier operad or blanket original-target closure.\",\n    \"No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:a4279c9fbca3cbe2dab3\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_obligation_monoid.rs\",\n      \"sha256\": \"c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and declared bounded replay contract of this source are claimed.\",\n    \"Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target.\"\n  ],\n  \"purpose\": \"Obligation monoid: exact tables for counter vectors, event traces and the generate/discharge ledger. Exact replay of `code/python/src/qm/pfp_obligation_monoid.py` for PFP batch 01, node PG-OBLIGATION-MONOID. Record kinds: laws, bounded, saturating, events, ledger. Counters are u64 with checked addit\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"replay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_obligation_monoid.rs",
+          "sha256": "c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077"
+        },
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:a4279c9fbca3cbe2dab3",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_obligation_monoid.rs",
+            "sha256": "c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077"
+          }
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "purpose": "Obligation monoid: exact tables for counter vectors, event traces and the generate/discharge ledger. Exact replay of `code/python/src/qm/pfp_obligation_monoid.py` for PFP batch 01, node PG-OBLIGATION-MONOID. Record kinds: laws, bounded, saturating, events, ledger. Counters are u64 with checked addit",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "replay"
+        ]
+      },
+      "sha256": "9732e6350c168351b5213201aba7f3ec1657fdfcbf9474cf57c95168e5a9b15b"
     }
   ],
-  "current_contract": "925bd68eecfa5167cae20a58f807c1f41fbeaa1055d80e4f9d7cc9d3515c1904",
-  "current_scoring": "3539ef647e49be59d319128f8d3dba8348514537de57bff86acd94d37ec395e4",
+  "current_contract": "9732e6350c168351b5213201aba7f3ec1657fdfcbf9474cf57c95168e5a9b15b",
+  "current_scoring": "e343476cc3c38df825b4069527c7e556220b46396909138bc0ef32bc4f6d0ef3",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/pfp_obligation_monoid.rs.contract.yaml": "925bd68eecfa5167cae20a58f807c1f41fbeaa1055d80e4f9d7cc9d3515c1904",
@@ -161,6 +204,120 @@
         "score_token": null
       },
       "sha256": "3539ef647e49be59d319128f8d3dba8348514537de57bff86acd94d37ec395e4"
+    },
+    {
+      "bytes": 1627,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_obligation_monoid.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_obligation_monoid.rs\",\n    \"sha256\": \"c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Static scan found 2 float type token(s) (f32/f64) in non-test code -> bounded D.\",\n    \"G3\": \"Static scan found 0 unsafe, 0 panic!, 1 unwrap/expect -> E.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=7, eff_ccn=7, cognitive_upper_bound=6, max_nesting=5 -> A+.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_obligation_monoid.rs\",\n      \"sha256\": \"c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"level_basis\": \"Static Rust inspection (nloc=306, methods=11, public_symbols=1).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 6,\n    \"file_max_ccn\": 7,\n    \"file_nloc\": 306,\n    \"max_nesting\": 5,\n    \"own_tests\": 5\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_obligation_monoid.rs",
+          "sha256": "c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Static scan found 2 float type token(s) (f32/f64) in non-test code -> bounded D.",
+          "G3": "Static scan found 0 unsafe, 0 panic!, 1 unwrap/expect -> E.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=7, eff_ccn=7, cognitive_upper_bound=6, max_nesting=5 -> A+."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_obligation_monoid.rs",
+            "sha256": "c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "level_basis": "Static Rust inspection (nloc=306, methods=11, public_symbols=1).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 6,
+          "file_max_ccn": 7,
+          "file_nloc": 306,
+          "max_nesting": 5,
+          "own_tests": 5
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "e31c73330c33addcf67db3398f9cd487fdca8646fb0b804f1c5bba4319548899"
+    },
+    {
+      "bytes": 1618,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_obligation_monoid.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_obligation_monoid.rs\",\n    \"sha256\": \"c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Static scan found 2 float type token(s) (f32/f64) in non-test code -> bounded D.\",\n    \"G3\": \"Static scan found 0 unsafe, 0 panic!, 1 unwrap/expect -> E.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=21, cognitive_upper_bound=96, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_obligation_monoid.rs\",\n      \"sha256\": \"c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"level_basis\": \"Static Rust inspection (nloc=306, methods=11, public_symbols=1).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 96,\n    \"file_max_ccn\": 21,\n    \"file_nloc\": 306,\n    \"max_nesting\": 4,\n    \"own_tests\": 5\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_obligation_monoid.rs",
+          "sha256": "c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Static scan found 2 float type token(s) (f32/f64) in non-test code -> bounded D.",
+          "G3": "Static scan found 0 unsafe, 0 panic!, 1 unwrap/expect -> E.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=21, cognitive_upper_bound=96, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_obligation_monoid.rs",
+            "sha256": "c215092d11cd324caf1d9870048d3e3b656d2413c79c9b84aaa4debaa834a077"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "level_basis": "Static Rust inspection (nloc=306, methods=11, public_symbols=1).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 96,
+          "file_max_ccn": 21,
+          "file_nloc": 306,
+          "max_nesting": 4,
+          "own_tests": 5
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "e343476cc3c38df825b4069527c7e556220b46396909138bc0ef32bc4f6d0ef3"
     }
   ]
 }

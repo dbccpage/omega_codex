@@ -1,0 +1,186 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/po/caqd.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/po/caqd.rs",
+      "sha256": "86f0385808ad59e0185e1ad78e44280cc9fce58027b5d748a24c0bbbb3760d89"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:po:code-rust-src-po-caqd.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Cluster merging, a trapezoid-rule error tally, small exact matrix tools (commutators, Kronecker products, qubit partial traces, two-site embeddings) and a short-time trace-defect check on supp...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "REMAINDER_FACTOR_1",
+      "FIRST_ORDER_COMMUTATOR_FACTOR_1",
+      "SECOND_ORDER_COMMUTATOR_FACTOR_1",
+      "SECOND_ORDER_COMMUTATOR_FACTOR_2",
+      "QuantumCluster",
+      "matrix_entrywise_l1",
+      "matrix_commutator",
+      "matrix_double_commutator",
+      "matrix_trace",
+      "matrix_kron",
+      "matrix_kron_n",
+      "partial_trace_a",
+      "partial_trace_b",
+      "product_retract_4x4",
+      "correlation_defect_op_4x4",
+      "HamiltonianTraceDefectModel",
+      "ShortTimeDefectCertificate",
+      "certify_hamiltonian_short_time_defect",
+      "build_concrete_two_site_hamiltonian_model",
+      "build_concrete_4x4_two_qubit_hamiltonian_model",
+      "build_concrete_8x8_multi_edge_lattice_model",
+      "partial_trace_except_pair",
+      "vertex_degree",
+      "edge_degree",
+      "graph_degree_factor",
+      "embed_two_site_operator",
+      "multi_edge_hamiltonian_sum",
+      "trapezoidal_defect_bound",
+      "adapt_cluster_partition",
+      "new",
+      "sites",
+      "dim",
+      "require_4x4",
+      "m2",
+      "remainder_at",
+      "h_ab_26",
+      "full_index",
+      "find"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2060,
+      "original_paths": [
+        "code/rust/src/po/caqd.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/po/caqd.rs\",\n    \"sha256\": \"86f0385808ad59e0185e1ad78e44280cc9fce58027b5d748a24c0bbbb3760d89\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:po:code-rust-src-po-caqd.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Cluster merging, a trapezoid-rule error tally, small exact matrix tools (commutators, Kronecker products, qubit partial traces, two-site embeddings) and a short-time trace-defect check on supp...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"REMAINDER_FACTOR_1\",\n    \"FIRST_ORDER_COMMUTATOR_FACTOR_1\",\n    \"SECOND_ORDER_COMMUTATOR_FACTOR_1\",\n    \"SECOND_ORDER_COMMUTATOR_FACTOR_2\",\n    \"QuantumCluster\",\n    \"matrix_entrywise_l1\",\n    \"matrix_commutator\",\n    \"matrix_double_commutator\",\n    \"matrix_trace\",\n    \"matrix_kron\",\n    \"matrix_kron_n\",\n    \"partial_trace_a\",\n    \"partial_trace_b\",\n    \"product_retract_4x4\",\n    \"correlation_defect_op_4x4\",\n    \"HamiltonianTraceDefectModel\",\n    \"ShortTimeDefectCertificate\",\n    \"certify_hamiltonian_short_time_defect\",\n    \"build_concrete_two_site_hamiltonian_model\",\n    \"build_concrete_4x4_two_qubit_hamiltonian_model\",\n    \"build_concrete_8x8_multi_edge_lattice_model\",\n    \"partial_trace_except_pair\",\n    \"vertex_degree\",\n    \"edge_degree\",\n    \"graph_degree_factor\",\n    \"embed_two_site_operator\",\n    \"multi_edge_hamiltonian_sum\",\n    \"trapezoidal_defect_bound\",\n    \"adapt_cluster_partition\",\n    \"new\",\n    \"sites\",\n    \"dim\",\n    \"require_4x4\",\n    \"m2\",\n    \"remainder_at\",\n    \"h_ab_26\",\n    \"full_index\",\n    \"find\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/po/caqd.rs",
+          "sha256": "86f0385808ad59e0185e1ad78e44280cc9fce58027b5d748a24c0bbbb3760d89"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:po:code-rust-src-po-caqd.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Cluster merging, a trapezoid-rule error tally, small exact matrix tools (commutators, Kronecker products, qubit partial traces, two-site embeddings) and a short-time trace-defect check on supp...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "REMAINDER_FACTOR_1",
+          "FIRST_ORDER_COMMUTATOR_FACTOR_1",
+          "SECOND_ORDER_COMMUTATOR_FACTOR_1",
+          "SECOND_ORDER_COMMUTATOR_FACTOR_2",
+          "QuantumCluster",
+          "matrix_entrywise_l1",
+          "matrix_commutator",
+          "matrix_double_commutator",
+          "matrix_trace",
+          "matrix_kron",
+          "matrix_kron_n",
+          "partial_trace_a",
+          "partial_trace_b",
+          "product_retract_4x4",
+          "correlation_defect_op_4x4",
+          "HamiltonianTraceDefectModel",
+          "ShortTimeDefectCertificate",
+          "certify_hamiltonian_short_time_defect",
+          "build_concrete_two_site_hamiltonian_model",
+          "build_concrete_4x4_two_qubit_hamiltonian_model",
+          "build_concrete_8x8_multi_edge_lattice_model",
+          "partial_trace_except_pair",
+          "vertex_degree",
+          "edge_degree",
+          "graph_degree_factor",
+          "embed_two_site_operator",
+          "multi_edge_hamiltonian_sum",
+          "trapezoidal_defect_bound",
+          "adapt_cluster_partition",
+          "new",
+          "sites",
+          "dim",
+          "require_4x4",
+          "m2",
+          "remainder_at",
+          "h_ab_26",
+          "full_index",
+          "find"
+        ]
+      },
+      "sha256": "66e9b7e46330735c9dc76ed065e463e65e05216361b82d75d39fc07a6397fe10"
+    }
+  ],
+  "current_contract": "66e9b7e46330735c9dc76ed065e463e65e05216361b82d75d39fc07a6397fe10",
+  "current_scoring": "a634145aa7e9c867a13adee0cdbfaa4b944470b986931f7a1afc7688f5b667cb",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1430,
+      "original_paths": [
+        "code/rust/src/po/caqd.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/po/caqd.rs\",\n    \"sha256\": \"86f0385808ad59e0185e1ad78e44280cc9fce58027b5d748a24c0bbbb3760d89\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=4; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=118, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/port/po/e2e.rs\",\n      \"sha256\": \"3534de4306c9811bf2f1263f527dfbd18fe22e870f92cd0585964b75b3e5bb98\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/po/caqd.rs",
+          "sha256": "86f0385808ad59e0185e1ad78e44280cc9fce58027b5d748a24c0bbbb3760d89"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=4; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=118, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/port/po/e2e.rs",
+            "sha256": "3534de4306c9811bf2f1263f527dfbd18fe22e870f92cd0585964b75b3e5bb98"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a634145aa7e9c867a13adee0cdbfaa4b944470b986931f7a1afc7688f5b667cb"
+    }
+  ]
+}

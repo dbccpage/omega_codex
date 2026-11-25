@@ -1,0 +1,133 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs",
+      "sha256": "c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Governed Rust workspace check or tooling source at code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs.",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MetricReport",
+      "MetricsResult",
+      "CompatibilityWarning",
+      "EPKMetrics",
+      "DetectorAdequacyStatus",
+      "AdequacyWarning",
+      "AdequacyResult",
+      "DetectorAdequacyGuard"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1221,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs\",\n    \"sha256\": \"c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Governed Rust workspace check or tooling source at code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs.\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MetricReport\",\n    \"MetricsResult\",\n    \"CompatibilityWarning\",\n    \"EPKMetrics\",\n    \"DetectorAdequacyStatus\",\n    \"AdequacyWarning\",\n    \"AdequacyResult\",\n    \"DetectorAdequacyGuard\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs",
+          "sha256": "c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Governed Rust workspace check or tooling source at code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs.",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MetricReport",
+          "MetricsResult",
+          "CompatibilityWarning",
+          "EPKMetrics",
+          "DetectorAdequacyStatus",
+          "AdequacyWarning",
+          "AdequacyResult",
+          "DetectorAdequacyGuard"
+        ]
+      },
+      "sha256": "fe61a391273589f2bc5e2ea2f77d456f11aac76a8843e105c4d2cd9be3e4f397"
+    }
+  ],
+  "current_contract": "fe61a391273589f2bc5e2ea2f77d456f11aac76a8843e105c4d2cd9be3e4f397",
+  "current_scoring": "86c8fc9b7ee6744d01f87016d18e5a94d6f84be2485fbaa53386dd58ee879c6f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1279,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs\",\n    \"sha256\": \"c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92\"\n  },\n  \"basis\": {\n    \"G1\": \"file path and SHA-256 bound; module_doc or symbols incomplete\",\n    \"G2\": \"declared profile Numerical static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"zero own and attributed external tests in M1 extraction\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=22, cognitive_upper_bound=63, max_nesting=3\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 63,\n    \"file_max_ccn\": 22,\n    \"file_nloc\": 333,\n    \"max_nesting\": 3,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 0,\n    \"tests_total\": 0\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs",
+          "sha256": "c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92"
+        },
+        "basis": {
+          "G1": "file path and SHA-256 bound; module_doc or symbols incomplete",
+          "G2": "declared profile Numerical static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "zero own and attributed external tests in M1 extraction",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=22, cognitive_upper_bound=63, max_nesting=3"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 63,
+          "file_max_ccn": 22,
+          "file_nloc": 333,
+          "max_nesting": 3,
+          "tests_attributed_external": 0,
+          "tests_own": 0,
+          "tests_total": 0
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "86c8fc9b7ee6744d01f87016d18e5a94d6f84be2485fbaa53386dd58ee879c6f"
+    }
+  ]
+}

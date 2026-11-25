@@ -1,0 +1,155 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/replay/src/subtree_cache.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/replay/src/subtree_cache.rs",
+      "sha256": "8a7c16ded14352f5dae0e667332bf2e9d0e93eca6c4d43efc9322160209be0f3"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-subtree_cache.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Typed subtree cache on execution records (ticket SH-09a, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omega_engine_ppo/plans/shepherd_gap_reversible...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SUBTREE_RECEIPT_SCHEMA",
+      "CLAIM_LIMIT",
+      "CacheRefusal",
+      "CacheKey",
+      "Uncacheable",
+      "record_key",
+      "SubtreeCache",
+      "RunNode",
+      "NodeEdit",
+      "NodeAction",
+      "ReuseKind",
+      "SubtreeReuseReceipt",
+      "plan_edit",
+      "refuse",
+      "fmt",
+      "as_str",
+      "new",
+      "insert",
+      "from_records",
+      "get",
+      "len",
+      "is_empty",
+      "reruns",
+      "validate",
+      "nodes_rerun_by_edit"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1504,
+      "original_paths": [
+        "code/rust/src/core/replay/src/subtree_cache.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/subtree_cache.rs\",\n    \"sha256\": \"8a7c16ded14352f5dae0e667332bf2e9d0e93eca6c4d43efc9322160209be0f3\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_replay:code-rust-src-core-replay-src-subtree_cache.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Typed subtree cache on execution records (ticket SH-09a, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omega_engine_ppo/plans/shepherd_gap_reversible...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SUBTREE_RECEIPT_SCHEMA\",\n    \"CLAIM_LIMIT\",\n    \"CacheRefusal\",\n    \"CacheKey\",\n    \"Uncacheable\",\n    \"record_key\",\n    \"SubtreeCache\",\n    \"RunNode\",\n    \"NodeEdit\",\n    \"NodeAction\",\n    \"ReuseKind\",\n    \"SubtreeReuseReceipt\",\n    \"plan_edit\",\n    \"refuse\",\n    \"fmt\",\n    \"as_str\",\n    \"new\",\n    \"insert\",\n    \"from_records\",\n    \"get\",\n    \"len\",\n    \"is_empty\",\n    \"reruns\",\n    \"validate\",\n    \"nodes_rerun_by_edit\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/subtree_cache.rs",
+          "sha256": "8a7c16ded14352f5dae0e667332bf2e9d0e93eca6c4d43efc9322160209be0f3"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-subtree_cache.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Typed subtree cache on execution records (ticket SH-09a, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omega_engine_ppo/plans/shepherd_gap_reversible...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SUBTREE_RECEIPT_SCHEMA",
+          "CLAIM_LIMIT",
+          "CacheRefusal",
+          "CacheKey",
+          "Uncacheable",
+          "record_key",
+          "SubtreeCache",
+          "RunNode",
+          "NodeEdit",
+          "NodeAction",
+          "ReuseKind",
+          "SubtreeReuseReceipt",
+          "plan_edit",
+          "refuse",
+          "fmt",
+          "as_str",
+          "new",
+          "insert",
+          "from_records",
+          "get",
+          "len",
+          "is_empty",
+          "reruns",
+          "validate",
+          "nodes_rerun_by_edit"
+        ]
+      },
+      "sha256": "30d217acf7856cc6474fcce3f2201769d73115dad0589b4eebfd09eadf1be8fa"
+    }
+  ],
+  "current_contract": "30d217acf7856cc6474fcce3f2201769d73115dad0589b4eebfd09eadf1be8fa",
+  "current_scoring": "42fb497f05d07f31910b66243967a0800a23ab90b79781b3a58da7010db93b4f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1245,
+      "original_paths": [
+        "code/rust/src/core/replay/src/subtree_cache.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/subtree_cache.rs\",\n    \"sha256\": \"8a7c16ded14352f5dae0e667332bf2e9d0e93eca6c4d43efc9322160209be0f3\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=20, cognitive_upper_bound=49, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/subtree_cache.rs",
+          "sha256": "8a7c16ded14352f5dae0e667332bf2e9d0e93eca6c4d43efc9322160209be0f3"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=20, cognitive_upper_bound=49, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "42fb497f05d07f31910b66243967a0800a23ab90b79781b3a58da7010db93b4f"
+    }
+  ]
+}

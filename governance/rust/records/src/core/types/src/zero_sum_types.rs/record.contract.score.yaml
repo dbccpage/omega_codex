@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/zero_sum_types.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/zero_sum_types.rs",
+      "sha256": "6b433368e68235a7765a9a5b3e1a079b50dd3adada27d870e33bb5950da9da5c"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-zero_sum_types.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module zero_sum_types.rs in crate engine_types.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "PositiveRootIndex",
+      "ZeroSumCoordinateState21",
+      "A20PositiveRootIndexSet",
+      "IntegerZeroSum21",
+      "ZeroSumError",
+      "a_n_positive_roots",
+      "a_n_ambient_dimension",
+      "new",
+      "default",
+      "fmt",
+      "try_new",
+      "coordinates",
+      "a20_has_210_positive_roots_in_dimension_21",
+      "a_nonzero_sum_is_refused"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1276,
+      "original_paths": [
+        "code/rust/src/core/types/src/zero_sum_types.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/zero_sum_types.rs\",\n    \"sha256\": \"6b433368e68235a7765a9a5b3e1a079b50dd3adada27d870e33bb5950da9da5c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-zero_sum_types.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module zero_sum_types.rs in crate engine_types.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"PositiveRootIndex\",\n    \"ZeroSumCoordinateState21\",\n    \"A20PositiveRootIndexSet\",\n    \"IntegerZeroSum21\",\n    \"ZeroSumError\",\n    \"a_n_positive_roots\",\n    \"a_n_ambient_dimension\",\n    \"new\",\n    \"default\",\n    \"fmt\",\n    \"try_new\",\n    \"coordinates\",\n    \"a20_has_210_positive_roots_in_dimension_21\",\n    \"a_nonzero_sum_is_refused\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/zero_sum_types.rs",
+          "sha256": "6b433368e68235a7765a9a5b3e1a079b50dd3adada27d870e33bb5950da9da5c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-zero_sum_types.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module zero_sum_types.rs in crate engine_types.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "PositiveRootIndex",
+          "ZeroSumCoordinateState21",
+          "A20PositiveRootIndexSet",
+          "IntegerZeroSum21",
+          "ZeroSumError",
+          "a_n_positive_roots",
+          "a_n_ambient_dimension",
+          "new",
+          "default",
+          "fmt",
+          "try_new",
+          "coordinates",
+          "a20_has_210_positive_roots_in_dimension_21",
+          "a_nonzero_sum_is_refused"
+        ]
+      },
+      "sha256": "d75bec7afd3b1f46a329701383b4017d12fae1eb05aacdaf82f539d8ca191c49"
+    }
+  ],
+  "current_contract": "d75bec7afd3b1f46a329701383b4017d12fae1eb05aacdaf82f539d8ca191c49",
+  "current_scoring": "acabb6a75c6d6fb486737bb622f133dd11877b19778b67039d741b712d19eda0",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1473,
+      "original_paths": [
+        "code/rust/src/core/types/src/zero_sum_types.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/zero_sum_types.rs\",\n    \"sha256\": \"6b433368e68235a7765a9a5b3e1a079b50dd3adada27d870e33bb5950da9da5c\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=2, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/zero_sum_types.rs\",\n      \"sha256\": \"6b433368e68235a7765a9a5b3e1a079b50dd3adada27d870e33bb5950da9da5c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/zero_sum_types.rs",
+          "sha256": "6b433368e68235a7765a9a5b3e1a079b50dd3adada27d870e33bb5950da9da5c"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=2, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/zero_sum_types.rs",
+            "sha256": "6b433368e68235a7765a9a5b3e1a079b50dd3adada27d870e33bb5950da9da5c"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "acabb6a75c6d6fb486737bb622f133dd11877b19778b67039d741b712d19eda0"
+    }
+  ]
+}

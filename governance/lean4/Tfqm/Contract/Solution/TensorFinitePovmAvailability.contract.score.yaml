@@ -1,0 +1,203 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean",
+      "sha256": "43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:TensorFinitePovmAvailability",
+    "symbols": [
+      "contract.tensor_finite_povm_availability."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean at sha256 43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean",
+        "sha256": "43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "08c76ec10f813765c51ad9d06878873d832f0a6629ab0deb66ee30923f9b2619",
+      "bytes": 894,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/tensor_finite_povm_availability.lean",
+          "sha256": "43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/solution/tensor_finite_povm_availability",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.tensor_finite_povm_availability.«TensorMeasurements.povm_binary»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/tensor_finite_povm_availability.lean\",\n    \"sha256\": \"43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/solution/tensor_finite_povm_availability\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.tensor_finite_povm_availability.«TensorMeasurements.povm_binary»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/tensor_finite_povm_availability.lean"
+      ]
+    },
+    {
+      "sha256": "a21d2ee8ba44e2f7c20f216fdfc03e6cbb1abf02654d35d45afc14768894fc80",
+      "bytes": 1208,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean",
+          "sha256": "43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:TensorFinitePovmAvailability",
+        "symbols": [
+          "contract.tensor_finite_povm_availability."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean at sha256 43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean",
+            "sha256": "43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean\",\n    \"sha256\": \"43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Solution:TensorFinitePovmAvailability\",\n  \"symbols\": [\n    \"contract.tensor_finite_povm_availability.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean at sha256 43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean\",\n      \"sha256\": \"43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean"
+      ]
+    }
+  ],
+  "current_contract": "a21d2ee8ba44e2f7c20f216fdfc03e6cbb1abf02654d35d45afc14768894fc80",
+  "current_scoring": "d4c3ff18a0c3ab084d74e62898984ae7c74b5e841dea6a075db17b4b157c552c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "9e62f21240dfaa200a2fb4a58ac6dd13b141743ef36e107e4ff4b4a795606fc3",
+      "bytes": 1047,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/tensor_finite_povm_availability.lean",
+          "sha256": "43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/contract/solution/tensor_finite_povm_availability.lean",
+            "sha256": "43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 11,
+          "size_bytes": 650,
+          "sorry_count": 0,
+          "theorem_count": 1
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/tensor_finite_povm_availability.lean\",\n    \"sha256\": \"43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/contract/solution/tensor_finite_povm_availability.lean\",\n      \"sha256\": \"43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 11,\n    \"size_bytes\": 650,\n    \"sorry_count\": 0,\n    \"theorem_count\": 1\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/tensor_finite_povm_availability.lean"
+      ]
+    },
+    {
+      "sha256": "d4c3ff18a0c3ab084d74e62898984ae7c74b5e841dea6a075db17b4b157c552c",
+      "bytes": 1204,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean",
+          "sha256": "43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 11,
+          "size_bytes": 650,
+          "theorem_count": 1,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean",
+            "sha256": "43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean\",\n    \"sha256\": \"43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 11,\n    \"size_bytes\": 650,\n    \"theorem_count\": 1,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean\",\n      \"sha256\": \"43a1f6eec37cd2fc2b22164adfa4afb353ca87698b4954bf7807fd62012e82cd\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/TensorFinitePovmAvailability.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean",
+      "sha256": "2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgGenSupplyErasure",
+    "symbols": [
+      "contract.pg_gen_supply_erasure."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean at sha256 2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean",
+        "sha256": "2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "0343399b8649690d860d05072634297fa54c3f06d7a3e665ec0bd1617504a8b0",
+      "bytes": 1486,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pg_gen_supply_erasure.lean",
+          "sha256": "2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/pg_gen_supply_erasure",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pg_gen_supply_erasure.«GenesisPrimitives.SupplyErasure.replayE_filter_supply»",
+          "contract.pg_gen_supply_erasure.«GenesisPrimitives.SupplyErasure.replayE_supply_only»",
+          "contract.pg_gen_supply_erasure.«GenesisReplayRefinement.source_supply_erasure»",
+          "contract.pg_gen_supply_erasure.«GenesisReplayRefinement.array_supply_erasure»",
+          "contract.pg_gen_supply_erasure.«GenesisReplayRefinement.copy_replay_commutes»",
+          "contract.pg_gen_supply_erasure.«GenesisReplayRefinement.array_replay_exact»",
+          "contract.pg_gen_supply_erasure.«GenesisReplayRefinement.array_failure_exact»",
+          "contract.pg_gen_supply_erasure.«GenesisReplayRefinement.token_array_replay»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pg_gen_supply_erasure.lean\",\n    \"sha256\": \"2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/pg_gen_supply_erasure\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pg_gen_supply_erasure.«GenesisPrimitives.SupplyErasure.replayE_filter_supply»\",\n    \"contract.pg_gen_supply_erasure.«GenesisPrimitives.SupplyErasure.replayE_supply_only»\",\n    \"contract.pg_gen_supply_erasure.«GenesisReplayRefinement.source_supply_erasure»\",\n    \"contract.pg_gen_supply_erasure.«GenesisReplayRefinement.array_supply_erasure»\",\n    \"contract.pg_gen_supply_erasure.«GenesisReplayRefinement.copy_replay_commutes»\",\n    \"contract.pg_gen_supply_erasure.«GenesisReplayRefinement.array_replay_exact»\",\n    \"contract.pg_gen_supply_erasure.«GenesisReplayRefinement.array_failure_exact»\",\n    \"contract.pg_gen_supply_erasure.«GenesisReplayRefinement.token_array_replay»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pg_gen_supply_erasure.lean"
+      ]
+    },
+    {
+      "sha256": "47e7bba0b8f5817f25ab56c3e7c9621034348d435caab12e36f43d5278c2f4b4",
+      "bytes": 1162,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean",
+          "sha256": "2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgGenSupplyErasure",
+        "symbols": [
+          "contract.pg_gen_supply_erasure."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean at sha256 2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean",
+            "sha256": "2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean\",\n    \"sha256\": \"2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:PgGenSupplyErasure\",\n  \"symbols\": [\n    \"contract.pg_gen_supply_erasure.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean at sha256 2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean\",\n      \"sha256\": \"2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean"
+      ]
+    }
+  ],
+  "current_contract": "47e7bba0b8f5817f25ab56c3e7c9621034348d435caab12e36f43d5278c2f4b4",
+  "current_scoring": "1e341752e2aad2d256ffedb8869bb64c4f1dca794be00c78fceb309a3d16bd85",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "0f82f031d65415af34944c58cc278913f0c8f0f0be4c9fda2d35091cb820b96d",
+      "bytes": 856,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pg_gen_supply_erasure.lean",
+          "sha256": "2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 59,
+          "size_bytes": 3164,
+          "sorry_count": 8,
+          "theorem_count": 8
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pg_gen_supply_erasure.lean\",\n    \"sha256\": \"2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 59,\n    \"size_bytes\": 3164,\n    \"sorry_count\": 8,\n    \"theorem_count\": 8\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pg_gen_supply_erasure.lean"
+      ]
+    },
+    {
+      "sha256": "1e341752e2aad2d256ffedb8869bb64c4f1dca794be00c78fceb309a3d16bd85",
+      "bytes": 1218,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean",
+          "sha256": "2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L3E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 59,
+          "size_bytes": 3164,
+          "theorem_count": 8,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean",
+            "sha256": "2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean\",\n    \"sha256\": \"2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 59,\n    \"size_bytes\": 3164,\n    \"theorem_count\": 8,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean\",\n      \"sha256\": \"2daf8eac627de376afb5e77a921d25e971c5e7b06a6dc4851fc1eec0331a9254\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgGenSupplyErasure.lean"
+      ]
+    }
+  ]
+}

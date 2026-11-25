@@ -1,0 +1,109 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/contracts/src/bin/attest_build.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/contracts/src/bin/attest_build.rs",
+      "sha256": "a931c7fa2a358ca7230ba1c345a1d34f76b9fbc3370249dbdd3a5f5a126e881a"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-bin-attest_build.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Write `<binary>.attestation.v1.json` beside a built binary (EXE-03). Usage: attest_build --binary PATH --manifest PATH --profile release|debug [--target TRIPLE] [--features a,b] `rustc -vV` is...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "main",
+      "run"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1111,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/bin/attest_build.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/bin/attest_build.rs\",\n    \"sha256\": \"a931c7fa2a358ca7230ba1c345a1d34f76b9fbc3370249dbdd3a5f5a126e881a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-bin-attest_build.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Write `<binary>.attestation.v1.json` beside a built binary (EXE-03). Usage: attest_build --binary PATH --manifest PATH --profile release|debug [--target TRIPLE] [--features a,b] `rustc -vV` is...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"main\",\n    \"run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/bin/attest_build.rs",
+          "sha256": "a931c7fa2a358ca7230ba1c345a1d34f76b9fbc3370249dbdd3a5f5a126e881a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-bin-attest_build.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Write `<binary>.attestation.v1.json` beside a built binary (EXE-03). Usage: attest_build --binary PATH --manifest PATH --profile release|debug [--target TRIPLE] [--features a,b] `rustc -vV` is...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "main",
+          "run"
+        ]
+      },
+      "sha256": "ea16b058e327ac3b7c48bb9e6b177fb9edddae2fa625e18cecdbd987eced8d86"
+    }
+  ],
+  "current_contract": "ea16b058e327ac3b7c48bb9e6b177fb9edddae2fa625e18cecdbd987eced8d86",
+  "current_scoring": "9b8ee27fde2f8514cdcd9df4b9fa08029f6909938f4da2b66a5e9a7b28c59aa8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1238,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/bin/attest_build.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/bin/attest_build.rs\",\n    \"sha256\": \"a931c7fa2a358ca7230ba1c345a1d34f76b9fbc3370249dbdd3a5f5a126e881a\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=25, cognitive_upper_bound=8, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/bin/attest_build.rs",
+          "sha256": "a931c7fa2a358ca7230ba1c345a1d34f76b9fbc3370249dbdd3a5f5a126e881a"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=25, cognitive_upper_bound=8, max_nesting=3 -> D."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "D"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "sha256": "9b8ee27fde2f8514cdcd9df4b9fa08029f6909938f4da2b66a5e9a7b28c59aa8"
+    }
+  ]
+}

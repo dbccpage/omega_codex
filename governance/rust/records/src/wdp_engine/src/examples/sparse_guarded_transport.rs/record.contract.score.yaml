@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/examples/sparse_guarded_transport.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/examples/sparse_guarded_transport.rs",
+      "sha256": "12dad35bc00233a4c49a00c2dffc8a8c505cc380dde9b6fb2c69b49b28463c0d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-examples-sparse_guarded_transport.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Sparse V2 transport and a separate, source-bound filling check. The benchmark problem is the boundary of the explicit cell in `problem`. No command enumerates the event or task complex. No aut...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "encode",
+      "decode",
+      "natural",
+      "problem",
+      "save_demo_certificate",
+      "read_bounded_certificate",
+      "validate_certificate_header",
+      "run_demo_mode",
+      "construct_transported_filling",
+      "validate_verify_args",
+      "run_verify_mode",
+      "run",
+      "main",
+      "rejects_invalid_boundary_mutant"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1433,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/examples/sparse_guarded_transport.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/examples/sparse_guarded_transport.rs\",\n    \"sha256\": \"12dad35bc00233a4c49a00c2dffc8a8c505cc380dde9b6fb2c69b49b28463c0d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-examples-sparse_guarded_transport.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Sparse V2 transport and a separate, source-bound filling check. The benchmark problem is the boundary of the explicit cell in `problem`. No command enumerates the event or task complex. No aut...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"encode\",\n    \"decode\",\n    \"natural\",\n    \"problem\",\n    \"save_demo_certificate\",\n    \"read_bounded_certificate\",\n    \"validate_certificate_header\",\n    \"run_demo_mode\",\n    \"construct_transported_filling\",\n    \"validate_verify_args\",\n    \"run_verify_mode\",\n    \"run\",\n    \"main\",\n    \"rejects_invalid_boundary_mutant\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/examples/sparse_guarded_transport.rs",
+          "sha256": "12dad35bc00233a4c49a00c2dffc8a8c505cc380dde9b6fb2c69b49b28463c0d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-examples-sparse_guarded_transport.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Sparse V2 transport and a separate, source-bound filling check. The benchmark problem is the boundary of the explicit cell in `problem`. No command enumerates the event or task complex. No aut...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "encode",
+          "decode",
+          "natural",
+          "problem",
+          "save_demo_certificate",
+          "read_bounded_certificate",
+          "validate_certificate_header",
+          "run_demo_mode",
+          "construct_transported_filling",
+          "validate_verify_args",
+          "run_verify_mode",
+          "run",
+          "main",
+          "rejects_invalid_boundary_mutant"
+        ]
+      },
+      "sha256": "5d1b995a111113cc55607035e80e181bd787a9aca5773b18b4ae1c1ec7239c9b"
+    }
+  ],
+  "current_contract": "5d1b995a111113cc55607035e80e181bd787a9aca5773b18b4ae1c1ec7239c9b",
+  "current_scoring": "5c152ee973d9d73f7f8ef33bc4581409984c14baec2f517cd5bf667f3b207f58",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1519,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/examples/sparse_guarded_transport.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/examples/sparse_guarded_transport.rs\",\n    \"sha256\": \"12dad35bc00233a4c49a00c2dffc8a8c505cc380dde9b6fb2c69b49b28463c0d\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=24, max_nesting=2 -> C.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/examples/sparse_guarded_transport.rs\",\n      \"sha256\": \"12dad35bc00233a4c49a00c2dffc8a8c505cc380dde9b6fb2c69b49b28463c0d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/examples/sparse_guarded_transport.rs",
+          "sha256": "12dad35bc00233a4c49a00c2dffc8a8c505cc380dde9b6fb2c69b49b28463c0d"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=24, max_nesting=2 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/examples/sparse_guarded_transport.rs",
+            "sha256": "12dad35bc00233a4c49a00c2dffc8a8c505cc380dde9b6fb2c69b49b28463c0d"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "5c152ee973d9d73f7f8ef33bc4581409984c14baec2f517cd5bf667f3b207f58"
+    }
+  ]
+}

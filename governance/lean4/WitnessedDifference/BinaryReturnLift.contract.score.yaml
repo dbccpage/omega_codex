@@ -1,0 +1,164 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/BinaryReturnLift.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/BinaryReturnLift.lean",
+      "sha256": "b12b4ee36cdeb2de12c3dea938b4b57e53ef24d5881be99b3f3a2aa73eb15b81"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/BinaryReturnLift.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/BinaryReturnLift.lean",
+        "sha256": "b12b4ee36cdeb2de12c3dea938b4b57e53ef24d5881be99b3f3a2aa73eb15b81"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/BinaryReturnLift.lean (150 lines, 6006 bytes): 12 theorems/lemmas, 8 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Lift",
+      "shift",
+      "CentralLiftLaw",
+      "identity",
+      "step",
+      "kernel",
+      "product",
+      "two_products_satisfy_lift_laws",
+      "lift_product_is_determined_by_the_square",
+      "split_lift_has_no_order_four_element",
+      "nonsplit_lift_has_distinct_half_turn",
+      "half_turn_is_independent_of_visible_lift",
+      "reverseLift",
+      "reversing_lifts_preserves_product_and_projection",
+      "no_visible_step_lift_fixed_by_reversal",
+      "act",
+      "nonsplit_lift_acts_on_four_positions",
+      "operation_reversal_effect_is_return_order_reversal",
+      "c2_action_cannot_retain_a_half_turn",
+      "one_place_hides_even_the_nonsplit_half_turn",
+      "nonsplit_half_turn_can_change_a_staging"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1742,
+      "original_paths": [
+        "lean4/WitnessedDifference/BinaryReturnLift.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/BinaryReturnLift.lean\",\n    \"sha256\": \"b12b4ee36cdeb2de12c3dea938b4b57e53ef24d5881be99b3f3a2aa73eb15b81\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/BinaryReturnLift.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/BinaryReturnLift.lean\",\n      \"sha256\": \"b12b4ee36cdeb2de12c3dea938b4b57e53ef24d5881be99b3f3a2aa73eb15b81\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/BinaryReturnLift.lean (150 lines, 6006 bytes): 12 theorems/lemmas, 8 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Lift\",\n    \"shift\",\n    \"CentralLiftLaw\",\n    \"identity\",\n    \"step\",\n    \"kernel\",\n    \"product\",\n    \"two_products_satisfy_lift_laws\",\n    \"lift_product_is_determined_by_the_square\",\n    \"split_lift_has_no_order_four_element\",\n    \"nonsplit_lift_has_distinct_half_turn\",\n    \"half_turn_is_independent_of_visible_lift\",\n    \"reverseLift\",\n    \"reversing_lifts_preserves_product_and_projection\",\n    \"no_visible_step_lift_fixed_by_reversal\",\n    \"act\",\n    \"nonsplit_lift_acts_on_four_positions\",\n    \"operation_reversal_effect_is_return_order_reversal\",\n    \"c2_action_cannot_retain_a_half_turn\",\n    \"one_place_hides_even_the_nonsplit_half_turn\",\n    \"nonsplit_half_turn_can_change_a_staging\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/BinaryReturnLift.lean",
+          "sha256": "b12b4ee36cdeb2de12c3dea938b4b57e53ef24d5881be99b3f3a2aa73eb15b81"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/BinaryReturnLift.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/BinaryReturnLift.lean",
+            "sha256": "b12b4ee36cdeb2de12c3dea938b4b57e53ef24d5881be99b3f3a2aa73eb15b81"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/BinaryReturnLift.lean (150 lines, 6006 bytes): 12 theorems/lemmas, 8 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Lift",
+          "shift",
+          "CentralLiftLaw",
+          "identity",
+          "step",
+          "kernel",
+          "product",
+          "two_products_satisfy_lift_laws",
+          "lift_product_is_determined_by_the_square",
+          "split_lift_has_no_order_four_element",
+          "nonsplit_lift_has_distinct_half_turn",
+          "half_turn_is_independent_of_visible_lift",
+          "reverseLift",
+          "reversing_lifts_preserves_product_and_projection",
+          "no_visible_step_lift_fixed_by_reversal",
+          "act",
+          "nonsplit_lift_acts_on_four_positions",
+          "operation_reversal_effect_is_return_order_reversal",
+          "c2_action_cannot_retain_a_half_turn",
+          "one_place_hides_even_the_nonsplit_half_turn",
+          "nonsplit_half_turn_can_change_a_staging"
+        ]
+      },
+      "sha256": "d901a79aaae7be0358a2b05ebea78ea7278074c9704d1af7b9f4243204039716"
+    }
+  ],
+  "current_contract": "d901a79aaae7be0358a2b05ebea78ea7278074c9704d1af7b9f4243204039716",
+  "current_scoring": "c671f319e75aa0145627037c17381c713931ad4379c1557e7897a374cbc08c33",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1032,
+      "original_paths": [
+        "lean4/WitnessedDifference/BinaryReturnLift.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/BinaryReturnLift.lean\",\n    \"sha256\": \"b12b4ee36cdeb2de12c3dea938b4b57e53ef24d5881be99b3f3a2aa73eb15b81\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/BinaryReturnLift.lean\",\n      \"sha256\": \"b12b4ee36cdeb2de12c3dea938b4b57e53ef24d5881be99b3f3a2aa73eb15b81\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 8,\n    \"line_count\": 150,\n    \"size_bytes\": 6006,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 12\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/BinaryReturnLift.lean",
+          "sha256": "b12b4ee36cdeb2de12c3dea938b4b57e53ef24d5881be99b3f3a2aa73eb15b81"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/BinaryReturnLift.lean",
+            "sha256": "b12b4ee36cdeb2de12c3dea938b4b57e53ef24d5881be99b3f3a2aa73eb15b81"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 8,
+          "line_count": 150,
+          "size_bytes": 6006,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 12
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "c671f319e75aa0145627037c17381c713931ad4379c1557e7897a374cbc08c33"
+    }
+  ]
+}

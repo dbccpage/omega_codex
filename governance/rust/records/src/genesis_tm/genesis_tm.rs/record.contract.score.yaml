@@ -3,24 +3,37 @@
   "artifact": "code/rust/src/genesis_tm/genesis_tm.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/genesis_tm/genesis_tm.rs",
+      "sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6"
+    },
     "boundaries": [
-      "Finite exact computation on explicit instances; a passing check is not a general proof.",
-      "The identity convention and the unbounded supply of fresh blank marks are declared inputs, not derived.",
-      "Genesis Step3 is not shown to be a word rewriting step; Mathlib computability theory is imported, not re-derived.",
-      "No physical Church-Turing claim and no claim of a smallest general-purpose machine."
+      "Static extraction and complexity binding for code/rust/src/genesis_tm/genesis_tm.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_urn": "urn:finite-qm:comp-utm:genesis-tm:5ac31a360716dd646e3a",
+    "contract_urn": "urn:tfqm:source:src:genesis_tm:genesis_tm",
     "evidence": [
-      "dag/derivations/29_computation/genesis_to_universal_computation.md"
+      {
+        "path": "code/rust/src/genesis_tm/genesis_tm.rs",
+        "sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6"
+      },
+      {
+        "path": "code/rust/tests/genesis_tm_census.rs",
+        "sha256": "4f43de42f47138406a42e223c32785fe3ada0d12183c7d68e3979d4d8b7a8151"
+      },
+      {
+        "path": "code/rust/tests/tfqm_genesis_tm/census.rs",
+        "sha256": "4f43de42f47138406a42e223c32785fe3ada0d12183c7d68e3979d4d8b7a8151"
+      }
     ],
     "owned_invariants": [
-      "Only the literal definitions and the declared kernel-checked statements of this source are claimed.",
-      "Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6",
-    "subject": "code/rust/src/genesis_tm/genesis_tm.rs",
+    "purpose": "Genesis to universal computation: exact semi-Thue engine, bounded-regime reachability decider, and the Turing-machine-to-rewriting encoding with step simulation. AuthorityEffect: None. Scope fence. Everything here is a finite, exact computation on explicit inputs. The words are sequences of marks; a",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Mark",
       "Word",
@@ -51,17 +64,8 @@
       "replay_e",
       "unary_sep",
       "collapsed",
-      "pairwise_separated",
-      "canonical_regime",
-      "first_separation_history",
-      "GCtx",
-      "contexts",
-      "plug1",
-      "code_width",
-      "encode_binary",
-      "decode_binary"
-    ],
-    "rebind_note": "Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates."
+      "pairwise_separated"
+    ]
   },
   "contract_history": [
     {
@@ -154,6 +158,7 @@
           "Only the literal definitions and the declared kernel-checked statements of this source are claimed.",
           "Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target."
         ],
+        "rebind_note": "Relocated package. Existing evidence and assessment retained.",
         "schema_id": "finite-qm.code-companion.v1",
         "source_sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4",
         "subject": "code/rust/src/genesis_tm/genesis_tm.rs",
@@ -196,8 +201,7 @@
           "code_width",
           "encode_binary",
           "decode_binary"
-        ],
-        "rebind_note": "Relocated package. Existing evidence and assessment retained."
+        ]
       },
       "sha256": "357edbd152947e226385a93bee6b5133f63088d152f29590c1743e94206d9dda"
     },
@@ -223,6 +227,7 @@
           "Only the literal definitions and the declared kernel-checked statements of this source are claimed.",
           "Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target."
         ],
+        "rebind_note": "The M6 crate documentation changed. This entry binds the new source bytes and retains the previous assessment.",
         "schema_id": "finite-qm.code-companion.v1",
         "source_sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6",
         "subject": "code/rust/src/genesis_tm/genesis_tm.rs",
@@ -265,8 +270,7 @@
           "code_width",
           "encode_binary",
           "decode_binary"
-        ],
-        "rebind_note": "The M6 crate documentation changed. This entry binds the new source bytes and retains the previous assessment."
+        ]
       },
       "sha256": "09fb6b27a12717920ee47ff5362e7c4610e4ac5b5d150889b7f1916e450583f4"
     },
@@ -292,6 +296,7 @@
           "Only the literal definitions and the declared kernel-checked statements of this source are claimed.",
           "Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target."
         ],
+        "rebind_note": "Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates.",
         "schema_id": "finite-qm.code-companion.v1",
         "source_sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6",
         "subject": "code/rust/src/genesis_tm/genesis_tm.rs",
@@ -334,14 +339,86 @@
           "code_width",
           "encode_binary",
           "decode_binary"
-        ],
-        "rebind_note": "Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates."
+        ]
       },
       "sha256": "96bbff36bb4aae70e1e2bbad85dfec37ec340d922bb8997daba43d4f75a7a372"
+    },
+    {
+      "bytes": 2061,
+      "original_paths": [
+        "code/rust/src/genesis_tm/genesis_tm.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/genesis_tm/genesis_tm.rs\",\n    \"sha256\": \"534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/genesis_tm/genesis_tm.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:genesis_tm:genesis_tm\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Genesis to universal computation: exact semi-Thue engine, bounded-regime reachability decider, and the Turing-machine-to-rewriting encoding with step simulation. AuthorityEffect: None. Scope fence. Everything here is a finite, exact computation on explicit inputs. The words are sequences of marks; a\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Mark\",\n    \"Word\",\n    \"TmError\",\n    \"Rule\",\n    \"Srs\",\n    \"Verdict\",\n    \"reach_set_bounded\",\n    \"decide_reach\",\n    \"config_space_size\",\n    \"Dir\",\n    \"Stmt\",\n    \"Machine\",\n    \"Config\",\n    \"tm_step\",\n    \"Marks\",\n    \"encode\",\n    \"decode\",\n    \"rules_of\",\n    \"check_step_simulation\",\n    \"run_both\",\n    \"incrementer\",\n    \"busy_beaver_2\",\n    \"right_runner\",\n    \"Regime\",\n    \"Event\",\n    \"step_e\",\n    \"replay_e\",\n    \"unary_sep\",\n    \"collapsed\",\n    \"pairwise_separated\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/genesis_tm/genesis_tm.rs\",\n      \"sha256\": \"534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6\"\n    },\n    {\n      \"path\": \"code/rust/tests/genesis_tm_census.rs\",\n      \"sha256\": \"4f43de42f47138406a42e223c32785fe3ada0d12183c7d68e3979d4d8b7a8151\"\n    },\n    {\n      \"path\": \"code/rust/tests/tfqm_genesis_tm/census.rs\",\n      \"sha256\": \"4f43de42f47138406a42e223c32785fe3ada0d12183c7d68e3979d4d8b7a8151\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/genesis_tm/genesis_tm.rs",
+          "sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/genesis_tm/genesis_tm.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:genesis_tm:genesis_tm",
+        "evidence": [
+          {
+            "path": "code/rust/src/genesis_tm/genesis_tm.rs",
+            "sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6"
+          },
+          {
+            "path": "code/rust/tests/genesis_tm_census.rs",
+            "sha256": "4f43de42f47138406a42e223c32785fe3ada0d12183c7d68e3979d4d8b7a8151"
+          },
+          {
+            "path": "code/rust/tests/tfqm_genesis_tm/census.rs",
+            "sha256": "4f43de42f47138406a42e223c32785fe3ada0d12183c7d68e3979d4d8b7a8151"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Genesis to universal computation: exact semi-Thue engine, bounded-regime reachability decider, and the Turing-machine-to-rewriting encoding with step simulation. AuthorityEffect: None. Scope fence. Everything here is a finite, exact computation on explicit inputs. The words are sequences of marks; a",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Mark",
+          "Word",
+          "TmError",
+          "Rule",
+          "Srs",
+          "Verdict",
+          "reach_set_bounded",
+          "decide_reach",
+          "config_space_size",
+          "Dir",
+          "Stmt",
+          "Machine",
+          "Config",
+          "tm_step",
+          "Marks",
+          "encode",
+          "decode",
+          "rules_of",
+          "check_step_simulation",
+          "run_both",
+          "incrementer",
+          "busy_beaver_2",
+          "right_runner",
+          "Regime",
+          "Event",
+          "step_e",
+          "replay_e",
+          "unary_sep",
+          "collapsed",
+          "pairwise_separated"
+        ]
+      },
+      "sha256": "87d67ba1b06ac63b35631f935cc305a07547a3a513ed9707484294e28fee510d"
     }
   ],
-  "current_contract": "96bbff36bb4aae70e1e2bbad85dfec37ec340d922bb8997daba43d4f75a7a372",
-  "current_scoring": "f0b0f0920299bfc844d1ac979bc663a66f16400342ca8573287579c198bc6b81",
+  "current_contract": "87d67ba1b06ac63b35631f935cc305a07547a3a513ed9707484294e28fee510d",
+  "current_scoring": "6746c4292763c78ac88a036a99cef48f71348cc4b68d3fb3266cd14561f7ec25",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/wdp/genesis_tm.rs.contract.yaml": "d984ca2b67cedc33f518d63b2d19f2a4f1298a5b00b4ef838795a70196acf69b",
@@ -486,6 +563,7 @@
         "previous_assessment_sha256": "71e46157cc39fc0c1c321cb4a77f21754b31bc45aec2c0ce6255bc4c6dbb260d",
         "profile": "Non-Numeric",
         "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebind_note": "Relocated package. Existing evidence and assessment retained.",
         "required_for_completion": [
           "G1 claim and provenance mapping",
           "G2 semantic and numeric discipline review",
@@ -498,10 +576,74 @@
           "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
         },
         "schema_version": "2.0.0",
-        "score_token": null,
-        "rebind_note": "Relocated package. Existing evidence and assessment retained."
+        "score_token": null
       },
       "sha256": "f0b0f0920299bfc844d1ac979bc663a66f16400342ca8573287579c198bc6b81"
+    },
+    {
+      "bytes": 1940,
+      "original_paths": [
+        "code/rust/src/genesis_tm/genesis_tm.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/genesis_tm/genesis_tm.rs\",\n    \"sha256\": \"534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"Attributed tests present (own=18, external=2) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=14, cognitive_upper_bound=102, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/genesis_tm/genesis_tm.rs\",\n      \"sha256\": \"534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6\"\n    },\n    {\n      \"path\": \"code/rust/tests/genesis_tm_census.rs\",\n      \"sha256\": \"4f43de42f47138406a42e223c32785fe3ada0d12183c7d68e3979d4d8b7a8151\"\n    },\n    {\n      \"path\": \"code/rust/tests/tfqm_genesis_tm/census.rs\",\n      \"sha256\": \"4f43de42f47138406a42e223c32785fe3ada0d12183c7d68e3979d4d8b7a8151\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=774, methods=59, public_symbols=30).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 102,\n    \"file_max_ccn\": 14,\n    \"file_nloc\": 774,\n    \"max_nesting\": 4,\n    \"own_tests\": 18,\n    \"attributed_external_tests\": 2\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/genesis_tm/genesis_tm.rs",
+          "sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Reachable production path contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "Attributed tests present (own=18, external=2) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=14, cognitive_upper_bound=102, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/genesis_tm/genesis_tm.rs",
+            "sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6"
+          },
+          {
+            "path": "code/rust/tests/genesis_tm_census.rs",
+            "sha256": "4f43de42f47138406a42e223c32785fe3ada0d12183c7d68e3979d4d8b7a8151"
+          },
+          {
+            "path": "code/rust/tests/tfqm_genesis_tm/census.rs",
+            "sha256": "4f43de42f47138406a42e223c32785fe3ada0d12183c7d68e3979d4d8b7a8151"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=774, methods=59, public_symbols=30).",
+        "metrics": {
+          "attributed_external_tests": 2,
+          "cognitive_upper_bound": 102,
+          "file_max_ccn": 14,
+          "file_nloc": 774,
+          "max_nesting": 4,
+          "own_tests": 18
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "6746c4292763c78ac88a036a99cef48f71348cc4b68d3fb3266cd14561f7ec25"
     }
   ]
 }

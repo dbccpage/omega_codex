@@ -1,0 +1,194 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/operads/src/graph.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/operads/src/graph.rs",
+      "sha256": "83ca82576bb2dca239e013bdd960d4a505d3287a5c33602fa6153916643bf613"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_operads:code-rust-src-protocol-operads-src-graph.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Workflow graph checks and execution-stage planning. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Node",
+      "Edge",
+      "Request",
+      "TypedRequest",
+      "TypedInterface",
+      "Report",
+      "validate",
+      "execute",
+      "BoundaryRecorde763b6e2",
+      "BoundaryErrore763b6e2",
+      "estate_port",
+      "contract",
+      "valid_digests",
+      "valid",
+      "digest",
+      "occurrence",
+      "check_typed_request_bounds",
+      "check_operation_ports_valid",
+      "parse_typed_declaration",
+      "collect_typed_declarations",
+      "verify_pinned_node",
+      "collect_typed_nodes",
+      "parse_edge_slot",
+      "check_edge_port_contract",
+      "verify_and_record_edge",
+      "visit_typed_graph",
+      "typed_interface",
+      "cycles",
+      "find_port_colour",
+      "check_edge_ports_and_colours",
+      "advance_stage",
+      "compute_topological_stages",
+      "index_request_nodes",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1883,
+      "original_paths": [
+        "code/rust/src/protocol/operads/src/graph.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/operads/src/graph.rs\",\n    \"sha256\": \"83ca82576bb2dca239e013bdd960d4a505d3287a5c33602fa6153916643bf613\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_operads:code-rust-src-protocol-operads-src-graph.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Workflow graph checks and execution-stage planning. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Node\",\n    \"Edge\",\n    \"Request\",\n    \"TypedRequest\",\n    \"TypedInterface\",\n    \"Report\",\n    \"validate\",\n    \"execute\",\n    \"BoundaryRecorde763b6e2\",\n    \"BoundaryErrore763b6e2\",\n    \"estate_port\",\n    \"contract\",\n    \"valid_digests\",\n    \"valid\",\n    \"digest\",\n    \"occurrence\",\n    \"check_typed_request_bounds\",\n    \"check_operation_ports_valid\",\n    \"parse_typed_declaration\",\n    \"collect_typed_declarations\",\n    \"verify_pinned_node\",\n    \"collect_typed_nodes\",\n    \"parse_edge_slot\",\n    \"check_edge_port_contract\",\n    \"verify_and_record_edge\",\n    \"visit_typed_graph\",\n    \"typed_interface\",\n    \"cycles\",\n    \"find_port_colour\",\n    \"check_edge_ports_and_colours\",\n    \"advance_stage\",\n    \"compute_topological_stages\",\n    \"index_request_nodes\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/operads/src/graph.rs",
+          "sha256": "83ca82576bb2dca239e013bdd960d4a505d3287a5c33602fa6153916643bf613"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_operads:code-rust-src-protocol-operads-src-graph.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Workflow graph checks and execution-stage planning. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Node",
+          "Edge",
+          "Request",
+          "TypedRequest",
+          "TypedInterface",
+          "Report",
+          "validate",
+          "execute",
+          "BoundaryRecorde763b6e2",
+          "BoundaryErrore763b6e2",
+          "estate_port",
+          "contract",
+          "valid_digests",
+          "valid",
+          "digest",
+          "occurrence",
+          "check_typed_request_bounds",
+          "check_operation_ports_valid",
+          "parse_typed_declaration",
+          "collect_typed_declarations",
+          "verify_pinned_node",
+          "collect_typed_nodes",
+          "parse_edge_slot",
+          "check_edge_port_contract",
+          "verify_and_record_edge",
+          "visit_typed_graph",
+          "typed_interface",
+          "cycles",
+          "find_port_colour",
+          "check_edge_ports_and_colours",
+          "advance_stage",
+          "compute_topological_stages",
+          "index_request_nodes",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "6e273d3bb7920a20f2a7690e393808eaa16d4d0315b0f7876e45ea6952a73b09"
+    }
+  ],
+  "current_contract": "6e273d3bb7920a20f2a7690e393808eaa16d4d0315b0f7876e45ea6952a73b09",
+  "current_scoring": "3fb8580624de95dd5690cafcd17650c834d4e9c74ba17af2caf490bbc12e8d07",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1629,
+      "original_paths": [
+        "code/rust/src/protocol/operads/src/graph.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/operads/src/graph.rs\",\n    \"sha256\": \"83ca82576bb2dca239e013bdd960d4a505d3287a5c33602fa6153916643bf613\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=2; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=131, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/operads/src/graph.rs\",\n      \"sha256\": \"83ca82576bb2dca239e013bdd960d4a505d3287a5c33602fa6153916643bf613\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/operads/tests/workflow_graph.rs\",\n      \"sha256\": \"9d863f031f1a67585f97f9e1ce08ca7a5c62512f7ad22b84607467ef018216f8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/operads/src/graph.rs",
+          "sha256": "83ca82576bb2dca239e013bdd960d4a505d3287a5c33602fa6153916643bf613"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=2; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=131, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/operads/src/graph.rs",
+            "sha256": "83ca82576bb2dca239e013bdd960d4a505d3287a5c33602fa6153916643bf613"
+          },
+          {
+            "path": "code/rust/src/protocol/operads/tests/workflow_graph.rs",
+            "sha256": "9d863f031f1a67585f97f9e1ce08ca7a5c62512f7ad22b84607467ef018216f8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "3fb8580624de95dd5690cafcd17650c834d4e9c74ba17af2caf490bbc12e8d07"
+    }
+  ]
+}

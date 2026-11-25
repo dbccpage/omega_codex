@@ -1,0 +1,354 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean",
+      "sha256": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects:Lean4:HeterogeneousIncidence",
+    "symbols": [
+      "Total",
+      "End",
+      "Hom",
+      "lift",
+      "extract_lift",
+      "lift_injective",
+      "lift_comp",
+      "liftAdd",
+      "Cochain",
+      "embed",
+      "embed_injective",
+      "b",
+      "shift",
+      "cup",
+      "embed_b",
+      "embed_cup",
+      "signed",
+      "embed_signed",
+      "curvature",
+      "covariant",
+      "embed_curvature",
+      "embed_covariant",
+      "b_square",
+      "b_leibniz",
+      "covariant_square",
+      "corner",
+      "corner_idempotent",
+      "right_corner",
+      "corner_orthogonal",
+      "selector",
+      "vertex_selector_detector",
+      "covariant_selector_detector",
+      "PosetCochain",
+      "embedPoset",
+      "embedPoset_injective",
+      "restrict",
+      "extend",
+      "embed_restrict",
+      "embed_extend",
+      "poset_b",
+      "poset_cup",
+      "poset_d",
+      "poset_curvature",
+      "embed_poset_b",
+      "embed_poset_cup",
+      "embed_poset_d",
+      "embed_poset_curvature",
+      "poset_b_nilpotent",
+      "poset_d_square"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean at sha256 e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean",
+        "sha256": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe"
+      }
+    ]
+  },
+  "current_contract": "7451c5348e8d9f01a42111ca37f6b6517f52ba2d09806e1c10205d8ecf7dad15",
+  "current_scoring": "d7513b401e089e4db3d39727b69751f952886732d0e673a9a1b1d53f7bdd54f1",
+  "contract_history": [
+    {
+      "sha256": "c14d0255b67dbd484f0852eeb3f022a0cd8310c77fa7f6a15bd918d548254209",
+      "bytes": 2619,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean",
+          "sha256": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects:lean4:HeterogeneousIncidence",
+        "symbols": [
+          "Total",
+          "End",
+          "Hom",
+          "lift",
+          "extract_lift",
+          "lift_injective",
+          "lift_comp",
+          "liftAdd",
+          "Cochain",
+          "embed",
+          "embed_injective",
+          "b",
+          "shift",
+          "cup",
+          "embed_b",
+          "embed_cup",
+          "signed",
+          "embed_signed",
+          "curvature",
+          "covariant",
+          "embed_curvature",
+          "embed_covariant",
+          "b_square",
+          "b_leibniz",
+          "covariant_square",
+          "corner",
+          "corner_idempotent",
+          "right_corner",
+          "corner_orthogonal",
+          "selector",
+          "vertex_selector_detector",
+          "covariant_selector_detector",
+          "PosetCochain",
+          "embedPoset",
+          "embedPoset_injective",
+          "restrict",
+          "extend",
+          "embed_restrict",
+          "embed_extend",
+          "poset_b",
+          "poset_cup",
+          "poset_d",
+          "poset_curvature",
+          "embed_poset_b",
+          "embed_poset_cup",
+          "embed_poset_d",
+          "embed_poset_curvature",
+          "poset_b_nilpotent",
+          "poset_d_square"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean at sha256 e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean",
+            "sha256": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean\",\n    \"sha256\": \"e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects:lean4:HeterogeneousIncidence\",\n  \"symbols\": [\n    \"Total\",\n    \"End\",\n    \"Hom\",\n    \"lift\",\n    \"extract_lift\",\n    \"lift_injective\",\n    \"lift_comp\",\n    \"liftAdd\",\n    \"Cochain\",\n    \"embed\",\n    \"embed_injective\",\n    \"b\",\n    \"shift\",\n    \"cup\",\n    \"embed_b\",\n    \"embed_cup\",\n    \"signed\",\n    \"embed_signed\",\n    \"curvature\",\n    \"covariant\",\n    \"embed_curvature\",\n    \"embed_covariant\",\n    \"b_square\",\n    \"b_leibniz\",\n    \"covariant_square\",\n    \"corner\",\n    \"corner_idempotent\",\n    \"right_corner\",\n    \"corner_orthogonal\",\n    \"selector\",\n    \"vertex_selector_detector\",\n    \"covariant_selector_detector\",\n    \"PosetCochain\",\n    \"embedPoset\",\n    \"embedPoset_injective\",\n    \"restrict\",\n    \"extend\",\n    \"embed_restrict\",\n    \"embed_extend\",\n    \"poset_b\",\n    \"poset_cup\",\n    \"poset_d\",\n    \"poset_curvature\",\n    \"embed_poset_b\",\n    \"embed_poset_cup\",\n    \"embed_poset_d\",\n    \"embed_poset_curvature\",\n    \"poset_b_nilpotent\",\n    \"poset_d_square\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean at sha256 e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean\",\n      \"sha256\": \"e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean"
+      ]
+    },
+    {
+      "sha256": "7451c5348e8d9f01a42111ca37f6b6517f52ba2d09806e1c10205d8ecf7dad15",
+      "bytes": 2567,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean",
+          "sha256": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects:Lean4:HeterogeneousIncidence",
+        "symbols": [
+          "Total",
+          "End",
+          "Hom",
+          "lift",
+          "extract_lift",
+          "lift_injective",
+          "lift_comp",
+          "liftAdd",
+          "Cochain",
+          "embed",
+          "embed_injective",
+          "b",
+          "shift",
+          "cup",
+          "embed_b",
+          "embed_cup",
+          "signed",
+          "embed_signed",
+          "curvature",
+          "covariant",
+          "embed_curvature",
+          "embed_covariant",
+          "b_square",
+          "b_leibniz",
+          "covariant_square",
+          "corner",
+          "corner_idempotent",
+          "right_corner",
+          "corner_orthogonal",
+          "selector",
+          "vertex_selector_detector",
+          "covariant_selector_detector",
+          "PosetCochain",
+          "embedPoset",
+          "embedPoset_injective",
+          "restrict",
+          "extend",
+          "embed_restrict",
+          "embed_extend",
+          "poset_b",
+          "poset_cup",
+          "poset_d",
+          "poset_curvature",
+          "embed_poset_b",
+          "embed_poset_cup",
+          "embed_poset_d",
+          "embed_poset_curvature",
+          "poset_b_nilpotent",
+          "poset_d_square"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean at sha256 e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean",
+            "sha256": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean\",\n    \"sha256\": \"e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects:Lean4:HeterogeneousIncidence\",\n  \"symbols\": [\n    \"Total\",\n    \"End\",\n    \"Hom\",\n    \"lift\",\n    \"extract_lift\",\n    \"lift_injective\",\n    \"lift_comp\",\n    \"liftAdd\",\n    \"Cochain\",\n    \"embed\",\n    \"embed_injective\",\n    \"b\",\n    \"shift\",\n    \"cup\",\n    \"embed_b\",\n    \"embed_cup\",\n    \"signed\",\n    \"embed_signed\",\n    \"curvature\",\n    \"covariant\",\n    \"embed_curvature\",\n    \"embed_covariant\",\n    \"b_square\",\n    \"b_leibniz\",\n    \"covariant_square\",\n    \"corner\",\n    \"corner_idempotent\",\n    \"right_corner\",\n    \"corner_orthogonal\",\n    \"selector\",\n    \"vertex_selector_detector\",\n    \"covariant_selector_detector\",\n    \"PosetCochain\",\n    \"embedPoset\",\n    \"embedPoset_injective\",\n    \"restrict\",\n    \"extend\",\n    \"embed_restrict\",\n    \"embed_extend\",\n    \"poset_b\",\n    \"poset_cup\",\n    \"poset_d\",\n    \"poset_curvature\",\n    \"embed_poset_b\",\n    \"embed_poset_cup\",\n    \"embed_poset_d\",\n    \"embed_poset_curvature\",\n    \"poset_b_nilpotent\",\n    \"poset_d_square\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean at sha256 e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean\",\n      \"sha256\": \"e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "cbf5629caa214e9da21c2726c29bf6cbe0a4dd82369d36acda42bed241bd7924",
+      "bytes": 1477,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean",
+          "sha256": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 251,
+          "size_bytes": 10812,
+          "theorem_count": 30,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 49
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean",
+            "sha256": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean\",\n    \"sha256\": \"e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 251,\n    \"size_bytes\": 10812,\n    \"theorem_count\": 30,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 49\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean\",\n      \"sha256\": \"e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean"
+      ]
+    },
+    {
+      "sha256": "d7513b401e089e4db3d39727b69751f952886732d0e673a9a1b1d53f7bdd54f1",
+      "bytes": 1451,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean",
+          "sha256": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 251,
+          "size_bytes": 10812,
+          "theorem_count": 26,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 49
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean",
+            "sha256": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean\",\n    \"sha256\": \"e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 251,\n    \"size_bytes\": 10812,\n    \"theorem_count\": 26,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 49\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean\",\n      \"sha256\": \"e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean"
+      ]
+    }
+  ]
+}

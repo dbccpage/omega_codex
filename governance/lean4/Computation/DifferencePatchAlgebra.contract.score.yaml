@@ -1,0 +1,318 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/DifferencePatchAlgebra.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/DifferencePatchAlgebra.lean",
+      "sha256": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:DifferencePatchAlgebra",
+    "symbols": [
+      "flipReadout",
+      "mixed_flip",
+      "allMixed_flip",
+      "BoundaryRealized",
+      "boundaryRealized_poleFlip_invariant",
+      "LitMixed",
+      "MaxVarLt",
+      "splitNae",
+      "splitNae_mono",
+      "splitNae_vars_lt",
+      "val_congr_lt",
+      "holds_nae_iff",
+      "holds_nae_pair_iff",
+      "splitNae_spec",
+      "antipodalLits",
+      "antipodalLits_maxVarLt",
+      "litMixed_antipodalLits_iff",
+      "chainSplits",
+      "chainSplits_spec",
+      "encodeMonoPort",
+      "decodeMonoPort",
+      "decode_encodeMonoPort",
+      "mapReport",
+      "vec_mem_allBits",
+      "evalFin_list",
+      "allBits_len_eq",
+      "relationPatch",
+      "poleFlip_invariant_boundaryRealized",
+      "boundary_relation_classification",
+      "eq2NonLinear",
+      "eq2NonLinearCount",
+      "eq2NonLinear_boundary_iff",
+      "eq2NonLinear_count",
+      "twoEdgeTree",
+      "twoEdgeTreeCount",
+      "twoEdgeTree_boundary_iff",
+      "twoEdgeTree_count_histogram"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/DifferencePatchAlgebra.lean at sha256 75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/DifferencePatchAlgebra.lean",
+        "sha256": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96"
+      }
+    ]
+  },
+  "current_contract": "8c6d3a6ba62849dedaafc216c2f0d038cc5af4761457a9422780dc72040aec0f",
+  "current_scoring": "1a9d3bf92d78a30f5570141abb9eace2874a89b36a8739ed4ce15782e602be01",
+  "contract_history": [
+    {
+      "sha256": "10c0f74ee16974a0889d432df21776cc232d003cb9ea700f0c8c296cf237bc96",
+      "bytes": 1998,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/DifferencePatchAlgebra.lean",
+          "sha256": "4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:DifferencePatchAlgebra",
+        "symbols": [
+          "flipReadout",
+          "mixed_flip",
+          "allMixed_flip",
+          "BoundaryRealized",
+          "boundaryRealized_poleFlip_invariant",
+          "LitMixed",
+          "MaxVarLt",
+          "splitNae",
+          "splitNae_mono",
+          "splitNae_vars_lt",
+          "val_congr_lt",
+          "holds_nae_iff",
+          "holds_nae_pair_iff",
+          "splitNae_spec",
+          "antipodalLits",
+          "antipodalLits_maxVarLt",
+          "litMixed_antipodalLits_iff",
+          "chainSplits",
+          "chainSplits_spec",
+          "encodeMonoPort",
+          "decodeMonoPort",
+          "decode_encodeMonoPort",
+          "mapReport",
+          "vec_mem_allBits",
+          "evalFin_list",
+          "allBits_len_eq",
+          "relationPatch",
+          "poleFlip_invariant_boundaryRealized",
+          "boundary_relation_classification",
+          "eq2NonLinear",
+          "eq2NonLinearCount",
+          "eq2NonLinear_boundary_iff",
+          "eq2NonLinear_count",
+          "twoEdgeTree",
+          "twoEdgeTreeCount",
+          "twoEdgeTree_boundary_iff",
+          "twoEdgeTree_count_histogram"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/DifferencePatchAlgebra.lean at sha256 4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/DifferencePatchAlgebra.lean",
+            "sha256": "4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/DifferencePatchAlgebra.lean\",\n    \"sha256\": \"4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:DifferencePatchAlgebra\",\n  \"symbols\": [\n    \"flipReadout\",\n    \"mixed_flip\",\n    \"allMixed_flip\",\n    \"BoundaryRealized\",\n    \"boundaryRealized_poleFlip_invariant\",\n    \"LitMixed\",\n    \"MaxVarLt\",\n    \"splitNae\",\n    \"splitNae_mono\",\n    \"splitNae_vars_lt\",\n    \"val_congr_lt\",\n    \"holds_nae_iff\",\n    \"holds_nae_pair_iff\",\n    \"splitNae_spec\",\n    \"antipodalLits\",\n    \"antipodalLits_maxVarLt\",\n    \"litMixed_antipodalLits_iff\",\n    \"chainSplits\",\n    \"chainSplits_spec\",\n    \"encodeMonoPort\",\n    \"decodeMonoPort\",\n    \"decode_encodeMonoPort\",\n    \"mapReport\",\n    \"vec_mem_allBits\",\n    \"evalFin_list\",\n    \"allBits_len_eq\",\n    \"relationPatch\",\n    \"poleFlip_invariant_boundaryRealized\",\n    \"boundary_relation_classification\",\n    \"eq2NonLinear\",\n    \"eq2NonLinearCount\",\n    \"eq2NonLinear_boundary_iff\",\n    \"eq2NonLinear_count\",\n    \"twoEdgeTree\",\n    \"twoEdgeTreeCount\",\n    \"twoEdgeTree_boundary_iff\",\n    \"twoEdgeTree_count_histogram\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/DifferencePatchAlgebra.lean at sha256 4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/DifferencePatchAlgebra.lean\",\n      \"sha256\": \"4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/DifferencePatchAlgebra.lean"
+      ]
+    },
+    {
+      "sha256": "8c6d3a6ba62849dedaafc216c2f0d038cc5af4761457a9422780dc72040aec0f",
+      "bytes": 1998,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/DifferencePatchAlgebra.lean",
+          "sha256": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:DifferencePatchAlgebra",
+        "symbols": [
+          "flipReadout",
+          "mixed_flip",
+          "allMixed_flip",
+          "BoundaryRealized",
+          "boundaryRealized_poleFlip_invariant",
+          "LitMixed",
+          "MaxVarLt",
+          "splitNae",
+          "splitNae_mono",
+          "splitNae_vars_lt",
+          "val_congr_lt",
+          "holds_nae_iff",
+          "holds_nae_pair_iff",
+          "splitNae_spec",
+          "antipodalLits",
+          "antipodalLits_maxVarLt",
+          "litMixed_antipodalLits_iff",
+          "chainSplits",
+          "chainSplits_spec",
+          "encodeMonoPort",
+          "decodeMonoPort",
+          "decode_encodeMonoPort",
+          "mapReport",
+          "vec_mem_allBits",
+          "evalFin_list",
+          "allBits_len_eq",
+          "relationPatch",
+          "poleFlip_invariant_boundaryRealized",
+          "boundary_relation_classification",
+          "eq2NonLinear",
+          "eq2NonLinearCount",
+          "eq2NonLinear_boundary_iff",
+          "eq2NonLinear_count",
+          "twoEdgeTree",
+          "twoEdgeTreeCount",
+          "twoEdgeTree_boundary_iff",
+          "twoEdgeTree_count_histogram"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/DifferencePatchAlgebra.lean at sha256 75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/DifferencePatchAlgebra.lean",
+            "sha256": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/DifferencePatchAlgebra.lean\",\n    \"sha256\": \"75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:DifferencePatchAlgebra\",\n  \"symbols\": [\n    \"flipReadout\",\n    \"mixed_flip\",\n    \"allMixed_flip\",\n    \"BoundaryRealized\",\n    \"boundaryRealized_poleFlip_invariant\",\n    \"LitMixed\",\n    \"MaxVarLt\",\n    \"splitNae\",\n    \"splitNae_mono\",\n    \"splitNae_vars_lt\",\n    \"val_congr_lt\",\n    \"holds_nae_iff\",\n    \"holds_nae_pair_iff\",\n    \"splitNae_spec\",\n    \"antipodalLits\",\n    \"antipodalLits_maxVarLt\",\n    \"litMixed_antipodalLits_iff\",\n    \"chainSplits\",\n    \"chainSplits_spec\",\n    \"encodeMonoPort\",\n    \"decodeMonoPort\",\n    \"decode_encodeMonoPort\",\n    \"mapReport\",\n    \"vec_mem_allBits\",\n    \"evalFin_list\",\n    \"allBits_len_eq\",\n    \"relationPatch\",\n    \"poleFlip_invariant_boundaryRealized\",\n    \"boundary_relation_classification\",\n    \"eq2NonLinear\",\n    \"eq2NonLinearCount\",\n    \"eq2NonLinear_boundary_iff\",\n    \"eq2NonLinear_count\",\n    \"twoEdgeTree\",\n    \"twoEdgeTreeCount\",\n    \"twoEdgeTree_boundary_iff\",\n    \"twoEdgeTree_count_histogram\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/DifferencePatchAlgebra.lean at sha256 75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/DifferencePatchAlgebra.lean\",\n      \"sha256\": \"75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/DifferencePatchAlgebra.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "5aa30c37c69127d2afc367cf7ea3abe666f77e59bb51fe2faf272a85212e8ac4",
+      "bytes": 1175,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/DifferencePatchAlgebra.lean",
+          "sha256": "4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 899,
+          "size_bytes": 42908,
+          "theorem_count": 27,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 37
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/DifferencePatchAlgebra.lean",
+            "sha256": "4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/DifferencePatchAlgebra.lean\",\n    \"sha256\": \"4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 899,\n    \"size_bytes\": 42908,\n    \"theorem_count\": 27,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 37\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/DifferencePatchAlgebra.lean\",\n      \"sha256\": \"4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/DifferencePatchAlgebra.lean"
+      ]
+    },
+    {
+      "sha256": "1a9d3bf92d78a30f5570141abb9eace2874a89b36a8739ed4ce15782e602be01",
+      "bytes": 1175,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/DifferencePatchAlgebra.lean",
+          "sha256": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 899,
+          "size_bytes": 42910,
+          "theorem_count": 22,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 37
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/DifferencePatchAlgebra.lean",
+            "sha256": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/DifferencePatchAlgebra.lean\",\n    \"sha256\": \"75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 899,\n    \"size_bytes\": 42910,\n    \"theorem_count\": 22,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 37\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/DifferencePatchAlgebra.lean\",\n      \"sha256\": \"75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/DifferencePatchAlgebra.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/ooutwire_primitives/src/event.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/ooutwire_primitives/src/event.rs",
+      "sha256": "ec66b691868a90850840d03f84965e34c28c4c2decc708ded9e16bd695a09a3c"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-event.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Sort 4 — **Event**: a presentation or an admission. Crate boundary: coda-carrier. Source: `model.py`, the six event dataclasses. Exactly one variant changes nothing (`Supply`); four admit; one...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Event",
+      "AdmissionError",
+      "BoundaryRecordeebdd444",
+      "BoundaryErroreebdd444",
+      "is_admission",
+      "is_imposition",
+      "is_supply",
+      "token",
+      "fmt",
+      "violated_invariant",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "the_grammar_has_exactly_one_inert_kind",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1483,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/src/event.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/src/event.rs\",\n    \"sha256\": \"ec66b691868a90850840d03f84965e34c28c4c2decc708ded9e16bd695a09a3c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-event.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Sort 4 — **Event**: a presentation or an admission. Crate boundary: coda-carrier. Source: `model.py`, the six event dataclasses. Exactly one variant changes nothing (`Supply`); four admit; one...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Event\",\n    \"AdmissionError\",\n    \"BoundaryRecordeebdd444\",\n    \"BoundaryErroreebdd444\",\n    \"is_admission\",\n    \"is_imposition\",\n    \"is_supply\",\n    \"token\",\n    \"fmt\",\n    \"violated_invariant\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"the_grammar_has_exactly_one_inert_kind\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/src/event.rs",
+          "sha256": "ec66b691868a90850840d03f84965e34c28c4c2decc708ded9e16bd695a09a3c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-event.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Sort 4 — **Event**: a presentation or an admission. Crate boundary: coda-carrier. Source: `model.py`, the six event dataclasses. Exactly one variant changes nothing (`Supply`); four admit; one...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Event",
+          "AdmissionError",
+          "BoundaryRecordeebdd444",
+          "BoundaryErroreebdd444",
+          "is_admission",
+          "is_imposition",
+          "is_supply",
+          "token",
+          "fmt",
+          "violated_invariant",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "the_grammar_has_exactly_one_inert_kind",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "c292c6f816e23784abfa7503fa8b402696d6364aaabfe491979a6ef4ff968a38"
+    }
+  ],
+  "current_contract": "c292c6f816e23784abfa7503fa8b402696d6364aaabfe491979a6ef4ff968a38",
+  "current_scoring": "fc5ae68c17c9acb66605bdf75bd45dc8378b4f524f986b8ed712e19a184a3895",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1501,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/src/event.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/src/event.rs\",\n    \"sha256\": \"ec66b691868a90850840d03f84965e34c28c4c2decc708ded9e16bd695a09a3c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=6, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/ooutwire_primitives/src/event.rs\",\n      \"sha256\": \"ec66b691868a90850840d03f84965e34c28c4c2decc708ded9e16bd695a09a3c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/src/event.rs",
+          "sha256": "ec66b691868a90850840d03f84965e34c28c4c2decc708ded9e16bd695a09a3c"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=6, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/ooutwire_primitives/src/event.rs",
+            "sha256": "ec66b691868a90850840d03f84965e34c28c4c2decc708ded9e16bd695a09a3c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "fc5ae68c17c9acb66605bdf75bd45dc8378b4f524f986b8ed712e19a184a3895"
+    }
+  ]
+}

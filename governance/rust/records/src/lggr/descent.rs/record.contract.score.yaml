@@ -1,0 +1,173 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/lggr/descent.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/lggr/descent.rs",
+      "sha256": "a1a8de2cc52fc430bf82724607b49473990d1686b12a9bf9f134613f51355f06"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/lggr/descent.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:lggr:descent",
+    "evidence": [
+      {
+        "path": "code/rust/tests/lggr/finite_cases.rs",
+        "sha256": "a6ba0baa32b71f6964c8369e8cc8fa328c931933678a4f720c2ee44b0524b3d6"
+      },
+      {
+        "path": "code/rust/tests/lggr/retained_boundaries.rs",
+        "sha256": "75dddc1848367fc413065d7e830334e7b1ca07eca72497549bd8ade980fd9c13"
+      },
+      {
+        "path": "code/rust/tests/lggr/stopped_tree.rs",
+        "sha256": "9d62d914b88d60b3b70e400f15bc14145d3a131f4063f60132e5482016ed6a2d"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Decoder-or-collision on a supplied finite table, and the Boolean evaluator defect. For a report map p : X -> A and query q : X -> B on a finite carrier, exactly one holds: q is constant on every realized fiber p^{-1}(a) (a decoder exists on p(X)), or two states share a report and differ on the query",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Row",
+      "Descent",
+      "rows_from_json",
+      "analyze",
+      "decoder_valid",
+      "evaluator_defect",
+      "defect_kind",
+      "report_only_errors_on_collision"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1707,
+      "original_paths": [
+        "code/rust/src/lggr/descent.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lggr/descent.rs\",\n    \"sha256\": \"a1a8de2cc52fc430bf82724607b49473990d1686b12a9bf9f134613f51355f06\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/lggr/descent.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:lggr:descent\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Decoder-or-collision on a supplied finite table, and the Boolean evaluator defect. For a report map p : X -> A and query q : X -> B on a finite carrier, exactly one holds: q is constant on every realized fiber p^{-1}(a) (a decoder exists on p(X)), or two states share a report and differ on the query\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Row\",\n    \"Descent\",\n    \"rows_from_json\",\n    \"analyze\",\n    \"decoder_valid\",\n    \"evaluator_defect\",\n    \"defect_kind\",\n    \"report_only_errors_on_collision\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/lggr/finite_cases.rs\",\n      \"sha256\": \"a6ba0baa32b71f6964c8369e8cc8fa328c931933678a4f720c2ee44b0524b3d6\"\n    },\n    {\n      \"path\": \"code/rust/tests/lggr/retained_boundaries.rs\",\n      \"sha256\": \"75dddc1848367fc413065d7e830334e7b1ca07eca72497549bd8ade980fd9c13\"\n    },\n    {\n      \"path\": \"code/rust/tests/lggr/stopped_tree.rs\",\n      \"sha256\": \"9d62d914b88d60b3b70e400f15bc14145d3a131f4063f60132e5482016ed6a2d\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lggr/descent.rs",
+          "sha256": "a1a8de2cc52fc430bf82724607b49473990d1686b12a9bf9f134613f51355f06"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/lggr/descent.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:lggr:descent",
+        "evidence": [
+          {
+            "path": "code/rust/tests/lggr/finite_cases.rs",
+            "sha256": "a6ba0baa32b71f6964c8369e8cc8fa328c931933678a4f720c2ee44b0524b3d6"
+          },
+          {
+            "path": "code/rust/tests/lggr/retained_boundaries.rs",
+            "sha256": "75dddc1848367fc413065d7e830334e7b1ca07eca72497549bd8ade980fd9c13"
+          },
+          {
+            "path": "code/rust/tests/lggr/stopped_tree.rs",
+            "sha256": "9d62d914b88d60b3b70e400f15bc14145d3a131f4063f60132e5482016ed6a2d"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Decoder-or-collision on a supplied finite table, and the Boolean evaluator defect. For a report map p : X -> A and query q : X -> B on a finite carrier, exactly one holds: q is constant on every realized fiber p^{-1}(a) (a decoder exists on p(X)), or two states share a report and differ on the query",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Row",
+          "Descent",
+          "rows_from_json",
+          "analyze",
+          "decoder_valid",
+          "evaluator_defect",
+          "defect_kind",
+          "report_only_errors_on_collision"
+        ]
+      },
+      "sha256": "ffedbb53d63819397399fe6fc45b85ea126ad95980c4d04d9c1938e54b32d019"
+    }
+  ],
+  "current_contract": "ffedbb53d63819397399fe6fc45b85ea126ad95980c4d04d9c1938e54b32d019",
+  "current_scoring": "37acdd7cedfc6aa343ae325610314dafa9e63ba89f4db8304bef9f6c2186538b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1905,
+      "original_paths": [
+        "code/rust/src/lggr/descent.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lggr/descent.rs\",\n    \"sha256\": \"a1a8de2cc52fc430bf82724607b49473990d1686b12a9bf9f134613f51355f06\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=0, external=13) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=10, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/lggr/finite_cases.rs\",\n      \"sha256\": \"a6ba0baa32b71f6964c8369e8cc8fa328c931933678a4f720c2ee44b0524b3d6\"\n    },\n    {\n      \"path\": \"code/rust/tests/lggr/retained_boundaries.rs\",\n      \"sha256\": \"75dddc1848367fc413065d7e830334e7b1ca07eca72497549bd8ade980fd9c13\"\n    },\n    {\n      \"path\": \"code/rust/tests/lggr/stopped_tree.rs\",\n      \"sha256\": \"9d62d914b88d60b3b70e400f15bc14145d3a131f4063f60132e5482016ed6a2d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=66, methods=6, public_symbols=8).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 10,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 66,\n    \"max_nesting\": 2,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 13\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lggr/descent.rs",
+          "sha256": "a1a8de2cc52fc430bf82724607b49473990d1686b12a9bf9f134613f51355f06"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=0, external=13) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=10, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/lggr/finite_cases.rs",
+            "sha256": "a6ba0baa32b71f6964c8369e8cc8fa328c931933678a4f720c2ee44b0524b3d6"
+          },
+          {
+            "path": "code/rust/tests/lggr/retained_boundaries.rs",
+            "sha256": "75dddc1848367fc413065d7e830334e7b1ca07eca72497549bd8ade980fd9c13"
+          },
+          {
+            "path": "code/rust/tests/lggr/stopped_tree.rs",
+            "sha256": "9d62d914b88d60b3b70e400f15bc14145d3a131f4063f60132e5482016ed6a2d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=66, methods=6, public_symbols=8).",
+        "metrics": {
+          "attributed_external_tests": 13,
+          "cognitive_upper_bound": 10,
+          "file_max_ccn": 6,
+          "file_nloc": 66,
+          "max_nesting": 2,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "37acdd7cedfc6aa343ae325610314dafa9e63ba89f4db8304bef9f6c2186538b"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/kernel/src/receipt_envelope.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/kernel/src/receipt_envelope.rs",
+      "sha256": "ca633263ecbf8dc863dac833708fdddbb91199cc280e60d14f7d7f1cedeacfde"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_kernel:code-rust-src-core-kernel-src-receipt_envelope.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Receipt envelope: an in-toto Statement v1 carried in DSSE over the canonical bytes (ticket ENV-01, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omeg...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "STATEMENT_TYPE",
+      "PAYLOAD_TYPE",
+      "CANON_DIGEST_NAME",
+      "PY_SORTKEYS_DIGEST_NAME",
+      "RAW_SHA256",
+      "OMEGA_PREDICATE_PREFIX",
+      "EnvelopeRefusal",
+      "DigestSet",
+      "ResourceDescriptor",
+      "Predicate",
+      "Statement",
+      "pae",
+      "DsseSigner",
+      "DsseVerifier",
+      "EnvelopeSignature",
+      "Envelope",
+      "IdentityKind",
+      "ReceiptLink",
+      "VerifiedReceipt",
+      "seal",
+      "verify",
+      "base64_encode",
+      "base64_decode",
+      "new",
+      "fmt",
+      "sha256_hex",
+      "check_digest_value",
+      "of",
+      "get",
+      "to_jcs",
+      "from_jcs",
+      "object_fields",
+      "string_field",
+      "eq",
+      "from_json_bytes",
+      "from_tree",
+      "canonical_bytes",
+      "to_json_value",
+      "convert",
+      "check_predicate_type",
+      "subjects",
+      "predicate_type",
+      "predicate",
+      "semantic_id",
+      "to_bytes",
+      "from_bytes",
+      "as_str",
+      "link",
+      "base64_round_trips_and_refuses_second_spellings",
+      "pae_matches_the_dsse_spec_example",
+      "placeholder_and_zero_digests_are_named"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2116,
+      "original_paths": [
+        "code/rust/src/core/kernel/src/receipt_envelope.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/kernel/src/receipt_envelope.rs\",\n    \"sha256\": \"ca633263ecbf8dc863dac833708fdddbb91199cc280e60d14f7d7f1cedeacfde\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_kernel:code-rust-src-core-kernel-src-receipt_envelope.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Receipt envelope: an in-toto Statement v1 carried in DSSE over the canonical bytes (ticket ENV-01, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omeg...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"STATEMENT_TYPE\",\n    \"PAYLOAD_TYPE\",\n    \"CANON_DIGEST_NAME\",\n    \"PY_SORTKEYS_DIGEST_NAME\",\n    \"RAW_SHA256\",\n    \"OMEGA_PREDICATE_PREFIX\",\n    \"EnvelopeRefusal\",\n    \"DigestSet\",\n    \"ResourceDescriptor\",\n    \"Predicate\",\n    \"Statement\",\n    \"pae\",\n    \"DsseSigner\",\n    \"DsseVerifier\",\n    \"EnvelopeSignature\",\n    \"Envelope\",\n    \"IdentityKind\",\n    \"ReceiptLink\",\n    \"VerifiedReceipt\",\n    \"seal\",\n    \"verify\",\n    \"base64_encode\",\n    \"base64_decode\",\n    \"new\",\n    \"fmt\",\n    \"sha256_hex\",\n    \"check_digest_value\",\n    \"of\",\n    \"get\",\n    \"to_jcs\",\n    \"from_jcs\",\n    \"object_fields\",\n    \"string_field\",\n    \"eq\",\n    \"from_json_bytes\",\n    \"from_tree\",\n    \"canonical_bytes\",\n    \"to_json_value\",\n    \"convert\",\n    \"check_predicate_type\",\n    \"subjects\",\n    \"predicate_type\",\n    \"predicate\",\n    \"semantic_id\",\n    \"to_bytes\",\n    \"from_bytes\",\n    \"as_str\",\n    \"link\",\n    \"base64_round_trips_and_refuses_second_spellings\",\n    \"pae_matches_the_dsse_spec_example\",\n    \"placeholder_and_zero_digests_are_named\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/kernel/src/receipt_envelope.rs",
+          "sha256": "ca633263ecbf8dc863dac833708fdddbb91199cc280e60d14f7d7f1cedeacfde"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_kernel:code-rust-src-core-kernel-src-receipt_envelope.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Receipt envelope: an in-toto Statement v1 carried in DSSE over the canonical bytes (ticket ENV-01, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omeg...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "STATEMENT_TYPE",
+          "PAYLOAD_TYPE",
+          "CANON_DIGEST_NAME",
+          "PY_SORTKEYS_DIGEST_NAME",
+          "RAW_SHA256",
+          "OMEGA_PREDICATE_PREFIX",
+          "EnvelopeRefusal",
+          "DigestSet",
+          "ResourceDescriptor",
+          "Predicate",
+          "Statement",
+          "pae",
+          "DsseSigner",
+          "DsseVerifier",
+          "EnvelopeSignature",
+          "Envelope",
+          "IdentityKind",
+          "ReceiptLink",
+          "VerifiedReceipt",
+          "seal",
+          "verify",
+          "base64_encode",
+          "base64_decode",
+          "new",
+          "fmt",
+          "sha256_hex",
+          "check_digest_value",
+          "of",
+          "get",
+          "to_jcs",
+          "from_jcs",
+          "object_fields",
+          "string_field",
+          "eq",
+          "from_json_bytes",
+          "from_tree",
+          "canonical_bytes",
+          "to_json_value",
+          "convert",
+          "check_predicate_type",
+          "subjects",
+          "predicate_type",
+          "predicate",
+          "semantic_id",
+          "to_bytes",
+          "from_bytes",
+          "as_str",
+          "link",
+          "base64_round_trips_and_refuses_second_spellings",
+          "pae_matches_the_dsse_spec_example",
+          "placeholder_and_zero_digests_are_named"
+        ]
+      },
+      "sha256": "76519119b88f46c4ae74e24b5e12d479217fcebc5d0729c4b7531becf636437a"
+    }
+  ],
+  "current_contract": "76519119b88f46c4ae74e24b5e12d479217fcebc5d0729c4b7531becf636437a",
+  "current_scoring": "2a7e55f7a20e55460b3f23c1226dfa6cdec6d6ce444df8104d8400947f050196",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1499,
+      "original_paths": [
+        "code/rust/src/core/kernel/src/receipt_envelope.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/kernel/src/receipt_envelope.rs\",\n    \"sha256\": \"ca633263ecbf8dc863dac833708fdddbb91199cc280e60d14f7d7f1cedeacfde\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=12, cognitive_upper_bound=81, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/kernel/src/receipt_envelope.rs\",\n      \"sha256\": \"ca633263ecbf8dc863dac833708fdddbb91199cc280e60d14f7d7f1cedeacfde\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/kernel/src/receipt_envelope.rs",
+          "sha256": "ca633263ecbf8dc863dac833708fdddbb91199cc280e60d14f7d7f1cedeacfde"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=12, cognitive_upper_bound=81, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/kernel/src/receipt_envelope.rs",
+            "sha256": "ca633263ecbf8dc863dac833708fdddbb91199cc280e60d14f7d7f1cedeacfde"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "2a7e55f7a20e55460b3f23c1226dfa6cdec6d6ce444df8104d8400947f050196"
+    }
+  ]
+}

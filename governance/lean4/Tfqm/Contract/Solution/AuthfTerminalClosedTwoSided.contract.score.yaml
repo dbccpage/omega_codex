@@ -1,0 +1,204 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean",
+      "sha256": "426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:AuthfTerminalClosedTwoSided",
+    "symbols": [
+      "contract.authf_terminal_closed_two_sided."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean at sha256 426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean",
+        "sha256": "426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "c8690b26a3c4ad072ba9a8dab9ac1ba55d4d087c357c1481eefe890ef4200816",
+      "bytes": 1144,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/authf_terminal_closed_two_sided.lean",
+          "sha256": "426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/solution/authf_terminal_closed_two_sided",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.authf_terminal_closed_two_sided.«AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete»",
+          "contract.authf_terminal_closed_two_sided.«AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/authf_terminal_closed_two_sided.lean\",\n    \"sha256\": \"426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/solution/authf_terminal_closed_two_sided\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.authf_terminal_closed_two_sided.«AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete»\",\n    \"contract.authf_terminal_closed_two_sided.«AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/authf_terminal_closed_two_sided.lean"
+      ]
+    },
+    {
+      "sha256": "0d3bef0a2c4b32614eae3ba46c0504fa96e6e9507d82c523b27054170ddfd40c",
+      "bytes": 1204,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean",
+          "sha256": "426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:AuthfTerminalClosedTwoSided",
+        "symbols": [
+          "contract.authf_terminal_closed_two_sided."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean at sha256 426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean",
+            "sha256": "426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean\",\n    \"sha256\": \"426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Solution:AuthfTerminalClosedTwoSided\",\n  \"symbols\": [\n    \"contract.authf_terminal_closed_two_sided.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean at sha256 426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean\",\n      \"sha256\": \"426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean"
+      ]
+    }
+  ],
+  "current_contract": "0d3bef0a2c4b32614eae3ba46c0504fa96e6e9507d82c523b27054170ddfd40c",
+  "current_scoring": "f3a1959c1de5ccad7218c162889fd473eb2e840ca0078782d251dee70199034b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "f5e88543b3459dbe2af245c41dac2cf270512ef3e38400d17d25fba9f6e52112",
+      "bytes": 1048,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/authf_terminal_closed_two_sided.lean",
+          "sha256": "426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/contract/solution/authf_terminal_closed_two_sided.lean",
+            "sha256": "426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 27,
+          "size_bytes": 2150,
+          "sorry_count": 0,
+          "theorem_count": 2
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/authf_terminal_closed_two_sided.lean\",\n    \"sha256\": \"426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/contract/solution/authf_terminal_closed_two_sided.lean\",\n      \"sha256\": \"426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 27,\n    \"size_bytes\": 2150,\n    \"sorry_count\": 0,\n    \"theorem_count\": 2\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/authf_terminal_closed_two_sided.lean"
+      ]
+    },
+    {
+      "sha256": "f3a1959c1de5ccad7218c162889fd473eb2e840ca0078782d251dee70199034b",
+      "bytes": 1203,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean",
+          "sha256": "426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 27,
+          "size_bytes": 2150,
+          "theorem_count": 2,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean",
+            "sha256": "426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean\",\n    \"sha256\": \"426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 27,\n    \"size_bytes\": 2150,\n    \"theorem_count\": 2,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean\",\n      \"sha256\": \"426727a403c00075ccd5598902a8e4c13a6b45d442d214b0b8c27985ffcea9bc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/AuthfTerminalClosedTwoSided.lean"
+      ]
+    }
+  ]
+}

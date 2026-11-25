@@ -1,0 +1,286 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/TuringRewriting.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/TuringRewriting.lean",
+      "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:TuringRewriting",
+    "symbols": [
+      "Stmt",
+      "Machine",
+      "Cfg",
+      "step",
+      "Reaches",
+      "Halts",
+      "BlankEq",
+      "CfgEq",
+      "BlankEq.rfl_of",
+      "BlankEq.symm_of",
+      "BlankEq.trans_of",
+      "BlankEq.cons",
+      "BlankEq.headD_tail",
+      "CfgEq.rfl_of",
+      "CfgEq.symm_of",
+      "CfgEq.trans_of",
+      "blankEq_equivalence",
+      "cfgEq_equivalence",
+      "blankEq_pad",
+      "blankEq_least",
+      "step_congr",
+      "step_congr_none",
+      "reaches_congr",
+      "halts_congr",
+      "Sym",
+      "cfgWord",
+      "Rep",
+      "NoSt",
+      "noSt_map_sym",
+      "noSt_prefix",
+      "noSt_suffix",
+      "split_st",
+      "cfgWord_eq",
+      "map_sym_inj",
+      "cfgWord_injective",
+      "rep_exists",
+      "rep_unique",
+      "rep_congr",
+      "Rules",
+      "word_step_fwd",
+      "snoc_inj",
+      "prefix_snoc",
+      "word_step_bwd",
+      "word_step_deterministic",
+      "step_fwd",
+      "step_bwd",
+      "irreducible_iff_halted",
+      "reaches_fwd",
+      "reach_bwd",
+      "halts_iff",
+      "allMarks",
+      "allMarks_length",
+      "mem_allMarks",
+      "nodup_map_of_inj",
+      "allMarks_nodup",
+      "rulesAt",
+      "ruleList",
+      "mem_ruleList_sound",
+      "mem_ruleList_complete",
+      "inRules_ruleList_iff",
+      "step_mono",
+      "reach_mono",
+      "reach_ruleList_iff",
+      "runner",
+      "runnerCfg",
+      "runnerWord_length",
+      "runner_cfg_step",
+      "runner_step",
+      "runner_reach",
+      "runner_unbounded",
+      "ReachBounded",
+      "runner_not_reachBounded",
+      "runner_ruleList_not_reachBounded",
+      "runner_never_halts",
+      "writeOne",
+      "writeOne_halts",
+      "writeOne_irreducible",
+      "halts_iff_needs_rep",
+      "step_bwd_needs_rep",
+      "ruleList_needs_cover",
+      "ruleList_needs_state_cover",
+      "rep_unique_not_eq"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/TuringRewriting.lean at sha256 d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/TuringRewriting.lean",
+        "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970"
+      }
+    ]
+  },
+  "current_contract": "31f688b24f14510e8c5f6982d4ee85b4a3e4cf81c11e39c0a8d7c9143489f45f",
+  "current_scoring": "669a508ea2bb0f7d94130c0495238a7f9a29ae54b6fff36497b86ee0555ab6c5",
+  "contract_history": [
+    {
+      "sha256": "31f688b24f14510e8c5f6982d4ee85b4a3e4cf81c11e39c0a8d7c9143489f45f",
+      "bytes": 2739,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/TuringRewriting.lean",
+          "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:TuringRewriting",
+        "symbols": [
+          "Stmt",
+          "Machine",
+          "Cfg",
+          "step",
+          "Reaches",
+          "Halts",
+          "BlankEq",
+          "CfgEq",
+          "BlankEq.rfl_of",
+          "BlankEq.symm_of",
+          "BlankEq.trans_of",
+          "BlankEq.cons",
+          "BlankEq.headD_tail",
+          "CfgEq.rfl_of",
+          "CfgEq.symm_of",
+          "CfgEq.trans_of",
+          "blankEq_equivalence",
+          "cfgEq_equivalence",
+          "blankEq_pad",
+          "blankEq_least",
+          "step_congr",
+          "step_congr_none",
+          "reaches_congr",
+          "halts_congr",
+          "Sym",
+          "cfgWord",
+          "Rep",
+          "NoSt",
+          "noSt_map_sym",
+          "noSt_prefix",
+          "noSt_suffix",
+          "split_st",
+          "cfgWord_eq",
+          "map_sym_inj",
+          "cfgWord_injective",
+          "rep_exists",
+          "rep_unique",
+          "rep_congr",
+          "Rules",
+          "word_step_fwd",
+          "snoc_inj",
+          "prefix_snoc",
+          "word_step_bwd",
+          "word_step_deterministic",
+          "step_fwd",
+          "step_bwd",
+          "irreducible_iff_halted",
+          "reaches_fwd",
+          "reach_bwd",
+          "halts_iff",
+          "allMarks",
+          "allMarks_length",
+          "mem_allMarks",
+          "nodup_map_of_inj",
+          "allMarks_nodup",
+          "rulesAt",
+          "ruleList",
+          "mem_ruleList_sound",
+          "mem_ruleList_complete",
+          "inRules_ruleList_iff",
+          "step_mono",
+          "reach_mono",
+          "reach_ruleList_iff",
+          "runner",
+          "runnerCfg",
+          "runnerWord_length",
+          "runner_cfg_step",
+          "runner_step",
+          "runner_reach",
+          "runner_unbounded",
+          "ReachBounded",
+          "runner_not_reachBounded",
+          "runner_ruleList_not_reachBounded",
+          "runner_never_halts",
+          "writeOne",
+          "writeOne_halts",
+          "writeOne_irreducible",
+          "halts_iff_needs_rep",
+          "step_bwd_needs_rep",
+          "ruleList_needs_cover",
+          "ruleList_needs_state_cover",
+          "rep_unique_not_eq"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/TuringRewriting.lean at sha256 d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/TuringRewriting.lean",
+            "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/TuringRewriting.lean\",\n    \"sha256\": \"d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:TuringRewriting\",\n  \"symbols\": [\n    \"Stmt\",\n    \"Machine\",\n    \"Cfg\",\n    \"step\",\n    \"Reaches\",\n    \"Halts\",\n    \"BlankEq\",\n    \"CfgEq\",\n    \"BlankEq.rfl_of\",\n    \"BlankEq.symm_of\",\n    \"BlankEq.trans_of\",\n    \"BlankEq.cons\",\n    \"BlankEq.headD_tail\",\n    \"CfgEq.rfl_of\",\n    \"CfgEq.symm_of\",\n    \"CfgEq.trans_of\",\n    \"blankEq_equivalence\",\n    \"cfgEq_equivalence\",\n    \"blankEq_pad\",\n    \"blankEq_least\",\n    \"step_congr\",\n    \"step_congr_none\",\n    \"reaches_congr\",\n    \"halts_congr\",\n    \"Sym\",\n    \"cfgWord\",\n    \"Rep\",\n    \"NoSt\",\n    \"noSt_map_sym\",\n    \"noSt_prefix\",\n    \"noSt_suffix\",\n    \"split_st\",\n    \"cfgWord_eq\",\n    \"map_sym_inj\",\n    \"cfgWord_injective\",\n    \"rep_exists\",\n    \"rep_unique\",\n    \"rep_congr\",\n    \"Rules\",\n    \"word_step_fwd\",\n    \"snoc_inj\",\n    \"prefix_snoc\",\n    \"word_step_bwd\",\n    \"word_step_deterministic\",\n    \"step_fwd\",\n    \"step_bwd\",\n    \"irreducible_iff_halted\",\n    \"reaches_fwd\",\n    \"reach_bwd\",\n    \"halts_iff\",\n    \"allMarks\",\n    \"allMarks_length\",\n    \"mem_allMarks\",\n    \"nodup_map_of_inj\",\n    \"allMarks_nodup\",\n    \"rulesAt\",\n    \"ruleList\",\n    \"mem_ruleList_sound\",\n    \"mem_ruleList_complete\",\n    \"inRules_ruleList_iff\",\n    \"step_mono\",\n    \"reach_mono\",\n    \"reach_ruleList_iff\",\n    \"runner\",\n    \"runnerCfg\",\n    \"runnerWord_length\",\n    \"runner_cfg_step\",\n    \"runner_step\",\n    \"runner_reach\",\n    \"runner_unbounded\",\n    \"ReachBounded\",\n    \"runner_not_reachBounded\",\n    \"runner_ruleList_not_reachBounded\",\n    \"runner_never_halts\",\n    \"writeOne\",\n    \"writeOne_halts\",\n    \"writeOne_irreducible\",\n    \"halts_iff_needs_rep\",\n    \"step_bwd_needs_rep\",\n    \"ruleList_needs_cover\",\n    \"ruleList_needs_state_cover\",\n    \"rep_unique_not_eq\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/TuringRewriting.lean at sha256 d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/TuringRewriting.lean\",\n      \"sha256\": \"d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/TuringRewriting.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "669a508ea2bb0f7d94130c0495238a7f9a29ae54b6fff36497b86ee0555ab6c5",
+      "bytes": 1161,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/TuringRewriting.lean",
+          "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 873,
+          "size_bytes": 38689,
+          "theorem_count": 62,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 82
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/TuringRewriting.lean",
+            "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/TuringRewriting.lean\",\n    \"sha256\": \"d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 873,\n    \"size_bytes\": 38689,\n    \"theorem_count\": 62,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 82\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/TuringRewriting.lean\",\n      \"sha256\": \"d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/TuringRewriting.lean"
+      ]
+    }
+  ]
+}

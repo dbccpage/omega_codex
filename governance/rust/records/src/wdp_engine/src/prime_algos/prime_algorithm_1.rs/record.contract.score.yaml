@@ -1,0 +1,178 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_1.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_1.rs",
+      "sha256": "f063b7bce568858575b0ce316eaebfa0c849cfd4d7f2d04b39b28b791830ff3f"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-prime_algos-prime_algorithm_1.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "PRIME-ALGORITHM-001 — intake and inter-carrier transport soundness. Canonical source: `research/omega_engine_prime_algos/` §1, which assigns Prime 001 to *\"intake and inter-carrier transport s...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LossLedger",
+      "TransportStatus",
+      "TransportRefusal",
+      "TransportedPacket",
+      "transport",
+      "AUTHORITY_EFFECT",
+      "empty",
+      "booked",
+      "scope",
+      "is_sound",
+      "is_empty",
+      "total_lost",
+      "entries",
+      "commit",
+      "fmt",
+      "from_carrier",
+      "to_carrier",
+      "payload",
+      "ledger",
+      "status",
+      "h",
+      "test_scope",
+      "translation_does_not_confer_validity",
+      "transport_succeeds_for_both_source_statuses_and_upgrades_neither",
+      "an_unsound_ledger_refuses",
+      "a_blank_loss_key_is_unsound",
+      "transport_to_the_same_carrier_refuses",
+      "transport_with_mismatched_ledger_carrier_refuses",
+      "an_empty_ledger_is_a_claim_not_an_absence",
+      "a_booked_ledger_reports_its_total",
+      "distinct_ledgers_commit_distinctly",
+      "soundness_is_committed",
+      "display_never_panics_on_hostile_keys",
+      "authority_effect_is_none"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1996,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_1.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_1.rs\",\n    \"sha256\": \"f063b7bce568858575b0ce316eaebfa0c849cfd4d7f2d04b39b28b791830ff3f\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-prime_algos-prime_algorithm_1.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"PRIME-ALGORITHM-001 — intake and inter-carrier transport soundness. Canonical source: `research/omega_engine_prime_algos/` §1, which assigns Prime 001 to *\\\"intake and inter-carrier transport s...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LossLedger\",\n    \"TransportStatus\",\n    \"TransportRefusal\",\n    \"TransportedPacket\",\n    \"transport\",\n    \"AUTHORITY_EFFECT\",\n    \"empty\",\n    \"booked\",\n    \"scope\",\n    \"is_sound\",\n    \"is_empty\",\n    \"total_lost\",\n    \"entries\",\n    \"commit\",\n    \"fmt\",\n    \"from_carrier\",\n    \"to_carrier\",\n    \"payload\",\n    \"ledger\",\n    \"status\",\n    \"h\",\n    \"test_scope\",\n    \"translation_does_not_confer_validity\",\n    \"transport_succeeds_for_both_source_statuses_and_upgrades_neither\",\n    \"an_unsound_ledger_refuses\",\n    \"a_blank_loss_key_is_unsound\",\n    \"transport_to_the_same_carrier_refuses\",\n    \"transport_with_mismatched_ledger_carrier_refuses\",\n    \"an_empty_ledger_is_a_claim_not_an_absence\",\n    \"a_booked_ledger_reports_its_total\",\n    \"distinct_ledgers_commit_distinctly\",\n    \"soundness_is_committed\",\n    \"display_never_panics_on_hostile_keys\",\n    \"authority_effect_is_none\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_1.rs",
+          "sha256": "f063b7bce568858575b0ce316eaebfa0c849cfd4d7f2d04b39b28b791830ff3f"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-prime_algos-prime_algorithm_1.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "PRIME-ALGORITHM-001 — intake and inter-carrier transport soundness. Canonical source: `research/omega_engine_prime_algos/` §1, which assigns Prime 001 to *\"intake and inter-carrier transport s...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LossLedger",
+          "TransportStatus",
+          "TransportRefusal",
+          "TransportedPacket",
+          "transport",
+          "AUTHORITY_EFFECT",
+          "empty",
+          "booked",
+          "scope",
+          "is_sound",
+          "is_empty",
+          "total_lost",
+          "entries",
+          "commit",
+          "fmt",
+          "from_carrier",
+          "to_carrier",
+          "payload",
+          "ledger",
+          "status",
+          "h",
+          "test_scope",
+          "translation_does_not_confer_validity",
+          "transport_succeeds_for_both_source_statuses_and_upgrades_neither",
+          "an_unsound_ledger_refuses",
+          "a_blank_loss_key_is_unsound",
+          "transport_to_the_same_carrier_refuses",
+          "transport_with_mismatched_ledger_carrier_refuses",
+          "an_empty_ledger_is_a_claim_not_an_absence",
+          "a_booked_ledger_reports_its_total",
+          "distinct_ledgers_commit_distinctly",
+          "soundness_is_committed",
+          "display_never_panics_on_hostile_keys",
+          "authority_effect_is_none"
+        ]
+      },
+      "sha256": "fa668820aa2443785a3ab4510d63ba0381e226908d446b61dee2c33b644eba82"
+    }
+  ],
+  "current_contract": "fa668820aa2443785a3ab4510d63ba0381e226908d446b61dee2c33b644eba82",
+  "current_scoring": "fead9b36c4dc24547982e0af53585655711a325642412e511f848989e84c7945",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1522,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_1.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_1.rs\",\n    \"sha256\": \"f063b7bce568858575b0ce316eaebfa0c849cfd4d7f2d04b39b28b791830ff3f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=12 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=9, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_1.rs\",\n      \"sha256\": \"f063b7bce568858575b0ce316eaebfa0c849cfd4d7f2d04b39b28b791830ff3f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_1.rs",
+          "sha256": "f063b7bce568858575b0ce316eaebfa0c849cfd4d7f2d04b39b28b791830ff3f"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=12 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=9, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_1.rs",
+            "sha256": "f063b7bce568858575b0ce316eaebfa0c849cfd4d7f2d04b39b28b791830ff3f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "fead9b36c4dc24547982e0af53585655711a325642412e511f848989e84c7945"
+    }
+  ]
+}

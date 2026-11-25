@@ -1,0 +1,136 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/homology/src/tfqm/witness.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/homology/src/tfqm/witness.rs",
+      "sha256": "87ec6514d3447d1f5eb8e2a2d652c3110c594f2ba77a1a7451faa647a6e565fa"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_homology:src:homology:src:tfqm:witness.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/homology/src/tfqm/witness.rs and live SHA-256 87ec6514d3447d1f5eb8e2a2d652c3110c594f2ba77a1a7451faa647a6e565fa.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Stored computation receipts. AuthorityEffect: None. These records store fields; their constructors do not check a theorem. The chain/cochain producers create their receipts after checking the law. Other receipt kinds require a trusted produ",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ChainComplexWitness",
+      "CochainComplexWitness",
+      "BoundaryZeroWitness",
+      "CoboundaryZeroWitness",
+      "CycleWitness",
+      "CocycleWitness",
+      "HomologyWitness",
+      "CohomologyWitness"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1378,
+      "original_paths": [
+        "code/rust/src/homology/src/tfqm/witness.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/homology/src/tfqm/witness.rs\",\n    \"sha256\": \"87ec6514d3447d1f5eb8e2a2d652c3110c594f2ba77a1a7451faa647a6e565fa\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_homology:src:homology:src:tfqm:witness.rs\",\n  \"purpose\": \"Stored computation receipts. AuthorityEffect: None. These records store fields; their constructors do not check a theorem. The chain/cochain producers create their receipts after checking the law. Other receipt kinds require a trusted produ\",\n  \"symbols\": [\n    \"ChainComplexWitness\",\n    \"CochainComplexWitness\",\n    \"BoundaryZeroWitness\",\n    \"CoboundaryZeroWitness\",\n    \"CycleWitness\",\n    \"CocycleWitness\",\n    \"HomologyWitness\",\n    \"CohomologyWitness\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/homology/src/tfqm/witness.rs and live SHA-256 87ec6514d3447d1f5eb8e2a2d652c3110c594f2ba77a1a7451faa647a6e565fa.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/homology/src/tfqm/witness.rs",
+          "sha256": "87ec6514d3447d1f5eb8e2a2d652c3110c594f2ba77a1a7451faa647a6e565fa"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_homology:src:homology:src:tfqm:witness.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/homology/src/tfqm/witness.rs and live SHA-256 87ec6514d3447d1f5eb8e2a2d652c3110c594f2ba77a1a7451faa647a6e565fa.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Stored computation receipts. AuthorityEffect: None. These records store fields; their constructors do not check a theorem. The chain/cochain producers create their receipts after checking the law. Other receipt kinds require a trusted produ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ChainComplexWitness",
+          "CochainComplexWitness",
+          "BoundaryZeroWitness",
+          "CoboundaryZeroWitness",
+          "CycleWitness",
+          "CocycleWitness",
+          "HomologyWitness",
+          "CohomologyWitness"
+        ]
+      },
+      "sha256": "18a9e8f5a1a4119f1af077f97780062483d75628a39e8f8c213c96bf76d54d48"
+    }
+  ],
+  "current_contract": "18a9e8f5a1a4119f1af077f97780062483d75628a39e8f8c213c96bf76d54d48",
+  "current_scoring": "38b8c8088ef510b3b7399a137c503380718a0d462f457926cda346ba4e725371",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1816,
+      "original_paths": [
+        "code/rust/src/homology/src/tfqm/witness.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/homology/src/tfqm/witness.rs\",\n    \"sha256\": \"87ec6514d3447d1f5eb8e2a2d652c3110c594f2ba77a1a7451faa647a6e565fa\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_homology:src:homology:src:tfqm:witness.rs, AuthorityEffect=None, and 8 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 188,\n    \"file_total_ccn\": 6,\n    \"file_max_ccn\": 1,\n    \"cognitive_upper_bound\": 0,\n    \"max_nesting\": 0,\n    \"method_count\": 10\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/homology/src/tfqm/witness.rs\",\n      \"sha256\": \"87ec6514d3447d1f5eb8e2a2d652c3110c594f2ba77a1a7451faa647a6e565fa\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/homology/src/tfqm/witness.rs",
+          "sha256": "87ec6514d3447d1f5eb8e2a2d652c3110c594f2ba77a1a7451faa647a6e565fa"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_homology:src:homology:src:tfqm:witness.rs, AuthorityEffect=None, and 8 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/homology/src/tfqm/witness.rs",
+            "sha256": "87ec6514d3447d1f5eb8e2a2d652c3110c594f2ba77a1a7451faa647a6e565fa"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 1,
+          "file_nloc": 188,
+          "file_total_ccn": 6,
+          "max_nesting": 0,
+          "method_count": 10
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "38b8c8088ef510b3b7399a137c503380718a0d462f457926cda346ba4e725371"
+    }
+  ]
+}

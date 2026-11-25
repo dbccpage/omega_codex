@@ -1,0 +1,158 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/peel_one_form.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/peel_one_form.rs",
+      "sha256": "c6f63ebe8c5898e68b2977eb3e4790b4cc28921125874fbc1940e34a9a057886"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-peel_one_form.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-11000. Peel one form: find a rank-`k` linear map that makes a cubic Boolean polynomial quadratic on every fibre, or report that none exists. Lean module mirrored: `Computation.PeelOneForm`...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_VARS",
+      "Form3",
+      "row_basis",
+      "rank",
+      "annihilator",
+      "branch_bound",
+      "drop_bit",
+      "from_cubic_monomials",
+      "dim",
+      "eval",
+      "is_zero",
+      "is_null_on",
+      "contraction",
+      "radical",
+      "restrict_to_kernel",
+      "ambient_basis",
+      "lift",
+      "solve",
+      "sample_generic",
+      "rejects_invalid_monomials",
+      "one_monomial_needs_exactly_one_form",
+      "branch_bound_values"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1497,
+      "original_paths": [
+        "code/rust/src/spine/information/peel_one_form.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/peel_one_form.rs\",\n    \"sha256\": \"c6f63ebe8c5898e68b2977eb3e4790b4cc28921125874fbc1940e34a9a057886\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-peel_one_form.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-11000. Peel one form: find a rank-`k` linear map that makes a cubic Boolean polynomial quadratic on every fibre, or report that none exists. Lean module mirrored: `Computation.PeelOneForm`...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_VARS\",\n    \"Form3\",\n    \"row_basis\",\n    \"rank\",\n    \"annihilator\",\n    \"branch_bound\",\n    \"drop_bit\",\n    \"from_cubic_monomials\",\n    \"dim\",\n    \"eval\",\n    \"is_zero\",\n    \"is_null_on\",\n    \"contraction\",\n    \"radical\",\n    \"restrict_to_kernel\",\n    \"ambient_basis\",\n    \"lift\",\n    \"solve\",\n    \"sample_generic\",\n    \"rejects_invalid_monomials\",\n    \"one_monomial_needs_exactly_one_form\",\n    \"branch_bound_values\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/peel_one_form.rs",
+          "sha256": "c6f63ebe8c5898e68b2977eb3e4790b4cc28921125874fbc1940e34a9a057886"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-peel_one_form.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-11000. Peel one form: find a rank-`k` linear map that makes a cubic Boolean polynomial quadratic on every fibre, or report that none exists. Lean module mirrored: `Computation.PeelOneForm`...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_VARS",
+          "Form3",
+          "row_basis",
+          "rank",
+          "annihilator",
+          "branch_bound",
+          "drop_bit",
+          "from_cubic_monomials",
+          "dim",
+          "eval",
+          "is_zero",
+          "is_null_on",
+          "contraction",
+          "radical",
+          "restrict_to_kernel",
+          "ambient_basis",
+          "lift",
+          "solve",
+          "sample_generic",
+          "rejects_invalid_monomials",
+          "one_monomial_needs_exactly_one_form",
+          "branch_bound_values"
+        ]
+      },
+      "sha256": "3377ff849b53cbf3e030d645d0330dbc06d2e295944f69bf1b3c471ac31bbef5"
+    }
+  ],
+  "current_contract": "3377ff849b53cbf3e030d645d0330dbc06d2e295944f69bf1b3c471ac31bbef5",
+  "current_scoring": "bf4651f8206fb05f109e391cde4fab00c8e1363fb6de8957254faedfe25a3545",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1672,
+      "original_paths": [
+        "code/rust/src/spine/information/peel_one_form.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/peel_one_form.rs\",\n    \"sha256\": \"c6f63ebe8c5898e68b2977eb3e4790b4cc28921125874fbc1940e34a9a057886\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=11; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=156, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/peel_one_form.rs\",\n      \"sha256\": \"c6f63ebe8c5898e68b2977eb3e4790b4cc28921125874fbc1940e34a9a057886\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_peel_one_form.rs\",\n      \"sha256\": \"f8d271d20818bc27c74199dc32f78089fe28faaa81c781e84d09b3da96e8612e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/peel_one_form.rs",
+          "sha256": "c6f63ebe8c5898e68b2977eb3e4790b4cc28921125874fbc1940e34a9a057886"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=11; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=156, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/peel_one_form.rs",
+            "sha256": "c6f63ebe8c5898e68b2977eb3e4790b4cc28921125874fbc1940e34a9a057886"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_peel_one_form.rs",
+            "sha256": "f8d271d20818bc27c74199dc32f78089fe28faaa81c781e84d09b3da96e8612e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "bf4651f8206fb05f109e391cde4fab00c8e1363fb6de8957254faedfe25a3545"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/lib.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/lib.rs",
+      "sha256": "b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_codex_kernels:code-rust-src-lib.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Hermetic zero-float Rust kernels for the Witnessed Difference Programme (WDP) and Projection Obstruction (PO) calculus. All arithmetic is exact over `i128` and reduced rational pairs `ExactRat...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "gcd_u128",
+      "gcd_i128",
+      "u128_mul_wide",
+      "i128_mul_wide",
+      "ExactRat",
+      "DirectedEdge",
+      "OrientedTriangle",
+      "FiniteComplex2D",
+      "DualCirculationWitness",
+      "FourStateTable",
+      "PrimeTriadResidue",
+      "LedgerEvent",
+      "ReplayReceipt",
+      "replay_admission_ledger",
+      "wdp",
+      "po",
+      "gauge_selection",
+      "wdp_genesis_bridges",
+      "wdp_quantum_supplements",
+      "wdp_standalone_calculi",
+      "comparison_propagation",
+      "spine",
+      "presentation",
+      "lggr_recovery",
+      "reconstruction_certificate",
+      "num",
+      "den",
+      "new_reduced",
+      "new",
+      "from_int",
+      "zero",
+      "one",
+      "checked_abs",
+      "abs",
+      "checked_add",
+      "checked_sub",
+      "checked_mul",
+      "checked_div",
+      "add",
+      "sub",
+      "mul",
+      "div",
+      "partial_cmp",
+      "cmp",
+      "fmt",
+      "coboundary_d0",
+      "coboundary_d1",
+      "weighted_l1_residual",
+      "certify_lower_bound",
+      "total_mass",
+      "marginal_x",
+      "marginal_y",
+      "parity_correlator",
+      "checked_project_one_local",
+      "project_one_local",
+      "encode",
+      "decode_mod30"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2132,
+      "original_paths": [
+        "code/rust/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lib.rs\",\n    \"sha256\": \"b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_codex_kernels:code-rust-src-lib.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Hermetic zero-float Rust kernels for the Witnessed Difference Programme (WDP) and Projection Obstruction (PO) calculus. All arithmetic is exact over `i128` and reduced rational pairs `ExactRat...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"gcd_u128\",\n    \"gcd_i128\",\n    \"u128_mul_wide\",\n    \"i128_mul_wide\",\n    \"ExactRat\",\n    \"DirectedEdge\",\n    \"OrientedTriangle\",\n    \"FiniteComplex2D\",\n    \"DualCirculationWitness\",\n    \"FourStateTable\",\n    \"PrimeTriadResidue\",\n    \"LedgerEvent\",\n    \"ReplayReceipt\",\n    \"replay_admission_ledger\",\n    \"wdp\",\n    \"po\",\n    \"gauge_selection\",\n    \"wdp_genesis_bridges\",\n    \"wdp_quantum_supplements\",\n    \"wdp_standalone_calculi\",\n    \"comparison_propagation\",\n    \"spine\",\n    \"presentation\",\n    \"lggr_recovery\",\n    \"reconstruction_certificate\",\n    \"num\",\n    \"den\",\n    \"new_reduced\",\n    \"new\",\n    \"from_int\",\n    \"zero\",\n    \"one\",\n    \"checked_abs\",\n    \"abs\",\n    \"checked_add\",\n    \"checked_sub\",\n    \"checked_mul\",\n    \"checked_div\",\n    \"add\",\n    \"sub\",\n    \"mul\",\n    \"div\",\n    \"partial_cmp\",\n    \"cmp\",\n    \"fmt\",\n    \"coboundary_d0\",\n    \"coboundary_d1\",\n    \"weighted_l1_residual\",\n    \"certify_lower_bound\",\n    \"total_mass\",\n    \"marginal_x\",\n    \"marginal_y\",\n    \"parity_correlator\",\n    \"checked_project_one_local\",\n    \"project_one_local\",\n    \"encode\",\n    \"decode_mod30\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lib.rs",
+          "sha256": "b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_codex_kernels:code-rust-src-lib.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Hermetic zero-float Rust kernels for the Witnessed Difference Programme (WDP) and Projection Obstruction (PO) calculus. All arithmetic is exact over `i128` and reduced rational pairs `ExactRat...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "gcd_u128",
+          "gcd_i128",
+          "u128_mul_wide",
+          "i128_mul_wide",
+          "ExactRat",
+          "DirectedEdge",
+          "OrientedTriangle",
+          "FiniteComplex2D",
+          "DualCirculationWitness",
+          "FourStateTable",
+          "PrimeTriadResidue",
+          "LedgerEvent",
+          "ReplayReceipt",
+          "replay_admission_ledger",
+          "wdp",
+          "po",
+          "gauge_selection",
+          "wdp_genesis_bridges",
+          "wdp_quantum_supplements",
+          "wdp_standalone_calculi",
+          "comparison_propagation",
+          "spine",
+          "presentation",
+          "lggr_recovery",
+          "reconstruction_certificate",
+          "num",
+          "den",
+          "new_reduced",
+          "new",
+          "from_int",
+          "zero",
+          "one",
+          "checked_abs",
+          "abs",
+          "checked_add",
+          "checked_sub",
+          "checked_mul",
+          "checked_div",
+          "add",
+          "sub",
+          "mul",
+          "div",
+          "partial_cmp",
+          "cmp",
+          "fmt",
+          "coboundary_d0",
+          "coboundary_d1",
+          "weighted_l1_residual",
+          "certify_lower_bound",
+          "total_mass",
+          "marginal_x",
+          "marginal_y",
+          "parity_correlator",
+          "checked_project_one_local",
+          "project_one_local",
+          "encode",
+          "decode_mod30"
+        ]
+      },
+      "sha256": "680e87e57cc82164d202855dd005414fb5e8d9c6228aecab86aa86b7221e6b3c"
+    }
+  ],
+  "current_contract": "680e87e57cc82164d202855dd005414fb5e8d9c6228aecab86aa86b7221e6b3c",
+  "current_scoring": "eeabdbf197bf4e2890b5a5b95a890e5e5dec7af81c25d6b741f2f20eaed30ba8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 4303,
+      "original_paths": [
+        "code/rust/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lib.rs\",\n    \"sha256\": \"b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Non-test Rust source contains prod_unwrap_count=1, prod_panic_count=0 (SCORING.md s3.3 E).\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=63; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=92, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/cw_atlas_spine.rs\",\n      \"sha256\": \"334d6952fac0e34db1f0739d40ef79ca5422481793a03d5f8b2485a7e6f87dc0\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_cochain_boundary.rs\",\n      \"sha256\": \"1d5ba08d4d580b67b0b2d0e10bdbf46d6997e6709b28a17412edaa43ff33ffde\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_code_arena.rs\",\n      \"sha256\": \"e61e3a79c906e8e175e991752a1b78e2ef4d4c53a303bb8541cce2053c472297\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_deficiency_lp.rs\",\n      \"sha256\": \"a65041a4d779e3f0f9ebbf268b5418cb3ea190b5cd23690fdc1cbd5117c47dce\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_divergence.rs\",\n      \"sha256\": \"302950dafb987a28ec23651a9de37f2bb2db53604474d7c89f651852f45d28bf\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_guarded_query.rs\",\n      \"sha256\": \"069a16fde6b5c5ebbce07559c102b695f5e6be825834a9e404f2250a1d13a8d9\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_paper000.rs\",\n      \"sha256\": \"479502ef51b500e74ce6169707a73bd4bf3fb3a94c9417414d3e83d05d44e07c\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_paper001.rs\",\n      \"sha256\": \"02170f3d7b4d5085553b10460a6e120b3c9837776676b743fb102128d5f9a17f\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_paper002.rs\",\n      \"sha256\": \"6a3e3b56f862081c392da6b6b09fac3e9c1fbbf7fc53164cd8acb8814c68b310\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_paper003.rs\",\n      \"sha256\": \"794efa11b3dbb9574e24f4065ef3935b2331efe75465a5b3bec47f621851a846\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_papers004.rs\",\n      \"sha256\": \"7477d880f2ef55dc0683847ec6c6081a8b9562a6b692eb4e5e86de97888e5129\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_papers009.rs\",\n      \"sha256\": \"d2945bf5a6e9ae80ad8eaf121a6a39be001256c39a4d53bc6be50d238cd36a59\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_probabilistic_gluing.rs\",\n      \"sha256\": \"b28bc0fa377b21c96df502b73b703d602544a3a828aff7c03f6b4a841bdd734c\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_report_fibers.rs\",\n      \"sha256\": \"3ddc24b6a7362f90a3934cc077d8944fa27d98afb619c7b256e9c68192a32720\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_research_dossiers.rs\",\n      \"sha256\": \"e4353e7490f11a01d6a7061516df6472cf8fb96ac3e204d0c4c7296c7893c9e2\"\n    },\n    {\n      \"path\": \"code/rust/tests/cw_synthetic_trials.rs\",\n      \"sha256\": \"56f434898e8b1b23c49ab118a147df9bd32202dafc6120eee547a688a5b7b3b0\"\n    },\n    {\n      \"path\": \"code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs\",\n      \"sha256\": \"c62757d9bfe7116f4d631d9b9e362146746b4a30a0d7646e33a86cac50a95d4e\"\n    },\n    {\n      \"path\": \"code/rust/tests/integration/test_wdp_po_integration.rs\",\n      \"sha256\": \"1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95\"\n    },\n    {\n      \"path\": \"code/rust/tests/mutation/test_adversarial_mutations.rs\",\n      \"sha256\": \"e04aa65b929ef3fa9931b73a9839ad13bff040163d6848c129e276748c9e83fb\"\n    },\n    {\n      \"path\": \"code/rust/tests/unit/test_kernels_unit.rs\",\n      \"sha256\": \"a75241af9251a57f59111ad725d1f9649796dfa8271b405521c5c189575b7ec9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lib.rs",
+          "sha256": "b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Non-test Rust source contains prod_unwrap_count=1, prod_panic_count=0 (SCORING.md s3.3 E).",
+          "G4": "M1 static test inventory records own=0 and attributed_external=63; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=92, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/cw_atlas_spine.rs",
+            "sha256": "334d6952fac0e34db1f0739d40ef79ca5422481793a03d5f8b2485a7e6f87dc0"
+          },
+          {
+            "path": "code/rust/tests/cw_cochain_boundary.rs",
+            "sha256": "1d5ba08d4d580b67b0b2d0e10bdbf46d6997e6709b28a17412edaa43ff33ffde"
+          },
+          {
+            "path": "code/rust/tests/cw_code_arena.rs",
+            "sha256": "e61e3a79c906e8e175e991752a1b78e2ef4d4c53a303bb8541cce2053c472297"
+          },
+          {
+            "path": "code/rust/tests/cw_deficiency_lp.rs",
+            "sha256": "a65041a4d779e3f0f9ebbf268b5418cb3ea190b5cd23690fdc1cbd5117c47dce"
+          },
+          {
+            "path": "code/rust/tests/cw_divergence.rs",
+            "sha256": "302950dafb987a28ec23651a9de37f2bb2db53604474d7c89f651852f45d28bf"
+          },
+          {
+            "path": "code/rust/tests/cw_guarded_query.rs",
+            "sha256": "069a16fde6b5c5ebbce07559c102b695f5e6be825834a9e404f2250a1d13a8d9"
+          },
+          {
+            "path": "code/rust/tests/cw_paper000.rs",
+            "sha256": "479502ef51b500e74ce6169707a73bd4bf3fb3a94c9417414d3e83d05d44e07c"
+          },
+          {
+            "path": "code/rust/tests/cw_paper001.rs",
+            "sha256": "02170f3d7b4d5085553b10460a6e120b3c9837776676b743fb102128d5f9a17f"
+          },
+          {
+            "path": "code/rust/tests/cw_paper002.rs",
+            "sha256": "6a3e3b56f862081c392da6b6b09fac3e9c1fbbf7fc53164cd8acb8814c68b310"
+          },
+          {
+            "path": "code/rust/tests/cw_paper003.rs",
+            "sha256": "794efa11b3dbb9574e24f4065ef3935b2331efe75465a5b3bec47f621851a846"
+          },
+          {
+            "path": "code/rust/tests/cw_papers004.rs",
+            "sha256": "7477d880f2ef55dc0683847ec6c6081a8b9562a6b692eb4e5e86de97888e5129"
+          },
+          {
+            "path": "code/rust/tests/cw_papers009.rs",
+            "sha256": "d2945bf5a6e9ae80ad8eaf121a6a39be001256c39a4d53bc6be50d238cd36a59"
+          },
+          {
+            "path": "code/rust/tests/cw_probabilistic_gluing.rs",
+            "sha256": "b28bc0fa377b21c96df502b73b703d602544a3a828aff7c03f6b4a841bdd734c"
+          },
+          {
+            "path": "code/rust/tests/cw_report_fibers.rs",
+            "sha256": "3ddc24b6a7362f90a3934cc077d8944fa27d98afb619c7b256e9c68192a32720"
+          },
+          {
+            "path": "code/rust/tests/cw_research_dossiers.rs",
+            "sha256": "e4353e7490f11a01d6a7061516df6472cf8fb96ac3e204d0c4c7296c7893c9e2"
+          },
+          {
+            "path": "code/rust/tests/cw_synthetic_trials.rs",
+            "sha256": "56f434898e8b1b23c49ab118a147df9bd32202dafc6120eee547a688a5b7b3b0"
+          },
+          {
+            "path": "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
+            "sha256": "c62757d9bfe7116f4d631d9b9e362146746b4a30a0d7646e33a86cac50a95d4e"
+          },
+          {
+            "path": "code/rust/tests/integration/test_wdp_po_integration.rs",
+            "sha256": "1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95"
+          },
+          {
+            "path": "code/rust/tests/mutation/test_adversarial_mutations.rs",
+            "sha256": "e04aa65b929ef3fa9931b73a9839ad13bff040163d6848c129e276748c9e83fb"
+          },
+          {
+            "path": "code/rust/tests/unit/test_kernels_unit.rs",
+            "sha256": "a75241af9251a57f59111ad725d1f9649796dfa8271b405521c5c189575b7ec9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "eeabdbf197bf4e2890b5a5b95a890e5e5dec7af81c25d6b741f2f20eaed30ba8"
+    }
+  ]
+}

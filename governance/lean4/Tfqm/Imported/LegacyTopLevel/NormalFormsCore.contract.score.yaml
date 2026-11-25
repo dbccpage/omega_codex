@@ -1,0 +1,489 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean",
+      "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:LegacyTopLevel:NormalFormsCore",
+    "symbols": [
+      "Attribute",
+      "Heading",
+      "FunctionalDependency",
+      "CandidateKey",
+      "NormalFormLevel",
+      "is_bcnf_compliant",
+      "is_3nf_compliant",
+      "bcnf_implies_3nf",
+      "TernaryJoinInstanceWitness",
+      "BQNFTerminalRoute",
+      "BQNFState",
+      "bqnf_terminal_routing",
+      "bqnf_zero_defect_preserves",
+      "bqnf_exact_defect_repairs",
+      "NonInvertibleAggregateKind",
+      "PriorityQueueCochain",
+      "NonInvertibleDeletionEvent",
+      "non_invertible_aggregate_repair_routing",
+      "non_destructive_deletion_preserves_extremum",
+      "destructive_deletion_with_cochain_repairs",
+      "destructive_deletion_without_cochain_forces_recompute",
+      "destructive_deletion_with_exhausted_cochain_forces_recompute",
+      "maxL",
+      "eraseFirst",
+      "eraseMax",
+      "extremum2Cochain",
+      "deleteMaxCochain",
+      "scalar_max_fails_quotient_descent",
+      "extremum_cochain_quotient_descent",
+      "QuantileSketchCochain",
+      "QuantileDeletionEvent",
+      "quantile_sketch_repair_routing",
+      "quantile_within_tolerance_repairs",
+      "quantile_exceeding_tolerance_forces_recompute",
+      "empty_quantile_sketch_forces_recompute",
+      "missing_quantile_sketch_forces_recompute",
+      "FreshnessTerminalRoute",
+      "FreshnessPacket",
+      "ObserverSpec",
+      "evaluate_observer_freshness",
+      "is_freshness_authorized",
+      "ObserverLeq",
+      "observer_leq_refl",
+      "observer_leq_trans",
+      "scope_firewall_precedence",
+      "missing_evidence_conservative_invalidation",
+      "sla_budget_step_routing_fresh",
+      "sla_budget_step_routing_stale",
+      "observer_relative_monotonicity",
+      "observer_relativity_asymmetry",
+      "DiscreteCycle4Cochain",
+      "dotProduct4",
+      "d0_cycle4",
+      "harmonic_cycle4",
+      "hodge_orthogonal_decomposition",
+      "bssnf_gauge_transform",
+      "bssnf_gauge_sign_elimination",
+      "MeronPair",
+      "micnf_involutive_cancellation",
+      "ZFNFTerminalRoute"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean at sha256 8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean",
+        "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1645,
+      "original_paths": [
+        "lean4/Imported/LegacyTopLevel/NormalFormsCore.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n    \"sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n      \"sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\",\n  \"subject\": \"lean4/Imported/LegacyTopLevel/NormalFormsCore.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/LegacyTopLevel/NormalFormsCore.lean",
+          "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/Imported/LegacyTopLevel/NormalFormsCore.lean",
+            "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a",
+        "subject": "lean4/Imported/LegacyTopLevel/NormalFormsCore.lean"
+      },
+      "sha256": "1d75476676f86862b1d5f15f11d1d339d735d152a0aa4a02f11323ee0becccff"
+    },
+    {
+      "bytes": 3093,
+      "original_paths": [
+        "lean4/tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n    \"sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n      \"sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean (607 lines, 28138 bytes): 29 theorems/lemmas, 22 defs/abbrevs, 19 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Attribute\",\n    \"Heading\",\n    \"FunctionalDependency\",\n    \"CandidateKey\",\n    \"NormalFormLevel\",\n    \"is_bcnf_compliant\",\n    \"is_3nf_compliant\",\n    \"bcnf_implies_3nf\",\n    \"TernaryJoinInstanceWitness\",\n    \"BQNFTerminalRoute\",\n    \"BQNFState\",\n    \"bqnf_terminal_routing\",\n    \"bqnf_zero_defect_preserves\",\n    \"bqnf_exact_defect_repairs\",\n    \"NonInvertibleAggregateKind\",\n    \"PriorityQueueCochain\",\n    \"NonInvertibleDeletionEvent\",\n    \"non_invertible_aggregate_repair_routing\",\n    \"non_destructive_deletion_preserves_extremum\",\n    \"destructive_deletion_with_cochain_repairs\",\n    \"destructive_deletion_without_cochain_forces_recompute\",\n    \"destructive_deletion_with_exhausted_cochain_forces_recompute\",\n    \"maxL\",\n    \"eraseFirst\",\n    \"eraseMax\",\n    \"extremum2Cochain\",\n    \"deleteMaxCochain\",\n    \"scalar_max_fails_quotient_descent\",\n    \"extremum_cochain_quotient_descent\",\n    \"QuantileSketchCochain\",\n    \"QuantileDeletionEvent\",\n    \"quantile_sketch_repair_routing\",\n    \"quantile_within_tolerance_repairs\",\n    \"quantile_exceeding_tolerance_forces_recompute\",\n    \"empty_quantile_sketch_forces_recompute\",\n    \"missing_quantile_sketch_forces_recompute\",\n    \"FreshnessTerminalRoute\",\n    \"FreshnessPacket\",\n    \"ObserverSpec\",\n    \"evaluate_observer_freshness\",\n    \"is_freshness_authorized\",\n    \"ObserverLeq\",\n    \"observer_leq_refl\",\n    \"observer_leq_trans\",\n    \"scope_firewall_precedence\",\n    \"missing_evidence_conservative_invalidation\",\n    \"sla_budget_step_routing_fresh\",\n    \"sla_budget_step_routing_stale\",\n    \"observer_relative_monotonicity\",\n    \"observer_relativity_asymmetry\",\n    \"DiscreteCycle4Cochain\",\n    \"dotProduct4\",\n    \"d0_cycle4\",\n    \"harmonic_cycle4\",\n    \"hodge_orthogonal_decomposition\",\n    \"bssnf_gauge_transform\",\n    \"bssnf_gauge_sign_elimination\",\n    \"MeronPair\",\n    \"micnf_involutive_cancellation\",\n    \"ZFNFTerminalRoute\",\n    \"zfnf_duality_route\",\n    \"zfnf_rational_duality_gap_zero\",\n    \"zfnf_positive_gap_escalates\",\n    \"observer_linear_map\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean",
+          "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean",
+            "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean (607 lines, 28138 bytes): 29 theorems/lemmas, 22 defs/abbrevs, 19 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Attribute",
+          "Heading",
+          "FunctionalDependency",
+          "CandidateKey",
+          "NormalFormLevel",
+          "is_bcnf_compliant",
+          "is_3nf_compliant",
+          "bcnf_implies_3nf",
+          "TernaryJoinInstanceWitness",
+          "BQNFTerminalRoute",
+          "BQNFState",
+          "bqnf_terminal_routing",
+          "bqnf_zero_defect_preserves",
+          "bqnf_exact_defect_repairs",
+          "NonInvertibleAggregateKind",
+          "PriorityQueueCochain",
+          "NonInvertibleDeletionEvent",
+          "non_invertible_aggregate_repair_routing",
+          "non_destructive_deletion_preserves_extremum",
+          "destructive_deletion_with_cochain_repairs",
+          "destructive_deletion_without_cochain_forces_recompute",
+          "destructive_deletion_with_exhausted_cochain_forces_recompute",
+          "maxL",
+          "eraseFirst",
+          "eraseMax",
+          "extremum2Cochain",
+          "deleteMaxCochain",
+          "scalar_max_fails_quotient_descent",
+          "extremum_cochain_quotient_descent",
+          "QuantileSketchCochain",
+          "QuantileDeletionEvent",
+          "quantile_sketch_repair_routing",
+          "quantile_within_tolerance_repairs",
+          "quantile_exceeding_tolerance_forces_recompute",
+          "empty_quantile_sketch_forces_recompute",
+          "missing_quantile_sketch_forces_recompute",
+          "FreshnessTerminalRoute",
+          "FreshnessPacket",
+          "ObserverSpec",
+          "evaluate_observer_freshness",
+          "is_freshness_authorized",
+          "ObserverLeq",
+          "observer_leq_refl",
+          "observer_leq_trans",
+          "scope_firewall_precedence",
+          "missing_evidence_conservative_invalidation",
+          "sla_budget_step_routing_fresh",
+          "sla_budget_step_routing_stale",
+          "observer_relative_monotonicity",
+          "observer_relativity_asymmetry",
+          "DiscreteCycle4Cochain",
+          "dotProduct4",
+          "d0_cycle4",
+          "harmonic_cycle4",
+          "hodge_orthogonal_decomposition",
+          "bssnf_gauge_transform",
+          "bssnf_gauge_sign_elimination",
+          "MeronPair",
+          "micnf_involutive_cancellation",
+          "ZFNFTerminalRoute",
+          "zfnf_duality_route",
+          "zfnf_rational_duality_gap_zero",
+          "zfnf_positive_gap_escalates",
+          "observer_linear_map"
+        ]
+      },
+      "sha256": "3b990383ebd76b1e8c941224f62a3171b00594fbad9af4397309e1e4e75e510d"
+    },
+    {
+      "sha256": "6bf74c685280d889acb109a71c44b200649f35c84df8929d55dcd636c8f38b52",
+      "bytes": 3022,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean",
+          "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:LegacyTopLevel:NormalFormsCore",
+        "symbols": [
+          "Attribute",
+          "Heading",
+          "FunctionalDependency",
+          "CandidateKey",
+          "NormalFormLevel",
+          "is_bcnf_compliant",
+          "is_3nf_compliant",
+          "bcnf_implies_3nf",
+          "TernaryJoinInstanceWitness",
+          "BQNFTerminalRoute",
+          "BQNFState",
+          "bqnf_terminal_routing",
+          "bqnf_zero_defect_preserves",
+          "bqnf_exact_defect_repairs",
+          "NonInvertibleAggregateKind",
+          "PriorityQueueCochain",
+          "NonInvertibleDeletionEvent",
+          "non_invertible_aggregate_repair_routing",
+          "non_destructive_deletion_preserves_extremum",
+          "destructive_deletion_with_cochain_repairs",
+          "destructive_deletion_without_cochain_forces_recompute",
+          "destructive_deletion_with_exhausted_cochain_forces_recompute",
+          "maxL",
+          "eraseFirst",
+          "eraseMax",
+          "extremum2Cochain",
+          "deleteMaxCochain",
+          "scalar_max_fails_quotient_descent",
+          "extremum_cochain_quotient_descent",
+          "QuantileSketchCochain",
+          "QuantileDeletionEvent",
+          "quantile_sketch_repair_routing",
+          "quantile_within_tolerance_repairs",
+          "quantile_exceeding_tolerance_forces_recompute",
+          "empty_quantile_sketch_forces_recompute",
+          "missing_quantile_sketch_forces_recompute",
+          "FreshnessTerminalRoute",
+          "FreshnessPacket",
+          "ObserverSpec",
+          "evaluate_observer_freshness",
+          "is_freshness_authorized",
+          "ObserverLeq",
+          "observer_leq_refl",
+          "observer_leq_trans",
+          "scope_firewall_precedence",
+          "missing_evidence_conservative_invalidation",
+          "sla_budget_step_routing_fresh",
+          "sla_budget_step_routing_stale",
+          "observer_relative_monotonicity",
+          "observer_relativity_asymmetry",
+          "DiscreteCycle4Cochain",
+          "dotProduct4",
+          "d0_cycle4",
+          "harmonic_cycle4",
+          "hodge_orthogonal_decomposition",
+          "bssnf_gauge_transform",
+          "bssnf_gauge_sign_elimination",
+          "MeronPair",
+          "micnf_involutive_cancellation",
+          "ZFNFTerminalRoute"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean at sha256 8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean",
+            "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n    \"sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Imported:LegacyTopLevel:NormalFormsCore\",\n  \"symbols\": [\n    \"Attribute\",\n    \"Heading\",\n    \"FunctionalDependency\",\n    \"CandidateKey\",\n    \"NormalFormLevel\",\n    \"is_bcnf_compliant\",\n    \"is_3nf_compliant\",\n    \"bcnf_implies_3nf\",\n    \"TernaryJoinInstanceWitness\",\n    \"BQNFTerminalRoute\",\n    \"BQNFState\",\n    \"bqnf_terminal_routing\",\n    \"bqnf_zero_defect_preserves\",\n    \"bqnf_exact_defect_repairs\",\n    \"NonInvertibleAggregateKind\",\n    \"PriorityQueueCochain\",\n    \"NonInvertibleDeletionEvent\",\n    \"non_invertible_aggregate_repair_routing\",\n    \"non_destructive_deletion_preserves_extremum\",\n    \"destructive_deletion_with_cochain_repairs\",\n    \"destructive_deletion_without_cochain_forces_recompute\",\n    \"destructive_deletion_with_exhausted_cochain_forces_recompute\",\n    \"maxL\",\n    \"eraseFirst\",\n    \"eraseMax\",\n    \"extremum2Cochain\",\n    \"deleteMaxCochain\",\n    \"scalar_max_fails_quotient_descent\",\n    \"extremum_cochain_quotient_descent\",\n    \"QuantileSketchCochain\",\n    \"QuantileDeletionEvent\",\n    \"quantile_sketch_repair_routing\",\n    \"quantile_within_tolerance_repairs\",\n    \"quantile_exceeding_tolerance_forces_recompute\",\n    \"empty_quantile_sketch_forces_recompute\",\n    \"missing_quantile_sketch_forces_recompute\",\n    \"FreshnessTerminalRoute\",\n    \"FreshnessPacket\",\n    \"ObserverSpec\",\n    \"evaluate_observer_freshness\",\n    \"is_freshness_authorized\",\n    \"ObserverLeq\",\n    \"observer_leq_refl\",\n    \"observer_leq_trans\",\n    \"scope_firewall_precedence\",\n    \"missing_evidence_conservative_invalidation\",\n    \"sla_budget_step_routing_fresh\",\n    \"sla_budget_step_routing_stale\",\n    \"observer_relative_monotonicity\",\n    \"observer_relativity_asymmetry\",\n    \"DiscreteCycle4Cochain\",\n    \"dotProduct4\",\n    \"d0_cycle4\",\n    \"harmonic_cycle4\",\n    \"hodge_orthogonal_decomposition\",\n    \"bssnf_gauge_transform\",\n    \"bssnf_gauge_sign_elimination\",\n    \"MeronPair\",\n    \"micnf_involutive_cancellation\",\n    \"ZFNFTerminalRoute\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean at sha256 8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n      \"sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean"
+      ]
+    }
+  ],
+  "current_contract": "6bf74c685280d889acb109a71c44b200649f35c84df8929d55dcd636c8f38b52",
+  "current_scoring": "ceb62c5503e62c5be0bc5b8c43fd9d91a47ae30d79ae99f2647216420b125925",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1620,
+      "original_paths": [
+        "lean4/Imported/LegacyTopLevel/NormalFormsCore.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n    \"sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n      \"sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/LegacyTopLevel/NormalFormsCore.lean",
+          "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Imported/LegacyTopLevel/NormalFormsCore.lean",
+            "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "f3aacd56b862a5c467eca4a9064fa8ea276633bb2b19dff896fa009f3216652e"
+    },
+    {
+      "bytes": 1051,
+      "original_paths": [
+        "lean4/tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n    \"sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n      \"sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 22,\n    \"line_count\": 607,\n    \"size_bytes\": 28138,\n    \"sorry_count\": 0,\n    \"struct_count\": 19,\n    \"theorem_count\": 29\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean",
+          "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean",
+            "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 22,
+          "line_count": 607,
+          "size_bytes": 28138,
+          "sorry_count": 0,
+          "struct_count": 19,
+          "theorem_count": 29
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ea442df169cf7cc9847c1956fc266f2f596a4762f764fd3a7ba67aeb41179a6f"
+    },
+    {
+      "sha256": "ceb62c5503e62c5be0bc5b8c43fd9d91a47ae30d79ae99f2647216420b125925",
+      "bytes": 1195,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean",
+          "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 607,
+          "size_bytes": 28138,
+          "theorem_count": 29,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 70
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean",
+            "sha256": "8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n    \"sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 607,\n    \"size_bytes\": 28138,\n    \"theorem_count\": 29,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 70\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean\",\n      \"sha256\": \"8982307891d10d8f5d06226967a753c2a123cc790e3888882ec8993cb0c5512a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Imported/LegacyTopLevel/NormalFormsCore.lean"
+      ]
+    }
+  ]
+}

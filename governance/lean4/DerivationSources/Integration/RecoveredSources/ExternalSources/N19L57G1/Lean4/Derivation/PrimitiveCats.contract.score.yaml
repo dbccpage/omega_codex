@@ -1,0 +1,408 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean",
+      "sha256": "2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:PrimitiveCats",
+    "symbols": [
+      "PtdRel",
+      "Hom",
+      "hom_ext",
+      "idH",
+      "comp",
+      "comp_id",
+      "id_comp",
+      "comp_assoc",
+      "IrreflObj",
+      "SymObj",
+      "d2Obj",
+      "s2Obj",
+      "d2SwapObj",
+      "d2Obj_irrefl",
+      "s2Obj_irrefl",
+      "s2Obj_sym",
+      "d2_not_obj_sym",
+      "Initial",
+      "WeaklyInitial",
+      "weaklyInitial_of_initial",
+      "d2_initial",
+      "d2_initial_irrefl",
+      "d2_map_injective",
+      "d2_map_not_injective_without_irrefl",
+      "s2_initial_sym",
+      "s2_no_hom_to_d2",
+      "s2_not_weakly_initial",
+      "s2_not_initial",
+      "d2Swap_initial",
+      "two_initials_not_identical",
+      "initials_iso",
+      "wideObj",
+      "wideObj_irrefl",
+      "ptd_on_every_larger_carrier",
+      "bigObj",
+      "bigHomA",
+      "bigHomB",
+      "bigHomA_ne_bigHomB",
+      "larger_not_initial",
+      "BoolBijective",
+      "IsRelAuto",
+      "d2_autos",
+      "s2_swap_auto",
+      "s2_id_auto",
+      "not_bijective",
+      "s2_swap_isRelAuto",
+      "not_not_d2_auto",
+      "d2_swap_not_isRelAuto",
+      "pointed_rigid",
+      "bigObj3",
+      "Pres",
+      "PHom",
+      "phom_ext",
+      "pid",
+      "pcomp",
+      "pcomp_pid",
+      "pid_pcomp",
+      "pcomp_assoc",
+      "idPres3",
+      "pres_initial"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean at sha256 2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean",
+        "sha256": "2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103"
+      }
+    ]
+  },
+  "current_contract": "a2cf35b2141d2f10cb45808c1b6b0ba1ee973e95fa1a91b5369f3751cd58f2a9",
+  "current_scoring": "4e29098fe4ab85f3149e8736a022dbf2d5dccadfb2c94f16125264a29d44e9ad",
+  "contract_history": [
+    {
+      "sha256": "dd01b80c262642c628b57855f48b4806d697358a0f8fca87b1a3d0a51f6cea29",
+      "bytes": 2973,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean",
+          "sha256": "2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:PrimitiveCats",
+        "symbols": [
+          "PtdRel",
+          "Hom",
+          "hom_ext",
+          "idH",
+          "comp",
+          "comp_id",
+          "id_comp",
+          "comp_assoc",
+          "IrreflObj",
+          "SymObj",
+          "d2Obj",
+          "s2Obj",
+          "d2SwapObj",
+          "d2Obj_irrefl",
+          "s2Obj_irrefl",
+          "s2Obj_sym",
+          "d2_not_obj_sym",
+          "Initial",
+          "WeaklyInitial",
+          "weaklyInitial_of_initial",
+          "d2_initial",
+          "d2_initial_irrefl",
+          "d2_map_injective",
+          "d2_map_not_injective_without_irrefl",
+          "s2_initial_sym",
+          "s2_no_hom_to_d2",
+          "s2_not_weakly_initial",
+          "s2_not_initial",
+          "d2Swap_initial",
+          "two_initials_not_identical",
+          "initials_iso",
+          "wideObj",
+          "wideObj_irrefl",
+          "ptd_on_every_larger_carrier",
+          "bigObj",
+          "bigHomA",
+          "bigHomB",
+          "bigHomA_ne_bigHomB",
+          "larger_not_initial",
+          "BoolBijective",
+          "IsRelAuto",
+          "d2_autos",
+          "s2_swap_auto",
+          "s2_id_auto",
+          "not_bijective",
+          "s2_swap_isRelAuto",
+          "not_not_d2_auto",
+          "d2_swap_not_isRelAuto",
+          "pointed_rigid",
+          "bigObj3",
+          "Pres",
+          "PHom",
+          "phom_ext",
+          "pid",
+          "pcomp",
+          "pcomp_pid",
+          "pid_pcomp",
+          "pcomp_assoc",
+          "idPres3",
+          "pres_initial",
+          "mergeA",
+          "mergeB",
+          "no_phom_mergeA_mergeB",
+          "no_phom_mergeB_mergeA",
+          "no_terminal_pres",
+          "Pres2",
+          "PHom2",
+          "phom2_ext",
+          "idPres2",
+          "swapPres2",
+          "Epi2",
+          "idPres2_epi",
+          "swapPres2_epi",
+          "phom2_unique_of_epi",
+          "phom2_exists_from_id",
+          "phom2_exists_from_swap",
+          "phom2_unique_exists_id",
+          "phom2_unique_exists_swap",
+          "freePres2",
+          "no_terminal_pres2",
+          "catsFindings"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean at sha256 2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean",
+            "sha256": "2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean\",\n    \"sha256\": \"2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:PrimitiveCats\",\n  \"symbols\": [\n    \"PtdRel\",\n    \"Hom\",\n    \"hom_ext\",\n    \"idH\",\n    \"comp\",\n    \"comp_id\",\n    \"id_comp\",\n    \"comp_assoc\",\n    \"IrreflObj\",\n    \"SymObj\",\n    \"d2Obj\",\n    \"s2Obj\",\n    \"d2SwapObj\",\n    \"d2Obj_irrefl\",\n    \"s2Obj_irrefl\",\n    \"s2Obj_sym\",\n    \"d2_not_obj_sym\",\n    \"Initial\",\n    \"WeaklyInitial\",\n    \"weaklyInitial_of_initial\",\n    \"d2_initial\",\n    \"d2_initial_irrefl\",\n    \"d2_map_injective\",\n    \"d2_map_not_injective_without_irrefl\",\n    \"s2_initial_sym\",\n    \"s2_no_hom_to_d2\",\n    \"s2_not_weakly_initial\",\n    \"s2_not_initial\",\n    \"d2Swap_initial\",\n    \"two_initials_not_identical\",\n    \"initials_iso\",\n    \"wideObj\",\n    \"wideObj_irrefl\",\n    \"ptd_on_every_larger_carrier\",\n    \"bigObj\",\n    \"bigHomA\",\n    \"bigHomB\",\n    \"bigHomA_ne_bigHomB\",\n    \"larger_not_initial\",\n    \"BoolBijective\",\n    \"IsRelAuto\",\n    \"d2_autos\",\n    \"s2_swap_auto\",\n    \"s2_id_auto\",\n    \"not_bijective\",\n    \"s2_swap_isRelAuto\",\n    \"not_not_d2_auto\",\n    \"d2_swap_not_isRelAuto\",\n    \"pointed_rigid\",\n    \"bigObj3\",\n    \"Pres\",\n    \"PHom\",\n    \"phom_ext\",\n    \"pid\",\n    \"pcomp\",\n    \"pcomp_pid\",\n    \"pid_pcomp\",\n    \"pcomp_assoc\",\n    \"idPres3\",\n    \"pres_initial\",\n    \"mergeA\",\n    \"mergeB\",\n    \"no_phom_mergeA_mergeB\",\n    \"no_phom_mergeB_mergeA\",\n    \"no_terminal_pres\",\n    \"Pres2\",\n    \"PHom2\",\n    \"phom2_ext\",\n    \"idPres2\",\n    \"swapPres2\",\n    \"Epi2\",\n    \"idPres2_epi\",\n    \"swapPres2_epi\",\n    \"phom2_unique_of_epi\",\n    \"phom2_exists_from_id\",\n    \"phom2_exists_from_swap\",\n    \"phom2_unique_exists_id\",\n    \"phom2_unique_exists_swap\",\n    \"freePres2\",\n    \"no_terminal_pres2\",\n    \"catsFindings\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean at sha256 2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean\",\n      \"sha256\": \"2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean"
+      ]
+    },
+    {
+      "sha256": "a2cf35b2141d2f10cb45808c1b6b0ba1ee973e95fa1a91b5369f3751cd58f2a9",
+      "bytes": 2523,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean",
+          "sha256": "2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:PrimitiveCats",
+        "symbols": [
+          "PtdRel",
+          "Hom",
+          "hom_ext",
+          "idH",
+          "comp",
+          "comp_id",
+          "id_comp",
+          "comp_assoc",
+          "IrreflObj",
+          "SymObj",
+          "d2Obj",
+          "s2Obj",
+          "d2SwapObj",
+          "d2Obj_irrefl",
+          "s2Obj_irrefl",
+          "s2Obj_sym",
+          "d2_not_obj_sym",
+          "Initial",
+          "WeaklyInitial",
+          "weaklyInitial_of_initial",
+          "d2_initial",
+          "d2_initial_irrefl",
+          "d2_map_injective",
+          "d2_map_not_injective_without_irrefl",
+          "s2_initial_sym",
+          "s2_no_hom_to_d2",
+          "s2_not_weakly_initial",
+          "s2_not_initial",
+          "d2Swap_initial",
+          "two_initials_not_identical",
+          "initials_iso",
+          "wideObj",
+          "wideObj_irrefl",
+          "ptd_on_every_larger_carrier",
+          "bigObj",
+          "bigHomA",
+          "bigHomB",
+          "bigHomA_ne_bigHomB",
+          "larger_not_initial",
+          "BoolBijective",
+          "IsRelAuto",
+          "d2_autos",
+          "s2_swap_auto",
+          "s2_id_auto",
+          "not_bijective",
+          "s2_swap_isRelAuto",
+          "not_not_d2_auto",
+          "d2_swap_not_isRelAuto",
+          "pointed_rigid",
+          "bigObj3",
+          "Pres",
+          "PHom",
+          "phom_ext",
+          "pid",
+          "pcomp",
+          "pcomp_pid",
+          "pid_pcomp",
+          "pcomp_assoc",
+          "idPres3",
+          "pres_initial"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean at sha256 2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean",
+            "sha256": "2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean\",\n    \"sha256\": \"2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:PrimitiveCats\",\n  \"symbols\": [\n    \"PtdRel\",\n    \"Hom\",\n    \"hom_ext\",\n    \"idH\",\n    \"comp\",\n    \"comp_id\",\n    \"id_comp\",\n    \"comp_assoc\",\n    \"IrreflObj\",\n    \"SymObj\",\n    \"d2Obj\",\n    \"s2Obj\",\n    \"d2SwapObj\",\n    \"d2Obj_irrefl\",\n    \"s2Obj_irrefl\",\n    \"s2Obj_sym\",\n    \"d2_not_obj_sym\",\n    \"Initial\",\n    \"WeaklyInitial\",\n    \"weaklyInitial_of_initial\",\n    \"d2_initial\",\n    \"d2_initial_irrefl\",\n    \"d2_map_injective\",\n    \"d2_map_not_injective_without_irrefl\",\n    \"s2_initial_sym\",\n    \"s2_no_hom_to_d2\",\n    \"s2_not_weakly_initial\",\n    \"s2_not_initial\",\n    \"d2Swap_initial\",\n    \"two_initials_not_identical\",\n    \"initials_iso\",\n    \"wideObj\",\n    \"wideObj_irrefl\",\n    \"ptd_on_every_larger_carrier\",\n    \"bigObj\",\n    \"bigHomA\",\n    \"bigHomB\",\n    \"bigHomA_ne_bigHomB\",\n    \"larger_not_initial\",\n    \"BoolBijective\",\n    \"IsRelAuto\",\n    \"d2_autos\",\n    \"s2_swap_auto\",\n    \"s2_id_auto\",\n    \"not_bijective\",\n    \"s2_swap_isRelAuto\",\n    \"not_not_d2_auto\",\n    \"d2_swap_not_isRelAuto\",\n    \"pointed_rigid\",\n    \"bigObj3\",\n    \"Pres\",\n    \"PHom\",\n    \"phom_ext\",\n    \"pid\",\n    \"pcomp\",\n    \"pcomp_pid\",\n    \"pid_pcomp\",\n    \"pcomp_assoc\",\n    \"idPres3\",\n    \"pres_initial\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean at sha256 2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean\",\n      \"sha256\": \"2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "90b6be4eb5b3deefcbfe634558a19401745bf920b474a4bbee0fe57306ef4381",
+      "bytes": 1313,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean",
+          "sha256": "2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 721,
+          "size_bytes": 28947,
+          "theorem_count": 49,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 81
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean",
+            "sha256": "2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean\",\n    \"sha256\": \"2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 721,\n    \"size_bytes\": 28947,\n    \"theorem_count\": 49,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 81\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean\",\n      \"sha256\": \"2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean"
+      ]
+    },
+    {
+      "sha256": "4e29098fe4ab85f3149e8736a022dbf2d5dccadfb2c94f16125264a29d44e9ad",
+      "bytes": 1311,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean",
+          "sha256": "2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 721,
+          "size_bytes": 28947,
+          "theorem_count": 49,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 81
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean",
+            "sha256": "2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean\",\n    \"sha256\": \"2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 721,\n    \"size_bytes\": 28947,\n    \"theorem_count\": 49,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 81\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean\",\n      \"sha256\": \"2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean"
+      ]
+    }
+  ]
+}

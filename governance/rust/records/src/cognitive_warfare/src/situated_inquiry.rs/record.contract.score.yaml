@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/situated_inquiry.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/situated_inquiry.rs",
+      "sha256": "f193753f220219e91423abcc6059660f63a0e89561e760a4e282bd6a8ef8b64c"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/situated_inquiry.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:situated_inquiry",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Bounded finite-transition simulations for situated inquiry (Paper 010 `situated_inquiry_check`). The archived heuristic scores were binary floating point. Here every quantity is an exact rational. The logistic proxy is enclosed between exact rational bounds and rounded to six places only when the en",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Result",
+      "logistic_flow_proxy",
+      "run_4e_separation_matrix",
+      "run_flow_vs_task_selection",
+      "run_proxy_pursuit_vs_patience",
+      "run_pedagogy_urgency_and_forcing_checks",
+      "run_situated_inquiry_suite"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1367,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/situated_inquiry.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/situated_inquiry.rs\",\n    \"sha256\": \"f193753f220219e91423abcc6059660f63a0e89561e760a4e282bd6a8ef8b64c\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/situated_inquiry.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:situated_inquiry\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Bounded finite-transition simulations for situated inquiry (Paper 010 `situated_inquiry_check`). The archived heuristic scores were binary floating point. Here every quantity is an exact rational. The logistic proxy is enclosed between exact rational bounds and rounded to six places only when the en\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Result\",\n    \"logistic_flow_proxy\",\n    \"run_4e_separation_matrix\",\n    \"run_flow_vs_task_selection\",\n    \"run_proxy_pursuit_vs_patience\",\n    \"run_pedagogy_urgency_and_forcing_checks\",\n    \"run_situated_inquiry_suite\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/situated_inquiry.rs",
+          "sha256": "f193753f220219e91423abcc6059660f63a0e89561e760a4e282bd6a8ef8b64c"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/situated_inquiry.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:situated_inquiry",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Bounded finite-transition simulations for situated inquiry (Paper 010 `situated_inquiry_check`). The archived heuristic scores were binary floating point. Here every quantity is an exact rational. The logistic proxy is enclosed between exact rational bounds and rounded to six places only when the en",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Result",
+          "logistic_flow_proxy",
+          "run_4e_separation_matrix",
+          "run_flow_vs_task_selection",
+          "run_proxy_pursuit_vs_patience",
+          "run_pedagogy_urgency_and_forcing_checks",
+          "run_situated_inquiry_suite"
+        ]
+      },
+      "sha256": "0a70c17e41d34129b21b8f2ca6671e2b6bd814fcae4188db82484e0916257f13"
+    }
+  ],
+  "current_contract": "0a70c17e41d34129b21b8f2ca6671e2b6bd814fcae4188db82484e0916257f13",
+  "current_scoring": "bf72ff84981f357a930100f95f7406b5ced2ba211568e4a7069c7471811d81e5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1456,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/situated_inquiry.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/situated_inquiry.rs\",\n    \"sha256\": \"f193753f220219e91423abcc6059660f63a0e89561e760a4e282bd6a8ef8b64c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=16, cognitive_upper_bound=36, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=265, methods=14, public_symbols=7).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 36,\n    \"file_max_ccn\": 16,\n    \"file_nloc\": 265,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/situated_inquiry.rs",
+          "sha256": "f193753f220219e91423abcc6059660f63a0e89561e760a4e282bd6a8ef8b64c"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=16, cognitive_upper_bound=36, max_nesting=3 -> D."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "D"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=265, methods=14, public_symbols=7).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 36,
+          "file_max_ccn": 16,
+          "file_nloc": 265,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "bf72ff84981f357a930100f95f7406b5ced2ba211568e4a7069c7471811d81e5"
+    }
+  ]
+}

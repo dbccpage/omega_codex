@@ -1,0 +1,155 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/lifts/src/level_engine/bind.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/lifts/src/level_engine/bind.rs",
+      "sha256": "9c94103bc8ce3da6fd0f567a5512ba3a3d711f5b3b54cbd63fe62109ce3ed234"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/lifts/src/level_engine/bind.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:lifts:src:level_engine:bind",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/lifts/src/level_engine/bind.rs",
+        "sha256": "9c94103bc8ce3da6fd0f567a5512ba3a3d711f5b3b54cbd63fe62109ce3ed234"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "The Level Engine binding layer: `bindings/L<NNN>.json`. AuthorityEffect: None. Port of the decisions in the Level Engine's `bind.py`. The binding is the only place a level number appears. The ladder row is bound by the SHA-256 of its bytes (the line whose first field is the level, without its line e",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Record",
+      "record_tag",
+      "records",
+      "table_identity",
+      "row_digest",
+      "fixture_roles",
+      "checker_for",
+      "target",
+      "BindInputs",
+      "binding",
+      "build"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1506,
+      "original_paths": [
+        "code/rust/src/runtime/lifts/src/level_engine/bind.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/lifts/src/level_engine/bind.rs\",\n    \"sha256\": \"9c94103bc8ce3da6fd0f567a5512ba3a3d711f5b3b54cbd63fe62109ce3ed234\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/lifts/src/level_engine/bind.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:lifts:src:level_engine:bind\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"The Level Engine binding layer: `bindings/L<NNN>.json`. AuthorityEffect: None. Port of the decisions in the Level Engine's `bind.py`. The binding is the only place a level number appears. The ladder row is bound by the SHA-256 of its bytes (the line whose first field is the level, without its line e\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Record\",\n    \"record_tag\",\n    \"records\",\n    \"table_identity\",\n    \"row_digest\",\n    \"fixture_roles\",\n    \"checker_for\",\n    \"target\",\n    \"BindInputs\",\n    \"binding\",\n    \"build\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/lifts/src/level_engine/bind.rs\",\n      \"sha256\": \"9c94103bc8ce3da6fd0f567a5512ba3a3d711f5b3b54cbd63fe62109ce3ed234\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/lifts/src/level_engine/bind.rs",
+          "sha256": "9c94103bc8ce3da6fd0f567a5512ba3a3d711f5b3b54cbd63fe62109ce3ed234"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/lifts/src/level_engine/bind.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:lifts:src:level_engine:bind",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/lifts/src/level_engine/bind.rs",
+            "sha256": "9c94103bc8ce3da6fd0f567a5512ba3a3d711f5b3b54cbd63fe62109ce3ed234"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "The Level Engine binding layer: `bindings/L<NNN>.json`. AuthorityEffect: None. Port of the decisions in the Level Engine's `bind.py`. The binding is the only place a level number appears. The ladder row is bound by the SHA-256 of its bytes (the line whose first field is the level, without its line e",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Record",
+          "record_tag",
+          "records",
+          "table_identity",
+          "row_digest",
+          "fixture_roles",
+          "checker_for",
+          "target",
+          "BindInputs",
+          "binding",
+          "build"
+        ]
+      },
+      "sha256": "f1eb6ccacedb656f8b5b5cc56e92ccbd2c60ea6e8c90cbbb02ae45b8ef8be0e8"
+    }
+  ],
+  "current_contract": "f1eb6ccacedb656f8b5b5cc56e92ccbd2c60ea6e8c90cbbb02ae45b8ef8be0e8",
+  "current_scoring": "4aec8fded12e6ad41b51c2a3fddc1afde10b766e6f2f18f9079e9c3158fe8603",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1641,
+      "original_paths": [
+        "code/rust/src/runtime/lifts/src/level_engine/bind.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/lifts/src/level_engine/bind.rs\",\n    \"sha256\": \"9c94103bc8ce3da6fd0f567a5512ba3a3d711f5b3b54cbd63fe62109ce3ed234\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=27, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/lifts/src/level_engine/bind.rs\",\n      \"sha256\": \"9c94103bc8ce3da6fd0f567a5512ba3a3d711f5b3b54cbd63fe62109ce3ed234\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=315, methods=15, public_symbols=11).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 27,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 315,\n    \"max_nesting\": 3,\n    \"own_tests\": 4,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/lifts/src/level_engine/bind.rs",
+          "sha256": "9c94103bc8ce3da6fd0f567a5512ba3a3d711f5b3b54cbd63fe62109ce3ed234"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=27, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/lifts/src/level_engine/bind.rs",
+            "sha256": "9c94103bc8ce3da6fd0f567a5512ba3a3d711f5b3b54cbd63fe62109ce3ed234"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=315, methods=15, public_symbols=11).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 27,
+          "file_max_ccn": 10,
+          "file_nloc": 315,
+          "max_nesting": 3,
+          "own_tests": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "4aec8fded12e6ad41b51c2a3fddc1afde10b766e6f2f18f9079e9c3158fe8603"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/semiring_lumpability.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/semiring_lumpability.rs",
+      "sha256": "086612704084b27f70ae4d2835ba7605ae87a00c0c10897f3eb5293e46a155f4"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-semiring_lumpability.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "TFQ-0594 (PGW-WDP-FINITE-WEIGHTED-HISTORIES). Lean module mirrored on finite instances: `lean4/WitnessedDifference/SemiringCoarseGraining.lean` (`powers_intertwine`, `length_one_necessary`, `a...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Matrix",
+      "product",
+      "membership",
+      "lumpable_quotient",
+      "power",
+      "m3",
+      "signed_weights_transport_every_checked_power",
+      "aggregate_equality_is_not_block_preservation",
+      "rejects_malformed_partitions_and_accepts_empty_carrier",
+      "all_lengths_iff_length_one_on_boolean_two_by_two_matrices"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1407,
+      "original_paths": [
+        "code/rust/src/spine/succession/semiring_lumpability.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/semiring_lumpability.rs\",\n    \"sha256\": \"086612704084b27f70ae4d2835ba7605ae87a00c0c10897f3eb5293e46a155f4\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-semiring_lumpability.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"TFQ-0594 (PGW-WDP-FINITE-WEIGHTED-HISTORIES). Lean module mirrored on finite instances: `lean4/WitnessedDifference/SemiringCoarseGraining.lean` (`powers_intertwine`, `length_one_necessary`, `a...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Matrix\",\n    \"product\",\n    \"membership\",\n    \"lumpable_quotient\",\n    \"power\",\n    \"m3\",\n    \"signed_weights_transport_every_checked_power\",\n    \"aggregate_equality_is_not_block_preservation\",\n    \"rejects_malformed_partitions_and_accepts_empty_carrier\",\n    \"all_lengths_iff_length_one_on_boolean_two_by_two_matrices\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/semiring_lumpability.rs",
+          "sha256": "086612704084b27f70ae4d2835ba7605ae87a00c0c10897f3eb5293e46a155f4"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-semiring_lumpability.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "TFQ-0594 (PGW-WDP-FINITE-WEIGHTED-HISTORIES). Lean module mirrored on finite instances: `lean4/WitnessedDifference/SemiringCoarseGraining.lean` (`powers_intertwine`, `length_one_necessary`, `a...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Matrix",
+          "product",
+          "membership",
+          "lumpable_quotient",
+          "power",
+          "m3",
+          "signed_weights_transport_every_checked_power",
+          "aggregate_equality_is_not_block_preservation",
+          "rejects_malformed_partitions_and_accepts_empty_carrier",
+          "all_lengths_iff_length_one_on_boolean_two_by_two_matrices"
+        ]
+      },
+      "sha256": "aee4a6fddd419dbae7a619b37afc7a135fb07f925f970637a60699402ad9e239"
+    }
+  ],
+  "current_contract": "aee4a6fddd419dbae7a619b37afc7a135fb07f925f970637a60699402ad9e239",
+  "current_scoring": "56d34f3fd63f746b85fa1b8e95a85c74cabe29994d65c0bf1d4bd1218a01cd3c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1508,
+      "original_paths": [
+        "code/rust/src/spine/succession/semiring_lumpability.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/semiring_lumpability.rs\",\n    \"sha256\": \"086612704084b27f70ae4d2835ba7605ae87a00c0c10897f3eb5293e46a155f4\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=29, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/semiring_lumpability.rs\",\n      \"sha256\": \"086612704084b27f70ae4d2835ba7605ae87a00c0c10897f3eb5293e46a155f4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/semiring_lumpability.rs",
+          "sha256": "086612704084b27f70ae4d2835ba7605ae87a00c0c10897f3eb5293e46a155f4"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=29, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/semiring_lumpability.rs",
+            "sha256": "086612704084b27f70ae4d2835ba7605ae87a00c0c10897f3eb5293e46a155f4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "56d34f3fd63f746b85fa1b8e95a85c74cabe29994d65c0bf1d4bd1218a01cd3c"
+    }
+  ]
+}

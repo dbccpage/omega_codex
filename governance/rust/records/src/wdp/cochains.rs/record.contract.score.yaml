@@ -1,0 +1,148 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp/cochains.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp/cochains.rs",
+      "sha256": "a5d7e8f5455024dfcd85951dfd79c1429259234b69c6c3a89b9fbacd9191cce2"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:wdp:code-rust-src-wdp-cochains.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Finite oriented simplicial complexes, coboundary matrices d0, d1, d2, the divergence d0*, and complete-graph counts. Port of `code/python/src/wdp/cochains.py` (reconstructed from the Python; t...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Vertex",
+      "Edge",
+      "Face",
+      "Tetrahedron",
+      "FiniteComplex",
+      "d0_matrix",
+      "d1_matrix",
+      "d2_matrix",
+      "d0_adjoint",
+      "d1_operator_norm_1to1",
+      "check_nilpotence_d1_d0",
+      "check_nilpotence_d2_d1",
+      "complete_graph_edges",
+      "complete_graph_cycle_rank",
+      "new",
+      "with_faces",
+      "with_tetrahedra",
+      "vertex_index",
+      "product_is_zero"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1421,
+      "original_paths": [
+        "code/rust/src/wdp/cochains.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/cochains.rs\",\n    \"sha256\": \"a5d7e8f5455024dfcd85951dfd79c1429259234b69c6c3a89b9fbacd9191cce2\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:wdp:code-rust-src-wdp-cochains.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Finite oriented simplicial complexes, coboundary matrices d0, d1, d2, the divergence d0*, and complete-graph counts. Port of `code/python/src/wdp/cochains.py` (reconstructed from the Python; t...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Vertex\",\n    \"Edge\",\n    \"Face\",\n    \"Tetrahedron\",\n    \"FiniteComplex\",\n    \"d0_matrix\",\n    \"d1_matrix\",\n    \"d2_matrix\",\n    \"d0_adjoint\",\n    \"d1_operator_norm_1to1\",\n    \"check_nilpotence_d1_d0\",\n    \"check_nilpotence_d2_d1\",\n    \"complete_graph_edges\",\n    \"complete_graph_cycle_rank\",\n    \"new\",\n    \"with_faces\",\n    \"with_tetrahedra\",\n    \"vertex_index\",\n    \"product_is_zero\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/cochains.rs",
+          "sha256": "a5d7e8f5455024dfcd85951dfd79c1429259234b69c6c3a89b9fbacd9191cce2"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:wdp:code-rust-src-wdp-cochains.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Finite oriented simplicial complexes, coboundary matrices d0, d1, d2, the divergence d0*, and complete-graph counts. Port of `code/python/src/wdp/cochains.py` (reconstructed from the Python; t...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Vertex",
+          "Edge",
+          "Face",
+          "Tetrahedron",
+          "FiniteComplex",
+          "d0_matrix",
+          "d1_matrix",
+          "d2_matrix",
+          "d0_adjoint",
+          "d1_operator_norm_1to1",
+          "check_nilpotence_d1_d0",
+          "check_nilpotence_d2_d1",
+          "complete_graph_edges",
+          "complete_graph_cycle_rank",
+          "new",
+          "with_faces",
+          "with_tetrahedra",
+          "vertex_index",
+          "product_is_zero"
+        ]
+      },
+      "sha256": "f75c4ef8709edbd11a9bf021b5f12a481014017f7f059b57b5a2f9b9126286e5"
+    }
+  ],
+  "current_contract": "f75c4ef8709edbd11a9bf021b5f12a481014017f7f059b57b5a2f9b9126286e5",
+  "current_scoring": "7991e0ee3c2f91b2da42249bcb4502b31c23293cfd321bc9f380ce7cc8b07fd8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1479,
+      "original_paths": [
+        "code/rust/src/wdp/cochains.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/cochains.rs\",\n    \"sha256\": \"a5d7e8f5455024dfcd85951dfd79c1429259234b69c6c3a89b9fbacd9191cce2\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=25; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=39, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/port/wdp/cochains_obstruction.rs\",\n      \"sha256\": \"85e60ae7b0e57c037ad5d2c667fdf074fd08d7ae6f22caef7c2fab7e989749e4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/cochains.rs",
+          "sha256": "a5d7e8f5455024dfcd85951dfd79c1429259234b69c6c3a89b9fbacd9191cce2"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=25; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=39, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/port/wdp/cochains_obstruction.rs",
+            "sha256": "85e60ae7b0e57c037ad5d2c667fdf074fd08d7ae6f22caef7c2fab7e989749e4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "7991e0ee3c2f91b2da42249bcb4502b31c23293cfd321bc9f380ce7cc8b07fd8"
+    }
+  ]
+}

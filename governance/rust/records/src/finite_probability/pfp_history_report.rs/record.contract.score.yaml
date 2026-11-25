@@ -3,22 +3,29 @@
   "artifact": "code/rust/src/finite_probability/pfp_history_report.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/pfp_history_report.rs",
+      "sha256": "66f65175d3d229140a1bfb037013c43c5a3cbaecf7c97e2935b0c04fadbcec36"
+    },
     "boundaries": [
       "No full refined-carrier operad or blanket original-target closure.",
       "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
     ],
     "contract_urn": "urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:5abbbc6556f079d47ede",
     "evidence": [
-      "dag/results/batches/20261021T132245Z_prompts_152_164/README.md"
+      {
+        "path": "code/rust/src/finite_probability/pfp_history_report.rs",
+        "sha256": "66f65175d3d229140a1bfb037013c43c5a3cbaecf7c97e2935b0c04fadbcec36"
+      }
     ],
     "owned_invariants": [
       "Only the literal definitions and declared bounded replay contract of this source are claimed.",
       "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "66f65175d3d229140a1bfb037013c43c5a3cbaecf7c97e2935b0c04fadbcec36",
-    "subject": "code/rust/src/finite_probability/pfp_history_report.rs",
+    "purpose": "History-report criterion: exhaustive replay over all (report, question) function pairs. Exact integer replay of `code/python/src/qm/pfp_history_report.py` for PFP batch 01, node PG-HISTORY-REPORT-CRITERION. Histories {0..h-1}, reports {0..v-1}, answers {0..s-1}; every report and every question is en",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Row",
       "record",
@@ -58,10 +65,49 @@
         ]
       },
       "sha256": "f4be1bb2a7aeacb493fdcd12a8d2a9907a034203e57e257949bfb15e4e388a6a"
+    },
+    {
+      "bytes": 1422,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_history_report.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_history_report.rs\",\n    \"sha256\": \"66f65175d3d229140a1bfb037013c43c5a3cbaecf7c97e2935b0c04fadbcec36\"\n  },\n  \"boundaries\": [\n    \"No full refined-carrier operad or blanket original-target closure.\",\n    \"No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:5abbbc6556f079d47ede\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_history_report.rs\",\n      \"sha256\": \"66f65175d3d229140a1bfb037013c43c5a3cbaecf7c97e2935b0c04fadbcec36\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and declared bounded replay contract of this source are claimed.\",\n    \"Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target.\"\n  ],\n  \"purpose\": \"History-report criterion: exhaustive replay over all (report, question) function pairs. Exact integer replay of `code/python/src/qm/pfp_history_report.py` for PFP batch 01, node PG-HISTORY-REPORT-CRITERION. Histories {0..h-1}, reports {0..v-1}, answers {0..s-1}; every report and every question is en\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Row\",\n    \"record\",\n    \"line\",\n    \"replay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_history_report.rs",
+          "sha256": "66f65175d3d229140a1bfb037013c43c5a3cbaecf7c97e2935b0c04fadbcec36"
+        },
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:5abbbc6556f079d47ede",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_history_report.rs",
+            "sha256": "66f65175d3d229140a1bfb037013c43c5a3cbaecf7c97e2935b0c04fadbcec36"
+          }
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "purpose": "History-report criterion: exhaustive replay over all (report, question) function pairs. Exact integer replay of `code/python/src/qm/pfp_history_report.py` for PFP batch 01, node PG-HISTORY-REPORT-CRITERION. Histories {0..h-1}, reports {0..v-1}, answers {0..s-1}; every report and every question is en",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Row",
+          "record",
+          "line",
+          "replay"
+        ]
+      },
+      "sha256": "12cc7d10f80760f7b90e64fdd369b9803885bca1c38da3761f1b457304086941"
     }
   ],
-  "current_contract": "f4be1bb2a7aeacb493fdcd12a8d2a9907a034203e57e257949bfb15e4e388a6a",
-  "current_scoring": "fbff7abd85923bde43ed1eaeaee9f0c15b7bc23589144d0ab5c99386f8ece810",
+  "current_contract": "12cc7d10f80760f7b90e64fdd369b9803885bca1c38da3761f1b457304086941",
+  "current_scoring": "8b576b730f05a2b0e36812b6c47ef22e26d07378280f0bcf5eb8f0231760081f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/pfp_history_report.rs.contract.yaml": "f4be1bb2a7aeacb493fdcd12a8d2a9907a034203e57e257949bfb15e4e388a6a",
@@ -167,6 +213,63 @@
         "score_token": null
       },
       "sha256": "fbff7abd85923bde43ed1eaeaee9f0c15b7bc23589144d0ab5c99386f8ece810"
+    },
+    {
+      "bytes": 1655,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_history_report.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_history_report.rs\",\n    \"sha256\": \"66f65175d3d229140a1bfb037013c43c5a3cbaecf7c97e2935b0c04fadbcec36\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=14, eff_ccn=14, cognitive_upper_bound=13, max_nesting=6 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_history_report.rs\",\n      \"sha256\": \"66f65175d3d229140a1bfb037013c43c5a3cbaecf7c97e2935b0c04fadbcec36\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=171, methods=10, public_symbols=4).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 13,\n    \"file_max_ccn\": 14,\n    \"file_nloc\": 171,\n    \"max_nesting\": 6,\n    \"own_tests\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_history_report.rs",
+          "sha256": "66f65175d3d229140a1bfb037013c43c5a3cbaecf7c97e2935b0c04fadbcec36"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=14, eff_ccn=14, cognitive_upper_bound=13, max_nesting=6 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_history_report.rs",
+            "sha256": "66f65175d3d229140a1bfb037013c43c5a3cbaecf7c97e2935b0c04fadbcec36"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=171, methods=10, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 13,
+          "file_max_ccn": 14,
+          "file_nloc": 171,
+          "max_nesting": 6,
+          "own_tests": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "8b576b730f05a2b0e36812b6c47ef22e26d07378280f0bcf5eb8f0231760081f"
     }
   ]
 }

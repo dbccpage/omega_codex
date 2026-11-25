@@ -1,0 +1,107 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_genesis_bridges/self_reference.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_genesis_bridges/self_reference.rs",
+      "sha256": "505dbac2abdd91b0373c8adc7021bdd3295142618eb0df9859e63d928c249fed"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:wdp_genesis_bridges:code-rust-src-wdp_genesis_bridges-self_reference.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Non-emptiness of a report list. Port of `code/python/src/wdp/genesis_bridges/self_reference.py` (omega_codex 7871113). No legacy code reused.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "linked_report_available"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1066,
+      "original_paths": [
+        "code/rust/src/wdp_genesis_bridges/self_reference.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_genesis_bridges/self_reference.rs\",\n    \"sha256\": \"505dbac2abdd91b0373c8adc7021bdd3295142618eb0df9859e63d928c249fed\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:wdp_genesis_bridges:code-rust-src-wdp_genesis_bridges-self_reference.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Non-emptiness of a report list. Port of `code/python/src/wdp/genesis_bridges/self_reference.py` (omega_codex 7871113). No legacy code reused.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"linked_report_available\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_genesis_bridges/self_reference.rs",
+          "sha256": "505dbac2abdd91b0373c8adc7021bdd3295142618eb0df9859e63d928c249fed"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:wdp_genesis_bridges:code-rust-src-wdp_genesis_bridges-self_reference.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Non-emptiness of a report list. Port of `code/python/src/wdp/genesis_bridges/self_reference.py` (omega_codex 7871113). No legacy code reused.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "linked_report_available"
+        ]
+      },
+      "sha256": "701b6fc074465eac4f4a582efee0fb121d79a303e6cc356d3b07a217972403dd"
+    }
+  ],
+  "current_contract": "701b6fc074465eac4f4a582efee0fb121d79a303e6cc356d3b07a217972403dd",
+  "current_scoring": "8843b1e00525106af123105c37f3882b9061748fa9951adcbe8893b2ac196e1c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1274,
+      "original_paths": [
+        "code/rust/src/wdp_genesis_bridges/self_reference.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_genesis_bridges/self_reference.rs\",\n    \"sha256\": \"505dbac2abdd91b0373c8adc7021bdd3295142618eb0df9859e63d928c249fed\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=1, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_genesis_bridges/self_reference.rs",
+          "sha256": "505dbac2abdd91b0373c8adc7021bdd3295142618eb0df9859e63d928c249fed"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=1, max_nesting=1 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "8843b1e00525106af123105c37f3882b9061748fa9951adcbe8893b2ac196e1c"
+    }
+  ]
+}

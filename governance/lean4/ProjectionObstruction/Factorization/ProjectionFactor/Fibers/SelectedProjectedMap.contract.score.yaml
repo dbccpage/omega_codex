@@ -1,0 +1,160 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean",
+      "sha256": "fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:Factorization:ProjectionFactor:Fibers:SelectedProjectedMap",
+    "symbols": [
+      "selectedS",
+      "selectedS_section_agreement",
+      "DynProv",
+      "fstBool",
+      "sectionFalse",
+      "boolSplit",
+      "toggleHidden",
+      "toggleDyn",
+      "toggle_S_formula",
+      "toggle_S_section_agrees",
+      "toggle_witness",
+      "leakHidden",
+      "leakDyn",
+      "offSection",
+      "leak_S_const_false",
+      "leak_off_section_disagrees",
+      "same_fiber_off_section",
+      "leak_S_exists_without_descent",
+      "S_is_not_descent"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean at sha256 fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean",
+        "sha256": "fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91"
+      }
+    ]
+  },
+  "current_contract": "738d5156e2d1d53f545c56654a1a54cc2243de5dc6edaddfa09f534891027585",
+  "current_scoring": "43605209fb3a9b4efccee8303992bb236b9fe00d27da047d5178b90743a9c2af",
+  "contract_history": [
+    {
+      "sha256": "738d5156e2d1d53f545c56654a1a54cc2243de5dc6edaddfa09f534891027585",
+      "bytes": 1710,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean",
+          "sha256": "fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:Factorization:ProjectionFactor:Fibers:SelectedProjectedMap",
+        "symbols": [
+          "selectedS",
+          "selectedS_section_agreement",
+          "DynProv",
+          "fstBool",
+          "sectionFalse",
+          "boolSplit",
+          "toggleHidden",
+          "toggleDyn",
+          "toggle_S_formula",
+          "toggle_S_section_agrees",
+          "toggle_witness",
+          "leakHidden",
+          "leakDyn",
+          "offSection",
+          "leak_S_const_false",
+          "leak_off_section_disagrees",
+          "same_fiber_off_section",
+          "leak_S_exists_without_descent",
+          "S_is_not_descent"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean at sha256 fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean",
+            "sha256": "fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean\",\n    \"sha256\": \"fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ProjectionObstruction:Factorization:ProjectionFactor:Fibers:SelectedProjectedMap\",\n  \"symbols\": [\n    \"selectedS\",\n    \"selectedS_section_agreement\",\n    \"DynProv\",\n    \"fstBool\",\n    \"sectionFalse\",\n    \"boolSplit\",\n    \"toggleHidden\",\n    \"toggleDyn\",\n    \"toggle_S_formula\",\n    \"toggle_S_section_agrees\",\n    \"toggle_witness\",\n    \"leakHidden\",\n    \"leakDyn\",\n    \"offSection\",\n    \"leak_S_const_false\",\n    \"leak_off_section_disagrees\",\n    \"same_fiber_off_section\",\n    \"leak_S_exists_without_descent\",\n    \"S_is_not_descent\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean at sha256 fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean\",\n      \"sha256\": \"fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "43605209fb3a9b4efccee8303992bb236b9fe00d27da047d5178b90743a9c2af",
+      "bytes": 1265,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean",
+          "sha256": "fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 142,
+          "size_bytes": 4103,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean",
+            "sha256": "fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean\",\n    \"sha256\": \"fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 142,\n    \"size_bytes\": 4103,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean\",\n      \"sha256\": \"fd1c79dc51ce66e5f007e31918e1bf701447e1792021a68439474d616531fe91\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/SelectedProjectedMap.lean"
+      ]
+    }
+  ]
+}

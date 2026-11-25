@@ -3,15 +3,22 @@
   "artifact": "code/rust/src/finite_probability/operational_tomography.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/operational_tomography.rs",
+      "sha256": "1149959769cd03fd1c5e3b62a3236ee528aef6021a3afd65ee1fac78b0c750cb"
+    },
     "boundaries": [
       "no physical availability or field-linearization derivation",
       "finite controls do not replace Lean universal proof"
     ],
+    "contract_urn": "urn:tfqm:source:src:finite_probability:operational_tomography",
     "evidence": [
-      "dag/results/FQ-GAP-TENSOR-UNIQUENESS/reviews/20261021T182843Z_pr144/README.md",
-      "dag/results/FQ-GAP-TENSOR-UNIQUENESS/reviews/20261021T182843Z_pr144/verified/receipt.json",
-      "dag/results/FQ-GAP-TENSOR-UNIQUENESS/reviews/20261021T210045Z_claim_boundary_fixes/README.md"
+      {
+        "path": "code/rust/src/finite_probability/operational_tomography.rs",
+        "sha256": "1149959769cd03fd1c5e3b62a3236ee528aef6021a3afd65ee1fac78b0c750cb"
+      }
     ],
     "owned_invariants": [
       "exact rational finite controls",
@@ -20,9 +27,9 @@
       "exact scalar and matrix validation; complete paired-operation coverage",
       "fixture-integrity rejections are separate from accepted semantic near-miss models"
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "1149959769cd03fd1c5e3b62a3236ee528aef6021a3afd65ee1fac78b0c750cb",
-    "subject": "code/rust/src/finite_probability/operational_tomography.rs"
+    "purpose": "Independent exact replay of the same candidate matrices. AuthorityEffect: None. These finite tests do not establish the general Lean theorem or availability.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": []
   },
   "contract_history": [
     {
@@ -169,10 +176,47 @@
         "subject": "code/rust/src/finite_probability/operational_tomography.rs"
       },
       "sha256": "b762dca4a020f7b226095964e61d9c138d70a56ed31bb5518586064f5a03a2fe"
+    },
+    {
+      "bytes": 1251,
+      "original_paths": [
+        "code/rust/src/finite_probability/operational_tomography.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/operational_tomography.rs\",\n    \"sha256\": \"1149959769cd03fd1c5e3b62a3236ee528aef6021a3afd65ee1fac78b0c750cb\"\n  },\n  \"boundaries\": [\n    \"no physical availability or field-linearization derivation\",\n    \"finite controls do not replace Lean universal proof\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:operational_tomography\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/operational_tomography.rs\",\n      \"sha256\": \"1149959769cd03fd1c5e3b62a3236ee528aef6021a3afd65ee1fac78b0c750cb\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"exact rational finite controls\",\n    \"explicit conditional scope and immutable premise tuple\",\n    \"calibration, descent, hidden subspace, filter and rank checks\",\n    \"exact scalar and matrix validation; complete paired-operation coverage\",\n    \"fixture-integrity rejections are separate from accepted semantic near-miss models\"\n  ],\n  \"purpose\": \"Independent exact replay of the same candidate matrices. AuthorityEffect: None. These finite tests do not establish the general Lean theorem or availability.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/operational_tomography.rs",
+          "sha256": "1149959769cd03fd1c5e3b62a3236ee528aef6021a3afd65ee1fac78b0c750cb"
+        },
+        "boundaries": [
+          "no physical availability or field-linearization derivation",
+          "finite controls do not replace Lean universal proof"
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:operational_tomography",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/operational_tomography.rs",
+            "sha256": "1149959769cd03fd1c5e3b62a3236ee528aef6021a3afd65ee1fac78b0c750cb"
+          }
+        ],
+        "owned_invariants": [
+          "exact rational finite controls",
+          "explicit conditional scope and immutable premise tuple",
+          "calibration, descent, hidden subspace, filter and rank checks",
+          "exact scalar and matrix validation; complete paired-operation coverage",
+          "fixture-integrity rejections are separate from accepted semantic near-miss models"
+        ],
+        "purpose": "Independent exact replay of the same candidate matrices. AuthorityEffect: None. These finite tests do not establish the general Lean theorem or availability.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "4c015987c181770e80d5d27e9fe1d84ed1b38edc09fabbe8569ca618a73c0606"
     }
   ],
-  "current_contract": "b762dca4a020f7b226095964e61d9c138d70a56ed31bb5518586064f5a03a2fe",
-  "current_scoring": "0df6876e5833468b5d452d669323e642a4cd15ba1dee24888cc752a20bbbbf0b",
+  "current_contract": "4c015987c181770e80d5d27e9fe1d84ed1b38edc09fabbe8569ca618a73c0606",
+  "current_scoring": "1fc98ce5f3663270f83af7e304509f0f420dbb695feef62d006d5491955a78c5",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/operational_tomography.contract.yaml": "d637df5a40e6b69bbadcb87ca71b486d6f94a64bcdba20c3cb3eabcab5acbea9",
@@ -399,6 +443,63 @@
         "score_token": null
       },
       "sha256": "0df6876e5833468b5d452d669323e642a4cd15ba1dee24888cc752a20bbbbf0b"
+    },
+    {
+      "bytes": 1591,
+      "original_paths": [
+        "code/rust/src/finite_probability/operational_tomography.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/operational_tomography.rs\",\n    \"sha256\": \"1149959769cd03fd1c5e3b62a3236ee528aef6021a3afd65ee1fac78b0c750cb\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None.\",\n    \"G2\": \"Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 unsafe, 0 panic!, 9 unwrap/expect -> E.\",\n    \"G4\": \"Attributed tests present (own=9, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, eff_ccn=8, cognitive_upper_bound=8, max_nesting=6 -> A+.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/operational_tomography.rs\",\n      \"sha256\": \"1149959769cd03fd1c5e3b62a3236ee528aef6021a3afd65ee1fac78b0c750cb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"level_basis\": \"Static Rust inspection (nloc=282, methods=19, public_symbols=0).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 8,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 282,\n    \"max_nesting\": 6,\n    \"own_tests\": 9\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/operational_tomography.rs",
+          "sha256": "1149959769cd03fd1c5e3b62a3236ee528aef6021a3afd65ee1fac78b0c750cb"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None.",
+          "G2": "Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 unsafe, 0 panic!, 9 unwrap/expect -> E.",
+          "G4": "Attributed tests present (own=9, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, eff_ccn=8, cognitive_upper_bound=8, max_nesting=6 -> A+."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/operational_tomography.rs",
+            "sha256": "1149959769cd03fd1c5e3b62a3236ee528aef6021a3afd65ee1fac78b0c750cb"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "level_basis": "Static Rust inspection (nloc=282, methods=19, public_symbols=0).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 8,
+          "file_max_ccn": 8,
+          "file_nloc": 282,
+          "max_nesting": 6,
+          "own_tests": 9
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "1fc98ce5f3663270f83af7e304509f0f420dbb695feef62d006d5491955a78c5"
     }
   ]
 }

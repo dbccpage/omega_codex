@@ -1,0 +1,165 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information.rs",
+      "sha256": "e0ab8e797eb36ede5c2f2cc4616e7ec3ba775e913509b3fefe5eab5cf1abc183"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rung 4. Information. One submodule per DAG node or node group; each names its DAG id, the Lean module it mirrors, and the legacy source it was ported from.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "probe_acquisition",
+      "binary_coding",
+      "circuit_counting",
+      "side_record_minimum",
+      "discrete_fisher",
+      "counting_account",
+      "recovery_two_moves",
+      "pair_scalars",
+      "source_coding",
+      "decoder_minimax",
+      "lggr_minimax",
+      "adaptive_query_budget",
+      "phase_multiplicity",
+      "representative_calibration",
+      "report_grounded_improvement",
+      "family_knowledge",
+      "observer_coverage",
+      "adjoint_probing",
+      "change_cost",
+      "triangle_blindness",
+      "record_and_fill_cost",
+      "functional_classification",
+      "local_observation",
+      "action_and_path_cost",
+      "accountability",
+      "detector_and_determination",
+      "window_capacity",
+      "report_fibre",
+      "happy_mincut",
+      "lggr_five_trace"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1752,
+      "original_paths": [
+        "code/rust/src/spine/information.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information.rs\",\n    \"sha256\": \"e0ab8e797eb36ede5c2f2cc4616e7ec3ba775e913509b3fefe5eab5cf1abc183\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rung 4. Information. One submodule per DAG node or node group; each names its DAG id, the Lean module it mirrors, and the legacy source it was ported from.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"probe_acquisition\",\n    \"binary_coding\",\n    \"circuit_counting\",\n    \"side_record_minimum\",\n    \"discrete_fisher\",\n    \"counting_account\",\n    \"recovery_two_moves\",\n    \"pair_scalars\",\n    \"source_coding\",\n    \"decoder_minimax\",\n    \"lggr_minimax\",\n    \"adaptive_query_budget\",\n    \"phase_multiplicity\",\n    \"representative_calibration\",\n    \"report_grounded_improvement\",\n    \"family_knowledge\",\n    \"observer_coverage\",\n    \"adjoint_probing\",\n    \"change_cost\",\n    \"triangle_blindness\",\n    \"record_and_fill_cost\",\n    \"functional_classification\",\n    \"local_observation\",\n    \"action_and_path_cost\",\n    \"accountability\",\n    \"detector_and_determination\",\n    \"window_capacity\",\n    \"report_fibre\",\n    \"happy_mincut\",\n    \"lggr_five_trace\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information.rs",
+          "sha256": "e0ab8e797eb36ede5c2f2cc4616e7ec3ba775e913509b3fefe5eab5cf1abc183"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rung 4. Information. One submodule per DAG node or node group; each names its DAG id, the Lean module it mirrors, and the legacy source it was ported from.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "probe_acquisition",
+          "binary_coding",
+          "circuit_counting",
+          "side_record_minimum",
+          "discrete_fisher",
+          "counting_account",
+          "recovery_two_moves",
+          "pair_scalars",
+          "source_coding",
+          "decoder_minimax",
+          "lggr_minimax",
+          "adaptive_query_budget",
+          "phase_multiplicity",
+          "representative_calibration",
+          "report_grounded_improvement",
+          "family_knowledge",
+          "observer_coverage",
+          "adjoint_probing",
+          "change_cost",
+          "triangle_blindness",
+          "record_and_fill_cost",
+          "functional_classification",
+          "local_observation",
+          "action_and_path_cost",
+          "accountability",
+          "detector_and_determination",
+          "window_capacity",
+          "report_fibre",
+          "happy_mincut",
+          "lggr_five_trace"
+        ]
+      },
+      "sha256": "0c7309e746f199c30c5c81f6ba7c314422dd8aef755065e60f510ee78d9cb7c6"
+    }
+  ],
+  "current_contract": "0c7309e746f199c30c5c81f6ba7c314422dd8aef755065e60f510ee78d9cb7c6",
+  "current_scoring": "33f2a025283ab610e6c0774d0a046e4a917e236c40ea61ea3bd3630cee9ed431",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1257,
+      "original_paths": [
+        "code/rust/src/spine/information.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information.rs\",\n    \"sha256\": \"e0ab8e797eb36ede5c2f2cc4616e7ec3ba775e913509b3fefe5eab5cf1abc183\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information.rs",
+          "sha256": "e0ab8e797eb36ede5c2f2cc4616e7ec3ba775e913509b3fefe5eab5cf1abc183"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "33f2a025283ab610e6c0774d0a046e4a917e236c40ea61ea3bd3630cee9ed431"
+    }
+  ]
+}

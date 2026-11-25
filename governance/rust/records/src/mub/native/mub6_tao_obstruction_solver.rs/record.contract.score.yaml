@@ -3,40 +3,35 @@
   "artifact": "code/rust/src/mub/native/mub6_tao_obstruction_solver.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/native/mub6_tao_obstruction_solver.rs",
-      "sha256": "3d89fc4e22137a52c14867c76952eda57461dbfee7fab7524c4af6783ef3b31f"
+      "sha256": "70394c051d511cca34aa5242d0120316ea7841d3669047a1fdc1bdd2404e13a8"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/native/mub6_tao_obstruction_solver.rs",
-        "sha256": "3d89fc4e22137a52c14867c76952eda57461dbfee7fab7524c4af6783ef3b31f"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_tao_obstruction_solver.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/native/mub6_tao_obstruction_solver.rs and live SHA-256 70394c051d511cca34aa5242d0120316ea7841d3669047a1fdc1bdd2404e13a8.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/native/mub6_tao_obstruction_solver.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "3d89fc4e22137a52c14867c76952eda57461dbfee7fab7524c4af6783ef3b31f",
-    "subject": "code/rust/src/mub/native/mub6_tao_obstruction_solver.rs"
+    "symbols": [
+      "EisensteinInt",
+      "TAO_EXPONENTS",
+      "GAMMA1",
+      "TaoObstructionReceipt",
+      "verify_tao_hadamard",
+      "generate_balanced_permutations_20",
+      "compute_tao_column_exponents",
+      "compute_tao_eisenstein_norm",
+      "evaluate_hadamard_cube_slices",
+      "verify_tao_obstruction"
+    ]
   },
   "contract_history": [
     {
@@ -338,10 +333,49 @@
         "subject": "code/rust/src/mub/native/mub6_tao_obstruction_solver.rs"
       },
       "sha256": "3a569d8fd33ce7c363176c4bb002613f5e041160debe99b37c25844fd9e72f2c"
+    },
+    {
+      "bytes": 1354,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_tao_obstruction_solver.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_tao_obstruction_solver.rs\",\n    \"sha256\": \"70394c051d511cca34aa5242d0120316ea7841d3669047a1fdc1bdd2404e13a8\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:native:mub6_tao_obstruction_solver.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/native/mub6_tao_obstruction_solver.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"EisensteinInt\",\n    \"TAO_EXPONENTS\",\n    \"GAMMA1\",\n    \"TaoObstructionReceipt\",\n    \"verify_tao_hadamard\",\n    \"generate_balanced_permutations_20\",\n    \"compute_tao_column_exponents\",\n    \"compute_tao_eisenstein_norm\",\n    \"evaluate_hadamard_cube_slices\",\n    \"verify_tao_obstruction\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/native/mub6_tao_obstruction_solver.rs and live SHA-256 70394c051d511cca34aa5242d0120316ea7841d3669047a1fdc1bdd2404e13a8.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_tao_obstruction_solver.rs",
+          "sha256": "70394c051d511cca34aa5242d0120316ea7841d3669047a1fdc1bdd2404e13a8"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_tao_obstruction_solver.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/native/mub6_tao_obstruction_solver.rs and live SHA-256 70394c051d511cca34aa5242d0120316ea7841d3669047a1fdc1bdd2404e13a8.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/native/mub6_tao_obstruction_solver.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "EisensteinInt",
+          "TAO_EXPONENTS",
+          "GAMMA1",
+          "TaoObstructionReceipt",
+          "verify_tao_hadamard",
+          "generate_balanced_permutations_20",
+          "compute_tao_column_exponents",
+          "compute_tao_eisenstein_norm",
+          "evaluate_hadamard_cube_slices",
+          "verify_tao_obstruction"
+        ]
+      },
+      "sha256": "99fa46de364fc8abe299fbae8dbac69c12dfe57a5f24dd08962a16ac42a95af9"
     }
   ],
-  "current_contract": "3a569d8fd33ce7c363176c4bb002613f5e041160debe99b37c25844fd9e72f2c",
-  "current_scoring": "b704cd57421309f70ddd41fb0c5b64ebdf240b2bff3af95facf67ccf360d556c",
+  "current_contract": "99fa46de364fc8abe299fbae8dbac69c12dfe57a5f24dd08962a16ac42a95af9",
+  "current_scoring": "0b41b28f953cfc50622a3bed4758db8746a27467388a4bdacb7199ca6e551adf",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/omega_native/mub6_tao_obstruction_solver.rs.contract.yaml": "026eedcd2d82deb799c0f85eaa4eea84f9121d146851b937c04cadd91e4a4f85",
@@ -1166,6 +1200,63 @@
         "score_token": null
       },
       "sha256": "b704cd57421309f70ddd41fb0c5b64ebdf240b2bff3af95facf67ccf360d556c"
+    },
+    {
+      "bytes": 1853,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_tao_obstruction_solver.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_tao_obstruction_solver.rs\",\n    \"sha256\": \"70394c051d511cca34aa5242d0120316ea7841d3669047a1fdc1bdd2404e13a8\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_tao_obstruction_solver.rs, AuthorityEffect=None, and 10 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=4, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=5, cognitive_upper_bound=32, max_nesting=3 -> D.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 210,\n    \"file_total_ccn\": 35,\n    \"file_max_ccn\": 5,\n    \"cognitive_upper_bound\": 32,\n    \"max_nesting\": 3,\n    \"method_count\": 17\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/mub/native/mub6_tao_obstruction_solver.rs\",\n      \"sha256\": \"70394c051d511cca34aa5242d0120316ea7841d3669047a1fdc1bdd2404e13a8\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_tao_obstruction_solver.rs",
+          "sha256": "70394c051d511cca34aa5242d0120316ea7841d3669047a1fdc1bdd2404e13a8"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_tao_obstruction_solver.rs, AuthorityEffect=None, and 10 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=4, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=5, cognitive_upper_bound=32, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/mub/native/mub6_tao_obstruction_solver.rs",
+            "sha256": "70394c051d511cca34aa5242d0120316ea7841d3669047a1fdc1bdd2404e13a8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 32,
+          "file_max_ccn": 5,
+          "file_nloc": 210,
+          "file_total_ccn": 35,
+          "max_nesting": 3,
+          "method_count": 17
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "0b41b28f953cfc50622a3bed4758db8746a27467388a4bdacb7199ca6e551adf"
     }
   ]
 }

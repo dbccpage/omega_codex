@@ -1,0 +1,146 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs",
+      "sha256": "3c42504132f34c9ca78403f8fe2860512748b52afc825c9b1582dcfb5540a927"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Fifth discharge on one finite carrier. Pin: github.com/dbccpage/H3V7N5QF commit e38945d146faaa2c60dcae96cb6b6c6c5123bf38. Sources: `paper/fifth/claim_ledger.md`, `lean4/Fifth/Cost.lean`, `lean4/Fifth/Step.lean`, `code/fifth/cost.py`. Task: ",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "fifth_two_term_round",
+      "fifth_cleared_cost_gap",
+      "sum_loop",
+      "larger_loop",
+      "cost_of",
+      "sum_bare",
+      "larger_bare",
+      "readings_differ_on_one_bra",
+      "same_cost_fails_on_one_bra",
+      "bare_readings_agree"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1405,
+      "original_paths": [
+        "code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs\",\n    \"sha256\": \"3c42504132f34c9ca78403f8fe2860512748b52afc825c9b1582dcfb5540a927\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Fifth discharge on one finite carrier. Pin: github.com/dbccpage/H3V7N5QF commit e38945d146faaa2c60dcae96cb6b6c6c5123bf38. Sources: `paper/fifth/claim_ledger.md`, `lean4/Fifth/Cost.lean`, `lean4/Fifth/Step.lean`, `code/fifth/cost.py`. Task: \",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"fifth_two_term_round\",\n    \"fifth_cleared_cost_gap\",\n    \"sum_loop\",\n    \"larger_loop\",\n    \"cost_of\",\n    \"sum_bare\",\n    \"larger_bare\",\n    \"readings_differ_on_one_bra\",\n    \"same_cost_fails_on_one_bra\",\n    \"bare_readings_agree\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs",
+          "sha256": "3c42504132f34c9ca78403f8fe2860512748b52afc825c9b1582dcfb5540a927"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Fifth discharge on one finite carrier. Pin: github.com/dbccpage/H3V7N5QF commit e38945d146faaa2c60dcae96cb6b6c6c5123bf38. Sources: `paper/fifth/claim_ledger.md`, `lean4/Fifth/Cost.lean`, `lean4/Fifth/Step.lean`, `code/fifth/cost.py`. Task: ",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "fifth_two_term_round",
+          "fifth_cleared_cost_gap",
+          "sum_loop",
+          "larger_loop",
+          "cost_of",
+          "sum_bare",
+          "larger_bare",
+          "readings_differ_on_one_bra",
+          "same_cost_fails_on_one_bra",
+          "bare_readings_agree"
+        ]
+      },
+      "sha256": "5c2330a12894525101246d1a9eb6f478502ed111f497f25cf92ea89c9387f355"
+    }
+  ],
+  "current_contract": "5c2330a12894525101246d1a9eb6f478502ed111f497f25cf92ea89c9387f355",
+  "current_scoring": "da5be06ab4df3210ce38806e3d5450ada4081dd7b36bf4a458a01a7727ec6b0a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1645,
+      "original_paths": [
+        "code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs\",\n    \"sha256\": \"3c42504132f34c9ca78403f8fe2860512748b52afc825c9b1582dcfb5540a927\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=2, attributed_external_tests=2; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=7, cognitive_upper_bound=50, max_nesting=3\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs\",\n      \"sha256\": \"3c42504132f34c9ca78403f8fe2860512748b52afc825c9b1582dcfb5540a927\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g10/tests/h3_discharge_fifth.rs\",\n      \"sha256\": \"b61229d677b176eabef055deff548799d97fdfed50914d58c7f8524729ed478a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 50,\n    \"file_max_ccn\": 7,\n    \"file_nloc\": 192,\n    \"max_nesting\": 3,\n    \"tests_attributed_external\": 2,\n    \"tests_own\": 2,\n    \"tests_total\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs",
+          "sha256": "3c42504132f34c9ca78403f8fe2860512748b52afc825c9b1582dcfb5540a927"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=2, attributed_external_tests=2; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=7, cognitive_upper_bound=50, max_nesting=3"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g10/src/h3_discharge_fifth.rs",
+            "sha256": "3c42504132f34c9ca78403f8fe2860512748b52afc825c9b1582dcfb5540a927"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g10/tests/h3_discharge_fifth.rs",
+            "sha256": "b61229d677b176eabef055deff548799d97fdfed50914d58c7f8524729ed478a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 50,
+          "file_max_ccn": 7,
+          "file_nloc": 192,
+          "max_nesting": 3,
+          "tests_attributed_external": 2,
+          "tests_own": 2,
+          "tests_total": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "da5be06ab4df3210ce38806e3d5450ada4081dd7b36bf4a458a01a7727ec6b0a"
+    }
+  ]
+}

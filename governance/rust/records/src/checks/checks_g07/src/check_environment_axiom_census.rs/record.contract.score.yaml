@@ -1,0 +1,186 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs",
+      "sha256": "8e345fe349841625932b74a331e3584ff823208f857906f037f971d55288b9c3"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Operational check: environment-wide axiom census over every Omega module root. Port of the former `scripts/check_environment_axiom_census.py`. OPERATIONAL. This check runs a generated Lean 4.33 metaprogram over the compiled environment and ",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MARKER",
+      "CEILING",
+      "NEVER_ALLOWED",
+      "CULPRITS_SHOWN",
+      "POLICY_FILE",
+      "GATE_POLICY",
+      "REFUSAL_CODES",
+      "Policies",
+      "LeanLib",
+      "lean_libs",
+      "modules_of_lakefile",
+      "lakefile_modules",
+      "source_of_lakefile",
+      "module_source",
+      "gate_policies",
+      "allowed_for",
+      "render_lean",
+      "parse_output",
+      "text_declares",
+      "source_declares",
+      "ModuleSummary",
+      "Decision",
+      "decide",
+      "codes",
+      "lake_bin",
+      "run_census",
+      "default_lib_dir",
+      "build_missing",
+      "build_refusals",
+      "main"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1767,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs\",\n    \"sha256\": \"8e345fe349841625932b74a331e3584ff823208f857906f037f971d55288b9c3\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Operational check: environment-wide axiom census over every Omega module root. Port of the former `scripts/check_environment_axiom_census.py`. OPERATIONAL. This check runs a generated Lean 4.33 metaprogram over the compiled environment and \",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MARKER\",\n    \"CEILING\",\n    \"NEVER_ALLOWED\",\n    \"CULPRITS_SHOWN\",\n    \"POLICY_FILE\",\n    \"GATE_POLICY\",\n    \"REFUSAL_CODES\",\n    \"Policies\",\n    \"LeanLib\",\n    \"lean_libs\",\n    \"modules_of_lakefile\",\n    \"lakefile_modules\",\n    \"source_of_lakefile\",\n    \"module_source\",\n    \"gate_policies\",\n    \"allowed_for\",\n    \"render_lean\",\n    \"parse_output\",\n    \"text_declares\",\n    \"source_declares\",\n    \"ModuleSummary\",\n    \"Decision\",\n    \"decide\",\n    \"codes\",\n    \"lake_bin\",\n    \"run_census\",\n    \"default_lib_dir\",\n    \"build_missing\",\n    \"build_refusals\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs",
+          "sha256": "8e345fe349841625932b74a331e3584ff823208f857906f037f971d55288b9c3"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Operational check: environment-wide axiom census over every Omega module root. Port of the former `scripts/check_environment_axiom_census.py`. OPERATIONAL. This check runs a generated Lean 4.33 metaprogram over the compiled environment and ",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MARKER",
+          "CEILING",
+          "NEVER_ALLOWED",
+          "CULPRITS_SHOWN",
+          "POLICY_FILE",
+          "GATE_POLICY",
+          "REFUSAL_CODES",
+          "Policies",
+          "LeanLib",
+          "lean_libs",
+          "modules_of_lakefile",
+          "lakefile_modules",
+          "source_of_lakefile",
+          "module_source",
+          "gate_policies",
+          "allowed_for",
+          "render_lean",
+          "parse_output",
+          "text_declares",
+          "source_declares",
+          "ModuleSummary",
+          "Decision",
+          "decide",
+          "codes",
+          "lake_bin",
+          "run_census",
+          "default_lib_dir",
+          "build_missing",
+          "build_refusals",
+          "main"
+        ]
+      },
+      "sha256": "5c39b392fe345c8187136472f87a9f044e725b122905cb23409d987bd10f9a51"
+    }
+  ],
+  "current_contract": "5c39b392fe345c8187136472f87a9f044e725b122905cb23409d987bd10f9a51",
+  "current_scoring": "970329ca9a30c3e75d34c7530fc40abbf696d498b9155587f7fbe6d3c0dd5393",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1689,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs\",\n    \"sha256\": \"8e345fe349841625932b74a331e3584ff823208f857906f037f971d55288b9c3\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Numerical static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=0, attributed_external_tests=14; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=23, cognitive_upper_bound=176, max_nesting=6\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs\",\n      \"sha256\": \"8e345fe349841625932b74a331e3584ff823208f857906f037f971d55288b9c3\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_check_environment_axiom_census.rs\",\n      \"sha256\": \"2c82b9bacc4481605e905964f79b2fd76f4a5b2fa2a39028c17dfe900a0dc62b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 176,\n    \"file_max_ccn\": 23,\n    \"file_nloc\": 609,\n    \"max_nesting\": 6,\n    \"tests_attributed_external\": 14,\n    \"tests_own\": 0,\n    \"tests_total\": 14\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs",
+          "sha256": "8e345fe349841625932b74a331e3584ff823208f857906f037f971d55288b9c3"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Numerical static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=0, attributed_external_tests=14; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=23, cognitive_upper_bound=176, max_nesting=6"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/src/check_environment_axiom_census.rs",
+            "sha256": "8e345fe349841625932b74a331e3584ff823208f857906f037f971d55288b9c3"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_check_environment_axiom_census.rs",
+            "sha256": "2c82b9bacc4481605e905964f79b2fd76f4a5b2fa2a39028c17dfe900a0dc62b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 176,
+          "file_max_ccn": 23,
+          "file_nloc": 609,
+          "max_nesting": 6,
+          "tests_attributed_external": 14,
+          "tests_own": 0,
+          "tests_total": 14
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "970329ca9a30c3e75d34c7530fc40abbf696d498b9155587f7fbe6d3c0dd5393"
+    }
+  ]
+}

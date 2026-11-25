@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/category_theory/src/monad/monad.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/category_theory/src/monad/monad.rs",
+      "sha256": "007eec8ead82b79ff6647db83db520e63bae99ba9d1a457cddeba84d7cc47ce0"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:monad:monad.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/category_theory/src/monad/monad.rs and live SHA-256 007eec8ead82b79ff6647db83db520e63bae99ba9d1a457cddeba84d7cc47ce0.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "monad shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen. A monad is an endofunctor T with unit η : Id ⇒ T and multiply μ : T² ⇒ T. This shell holds label refs only; law discharge is external.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError_dbff0ffd",
+      "BoundaryResult_dbff0ffd",
+      "Monad",
+      "WriterLawError",
+      "CyclicWriterWitness"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1314,
+      "original_paths": [
+        "code/rust/src/category_theory/src/monad/monad.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/monad/monad.rs\",\n    \"sha256\": \"007eec8ead82b79ff6647db83db520e63bae99ba9d1a457cddeba84d7cc47ce0\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_category_theory:src:category_theory:src:monad:monad.rs\",\n  \"purpose\": \"monad shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen. A monad is an endofunctor T with unit η : Id ⇒ T and multiply μ : T² ⇒ T. This shell holds label refs only; law discharge is external.\",\n  \"symbols\": [\n    \"BoundaryError_dbff0ffd\",\n    \"BoundaryResult_dbff0ffd\",\n    \"Monad\",\n    \"WriterLawError\",\n    \"CyclicWriterWitness\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/category_theory/src/monad/monad.rs and live SHA-256 007eec8ead82b79ff6647db83db520e63bae99ba9d1a457cddeba84d7cc47ce0.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/monad/monad.rs",
+          "sha256": "007eec8ead82b79ff6647db83db520e63bae99ba9d1a457cddeba84d7cc47ce0"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:monad:monad.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/category_theory/src/monad/monad.rs and live SHA-256 007eec8ead82b79ff6647db83db520e63bae99ba9d1a457cddeba84d7cc47ce0.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "monad shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen. A monad is an endofunctor T with unit η : Id ⇒ T and multiply μ : T² ⇒ T. This shell holds label refs only; law discharge is external.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError_dbff0ffd",
+          "BoundaryResult_dbff0ffd",
+          "Monad",
+          "WriterLawError",
+          "CyclicWriterWitness"
+        ]
+      },
+      "sha256": "b2b3329ab3ad92c15605ad336af13f89add54bc629c617a2d2f97f78ba473cf8"
+    }
+  ],
+  "current_contract": "b2b3329ab3ad92c15605ad336af13f89add54bc629c617a2d2f97f78ba473cf8",
+  "current_scoring": "74568dfb77009e2e11a3f19c98b13edf8f84bfa1e18c9d03cba182fe19537283",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1844,
+      "original_paths": [
+        "code/rust/src/category_theory/src/monad/monad.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/monad/monad.rs\",\n    \"sha256\": \"007eec8ead82b79ff6647db83db520e63bae99ba9d1a457cddeba84d7cc47ce0\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:monad:monad.rs, AuthorityEffect=None, and 5 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=6, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=20, max_nesting=2 -> B.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 154,\n    \"file_total_ccn\": 26,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 20,\n    \"max_nesting\": 2,\n    \"method_count\": 14\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/category_theory/src/monad/monad.rs\",\n      \"sha256\": \"007eec8ead82b79ff6647db83db520e63bae99ba9d1a457cddeba84d7cc47ce0\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/monad/monad.rs",
+          "sha256": "007eec8ead82b79ff6647db83db520e63bae99ba9d1a457cddeba84d7cc47ce0"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:monad:monad.rs, AuthorityEffect=None, and 5 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=6, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=20, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/category_theory/src/monad/monad.rs",
+            "sha256": "007eec8ead82b79ff6647db83db520e63bae99ba9d1a457cddeba84d7cc47ce0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 20,
+          "file_max_ccn": 9,
+          "file_nloc": 154,
+          "file_total_ccn": 26,
+          "max_nesting": 2,
+          "method_count": 14
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "74568dfb77009e2e11a3f19c98b13edf8f84bfa1e18c9d03cba182fe19537283"
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+  "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+      "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:ContinuousBoundaryHomotopyPositivstellensatz",
+    "symbols": [
+      "UnitIntervalRat",
+      "zero",
+      "one",
+      "half",
+      "complement",
+      "complement_zero",
+      "complement_one",
+      "CertifiedSliceCertificate",
+      "certificate_in_quadratic_module",
+      "cert_szollosi",
+      "cert_karlsson",
+      "cert_deltoid_cusps",
+      "cert_haagerup",
+      "cert_tao",
+      "convex_margin",
+      "convex_margin_pos",
+      "ContinuousBoundaryHomotopy",
+      "homotopy_szollosi_karlsson",
+      "homotopy_karlsson_deltoid",
+      "homotopy_deltoid_szollosi",
+      "homotopy_karlsson_haagerup",
+      "homotopy_szollosi_tao",
+      "homotopy_karlsson_tao",
+      "canonicalInterfaceHomotopies",
+      "canonical_interface_homotopies_count",
+      "global_homotopy_margin_threshold",
+      "global_homotopy_margin_threshold_pos",
+      "boundary_circulation_gamma",
+      "boundary_circulation_gamma_pos",
+      "continuous_homotopy_boundary_cycle_theorem",
+      "RealSpectrumComponentStatus",
+      "real_spectrum_continuous_gluing_theorem"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean at sha256 345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+        "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1660,
+      "original_paths": [
+        "lean4/ContinuousBoundaryHomotopyPositivstellensatz.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ContinuousBoundaryHomotopyPositivstellensatz.lean\",\n    \"sha256\": \"345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ContinuousBoundaryHomotopyPositivstellensatz.lean\",\n      \"sha256\": \"345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17\",\n  \"subject\": \"lean4/ContinuousBoundaryHomotopyPositivstellensatz.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+          "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+            "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17",
+        "subject": "lean4/ContinuousBoundaryHomotopyPositivstellensatz.lean"
+      },
+      "sha256": "b67075124a03738bd70c1bdacf4ec3c08b212c2c48cea41dc2250071a9688d71"
+    },
+    {
+      "sha256": "c3cec9a624ad1e0ca9d46e2ac78da881fd2ef6b2cd46768978f5bdfd1b56796e",
+      "bytes": 1739,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+          "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/ContinuousBoundaryHomotopyPositivstellensatz",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "UnitIntervalRat",
+          "zero",
+          "one",
+          "half",
+          "complement",
+          "complement_zero",
+          "complement_one",
+          "CertifiedSliceCertificate",
+          "certificate_in_quadratic_module",
+          "cert_szollosi",
+          "cert_karlsson",
+          "cert_deltoid_cusps",
+          "cert_haagerup",
+          "cert_tao",
+          "convex_margin",
+          "convex_margin_pos",
+          "ContinuousBoundaryHomotopy",
+          "homotopy_szollosi_karlsson",
+          "homotopy_karlsson_deltoid",
+          "homotopy_deltoid_szollosi",
+          "homotopy_karlsson_haagerup",
+          "homotopy_szollosi_tao",
+          "homotopy_karlsson_tao",
+          "canonicalInterfaceHomotopies",
+          "canonical_interface_homotopies_count",
+          "global_homotopy_margin_threshold",
+          "global_homotopy_margin_threshold_pos",
+          "boundary_circulation_gamma",
+          "boundary_circulation_gamma_pos",
+          "continuous_homotopy_boundary_cycle_theorem",
+          "RealSpectrumComponentStatus",
+          "real_spectrum_continuous_gluing_theorem"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean\",\n    \"sha256\": \"345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/ContinuousBoundaryHomotopyPositivstellensatz\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"UnitIntervalRat\",\n    \"zero\",\n    \"one\",\n    \"half\",\n    \"complement\",\n    \"complement_zero\",\n    \"complement_one\",\n    \"CertifiedSliceCertificate\",\n    \"certificate_in_quadratic_module\",\n    \"cert_szollosi\",\n    \"cert_karlsson\",\n    \"cert_deltoid_cusps\",\n    \"cert_haagerup\",\n    \"cert_tao\",\n    \"convex_margin\",\n    \"convex_margin_pos\",\n    \"ContinuousBoundaryHomotopy\",\n    \"homotopy_szollosi_karlsson\",\n    \"homotopy_karlsson_deltoid\",\n    \"homotopy_deltoid_szollosi\",\n    \"homotopy_karlsson_haagerup\",\n    \"homotopy_szollosi_tao\",\n    \"homotopy_karlsson_tao\",\n    \"canonicalInterfaceHomotopies\",\n    \"canonical_interface_homotopies_count\",\n    \"global_homotopy_margin_threshold\",\n    \"global_homotopy_margin_threshold_pos\",\n    \"boundary_circulation_gamma\",\n    \"boundary_circulation_gamma_pos\",\n    \"continuous_homotopy_boundary_cycle_theorem\",\n    \"RealSpectrumComponentStatus\",\n    \"real_spectrum_continuous_gluing_theorem\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean"
+      ]
+    },
+    {
+      "sha256": "98ac0636d4844977e0c25f61fd96eef8ebd3df815f06a4ed8941af6ae19eec84",
+      "bytes": 2089,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+          "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:ContinuousBoundaryHomotopyPositivstellensatz",
+        "symbols": [
+          "UnitIntervalRat",
+          "zero",
+          "one",
+          "half",
+          "complement",
+          "complement_zero",
+          "complement_one",
+          "CertifiedSliceCertificate",
+          "certificate_in_quadratic_module",
+          "cert_szollosi",
+          "cert_karlsson",
+          "cert_deltoid_cusps",
+          "cert_haagerup",
+          "cert_tao",
+          "convex_margin",
+          "convex_margin_pos",
+          "ContinuousBoundaryHomotopy",
+          "homotopy_szollosi_karlsson",
+          "homotopy_karlsson_deltoid",
+          "homotopy_deltoid_szollosi",
+          "homotopy_karlsson_haagerup",
+          "homotopy_szollosi_tao",
+          "homotopy_karlsson_tao",
+          "canonicalInterfaceHomotopies",
+          "canonical_interface_homotopies_count",
+          "global_homotopy_margin_threshold",
+          "global_homotopy_margin_threshold_pos",
+          "boundary_circulation_gamma",
+          "boundary_circulation_gamma_pos",
+          "continuous_homotopy_boundary_cycle_theorem",
+          "RealSpectrumComponentStatus",
+          "real_spectrum_continuous_gluing_theorem"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean at sha256 345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+            "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean\",\n    \"sha256\": \"345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:ContinuousBoundaryHomotopyPositivstellensatz\",\n  \"symbols\": [\n    \"UnitIntervalRat\",\n    \"zero\",\n    \"one\",\n    \"half\",\n    \"complement\",\n    \"complement_zero\",\n    \"complement_one\",\n    \"CertifiedSliceCertificate\",\n    \"certificate_in_quadratic_module\",\n    \"cert_szollosi\",\n    \"cert_karlsson\",\n    \"cert_deltoid_cusps\",\n    \"cert_haagerup\",\n    \"cert_tao\",\n    \"convex_margin\",\n    \"convex_margin_pos\",\n    \"ContinuousBoundaryHomotopy\",\n    \"homotopy_szollosi_karlsson\",\n    \"homotopy_karlsson_deltoid\",\n    \"homotopy_deltoid_szollosi\",\n    \"homotopy_karlsson_haagerup\",\n    \"homotopy_szollosi_tao\",\n    \"homotopy_karlsson_tao\",\n    \"canonicalInterfaceHomotopies\",\n    \"canonical_interface_homotopies_count\",\n    \"global_homotopy_margin_threshold\",\n    \"global_homotopy_margin_threshold_pos\",\n    \"boundary_circulation_gamma\",\n    \"boundary_circulation_gamma_pos\",\n    \"continuous_homotopy_boundary_cycle_theorem\",\n    \"RealSpectrumComponentStatus\",\n    \"real_spectrum_continuous_gluing_theorem\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean at sha256 345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean\",\n      \"sha256\": \"345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean"
+      ]
+    }
+  ],
+  "current_contract": "98ac0636d4844977e0c25f61fd96eef8ebd3df815f06a4ed8941af6ae19eec84",
+  "current_scoring": "04b9b12509be05dc3295ba95fd24de1e97600ce6ae56662e4161bf23dd73e7ea",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1630,
+      "original_paths": [
+        "lean4/ContinuousBoundaryHomotopyPositivstellensatz.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ContinuousBoundaryHomotopyPositivstellensatz.lean\",\n    \"sha256\": \"345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ContinuousBoundaryHomotopyPositivstellensatz.lean\",\n      \"sha256\": \"345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+          "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+            "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "04f1c3501bbd11c887dae66f7f4dd1e8135620485b15e01b49b486295698e7a9"
+    },
+    {
+      "sha256": "fef559d04b4c515e7c3b34069a3d023c7509ed8c6ec4c1291cbb4fa204d26eca",
+      "bytes": 1040,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+          "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+            "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 383,
+          "size_bytes": 16052,
+          "sorry_count": 0,
+          "theorem_count": 9
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean\",\n    \"sha256\": \"345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean\",\n      \"sha256\": \"345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 383,\n    \"size_bytes\": 16052,\n    \"sorry_count\": 0,\n    \"theorem_count\": 9\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean"
+      ]
+    },
+    {
+      "sha256": "04b9b12509be05dc3295ba95fd24de1e97600ce6ae56662e4161bf23dd73e7ea",
+      "bytes": 1204,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+          "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 383,
+          "size_bytes": 16052,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 32
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean",
+            "sha256": "345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean\",\n    \"sha256\": \"345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 383,\n    \"size_bytes\": 16052,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 32\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean\",\n      \"sha256\": \"345718b84938d65ff1a8c3b41baa41fc88d244456280b4147ca8daca44b04b17\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/ContinuousBoundaryHomotopyPositivstellensatz.lean"
+      ]
+    }
+  ]
+}

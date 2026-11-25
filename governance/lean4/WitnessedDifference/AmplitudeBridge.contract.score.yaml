@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/AmplitudeBridge.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/AmplitudeBridge.lean",
+      "sha256": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/AmplitudeBridge.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/AmplitudeBridge.lean",
+        "sha256": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/AmplitudeBridge.lean (659 lines, 27275 bytes): 49 theorems/lemmas, 32 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "int_mul_pos",
+      "int_eq_of_pos_mul_eq",
+      "GaussRat",
+      "zero",
+      "one",
+      "I",
+      "add",
+      "neg",
+      "sub",
+      "mul",
+      "conj",
+      "normSq",
+      "denSq",
+      "star",
+      "eqRat",
+      "eqRat_refl",
+      "eqRat_symm",
+      "eqRat_trans",
+      "eqRat_mul",
+      "eqRat_star",
+      "normSq_mul",
+      "denSq_mul",
+      "star_mul_self",
+      "mul_one",
+      "one_mul",
+      "mul_assoc",
+      "mul_comm",
+      "star_mul",
+      "isPhase",
+      "isPhase_one",
+      "isPhase_star",
+      "isPhase_mul",
+      "isPhase_iff",
+      "mul_star_self_eqRat_one",
+      "npow",
+      "zpow",
+      "npow_isPhase",
+      "zpow_isPhase",
+      "zpow_step",
+      "zpow_pred",
+      "zpow_add_ofNat",
+      "zpow_add_negSucc",
+      "zpow_add",
+      "G",
+      "N",
+      "quadReadout",
+      "quarticReadout",
+      "quadReadout_phaseBlind",
+      "quarticReadout_phaseBlind",
+      "gauge_invariance_does_not_select_the_readout",
+      "phaseU",
+      "phaseU_unit_norm",
+      "zpow_phaseU_isPhase",
+      "zpow_phaseU_add",
+      "holonomy_gauge_invariant",
+      "walkLast",
+      "amp",
+      "mul_four_rearrange",
+      "amp_gauge",
+      "walk_holonomy_gauge_invariant",
+      "npow_phaseU_mod5_witness",
+      "npow_star_phaseU_mod5_witness",
+      "phaseU_zpow_ne_one",
+      "nat_mul_five_sq"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2269,
+      "original_paths": [
+        "lean4/WitnessedDifference/AmplitudeBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/AmplitudeBridge.lean\",\n    \"sha256\": \"ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/AmplitudeBridge.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/AmplitudeBridge.lean\",\n      \"sha256\": \"ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/AmplitudeBridge.lean (659 lines, 27275 bytes): 49 theorems/lemmas, 32 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"int_mul_pos\",\n    \"int_eq_of_pos_mul_eq\",\n    \"GaussRat\",\n    \"zero\",\n    \"one\",\n    \"I\",\n    \"add\",\n    \"neg\",\n    \"sub\",\n    \"mul\",\n    \"conj\",\n    \"normSq\",\n    \"denSq\",\n    \"star\",\n    \"eqRat\",\n    \"eqRat_refl\",\n    \"eqRat_symm\",\n    \"eqRat_trans\",\n    \"eqRat_mul\",\n    \"eqRat_star\",\n    \"normSq_mul\",\n    \"denSq_mul\",\n    \"star_mul_self\",\n    \"mul_one\",\n    \"one_mul\",\n    \"mul_assoc\",\n    \"mul_comm\",\n    \"star_mul\",\n    \"isPhase\",\n    \"isPhase_one\",\n    \"isPhase_star\",\n    \"isPhase_mul\",\n    \"isPhase_iff\",\n    \"mul_star_self_eqRat_one\",\n    \"npow\",\n    \"zpow\",\n    \"npow_isPhase\",\n    \"zpow_isPhase\",\n    \"zpow_step\",\n    \"zpow_pred\",\n    \"zpow_add_ofNat\",\n    \"zpow_add_negSucc\",\n    \"zpow_add\",\n    \"G\",\n    \"N\",\n    \"quadReadout\",\n    \"quarticReadout\",\n    \"quadReadout_phaseBlind\",\n    \"quarticReadout_phaseBlind\",\n    \"gauge_invariance_does_not_select_the_readout\",\n    \"phaseU\",\n    \"phaseU_unit_norm\",\n    \"zpow_phaseU_isPhase\",\n    \"zpow_phaseU_add\",\n    \"holonomy_gauge_invariant\",\n    \"walkLast\",\n    \"amp\",\n    \"mul_four_rearrange\",\n    \"amp_gauge\",\n    \"walk_holonomy_gauge_invariant\",\n    \"npow_phaseU_mod5_witness\",\n    \"npow_star_phaseU_mod5_witness\",\n    \"phaseU_zpow_ne_one\",\n    \"nat_mul_five_sq\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/AmplitudeBridge.lean",
+          "sha256": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/AmplitudeBridge.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/AmplitudeBridge.lean",
+            "sha256": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/AmplitudeBridge.lean (659 lines, 27275 bytes): 49 theorems/lemmas, 32 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "int_mul_pos",
+          "int_eq_of_pos_mul_eq",
+          "GaussRat",
+          "zero",
+          "one",
+          "I",
+          "add",
+          "neg",
+          "sub",
+          "mul",
+          "conj",
+          "normSq",
+          "denSq",
+          "star",
+          "eqRat",
+          "eqRat_refl",
+          "eqRat_symm",
+          "eqRat_trans",
+          "eqRat_mul",
+          "eqRat_star",
+          "normSq_mul",
+          "denSq_mul",
+          "star_mul_self",
+          "mul_one",
+          "one_mul",
+          "mul_assoc",
+          "mul_comm",
+          "star_mul",
+          "isPhase",
+          "isPhase_one",
+          "isPhase_star",
+          "isPhase_mul",
+          "isPhase_iff",
+          "mul_star_self_eqRat_one",
+          "npow",
+          "zpow",
+          "npow_isPhase",
+          "zpow_isPhase",
+          "zpow_step",
+          "zpow_pred",
+          "zpow_add_ofNat",
+          "zpow_add_negSucc",
+          "zpow_add",
+          "G",
+          "N",
+          "quadReadout",
+          "quarticReadout",
+          "quadReadout_phaseBlind",
+          "quarticReadout_phaseBlind",
+          "gauge_invariance_does_not_select_the_readout",
+          "phaseU",
+          "phaseU_unit_norm",
+          "zpow_phaseU_isPhase",
+          "zpow_phaseU_add",
+          "holonomy_gauge_invariant",
+          "walkLast",
+          "amp",
+          "mul_four_rearrange",
+          "amp_gauge",
+          "walk_holonomy_gauge_invariant",
+          "npow_phaseU_mod5_witness",
+          "npow_star_phaseU_mod5_witness",
+          "phaseU_zpow_ne_one",
+          "nat_mul_five_sq"
+        ]
+      },
+      "sha256": "9e87197d891626b7cc22ac74f89a3bc77420c667c612d9b7cddeb369bdb15500"
+    }
+  ],
+  "current_contract": "9e87197d891626b7cc22ac74f89a3bc77420c667c612d9b7cddeb369bdb15500",
+  "current_scoring": "944e685bc200b823141de5529f7c6b5fc2dd3d22147b55f941d6d1ded6decea5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1032,
+      "original_paths": [
+        "lean4/WitnessedDifference/AmplitudeBridge.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/AmplitudeBridge.lean\",\n    \"sha256\": \"ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/AmplitudeBridge.lean\",\n      \"sha256\": \"ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 32,\n    \"line_count\": 659,\n    \"size_bytes\": 27275,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 49\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/AmplitudeBridge.lean",
+          "sha256": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/AmplitudeBridge.lean",
+            "sha256": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 32,
+          "line_count": 659,
+          "size_bytes": 27275,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 49
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "944e685bc200b823141de5529f7c6b5fc2dd3d22147b55f941d6d1ded6decea5"
+    }
+  ]
+}

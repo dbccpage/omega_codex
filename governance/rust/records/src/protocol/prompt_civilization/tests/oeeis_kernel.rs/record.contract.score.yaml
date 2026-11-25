@@ -1,0 +1,147 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/prompt_civilization/tests/oeeis_kernel.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/prompt_civilization/tests/oeeis_kernel.rs",
+      "sha256": "88e08e961131ed8e46d29879c0b50b8f0b67e43ecbfdaac319c12c982cef35cb"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-tests-oeeis_kernel.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Integration tests for the OEEIS Exact Immune Kernel (U16). Verifies: - Allostery: Exact integer Hill coefficient n=4, Kd=2 with H(2)=1/2 and H(3)=81/97. - Danger Gate: Quarantine requires both...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryRecord1255b792",
+      "BoundaryError1255b792",
+      "test_allosteric_exact_hill_responses",
+      "test_danger_gate_two_signal_quarantine_invariant",
+      "test_thymus_negative_selection_apoptosis",
+      "test_treg_suppression_on_zero_defect",
+      "test_complement_cascade_capped_by_budget",
+      "test_clonal_decay_and_pruning",
+      "test_kinetic_proofreading_delay",
+      "test_mhc_windowed_slicing",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "l4_boundary_admits_and_refuses_1255b792"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1700,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/tests/oeeis_kernel.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/tests/oeeis_kernel.rs\",\n    \"sha256\": \"88e08e961131ed8e46d29879c0b50b8f0b67e43ecbfdaac319c12c982cef35cb\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-tests-oeeis_kernel.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Integration tests for the OEEIS Exact Immune Kernel (U16). Verifies: - Allostery: Exact integer Hill coefficient n=4, Kd=2 with H(2)=1/2 and H(3)=81/97. - Danger Gate: Quarantine requires both...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryRecord1255b792\",\n    \"BoundaryError1255b792\",\n    \"test_allosteric_exact_hill_responses\",\n    \"test_danger_gate_two_signal_quarantine_invariant\",\n    \"test_thymus_negative_selection_apoptosis\",\n    \"test_treg_suppression_on_zero_defect\",\n    \"test_complement_cascade_capped_by_budget\",\n    \"test_clonal_decay_and_pruning\",\n    \"test_kinetic_proofreading_delay\",\n    \"test_mhc_windowed_slicing\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"l4_boundary_admits_and_refuses_1255b792\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/tests/oeeis_kernel.rs",
+          "sha256": "88e08e961131ed8e46d29879c0b50b8f0b67e43ecbfdaac319c12c982cef35cb"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-tests-oeeis_kernel.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Integration tests for the OEEIS Exact Immune Kernel (U16). Verifies: - Allostery: Exact integer Hill coefficient n=4, Kd=2 with H(2)=1/2 and H(3)=81/97. - Danger Gate: Quarantine requires both...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryRecord1255b792",
+          "BoundaryError1255b792",
+          "test_allosteric_exact_hill_responses",
+          "test_danger_gate_two_signal_quarantine_invariant",
+          "test_thymus_negative_selection_apoptosis",
+          "test_treg_suppression_on_zero_defect",
+          "test_complement_cascade_capped_by_budget",
+          "test_clonal_decay_and_pruning",
+          "test_kinetic_proofreading_delay",
+          "test_mhc_windowed_slicing",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "l4_boundary_admits_and_refuses_1255b792"
+        ]
+      },
+      "sha256": "770605928a260bcb44cc4e94cbb6f5d9ac9a039907b66da269368232c6f46661"
+    }
+  ],
+  "current_contract": "770605928a260bcb44cc4e94cbb6f5d9ac9a039907b66da269368232c6f46661",
+  "current_scoring": "4d90f2315a852547d8ea207e23b34cd737d098beec28232eeb175606d7818d36",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1551,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/tests/oeeis_kernel.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/tests/oeeis_kernel.rs\",\n    \"sha256\": \"88e08e961131ed8e46d29879c0b50b8f0b67e43ecbfdaac319c12c982cef35cb\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=9 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/tests/oeeis_kernel.rs\",\n      \"sha256\": \"88e08e961131ed8e46d29879c0b50b8f0b67e43ecbfdaac319c12c982cef35cb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/tests/oeeis_kernel.rs",
+          "sha256": "88e08e961131ed8e46d29879c0b50b8f0b67e43ecbfdaac319c12c982cef35cb"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=9 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/tests/oeeis_kernel.rs",
+            "sha256": "88e08e961131ed8e46d29879c0b50b8f0b67e43ecbfdaac319c12c982cef35cb"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "4d90f2315a852547d8ea207e23b34cd737d098beec28232eeb175606d7818d36"
+    }
+  ]
+}

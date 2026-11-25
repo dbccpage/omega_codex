@@ -1,0 +1,204 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/kernel/src/obligation.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/kernel/src/obligation.rs",
+      "sha256": "8b85ebc5e402650d9ecb63c7b0ef655a4b926b75311c96821d030167fe5be0de"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_kernel:code-rust-src-core-kernel-src-obligation.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Laws: `urn:omega:rust:engine_kernel:obligation:v1.0.0`.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ObligationId",
+      "ObligationIdError",
+      "Obligations",
+      "ObligationError",
+      "ObligationLedger",
+      "parse",
+      "as_str",
+      "try_from",
+      "from",
+      "fmt",
+      "deserialize",
+      "empty",
+      "single",
+      "of",
+      "combine",
+      "count",
+      "is_empty",
+      "distinct",
+      "total",
+      "ids",
+      "new",
+      "generate",
+      "discharge",
+      "generated",
+      "discharged",
+      "outstanding",
+      "is_settled",
+      "id",
+      "obs",
+      "an_obligation_id_must_be_canonical",
+      "combine_is_commutative",
+      "combine_is_associative",
+      "empty_is_the_identity",
+      "counts_add_rather_than_replace",
+      "a_zero_count_contributes_nothing",
+      "a_zero_count_on_the_wire_is_refused",
+      "combining_past_the_count_ceiling_is_refused_not_wrapped",
+      "a_total_that_would_overflow_is_none_rather_than_saturated",
+      "an_obligation_never_generated_cannot_be_discharged",
+      "discharging_more_than_outstanding_is_refused",
+      "outstanding_is_generated_minus_discharged",
+      "a_ledger_is_settled_only_when_nothing_is_outstanding",
+      "an_empty_ledger_is_settled",
+      "a_forged_ledger_is_refused_on_deserialize",
+      "an_honest_ledger_round_trips",
+      "the_wire_form_is_ordered_so_equal_multisets_serialize_alike",
+      "discharging_zero_is_a_no_op_even_for_an_unknown_id"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2224,
+      "original_paths": [
+        "code/rust/src/core/kernel/src/obligation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/kernel/src/obligation.rs\",\n    \"sha256\": \"8b85ebc5e402650d9ecb63c7b0ef655a4b926b75311c96821d030167fe5be0de\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_kernel:code-rust-src-core-kernel-src-obligation.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Laws: `urn:omega:rust:engine_kernel:obligation:v1.0.0`.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ObligationId\",\n    \"ObligationIdError\",\n    \"Obligations\",\n    \"ObligationError\",\n    \"ObligationLedger\",\n    \"parse\",\n    \"as_str\",\n    \"try_from\",\n    \"from\",\n    \"fmt\",\n    \"deserialize\",\n    \"empty\",\n    \"single\",\n    \"of\",\n    \"combine\",\n    \"count\",\n    \"is_empty\",\n    \"distinct\",\n    \"total\",\n    \"ids\",\n    \"new\",\n    \"generate\",\n    \"discharge\",\n    \"generated\",\n    \"discharged\",\n    \"outstanding\",\n    \"is_settled\",\n    \"id\",\n    \"obs\",\n    \"an_obligation_id_must_be_canonical\",\n    \"combine_is_commutative\",\n    \"combine_is_associative\",\n    \"empty_is_the_identity\",\n    \"counts_add_rather_than_replace\",\n    \"a_zero_count_contributes_nothing\",\n    \"a_zero_count_on_the_wire_is_refused\",\n    \"combining_past_the_count_ceiling_is_refused_not_wrapped\",\n    \"a_total_that_would_overflow_is_none_rather_than_saturated\",\n    \"an_obligation_never_generated_cannot_be_discharged\",\n    \"discharging_more_than_outstanding_is_refused\",\n    \"outstanding_is_generated_minus_discharged\",\n    \"a_ledger_is_settled_only_when_nothing_is_outstanding\",\n    \"an_empty_ledger_is_settled\",\n    \"a_forged_ledger_is_refused_on_deserialize\",\n    \"an_honest_ledger_round_trips\",\n    \"the_wire_form_is_ordered_so_equal_multisets_serialize_alike\",\n    \"discharging_zero_is_a_no_op_even_for_an_unknown_id\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/kernel/src/obligation.rs",
+          "sha256": "8b85ebc5e402650d9ecb63c7b0ef655a4b926b75311c96821d030167fe5be0de"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_kernel:code-rust-src-core-kernel-src-obligation.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Laws: `urn:omega:rust:engine_kernel:obligation:v1.0.0`.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ObligationId",
+          "ObligationIdError",
+          "Obligations",
+          "ObligationError",
+          "ObligationLedger",
+          "parse",
+          "as_str",
+          "try_from",
+          "from",
+          "fmt",
+          "deserialize",
+          "empty",
+          "single",
+          "of",
+          "combine",
+          "count",
+          "is_empty",
+          "distinct",
+          "total",
+          "ids",
+          "new",
+          "generate",
+          "discharge",
+          "generated",
+          "discharged",
+          "outstanding",
+          "is_settled",
+          "id",
+          "obs",
+          "an_obligation_id_must_be_canonical",
+          "combine_is_commutative",
+          "combine_is_associative",
+          "empty_is_the_identity",
+          "counts_add_rather_than_replace",
+          "a_zero_count_contributes_nothing",
+          "a_zero_count_on_the_wire_is_refused",
+          "combining_past_the_count_ceiling_is_refused_not_wrapped",
+          "a_total_that_would_overflow_is_none_rather_than_saturated",
+          "an_obligation_never_generated_cannot_be_discharged",
+          "discharging_more_than_outstanding_is_refused",
+          "outstanding_is_generated_minus_discharged",
+          "a_ledger_is_settled_only_when_nothing_is_outstanding",
+          "an_empty_ledger_is_settled",
+          "a_forged_ledger_is_refused_on_deserialize",
+          "an_honest_ledger_round_trips",
+          "the_wire_form_is_ordered_so_equal_multisets_serialize_alike",
+          "discharging_zero_is_a_no_op_even_for_an_unknown_id"
+        ]
+      },
+      "sha256": "0ffeaea82aa3c0e076008469538c83ab63cbe97d6d6fdec80147a673d72f2631"
+    }
+  ],
+  "current_contract": "0ffeaea82aa3c0e076008469538c83ab63cbe97d6d6fdec80147a673d72f2631",
+  "current_scoring": "fd1ec8fd2ecdbc83d96caa79451de2b04fc6f63f281f5ca9e2ab04172b8bc190",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1487,
+      "original_paths": [
+        "code/rust/src/core/kernel/src/obligation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/kernel/src/obligation.rs\",\n    \"sha256\": \"8b85ebc5e402650d9ecb63c7b0ef655a4b926b75311c96821d030167fe5be0de\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=18 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=19, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/kernel/src/obligation.rs\",\n      \"sha256\": \"8b85ebc5e402650d9ecb63c7b0ef655a4b926b75311c96821d030167fe5be0de\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/kernel/src/obligation.rs",
+          "sha256": "8b85ebc5e402650d9ecb63c7b0ef655a4b926b75311c96821d030167fe5be0de"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=18 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=19, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/kernel/src/obligation.rs",
+            "sha256": "8b85ebc5e402650d9ecb63c7b0ef655a4b926b75311c96821d030167fe5be0de"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "fd1ec8fd2ecdbc83d96caa79451de2b04fc6f63f281f5ca9e2ab04172b8bc190"
+    }
+  ]
+}

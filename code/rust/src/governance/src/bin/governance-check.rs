@@ -136,6 +136,10 @@ fn affected_sources(r: &Repo, changed: &[String]) -> Result<Vec<String>, Fatal> 
             .filter(|s| r.policy.spec_for(s).is_some() && r.root.join(s).is_file())
         {
             out.insert(src);
+        } else if let Some(legacy_equiv) = Policy::canonical_lean_companion_to_legacy(path) {
+            if let Some(base) = legacy_equiv.strip_suffix(&r.policy.companion.suffix) {
+                out.extend(sources_of_companion(r, &legacy_equiv, base));
+            }
         } else if r.policy.spec_for(path).is_some() && r.root.join(path).is_file() {
             out.insert(path.clone());
         } else if let Some(base) = path.strip_suffix(&r.policy.companion.suffix) {
@@ -432,7 +436,8 @@ mod tests {
 
     /// A companion whose contract and score bind `sha`, with the given gates.
     fn companion_doc(rel: &str, sha: &str, gates: serde_json::Value, complete: bool) -> String {
-        let artifact = json!({"path": rel, "sha256": sha, "language": "Rust"});
+        let lang = if rel.ends_with(".lean") { "Lean 4" } else { "Rust" };
+        let artifact = json!({"path": rel, "sha256": sha, "language": lang});
         let contract = json!({"artifact": artifact, "contract_urn": "urn:t"});
         let (composite, token) = if complete { (json!("C"), json!("L4C")) } else { (json!(null), json!(null)) };
         let score = json!({"schema_version": "2.0.0", "artifact": artifact, "level": "L4", "gates": gates,
@@ -611,5 +616,20 @@ mod tests {
         let e = run(&["--root".into(), dir.display().to_string(), "check".into()]).err().unwrap();
         assert!(e.contains(POLICY_PATH), "{e}");
         std::fs::remove_dir_all(&dir).unwrap();
+    }
+
+    #[test]
+    fn affected_sources_maps_canonical_lean_companions() {
+        let t = tmp("lean-affected");
+        let mut policy: serde_json::Value = serde_json::from_str(POLICY).unwrap();
+        policy["populations"].as_array_mut().unwrap().push(json!({"kind": "lean", "language": "Lean 4", "globs": ["lean4/**/*.lean"]}));
+        fs::write(t.0.join(POLICY_PATH), policy.to_string()).unwrap();
+        let sha = write(&t.0, "lean4/Tfqm/Foo.lean", b"def foo : Nat := 1\n");
+        let gates = json!({"G1": "C", "G2": "C", "G3": "C", "G4": "C", "G5": "C"});
+        write(&t.0, "governance/lean4/Tfqm/Foo.contract.score.yaml", companion_doc("lean4/Tfqm/Foo.lean", &sha, gates, true).as_bytes());
+        let r = open(Some(t.0.clone()), true).unwrap();
+        let changed = vec!["governance/lean4/Tfqm/Foo.contract.score.yaml".to_owned()];
+        assert_eq!(affected_sources(&r, &changed).unwrap(), ["lean4/Tfqm/Foo.lean"]);
+        assert!(cmd_explain(&r, "lean4/Tfqm/Foo.lean").unwrap());
     }
 }

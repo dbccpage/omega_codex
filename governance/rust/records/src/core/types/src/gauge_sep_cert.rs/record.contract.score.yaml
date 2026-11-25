@@ -1,0 +1,146 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/gauge_sep_cert.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/gauge_sep_cert.rs",
+      "sha256": "fc2d39b36e1cc6dd32a178b6629b3cd834150c1cf1ed96e68e83090cff7ec177"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-gauge_sep_cert.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module gauge_sep_cert.rs in crate engine_types.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "GaugeClassificationMode",
+      "GaugeSepCertError",
+      "GaugeSepCert",
+      "try_from",
+      "new",
+      "carrier_ref",
+      "gauge_identifier",
+      "nonnegativity_witness_ref",
+      "zero_witness_ref",
+      "lower_bound_witness_ref",
+      "closedness_witness_ref",
+      "replay_ref",
+      "classification_mode",
+      "can_classify_exact_authority",
+      "test_diagnostic_only_cannot_classify_exact_authority",
+      "test_authority_classifying_can_classify_exact_authority",
+      "test_empty_refs_rejected",
+      "test_deserialization_rejects_empty_fields"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1485,
+      "original_paths": [
+        "code/rust/src/core/types/src/gauge_sep_cert.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/gauge_sep_cert.rs\",\n    \"sha256\": \"fc2d39b36e1cc6dd32a178b6629b3cd834150c1cf1ed96e68e83090cff7ec177\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-gauge_sep_cert.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module gauge_sep_cert.rs in crate engine_types.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"GaugeClassificationMode\",\n    \"GaugeSepCertError\",\n    \"GaugeSepCert\",\n    \"try_from\",\n    \"new\",\n    \"carrier_ref\",\n    \"gauge_identifier\",\n    \"nonnegativity_witness_ref\",\n    \"zero_witness_ref\",\n    \"lower_bound_witness_ref\",\n    \"closedness_witness_ref\",\n    \"replay_ref\",\n    \"classification_mode\",\n    \"can_classify_exact_authority\",\n    \"test_diagnostic_only_cannot_classify_exact_authority\",\n    \"test_authority_classifying_can_classify_exact_authority\",\n    \"test_empty_refs_rejected\",\n    \"test_deserialization_rejects_empty_fields\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/gauge_sep_cert.rs",
+          "sha256": "fc2d39b36e1cc6dd32a178b6629b3cd834150c1cf1ed96e68e83090cff7ec177"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-gauge_sep_cert.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module gauge_sep_cert.rs in crate engine_types.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GaugeClassificationMode",
+          "GaugeSepCertError",
+          "GaugeSepCert",
+          "try_from",
+          "new",
+          "carrier_ref",
+          "gauge_identifier",
+          "nonnegativity_witness_ref",
+          "zero_witness_ref",
+          "lower_bound_witness_ref",
+          "closedness_witness_ref",
+          "replay_ref",
+          "classification_mode",
+          "can_classify_exact_authority",
+          "test_diagnostic_only_cannot_classify_exact_authority",
+          "test_authority_classifying_can_classify_exact_authority",
+          "test_empty_refs_rejected",
+          "test_deserialization_rejects_empty_fields"
+        ]
+      },
+      "sha256": "2acb4622b9c7be9023906d9d86495bc1a5491645b14925372d7d0397c90910ad"
+    }
+  ],
+  "current_contract": "2acb4622b9c7be9023906d9d86495bc1a5491645b14925372d7d0397c90910ad",
+  "current_scoring": "de96fa51654763753c949e83e1c60c584571575861f561bcf11c58f6000cd409",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1479,
+      "original_paths": [
+        "code/rust/src/core/types/src/gauge_sep_cert.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/gauge_sep_cert.rs\",\n    \"sha256\": \"fc2d39b36e1cc6dd32a178b6629b3cd834150c1cf1ed96e68e83090cff7ec177\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=7, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/gauge_sep_cert.rs\",\n      \"sha256\": \"fc2d39b36e1cc6dd32a178b6629b3cd834150c1cf1ed96e68e83090cff7ec177\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/gauge_sep_cert.rs",
+          "sha256": "fc2d39b36e1cc6dd32a178b6629b3cd834150c1cf1ed96e68e83090cff7ec177"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=7, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/gauge_sep_cert.rs",
+            "sha256": "fc2d39b36e1cc6dd32a178b6629b3cd834150c1cf1ed96e68e83090cff7ec177"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "de96fa51654763753c949e83e1c60c584571575861f561bcf11c58f6000cd409"
+    }
+  ]
+}

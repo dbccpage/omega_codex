@@ -1,0 +1,124 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/decoherence_functional.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/decoherence_functional.rs",
+      "sha256": "fc327e719dd9b11126b1ac62dd7ffdb12dc339ed5c25aa259c9a98f5d5b39990"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:decoherence_functional.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/decoherence_functional.rs and live SHA-256 fc327e719dd9b11126b1ac62dd7ffdb12dc339ed5c25aa259c9a98f5d5b39990.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Exact finite decoherence functional. Grounded in engine_functional and chain_histories.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "HistoryFamilyShape",
+      "HistoryFamilyError"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1133,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/decoherence_functional.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/decoherence_functional.rs\",\n    \"sha256\": \"fc327e719dd9b11126b1ac62dd7ffdb12dc339ed5c25aa259c9a98f5d5b39990\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:decoherence_functional.rs\",\n  \"purpose\": \"Exact finite decoherence functional. Grounded in engine_functional and chain_histories.\",\n  \"symbols\": [\n    \"HistoryFamilyShape\",\n    \"HistoryFamilyError\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/decoherence_functional.rs and live SHA-256 fc327e719dd9b11126b1ac62dd7ffdb12dc339ed5c25aa259c9a98f5d5b39990.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/decoherence_functional.rs",
+          "sha256": "fc327e719dd9b11126b1ac62dd7ffdb12dc339ed5c25aa259c9a98f5d5b39990"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:decoherence_functional.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/decoherence_functional.rs and live SHA-256 fc327e719dd9b11126b1ac62dd7ffdb12dc339ed5c25aa259c9a98f5d5b39990.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Exact finite decoherence functional. Grounded in engine_functional and chain_histories.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "HistoryFamilyShape",
+          "HistoryFamilyError"
+        ]
+      },
+      "sha256": "9a106943356eb9ab6e4a8d2ed27363d76e3987d0ccf453c57a2c2e9855cee52e"
+    }
+  ],
+  "current_contract": "9a106943356eb9ab6e4a8d2ed27363d76e3987d0ccf453c57a2c2e9855cee52e",
+  "current_scoring": "ec7d0d8eedaa2e6b437da3637bdb9ced6a67c05ffa22e113fc681eb9fe99136c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1879,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/decoherence_functional.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/decoherence_functional.rs\",\n    \"sha256\": \"fc327e719dd9b11126b1ac62dd7ffdb12dc339ed5c25aa259c9a98f5d5b39990\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:decoherence_functional.rs, AuthorityEffect=None, and 2 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=4, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=11, cognitive_upper_bound=12, max_nesting=2 -> B.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 160,\n    \"file_total_ccn\": 16,\n    \"file_max_ccn\": 11,\n    \"cognitive_upper_bound\": 12,\n    \"max_nesting\": 2,\n    \"method_count\": 10\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/decoherence_functional.rs\",\n      \"sha256\": \"fc327e719dd9b11126b1ac62dd7ffdb12dc339ed5c25aa259c9a98f5d5b39990\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/decoherence_functional.rs",
+          "sha256": "fc327e719dd9b11126b1ac62dd7ffdb12dc339ed5c25aa259c9a98f5d5b39990"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:decoherence_functional.rs, AuthorityEffect=None, and 2 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=4, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=11, cognitive_upper_bound=12, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/decoherence_functional.rs",
+            "sha256": "fc327e719dd9b11126b1ac62dd7ffdb12dc339ed5c25aa259c9a98f5d5b39990"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 12,
+          "file_max_ccn": 11,
+          "file_nloc": 160,
+          "file_total_ccn": 16,
+          "max_nesting": 2,
+          "method_count": 10
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "ec7d0d8eedaa2e6b437da3637bdb9ced6a67c05ffa22e113fc681eb9fe99136c"
+    }
+  ]
+}

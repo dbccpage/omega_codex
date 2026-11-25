@@ -1,0 +1,157 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+      "sha256": "f4b2f00e6489b22b0d473ca68ffc89d92a4f9bec0fa2593b297e7ab855f53100"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_o12_xlm_comparison.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact rational witness for `WDP-O12-XLM-COMPARISON` (`derivation.md`).",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Frac",
+      "mixed_partial_log_x_at_zero",
+      "rescaled_row_sum",
+      "Witness",
+      "witness",
+      "reject_xlm_positive_theta_promotion",
+      "BoundaryRecord2b7a3400",
+      "BoundaryError2b7a3400",
+      "new",
+      "gcd",
+      "add",
+      "sub",
+      "mul",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "free_cosh_hessian_and_row_sums_are_exact",
+      "positive_theta_and_wrong_rescaling_promotions_are_refused",
+      "l4_boundary_admits_and_refuses_2b7a3400"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1547,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs\",\n    \"sha256\": \"f4b2f00e6489b22b0d473ca68ffc89d92a4f9bec0fa2593b297e7ab855f53100\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_o12_xlm_comparison.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact rational witness for `WDP-O12-XLM-COMPARISON` (`derivation.md`).\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Frac\",\n    \"mixed_partial_log_x_at_zero\",\n    \"rescaled_row_sum\",\n    \"Witness\",\n    \"witness\",\n    \"reject_xlm_positive_theta_promotion\",\n    \"BoundaryRecord2b7a3400\",\n    \"BoundaryError2b7a3400\",\n    \"new\",\n    \"gcd\",\n    \"add\",\n    \"sub\",\n    \"mul\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"free_cosh_hessian_and_row_sums_are_exact\",\n    \"positive_theta_and_wrong_rescaling_promotions_are_refused\",\n    \"l4_boundary_admits_and_refuses_2b7a3400\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "sha256": "f4b2f00e6489b22b0d473ca68ffc89d92a4f9bec0fa2593b297e7ab855f53100"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_o12_xlm_comparison.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact rational witness for `WDP-O12-XLM-COMPARISON` (`derivation.md`).",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Frac",
+          "mixed_partial_log_x_at_zero",
+          "rescaled_row_sum",
+          "Witness",
+          "witness",
+          "reject_xlm_positive_theta_promotion",
+          "BoundaryRecord2b7a3400",
+          "BoundaryError2b7a3400",
+          "new",
+          "gcd",
+          "add",
+          "sub",
+          "mul",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "free_cosh_hessian_and_row_sums_are_exact",
+          "positive_theta_and_wrong_rescaling_promotions_are_refused",
+          "l4_boundary_admits_and_refuses_2b7a3400"
+        ]
+      },
+      "sha256": "c7450d96d09631f66725e356da1bf4e7e42d06eba4aa1e720398e3535b943e7d"
+    }
+  ],
+  "current_contract": "c7450d96d09631f66725e356da1bf4e7e42d06eba4aa1e720398e3535b943e7d",
+  "current_scoring": "770f0649c64d41451ae495b3c9fa97f56d97849d58a2324c77312b46d3c11aec",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1576,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs\",\n    \"sha256\": \"f4b2f00e6489b22b0d473ca68ffc89d92a4f9bec0fa2593b297e7ab855f53100\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=20, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs\",\n      \"sha256\": \"f4b2f00e6489b22b0d473ca68ffc89d92a4f9bec0fa2593b297e7ab855f53100\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 5\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "sha256": "f4b2f00e6489b22b0d473ca68ffc89d92a4f9bec0fa2593b297e7ab855f53100"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=20, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+            "sha256": "f4b2f00e6489b22b0d473ca68ffc89d92a4f9bec0fa2593b297e7ab855f53100"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 5
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "770f0649c64d41451ae495b3c9fa97f56d97849d58a2324c77312b46d3c11aec"
+    }
+  ]
+}

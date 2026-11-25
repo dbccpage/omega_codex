@@ -3,22 +3,29 @@
   "artifact": "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs",
+      "sha256": "4629a26ed8729dc15efaf0f66bbe73e1c34b5ce47de840cc347ffb2b824be412"
+    },
     "boundaries": [
       "No full refined-carrier operad or blanket original-target closure.",
       "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
     ],
     "contract_urn": "urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:2e5e87af35d73c4ffca7",
     "evidence": [
-      "dag/results/batches/20261021T132245Z_prompts_152_164/README.md"
+      {
+        "path": "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs",
+        "sha256": "4629a26ed8729dc15efaf0f66bbe73e1c34b5ce47de840cc347ffb2b824be412"
+      }
     ],
     "owned_invariants": [
       "Only the literal definitions and declared bounded replay contract of this source are claimed.",
       "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "4629a26ed8729dc15efaf0f66bbe73e1c34b5ce47de840cc347ffb2b824be412",
-    "subject": "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs",
+    "purpose": "Phase fibers over Gaussian integers and the unnormalized two-sector Hadamard readout. Exact i64 replay of `code/python/src/qm/pfp_phase_blind_fiber.py` for PFP batch 01, node L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE. Scope: Z[i] amplitudes only; no Hilbert-space, normalization or physical claim. Auth",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "fiber",
       "readout",
@@ -58,10 +65,49 @@
         ]
       },
       "sha256": "2b144ee644d6068e3f40fee9097488faa2119d8b35b81b9f7c1e395129b1297c"
+    },
+    {
+      "bytes": 1431,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_phase_blind_fiber.rs\",\n    \"sha256\": \"4629a26ed8729dc15efaf0f66bbe73e1c34b5ce47de840cc347ffb2b824be412\"\n  },\n  \"boundaries\": [\n    \"No full refined-carrier operad or blanket original-target closure.\",\n    \"No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:2e5e87af35d73c4ffca7\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_phase_blind_fiber.rs\",\n      \"sha256\": \"4629a26ed8729dc15efaf0f66bbe73e1c34b5ce47de840cc347ffb2b824be412\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and declared bounded replay contract of this source are claimed.\",\n    \"Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target.\"\n  ],\n  \"purpose\": \"Phase fibers over Gaussian integers and the unnormalized two-sector Hadamard readout. Exact i64 replay of `code/python/src/qm/pfp_phase_blind_fiber.py` for PFP batch 01, node L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE. Scope: Z[i] amplitudes only; no Hilbert-space, normalization or physical claim. Auth\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"fiber\",\n    \"readout\",\n    \"line\",\n    \"replay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs",
+          "sha256": "4629a26ed8729dc15efaf0f66bbe73e1c34b5ce47de840cc347ffb2b824be412"
+        },
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:2e5e87af35d73c4ffca7",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs",
+            "sha256": "4629a26ed8729dc15efaf0f66bbe73e1c34b5ce47de840cc347ffb2b824be412"
+          }
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "purpose": "Phase fibers over Gaussian integers and the unnormalized two-sector Hadamard readout. Exact i64 replay of `code/python/src/qm/pfp_phase_blind_fiber.py` for PFP batch 01, node L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE. Scope: Z[i] amplitudes only; no Hilbert-space, normalization or physical claim. Auth",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "fiber",
+          "readout",
+          "line",
+          "replay"
+        ]
+      },
+      "sha256": "84544c440d471f1bd912787b58191b289d2e098993573d450831c3a3a2801e0d"
     }
   ],
-  "current_contract": "2b144ee644d6068e3f40fee9097488faa2119d8b35b81b9f7c1e395129b1297c",
-  "current_scoring": "b4d21a1dd9c06e8a5a9886a5c31a046307edee93aef595a86fcfd702438738b2",
+  "current_contract": "84544c440d471f1bd912787b58191b289d2e098993573d450831c3a3a2801e0d",
+  "current_scoring": "c8c360b0213de01630197381d307c5c8df3d3b63208b8e6a48b39d23c47877d6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs.contract.yaml": "2b144ee644d6068e3f40fee9097488faa2119d8b35b81b9f7c1e395129b1297c",
@@ -167,6 +213,63 @@
         "score_token": null
       },
       "sha256": "b4d21a1dd9c06e8a5a9886a5c31a046307edee93aef595a86fcfd702438738b2"
+    },
+    {
+      "bytes": 1644,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_phase_blind_fiber.rs\",\n    \"sha256\": \"4629a26ed8729dc15efaf0f66bbe73e1c34b5ce47de840cc347ffb2b824be412\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Static scan found 1 float type token(s) (f32/f64) in non-test code -> bounded D.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=7, eff_ccn=7, cognitive_upper_bound=6, max_nesting=4 -> A+.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_phase_blind_fiber.rs\",\n      \"sha256\": \"4629a26ed8729dc15efaf0f66bbe73e1c34b5ce47de840cc347ffb2b824be412\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=102, methods=10, public_symbols=4).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 6,\n    \"file_max_ccn\": 7,\n    \"file_nloc\": 102,\n    \"max_nesting\": 4,\n    \"own_tests\": 4\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs",
+          "sha256": "4629a26ed8729dc15efaf0f66bbe73e1c34b5ce47de840cc347ffb2b824be412"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Static scan found 1 float type token(s) (f32/f64) in non-test code -> bounded D.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=7, eff_ccn=7, cognitive_upper_bound=6, max_nesting=4 -> A+."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs",
+            "sha256": "4629a26ed8729dc15efaf0f66bbe73e1c34b5ce47de840cc347ffb2b824be412"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=102, methods=10, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 6,
+          "file_max_ccn": 7,
+          "file_nloc": 102,
+          "max_nesting": 4,
+          "own_tests": 4
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "c8c360b0213de01630197381d307c5c8df3d3b63208b8e6a48b39d23c47877d6"
     }
   ]
 }

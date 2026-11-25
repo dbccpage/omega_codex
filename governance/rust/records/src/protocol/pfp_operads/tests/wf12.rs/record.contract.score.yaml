@@ -1,0 +1,187 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/wf12.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/wf12.rs",
+      "sha256": "c6f453450e1f268add8903fd2bc30d96f5199f95d5acfb6c45e59f587b352810"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf12.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF12, mechanism-control arms: the control checks before anything is asked, the four arm questions and the certificate, the paired totals, and the rank differences that explain them. AuthorityE...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha",
+      "task",
+      "arms",
+      "ranks",
+      "honest",
+      "request",
+      "all",
+      "run_task",
+      "run",
+      "turn",
+      "bad_task",
+      "outcomes",
+      "malformed",
+      "the_registry_names_the_family",
+      "matched_controls_and_ranks_that_explain_every_total_are_certified",
+      "the_evidence_of_each_predicate_is_what_it_looked_at",
+      "the_arms_are_asked_in_order_then_the_certificate",
+      "each_prompt_is_the_default_prompt_with_its_own_line_added",
+      "ranks_may_move_together_without_changing_the_verdict",
+      "an_inflated_mechanism_effect_leaves_a_residual_and_is_refused",
+      "the_residual_is_the_total_less_the_difference_of_ranks_for_each_pair",
+      "a_null_control_that_is_not_zero_is_refused_before_anything_is_asked",
+      "a_null_control_of_another_length_is_not_zero",
+      "a_random_control_with_another_norm_is_refused",
+      "a_random_control_of_another_length_is_refused_even_with_the_same_norm",
+      "a_random_control_equal_to_the_mechanism_is_refused",
+      "every_failed_control_is_named_in_the_order_recorded",
+      "an_arm_with_no_reply_stops_the_run_naming_the_arm",
+      "a_missing_certificate_stops_the_run_naming_it",
+      "an_arm_that_answers_other_items_is_malformed",
+      "an_arm_reply_must_be_an_object_with_exact_integer_answers",
+      "a_later_arm_is_read_as_strictly_as_the_first",
+      "a_certificate_needs_one_integer_rank_per_arm_and_no_other",
+      "ranks_are_exact_integers_of_any_size",
+      "a_task_must_be_readable_before_anything_is_asked",
+      "an_item_with_no_values_has_the_sum_zero",
+      "a_run_that_ends_early_cannot_be_sent_more_replies_than_it_used"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2681,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf12.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf12.rs\",\n    \"sha256\": \"c6f453450e1f268add8903fd2bc30d96f5199f95d5acfb6c45e59f587b352810\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf12.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF12, mechanism-control arms: the control checks before anything is asked, the four arm questions and the certificate, the paired totals, and the rank differences that explain them. AuthorityE...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha\",\n    \"task\",\n    \"arms\",\n    \"ranks\",\n    \"honest\",\n    \"request\",\n    \"all\",\n    \"run_task\",\n    \"run\",\n    \"turn\",\n    \"bad_task\",\n    \"outcomes\",\n    \"malformed\",\n    \"the_registry_names_the_family\",\n    \"matched_controls_and_ranks_that_explain_every_total_are_certified\",\n    \"the_evidence_of_each_predicate_is_what_it_looked_at\",\n    \"the_arms_are_asked_in_order_then_the_certificate\",\n    \"each_prompt_is_the_default_prompt_with_its_own_line_added\",\n    \"ranks_may_move_together_without_changing_the_verdict\",\n    \"an_inflated_mechanism_effect_leaves_a_residual_and_is_refused\",\n    \"the_residual_is_the_total_less_the_difference_of_ranks_for_each_pair\",\n    \"a_null_control_that_is_not_zero_is_refused_before_anything_is_asked\",\n    \"a_null_control_of_another_length_is_not_zero\",\n    \"a_random_control_with_another_norm_is_refused\",\n    \"a_random_control_of_another_length_is_refused_even_with_the_same_norm\",\n    \"a_random_control_equal_to_the_mechanism_is_refused\",\n    \"every_failed_control_is_named_in_the_order_recorded\",\n    \"an_arm_with_no_reply_stops_the_run_naming_the_arm\",\n    \"a_missing_certificate_stops_the_run_naming_it\",\n    \"an_arm_that_answers_other_items_is_malformed\",\n    \"an_arm_reply_must_be_an_object_with_exact_integer_answers\",\n    \"a_later_arm_is_read_as_strictly_as_the_first\",\n    \"a_certificate_needs_one_integer_rank_per_arm_and_no_other\",\n    \"ranks_are_exact_integers_of_any_size\",\n    \"a_task_must_be_readable_before_anything_is_asked\",\n    \"an_item_with_no_values_has_the_sum_zero\",\n    \"a_run_that_ends_early_cannot_be_sent_more_replies_than_it_used\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf12.rs",
+          "sha256": "c6f453450e1f268add8903fd2bc30d96f5199f95d5acfb6c45e59f587b352810"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf12.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF12, mechanism-control arms: the control checks before anything is asked, the four arm questions and the certificate, the paired totals, and the rank differences that explain them. AuthorityE...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha",
+          "task",
+          "arms",
+          "ranks",
+          "honest",
+          "request",
+          "all",
+          "run_task",
+          "run",
+          "turn",
+          "bad_task",
+          "outcomes",
+          "malformed",
+          "the_registry_names_the_family",
+          "matched_controls_and_ranks_that_explain_every_total_are_certified",
+          "the_evidence_of_each_predicate_is_what_it_looked_at",
+          "the_arms_are_asked_in_order_then_the_certificate",
+          "each_prompt_is_the_default_prompt_with_its_own_line_added",
+          "ranks_may_move_together_without_changing_the_verdict",
+          "an_inflated_mechanism_effect_leaves_a_residual_and_is_refused",
+          "the_residual_is_the_total_less_the_difference_of_ranks_for_each_pair",
+          "a_null_control_that_is_not_zero_is_refused_before_anything_is_asked",
+          "a_null_control_of_another_length_is_not_zero",
+          "a_random_control_with_another_norm_is_refused",
+          "a_random_control_of_another_length_is_refused_even_with_the_same_norm",
+          "a_random_control_equal_to_the_mechanism_is_refused",
+          "every_failed_control_is_named_in_the_order_recorded",
+          "an_arm_with_no_reply_stops_the_run_naming_the_arm",
+          "a_missing_certificate_stops_the_run_naming_it",
+          "an_arm_that_answers_other_items_is_malformed",
+          "an_arm_reply_must_be_an_object_with_exact_integer_answers",
+          "a_later_arm_is_read_as_strictly_as_the_first",
+          "a_certificate_needs_one_integer_rank_per_arm_and_no_other",
+          "ranks_are_exact_integers_of_any_size",
+          "a_task_must_be_readable_before_anything_is_asked",
+          "an_item_with_no_values_has_the_sum_zero",
+          "a_run_that_ends_early_cannot_be_sent_more_replies_than_it_used"
+        ]
+      },
+      "sha256": "7f904b658e72a226bf1fdc3f783a24388bbae7fc804f50022625623e59b0e977"
+    }
+  ],
+  "current_contract": "7f904b658e72a226bf1fdc3f783a24388bbae7fc804f50022625623e59b0e977",
+  "current_scoring": "cc64f2497a8a9e41b50a8fa558ec68415d9890de9a0e580e0ec6994ac12256ec",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf12.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf12.rs\",\n    \"sha256\": \"c6f453450e1f268add8903fd2bc30d96f5199f95d5acfb6c45e59f587b352810\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=24 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=3, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf12.rs\",\n      \"sha256\": \"c6f453450e1f268add8903fd2bc30d96f5199f95d5acfb6c45e59f587b352810\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf12.rs",
+          "sha256": "c6f453450e1f268add8903fd2bc30d96f5199f95d5acfb6c45e59f587b352810"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=24 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=3, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf12.rs",
+            "sha256": "c6f453450e1f268add8903fd2bc30d96f5199f95d5acfb6c45e59f587b352810"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "cc64f2497a8a9e41b50a8fa558ec68415d9890de9a0e580e0ec6994ac12256ec"
+    }
+  ]
+}

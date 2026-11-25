@@ -1,0 +1,137 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs",
+      "sha256": "579740041195fe455f026d2c9706ee87d6fc7dbd308010f38dcee298bd4cbfbc"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:lie_theory:tests:twisted_abelian_algebra",
+    "evidence": [
+      {
+        "path": "code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs",
+        "sha256": "579740041195fe455f026d2c9706ee87d6fc7dbd308010f38dcee298bd4cbfbc"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Finite exact controls for the center theorem and the six-dimensional Weyl realization. These tests make no MUB-extension or primitive-admission claim.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryRecorde3100a70",
+      "BoundaryErrore3100a70"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1248,
+      "original_paths": [
+        "code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs\",\n    \"sha256\": \"579740041195fe455f026d2c9706ee87d6fc7dbd308010f38dcee298bd4cbfbc\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:lie_theory:tests:twisted_abelian_algebra\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Finite exact controls for the center theorem and the six-dimensional Weyl realization. These tests make no MUB-extension or primitive-admission claim.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryRecorde3100a70\",\n    \"BoundaryErrore3100a70\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs\",\n      \"sha256\": \"579740041195fe455f026d2c9706ee87d6fc7dbd308010f38dcee298bd4cbfbc\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs",
+          "sha256": "579740041195fe455f026d2c9706ee87d6fc7dbd308010f38dcee298bd4cbfbc"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:lie_theory:tests:twisted_abelian_algebra",
+        "evidence": [
+          {
+            "path": "code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs",
+            "sha256": "579740041195fe455f026d2c9706ee87d6fc7dbd308010f38dcee298bd4cbfbc"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Finite exact controls for the center theorem and the six-dimensional Weyl realization. These tests make no MUB-extension or primitive-admission claim.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryRecorde3100a70",
+          "BoundaryErrore3100a70"
+        ]
+      },
+      "sha256": "9d99ca1e19de2858a2775419f22b724813635489dcd897646f95b676e3258ba7"
+    }
+  ],
+  "current_contract": "9d99ca1e19de2858a2775419f22b724813635489dcd897646f95b676e3258ba7",
+  "current_scoring": "6cae7187035603754b1003eef280a320bc913e504012a52d619b1c3ee7e826ef",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1651,
+      "original_paths": [
+        "code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs\",\n    \"sha256\": \"579740041195fe455f026d2c9706ee87d6fc7dbd308010f38dcee298bd4cbfbc\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Rust test module; test-scope panics/assertions do not violate production panic freedom.\",\n    \"G4\": \"Attributed tests present (own=8, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=24, max_nesting=5 -> C.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs\",\n      \"sha256\": \"579740041195fe455f026d2c9706ee87d6fc7dbd308010f38dcee298bd4cbfbc\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Substantial test/verification suite (nloc=433, proptests=0).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 24,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 433,\n    \"max_nesting\": 5,\n    \"own_tests\": 8,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs",
+          "sha256": "579740041195fe455f026d2c9706ee87d6fc7dbd308010f38dcee298bd4cbfbc"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Rust test module; test-scope panics/assertions do not violate production panic freedom.",
+          "G4": "Attributed tests present (own=8, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=24, max_nesting=5 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/lie_theory/tests/twisted_abelian_algebra.rs",
+            "sha256": "579740041195fe455f026d2c9706ee87d6fc7dbd308010f38dcee298bd4cbfbc"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Substantial test/verification suite (nloc=433, proptests=0).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 24,
+          "file_max_ccn": 9,
+          "file_nloc": 433,
+          "max_nesting": 5,
+          "own_tests": 8
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "6cae7187035603754b1003eef280a320bc913e504012a52d619b1c3ee7e826ef"
+    }
+  ]
+}

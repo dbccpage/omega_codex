@@ -1,0 +1,208 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/DeBruijnWindows.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/DeBruijnWindows.lean",
+      "sha256": "1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DeBruijnWindows.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/DeBruijnWindows.lean",
+        "sha256": "1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/DeBruijnWindows.lean (445 lines, 19450 bytes): 25 theorems/lemmas, 16 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "pick",
+      "pick_none",
+      "pick_some",
+      "Reserved",
+      "erase_reserved",
+      "Journey",
+      "follow",
+      "Walk",
+      "follow_spec",
+      "degree",
+      "vote",
+      "flow",
+      "iterate",
+      "tour",
+      "Word",
+      "words",
+      "Legal",
+      "mem_words",
+      "product_nodup",
+      "range_nodup",
+      "words_nodup",
+      "words_length",
+      "snoc",
+      "byLast",
+      "lastExit",
+      "snoc_inj",
+      "snoc_mem_words",
+      "forms_snoc",
+      "perm_nodup_ext",
+      "by_last_perm",
+      "degree_groups",
+      "word_balance",
+      "shifts",
+      "wordTrip",
+      "word_tour",
+      "symbols",
+      "letters_of_walk",
+      "linearWord",
+      "colouring",
+      "word_legal",
+      "word_size",
+      "reads_window",
+      "separates_below_threshold"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1771,
+      "original_paths": [
+        "lean4/WitnessedDifference/DeBruijnWindows.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/DeBruijnWindows.lean\",\n    \"sha256\": \"1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/DeBruijnWindows.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/DeBruijnWindows.lean\",\n      \"sha256\": \"1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/DeBruijnWindows.lean (445 lines, 19450 bytes): 25 theorems/lemmas, 16 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"pick\",\n    \"pick_none\",\n    \"pick_some\",\n    \"Reserved\",\n    \"erase_reserved\",\n    \"Journey\",\n    \"follow\",\n    \"Walk\",\n    \"follow_spec\",\n    \"degree\",\n    \"vote\",\n    \"flow\",\n    \"iterate\",\n    \"tour\",\n    \"Word\",\n    \"words\",\n    \"Legal\",\n    \"mem_words\",\n    \"product_nodup\",\n    \"range_nodup\",\n    \"words_nodup\",\n    \"words_length\",\n    \"snoc\",\n    \"byLast\",\n    \"lastExit\",\n    \"snoc_inj\",\n    \"snoc_mem_words\",\n    \"forms_snoc\",\n    \"perm_nodup_ext\",\n    \"by_last_perm\",\n    \"degree_groups\",\n    \"word_balance\",\n    \"shifts\",\n    \"wordTrip\",\n    \"word_tour\",\n    \"symbols\",\n    \"letters_of_walk\",\n    \"linearWord\",\n    \"colouring\",\n    \"word_legal\",\n    \"word_size\",\n    \"reads_window\",\n    \"separates_below_threshold\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/DeBruijnWindows.lean",
+          "sha256": "1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DeBruijnWindows.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/DeBruijnWindows.lean",
+            "sha256": "1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/DeBruijnWindows.lean (445 lines, 19450 bytes): 25 theorems/lemmas, 16 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "pick",
+          "pick_none",
+          "pick_some",
+          "Reserved",
+          "erase_reserved",
+          "Journey",
+          "follow",
+          "Walk",
+          "follow_spec",
+          "degree",
+          "vote",
+          "flow",
+          "iterate",
+          "tour",
+          "Word",
+          "words",
+          "Legal",
+          "mem_words",
+          "product_nodup",
+          "range_nodup",
+          "words_nodup",
+          "words_length",
+          "snoc",
+          "byLast",
+          "lastExit",
+          "snoc_inj",
+          "snoc_mem_words",
+          "forms_snoc",
+          "perm_nodup_ext",
+          "by_last_perm",
+          "degree_groups",
+          "word_balance",
+          "shifts",
+          "wordTrip",
+          "word_tour",
+          "symbols",
+          "letters_of_walk",
+          "linearWord",
+          "colouring",
+          "word_legal",
+          "word_size",
+          "reads_window",
+          "separates_below_threshold"
+        ]
+      },
+      "sha256": "1606877b674b51f17cd5c6215ed24371b79a5b91fab6aab26c04b37698827757"
+    }
+  ],
+  "current_contract": "1606877b674b51f17cd5c6215ed24371b79a5b91fab6aab26c04b37698827757",
+  "current_scoring": "d921095f0ae32cc3b62fa0d4921430eac93eb8b9a78738eaba4d16afc7ca7a14",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1032,
+      "original_paths": [
+        "lean4/WitnessedDifference/DeBruijnWindows.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/DeBruijnWindows.lean\",\n    \"sha256\": \"1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/DeBruijnWindows.lean\",\n      \"sha256\": \"1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 16,\n    \"line_count\": 445,\n    \"size_bytes\": 19450,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 25\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/DeBruijnWindows.lean",
+          "sha256": "1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/DeBruijnWindows.lean",
+            "sha256": "1326485ee3c7d94f1eb820a188f7f488ffcaf70e4eb5c3ed4f07a100c9dca079"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 16,
+          "line_count": 445,
+          "size_bytes": 19450,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 25
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "d921095f0ae32cc3b62fa0d4921430eac93eb8b9a78738eaba4d16afc7ca7a14"
+    }
+  ]
+}

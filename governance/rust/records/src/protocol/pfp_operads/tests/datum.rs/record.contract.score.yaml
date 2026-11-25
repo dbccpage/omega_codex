@@ -1,0 +1,147 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/datum.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/datum.rs",
+      "sha256": "8e9bef2f6391cfd7f9cd7b3787b0b9ad4693760ecb499f7428e1f7478a399ec1"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-datum.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact JSON: what is read, what is refused, and the one text each value has. AuthorityEffect: None. Contract: urn:pfp-operads:datum-tests:v1",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "parse",
+      "refusal",
+      "int",
+      "nested",
+      "scalars_are_read_as_what_they_are",
+      "an_integer_is_read_from_its_digits_at_any_size",
+      "a_number_with_a_fraction_or_an_exponent_is_kept_as_written_and_is_no_integer",
+      "lists_and_objects_are_read_in_full",
+      "a_key_that_appears_twice_is_refused_by_name",
+      "nesting_is_read_to_the_limit_and_refused_one_past_it",
+      "text_that_is_not_one_json_value_is_refused",
+      "the_canonical_text_sorts_keys_by_code_point_and_has_no_spaces",
+      "the_canonical_text_escapes_only_what_json_requires",
+      "the_canonical_text_reads_back_as_the_same_value",
+      "an_outcome_value_keeps_every_integer_exact",
+      "values_are_built_from_plain_rust_values",
+      "a_later_entry_replaces_an_earlier_one_when_a_map_is_built"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1800,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/datum.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/datum.rs\",\n    \"sha256\": \"8e9bef2f6391cfd7f9cd7b3787b0b9ad4693760ecb499f7428e1f7478a399ec1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-datum.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact JSON: what is read, what is refused, and the one text each value has. AuthorityEffect: None. Contract: urn:pfp-operads:datum-tests:v1\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"parse\",\n    \"refusal\",\n    \"int\",\n    \"nested\",\n    \"scalars_are_read_as_what_they_are\",\n    \"an_integer_is_read_from_its_digits_at_any_size\",\n    \"a_number_with_a_fraction_or_an_exponent_is_kept_as_written_and_is_no_integer\",\n    \"lists_and_objects_are_read_in_full\",\n    \"a_key_that_appears_twice_is_refused_by_name\",\n    \"nesting_is_read_to_the_limit_and_refused_one_past_it\",\n    \"text_that_is_not_one_json_value_is_refused\",\n    \"the_canonical_text_sorts_keys_by_code_point_and_has_no_spaces\",\n    \"the_canonical_text_escapes_only_what_json_requires\",\n    \"the_canonical_text_reads_back_as_the_same_value\",\n    \"an_outcome_value_keeps_every_integer_exact\",\n    \"values_are_built_from_plain_rust_values\",\n    \"a_later_entry_replaces_an_earlier_one_when_a_map_is_built\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/datum.rs",
+          "sha256": "8e9bef2f6391cfd7f9cd7b3787b0b9ad4693760ecb499f7428e1f7478a399ec1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-datum.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact JSON: what is read, what is refused, and the one text each value has. AuthorityEffect: None. Contract: urn:pfp-operads:datum-tests:v1",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "parse",
+          "refusal",
+          "int",
+          "nested",
+          "scalars_are_read_as_what_they_are",
+          "an_integer_is_read_from_its_digits_at_any_size",
+          "a_number_with_a_fraction_or_an_exponent_is_kept_as_written_and_is_no_integer",
+          "lists_and_objects_are_read_in_full",
+          "a_key_that_appears_twice_is_refused_by_name",
+          "nesting_is_read_to_the_limit_and_refused_one_past_it",
+          "text_that_is_not_one_json_value_is_refused",
+          "the_canonical_text_sorts_keys_by_code_point_and_has_no_spaces",
+          "the_canonical_text_escapes_only_what_json_requires",
+          "the_canonical_text_reads_back_as_the_same_value",
+          "an_outcome_value_keeps_every_integer_exact",
+          "values_are_built_from_plain_rust_values",
+          "a_later_entry_replaces_an_earlier_one_when_a_map_is_built"
+        ]
+      },
+      "sha256": "38b6320603350a0b553a25706121f4376a7fbbf080923032b9498bb42e7128bc"
+    }
+  ],
+  "current_contract": "38b6320603350a0b553a25706121f4376a7fbbf080923032b9498bb42e7128bc",
+  "current_scoring": "df47fda35cb713e367d160377a7f3331b14ec0c7d1fbfbf57d2260474ddb94c0",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1522,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/datum.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/datum.rs\",\n    \"sha256\": \"8e9bef2f6391cfd7f9cd7b3787b0b9ad4693760ecb499f7428e1f7478a399ec1\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=15 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=1, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/datum.rs\",\n      \"sha256\": \"8e9bef2f6391cfd7f9cd7b3787b0b9ad4693760ecb499f7428e1f7478a399ec1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 2\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/datum.rs",
+          "sha256": "8e9bef2f6391cfd7f9cd7b3787b0b9ad4693760ecb499f7428e1f7478a399ec1"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=15 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=1, max_nesting=0 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/datum.rs",
+            "sha256": "8e9bef2f6391cfd7f9cd7b3787b0b9ad4693760ecb499f7428e1f7478a399ec1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "df47fda35cb713e367d160377a7f3331b14ec0c7d1fbfbf57d2260474ddb94c0"
+    }
+  ]
+}

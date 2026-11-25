@@ -1,0 +1,156 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/SectorCapacity.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/SectorCapacity.lean",
+      "sha256": "14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SectorCapacity.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/SectorCapacity.lean",
+        "sha256": "14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/SectorCapacity.lean (183 lines, 7706 bytes): 8 theorems/lemmas, 9 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "axis",
+      "flip",
+      "IndependentSigns",
+      "diagonal",
+      "dropFirst",
+      "tailOf",
+      "first_split",
+      "sector_calibration_determines_capacity",
+      "diagonal_respects_signs",
+      "diagonal_conserves_capacity",
+      "finite_sign_invariant_capacity_iff_diagonal",
+      "weightedDot",
+      "polarized_capacity_is_weighted_dot",
+      "cycle",
+      "repairCost",
+      "repair_cost_is_minimum",
+      "repair_cost_squared_fails_capacity_conservation"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1486,
+      "original_paths": [
+        "lean4/WitnessedDifference/SectorCapacity.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/SectorCapacity.lean\",\n    \"sha256\": \"14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/SectorCapacity.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/SectorCapacity.lean\",\n      \"sha256\": \"14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/SectorCapacity.lean (183 lines, 7706 bytes): 8 theorems/lemmas, 9 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"axis\",\n    \"flip\",\n    \"IndependentSigns\",\n    \"diagonal\",\n    \"dropFirst\",\n    \"tailOf\",\n    \"first_split\",\n    \"sector_calibration_determines_capacity\",\n    \"diagonal_respects_signs\",\n    \"diagonal_conserves_capacity\",\n    \"finite_sign_invariant_capacity_iff_diagonal\",\n    \"weightedDot\",\n    \"polarized_capacity_is_weighted_dot\",\n    \"cycle\",\n    \"repairCost\",\n    \"repair_cost_is_minimum\",\n    \"repair_cost_squared_fails_capacity_conservation\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/SectorCapacity.lean",
+          "sha256": "14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SectorCapacity.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/SectorCapacity.lean",
+            "sha256": "14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/SectorCapacity.lean (183 lines, 7706 bytes): 8 theorems/lemmas, 9 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "axis",
+          "flip",
+          "IndependentSigns",
+          "diagonal",
+          "dropFirst",
+          "tailOf",
+          "first_split",
+          "sector_calibration_determines_capacity",
+          "diagonal_respects_signs",
+          "diagonal_conserves_capacity",
+          "finite_sign_invariant_capacity_iff_diagonal",
+          "weightedDot",
+          "polarized_capacity_is_weighted_dot",
+          "cycle",
+          "repairCost",
+          "repair_cost_is_minimum",
+          "repair_cost_squared_fails_capacity_conservation"
+        ]
+      },
+      "sha256": "706887a697ea67f8a4ee066cc8362c861396604b895b7225becd498cebcacbbe"
+    }
+  ],
+  "current_contract": "706887a697ea67f8a4ee066cc8362c861396604b895b7225becd498cebcacbbe",
+  "current_scoring": "d1c2aa3eca6122a569b74d577952158d37740d08bd77a04ea26fe3facf0ee398",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1027,
+      "original_paths": [
+        "lean4/WitnessedDifference/SectorCapacity.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/SectorCapacity.lean\",\n    \"sha256\": \"14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/SectorCapacity.lean\",\n      \"sha256\": \"14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 9,\n    \"line_count\": 183,\n    \"size_bytes\": 7706,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 8\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/SectorCapacity.lean",
+          "sha256": "14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/SectorCapacity.lean",
+            "sha256": "14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 9,
+          "line_count": 183,
+          "size_bytes": 7706,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 8
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "d1c2aa3eca6122a569b74d577952158d37740d08bd77a04ea26fe3facf0ee398"
+    }
+  ]
+}

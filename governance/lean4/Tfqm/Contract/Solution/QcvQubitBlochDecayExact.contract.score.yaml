@@ -1,0 +1,207 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean",
+      "sha256": "4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:QcvQubitBlochDecayExact",
+    "symbols": [
+      "contract.qcv_qubit_bloch_decay_exact."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean at sha256 4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean",
+        "sha256": "4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "91e8f66c3f8f775bfa259d15cc776591e83271c50ae75ce4268b6072d8207351",
+      "bytes": 1193,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/qcv_qubit_bloch_decay_exact.lean",
+          "sha256": "4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/solution/qcv_qubit_bloch_decay_exact",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.qcv_qubit_bloch_decay_exact.«QcSelfObstruction.sqDist_runB»",
+          "contract.qcv_qubit_bloch_decay_exact.«QcSelfObstruction.sqDist_runB_le»",
+          "contract.qcv_qubit_bloch_decay_exact.«QcSelfObstruction.sqDist_stepB»",
+          "contract.qcv_qubit_bloch_decay_exact.«QcSelfObstruction.rot_dot»",
+          "contract.qcv_qubit_bloch_decay_exact.«QcSelfObstruction.blochMat_sq»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/qcv_qubit_bloch_decay_exact.lean\",\n    \"sha256\": \"4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/solution/qcv_qubit_bloch_decay_exact\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.qcv_qubit_bloch_decay_exact.«QcSelfObstruction.sqDist_runB»\",\n    \"contract.qcv_qubit_bloch_decay_exact.«QcSelfObstruction.sqDist_runB_le»\",\n    \"contract.qcv_qubit_bloch_decay_exact.«QcSelfObstruction.sqDist_stepB»\",\n    \"contract.qcv_qubit_bloch_decay_exact.«QcSelfObstruction.rot_dot»\",\n    \"contract.qcv_qubit_bloch_decay_exact.«QcSelfObstruction.blochMat_sq»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/qcv_qubit_bloch_decay_exact.lean"
+      ]
+    },
+    {
+      "sha256": "9b9ddff0e2064e74c51e4660755cba8ad101866f2ef4c884c457a1c114c82b7b",
+      "bytes": 1184,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean",
+          "sha256": "4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:QcvQubitBlochDecayExact",
+        "symbols": [
+          "contract.qcv_qubit_bloch_decay_exact."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean at sha256 4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean",
+            "sha256": "4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean\",\n    \"sha256\": \"4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Solution:QcvQubitBlochDecayExact\",\n  \"symbols\": [\n    \"contract.qcv_qubit_bloch_decay_exact.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean at sha256 4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean\",\n      \"sha256\": \"4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean"
+      ]
+    }
+  ],
+  "current_contract": "9b9ddff0e2064e74c51e4660755cba8ad101866f2ef4c884c457a1c114c82b7b",
+  "current_scoring": "5fa780e8aa9b0e49d6325778b5e1d9982d9889fa6bd922a1e39e41bab44897f6",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "f37d69ce7a46396c947013d8073a5276ee3039699fb019c37afae4b6def98850",
+      "bytes": 1040,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/qcv_qubit_bloch_decay_exact.lean",
+          "sha256": "4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/contract/solution/qcv_qubit_bloch_decay_exact.lean",
+            "sha256": "4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 44,
+          "size_bytes": 2400,
+          "sorry_count": 0,
+          "theorem_count": 5
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/qcv_qubit_bloch_decay_exact.lean\",\n    \"sha256\": \"4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/contract/solution/qcv_qubit_bloch_decay_exact.lean\",\n      \"sha256\": \"4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 44,\n    \"size_bytes\": 2400,\n    \"sorry_count\": 0,\n    \"theorem_count\": 5\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/qcv_qubit_bloch_decay_exact.lean"
+      ]
+    },
+    {
+      "sha256": "5fa780e8aa9b0e49d6325778b5e1d9982d9889fa6bd922a1e39e41bab44897f6",
+      "bytes": 1195,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean",
+          "sha256": "4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 44,
+          "size_bytes": 2400,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean",
+            "sha256": "4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean\",\n    \"sha256\": \"4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 44,\n    \"size_bytes\": 2400,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean\",\n      \"sha256\": \"4065f215f49bdc8a5ca60005f3e52920526c26afe9d5f7289d6691035ed662e9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/QcvQubitBlochDecayExact.lean"
+      ]
+    }
+  ]
+}

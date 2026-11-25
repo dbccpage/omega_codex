@@ -1,0 +1,165 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/solvers/src/cert_phi1_distribution.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/solvers/src/cert_phi1_distribution.rs",
+      "sha256": "c7665e9c143cdc45df5d70904c99fc4a472a27cb213eab032ceb0d980ceb4edd"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/solvers/src/cert_phi1_distribution.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:solvers:src:cert_phi1_distribution",
+    "evidence": [
+      {
+        "path": "code/rust/src/solvers/src/cert_phi1_distribution.rs",
+        "sha256": "c7665e9c143cdc45df5d70904c99fc4a472a27cb213eab032ceb0d980ceb4edd"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Exact certificate for the distribution-sensitive E.7a ground-state bound. --- Math Contract: - Purpose: replay the exact scalar inequalities used by the OBL-1a refinement of the E.7a lower bound. - Inputs: a positive graph spectral gap `alpha` and a nonempty finite list of nonnegative diagonal loads",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "OBL1A_DISTRIBUTION_BOUND_SCHEMA",
+      "OBL1A_HARD_MAX_LOAD_COUNT",
+      "OBL1A_HARD_MAX_RATIONAL_BITS",
+      "OBL1A_HARD_MAX_ACCUMULATOR_BITS",
+      "OBL1A_LEAN_BOUND_THEOREM",
+      "OBL1A_LEAN_IMPROVEMENT_THEOREM",
+      "OBL1A_LEAN_SOURCE",
+      "OBL1A_LEAN_AUDIT_SOURCE",
+      "OBL1A_LEAN_SOURCE_SHA256",
+      "OBL1A_LEAN_AUDIT_SHA256",
+      "OBL1A_ALLOWED_LEAN_AXIOMS",
+      "DistributionBoundCase",
+      "Obl1aTheoremReceipt",
+      "DistributionBoundCertificate",
+      "DistributionBoundError",
+      "DistributionBoundVerifier"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1839,
+      "original_paths": [
+        "code/rust/src/solvers/src/cert_phi1_distribution.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/solvers/src/cert_phi1_distribution.rs\",\n    \"sha256\": \"c7665e9c143cdc45df5d70904c99fc4a472a27cb213eab032ceb0d980ceb4edd\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/solvers/src/cert_phi1_distribution.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:solvers:src:cert_phi1_distribution\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact certificate for the distribution-sensitive E.7a ground-state bound. --- Math Contract: - Purpose: replay the exact scalar inequalities used by the OBL-1a refinement of the E.7a lower bound. - Inputs: a positive graph spectral gap `alpha` and a nonempty finite list of nonnegative diagonal loads\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"OBL1A_DISTRIBUTION_BOUND_SCHEMA\",\n    \"OBL1A_HARD_MAX_LOAD_COUNT\",\n    \"OBL1A_HARD_MAX_RATIONAL_BITS\",\n    \"OBL1A_HARD_MAX_ACCUMULATOR_BITS\",\n    \"OBL1A_LEAN_BOUND_THEOREM\",\n    \"OBL1A_LEAN_IMPROVEMENT_THEOREM\",\n    \"OBL1A_LEAN_SOURCE\",\n    \"OBL1A_LEAN_AUDIT_SOURCE\",\n    \"OBL1A_LEAN_SOURCE_SHA256\",\n    \"OBL1A_LEAN_AUDIT_SHA256\",\n    \"OBL1A_ALLOWED_LEAN_AXIOMS\",\n    \"DistributionBoundCase\",\n    \"Obl1aTheoremReceipt\",\n    \"DistributionBoundCertificate\",\n    \"DistributionBoundError\",\n    \"DistributionBoundVerifier\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/solvers/src/cert_phi1_distribution.rs\",\n      \"sha256\": \"c7665e9c143cdc45df5d70904c99fc4a472a27cb213eab032ceb0d980ceb4edd\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/solvers/src/cert_phi1_distribution.rs",
+          "sha256": "c7665e9c143cdc45df5d70904c99fc4a472a27cb213eab032ceb0d980ceb4edd"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/solvers/src/cert_phi1_distribution.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:solvers:src:cert_phi1_distribution",
+        "evidence": [
+          {
+            "path": "code/rust/src/solvers/src/cert_phi1_distribution.rs",
+            "sha256": "c7665e9c143cdc45df5d70904c99fc4a472a27cb213eab032ceb0d980ceb4edd"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact certificate for the distribution-sensitive E.7a ground-state bound. --- Math Contract: - Purpose: replay the exact scalar inequalities used by the OBL-1a refinement of the E.7a lower bound. - Inputs: a positive graph spectral gap `alpha` and a nonempty finite list of nonnegative diagonal loads",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "OBL1A_DISTRIBUTION_BOUND_SCHEMA",
+          "OBL1A_HARD_MAX_LOAD_COUNT",
+          "OBL1A_HARD_MAX_RATIONAL_BITS",
+          "OBL1A_HARD_MAX_ACCUMULATOR_BITS",
+          "OBL1A_LEAN_BOUND_THEOREM",
+          "OBL1A_LEAN_IMPROVEMENT_THEOREM",
+          "OBL1A_LEAN_SOURCE",
+          "OBL1A_LEAN_AUDIT_SOURCE",
+          "OBL1A_LEAN_SOURCE_SHA256",
+          "OBL1A_LEAN_AUDIT_SHA256",
+          "OBL1A_ALLOWED_LEAN_AXIOMS",
+          "DistributionBoundCase",
+          "Obl1aTheoremReceipt",
+          "DistributionBoundCertificate",
+          "DistributionBoundError",
+          "DistributionBoundVerifier"
+        ]
+      },
+      "sha256": "7bbaba978e4708a3bac64b4113491c9ab508b40b13d3e8d0b64c10b7d3a3fe3a"
+    }
+  ],
+  "current_contract": "7bbaba978e4708a3bac64b4113491c9ab508b40b13d3e8d0b64c10b7d3a3fe3a",
+  "current_scoring": "b8080bd83c66a49525553b3e51a24dc27958755c0797403d07683ec9b974cfb9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1635,
+      "original_paths": [
+        "code/rust/src/solvers/src/cert_phi1_distribution.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/solvers/src/cert_phi1_distribution.rs\",\n    \"sha256\": \"c7665e9c143cdc45df5d70904c99fc4a472a27cb213eab032ceb0d980ceb4edd\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=53, max_nesting=2 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/solvers/src/cert_phi1_distribution.rs\",\n      \"sha256\": \"c7665e9c143cdc45df5d70904c99fc4a472a27cb213eab032ceb0d980ceb4edd\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=1260, methods=87, public_symbols=16).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 53,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 1260,\n    \"max_nesting\": 2,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/solvers/src/cert_phi1_distribution.rs",
+          "sha256": "c7665e9c143cdc45df5d70904c99fc4a472a27cb213eab032ceb0d980ceb4edd"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=53, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/solvers/src/cert_phi1_distribution.rs",
+            "sha256": "c7665e9c143cdc45df5d70904c99fc4a472a27cb213eab032ceb0d980ceb4edd"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=1260, methods=87, public_symbols=16).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 53,
+          "file_max_ccn": 10,
+          "file_nloc": 1260,
+          "max_nesting": 2,
+          "own_tests": 1
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "b8080bd83c66a49525553b3e51a24dc27958755c0797403d07683ec9b974cfb9"
+    }
+  ]
+}

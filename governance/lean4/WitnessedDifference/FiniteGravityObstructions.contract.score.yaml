@@ -1,0 +1,236 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/FiniteGravityObstructions.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/FiniteGravityObstructions.lean",
+      "sha256": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FiniteGravityObstructions.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/FiniteGravityObstructions.lean",
+        "sha256": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/FiniteGravityObstructions.lean (530 lines, 25407 bytes): 26 theorems/lemmas, 29 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "V4",
+      "v4Add",
+      "v4Sub",
+      "v4Neg",
+      "v4Scale",
+      "dot4",
+      "e4_0",
+      "e4_1",
+      "e4_2",
+      "e4_3",
+      "foldTurn4",
+      "unitAxes4",
+      "dot4_comm",
+      "dot4_add_r",
+      "dot4_sub_r",
+      "dot4_scale_r",
+      "foldTurn4_spec",
+      "foldTurn4_reverse_cancel_orthonormal",
+      "foldTurn4_reverse_cancel",
+      "fourCellHingeLoop",
+      "four_cells_around_hinge_identity",
+      "threeCellTessLoop",
+      "three_cells_leave_quarter_turn",
+      "openSlabHinges",
+      "zoneTotal_append",
+      "zoneTotal_replicate",
+      "openSlab_bulk_zoneTotal",
+      "BoundaryHinge",
+      "ghyBoundaryTerm",
+      "ghyZoneTotal",
+      "ghyBoundaryTerm_add",
+      "ghyBoundaryTerm_unit",
+      "openSlabBoundary",
+      "ghyZoneTotal_append",
+      "ghyZoneTotal_replicate",
+      "openSlab_ghy_counterterm",
+      "actionWithBoundary",
+      "openBlock_ghy_stationary",
+      "action_unit_rescaling",
+      "coupling_prefactor_invariant",
+      "matterWork",
+      "sourcedAction",
+      "SourcedStationary",
+      "matterWork_add",
+      "matterWork_unit",
+      "sourced_stationary_iff",
+      "sourced_geometry_dichotomy",
+      "multi_step_onsite_invariant",
+      "permComp",
+      "loopTransport",
+      "permInv",
+      "conjStep",
+      "fixedPoints",
+      "z5Shift",
+      "z5Flip12",
+      "z5Cycle3",
+      "z5_two_step_loop_separation"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2372,
+      "original_paths": [
+        "lean4/WitnessedDifference/FiniteGravityObstructions.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/FiniteGravityObstructions.lean\",\n    \"sha256\": \"7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/FiniteGravityObstructions.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/FiniteGravityObstructions.lean\",\n      \"sha256\": \"7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/FiniteGravityObstructions.lean (530 lines, 25407 bytes): 26 theorems/lemmas, 29 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"V4\",\n    \"v4Add\",\n    \"v4Sub\",\n    \"v4Neg\",\n    \"v4Scale\",\n    \"dot4\",\n    \"e4_0\",\n    \"e4_1\",\n    \"e4_2\",\n    \"e4_3\",\n    \"foldTurn4\",\n    \"unitAxes4\",\n    \"dot4_comm\",\n    \"dot4_add_r\",\n    \"dot4_sub_r\",\n    \"dot4_scale_r\",\n    \"foldTurn4_spec\",\n    \"foldTurn4_reverse_cancel_orthonormal\",\n    \"foldTurn4_reverse_cancel\",\n    \"fourCellHingeLoop\",\n    \"four_cells_around_hinge_identity\",\n    \"threeCellTessLoop\",\n    \"three_cells_leave_quarter_turn\",\n    \"openSlabHinges\",\n    \"zoneTotal_append\",\n    \"zoneTotal_replicate\",\n    \"openSlab_bulk_zoneTotal\",\n    \"BoundaryHinge\",\n    \"ghyBoundaryTerm\",\n    \"ghyZoneTotal\",\n    \"ghyBoundaryTerm_add\",\n    \"ghyBoundaryTerm_unit\",\n    \"openSlabBoundary\",\n    \"ghyZoneTotal_append\",\n    \"ghyZoneTotal_replicate\",\n    \"openSlab_ghy_counterterm\",\n    \"actionWithBoundary\",\n    \"openBlock_ghy_stationary\",\n    \"action_unit_rescaling\",\n    \"coupling_prefactor_invariant\",\n    \"matterWork\",\n    \"sourcedAction\",\n    \"SourcedStationary\",\n    \"matterWork_add\",\n    \"matterWork_unit\",\n    \"sourced_stationary_iff\",\n    \"sourced_geometry_dichotomy\",\n    \"multi_step_onsite_invariant\",\n    \"permComp\",\n    \"loopTransport\",\n    \"permInv\",\n    \"conjStep\",\n    \"fixedPoints\",\n    \"z5Shift\",\n    \"z5Flip12\",\n    \"z5Cycle3\",\n    \"z5_two_step_loop_separation\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/FiniteGravityObstructions.lean",
+          "sha256": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FiniteGravityObstructions.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/FiniteGravityObstructions.lean",
+            "sha256": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/FiniteGravityObstructions.lean (530 lines, 25407 bytes): 26 theorems/lemmas, 29 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "V4",
+          "v4Add",
+          "v4Sub",
+          "v4Neg",
+          "v4Scale",
+          "dot4",
+          "e4_0",
+          "e4_1",
+          "e4_2",
+          "e4_3",
+          "foldTurn4",
+          "unitAxes4",
+          "dot4_comm",
+          "dot4_add_r",
+          "dot4_sub_r",
+          "dot4_scale_r",
+          "foldTurn4_spec",
+          "foldTurn4_reverse_cancel_orthonormal",
+          "foldTurn4_reverse_cancel",
+          "fourCellHingeLoop",
+          "four_cells_around_hinge_identity",
+          "threeCellTessLoop",
+          "three_cells_leave_quarter_turn",
+          "openSlabHinges",
+          "zoneTotal_append",
+          "zoneTotal_replicate",
+          "openSlab_bulk_zoneTotal",
+          "BoundaryHinge",
+          "ghyBoundaryTerm",
+          "ghyZoneTotal",
+          "ghyBoundaryTerm_add",
+          "ghyBoundaryTerm_unit",
+          "openSlabBoundary",
+          "ghyZoneTotal_append",
+          "ghyZoneTotal_replicate",
+          "openSlab_ghy_counterterm",
+          "actionWithBoundary",
+          "openBlock_ghy_stationary",
+          "action_unit_rescaling",
+          "coupling_prefactor_invariant",
+          "matterWork",
+          "sourcedAction",
+          "SourcedStationary",
+          "matterWork_add",
+          "matterWork_unit",
+          "sourced_stationary_iff",
+          "sourced_geometry_dichotomy",
+          "multi_step_onsite_invariant",
+          "permComp",
+          "loopTransport",
+          "permInv",
+          "conjStep",
+          "fixedPoints",
+          "z5Shift",
+          "z5Flip12",
+          "z5Cycle3",
+          "z5_two_step_loop_separation"
+        ]
+      },
+      "sha256": "54ac1d12cb166e87cc306d966da0d75f4507b421608e313178c6d1daea6c1821"
+    }
+  ],
+  "current_contract": "54ac1d12cb166e87cc306d966da0d75f4507b421608e313178c6d1daea6c1821",
+  "current_scoring": "9c87ee6421dd4b39c5d9d0c69f6ae185ce05648883575cbc81d89fbcaa0a54d7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1052,
+      "original_paths": [
+        "lean4/WitnessedDifference/FiniteGravityObstructions.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/FiniteGravityObstructions.lean\",\n    \"sha256\": \"7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/FiniteGravityObstructions.lean\",\n      \"sha256\": \"7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 29,\n    \"line_count\": 530,\n    \"size_bytes\": 25407,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 26\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/FiniteGravityObstructions.lean",
+          "sha256": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/FiniteGravityObstructions.lean",
+            "sha256": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 29,
+          "line_count": 530,
+          "size_bytes": 25407,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 26
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "9c87ee6421dd4b39c5d9d0c69f6ae185ce05648883575cbc81d89fbcaa0a54d7"
+    }
+  ]
+}

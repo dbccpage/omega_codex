@@ -1,0 +1,162 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/observer_site.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/observer_site.rs",
+      "sha256": "e87d79c5729f63f6c208c3d093eb4bd434e54fd62d04f740a7c1f7772e7a179a"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-observer_site.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Constrained finite observer presentations with coherent report transports. A context carries admissible pointwise reports and an injective decoding into shared report values. Transport is deco...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ObserverReport",
+      "ObserverPresentation",
+      "ConstrainedObserverSite",
+      "ObserverSiteError",
+      "ConstraintGluingObstruction",
+      "ObserverDescentReceipt",
+      "solve_constrained_observer_descent",
+      "verify_constrained_observer_descent",
+      "ObserverCoverClassification",
+      "classify_observer_cover",
+      "verify_observer_cover_classification",
+      "compile",
+      "compile_presentation",
+      "presentation_mask",
+      "decode_admissible_reports",
+      "decode_single_report",
+      "build_restrictions",
+      "restrict_context_reports",
+      "validate",
+      "mask",
+      "report",
+      "equality_site",
+      "coherent_observer_charts_glue_exactly_when_global_constraint_allows",
+      "complete_assignment_families_satisfy_the_cover_sheaf_law",
+      "replay_binds_actual_constraints_cover_and_local_reports",
+      "invalid_report_families_do_not_become_presheaves"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1942,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/observer_site.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/observer_site.rs\",\n    \"sha256\": \"e87d79c5729f63f6c208c3d093eb4bd434e54fd62d04f740a7c1f7772e7a179a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-observer_site.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Constrained finite observer presentations with coherent report transports. A context carries admissible pointwise reports and an injective decoding into shared report values. Transport is deco...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ObserverReport\",\n    \"ObserverPresentation\",\n    \"ConstrainedObserverSite\",\n    \"ObserverSiteError\",\n    \"ConstraintGluingObstruction\",\n    \"ObserverDescentReceipt\",\n    \"solve_constrained_observer_descent\",\n    \"verify_constrained_observer_descent\",\n    \"ObserverCoverClassification\",\n    \"classify_observer_cover\",\n    \"verify_observer_cover_classification\",\n    \"compile\",\n    \"compile_presentation\",\n    \"presentation_mask\",\n    \"decode_admissible_reports\",\n    \"decode_single_report\",\n    \"build_restrictions\",\n    \"restrict_context_reports\",\n    \"validate\",\n    \"mask\",\n    \"report\",\n    \"equality_site\",\n    \"coherent_observer_charts_glue_exactly_when_global_constraint_allows\",\n    \"complete_assignment_families_satisfy_the_cover_sheaf_law\",\n    \"replay_binds_actual_constraints_cover_and_local_reports\",\n    \"invalid_report_families_do_not_become_presheaves\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/observer_site.rs",
+          "sha256": "e87d79c5729f63f6c208c3d093eb4bd434e54fd62d04f740a7c1f7772e7a179a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-observer_site.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Constrained finite observer presentations with coherent report transports. A context carries admissible pointwise reports and an injective decoding into shared report values. Transport is deco...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ObserverReport",
+          "ObserverPresentation",
+          "ConstrainedObserverSite",
+          "ObserverSiteError",
+          "ConstraintGluingObstruction",
+          "ObserverDescentReceipt",
+          "solve_constrained_observer_descent",
+          "verify_constrained_observer_descent",
+          "ObserverCoverClassification",
+          "classify_observer_cover",
+          "verify_observer_cover_classification",
+          "compile",
+          "compile_presentation",
+          "presentation_mask",
+          "decode_admissible_reports",
+          "decode_single_report",
+          "build_restrictions",
+          "restrict_context_reports",
+          "validate",
+          "mask",
+          "report",
+          "equality_site",
+          "coherent_observer_charts_glue_exactly_when_global_constraint_allows",
+          "complete_assignment_families_satisfy_the_cover_sheaf_law",
+          "replay_binds_actual_constraints_cover_and_local_reports",
+          "invalid_report_families_do_not_become_presheaves"
+        ]
+      },
+      "sha256": "a0c10b6998a4c0c5c6476e150bf294698ea3e460c72b0b69899b3957f9d043d8"
+    }
+  ],
+  "current_contract": "a0c10b6998a4c0c5c6476e150bf294698ea3e460c72b0b69899b3957f9d043d8",
+  "current_scoring": "4c9e7e02f6d43c572fa4eeb0336fa5d8df7e5d152c059539a354df9d3a5ff71a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1490,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/observer_site.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/observer_site.rs\",\n    \"sha256\": \"e87d79c5729f63f6c208c3d093eb4bd434e54fd62d04f740a7c1f7772e7a179a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=20, max_nesting=3 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/observer_site.rs\",\n      \"sha256\": \"e87d79c5729f63f6c208c3d093eb4bd434e54fd62d04f740a7c1f7772e7a179a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/observer_site.rs",
+          "sha256": "e87d79c5729f63f6c208c3d093eb4bd434e54fd62d04f740a7c1f7772e7a179a"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=20, max_nesting=3 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/observer_site.rs",
+            "sha256": "e87d79c5729f63f6c208c3d093eb4bd434e54fd62d04f740a7c1f7772e7a179a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "4c9e7e02f6d43c572fa4eeb0336fa5d8df7e5d152c059539a354df9d3a5ff71a"
+    }
+  ]
+}

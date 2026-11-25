@@ -1,0 +1,204 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean",
+      "sha256": "4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:PgwRung4IndexUpToIsomorphism",
+    "symbols": [
+      "contract.pgw_rung4_index_up_to_isomorphism."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean at sha256 4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean",
+        "sha256": "4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "65659b83297d1e70c83d8d70377afcd66763403c56b9692063171c9d932821b7",
+      "bytes": 1068,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/pgw_rung4_index_up_to_isomorphism.lean",
+          "sha256": "4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/solution/pgw_rung4_index_up_to_isomorphism",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pgw_rung4_index_up_to_isomorphism.«WitnessedDifference.WdpBatch10.rung4_uniform_transport_and_nonuniform_escape»",
+          "contract.pgw_rung4_index_up_to_isomorphism.«WitnessedDifference.WdpBatch10.uniform_stake_transports_demand_pair»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/pgw_rung4_index_up_to_isomorphism.lean\",\n    \"sha256\": \"4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/solution/pgw_rung4_index_up_to_isomorphism\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pgw_rung4_index_up_to_isomorphism.«WitnessedDifference.WdpBatch10.rung4_uniform_transport_and_nonuniform_escape»\",\n    \"contract.pgw_rung4_index_up_to_isomorphism.«WitnessedDifference.WdpBatch10.uniform_stake_transports_demand_pair»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/pgw_rung4_index_up_to_isomorphism.lean"
+      ]
+    },
+    {
+      "sha256": "8c0ffa49cd10b31a8c2080855df36d13f29ba61eeea2edbb868d595444c869d3",
+      "bytes": 1210,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean",
+          "sha256": "4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:PgwRung4IndexUpToIsomorphism",
+        "symbols": [
+          "contract.pgw_rung4_index_up_to_isomorphism."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean at sha256 4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean",
+            "sha256": "4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean\",\n    \"sha256\": \"4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Solution:PgwRung4IndexUpToIsomorphism\",\n  \"symbols\": [\n    \"contract.pgw_rung4_index_up_to_isomorphism.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean at sha256 4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean\",\n      \"sha256\": \"4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean"
+      ]
+    }
+  ],
+  "current_contract": "8c0ffa49cd10b31a8c2080855df36d13f29ba61eeea2edbb868d595444c869d3",
+  "current_scoring": "eda613daff990aa15d0af5569141148709e654c16e92af90b9e931c9418eefdf",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "9adc0fbb31f78179701ae1a6071a1674386544efffd260c5b4c66fd4687138c4",
+      "bytes": 1052,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/pgw_rung4_index_up_to_isomorphism.lean",
+          "sha256": "4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/contract/solution/pgw_rung4_index_up_to_isomorphism.lean",
+            "sha256": "4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 60,
+          "size_bytes": 4011,
+          "sorry_count": 0,
+          "theorem_count": 2
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/pgw_rung4_index_up_to_isomorphism.lean\",\n    \"sha256\": \"4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/contract/solution/pgw_rung4_index_up_to_isomorphism.lean\",\n      \"sha256\": \"4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 60,\n    \"size_bytes\": 4011,\n    \"sorry_count\": 0,\n    \"theorem_count\": 2\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/pgw_rung4_index_up_to_isomorphism.lean"
+      ]
+    },
+    {
+      "sha256": "eda613daff990aa15d0af5569141148709e654c16e92af90b9e931c9418eefdf",
+      "bytes": 1205,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean",
+          "sha256": "4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 60,
+          "size_bytes": 4011,
+          "theorem_count": 2,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean",
+            "sha256": "4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean\",\n    \"sha256\": \"4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 60,\n    \"size_bytes\": 4011,\n    \"theorem_count\": 2,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean\",\n      \"sha256\": \"4def1c0a69e0fb755eac2353f36cf0ad9547482cb170e0163adcb44b90669772\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/PgwRung4IndexUpToIsomorphism.lean"
+      ]
+    }
+  ]
+}

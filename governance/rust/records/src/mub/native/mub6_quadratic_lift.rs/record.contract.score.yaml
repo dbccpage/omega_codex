@@ -3,40 +3,33 @@
   "artifact": "code/rust/src/mub/native/mub6_quadratic_lift.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/native/mub6_quadratic_lift.rs",
-      "sha256": "ae36b3435182db42c84ba023100c54444302d02121f5e4a5ea5f4d5e80bd417b"
+      "sha256": "71b2a3c223297e7049401684232be544cd2cd4d812c8fec6a61131c83578d490"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/native/mub6_quadratic_lift.rs",
-        "sha256": "ae36b3435182db42c84ba023100c54444302d02121f5e4a5ea5f4d5e80bd417b"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_quadratic_lift.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/native/mub6_quadratic_lift.rs and live SHA-256 71b2a3c223297e7049401684232be544cd2cd4d812c8fec6a61131c83578d490.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/native/mub6_quadratic_lift.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "ae36b3435182db42c84ba023100c54444302d02121f5e4a5ea5f4d5e80bd417b",
-    "subject": "code/rust/src/mub/native/mub6_quadratic_lift.rs"
+    "symbols": [
+      "VARIABLES",
+      "EQUATIONS",
+      "COEFFICIENT_SHA256",
+      "LiftError",
+      "QuadraticLift",
+      "Tightening",
+      "Inspection",
+      "SeparationExclusion"
+    ]
   },
   "contract_history": [
     {
@@ -334,10 +327,47 @@
         "subject": "code/rust/src/mub/native/mub6_quadratic_lift.rs"
       },
       "sha256": "f2ba1b8d66f46852e652698919368d3913eece83827c29a3497ee81597770da9"
+    },
+    {
+      "bytes": 1192,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_quadratic_lift.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_quadratic_lift.rs\",\n    \"sha256\": \"71b2a3c223297e7049401684232be544cd2cd4d812c8fec6a61131c83578d490\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:native:mub6_quadratic_lift.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/native/mub6_quadratic_lift.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"VARIABLES\",\n    \"EQUATIONS\",\n    \"COEFFICIENT_SHA256\",\n    \"LiftError\",\n    \"QuadraticLift\",\n    \"Tightening\",\n    \"Inspection\",\n    \"SeparationExclusion\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/native/mub6_quadratic_lift.rs and live SHA-256 71b2a3c223297e7049401684232be544cd2cd4d812c8fec6a61131c83578d490.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_quadratic_lift.rs",
+          "sha256": "71b2a3c223297e7049401684232be544cd2cd4d812c8fec6a61131c83578d490"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_quadratic_lift.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/native/mub6_quadratic_lift.rs and live SHA-256 71b2a3c223297e7049401684232be544cd2cd4d812c8fec6a61131c83578d490.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/native/mub6_quadratic_lift.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "VARIABLES",
+          "EQUATIONS",
+          "COEFFICIENT_SHA256",
+          "LiftError",
+          "QuadraticLift",
+          "Tightening",
+          "Inspection",
+          "SeparationExclusion"
+        ]
+      },
+      "sha256": "d8fa8f32830811eb4117efe801c0248055d3472941c425c664f7680b730738f0"
     }
   ],
-  "current_contract": "f2ba1b8d66f46852e652698919368d3913eece83827c29a3497ee81597770da9",
-  "current_scoring": "83e254d03abb738f2bee569998ae1580b87ca21feb23c9517f54fc4768c4b8df",
+  "current_contract": "d8fa8f32830811eb4117efe801c0248055d3472941c425c664f7680b730738f0",
+  "current_scoring": "506b3038c3043730befd053322045bf5c939f49c61fa2b56fb2bfd2165e33130",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/omega_native/mub6_quadratic_lift.rs.contract.yaml": "f4ae83cbdb1ea717e257a97d98eda27f875779b654014ee3a4d0d0e1f6f21d93",
@@ -1505,6 +1535,63 @@
         "score_token": null
       },
       "sha256": "83e254d03abb738f2bee569998ae1580b87ca21feb23c9517f54fc4768c4b8df"
+    },
+    {
+      "bytes": 1831,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_quadratic_lift.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_quadratic_lift.rs\",\n    \"sha256\": \"71b2a3c223297e7049401684232be544cd2cd4d812c8fec6a61131c83578d490\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_quadratic_lift.rs, AuthorityEffect=None, and 8 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=5, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=82, max_nesting=3 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 683,\n    \"file_total_ccn\": 108,\n    \"file_max_ccn\": 10,\n    \"cognitive_upper_bound\": 82,\n    \"max_nesting\": 3,\n    \"method_count\": 32\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/mub/native/mub6_quadratic_lift.rs\",\n      \"sha256\": \"71b2a3c223297e7049401684232be544cd2cd4d812c8fec6a61131c83578d490\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_quadratic_lift.rs",
+          "sha256": "71b2a3c223297e7049401684232be544cd2cd4d812c8fec6a61131c83578d490"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_quadratic_lift.rs, AuthorityEffect=None, and 8 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=5, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=82, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/mub/native/mub6_quadratic_lift.rs",
+            "sha256": "71b2a3c223297e7049401684232be544cd2cd4d812c8fec6a61131c83578d490"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 82,
+          "file_max_ccn": 10,
+          "file_nloc": 683,
+          "file_total_ccn": 108,
+          "max_nesting": 3,
+          "method_count": 32
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "506b3038c3043730befd053322045bf5c939f49c61fa2b56fb2bfd2165e33130"
     }
   ]
 }

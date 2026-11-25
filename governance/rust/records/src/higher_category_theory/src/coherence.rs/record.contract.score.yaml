@@ -1,0 +1,145 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/higher_category_theory/src/coherence.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/higher_category_theory/src/coherence.rs",
+      "sha256": "fe6de5b05b4b6fa97c75a93774884a56178fc2c4675664b0064840841a1da78f"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/higher_category_theory/src/coherence.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:higher_category_theory:src:coherence",
+    "evidence": [
+      {
+        "path": "code/rust/src/higher_category_theory/src/coherence.rs",
+        "sha256": "fe6de5b05b4b6fa97c75a93774884a56178fc2c4675664b0064840841a1da78f"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Mac Lane pentagon and triangle coherence verification for bicategories. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CoherenceReport",
+      "check_pentagon_coherence",
+      "check_triangle_coherence",
+      "verify_bicategory_coherence",
+      "BoundaryRecordf80a8dee",
+      "BoundaryErrorf80a8dee"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1298,
+      "original_paths": [
+        "code/rust/src/higher_category_theory/src/coherence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/higher_category_theory/src/coherence.rs\",\n    \"sha256\": \"fe6de5b05b4b6fa97c75a93774884a56178fc2c4675664b0064840841a1da78f\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/higher_category_theory/src/coherence.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:higher_category_theory:src:coherence\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Mac Lane pentagon and triangle coherence verification for bicategories. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CoherenceReport\",\n    \"check_pentagon_coherence\",\n    \"check_triangle_coherence\",\n    \"verify_bicategory_coherence\",\n    \"BoundaryRecordf80a8dee\",\n    \"BoundaryErrorf80a8dee\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/higher_category_theory/src/coherence.rs\",\n      \"sha256\": \"fe6de5b05b4b6fa97c75a93774884a56178fc2c4675664b0064840841a1da78f\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/higher_category_theory/src/coherence.rs",
+          "sha256": "fe6de5b05b4b6fa97c75a93774884a56178fc2c4675664b0064840841a1da78f"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/higher_category_theory/src/coherence.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:higher_category_theory:src:coherence",
+        "evidence": [
+          {
+            "path": "code/rust/src/higher_category_theory/src/coherence.rs",
+            "sha256": "fe6de5b05b4b6fa97c75a93774884a56178fc2c4675664b0064840841a1da78f"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Mac Lane pentagon and triangle coherence verification for bicategories. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CoherenceReport",
+          "check_pentagon_coherence",
+          "check_triangle_coherence",
+          "verify_bicategory_coherence",
+          "BoundaryRecordf80a8dee",
+          "BoundaryErrorf80a8dee"
+        ]
+      },
+      "sha256": "ef4628812e328e92511b29c29b799c673dd76781cadf94dacee7b5d321fe9c68"
+    }
+  ],
+  "current_contract": "ef4628812e328e92511b29c29b799c673dd76781cadf94dacee7b5d321fe9c68",
+  "current_scoring": "059ca5c81d4134b8d6e6a63a0662c61fab0aeaceefe149f544736e1ea2496a80",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1642,
+      "original_paths": [
+        "code/rust/src/higher_category_theory/src/coherence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/higher_category_theory/src/coherence.rs\",\n    \"sha256\": \"fe6de5b05b4b6fa97c75a93774884a56178fc2c4675664b0064840841a1da78f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=26, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/higher_category_theory/src/coherence.rs\",\n      \"sha256\": \"fe6de5b05b4b6fa97c75a93774884a56178fc2c4675664b0064840841a1da78f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=249, methods=16, public_symbols=6).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 26,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 249,\n    \"max_nesting\": 3,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/higher_category_theory/src/coherence.rs",
+          "sha256": "fe6de5b05b4b6fa97c75a93774884a56178fc2c4675664b0064840841a1da78f"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=26, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/higher_category_theory/src/coherence.rs",
+            "sha256": "fe6de5b05b4b6fa97c75a93774884a56178fc2c4675664b0064840841a1da78f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=249, methods=16, public_symbols=6).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 26,
+          "file_max_ccn": 10,
+          "file_nloc": 249,
+          "max_nesting": 3,
+          "own_tests": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "059ca5c81d4134b8d6e6a63a0662c61fab0aeaceefe149f544736e1ea2496a80"
+    }
+  ]
+}

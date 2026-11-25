@@ -7,34 +7,40 @@
     "artifact": {
       "language": "Other",
       "path": "code/rust/src/mub/Cargo.toml",
-      "sha256": "edd6cca263a74b2fbfd178b91ff2aa1874c57bcdfd375899e56499270b71277c"
+      "sha256": "8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5"
     },
     "boundaries": [
-      "User-authorized support exception: L1D, not a substantive L4 runtime claim.",
-      "The standalone governance crate is built; optional external workspace dependencies are unavailable and the complete workspace was not rebuilt."
+      "Build manifest and crate target declaration; not a substantive L4 runtime claim.",
+      "Contract digest rebound to live Cargo.toml bytes; prior history preserved verbatim."
     ],
-    "claim": "Declarative registration of the existing governance crate or byte-identical invocation of its checked build hook.",
+    "claim": "Declarative Cargo package manifest for omega_mub wiring library, test, example, and build targets.",
     "contract_urn": "urn:tfqm:governance-build-support:code:rust:src:mub:Cargo.toml",
     "evidence": [
       {
-        "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
-        "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+        "path": "code/rust/src/mub/Cargo.toml",
+        "sha256": "8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5"
       },
       {
-        "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
-        "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+        "path": "code/rust/tests/mub/test_target_3_normalized_triples.rs",
+        "sha256": "3bd3287a1706cebe53f8e4dee901aa0d0301e577de5b8084a5a2051e424c456d"
       },
       {
-        "path": "evidence/quality/pr215_l4_repair/python_validation.json",
-        "sha256": "48ff994680a37b3b85611e6e6c1fa7d950f782d2b24e916013fe4393abc16127"
+        "path": "code/rust/tests/mub/test_dita_torus_replay.rs",
+        "sha256": "1e12bbc2a93f01fef0e7d3de8fbfbfa89356069503bf93a64aadaa7053e3ef71"
       },
       {
-        "path": "evidence/quality/pr215_l4_repair/policy_integration.json",
-        "sha256": "d1d9327df1dbb4c9002cd92529bf18dbd4fc800b72ad286b5b347d95d51b15b8"
+        "path": "code/rust/src/mub/tests/test_mub6_audit_remediations.rs",
+        "sha256": "5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31"
       }
     ],
+    "owned_invariants": [
+      "Companion binds exact manifest path code/rust/src/mub/Cargo.toml and live SHA-256 8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5.",
+      "AuthorityEffect is None."
+    ],
     "schema_id": "tfqm.source-contract.v1",
-    "rebind_note": "Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates."
+    "symbols": [
+      "omega_mub"
+    ]
   },
   "contract_history": [
     {
@@ -311,8 +317,8 @@
             "sha256": "d1d9327df1dbb4c9002cd92529bf18dbd4fc800b72ad286b5b347d95d51b15b8"
           }
         ],
-        "schema_id": "tfqm.source-contract.v1",
-        "rebind_note": "Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates."
+        "rebind_note": "Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates.",
+        "schema_id": "tfqm.source-contract.v1"
       },
       "sha256": "f520217d6815992dc4fe59924ac1365bb238541bdbafef0d0920dcf11a57d497"
     },
@@ -353,14 +359,62 @@
             "sha256": "d1d9327df1dbb4c9002cd92529bf18dbd4fc800b72ad286b5b347d95d51b15b8"
           }
         ],
-        "schema_id": "tfqm.source-contract.v1",
-        "rebind_note": "Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates."
+        "rebind_note": "Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates.",
+        "schema_id": "tfqm.source-contract.v1"
       },
       "sha256": "6714a6db37c6663c1836fbb63aa641417266c7343405e451fb1f44ab5d3bfce7"
+    },
+    {
+      "bytes": 1553,
+      "original_paths": [
+        "code/rust/src/mub/Cargo.toml"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Other\",\n    \"path\": \"code/rust/src/mub/Cargo.toml\",\n    \"sha256\": \"8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5\"\n  },\n  \"boundaries\": [\n    \"Build manifest and crate target declaration; not a substantive L4 runtime claim.\",\n    \"Contract digest rebound to live Cargo.toml bytes; prior history preserved verbatim.\"\n  ],\n  \"claim\": \"Declarative Cargo package manifest for omega_mub wiring library, test, example, and build targets.\",\n  \"contract_urn\": \"urn:tfqm:governance-build-support:code:rust:src:mub:Cargo.toml\",\n  \"owned_invariants\": [\n    \"Companion binds exact manifest path code/rust/src/mub/Cargo.toml and live SHA-256 8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"symbols\": [\n    \"omega_mub\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/mub/Cargo.toml\",\n      \"sha256\": \"8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5\"\n    },\n    {\n      \"path\": \"code/rust/tests/mub/test_target_3_normalized_triples.rs\",\n      \"sha256\": \"3bd3287a1706cebe53f8e4dee901aa0d0301e577de5b8084a5a2051e424c456d\"\n    },\n    {\n      \"path\": \"code/rust/tests/mub/test_dita_torus_replay.rs\",\n      \"sha256\": \"1e12bbc2a93f01fef0e7d3de8fbfbfa89356069503bf93a64aadaa7053e3ef71\"\n    },\n    {\n      \"path\": \"code/rust/src/mub/tests/test_mub6_audit_remediations.rs\",\n      \"sha256\": \"5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Other",
+          "path": "code/rust/src/mub/Cargo.toml",
+          "sha256": "8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5"
+        },
+        "boundaries": [
+          "Build manifest and crate target declaration; not a substantive L4 runtime claim.",
+          "Contract digest rebound to live Cargo.toml bytes; prior history preserved verbatim."
+        ],
+        "claim": "Declarative Cargo package manifest for omega_mub wiring library, test, example, and build targets.",
+        "contract_urn": "urn:tfqm:governance-build-support:code:rust:src:mub:Cargo.toml",
+        "evidence": [
+          {
+            "path": "code/rust/src/mub/Cargo.toml",
+            "sha256": "8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5"
+          },
+          {
+            "path": "code/rust/tests/mub/test_target_3_normalized_triples.rs",
+            "sha256": "3bd3287a1706cebe53f8e4dee901aa0d0301e577de5b8084a5a2051e424c456d"
+          },
+          {
+            "path": "code/rust/tests/mub/test_dita_torus_replay.rs",
+            "sha256": "1e12bbc2a93f01fef0e7d3de8fbfbfa89356069503bf93a64aadaa7053e3ef71"
+          },
+          {
+            "path": "code/rust/src/mub/tests/test_mub6_audit_remediations.rs",
+            "sha256": "5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact manifest path code/rust/src/mub/Cargo.toml and live SHA-256 8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5.",
+          "AuthorityEffect is None."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "omega_mub"
+        ]
+      },
+      "sha256": "276c3f03f60098d4b9c53c8547004347f132f3ff4a85ae534a28790de2409edc"
     }
   ],
-  "current_contract": "6714a6db37c6663c1836fbb63aa641417266c7343405e451fb1f44ab5d3bfce7",
-  "current_scoring": "20899af4994b714430849d642dce3a265afab029d17997dd86594a2d279c8561",
+  "current_contract": "276c3f03f60098d4b9c53c8547004347f132f3ff4a85ae534a28790de2409edc",
+  "current_scoring": "0a16f55e4030d630d4481e18997a72f3b194dbda607118ba5733e12c28393b6f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/Cargo.toml.contract.yaml": "8b05dd1da846b0dbe89231342c491f684bab712edb7ec50c7bfeec76e21520e1",
@@ -809,6 +863,67 @@
         "score_token": "L1D"
       },
       "sha256": "20899af4994b714430849d642dce3a265afab029d17997dd86594a2d279c8561"
+    },
+    {
+      "bytes": 1932,
+      "original_paths": [
+        "code/rust/src/mub/Cargo.toml"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Other\",\n    \"path\": \"code/rust/src/mub/Cargo.toml\",\n    \"sha256\": \"8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5\"\n  },\n  \"profile\": \"Non-Numeric\",\n  \"level\": \"L1\",\n  \"level_basis\": \"Declarative Cargo package manifest wiring omega_mub dependencies and test/example targets.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Current manifest digest and URN bound with explicit AuthorityEffect=None.\",\n    \"G2\": \"Non-Numeric TOML manifest structure; declarative key-value configuration only.\",\n    \"G3\": \"Cargo manifest relies on external workspace/path dependencies; full workspace lock replay not rerun here.\",\n    \"G4\": \"Referenced test targets exist on disk and are cited in evidence; no live cargo test/mutation replay for current SHA.\",\n    \"G5\": \"Minimal declarative TOML manifest (CCN <= 1, nesting 0).\"\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L1D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/mub/Cargo.toml\",\n      \"sha256\": \"8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5\"\n    },\n    {\n      \"path\": \"code/rust/tests/mub/test_target_3_normalized_triples.rs\",\n      \"sha256\": \"3bd3287a1706cebe53f8e4dee901aa0d0301e577de5b8084a5a2051e424c456d\"\n    },\n    {\n      \"path\": \"code/rust/tests/mub/test_dita_torus_replay.rs\",\n      \"sha256\": \"1e12bbc2a93f01fef0e7d3de8fbfbfa89356069503bf93a64aadaa7053e3ef71\"\n    },\n    {\n      \"path\": \"code/rust/src/mub/tests/test_mub6_audit_remediations.rs\",\n      \"sha256\": \"5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Other",
+          "path": "code/rust/src/mub/Cargo.toml",
+          "sha256": "8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5"
+        },
+        "basis": {
+          "G1": "Current manifest digest and URN bound with explicit AuthorityEffect=None.",
+          "G2": "Non-Numeric TOML manifest structure; declarative key-value configuration only.",
+          "G3": "Cargo manifest relies on external workspace/path dependencies; full workspace lock replay not rerun here.",
+          "G4": "Referenced test targets exist on disk and are cited in evidence; no live cargo test/mutation replay for current SHA.",
+          "G5": "Minimal declarative TOML manifest (CCN <= 1, nesting 0)."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/mub/Cargo.toml",
+            "sha256": "8dfdc0bd2b2efbf8814a2eabd0236884a1e8df738549c08d8d9692e9b7de5ca5"
+          },
+          {
+            "path": "code/rust/tests/mub/test_target_3_normalized_triples.rs",
+            "sha256": "3bd3287a1706cebe53f8e4dee901aa0d0301e577de5b8084a5a2051e424c456d"
+          },
+          {
+            "path": "code/rust/tests/mub/test_dita_torus_replay.rs",
+            "sha256": "1e12bbc2a93f01fef0e7d3de8fbfbfa89356069503bf93a64aadaa7053e3ef71"
+          },
+          {
+            "path": "code/rust/src/mub/tests/test_mub6_audit_remediations.rs",
+            "sha256": "5c0a04cd8190575f79d102d30af017d59908427d72c3f4f92f57a1fa3ed3bb31"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L1",
+        "level_basis": "Declarative Cargo package manifest wiring omega_mub dependencies and test/example targets.",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1D"
+      },
+      "sha256": "0a16f55e4030d630d4481e18997a72f3b194dbda607118ba5733e12c28393b6f"
     }
   ]
 }

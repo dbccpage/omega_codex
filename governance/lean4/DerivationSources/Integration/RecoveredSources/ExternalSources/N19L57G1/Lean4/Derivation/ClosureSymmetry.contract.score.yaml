@@ -1,0 +1,240 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean",
+      "sha256": "b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:ClosureSymmetry",
+    "symbols": [
+      "transpose",
+      "transpose_left",
+      "transpose_right",
+      "transpose_fixed",
+      "transpose_involutive",
+      "InternalSymmetryBreak",
+      "residual_to_internal_symmetry_break",
+      "internal_symmetry_break_to_residual",
+      "residual_nonempty_iff_internal_symmetry_break_nonempty",
+      "residual_refutes_factorization",
+      "closure_failure_iff_internal_symmetry_break"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean at sha256 b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean",
+        "sha256": "b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027"
+      }
+    ]
+  },
+  "current_contract": "46a05d6ee2e6dc6b86e7afde797156919cda3987bbe4fb5ffa43570e00687612",
+  "current_scoring": "7d1b1fa2a9e4564217e97da4ada0e58d7144965de26526c36b485e46259b5153",
+  "contract_history": [
+    {
+      "sha256": "cf0ca71cb6e947cbd2a0c1061b12a9d78a8b0972a6e7eb57798d70e00df8bf65",
+      "bytes": 1754,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean",
+          "sha256": "b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:ClosureSymmetry",
+        "symbols": [
+          "transpose",
+          "transpose_left",
+          "transpose_right",
+          "transpose_fixed",
+          "transpose_involutive",
+          "InternalSymmetryBreak",
+          "residual_to_internal_symmetry_break",
+          "internal_symmetry_break_to_residual",
+          "residual_nonempty_iff_internal_symmetry_break_nonempty",
+          "residual_refutes_factorization",
+          "closure_failure_iff_internal_symmetry_break"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean at sha256 b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean",
+            "sha256": "b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean\",\n    \"sha256\": \"b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:ClosureSymmetry\",\n  \"symbols\": [\n    \"transpose\",\n    \"transpose_left\",\n    \"transpose_right\",\n    \"transpose_fixed\",\n    \"transpose_involutive\",\n    \"InternalSymmetryBreak\",\n    \"residual_to_internal_symmetry_break\",\n    \"internal_symmetry_break_to_residual\",\n    \"residual_nonempty_iff_internal_symmetry_break_nonempty\",\n    \"residual_refutes_factorization\",\n    \"closure_failure_iff_internal_symmetry_break\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean at sha256 b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean\",\n      \"sha256\": \"b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean"
+      ]
+    },
+    {
+      "sha256": "46a05d6ee2e6dc6b86e7afde797156919cda3987bbe4fb5ffa43570e00687612",
+      "bytes": 1750,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean",
+          "sha256": "b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:ClosureSymmetry",
+        "symbols": [
+          "transpose",
+          "transpose_left",
+          "transpose_right",
+          "transpose_fixed",
+          "transpose_involutive",
+          "InternalSymmetryBreak",
+          "residual_to_internal_symmetry_break",
+          "internal_symmetry_break_to_residual",
+          "residual_nonempty_iff_internal_symmetry_break_nonempty",
+          "residual_refutes_factorization",
+          "closure_failure_iff_internal_symmetry_break"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean at sha256 b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean",
+            "sha256": "b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean\",\n    \"sha256\": \"b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:ClosureSymmetry\",\n  \"symbols\": [\n    \"transpose\",\n    \"transpose_left\",\n    \"transpose_right\",\n    \"transpose_fixed\",\n    \"transpose_involutive\",\n    \"InternalSymmetryBreak\",\n    \"residual_to_internal_symmetry_break\",\n    \"internal_symmetry_break_to_residual\",\n    \"residual_nonempty_iff_internal_symmetry_break_nonempty\",\n    \"residual_refutes_factorization\",\n    \"closure_failure_iff_internal_symmetry_break\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean at sha256 b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean\",\n      \"sha256\": \"b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "c2fde50a58b847a9207a5e5b41304fbc2b1d2c303e7404ef204e0d4395c712d5",
+      "bytes": 1315,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean",
+          "sha256": "b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 166,
+          "size_bytes": 5906,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 11
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean",
+            "sha256": "b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean\",\n    \"sha256\": \"b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 166,\n    \"size_bytes\": 5906,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 11\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean\",\n      \"sha256\": \"b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean"
+      ]
+    },
+    {
+      "sha256": "7d1b1fa2a9e4564217e97da4ada0e58d7144965de26526c36b485e46259b5153",
+      "bytes": 1313,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean",
+          "sha256": "b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 166,
+          "size_bytes": 5906,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 11
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean",
+            "sha256": "b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean\",\n    \"sha256\": \"b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 166,\n    \"size_bytes\": 5906,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 11\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean\",\n      \"sha256\": \"b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ClosureSymmetry.lean"
+      ]
+    }
+  ]
+}

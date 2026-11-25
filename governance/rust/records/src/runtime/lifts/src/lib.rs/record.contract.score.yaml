@@ -1,0 +1,151 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/lifts/src/lib.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/lifts/src/lib.rs",
+      "sha256": "aeb4384464b1a7983c3189ba3aa158137eebaf852948a15aed332a570d00ed4a"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/lifts/src/lib.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:lifts:src:lib",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/lifts/src/lib.rs",
+        "sha256": "aeb4384464b1a7983c3189ba3aa158137eebaf852948a15aed332a570d00ed4a"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "# Omega Lifts Lift licenses and lift-forget fixed point types from the finite obstruction calculus (§7, §14 of the general theory). A **lift** is a map F: Q_n → Q_{n+1} together with a **forgetful descent** U: Q_{n+1} → Q_n such that U ∘ F is computable and preserves exact classes. No lift is admiss",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "candidate",
+      "certificate",
+      "cycle_lift_result",
+      "cycle_lift_spec",
+      "lift_license",
+      "level_engine",
+      "lift_primitive",
+      "PadError",
+      "ZeroPadLift"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1452,
+      "original_paths": [
+        "code/rust/src/runtime/lifts/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/lifts/src/lib.rs\",\n    \"sha256\": \"aeb4384464b1a7983c3189ba3aa158137eebaf852948a15aed332a570d00ed4a\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/lifts/src/lib.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:lifts:src:lib\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"# Omega Lifts Lift licenses and lift-forget fixed point types from the finite obstruction calculus (§7, §14 of the general theory). A **lift** is a map F: Q_n → Q_{n+1} together with a **forgetful descent** U: Q_{n+1} → Q_n such that U ∘ F is computable and preserves exact classes. No lift is admiss\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"candidate\",\n    \"certificate\",\n    \"cycle_lift_result\",\n    \"cycle_lift_spec\",\n    \"lift_license\",\n    \"level_engine\",\n    \"lift_primitive\",\n    \"PadError\",\n    \"ZeroPadLift\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/lifts/src/lib.rs\",\n      \"sha256\": \"aeb4384464b1a7983c3189ba3aa158137eebaf852948a15aed332a570d00ed4a\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/lifts/src/lib.rs",
+          "sha256": "aeb4384464b1a7983c3189ba3aa158137eebaf852948a15aed332a570d00ed4a"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/lifts/src/lib.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:lifts:src:lib",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/lifts/src/lib.rs",
+            "sha256": "aeb4384464b1a7983c3189ba3aa158137eebaf852948a15aed332a570d00ed4a"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "# Omega Lifts Lift licenses and lift-forget fixed point types from the finite obstruction calculus (§7, §14 of the general theory). A **lift** is a map F: Q_n → Q_{n+1} together with a **forgetful descent** U: Q_{n+1} → Q_n such that U ∘ F is computable and preserves exact classes. No lift is admiss",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "candidate",
+          "certificate",
+          "cycle_lift_result",
+          "cycle_lift_spec",
+          "lift_license",
+          "level_engine",
+          "lift_primitive",
+          "PadError",
+          "ZeroPadLift"
+        ]
+      },
+      "sha256": "84ac9d3b3e1be2894d8416bb7f1fe960ebd486812a684dde27a111b0f9042793"
+    }
+  ],
+  "current_contract": "84ac9d3b3e1be2894d8416bb7f1fe960ebd486812a684dde27a111b0f9042793",
+  "current_scoring": "f5c5a1569fb12b8b94f9cdf296f2d6412aa84d891784cac3e8fcd536af6c9303",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1605,
+      "original_paths": [
+        "code/rust/src/runtime/lifts/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/lifts/src/lib.rs\",\n    \"sha256\": \"aeb4384464b1a7983c3189ba3aa158137eebaf852948a15aed332a570d00ed4a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/lifts/src/lib.rs\",\n      \"sha256\": \"aeb4384464b1a7983c3189ba3aa158137eebaf852948a15aed332a570d00ed4a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=71, methods=5, public_symbols=9).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 4,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 71,\n    \"max_nesting\": 1,\n    \"own_tests\": 2,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/lifts/src/lib.rs",
+          "sha256": "aeb4384464b1a7983c3189ba3aa158137eebaf852948a15aed332a570d00ed4a"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/lifts/src/lib.rs",
+            "sha256": "aeb4384464b1a7983c3189ba3aa158137eebaf852948a15aed332a570d00ed4a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=71, methods=5, public_symbols=9).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 4,
+          "file_max_ccn": 6,
+          "file_nloc": 71,
+          "max_nesting": 1,
+          "own_tests": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "f5c5a1569fb12b8b94f9cdf296f2d6412aa84d891784cac3e8fcd536af6c9303"
+    }
+  ]
+}

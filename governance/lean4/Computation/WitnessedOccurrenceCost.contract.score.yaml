@@ -1,0 +1,330 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/WitnessedOccurrenceCost.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+      "sha256": "e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:WitnessedOccurrenceCost",
+    "symbols": [
+      "EraseSecondEnd",
+      "PolyCheckableRel",
+      "EraseRelSecondEnd",
+      "accepted_pair_settles_first_end",
+      "eraseRelSecondEnd_in_NP",
+      "pequalsnp_iff_second_end_erasure",
+      "pequalsnp_iff_paired_second_end_erasure",
+      "SameRunChargeAsOutputLength",
+      "fnModel_charge_eq_output_length",
+      "fnModel_inP_iff_decidablePred",
+      "fnModel_np_iff_decidablePred",
+      "fnModel_retains_distinct_occurrences_and_opposite_verdicts",
+      "oOutLenModel",
+      "oOutLenModel_charge_eq_output_length",
+      "oOutLenProjection",
+      "oOutLenPairTransport",
+      "querySameLen_single_query_on_supplied_second_end",
+      "searchLang_in_NP_outLen",
+      "no_oprog_decides_diag_outLen",
+      "searchLang_not_in_P_diag_outLen",
+      "diag_outLen_not_PEqualsNP",
+      "grammar_vs_output_length_charge_separation",
+      "SmallestSharedFirstEnd",
+      "IsSection",
+      "RespectsSwap",
+      "FixesSectionOnBase",
+      "section_exists_on_shared_first_end",
+      "no_section_on_two_fibre_respects_swap",
+      "no_section_respects_swap",
+      "no_section_fixed_by_swap",
+      "shared_first_end_two_targets",
+      "minimalBoolSharedFirstEnd",
+      "fano_two_witness_shared_first_end",
+      "FibreDecision",
+      "IsEquivariantSection",
+      "FanoTuple7",
+      "fanoTupleHolds",
+      "flipFanoTuple7",
+      "allFanoTuples7",
+      "legalFanoTuples7",
+      "fanoFibre000",
+      "fanoFibre111",
+      "allFanoBoundarySections",
+      "equivariantFanoBoundarySections",
+      "fano_boundary_projection_equivariant_sections"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/WitnessedOccurrenceCost.lean at sha256 e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+        "sha256": "e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef"
+      }
+    ]
+  },
+  "current_contract": "daf331fe784153d694900b6895abc1173df7134f08057fe4ae2de096e59c42e6",
+  "current_scoring": "2ecd94f27c0303bf1b9a27c18cbabf0be05d4c8b04a16a3f3ab58f62821c6327",
+  "contract_history": [
+    {
+      "sha256": "a47d977518efbee88587b738335a15bc60d09527dd93ba0b53869df49ec97090",
+      "bytes": 2252,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+          "sha256": "1f111a32aa0a023a67eb0cbfde142a60a9c82d0240034fd4bf6e2425be5f57bd",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:WitnessedOccurrenceCost",
+        "symbols": [
+          "EraseSecondEnd",
+          "PolyCheckableRel",
+          "EraseRelSecondEnd",
+          "accepted_pair_settles_first_end",
+          "eraseRelSecondEnd_in_NP",
+          "pequalsnp_iff_second_end_erasure",
+          "pequalsnp_iff_paired_second_end_erasure",
+          "SameRunChargeAsOutputLength",
+          "fnModel_charge_eq_output_length",
+          "fnModel_inP_iff_decidablePred",
+          "fnModel_np_iff_decidablePred",
+          "fnModel_retains_distinct_occurrences_and_opposite_verdicts",
+          "oOutLenModel",
+          "oOutLenModel_charge_eq_output_length",
+          "oOutLenProjection",
+          "oOutLenPairTransport",
+          "querySameLen_single_query_on_supplied_second_end",
+          "searchLang_in_NP_outLen",
+          "no_oprog_decides_diag_outLen",
+          "searchLang_not_in_P_diag_outLen",
+          "diag_outLen_not_PEqualsNP",
+          "grammar_vs_output_length_charge_separation",
+          "SmallestSharedFirstEnd",
+          "IsSection",
+          "RespectsSwap",
+          "FixesSectionOnBase",
+          "section_exists_on_shared_first_end",
+          "no_section_on_two_fibre_respects_swap",
+          "no_section_respects_swap",
+          "no_section_fixed_by_swap",
+          "shared_first_end_two_targets",
+          "minimalBoolSharedFirstEnd",
+          "fano_two_witness_shared_first_end"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/WitnessedOccurrenceCost.lean at sha256 1f111a32aa0a023a67eb0cbfde142a60a9c82d0240034fd4bf6e2425be5f57bd.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+            "sha256": "1f111a32aa0a023a67eb0cbfde142a60a9c82d0240034fd4bf6e2425be5f57bd"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/WitnessedOccurrenceCost.lean\",\n    \"sha256\": \"1f111a32aa0a023a67eb0cbfde142a60a9c82d0240034fd4bf6e2425be5f57bd\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:WitnessedOccurrenceCost\",\n  \"symbols\": [\n    \"EraseSecondEnd\",\n    \"PolyCheckableRel\",\n    \"EraseRelSecondEnd\",\n    \"accepted_pair_settles_first_end\",\n    \"eraseRelSecondEnd_in_NP\",\n    \"pequalsnp_iff_second_end_erasure\",\n    \"pequalsnp_iff_paired_second_end_erasure\",\n    \"SameRunChargeAsOutputLength\",\n    \"fnModel_charge_eq_output_length\",\n    \"fnModel_inP_iff_decidablePred\",\n    \"fnModel_np_iff_decidablePred\",\n    \"fnModel_retains_distinct_occurrences_and_opposite_verdicts\",\n    \"oOutLenModel\",\n    \"oOutLenModel_charge_eq_output_length\",\n    \"oOutLenProjection\",\n    \"oOutLenPairTransport\",\n    \"querySameLen_single_query_on_supplied_second_end\",\n    \"searchLang_in_NP_outLen\",\n    \"no_oprog_decides_diag_outLen\",\n    \"searchLang_not_in_P_diag_outLen\",\n    \"diag_outLen_not_PEqualsNP\",\n    \"grammar_vs_output_length_charge_separation\",\n    \"SmallestSharedFirstEnd\",\n    \"IsSection\",\n    \"RespectsSwap\",\n    \"FixesSectionOnBase\",\n    \"section_exists_on_shared_first_end\",\n    \"no_section_on_two_fibre_respects_swap\",\n    \"no_section_respects_swap\",\n    \"no_section_fixed_by_swap\",\n    \"shared_first_end_two_targets\",\n    \"minimalBoolSharedFirstEnd\",\n    \"fano_two_witness_shared_first_end\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/WitnessedOccurrenceCost.lean at sha256 1f111a32aa0a023a67eb0cbfde142a60a9c82d0240034fd4bf6e2425be5f57bd.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/WitnessedOccurrenceCost.lean\",\n      \"sha256\": \"1f111a32aa0a023a67eb0cbfde142a60a9c82d0240034fd4bf6e2425be5f57bd\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/WitnessedOccurrenceCost.lean"
+      ]
+    },
+    {
+      "sha256": "daf331fe784153d694900b6895abc1173df7134f08057fe4ae2de096e59c42e6",
+      "bytes": 2572,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+          "sha256": "e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:WitnessedOccurrenceCost",
+        "symbols": [
+          "EraseSecondEnd",
+          "PolyCheckableRel",
+          "EraseRelSecondEnd",
+          "accepted_pair_settles_first_end",
+          "eraseRelSecondEnd_in_NP",
+          "pequalsnp_iff_second_end_erasure",
+          "pequalsnp_iff_paired_second_end_erasure",
+          "SameRunChargeAsOutputLength",
+          "fnModel_charge_eq_output_length",
+          "fnModel_inP_iff_decidablePred",
+          "fnModel_np_iff_decidablePred",
+          "fnModel_retains_distinct_occurrences_and_opposite_verdicts",
+          "oOutLenModel",
+          "oOutLenModel_charge_eq_output_length",
+          "oOutLenProjection",
+          "oOutLenPairTransport",
+          "querySameLen_single_query_on_supplied_second_end",
+          "searchLang_in_NP_outLen",
+          "no_oprog_decides_diag_outLen",
+          "searchLang_not_in_P_diag_outLen",
+          "diag_outLen_not_PEqualsNP",
+          "grammar_vs_output_length_charge_separation",
+          "SmallestSharedFirstEnd",
+          "IsSection",
+          "RespectsSwap",
+          "FixesSectionOnBase",
+          "section_exists_on_shared_first_end",
+          "no_section_on_two_fibre_respects_swap",
+          "no_section_respects_swap",
+          "no_section_fixed_by_swap",
+          "shared_first_end_two_targets",
+          "minimalBoolSharedFirstEnd",
+          "fano_two_witness_shared_first_end",
+          "FibreDecision",
+          "IsEquivariantSection",
+          "FanoTuple7",
+          "fanoTupleHolds",
+          "flipFanoTuple7",
+          "allFanoTuples7",
+          "legalFanoTuples7",
+          "fanoFibre000",
+          "fanoFibre111",
+          "allFanoBoundarySections",
+          "equivariantFanoBoundarySections",
+          "fano_boundary_projection_equivariant_sections"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/WitnessedOccurrenceCost.lean at sha256 e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+            "sha256": "e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/WitnessedOccurrenceCost.lean\",\n    \"sha256\": \"e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:WitnessedOccurrenceCost\",\n  \"symbols\": [\n    \"EraseSecondEnd\",\n    \"PolyCheckableRel\",\n    \"EraseRelSecondEnd\",\n    \"accepted_pair_settles_first_end\",\n    \"eraseRelSecondEnd_in_NP\",\n    \"pequalsnp_iff_second_end_erasure\",\n    \"pequalsnp_iff_paired_second_end_erasure\",\n    \"SameRunChargeAsOutputLength\",\n    \"fnModel_charge_eq_output_length\",\n    \"fnModel_inP_iff_decidablePred\",\n    \"fnModel_np_iff_decidablePred\",\n    \"fnModel_retains_distinct_occurrences_and_opposite_verdicts\",\n    \"oOutLenModel\",\n    \"oOutLenModel_charge_eq_output_length\",\n    \"oOutLenProjection\",\n    \"oOutLenPairTransport\",\n    \"querySameLen_single_query_on_supplied_second_end\",\n    \"searchLang_in_NP_outLen\",\n    \"no_oprog_decides_diag_outLen\",\n    \"searchLang_not_in_P_diag_outLen\",\n    \"diag_outLen_not_PEqualsNP\",\n    \"grammar_vs_output_length_charge_separation\",\n    \"SmallestSharedFirstEnd\",\n    \"IsSection\",\n    \"RespectsSwap\",\n    \"FixesSectionOnBase\",\n    \"section_exists_on_shared_first_end\",\n    \"no_section_on_two_fibre_respects_swap\",\n    \"no_section_respects_swap\",\n    \"no_section_fixed_by_swap\",\n    \"shared_first_end_two_targets\",\n    \"minimalBoolSharedFirstEnd\",\n    \"fano_two_witness_shared_first_end\",\n    \"FibreDecision\",\n    \"IsEquivariantSection\",\n    \"FanoTuple7\",\n    \"fanoTupleHolds\",\n    \"flipFanoTuple7\",\n    \"allFanoTuples7\",\n    \"legalFanoTuples7\",\n    \"fanoFibre000\",\n    \"fanoFibre111\",\n    \"allFanoBoundarySections\",\n    \"equivariantFanoBoundarySections\",\n    \"fano_boundary_projection_equivariant_sections\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/WitnessedOccurrenceCost.lean at sha256 e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/WitnessedOccurrenceCost.lean\",\n      \"sha256\": \"e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/WitnessedOccurrenceCost.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "92837a8ee9e30c63c63512a831af8e50a60bcbef221e1fc2957035e171ae1fa3",
+      "bytes": 1177,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+          "sha256": "1f111a32aa0a023a67eb0cbfde142a60a9c82d0240034fd4bf6e2425be5f57bd",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 516,
+          "size_bytes": 25867,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 33
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+            "sha256": "1f111a32aa0a023a67eb0cbfde142a60a9c82d0240034fd4bf6e2425be5f57bd"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/WitnessedOccurrenceCost.lean\",\n    \"sha256\": \"1f111a32aa0a023a67eb0cbfde142a60a9c82d0240034fd4bf6e2425be5f57bd\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 516,\n    \"size_bytes\": 25867,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 33\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/WitnessedOccurrenceCost.lean\",\n      \"sha256\": \"1f111a32aa0a023a67eb0cbfde142a60a9c82d0240034fd4bf6e2425be5f57bd\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/WitnessedOccurrenceCost.lean"
+      ]
+    },
+    {
+      "sha256": "2ecd94f27c0303bf1b9a27c18cbabf0be05d4c8b04a16a3f3ab58f62821c6327",
+      "bytes": 1177,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+          "sha256": "e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 589,
+          "size_bytes": 29796,
+          "theorem_count": 22,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 45
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+            "sha256": "e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/WitnessedOccurrenceCost.lean\",\n    \"sha256\": \"e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 589,\n    \"size_bytes\": 29796,\n    \"theorem_count\": 22,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 45\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/WitnessedOccurrenceCost.lean\",\n      \"sha256\": \"e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/WitnessedOccurrenceCost.lean"
+      ]
+    }
+  ]
+}

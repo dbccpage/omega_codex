@@ -1,0 +1,166 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DitaTorus/Tiles2.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DitaTorus/Tiles2.lean",
+      "sha256": "fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DitaTorus:Tiles2",
+    "symbols": [
+      "box3595",
+      "box16283",
+      "box23824",
+      "box35443",
+      "box50762",
+      "box59838",
+      "box70233",
+      "box80684",
+      "box93648",
+      "box100873",
+      "box113464",
+      "box122890",
+      "box131208",
+      "box140028",
+      "box151619",
+      "box167176",
+      "box175004",
+      "box186798",
+      "box199167",
+      "box209516",
+      "box227441",
+      "box234631"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DitaTorus/Tiles2.lean at sha256 fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DitaTorus/Tiles2.lean",
+        "sha256": "fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac"
+      }
+    ]
+  },
+  "current_contract": "522f7ada951c739fcdd23037ba433faef0d3fe6790bf8e944cc1d59521d44284",
+  "current_scoring": "2d5fc8e2c713b722ade2449f6c49cb9a20c7424a5a0f460c05c1c1f0e414f2d5",
+  "contract_history": [
+    {
+      "sha256": "522f7ada951c739fcdd23037ba433faef0d3fe6790bf8e944cc1d59521d44284",
+      "bytes": 1383,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DitaTorus/Tiles2.lean",
+          "sha256": "fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DitaTorus:Tiles2",
+        "symbols": [
+          "box3595",
+          "box16283",
+          "box23824",
+          "box35443",
+          "box50762",
+          "box59838",
+          "box70233",
+          "box80684",
+          "box93648",
+          "box100873",
+          "box113464",
+          "box122890",
+          "box131208",
+          "box140028",
+          "box151619",
+          "box167176",
+          "box175004",
+          "box186798",
+          "box199167",
+          "box209516",
+          "box227441",
+          "box234631"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DitaTorus/Tiles2.lean at sha256 fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DitaTorus/Tiles2.lean",
+            "sha256": "fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DitaTorus/Tiles2.lean\",\n    \"sha256\": \"fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DitaTorus:Tiles2\",\n  \"symbols\": [\n    \"box3595\",\n    \"box16283\",\n    \"box23824\",\n    \"box35443\",\n    \"box50762\",\n    \"box59838\",\n    \"box70233\",\n    \"box80684\",\n    \"box93648\",\n    \"box100873\",\n    \"box113464\",\n    \"box122890\",\n    \"box131208\",\n    \"box140028\",\n    \"box151619\",\n    \"box167176\",\n    \"box175004\",\n    \"box186798\",\n    \"box199167\",\n    \"box209516\",\n    \"box227441\",\n    \"box234631\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DitaTorus/Tiles2.lean at sha256 fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DitaTorus/Tiles2.lean\",\n      \"sha256\": \"fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DitaTorus/Tiles2.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "2d5fc8e2c713b722ade2449f6c49cb9a20c7424a5a0f460c05c1c1f0e414f2d5",
+      "bytes": 1137,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DitaTorus/Tiles2.lean",
+          "sha256": "fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 73,
+          "size_bytes": 32703,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 22
+        },
+        "evidence": [
+          {
+            "path": "lean4/DitaTorus/Tiles2.lean",
+            "sha256": "fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DitaTorus/Tiles2.lean\",\n    \"sha256\": \"fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 73,\n    \"size_bytes\": 32703,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 22\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DitaTorus/Tiles2.lean\",\n      \"sha256\": \"fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DitaTorus/Tiles2.lean"
+      ]
+    }
+  ]
+}

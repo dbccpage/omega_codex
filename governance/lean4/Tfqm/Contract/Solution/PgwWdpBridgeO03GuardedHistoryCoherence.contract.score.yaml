@@ -1,0 +1,206 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean",
+      "sha256": "f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:PgwWdpBridgeO03GuardedHistoryCoherence",
+    "symbols": [
+      "contract.pgw_wdp_bridge_o03_guarded_history_coherence."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean at sha256 f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean",
+        "sha256": "f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "8eece9eb3a092f480e199eb7c251e5886d9dc87fac2182ad384136f8bb0fb2f5",
+      "bytes": 1358,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/pgw_wdp_bridge_o03_guarded_history_coherence.lean",
+          "sha256": "f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/solution/pgw_wdp_bridge_o03_guarded_history_coherence",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pgw_wdp_bridge_o03_guarded_history_coherence.«WitnessedDifference.GuardedScheduleTopology.replay_iff_prefixSafe»",
+          "contract.pgw_wdp_bridge_o03_guarded_history_coherence.«WitnessedDifference.WdpBatch6.guarded_3cube_boundary_d2_d1_zero»",
+          "contract.pgw_wdp_bridge_o03_guarded_history_coherence.«WitnessedDifference.WdpBatch6.guarded_3cube_all_six_paths_equal»",
+          "contract.pgw_wdp_bridge_o03_guarded_history_coherence.«WitnessedDifference.WdpBatch6.punctured_2face_holonomy_obstruction»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/pgw_wdp_bridge_o03_guarded_history_coherence.lean\",\n    \"sha256\": \"f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/solution/pgw_wdp_bridge_o03_guarded_history_coherence\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pgw_wdp_bridge_o03_guarded_history_coherence.«WitnessedDifference.GuardedScheduleTopology.replay_iff_prefixSafe»\",\n    \"contract.pgw_wdp_bridge_o03_guarded_history_coherence.«WitnessedDifference.WdpBatch6.guarded_3cube_boundary_d2_d1_zero»\",\n    \"contract.pgw_wdp_bridge_o03_guarded_history_coherence.«WitnessedDifference.WdpBatch6.guarded_3cube_all_six_paths_equal»\",\n    \"contract.pgw_wdp_bridge_o03_guarded_history_coherence.«WitnessedDifference.WdpBatch6.punctured_2face_holonomy_obstruction»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/pgw_wdp_bridge_o03_guarded_history_coherence.lean"
+      ]
+    },
+    {
+      "sha256": "498dde554800ed648e82059148932f2306e522bb22daf7fb05c5d694d9bcb8de",
+      "bytes": 1261,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean",
+          "sha256": "f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:PgwWdpBridgeO03GuardedHistoryCoherence",
+        "symbols": [
+          "contract.pgw_wdp_bridge_o03_guarded_history_coherence."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean at sha256 f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean",
+            "sha256": "f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean\",\n    \"sha256\": \"f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Solution:PgwWdpBridgeO03GuardedHistoryCoherence\",\n  \"symbols\": [\n    \"contract.pgw_wdp_bridge_o03_guarded_history_coherence.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean at sha256 f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean\",\n      \"sha256\": \"f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean"
+      ]
+    }
+  ],
+  "current_contract": "498dde554800ed648e82059148932f2306e522bb22daf7fb05c5d694d9bcb8de",
+  "current_scoring": "b32ead197317418d058a0e9783ee1e3259b8602cec0ead2fde36515180f6d04b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "de04f8314e99af6b5e58ea64a5b0f32ef90a733f03d9115e1066231cd26f5456",
+      "bytes": 1074,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/pgw_wdp_bridge_o03_guarded_history_coherence.lean",
+          "sha256": "f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/contract/solution/pgw_wdp_bridge_o03_guarded_history_coherence.lean",
+            "sha256": "f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 50,
+          "size_bytes": 3480,
+          "sorry_count": 0,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/pgw_wdp_bridge_o03_guarded_history_coherence.lean\",\n    \"sha256\": \"f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/contract/solution/pgw_wdp_bridge_o03_guarded_history_coherence.lean\",\n      \"sha256\": \"f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 50,\n    \"size_bytes\": 3480,\n    \"sorry_count\": 0,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/pgw_wdp_bridge_o03_guarded_history_coherence.lean"
+      ]
+    },
+    {
+      "sha256": "b32ead197317418d058a0e9783ee1e3259b8602cec0ead2fde36515180f6d04b",
+      "bytes": 1225,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean",
+          "sha256": "f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 50,
+          "size_bytes": 3480,
+          "theorem_count": 4,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean",
+            "sha256": "f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean\",\n    \"sha256\": \"f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 50,\n    \"size_bytes\": 3480,\n    \"theorem_count\": 4,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean\",\n      \"sha256\": \"f7537a7141d0313ae3e158509099f337e841ec6a276d90d34be3daa7e34d2578\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/PgwWdpBridgeO03GuardedHistoryCoherence.lean"
+      ]
+    }
+  ]
+}

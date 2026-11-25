@@ -3,22 +3,29 @@
   "artifact": "code/rust/src/finite_probability/pfp_sn_carrier.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/pfp_sn_carrier.rs",
+      "sha256": "2bcf0fbf08e3f46570f2c7983cb34c52de2ef0e9d7deb561f11d37a678b801a0"
+    },
     "boundaries": [
       "No full refined-carrier operad or blanket original-target closure.",
       "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
     ],
     "contract_urn": "urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:3a7141dea5da0bf16fa4",
     "evidence": [
-      "dag/results/batches/20261021T132245Z_prompts_152_164/README.md"
+      {
+        "path": "code/rust/src/finite_probability/pfp_sn_carrier.rs",
+        "sha256": "2bcf0fbf08e3f46570f2c7983cb34c52de2ef0e9d7deb561f11d37a678b801a0"
+      }
     ],
     "owned_invariants": [
       "Only the literal definitions and declared bounded replay contract of this source are claimed.",
       "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "2bcf0fbf08e3f46570f2c7983cb34c52de2ef0e9d7deb561f11d37a678b801a0",
-    "subject": "code/rust/src/finite_probability/pfp_sn_carrier.rs",
+    "purpose": "The S(n) base presentations, their section lift and retraction, and the declared carrier table. Exact integer replay of `code/python/src/qm/pfp_sn_carrier.py` for PFP batch 01, node PG-SN-CARRIER. The model is the pinned SnCarrier with the glyph alphabet abstracted to `g` glyphs; the pinned function",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "line",
       "replay"
@@ -54,10 +61,47 @@
         ]
       },
       "sha256": "2dc9c84cdc3e41caf773d8cf3494c3aa6e2a44832a452c8152f281a960ca1ef2"
+    },
+    {
+      "bytes": 1389,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_sn_carrier.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_sn_carrier.rs\",\n    \"sha256\": \"2bcf0fbf08e3f46570f2c7983cb34c52de2ef0e9d7deb561f11d37a678b801a0\"\n  },\n  \"boundaries\": [\n    \"No full refined-carrier operad or blanket original-target closure.\",\n    \"No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:3a7141dea5da0bf16fa4\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_sn_carrier.rs\",\n      \"sha256\": \"2bcf0fbf08e3f46570f2c7983cb34c52de2ef0e9d7deb561f11d37a678b801a0\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and declared bounded replay contract of this source are claimed.\",\n    \"Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target.\"\n  ],\n  \"purpose\": \"The S(n) base presentations, their section lift and retraction, and the declared carrier table. Exact integer replay of `code/python/src/qm/pfp_sn_carrier.py` for PFP batch 01, node PG-SN-CARRIER. The model is the pinned SnCarrier with the glyph alphabet abstracted to `g` glyphs; the pinned function\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"line\",\n    \"replay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_sn_carrier.rs",
+          "sha256": "2bcf0fbf08e3f46570f2c7983cb34c52de2ef0e9d7deb561f11d37a678b801a0"
+        },
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:20261021T132245Z_prompts_152_164:3a7141dea5da0bf16fa4",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_sn_carrier.rs",
+            "sha256": "2bcf0fbf08e3f46570f2c7983cb34c52de2ef0e9d7deb561f11d37a678b801a0"
+          }
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "purpose": "The S(n) base presentations, their section lift and retraction, and the declared carrier table. Exact integer replay of `code/python/src/qm/pfp_sn_carrier.py` for PFP batch 01, node PG-SN-CARRIER. The model is the pinned SnCarrier with the glyph alphabet abstracted to `g` glyphs; the pinned function",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "line",
+          "replay"
+        ]
+      },
+      "sha256": "8573e1146c3a14f00dea308df05bdd65b3dd1ed802ef7715529eb3a804824c79"
     }
   ],
-  "current_contract": "2dc9c84cdc3e41caf773d8cf3494c3aa6e2a44832a452c8152f281a960ca1ef2",
-  "current_scoring": "fd4e593100f7efe2063f3f04c0af331b22c97242f696c8ce3f5de9c69ae815cc",
+  "current_contract": "8573e1146c3a14f00dea308df05bdd65b3dd1ed802ef7715529eb3a804824c79",
+  "current_scoring": "6cb3b9297bf7e813a7262a416a01db55cecf3b25e222c0cc6970b3b50c27c1c5",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/pfp_sn_carrier.rs.contract.yaml": "2dc9c84cdc3e41caf773d8cf3494c3aa6e2a44832a452c8152f281a960ca1ef2",
@@ -163,6 +207,63 @@
         "score_token": null
       },
       "sha256": "fd4e593100f7efe2063f3f04c0af331b22c97242f696c8ce3f5de9c69ae815cc"
+    },
+    {
+      "bytes": 1647,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_sn_carrier.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_sn_carrier.rs\",\n    \"sha256\": \"2bcf0fbf08e3f46570f2c7983cb34c52de2ef0e9d7deb561f11d37a678b801a0\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=13, eff_ccn=13, cognitive_upper_bound=12, max_nesting=4 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_sn_carrier.rs\",\n      \"sha256\": \"2bcf0fbf08e3f46570f2c7983cb34c52de2ef0e9d7deb561f11d37a678b801a0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=279, methods=17, public_symbols=2).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 12,\n    \"file_max_ccn\": 13,\n    \"file_nloc\": 279,\n    \"max_nesting\": 4,\n    \"own_tests\": 5\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_sn_carrier.rs",
+          "sha256": "2bcf0fbf08e3f46570f2c7983cb34c52de2ef0e9d7deb561f11d37a678b801a0"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=13, eff_ccn=13, cognitive_upper_bound=12, max_nesting=4 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_sn_carrier.rs",
+            "sha256": "2bcf0fbf08e3f46570f2c7983cb34c52de2ef0e9d7deb561f11d37a678b801a0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=279, methods=17, public_symbols=2).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 12,
+          "file_max_ccn": 13,
+          "file_nloc": 279,
+          "max_nesting": 4,
+          "own_tests": 5
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "6cb3b9297bf7e813a7262a416a01db55cecf3b25e222c0cc6970b3b50c27c1c5"
     }
   ]
 }

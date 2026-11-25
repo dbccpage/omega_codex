@@ -1,0 +1,124 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/lggr/minimax.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/lggr/minimax.rs",
+      "sha256": "75abc4a66dc4f72cfc29082817324441f835ae0db637ae0abf613db7ce74c49c"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/lggr/minimax.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:lggr:minimax",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Observer-fiber minimax floor. For a presentation O : H -> Y and a target f : H -> Z, any predictor g that sees only O(h) has worst-case error at least W_f(y)/2 on the fiber O^{-1}(y), where W_f(y) is the spread max f - min f on that fiber. The midpoint attains it. Errors are compared doubled (2|f - ",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "fiber_spreads",
+      "worst_doubled_error",
+      "doubled_floor",
+      "midpoint_doubled_error"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1163,
+      "original_paths": [
+        "code/rust/src/lggr/minimax.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lggr/minimax.rs\",\n    \"sha256\": \"75abc4a66dc4f72cfc29082817324441f835ae0db637ae0abf613db7ce74c49c\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/lggr/minimax.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:lggr:minimax\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Observer-fiber minimax floor. For a presentation O : H -> Y and a target f : H -> Z, any predictor g that sees only O(h) has worst-case error at least W_f(y)/2 on the fiber O^{-1}(y), where W_f(y) is the spread max f - min f on that fiber. The midpoint attains it. Errors are compared doubled (2|f - \",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"fiber_spreads\",\n    \"worst_doubled_error\",\n    \"doubled_floor\",\n    \"midpoint_doubled_error\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lggr/minimax.rs",
+          "sha256": "75abc4a66dc4f72cfc29082817324441f835ae0db637ae0abf613db7ce74c49c"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/lggr/minimax.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:lggr:minimax",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Observer-fiber minimax floor. For a presentation O : H -> Y and a target f : H -> Z, any predictor g that sees only O(h) has worst-case error at least W_f(y)/2 on the fiber O^{-1}(y), where W_f(y) is the spread max f - min f on that fiber. The midpoint attains it. Errors are compared doubled (2|f - ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "fiber_spreads",
+          "worst_doubled_error",
+          "doubled_floor",
+          "midpoint_doubled_error"
+        ]
+      },
+      "sha256": "34f57c6273e36b6f18f774d4dd35a458d2be3ffbdc337893ce4b3642d3e384e7"
+    }
+  ],
+  "current_contract": "34f57c6273e36b6f18f774d4dd35a458d2be3ffbdc337893ce4b3642d3e384e7",
+  "current_scoring": "ad4c19134c760754ccd0295db0ba9b79f066bc8e0e84f27f716c6f504ee0d0d0",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1429,
+      "original_paths": [
+        "code/rust/src/lggr/minimax.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lggr/minimax.rs\",\n    \"sha256\": \"75abc4a66dc4f72cfc29082817324441f835ae0db637ae0abf613db7ce74c49c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=2, cognitive_upper_bound=2, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=32, methods=4, public_symbols=4).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 2,\n    \"file_max_ccn\": 2,\n    \"file_nloc\": 32,\n    \"max_nesting\": 1,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lggr/minimax.rs",
+          "sha256": "75abc4a66dc4f72cfc29082817324441f835ae0db637ae0abf613db7ce74c49c"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=2, cognitive_upper_bound=2, max_nesting=1 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=32, methods=4, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 2,
+          "file_max_ccn": 2,
+          "file_nloc": 32,
+          "max_nesting": 1,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "ad4c19134c760754ccd0295db0ba9b79f066bc8e0e84f27f716c6f504ee0d0d0"
+    }
+  ]
+}

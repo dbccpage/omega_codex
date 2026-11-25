@@ -1,0 +1,256 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CheapPhases/SymplecticPresentation.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/CheapPhases/SymplecticPresentation.lean",
+      "sha256": "cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:CheapPhases:SymplecticPresentation",
+    "symbols": [
+      "gz",
+      "xG",
+      "yG",
+      "negM",
+      "quarter",
+      "div4ok",
+      "div4",
+      "div4M",
+      "conj1",
+      "readPauli",
+      "oneImage",
+      "one_conj_signed_pauli",
+      "Sym2",
+      "symp2",
+      "isSymp2",
+      "allSym2",
+      "sp2_card",
+      "symOf",
+      "one_image_symplectic",
+      "one_image_card",
+      "one_fibres_four",
+      "symId",
+      "one_kernel_is_pauli",
+      "one_faithful_with_signs",
+      "M4",
+      "gzero",
+      "entry",
+      "kron",
+      "mul4",
+      "adj4",
+      "map4",
+      "i1",
+      "czG",
+      "gV1",
+      "gP1",
+      "gV2",
+      "gP2",
+      "gCZ",
+      "pauli1",
+      "pauli4",
+      "read4",
+      "quarter4",
+      "image4",
+      "col",
+      "ofCols",
+      "apply",
+      "compose",
+      "popParity",
+      "omega",
+      "isSymp4",
+      "symV1",
+      "symP1",
+      "symV2",
+      "symP2",
+      "symCZ",
+      "symI",
+      "two_gate_images",
+      "pairOK",
+      "sp4Count",
+      "omega_alt_symm",
+      "sp4_card",
+      "bfsStep",
+      "bfs",
+      "generated",
+      "two_generated_card",
+      "two_generated_symplectic",
+      "two_without_cz"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/CheapPhases/SymplecticPresentation.lean at sha256 cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/CheapPhases/SymplecticPresentation.lean",
+        "sha256": "cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5"
+      }
+    ]
+  },
+  "current_contract": "93b9fe631e2af782a569a9eb379d5279df0bbbdf7b869b5aa7a20843f0d72471",
+  "current_scoring": "7c659d9238ab6b7d3acbeab0eb9210cfc28f19a3d86c77ff41915e92d3621fc4",
+  "contract_history": [
+    {
+      "sha256": "93b9fe631e2af782a569a9eb379d5279df0bbbdf7b869b5aa7a20843f0d72471",
+      "bytes": 2110,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CheapPhases/SymplecticPresentation.lean",
+          "sha256": "cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CheapPhases:SymplecticPresentation",
+        "symbols": [
+          "gz",
+          "xG",
+          "yG",
+          "negM",
+          "quarter",
+          "div4ok",
+          "div4",
+          "div4M",
+          "conj1",
+          "readPauli",
+          "oneImage",
+          "one_conj_signed_pauli",
+          "Sym2",
+          "symp2",
+          "isSymp2",
+          "allSym2",
+          "sp2_card",
+          "symOf",
+          "one_image_symplectic",
+          "one_image_card",
+          "one_fibres_four",
+          "symId",
+          "one_kernel_is_pauli",
+          "one_faithful_with_signs",
+          "M4",
+          "gzero",
+          "entry",
+          "kron",
+          "mul4",
+          "adj4",
+          "map4",
+          "i1",
+          "czG",
+          "gV1",
+          "gP1",
+          "gV2",
+          "gP2",
+          "gCZ",
+          "pauli1",
+          "pauli4",
+          "read4",
+          "quarter4",
+          "image4",
+          "col",
+          "ofCols",
+          "apply",
+          "compose",
+          "popParity",
+          "omega",
+          "isSymp4",
+          "symV1",
+          "symP1",
+          "symV2",
+          "symP2",
+          "symCZ",
+          "symI",
+          "two_gate_images",
+          "pairOK",
+          "sp4Count",
+          "omega_alt_symm",
+          "sp4_card",
+          "bfsStep",
+          "bfs",
+          "generated",
+          "two_generated_card",
+          "two_generated_symplectic",
+          "two_without_cz"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/CheapPhases/SymplecticPresentation.lean at sha256 cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/CheapPhases/SymplecticPresentation.lean",
+            "sha256": "cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CheapPhases/SymplecticPresentation.lean\",\n    \"sha256\": \"cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CheapPhases:SymplecticPresentation\",\n  \"symbols\": [\n    \"gz\",\n    \"xG\",\n    \"yG\",\n    \"negM\",\n    \"quarter\",\n    \"div4ok\",\n    \"div4\",\n    \"div4M\",\n    \"conj1\",\n    \"readPauli\",\n    \"oneImage\",\n    \"one_conj_signed_pauli\",\n    \"Sym2\",\n    \"symp2\",\n    \"isSymp2\",\n    \"allSym2\",\n    \"sp2_card\",\n    \"symOf\",\n    \"one_image_symplectic\",\n    \"one_image_card\",\n    \"one_fibres_four\",\n    \"symId\",\n    \"one_kernel_is_pauli\",\n    \"one_faithful_with_signs\",\n    \"M4\",\n    \"gzero\",\n    \"entry\",\n    \"kron\",\n    \"mul4\",\n    \"adj4\",\n    \"map4\",\n    \"i1\",\n    \"czG\",\n    \"gV1\",\n    \"gP1\",\n    \"gV2\",\n    \"gP2\",\n    \"gCZ\",\n    \"pauli1\",\n    \"pauli4\",\n    \"read4\",\n    \"quarter4\",\n    \"image4\",\n    \"col\",\n    \"ofCols\",\n    \"apply\",\n    \"compose\",\n    \"popParity\",\n    \"omega\",\n    \"isSymp4\",\n    \"symV1\",\n    \"symP1\",\n    \"symV2\",\n    \"symP2\",\n    \"symCZ\",\n    \"symI\",\n    \"two_gate_images\",\n    \"pairOK\",\n    \"sp4Count\",\n    \"omega_alt_symm\",\n    \"sp4_card\",\n    \"bfsStep\",\n    \"bfs\",\n    \"generated\",\n    \"two_generated_card\",\n    \"two_generated_symplectic\",\n    \"two_without_cz\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/CheapPhases/SymplecticPresentation.lean at sha256 cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CheapPhases/SymplecticPresentation.lean\",\n      \"sha256\": \"cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CheapPhases/SymplecticPresentation.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "7c659d9238ab6b7d3acbeab0eb9210cfc28f19a3d86c77ff41915e92d3621fc4",
+      "bytes": 1175,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CheapPhases/SymplecticPresentation.lean",
+          "sha256": "cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 229,
+          "size_bytes": 11293,
+          "theorem_count": 13,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 67
+        },
+        "evidence": [
+          {
+            "path": "lean4/CheapPhases/SymplecticPresentation.lean",
+            "sha256": "cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CheapPhases/SymplecticPresentation.lean\",\n    \"sha256\": \"cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 229,\n    \"size_bytes\": 11293,\n    \"theorem_count\": 13,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 67\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CheapPhases/SymplecticPresentation.lean\",\n      \"sha256\": \"cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CheapPhases/SymplecticPresentation.lean"
+      ]
+    }
+  ]
+}

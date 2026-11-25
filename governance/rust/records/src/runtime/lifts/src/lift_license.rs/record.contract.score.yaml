@@ -1,0 +1,173 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/lifts/src/lift_license.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/lifts/src/lift_license.rs",
+      "sha256": "d3456fb0d11e9287d05cd9d620ba46617db2fb603ce338b5e4e5a6f4f9aede54"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/lifts/src/lift_license.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:lifts:src:lift_license",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/lifts/src/lift_license.rs",
+        "sha256": "d3456fb0d11e9287d05cd9d620ba46617db2fb603ce338b5e4e5a6f4f9aede54"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "§ 7, Definition 16.10: Licensed Lift A **lift** is a map $F: Q_n \\to Q_{n+1}$ together with a **forgetful descent** $U: Q_{n+1} \\to Q_n$ such that $U \\circ F$ is computable and preserves exact classes. No lift is admissible without an explicit descent map.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LiftLicense",
+      "LIFT_TRIGGER_SCHEMA_VERSION",
+      "LIFT_license_CANDIDATE_SCHEMA_VERSION",
+      "LIFT_license_EVALUATION_SCHEMA_VERSION",
+      "LiftTerminalRouteV1",
+      "LiftLicenseValidationStatusV1",
+      "LiftTriggerV1",
+      "ObstructionWitnessV1",
+      "PreservationWitnessV1",
+      "NonDestructionWitnessV1",
+      "LiftBudgetBoundaryV1",
+      "LiftAuthorityBoundaryV1",
+      "LiftTerminalizerRouteV1",
+      "LiftLicenseCandidateV1",
+      "LiftLicenseEvaluationV1",
+      "DdaLiftCandidateEvaluationV1",
+      "evaluate_lift_license_candidate_v1",
+      "evaluate_dda_lift_candidate_v1",
+      "lift_sha256_json_v1",
+      "LiftLicenseError"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1895,
+      "original_paths": [
+        "code/rust/src/runtime/lifts/src/lift_license.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/lifts/src/lift_license.rs\",\n    \"sha256\": \"d3456fb0d11e9287d05cd9d620ba46617db2fb603ce338b5e4e5a6f4f9aede54\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/lifts/src/lift_license.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:lifts:src:lift_license\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"§ 7, Definition 16.10: Licensed Lift A **lift** is a map $F: Q_n \\\\to Q_{n+1}$ together with a **forgetful descent** $U: Q_{n+1} \\\\to Q_n$ such that $U \\\\circ F$ is computable and preserves exact classes. No lift is admissible without an explicit descent map.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LiftLicense\",\n    \"LIFT_TRIGGER_SCHEMA_VERSION\",\n    \"LIFT_license_CANDIDATE_SCHEMA_VERSION\",\n    \"LIFT_license_EVALUATION_SCHEMA_VERSION\",\n    \"LiftTerminalRouteV1\",\n    \"LiftLicenseValidationStatusV1\",\n    \"LiftTriggerV1\",\n    \"ObstructionWitnessV1\",\n    \"PreservationWitnessV1\",\n    \"NonDestructionWitnessV1\",\n    \"LiftBudgetBoundaryV1\",\n    \"LiftAuthorityBoundaryV1\",\n    \"LiftTerminalizerRouteV1\",\n    \"LiftLicenseCandidateV1\",\n    \"LiftLicenseEvaluationV1\",\n    \"DdaLiftCandidateEvaluationV1\",\n    \"evaluate_lift_license_candidate_v1\",\n    \"evaluate_dda_lift_candidate_v1\",\n    \"lift_sha256_json_v1\",\n    \"LiftLicenseError\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/lifts/src/lift_license.rs\",\n      \"sha256\": \"d3456fb0d11e9287d05cd9d620ba46617db2fb603ce338b5e4e5a6f4f9aede54\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/lifts/src/lift_license.rs",
+          "sha256": "d3456fb0d11e9287d05cd9d620ba46617db2fb603ce338b5e4e5a6f4f9aede54"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/lifts/src/lift_license.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:lifts:src:lift_license",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/lifts/src/lift_license.rs",
+            "sha256": "d3456fb0d11e9287d05cd9d620ba46617db2fb603ce338b5e4e5a6f4f9aede54"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "§ 7, Definition 16.10: Licensed Lift A **lift** is a map $F: Q_n \\to Q_{n+1}$ together with a **forgetful descent** $U: Q_{n+1} \\to Q_n$ such that $U \\circ F$ is computable and preserves exact classes. No lift is admissible without an explicit descent map.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LiftLicense",
+          "LIFT_TRIGGER_SCHEMA_VERSION",
+          "LIFT_license_CANDIDATE_SCHEMA_VERSION",
+          "LIFT_license_EVALUATION_SCHEMA_VERSION",
+          "LiftTerminalRouteV1",
+          "LiftLicenseValidationStatusV1",
+          "LiftTriggerV1",
+          "ObstructionWitnessV1",
+          "PreservationWitnessV1",
+          "NonDestructionWitnessV1",
+          "LiftBudgetBoundaryV1",
+          "LiftAuthorityBoundaryV1",
+          "LiftTerminalizerRouteV1",
+          "LiftLicenseCandidateV1",
+          "LiftLicenseEvaluationV1",
+          "DdaLiftCandidateEvaluationV1",
+          "evaluate_lift_license_candidate_v1",
+          "evaluate_dda_lift_candidate_v1",
+          "lift_sha256_json_v1",
+          "LiftLicenseError"
+        ]
+      },
+      "sha256": "f6356ac7fa8729983f870ed91b55e59f45734eccbfd375283686d1ba4d22ebb2"
+    }
+  ],
+  "current_contract": "f6356ac7fa8729983f870ed91b55e59f45734eccbfd375283686d1ba4d22ebb2",
+  "current_scoring": "ded819f73d625fe6c17c086a95edfef2badfb2cddd677d905f4cc16bc1e0d1d8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1631,
+      "original_paths": [
+        "code/rust/src/runtime/lifts/src/lift_license.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/lifts/src/lift_license.rs\",\n    \"sha256\": \"d3456fb0d11e9287d05cd9d620ba46617db2fb603ce338b5e4e5a6f4f9aede54\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=6, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=40, max_nesting=2 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/lifts/src/lift_license.rs\",\n      \"sha256\": \"d3456fb0d11e9287d05cd9d620ba46617db2fb603ce338b5e4e5a6f4f9aede54\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=786, methods=28, public_symbols=20).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 40,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 786,\n    \"max_nesting\": 2,\n    \"own_tests\": 6,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/lifts/src/lift_license.rs",
+          "sha256": "d3456fb0d11e9287d05cd9d620ba46617db2fb603ce338b5e4e5a6f4f9aede54"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=6, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=40, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/lifts/src/lift_license.rs",
+            "sha256": "d3456fb0d11e9287d05cd9d620ba46617db2fb603ce338b5e4e5a6f4f9aede54"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=786, methods=28, public_symbols=20).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 40,
+          "file_max_ccn": 10,
+          "file_nloc": 786,
+          "max_nesting": 2,
+          "own_tests": 6
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "ded819f73d625fe6c17c086a95edfef2badfb2cddd677d905f4cc16bc1e0d1d8"
+    }
+  ]
+}

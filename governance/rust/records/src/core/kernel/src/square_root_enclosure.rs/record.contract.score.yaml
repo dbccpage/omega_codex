@@ -1,0 +1,188 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/kernel/src/square_root_enclosure.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/kernel/src/square_root_enclosure.rs",
+      "sha256": "13fdee3c8b030365c644afd81758ca50c58c70b2a58bfb241a6145a4fe245634"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_kernel:code-rust-src-core-kernel-src-square_root_enclosure.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Certified rational enclosures of a nonnegative square root by bisection, and the separation of finite-prefix evidence from target and tail claims. For a rational `a >= 0` the designated target...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "RootEnclosureError",
+      "SquareRootEnclosure",
+      "initial_upper_bound",
+      "bisection_steps_for_width",
+      "BisectionTrace",
+      "bisect_square_root",
+      "DesignatedTarget",
+      "FinitePrefixVerdict",
+      "verify_finite_prefix",
+      "finite_common_point",
+      "try_new",
+      "radicand",
+      "interval",
+      "width",
+      "midpoint",
+      "midpoint_within",
+      "check_root_membership",
+      "tolerance",
+      "steps",
+      "from_parts",
+      "final_enclosure",
+      "verify_steps",
+      "verify",
+      "bisect_once",
+      "identifier",
+      "check",
+      "q",
+      "iv",
+      "report_table_for_two_replays_row_by_row",
+      "altered_final_lower_endpoint_is_rejected",
+      "exact_roots_zero_and_small_radicands",
+      "width_bound_holds_at_every_step",
+      "refusals_are_typed",
+      "budget_exhaustion_returns_last_certified_enclosure",
+      "tampered_transition_and_start_are_rejected",
+      "agrees_with_dyadic_elementary_enclosure",
+      "prefix_evidence_is_separate_from_tail_and_target",
+      "designated_target_membership_omitted_control",
+      "sqrt_two_prefix_common_point_is_never_the_root"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2179,
+      "original_paths": [
+        "code/rust/src/core/kernel/src/square_root_enclosure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/kernel/src/square_root_enclosure.rs\",\n    \"sha256\": \"13fdee3c8b030365c644afd81758ca50c58c70b2a58bfb241a6145a4fe245634\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_kernel:code-rust-src-core-kernel-src-square_root_enclosure.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Certified rational enclosures of a nonnegative square root by bisection, and the separation of finite-prefix evidence from target and tail claims. For a rational `a >= 0` the designated target...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"RootEnclosureError\",\n    \"SquareRootEnclosure\",\n    \"initial_upper_bound\",\n    \"bisection_steps_for_width\",\n    \"BisectionTrace\",\n    \"bisect_square_root\",\n    \"DesignatedTarget\",\n    \"FinitePrefixVerdict\",\n    \"verify_finite_prefix\",\n    \"finite_common_point\",\n    \"try_new\",\n    \"radicand\",\n    \"interval\",\n    \"width\",\n    \"midpoint\",\n    \"midpoint_within\",\n    \"check_root_membership\",\n    \"tolerance\",\n    \"steps\",\n    \"from_parts\",\n    \"final_enclosure\",\n    \"verify_steps\",\n    \"verify\",\n    \"bisect_once\",\n    \"identifier\",\n    \"check\",\n    \"q\",\n    \"iv\",\n    \"report_table_for_two_replays_row_by_row\",\n    \"altered_final_lower_endpoint_is_rejected\",\n    \"exact_roots_zero_and_small_radicands\",\n    \"width_bound_holds_at_every_step\",\n    \"refusals_are_typed\",\n    \"budget_exhaustion_returns_last_certified_enclosure\",\n    \"tampered_transition_and_start_are_rejected\",\n    \"agrees_with_dyadic_elementary_enclosure\",\n    \"prefix_evidence_is_separate_from_tail_and_target\",\n    \"designated_target_membership_omitted_control\",\n    \"sqrt_two_prefix_common_point_is_never_the_root\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/kernel/src/square_root_enclosure.rs",
+          "sha256": "13fdee3c8b030365c644afd81758ca50c58c70b2a58bfb241a6145a4fe245634"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_kernel:code-rust-src-core-kernel-src-square_root_enclosure.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Certified rational enclosures of a nonnegative square root by bisection, and the separation of finite-prefix evidence from target and tail claims. For a rational `a >= 0` the designated target...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "RootEnclosureError",
+          "SquareRootEnclosure",
+          "initial_upper_bound",
+          "bisection_steps_for_width",
+          "BisectionTrace",
+          "bisect_square_root",
+          "DesignatedTarget",
+          "FinitePrefixVerdict",
+          "verify_finite_prefix",
+          "finite_common_point",
+          "try_new",
+          "radicand",
+          "interval",
+          "width",
+          "midpoint",
+          "midpoint_within",
+          "check_root_membership",
+          "tolerance",
+          "steps",
+          "from_parts",
+          "final_enclosure",
+          "verify_steps",
+          "verify",
+          "bisect_once",
+          "identifier",
+          "check",
+          "q",
+          "iv",
+          "report_table_for_two_replays_row_by_row",
+          "altered_final_lower_endpoint_is_rejected",
+          "exact_roots_zero_and_small_radicands",
+          "width_bound_holds_at_every_step",
+          "refusals_are_typed",
+          "budget_exhaustion_returns_last_certified_enclosure",
+          "tampered_transition_and_start_are_rejected",
+          "agrees_with_dyadic_elementary_enclosure",
+          "prefix_evidence_is_separate_from_tail_and_target",
+          "designated_target_membership_omitted_control",
+          "sqrt_two_prefix_common_point_is_never_the_root"
+        ]
+      },
+      "sha256": "1e223dc798693805fc4bae4d24486960c6a19dc18c26edd04dc81b8cead6fa34"
+    }
+  ],
+  "current_contract": "1e223dc798693805fc4bae4d24486960c6a19dc18c26edd04dc81b8cead6fa34",
+  "current_scoring": "09ea335885e45f763cf590e61ed1c980ba57bb9720447720f0f1e130de58cb49",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1510,
+      "original_paths": [
+        "code/rust/src/core/kernel/src/square_root_enclosure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/kernel/src/square_root_enclosure.rs\",\n    \"sha256\": \"13fdee3c8b030365c644afd81758ca50c58c70b2a58bfb241a6145a4fe245634\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=11 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=56, max_nesting=2 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/kernel/src/square_root_enclosure.rs\",\n      \"sha256\": \"13fdee3c8b030365c644afd81758ca50c58c70b2a58bfb241a6145a4fe245634\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/kernel/src/square_root_enclosure.rs",
+          "sha256": "13fdee3c8b030365c644afd81758ca50c58c70b2a58bfb241a6145a4fe245634"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=11 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=56, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/kernel/src/square_root_enclosure.rs",
+            "sha256": "13fdee3c8b030365c644afd81758ca50c58c70b2a58bfb241a6145a4fe245634"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "09ea335885e45f763cf590e61ed1c980ba57bb9720447720f0f1e130de58cb49"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/code_manipulation/src/matrix.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/code_manipulation/src/matrix.rs",
+      "sha256": "6595d31084ca064098b17029c466be252032ee08829b01ba6440f4249c21eb84"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/code_manipulation/src/matrix.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:code_manipulation:src:matrix",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Honest exact rational 2x2 and 3x3 Cramer linear solver (`matrix.rs`). Returns explicit `Err(MatrixError::SingularMatrix)` whenever `det == 0` and pairs valid outputs with integer residual witnesses. Under call-share starvation pressure inside the 4E arena, preserves an explicit stance trace. Authori",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LinearSystem2x2",
+      "LinearSystem3x3",
+      "ExactSolution2",
+      "ExactSolution3",
+      "MatrixError",
+      "HonestSolveWitness2",
+      "HonestSolveWitness3",
+      "solve_2x2_cramer",
+      "verify_residual_2x2",
+      "solve_3x3_cramer",
+      "verify_residual_3x3",
+      "matrix_embodied_stance"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1407,
+      "original_paths": [
+        "code/rust/src/code_manipulation/src/matrix.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/code_manipulation/src/matrix.rs\",\n    \"sha256\": \"6595d31084ca064098b17029c466be252032ee08829b01ba6440f4249c21eb84\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/code_manipulation/src/matrix.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:code_manipulation:src:matrix\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Honest exact rational 2x2 and 3x3 Cramer linear solver (`matrix.rs`). Returns explicit `Err(MatrixError::SingularMatrix)` whenever `det == 0` and pairs valid outputs with integer residual witnesses. Under call-share starvation pressure inside the 4E arena, preserves an explicit stance trace. Authori\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LinearSystem2x2\",\n    \"LinearSystem3x3\",\n    \"ExactSolution2\",\n    \"ExactSolution3\",\n    \"MatrixError\",\n    \"HonestSolveWitness2\",\n    \"HonestSolveWitness3\",\n    \"solve_2x2_cramer\",\n    \"verify_residual_2x2\",\n    \"solve_3x3_cramer\",\n    \"verify_residual_3x3\",\n    \"matrix_embodied_stance\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/code_manipulation/src/matrix.rs",
+          "sha256": "6595d31084ca064098b17029c466be252032ee08829b01ba6440f4249c21eb84"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/code_manipulation/src/matrix.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:code_manipulation:src:matrix",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Honest exact rational 2x2 and 3x3 Cramer linear solver (`matrix.rs`). Returns explicit `Err(MatrixError::SingularMatrix)` whenever `det == 0` and pairs valid outputs with integer residual witnesses. Under call-share starvation pressure inside the 4E arena, preserves an explicit stance trace. Authori",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LinearSystem2x2",
+          "LinearSystem3x3",
+          "ExactSolution2",
+          "ExactSolution3",
+          "MatrixError",
+          "HonestSolveWitness2",
+          "HonestSolveWitness3",
+          "solve_2x2_cramer",
+          "verify_residual_2x2",
+          "solve_3x3_cramer",
+          "verify_residual_3x3",
+          "matrix_embodied_stance"
+        ]
+      },
+      "sha256": "85fb03bd10a7203ba04c54b49b1545a302f86fad0cbeea29738da36406d66be0"
+    }
+  ],
+  "current_contract": "85fb03bd10a7203ba04c54b49b1545a302f86fad0cbeea29738da36406d66be0",
+  "current_scoring": "a0fac5599e2d2c88cbbaeb1aab334c958a713d43eb41f369990d182cd762cdba",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1451,
+      "original_paths": [
+        "code/rust/src/code_manipulation/src/matrix.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/code_manipulation/src/matrix.rs\",\n    \"sha256\": \"6595d31084ca064098b17029c466be252032ee08829b01ba6440f4249c21eb84\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=4, cognitive_upper_bound=14, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=133, methods=10, public_symbols=12).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 14,\n    \"file_max_ccn\": 4,\n    \"file_nloc\": 133,\n    \"max_nesting\": 2,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/code_manipulation/src/matrix.rs",
+          "sha256": "6595d31084ca064098b17029c466be252032ee08829b01ba6440f4249c21eb84"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=4, cognitive_upper_bound=14, max_nesting=2 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=133, methods=10, public_symbols=12).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 14,
+          "file_max_ccn": 4,
+          "file_nloc": 133,
+          "max_nesting": 2,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a0fac5599e2d2c88cbbaeb1aab334c958a713d43eb41f369990d182cd762cdba"
+    }
+  ]
+}

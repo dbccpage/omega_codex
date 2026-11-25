@@ -1,0 +1,147 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/omega_general_relativity/src/field_equation.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/omega_general_relativity/src/field_equation.rs",
+      "sha256": "19ad058772a9d32217e029cf1ceba48320dad97c091091a5e44bd673e2e9df63"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/omega_general_relativity/src/field_equation.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:omega_general_relativity:src:field_equation",
+    "evidence": [
+      {
+        "path": "code/rust/src/omega_general_relativity/src/field_equation.rs",
+        "sha256": "19ad058772a9d32217e029cf1ceba48320dad97c091091a5e44bd673e2e9df63"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Discrete Simplicial Einstein–Regge Field Equations (MTW §42.4, Hamber §6.4). Evaluates the variation of the discrete Einstein–Hilbert–Regge action with respect to squared edge lengths $s_e = \\ell_e^2$: In 4 dimensions: $$E_e \\equiv \\frac{\\partial S_R}{\\partial s_e} = \\sum_{f \\supset e} \\epsilon_f \\f",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AUTHORITY_FENCE",
+      "ReggeFieldEquationResult",
+      "compute_regge_field_equations_4d",
+      "ReggeRelaxationResult",
+      "solve_regge_field_equations_relaxation",
+      "BoundaryRecord89c252ef",
+      "BoundaryError89c252ef"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1597,
+      "original_paths": [
+        "code/rust/src/omega_general_relativity/src/field_equation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/omega_general_relativity/src/field_equation.rs\",\n    \"sha256\": \"19ad058772a9d32217e029cf1ceba48320dad97c091091a5e44bd673e2e9df63\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/omega_general_relativity/src/field_equation.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:omega_general_relativity:src:field_equation\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Discrete Simplicial Einstein–Regge Field Equations (MTW §42.4, Hamber §6.4). Evaluates the variation of the discrete Einstein–Hilbert–Regge action with respect to squared edge lengths $s_e = \\\\ell_e^2$: In 4 dimensions: $$E_e \\\\equiv \\\\frac{\\\\partial S_R}{\\\\partial s_e} = \\\\sum_{f \\\\supset e} \\\\epsilon_f \\\\f\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"AUTHORITY_FENCE\",\n    \"ReggeFieldEquationResult\",\n    \"compute_regge_field_equations_4d\",\n    \"ReggeRelaxationResult\",\n    \"solve_regge_field_equations_relaxation\",\n    \"BoundaryRecord89c252ef\",\n    \"BoundaryError89c252ef\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/omega_general_relativity/src/field_equation.rs\",\n      \"sha256\": \"19ad058772a9d32217e029cf1ceba48320dad97c091091a5e44bd673e2e9df63\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/omega_general_relativity/src/field_equation.rs",
+          "sha256": "19ad058772a9d32217e029cf1ceba48320dad97c091091a5e44bd673e2e9df63"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/omega_general_relativity/src/field_equation.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:omega_general_relativity:src:field_equation",
+        "evidence": [
+          {
+            "path": "code/rust/src/omega_general_relativity/src/field_equation.rs",
+            "sha256": "19ad058772a9d32217e029cf1ceba48320dad97c091091a5e44bd673e2e9df63"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Discrete Simplicial Einstein–Regge Field Equations (MTW §42.4, Hamber §6.4). Evaluates the variation of the discrete Einstein–Hilbert–Regge action with respect to squared edge lengths $s_e = \\ell_e^2$: In 4 dimensions: $$E_e \\equiv \\frac{\\partial S_R}{\\partial s_e} = \\sum_{f \\supset e} \\epsilon_f \\f",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AUTHORITY_FENCE",
+          "ReggeFieldEquationResult",
+          "compute_regge_field_equations_4d",
+          "ReggeRelaxationResult",
+          "solve_regge_field_equations_relaxation",
+          "BoundaryRecord89c252ef",
+          "BoundaryError89c252ef"
+        ]
+      },
+      "sha256": "cfc90a85148fc726016d6579f36a6506ea42dbcd44cfa8ac3ba9c8a1f7ff1b10"
+    }
+  ],
+  "current_contract": "cfc90a85148fc726016d6579f36a6506ea42dbcd44cfa8ac3ba9c8a1f7ff1b10",
+  "current_scoring": "2a6223101b65be50b3dbf1ac1a53ca619ba2ceea7c26ba93e81cb82bfdde0755",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1648,
+      "original_paths": [
+        "code/rust/src/omega_general_relativity/src/field_equation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/omega_general_relativity/src/field_equation.rs\",\n    \"sha256\": \"19ad058772a9d32217e029cf1ceba48320dad97c091091a5e44bd673e2e9df63\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Floating-point types used without formal numerical error-bound verification.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=37, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/omega_general_relativity/src/field_equation.rs\",\n      \"sha256\": \"19ad058772a9d32217e029cf1ceba48320dad97c091091a5e44bd673e2e9df63\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=305, methods=14, public_symbols=7).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 37,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 305,\n    \"max_nesting\": 3,\n    \"own_tests\": 3,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/omega_general_relativity/src/field_equation.rs",
+          "sha256": "19ad058772a9d32217e029cf1ceba48320dad97c091091a5e44bd673e2e9df63"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Floating-point types used without formal numerical error-bound verification.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=37, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/omega_general_relativity/src/field_equation.rs",
+            "sha256": "19ad058772a9d32217e029cf1ceba48320dad97c091091a5e44bd673e2e9df63"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=305, methods=14, public_symbols=7).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 37,
+          "file_max_ccn": 9,
+          "file_nloc": 305,
+          "max_nesting": 3,
+          "own_tests": 3
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "2a6223101b65be50b3dbf1ac1a53ca619ba2ceea7c26ba93e81cb82bfdde0755"
+    }
+  ]
+}

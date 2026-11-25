@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/atpu/atpu_c5/src/device.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/atpu/atpu_c5/src/device.rs",
+      "sha256": "95569a736ffb3f30da8c86a2c087e7e3aa4bba1281f3280371287ac91eb756e7"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/atpu/atpu_c5/src/device.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:atpu:atpu_c5:src:device",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/atpu/atpu_c5/src/device.rs in crate omega_atpu_c5.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "hex",
+      "unhex",
+      "TransportFailure",
+      "Transport",
+      "SerialTransport",
+      "Trace",
+      "Sample",
+      "Client",
+      "ManualSpec",
+      "DeviceCapability",
+      "replay_traces"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1067,
+      "original_paths": [
+        "code/rust/src/atpu/atpu_c5/src/device.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/atpu/atpu_c5/src/device.rs\",\n    \"sha256\": \"95569a736ffb3f30da8c86a2c087e7e3aa4bba1281f3280371287ac91eb756e7\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/atpu/atpu_c5/src/device.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:atpu:atpu_c5:src:device\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/atpu/atpu_c5/src/device.rs in crate omega_atpu_c5.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"hex\",\n    \"unhex\",\n    \"TransportFailure\",\n    \"Transport\",\n    \"SerialTransport\",\n    \"Trace\",\n    \"Sample\",\n    \"Client\",\n    \"ManualSpec\",\n    \"DeviceCapability\",\n    \"replay_traces\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/atpu/atpu_c5/src/device.rs",
+          "sha256": "95569a736ffb3f30da8c86a2c087e7e3aa4bba1281f3280371287ac91eb756e7"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/atpu/atpu_c5/src/device.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:atpu:atpu_c5:src:device",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/atpu/atpu_c5/src/device.rs in crate omega_atpu_c5.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "hex",
+          "unhex",
+          "TransportFailure",
+          "Transport",
+          "SerialTransport",
+          "Trace",
+          "Sample",
+          "Client",
+          "ManualSpec",
+          "DeviceCapability",
+          "replay_traces"
+        ]
+      },
+      "sha256": "44e315f3a7aa8c6474f774d6c90ff456fd8f6e75226382956b176123afe0c22a"
+    }
+  ],
+  "current_contract": "44e315f3a7aa8c6474f774d6c90ff456fd8f6e75226382956b176123afe0c22a",
+  "current_scoring": "519c84ff4dab5deef19c898493c54f1df54eaa1bcd9e9cd03effca842b697db2",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1464,
+      "original_paths": [
+        "code/rust/src/atpu/atpu_c5/src/device.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/atpu/atpu_c5/src/device.rs\",\n    \"sha256\": \"95569a736ffb3f30da8c86a2c087e7e3aa4bba1281f3280371287ac91eb756e7\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=6, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=14, cognitive_upper_bound=74, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=432, methods=30, public_symbols=11).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 74,\n    \"file_max_ccn\": 14,\n    \"file_nloc\": 432,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/atpu/atpu_c5/src/device.rs",
+          "sha256": "95569a736ffb3f30da8c86a2c087e7e3aa4bba1281f3280371287ac91eb756e7"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Reachable production path contains prod_unwrap_count=6, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=14, cognitive_upper_bound=74, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=432, methods=30, public_symbols=11).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 74,
+          "file_max_ccn": 14,
+          "file_nloc": 432,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "519c84ff4dab5deef19c898493c54f1df54eaa1bcd9e9cd03effca842b697db2"
+    }
+  ]
+}

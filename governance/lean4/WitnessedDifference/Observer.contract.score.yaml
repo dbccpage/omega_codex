@@ -1,0 +1,158 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/Observer.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/Observer.lean",
+      "sha256": "1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/Observer.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/Observer.lean",
+        "sha256": "1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/Observer.lean (157 lines, 4845 bytes): 8 theorems/lemmas, 5 defs/abbrevs, 9 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Retention",
+      "retain",
+      "Presentation",
+      "Memory",
+      "Evaluator",
+      "ObserverPacket",
+      "report",
+      "EvaluationStatus",
+      "ObservationReceipt",
+      "AcceptedObservation",
+      "status_ne_refuse",
+      "status_ne_reject",
+      "AuthorityPolicy",
+      "AcceptedBy",
+      "acceptingUnitEvaluator",
+      "denyingUnitAuthority",
+      "acceptance_does_not_entail_authority",
+      "presentation_blind_spot"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1425,
+      "original_paths": [
+        "lean4/WitnessedDifference/Observer.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/Observer.lean\",\n    \"sha256\": \"1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/Observer.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/Observer.lean\",\n      \"sha256\": \"1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/Observer.lean (157 lines, 4845 bytes): 8 theorems/lemmas, 5 defs/abbrevs, 9 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Retention\",\n    \"retain\",\n    \"Presentation\",\n    \"Memory\",\n    \"Evaluator\",\n    \"ObserverPacket\",\n    \"report\",\n    \"EvaluationStatus\",\n    \"ObservationReceipt\",\n    \"AcceptedObservation\",\n    \"status_ne_refuse\",\n    \"status_ne_reject\",\n    \"AuthorityPolicy\",\n    \"AcceptedBy\",\n    \"acceptingUnitEvaluator\",\n    \"denyingUnitAuthority\",\n    \"acceptance_does_not_entail_authority\",\n    \"presentation_blind_spot\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/Observer.lean",
+          "sha256": "1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/Observer.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/Observer.lean",
+            "sha256": "1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/Observer.lean (157 lines, 4845 bytes): 8 theorems/lemmas, 5 defs/abbrevs, 9 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Retention",
+          "retain",
+          "Presentation",
+          "Memory",
+          "Evaluator",
+          "ObserverPacket",
+          "report",
+          "EvaluationStatus",
+          "ObservationReceipt",
+          "AcceptedObservation",
+          "status_ne_refuse",
+          "status_ne_reject",
+          "AuthorityPolicy",
+          "AcceptedBy",
+          "acceptingUnitEvaluator",
+          "denyingUnitAuthority",
+          "acceptance_does_not_entail_authority",
+          "presentation_blind_spot"
+        ]
+      },
+      "sha256": "fbf36573c30a67a0cc48e5d767680d0d7521500b660b298eb2643f03f39712b9"
+    }
+  ],
+  "current_contract": "fbf36573c30a67a0cc48e5d767680d0d7521500b660b298eb2643f03f39712b9",
+  "current_scoring": "b4a99520c8a059ba86d7201f342d8c04bb6830e0e14921f5c95e44528be31b44",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1015,
+      "original_paths": [
+        "lean4/WitnessedDifference/Observer.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/Observer.lean\",\n    \"sha256\": \"1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/Observer.lean\",\n      \"sha256\": \"1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 157,\n    \"size_bytes\": 4845,\n    \"sorry_count\": 0,\n    \"struct_count\": 9,\n    \"theorem_count\": 8\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/Observer.lean",
+          "sha256": "1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/Observer.lean",
+            "sha256": "1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 157,
+          "size_bytes": 4845,
+          "sorry_count": 0,
+          "struct_count": 9,
+          "theorem_count": 8
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "b4a99520c8a059ba86d7201f342d8c04bb6830e0e14921f5c95e44528be31b44"
+    }
+  ]
+}

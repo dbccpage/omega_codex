@@ -1,0 +1,136 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/FiniteCheckers.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/FiniteCheckers.lean",
+      "sha256": "18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/FiniteCheckers.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/FiniteCheckers.lean",
+        "sha256": "18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/FiniteCheckers.lean (36 lines, 1120 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "checker_sound",
+      "execute_success_typed",
+      "faces_eq",
+      "flat_iff_assembles",
+      "flat_iff_some_labels",
+      "higher_order_diagonalization",
+      "independent_clock_scale"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1178,
+      "original_paths": [
+        "lean4/Reasoning/FiniteCheckers.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/FiniteCheckers.lean\",\n    \"sha256\": \"18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/FiniteCheckers.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/FiniteCheckers.lean\",\n      \"sha256\": \"18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/FiniteCheckers.lean (36 lines, 1120 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"checker_sound\",\n    \"execute_success_typed\",\n    \"faces_eq\",\n    \"flat_iff_assembles\",\n    \"flat_iff_some_labels\",\n    \"higher_order_diagonalization\",\n    \"independent_clock_scale\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/FiniteCheckers.lean",
+          "sha256": "18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/FiniteCheckers.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/FiniteCheckers.lean",
+            "sha256": "18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/FiniteCheckers.lean (36 lines, 1120 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "checker_sound",
+          "execute_success_typed",
+          "faces_eq",
+          "flat_iff_assembles",
+          "flat_iff_some_labels",
+          "higher_order_diagonalization",
+          "independent_clock_scale"
+        ]
+      },
+      "sha256": "6eedc6c84a9a0dd9720181265adcaa42afbbb7bddf6f0868df6acd1c3690841f"
+    }
+  ],
+  "current_contract": "6eedc6c84a9a0dd9720181265adcaa42afbbb7bddf6f0868df6acd1c3690841f",
+  "current_scoring": "69b800cbe0d4ba7b256b84c814a8ffd69107155492e2605a6b355564754cbeeb",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1006,
+      "original_paths": [
+        "lean4/Reasoning/FiniteCheckers.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/FiniteCheckers.lean\",\n    \"sha256\": \"18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/FiniteCheckers.lean\",\n      \"sha256\": \"18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 36,\n    \"size_bytes\": 1120,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 7\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/FiniteCheckers.lean",
+          "sha256": "18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/FiniteCheckers.lean",
+            "sha256": "18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 36,
+          "size_bytes": 1120,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 7
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "69b800cbe0d4ba7b256b84c814a8ffd69107155492e2605a6b355564754cbeeb"
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+      "sha256": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:ParsimoniousPatchAlgebra",
+    "symbols": [
+      "Uniform3",
+      "reportPorts",
+      "ShareAtMostOne",
+      "StrictlyLinear",
+      "LinearParsimoniousRealized",
+      "LinearParsimoniousFin",
+      "shareAtMostOne_of_subset_singleton",
+      "shareAtMostOne_of_disjoint",
+      "ag23TenFin",
+      "uniform3Bool",
+      "shareAtMostOneBool",
+      "strictlyLinearBool",
+      "strictlyLinear_of_bool",
+      "ag23TenFin_strictlyLinear",
+      "mapReport",
+      "uniform3_mapReport",
+      "mem_reportPorts_map",
+      "shareAtMostOne_mapReport",
+      "strictlyLinear_map",
+      "tenPortVal",
+      "ag23TenFin_allMixed_iff",
+      "samePortIdx",
+      "oppPortIdx",
+      "repTriple",
+      "maskForbids",
+      "ternaryExtraRow",
+      "ternaryPatch27",
+      "ternaryRelOfMask",
+      "ternaryPatch27_strictlyLinear_all16",
+      "blockVal27",
+      "extraRowCheck",
+      "extraRowCheck_iff",
+      "ternaryPatch27_exact_one",
+      "relOr3",
+      "relOr3_flip",
+      "relOr3_eq_anchor_iff",
+      "detGate_iff",
+      "SignedReport",
+      "SignedReport.distinctVars",
+      "evalSignedLit",
+      "SignedReport.holds",
+      "ChainPort",
+      "chainEntry",
+      "chainPortMap",
+      "chainPortMap_injective",
+      "chainBlockReports",
+      "clauseLitPort",
+      "clauseMonoReport",
+      "allLinksOfVar",
+      "compileBlocks",
+      "compileClauses",
+      "compileLinear",
+      "liftChainVal",
+      "liftChainVal_chainPortMap",
+      "liftChainVal_clauseLitPort",
+      "portVar",
+      "mem_chainBlockReports_portVar",
+      "compileLinear_strictlyLinear",
+      "compileLinear_allMixed_iff",
+      "SplitVar"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/ParsimoniousPatchAlgebra.lean at sha256 41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+        "sha256": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9"
+      }
+    ]
+  },
+  "current_contract": "04b41030831b8845ad40950cf032aea935a14db9b26fcf7627a7f14a3b93502b",
+  "current_scoring": "f5829cbf9702411ab0fa7becb2e7d2e66acaa15459f38c5c7bb7ded52a66a9f2",
+  "contract_history": [
+    {
+      "sha256": "0e076a18c040fcd64dd055e97718b2230741f942a23263706922dd3dc4379f91",
+      "bytes": 2898,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+          "sha256": "28b9651b79676c75b69294427bd3c2710a746112ed30d4345bdad2d8b67a9256",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:ParsimoniousPatchAlgebra",
+        "symbols": [
+          "Uniform3",
+          "reportPorts",
+          "ShareAtMostOne",
+          "StrictlyLinear",
+          "LinearParsimoniousRealized",
+          "shareAtMostOne_of_subset_singleton",
+          "shareAtMostOne_of_disjoint",
+          "ag23TenFin",
+          "uniform3Bool",
+          "shareAtMostOneBool",
+          "strictlyLinearBool",
+          "strictlyLinear_of_bool",
+          "ag23TenFin_strictlyLinear",
+          "mapReport",
+          "uniform3_mapReport",
+          "mem_reportPorts_map",
+          "shareAtMostOne_mapReport",
+          "strictlyLinear_map",
+          "tenPortVal",
+          "ag23TenFin_allMixed_iff",
+          "samePortIdx",
+          "oppPortIdx",
+          "repTriple",
+          "maskForbids",
+          "ternaryExtraRow",
+          "ternaryPatch27",
+          "ternaryRelOfMask",
+          "ternaryPatch27_strictlyLinear_all16",
+          "blockVal27",
+          "extraRowCheck",
+          "extraRowCheck_iff",
+          "ternaryPatch27_exact_one",
+          "relOr3",
+          "relOr3_flip",
+          "relOr3_eq_anchor_iff",
+          "detGate_iff",
+          "SignedReport",
+          "SignedReport.distinctVars",
+          "evalSignedLit",
+          "SignedReport.holds",
+          "ChainPort",
+          "chainEntry",
+          "chainPortMap",
+          "chainPortMap_injective",
+          "chainBlockReports",
+          "clauseLitPort",
+          "clauseMonoReport",
+          "allLinksOfVar",
+          "compileBlocks",
+          "compileClauses",
+          "compileLinear",
+          "liftChainVal",
+          "liftChainVal_chainPortMap",
+          "liftChainVal_clauseLitPort",
+          "portVar",
+          "mem_chainBlockReports_portVar",
+          "compileLinear_strictlyLinear",
+          "compileLinear_allMixed_iff",
+          "SplitVar",
+          "allSplitVars",
+          "mem_allSplitVars",
+          "auxTarget",
+          "auxTarget_eq_u0_iff",
+          "detGateClauses",
+          "repPol",
+          "evalSignedLit_repPol",
+          "antipodalSplitClauses",
+          "antipodalSplitClauses_distinct",
+          "evalSignedLit_not",
+          "antipodalSplitClauses_iff",
+          "allVecs",
+          "mem_allVecs",
+          "arbitrary_arity_linear_parsimonious"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/ParsimoniousPatchAlgebra.lean at sha256 28b9651b79676c75b69294427bd3c2710a746112ed30d4345bdad2d8b67a9256.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+            "sha256": "28b9651b79676c75b69294427bd3c2710a746112ed30d4345bdad2d8b67a9256"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/ParsimoniousPatchAlgebra.lean\",\n    \"sha256\": \"28b9651b79676c75b69294427bd3c2710a746112ed30d4345bdad2d8b67a9256\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:ParsimoniousPatchAlgebra\",\n  \"symbols\": [\n    \"Uniform3\",\n    \"reportPorts\",\n    \"ShareAtMostOne\",\n    \"StrictlyLinear\",\n    \"LinearParsimoniousRealized\",\n    \"shareAtMostOne_of_subset_singleton\",\n    \"shareAtMostOne_of_disjoint\",\n    \"ag23TenFin\",\n    \"uniform3Bool\",\n    \"shareAtMostOneBool\",\n    \"strictlyLinearBool\",\n    \"strictlyLinear_of_bool\",\n    \"ag23TenFin_strictlyLinear\",\n    \"mapReport\",\n    \"uniform3_mapReport\",\n    \"mem_reportPorts_map\",\n    \"shareAtMostOne_mapReport\",\n    \"strictlyLinear_map\",\n    \"tenPortVal\",\n    \"ag23TenFin_allMixed_iff\",\n    \"samePortIdx\",\n    \"oppPortIdx\",\n    \"repTriple\",\n    \"maskForbids\",\n    \"ternaryExtraRow\",\n    \"ternaryPatch27\",\n    \"ternaryRelOfMask\",\n    \"ternaryPatch27_strictlyLinear_all16\",\n    \"blockVal27\",\n    \"extraRowCheck\",\n    \"extraRowCheck_iff\",\n    \"ternaryPatch27_exact_one\",\n    \"relOr3\",\n    \"relOr3_flip\",\n    \"relOr3_eq_anchor_iff\",\n    \"detGate_iff\",\n    \"SignedReport\",\n    \"SignedReport.distinctVars\",\n    \"evalSignedLit\",\n    \"SignedReport.holds\",\n    \"ChainPort\",\n    \"chainEntry\",\n    \"chainPortMap\",\n    \"chainPortMap_injective\",\n    \"chainBlockReports\",\n    \"clauseLitPort\",\n    \"clauseMonoReport\",\n    \"allLinksOfVar\",\n    \"compileBlocks\",\n    \"compileClauses\",\n    \"compileLinear\",\n    \"liftChainVal\",\n    \"liftChainVal_chainPortMap\",\n    \"liftChainVal_clauseLitPort\",\n    \"portVar\",\n    \"mem_chainBlockReports_portVar\",\n    \"compileLinear_strictlyLinear\",\n    \"compileLinear_allMixed_iff\",\n    \"SplitVar\",\n    \"allSplitVars\",\n    \"mem_allSplitVars\",\n    \"auxTarget\",\n    \"auxTarget_eq_u0_iff\",\n    \"detGateClauses\",\n    \"repPol\",\n    \"evalSignedLit_repPol\",\n    \"antipodalSplitClauses\",\n    \"antipodalSplitClauses_distinct\",\n    \"evalSignedLit_not\",\n    \"antipodalSplitClauses_iff\",\n    \"allVecs\",\n    \"mem_allVecs\",\n    \"arbitrary_arity_linear_parsimonious\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/ParsimoniousPatchAlgebra.lean at sha256 28b9651b79676c75b69294427bd3c2710a746112ed30d4345bdad2d8b67a9256.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/ParsimoniousPatchAlgebra.lean\",\n      \"sha256\": \"28b9651b79676c75b69294427bd3c2710a746112ed30d4345bdad2d8b67a9256\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/ParsimoniousPatchAlgebra.lean"
+      ]
+    },
+    {
+      "sha256": "04b41030831b8845ad40950cf032aea935a14db9b26fcf7627a7f14a3b93502b",
+      "bytes": 2573,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+          "sha256": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:ParsimoniousPatchAlgebra",
+        "symbols": [
+          "Uniform3",
+          "reportPorts",
+          "ShareAtMostOne",
+          "StrictlyLinear",
+          "LinearParsimoniousRealized",
+          "LinearParsimoniousFin",
+          "shareAtMostOne_of_subset_singleton",
+          "shareAtMostOne_of_disjoint",
+          "ag23TenFin",
+          "uniform3Bool",
+          "shareAtMostOneBool",
+          "strictlyLinearBool",
+          "strictlyLinear_of_bool",
+          "ag23TenFin_strictlyLinear",
+          "mapReport",
+          "uniform3_mapReport",
+          "mem_reportPorts_map",
+          "shareAtMostOne_mapReport",
+          "strictlyLinear_map",
+          "tenPortVal",
+          "ag23TenFin_allMixed_iff",
+          "samePortIdx",
+          "oppPortIdx",
+          "repTriple",
+          "maskForbids",
+          "ternaryExtraRow",
+          "ternaryPatch27",
+          "ternaryRelOfMask",
+          "ternaryPatch27_strictlyLinear_all16",
+          "blockVal27",
+          "extraRowCheck",
+          "extraRowCheck_iff",
+          "ternaryPatch27_exact_one",
+          "relOr3",
+          "relOr3_flip",
+          "relOr3_eq_anchor_iff",
+          "detGate_iff",
+          "SignedReport",
+          "SignedReport.distinctVars",
+          "evalSignedLit",
+          "SignedReport.holds",
+          "ChainPort",
+          "chainEntry",
+          "chainPortMap",
+          "chainPortMap_injective",
+          "chainBlockReports",
+          "clauseLitPort",
+          "clauseMonoReport",
+          "allLinksOfVar",
+          "compileBlocks",
+          "compileClauses",
+          "compileLinear",
+          "liftChainVal",
+          "liftChainVal_chainPortMap",
+          "liftChainVal_clauseLitPort",
+          "portVar",
+          "mem_chainBlockReports_portVar",
+          "compileLinear_strictlyLinear",
+          "compileLinear_allMixed_iff",
+          "SplitVar"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/ParsimoniousPatchAlgebra.lean at sha256 41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+            "sha256": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/ParsimoniousPatchAlgebra.lean\",\n    \"sha256\": \"41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:ParsimoniousPatchAlgebra\",\n  \"symbols\": [\n    \"Uniform3\",\n    \"reportPorts\",\n    \"ShareAtMostOne\",\n    \"StrictlyLinear\",\n    \"LinearParsimoniousRealized\",\n    \"LinearParsimoniousFin\",\n    \"shareAtMostOne_of_subset_singleton\",\n    \"shareAtMostOne_of_disjoint\",\n    \"ag23TenFin\",\n    \"uniform3Bool\",\n    \"shareAtMostOneBool\",\n    \"strictlyLinearBool\",\n    \"strictlyLinear_of_bool\",\n    \"ag23TenFin_strictlyLinear\",\n    \"mapReport\",\n    \"uniform3_mapReport\",\n    \"mem_reportPorts_map\",\n    \"shareAtMostOne_mapReport\",\n    \"strictlyLinear_map\",\n    \"tenPortVal\",\n    \"ag23TenFin_allMixed_iff\",\n    \"samePortIdx\",\n    \"oppPortIdx\",\n    \"repTriple\",\n    \"maskForbids\",\n    \"ternaryExtraRow\",\n    \"ternaryPatch27\",\n    \"ternaryRelOfMask\",\n    \"ternaryPatch27_strictlyLinear_all16\",\n    \"blockVal27\",\n    \"extraRowCheck\",\n    \"extraRowCheck_iff\",\n    \"ternaryPatch27_exact_one\",\n    \"relOr3\",\n    \"relOr3_flip\",\n    \"relOr3_eq_anchor_iff\",\n    \"detGate_iff\",\n    \"SignedReport\",\n    \"SignedReport.distinctVars\",\n    \"evalSignedLit\",\n    \"SignedReport.holds\",\n    \"ChainPort\",\n    \"chainEntry\",\n    \"chainPortMap\",\n    \"chainPortMap_injective\",\n    \"chainBlockReports\",\n    \"clauseLitPort\",\n    \"clauseMonoReport\",\n    \"allLinksOfVar\",\n    \"compileBlocks\",\n    \"compileClauses\",\n    \"compileLinear\",\n    \"liftChainVal\",\n    \"liftChainVal_chainPortMap\",\n    \"liftChainVal_clauseLitPort\",\n    \"portVar\",\n    \"mem_chainBlockReports_portVar\",\n    \"compileLinear_strictlyLinear\",\n    \"compileLinear_allMixed_iff\",\n    \"SplitVar\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/ParsimoniousPatchAlgebra.lean at sha256 41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/ParsimoniousPatchAlgebra.lean\",\n      \"sha256\": \"41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/ParsimoniousPatchAlgebra.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "4428de3c54ef0b6f3e7d7ac4deb82c8077b4560235e1af1dce453b28c7b6d9a4",
+      "bytes": 1180,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+          "sha256": "28b9651b79676c75b69294427bd3c2710a746112ed30d4345bdad2d8b67a9256",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1498,
+          "size_bytes": 73390,
+          "theorem_count": 29,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 73
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+            "sha256": "28b9651b79676c75b69294427bd3c2710a746112ed30d4345bdad2d8b67a9256"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/ParsimoniousPatchAlgebra.lean\",\n    \"sha256\": \"28b9651b79676c75b69294427bd3c2710a746112ed30d4345bdad2d8b67a9256\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1498,\n    \"size_bytes\": 73390,\n    \"theorem_count\": 29,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 73\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/ParsimoniousPatchAlgebra.lean\",\n      \"sha256\": \"28b9651b79676c75b69294427bd3c2710a746112ed30d4345bdad2d8b67a9256\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/ParsimoniousPatchAlgebra.lean"
+      ]
+    },
+    {
+      "sha256": "f5829cbf9702411ab0fa7becb2e7d2e66acaa15459f38c5c7bb7ded52a66a9f2",
+      "bytes": 1180,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+          "sha256": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1808,
+          "size_bytes": 87843,
+          "theorem_count": 43,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 91
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+            "sha256": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/ParsimoniousPatchAlgebra.lean\",\n    \"sha256\": \"41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1808,\n    \"size_bytes\": 87843,\n    \"theorem_count\": 43,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 91\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/ParsimoniousPatchAlgebra.lean\",\n      \"sha256\": \"41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/ParsimoniousPatchAlgebra.lean"
+      ]
+    }
+  ]
+}

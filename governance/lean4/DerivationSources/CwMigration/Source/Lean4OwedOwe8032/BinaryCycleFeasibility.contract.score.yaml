@@ -1,0 +1,460 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean",
+      "sha256": "7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:CwMigration:Source:Lean4OwedOwe8032:BinaryCycleFeasibility",
+    "symbols": [
+      "Unit",
+      "InInterval",
+      "Pairable",
+      "cell",
+      "half_nonnegative",
+      "cells_nonnegative",
+      "cell_means",
+      "nextLo",
+      "nextHi",
+      "max_le",
+      "le_min",
+      "le_max_left",
+      "le_max_right",
+      "interval_step",
+      "interval_step_valid",
+      "Word",
+      "Law",
+      "sumOn",
+      "mass",
+      "event",
+      "Valid",
+      "parity",
+      "sum_add",
+      "sum_scale",
+      "sum_congr",
+      "sum_append",
+      "sum_two",
+      "sum_mono",
+      "sum_zero",
+      "event_unit",
+      "event_complement",
+      "event_exclusive",
+      "event_congr",
+      "law_pairable",
+      "row",
+      "kernel",
+      "row_sum",
+      "kernel_replay",
+      "kernel_nonnegative",
+      "write",
+      "extend",
+      "parity_congr",
+      "parity_write",
+      "extend_sum",
+      "extend_preserves",
+      "event_true",
+      "extend_valid",
+      "weighted_selector",
+      "extend_event",
+      "Fits",
+      "Feasible",
+      "expand_law",
+      "feasible_step",
+      "bounds",
+      "bounds_valid",
+      "bounds_exact",
+      "minimum_odd",
+      "edges",
+      "vertices",
+      "xor_cancel"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean at sha256 7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean",
+        "sha256": "7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196"
+      }
+    ]
+  },
+  "current_contract": "5d43bc16340a0f1ba451816205c9695537f3ac13a877112a09e56ade2ad22fb1",
+  "current_scoring": "e6c42c244f1c169c3bc0bfa0bdd559d1691319c93eb9c3c57f67aa3a06fb4b2b",
+  "contract_history": [
+    {
+      "sha256": "38f83cbaa61c43901a5a8d71626d504db34e67b9316d3b76c2a1b33438578bcd",
+      "bytes": 3806,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/cw_migration/source/lean4_owed_OWE-8032/BinaryCycleFeasibility.lean",
+          "sha256": "7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:cw_migration:source:lean4_owed_OWE-8032:BinaryCycleFeasibility",
+        "symbols": [
+          "Unit",
+          "InInterval",
+          "Pairable",
+          "cell",
+          "half_nonnegative",
+          "cells_nonnegative",
+          "cell_means",
+          "nextLo",
+          "nextHi",
+          "max_le",
+          "le_min",
+          "le_max_left",
+          "le_max_right",
+          "interval_step",
+          "interval_step_valid",
+          "Word",
+          "Law",
+          "sumOn",
+          "mass",
+          "event",
+          "Valid",
+          "parity",
+          "sum_add",
+          "sum_scale",
+          "sum_congr",
+          "sum_append",
+          "sum_two",
+          "sum_mono",
+          "sum_zero",
+          "event_unit",
+          "event_complement",
+          "event_exclusive",
+          "event_congr",
+          "law_pairable",
+          "row",
+          "kernel",
+          "row_sum",
+          "kernel_replay",
+          "kernel_nonnegative",
+          "write",
+          "extend",
+          "parity_congr",
+          "parity_write",
+          "extend_sum",
+          "extend_preserves",
+          "event_true",
+          "extend_valid",
+          "weighted_selector",
+          "extend_event",
+          "Fits",
+          "Feasible",
+          "expand_law",
+          "feasible_step",
+          "bounds",
+          "bounds_valid",
+          "bounds_exact",
+          "minimum_odd",
+          "edges",
+          "vertices",
+          "xor_cancel",
+          "open_edges",
+          "vertex_edges_even",
+          "even_edges_realize",
+          "CycleFits",
+          "uniform_row_form",
+          "push",
+          "push_sum",
+          "push_event",
+          "positive_even",
+          "balance",
+          "balance_valid",
+          "balance_row",
+          "cycle_edge_equiv",
+          "cycle_feasible_iff",
+          "deviation",
+          "templateCost",
+          "templateCosts",
+          "costAt",
+          "min_left",
+          "min_right",
+          "min_eq_left",
+          "min_eq_right",
+          "cost_step",
+          "cost_first",
+          "cost_congr",
+          "cost_write",
+          "nearest_template",
+          "clipped_step",
+          "parity_distance",
+          "total",
+          "total_succ",
+          "total_at",
+          "template_total",
+          "total_difference",
+          "targetCell",
+          "vertexCell",
+          "edgeMean",
+          "edge_means_feasible",
+          "cell_sums",
+          "rowL1",
+          "pricedCost",
+          "le_abs",
+          "neg_le_abs",
+          "row_template_gap",
+          "row_nonnegative",
+          "price_nonnegative",
+          "odd_template_bound",
+          "flip",
+          "flip_parity",
+          "map_sum",
+          "one_flip_law",
+          "shifted",
+          "shift_extends",
+          "symmetric_row_l1",
+          "shifted_row",
+          "exact_priced_repair",
+          "CycleTable",
+          "ValidRows",
+          "UniformSingletons",
+          "LocalSplit",
+          "SymmetricSplit",
+          "symmetric_residual",
+          "symmetric_is_split",
+          "paired_mixture_bound",
+          "template_limits_local",
+          "idealProfile",
+          "ideal_unit",
+          "deviation_nonnegative",
+          "template_cost_nonnegative",
+          "template_term",
+          "blend_cells",
+          "odd_template_split",
+          "exact_cycle_local_mass"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/cw_migration/source/lean4_owed_OWE-8032/BinaryCycleFeasibility.lean at sha256 7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/cw_migration/source/lean4_owed_OWE-8032/BinaryCycleFeasibility.lean",
+            "sha256": "7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/cw_migration/source/lean4_owed_OWE-8032/BinaryCycleFeasibility.lean\",\n    \"sha256\": \"7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:cw_migration:source:lean4_owed_OWE-8032:BinaryCycleFeasibility\",\n  \"symbols\": [\n    \"Unit\",\n    \"InInterval\",\n    \"Pairable\",\n    \"cell\",\n    \"half_nonnegative\",\n    \"cells_nonnegative\",\n    \"cell_means\",\n    \"nextLo\",\n    \"nextHi\",\n    \"max_le\",\n    \"le_min\",\n    \"le_max_left\",\n    \"le_max_right\",\n    \"interval_step\",\n    \"interval_step_valid\",\n    \"Word\",\n    \"Law\",\n    \"sumOn\",\n    \"mass\",\n    \"event\",\n    \"Valid\",\n    \"parity\",\n    \"sum_add\",\n    \"sum_scale\",\n    \"sum_congr\",\n    \"sum_append\",\n    \"sum_two\",\n    \"sum_mono\",\n    \"sum_zero\",\n    \"event_unit\",\n    \"event_complement\",\n    \"event_exclusive\",\n    \"event_congr\",\n    \"law_pairable\",\n    \"row\",\n    \"kernel\",\n    \"row_sum\",\n    \"kernel_replay\",\n    \"kernel_nonnegative\",\n    \"write\",\n    \"extend\",\n    \"parity_congr\",\n    \"parity_write\",\n    \"extend_sum\",\n    \"extend_preserves\",\n    \"event_true\",\n    \"extend_valid\",\n    \"weighted_selector\",\n    \"extend_event\",\n    \"Fits\",\n    \"Feasible\",\n    \"expand_law\",\n    \"feasible_step\",\n    \"bounds\",\n    \"bounds_valid\",\n    \"bounds_exact\",\n    \"minimum_odd\",\n    \"edges\",\n    \"vertices\",\n    \"xor_cancel\",\n    \"open_edges\",\n    \"vertex_edges_even\",\n    \"even_edges_realize\",\n    \"CycleFits\",\n    \"uniform_row_form\",\n    \"push\",\n    \"push_sum\",\n    \"push_event\",\n    \"positive_even\",\n    \"balance\",\n    \"balance_valid\",\n    \"balance_row\",\n    \"cycle_edge_equiv\",\n    \"cycle_feasible_iff\",\n    \"deviation\",\n    \"templateCost\",\n    \"templateCosts\",\n    \"costAt\",\n    \"min_left\",\n    \"min_right\",\n    \"min_eq_left\",\n    \"min_eq_right\",\n    \"cost_step\",\n    \"cost_first\",\n    \"cost_congr\",\n    \"cost_write\",\n    \"nearest_template\",\n    \"clipped_step\",\n    \"parity_distance\",\n    \"total\",\n    \"total_succ\",\n    \"total_at\",\n    \"template_total\",\n    \"total_difference\",\n    \"targetCell\",\n    \"vertexCell\",\n    \"edgeMean\",\n    \"edge_means_feasible\",\n    \"cell_sums\",\n    \"rowL1\",\n    \"pricedCost\",\n    \"le_abs\",\n    \"neg_le_abs\",\n    \"row_template_gap\",\n    \"row_nonnegative\",\n    \"price_nonnegative\",\n    \"odd_template_bound\",\n    \"flip\",\n    \"flip_parity\",\n    \"map_sum\",\n    \"one_flip_law\",\n    \"shifted\",\n    \"shift_extends\",\n    \"symmetric_row_l1\",\n    \"shifted_row\",\n    \"exact_priced_repair\",\n    \"CycleTable\",\n    \"ValidRows\",\n    \"UniformSingletons\",\n    \"LocalSplit\",\n    \"SymmetricSplit\",\n    \"symmetric_residual\",\n    \"symmetric_is_split\",\n    \"paired_mixture_bound\",\n    \"template_limits_local\",\n    \"idealProfile\",\n    \"ideal_unit\",\n    \"deviation_nonnegative\",\n    \"template_cost_nonnegative\",\n    \"template_term\",\n    \"blend_cells\",\n    \"odd_template_split\",\n    \"exact_cycle_local_mass\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/cw_migration/source/lean4_owed_OWE-8032/BinaryCycleFeasibility.lean at sha256 7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/cw_migration/source/lean4_owed_OWE-8032/BinaryCycleFeasibility.lean\",\n      \"sha256\": \"7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/cw_migration/source/lean4_owed_OWE-8032/BinaryCycleFeasibility.lean"
+      ]
+    },
+    {
+      "sha256": "5d43bc16340a0f1ba451816205c9695537f3ac13a877112a09e56ade2ad22fb1",
+      "bytes": 2299,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean",
+          "sha256": "7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:CwMigration:Source:Lean4OwedOwe8032:BinaryCycleFeasibility",
+        "symbols": [
+          "Unit",
+          "InInterval",
+          "Pairable",
+          "cell",
+          "half_nonnegative",
+          "cells_nonnegative",
+          "cell_means",
+          "nextLo",
+          "nextHi",
+          "max_le",
+          "le_min",
+          "le_max_left",
+          "le_max_right",
+          "interval_step",
+          "interval_step_valid",
+          "Word",
+          "Law",
+          "sumOn",
+          "mass",
+          "event",
+          "Valid",
+          "parity",
+          "sum_add",
+          "sum_scale",
+          "sum_congr",
+          "sum_append",
+          "sum_two",
+          "sum_mono",
+          "sum_zero",
+          "event_unit",
+          "event_complement",
+          "event_exclusive",
+          "event_congr",
+          "law_pairable",
+          "row",
+          "kernel",
+          "row_sum",
+          "kernel_replay",
+          "kernel_nonnegative",
+          "write",
+          "extend",
+          "parity_congr",
+          "parity_write",
+          "extend_sum",
+          "extend_preserves",
+          "event_true",
+          "extend_valid",
+          "weighted_selector",
+          "extend_event",
+          "Fits",
+          "Feasible",
+          "expand_law",
+          "feasible_step",
+          "bounds",
+          "bounds_valid",
+          "bounds_exact",
+          "minimum_odd",
+          "edges",
+          "vertices",
+          "xor_cancel"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean at sha256 7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean",
+            "sha256": "7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean\",\n    \"sha256\": \"7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:CwMigration:Source:Lean4OwedOwe8032:BinaryCycleFeasibility\",\n  \"symbols\": [\n    \"Unit\",\n    \"InInterval\",\n    \"Pairable\",\n    \"cell\",\n    \"half_nonnegative\",\n    \"cells_nonnegative\",\n    \"cell_means\",\n    \"nextLo\",\n    \"nextHi\",\n    \"max_le\",\n    \"le_min\",\n    \"le_max_left\",\n    \"le_max_right\",\n    \"interval_step\",\n    \"interval_step_valid\",\n    \"Word\",\n    \"Law\",\n    \"sumOn\",\n    \"mass\",\n    \"event\",\n    \"Valid\",\n    \"parity\",\n    \"sum_add\",\n    \"sum_scale\",\n    \"sum_congr\",\n    \"sum_append\",\n    \"sum_two\",\n    \"sum_mono\",\n    \"sum_zero\",\n    \"event_unit\",\n    \"event_complement\",\n    \"event_exclusive\",\n    \"event_congr\",\n    \"law_pairable\",\n    \"row\",\n    \"kernel\",\n    \"row_sum\",\n    \"kernel_replay\",\n    \"kernel_nonnegative\",\n    \"write\",\n    \"extend\",\n    \"parity_congr\",\n    \"parity_write\",\n    \"extend_sum\",\n    \"extend_preserves\",\n    \"event_true\",\n    \"extend_valid\",\n    \"weighted_selector\",\n    \"extend_event\",\n    \"Fits\",\n    \"Feasible\",\n    \"expand_law\",\n    \"feasible_step\",\n    \"bounds\",\n    \"bounds_valid\",\n    \"bounds_exact\",\n    \"minimum_odd\",\n    \"edges\",\n    \"vertices\",\n    \"xor_cancel\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean at sha256 7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean\",\n      \"sha256\": \"7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "38a1ca69434c4514c98bb29b5dce1126dc3dd831c55e7d21ea9c103513897683",
+      "bytes": 1269,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/cw_migration/source/lean4_owed_OWE-8032/BinaryCycleFeasibility.lean",
+          "sha256": "7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1390,
+          "size_bytes": 61852,
+          "theorem_count": 90,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 133
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/cw_migration/source/lean4_owed_OWE-8032/BinaryCycleFeasibility.lean",
+            "sha256": "7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/cw_migration/source/lean4_owed_OWE-8032/BinaryCycleFeasibility.lean\",\n    \"sha256\": \"7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1390,\n    \"size_bytes\": 61852,\n    \"theorem_count\": 90,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 133\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/cw_migration/source/lean4_owed_OWE-8032/BinaryCycleFeasibility.lean\",\n      \"sha256\": \"7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/cw_migration/source/lean4_owed_OWE-8032/BinaryCycleFeasibility.lean"
+      ]
+    },
+    {
+      "sha256": "e6c42c244f1c169c3bc0bfa0bdd559d1691319c93eb9c3c57f67aa3a06fb4b2b",
+      "bytes": 1261,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean",
+          "sha256": "7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1390,
+          "size_bytes": 61852,
+          "theorem_count": 90,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 133
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean",
+            "sha256": "7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean\",\n    \"sha256\": \"7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1390,\n    \"size_bytes\": 61852,\n    \"theorem_count\": 90,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 133\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean\",\n      \"sha256\": \"7bd7297c36b1207e187b99e6446ab98d0edf233be971a13d6704c693541dd196\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/CwMigration/Source/Lean4OwedOwe8032/BinaryCycleFeasibility.lean"
+      ]
+    }
+  ]
+}

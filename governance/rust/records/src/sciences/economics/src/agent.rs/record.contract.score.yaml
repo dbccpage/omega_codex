@@ -1,0 +1,132 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/sciences/economics/src/agent.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/sciences/economics/src/agent.rs",
+      "sha256": "6ca412896de0a06fc79f5a90896cb14a47306d238fb42a02b35f80e13a51979c"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:omega_economics:src:sciences:economics:src:agent.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/sciences/economics/src/agent.rs and live SHA-256 6ca412896de0a06fc79f5a90896cb14a47306d238fb42a02b35f80e13a51979c.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "`agent` — finite dual-face object for `omega_economics`. AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen). **AuthorityEffect:** None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError_9a07c245",
+      "BoundaryResult_9a07c245",
+      "AUTHORITY_FENCE",
+      "Agent",
+      "BudgetExhaustion",
+      "BudgetExhaustionError"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1311,
+      "original_paths": [
+        "code/rust/src/sciences/economics/src/agent.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/sciences/economics/src/agent.rs\",\n    \"sha256\": \"6ca412896de0a06fc79f5a90896cb14a47306d238fb42a02b35f80e13a51979c\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_economics:src:sciences:economics:src:agent.rs\",\n  \"purpose\": \"`agent` — finite dual-face object for `omega_economics`. AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen). **AuthorityEffect:** None.\",\n  \"symbols\": [\n    \"BoundaryError_9a07c245\",\n    \"BoundaryResult_9a07c245\",\n    \"AUTHORITY_FENCE\",\n    \"Agent\",\n    \"BudgetExhaustion\",\n    \"BudgetExhaustionError\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/sciences/economics/src/agent.rs and live SHA-256 6ca412896de0a06fc79f5a90896cb14a47306d238fb42a02b35f80e13a51979c.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/sciences/economics/src/agent.rs",
+          "sha256": "6ca412896de0a06fc79f5a90896cb14a47306d238fb42a02b35f80e13a51979c"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_economics:src:sciences:economics:src:agent.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/sciences/economics/src/agent.rs and live SHA-256 6ca412896de0a06fc79f5a90896cb14a47306d238fb42a02b35f80e13a51979c.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "`agent` — finite dual-face object for `omega_economics`. AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen). **AuthorityEffect:** None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError_9a07c245",
+          "BoundaryResult_9a07c245",
+          "AUTHORITY_FENCE",
+          "Agent",
+          "BudgetExhaustion",
+          "BudgetExhaustionError"
+        ]
+      },
+      "sha256": "7eb99c12fb2e44a6c8b7ff2b53346bdc66bac3342950a1d04e93a21c3d6fb109"
+    }
+  ],
+  "current_contract": "7eb99c12fb2e44a6c8b7ff2b53346bdc66bac3342950a1d04e93a21c3d6fb109",
+  "current_scoring": "91a2ff1c1f5734e5e17c85076e59403a3a4d7efbdf8623fdcb5115356fae6561",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1805,
+      "original_paths": [
+        "code/rust/src/sciences/economics/src/agent.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/sciences/economics/src/agent.rs\",\n    \"sha256\": \"6ca412896de0a06fc79f5a90896cb14a47306d238fb42a02b35f80e13a51979c\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Non-Numeric\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_economics:src:sciences:economics:src:agent.rs, AuthorityEffect=None, and 6 extracted symbols.\",\n    \"G2\": \"Non-Numeric profile checked against structural/wiring role; no arithmetic claims.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=8, max_nesting=2 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 122,\n    \"file_total_ccn\": 18,\n    \"file_max_ccn\": 8,\n    \"cognitive_upper_bound\": 8,\n    \"max_nesting\": 2,\n    \"method_count\": 10\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/sciences/economics/src/agent.rs\",\n      \"sha256\": \"6ca412896de0a06fc79f5a90896cb14a47306d238fb42a02b35f80e13a51979c\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/sciences/economics/src/agent.rs",
+          "sha256": "6ca412896de0a06fc79f5a90896cb14a47306d238fb42a02b35f80e13a51979c"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_economics:src:sciences:economics:src:agent.rs, AuthorityEffect=None, and 6 extracted symbols.",
+          "G2": "Non-Numeric profile checked against structural/wiring role; no arithmetic claims.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=8, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/sciences/economics/src/agent.rs",
+            "sha256": "6ca412896de0a06fc79f5a90896cb14a47306d238fb42a02b35f80e13a51979c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 8,
+          "file_max_ccn": 8,
+          "file_nloc": 122,
+          "file_total_ccn": 18,
+          "max_nesting": 2,
+          "method_count": 10
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "91a2ff1c1f5734e5e17c85076e59403a3a4d7efbdf8623fdcb5115356fae6561"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/discrete_schrodinger_refinement.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/discrete_schrodinger_refinement.rs",
+      "sha256": "74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-discrete_schrodinger_refinement.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact rational and cyclotomic-quotient oracle for Test 1a (`DER-15000`, `DER-15001`, `DER-15002`, `OWE-120`), mirroring `lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean`. Contents...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Refused",
+      "ck_add_usize",
+      "ck_sub_usize",
+      "ck_mul_usize",
+      "ck_rem_usize",
+      "ck_u32_from_usize",
+      "ck_i64_from_usize",
+      "rat_i64",
+      "rat_usize",
+      "rat_frac",
+      "rat_div",
+      "rat_pow",
+      "pow2_bigint",
+      "GaussRat",
+      "vec_add",
+      "vec_sub",
+      "vec_scale_rat",
+      "vec_scale_g",
+      "count_inner_r",
+      "real_inner_n",
+      "count_norm_sq",
+      "mean_norm_sq",
+      "GaussMat",
+      "lap_coeff",
+      "lap_op",
+      "lap_pow",
+      "lap_mat",
+      "cayley_resolvent_mat",
+      "cayley_mat",
+      "cayley_iter",
+      "fmt",
+      "slice_get",
+      "slice_get_mut",
+      "zero",
+      "one",
+      "i_unit",
+      "of_rat",
+      "new",
+      "is_zero",
+      "add",
+      "sub",
+      "neg",
+      "scale_rat",
+      "mul",
+      "conj",
+      "norm_sq",
+      "inv",
+      "div",
+      "pow",
+      "n",
+      "rows",
+      "validate",
+      "identity",
+      "mul_vec",
+      "mul_mat",
+      "invert",
+      "midpoint_functional",
+      "taylor2_step",
+      "restrict_even",
+      "cayley1",
+      "audit_der15000_case",
+      "is_odd_prime_ge5",
+      "mod_inv_prime",
+      "p"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2165,
+      "original_paths": [
+        "code/rust/src/spine/information/discrete_schrodinger_refinement.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/discrete_schrodinger_refinement.rs\",\n    \"sha256\": \"74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-discrete_schrodinger_refinement.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact rational and cyclotomic-quotient oracle for Test 1a (`DER-15000`, `DER-15001`, `DER-15002`, `OWE-120`), mirroring `lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean`. Contents...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Refused\",\n    \"ck_add_usize\",\n    \"ck_sub_usize\",\n    \"ck_mul_usize\",\n    \"ck_rem_usize\",\n    \"ck_u32_from_usize\",\n    \"ck_i64_from_usize\",\n    \"rat_i64\",\n    \"rat_usize\",\n    \"rat_frac\",\n    \"rat_div\",\n    \"rat_pow\",\n    \"pow2_bigint\",\n    \"GaussRat\",\n    \"vec_add\",\n    \"vec_sub\",\n    \"vec_scale_rat\",\n    \"vec_scale_g\",\n    \"count_inner_r\",\n    \"real_inner_n\",\n    \"count_norm_sq\",\n    \"mean_norm_sq\",\n    \"GaussMat\",\n    \"lap_coeff\",\n    \"lap_op\",\n    \"lap_pow\",\n    \"lap_mat\",\n    \"cayley_resolvent_mat\",\n    \"cayley_mat\",\n    \"cayley_iter\",\n    \"fmt\",\n    \"slice_get\",\n    \"slice_get_mut\",\n    \"zero\",\n    \"one\",\n    \"i_unit\",\n    \"of_rat\",\n    \"new\",\n    \"is_zero\",\n    \"add\",\n    \"sub\",\n    \"neg\",\n    \"scale_rat\",\n    \"mul\",\n    \"conj\",\n    \"norm_sq\",\n    \"inv\",\n    \"div\",\n    \"pow\",\n    \"n\",\n    \"rows\",\n    \"validate\",\n    \"identity\",\n    \"mul_vec\",\n    \"mul_mat\",\n    \"invert\",\n    \"midpoint_functional\",\n    \"taylor2_step\",\n    \"restrict_even\",\n    \"cayley1\",\n    \"audit_der15000_case\",\n    \"is_odd_prime_ge5\",\n    \"mod_inv_prime\",\n    \"p\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/discrete_schrodinger_refinement.rs",
+          "sha256": "74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-discrete_schrodinger_refinement.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact rational and cyclotomic-quotient oracle for Test 1a (`DER-15000`, `DER-15001`, `DER-15002`, `OWE-120`), mirroring `lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean`. Contents...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Refused",
+          "ck_add_usize",
+          "ck_sub_usize",
+          "ck_mul_usize",
+          "ck_rem_usize",
+          "ck_u32_from_usize",
+          "ck_i64_from_usize",
+          "rat_i64",
+          "rat_usize",
+          "rat_frac",
+          "rat_div",
+          "rat_pow",
+          "pow2_bigint",
+          "GaussRat",
+          "vec_add",
+          "vec_sub",
+          "vec_scale_rat",
+          "vec_scale_g",
+          "count_inner_r",
+          "real_inner_n",
+          "count_norm_sq",
+          "mean_norm_sq",
+          "GaussMat",
+          "lap_coeff",
+          "lap_op",
+          "lap_pow",
+          "lap_mat",
+          "cayley_resolvent_mat",
+          "cayley_mat",
+          "cayley_iter",
+          "fmt",
+          "slice_get",
+          "slice_get_mut",
+          "zero",
+          "one",
+          "i_unit",
+          "of_rat",
+          "new",
+          "is_zero",
+          "add",
+          "sub",
+          "neg",
+          "scale_rat",
+          "mul",
+          "conj",
+          "norm_sq",
+          "inv",
+          "div",
+          "pow",
+          "n",
+          "rows",
+          "validate",
+          "identity",
+          "mul_vec",
+          "mul_mat",
+          "invert",
+          "midpoint_functional",
+          "taylor2_step",
+          "restrict_even",
+          "cayley1",
+          "audit_der15000_case",
+          "is_odd_prime_ge5",
+          "mod_inv_prime",
+          "p"
+        ]
+      },
+      "sha256": "3e7c1613daa03a2184342468071a85d46c00ec74ccd668aac3affae0bb173aa8"
+    }
+  ],
+  "current_contract": "3e7c1613daa03a2184342468071a85d46c00ec74ccd668aac3affae0bb173aa8",
+  "current_scoring": "187f1ff0438e3979720f114d809da8d66015316d22a03a687df84124df619172",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1725,
+      "original_paths": [
+        "code/rust/src/spine/information/discrete_schrodinger_refinement.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/discrete_schrodinger_refinement.rs\",\n    \"sha256\": \"74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=4; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=71, cognitive_upper_bound=324, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/discrete_schrodinger_refinement.rs\",\n      \"sha256\": \"74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs\",\n      \"sha256\": \"2139a97bbf1079be80b8fb073ff2654406a7ecdc3e8c3f8c5f004762770dbba2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/discrete_schrodinger_refinement.rs",
+          "sha256": "74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=4; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=71, cognitive_upper_bound=324, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/discrete_schrodinger_refinement.rs",
+            "sha256": "74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
+            "sha256": "2139a97bbf1079be80b8fb073ff2654406a7ecdc3e8c3f8c5f004762770dbba2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "187f1ff0438e3979720f114d809da8d66015316d22a03a687df84124df619172"
+    }
+  ]
+}

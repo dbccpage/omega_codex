@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/category_theory/src/limits_colimits/coequalizer.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/category_theory/src/limits_colimits/coequalizer.rs",
+      "sha256": "abf8deafeaebe8f5a72ea8bcde344042051c4ae7a2b92c087375c29fe0c27c12"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:limits_colimits:coequalizer.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/category_theory/src/limits_colimits/coequalizer.rs and live SHA-256 abf8deafeaebe8f5a72ea8bcde344042051c4ae7a2b92c087375c29fe0c27c12.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "coequalizer shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError_4972ef65",
+      "BoundaryResult_4972ef65",
+      "Coequalizer",
+      "EndoCoequalizer",
+      "CoeqError"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1223,
+      "original_paths": [
+        "code/rust/src/category_theory/src/limits_colimits/coequalizer.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/limits_colimits/coequalizer.rs\",\n    \"sha256\": \"abf8deafeaebe8f5a72ea8bcde344042051c4ae7a2b92c087375c29fe0c27c12\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_category_theory:src:category_theory:src:limits_colimits:coequalizer.rs\",\n  \"purpose\": \"coequalizer shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen.\",\n  \"symbols\": [\n    \"BoundaryError_4972ef65\",\n    \"BoundaryResult_4972ef65\",\n    \"Coequalizer\",\n    \"EndoCoequalizer\",\n    \"CoeqError\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/category_theory/src/limits_colimits/coequalizer.rs and live SHA-256 abf8deafeaebe8f5a72ea8bcde344042051c4ae7a2b92c087375c29fe0c27c12.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/limits_colimits/coequalizer.rs",
+          "sha256": "abf8deafeaebe8f5a72ea8bcde344042051c4ae7a2b92c087375c29fe0c27c12"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:limits_colimits:coequalizer.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/category_theory/src/limits_colimits/coequalizer.rs and live SHA-256 abf8deafeaebe8f5a72ea8bcde344042051c4ae7a2b92c087375c29fe0c27c12.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "coequalizer shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError_4972ef65",
+          "BoundaryResult_4972ef65",
+          "Coequalizer",
+          "EndoCoequalizer",
+          "CoeqError"
+        ]
+      },
+      "sha256": "08f4c58a4428a7702f30888e3ff545bf807e08403c7e05b18315dc9b98e53e19"
+    }
+  ],
+  "current_contract": "08f4c58a4428a7702f30888e3ff545bf807e08403c7e05b18315dc9b98e53e19",
+  "current_scoring": "4501b7190fed7260966d8ecf3941bd1422b9e948698a6b465ce829c0b2e95706",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1892,
+      "original_paths": [
+        "code/rust/src/category_theory/src/limits_colimits/coequalizer.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/limits_colimits/coequalizer.rs\",\n    \"sha256\": \"abf8deafeaebe8f5a72ea8bcde344042051c4ae7a2b92c087375c29fe0c27c12\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:limits_colimits:coequalizer.rs, AuthorityEffect=None, and 5 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=4, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=34, max_nesting=2 -> D.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 198,\n    \"file_total_ccn\": 40,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 34,\n    \"max_nesting\": 2,\n    \"method_count\": 14\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/category_theory/src/limits_colimits/coequalizer.rs\",\n      \"sha256\": \"abf8deafeaebe8f5a72ea8bcde344042051c4ae7a2b92c087375c29fe0c27c12\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/limits_colimits/coequalizer.rs",
+          "sha256": "abf8deafeaebe8f5a72ea8bcde344042051c4ae7a2b92c087375c29fe0c27c12"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:limits_colimits:coequalizer.rs, AuthorityEffect=None, and 5 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=4, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=34, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/category_theory/src/limits_colimits/coequalizer.rs",
+            "sha256": "abf8deafeaebe8f5a72ea8bcde344042051c4ae7a2b92c087375c29fe0c27c12"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 34,
+          "file_max_ccn": 9,
+          "file_nloc": 198,
+          "file_total_ccn": 40,
+          "max_nesting": 2,
+          "method_count": 14
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "4501b7190fed7260966d8ecf3941bd1422b9e948698a6b465ce829c0b2e95706"
+    }
+  ]
+}

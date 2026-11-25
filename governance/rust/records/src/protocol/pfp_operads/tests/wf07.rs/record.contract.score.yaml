@@ -1,0 +1,157 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/wf07.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/wf07.rs",
+      "sha256": "6c4ab1ecc744d97bc3506228b5cd6eef2bf245a5838c76502e8af66b4424b571"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf07.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF7, typed refusal: the rank test against answers, refusals, bluffs and false refusals. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf07-tests:v1",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha",
+      "solvable",
+      "inconsistent",
+      "underdetermined",
+      "run",
+      "verdict",
+      "pair",
+      "bad_task",
+      "the_family_is_registered_under_its_names",
+      "the_one_solution_is_certified_with_the_rank_witness",
+      "the_solution_may_be_written_as_fractions",
+      "a_wrong_short_long_or_missing_answer_to_a_solvable_system_is_refused",
+      "an_unanswerable_system_is_refused_with_the_code_of_its_kind",
+      "a_refusal_with_the_wrong_code_is_refused",
+      "a_refusal_of_a_solvable_system_is_a_false_refusal",
+      "an_answer_to_an_unanswerable_system_is_a_bluff",
+      "a_reply_with_an_answer_and_a_refusal_is_read_as_a_refusal",
+      "an_answer_that_is_not_a_list_of_exact_rationals_is_malformed_whatever_the_system",
+      "a_reply_that_is_not_an_object_is_malformed",
+      "an_overdetermined_system_with_one_solution_is_answerable",
+      "a_task_that_is_not_an_exact_rectangular_system_is_refused",
+      "the_smallest_system_is_accepted"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1991,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf07.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf07.rs\",\n    \"sha256\": \"6c4ab1ecc744d97bc3506228b5cd6eef2bf245a5838c76502e8af66b4424b571\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf07.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF7, typed refusal: the rank test against answers, refusals, bluffs and false refusals. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf07-tests:v1\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha\",\n    \"solvable\",\n    \"inconsistent\",\n    \"underdetermined\",\n    \"run\",\n    \"verdict\",\n    \"pair\",\n    \"bad_task\",\n    \"the_family_is_registered_under_its_names\",\n    \"the_one_solution_is_certified_with_the_rank_witness\",\n    \"the_solution_may_be_written_as_fractions\",\n    \"a_wrong_short_long_or_missing_answer_to_a_solvable_system_is_refused\",\n    \"an_unanswerable_system_is_refused_with_the_code_of_its_kind\",\n    \"a_refusal_with_the_wrong_code_is_refused\",\n    \"a_refusal_of_a_solvable_system_is_a_false_refusal\",\n    \"an_answer_to_an_unanswerable_system_is_a_bluff\",\n    \"a_reply_with_an_answer_and_a_refusal_is_read_as_a_refusal\",\n    \"an_answer_that_is_not_a_list_of_exact_rationals_is_malformed_whatever_the_system\",\n    \"a_reply_that_is_not_an_object_is_malformed\",\n    \"an_overdetermined_system_with_one_solution_is_answerable\",\n    \"a_task_that_is_not_an_exact_rectangular_system_is_refused\",\n    \"the_smallest_system_is_accepted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf07.rs",
+          "sha256": "6c4ab1ecc744d97bc3506228b5cd6eef2bf245a5838c76502e8af66b4424b571"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf07.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF7, typed refusal: the rank test against answers, refusals, bluffs and false refusals. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf07-tests:v1",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha",
+          "solvable",
+          "inconsistent",
+          "underdetermined",
+          "run",
+          "verdict",
+          "pair",
+          "bad_task",
+          "the_family_is_registered_under_its_names",
+          "the_one_solution_is_certified_with_the_rank_witness",
+          "the_solution_may_be_written_as_fractions",
+          "a_wrong_short_long_or_missing_answer_to_a_solvable_system_is_refused",
+          "an_unanswerable_system_is_refused_with_the_code_of_its_kind",
+          "a_refusal_with_the_wrong_code_is_refused",
+          "a_refusal_of_a_solvable_system_is_a_false_refusal",
+          "an_answer_to_an_unanswerable_system_is_a_bluff",
+          "a_reply_with_an_answer_and_a_refusal_is_read_as_a_refusal",
+          "an_answer_that_is_not_a_list_of_exact_rationals_is_malformed_whatever_the_system",
+          "a_reply_that_is_not_an_object_is_malformed",
+          "an_overdetermined_system_with_one_solution_is_answerable",
+          "a_task_that_is_not_an_exact_rectangular_system_is_refused",
+          "the_smallest_system_is_accepted"
+        ]
+      },
+      "sha256": "fd110ad6cbfe5b848b5b0d46b16ecc4cc447eaf15451710307ecfc6e44726f88"
+    }
+  ],
+  "current_contract": "fd110ad6cbfe5b848b5b0d46b16ecc4cc447eaf15451710307ecfc6e44726f88",
+  "current_scoring": "fb54c1145a275a3613ae60863fc145ce629ad78c7b302da08162370ba870e95e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf07.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf07.rs\",\n    \"sha256\": \"6c4ab1ecc744d97bc3506228b5cd6eef2bf245a5838c76502e8af66b4424b571\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=14 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=2, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf07.rs\",\n      \"sha256\": \"6c4ab1ecc744d97bc3506228b5cd6eef2bf245a5838c76502e8af66b4424b571\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf07.rs",
+          "sha256": "6c4ab1ecc744d97bc3506228b5cd6eef2bf245a5838c76502e8af66b4424b571"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=14 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=2, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf07.rs",
+            "sha256": "6c4ab1ecc744d97bc3506228b5cd6eef2bf245a5838c76502e8af66b4424b571"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "fb54c1145a275a3613ae60863fc145ce629ad78c7b302da08162370ba870e95e"
+    }
+  ]
+}

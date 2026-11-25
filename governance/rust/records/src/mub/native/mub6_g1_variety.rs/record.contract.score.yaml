@@ -3,40 +3,52 @@
   "artifact": "code/rust/src/mub/native/mub6_g1_variety.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/native/mub6_g1_variety.rs",
-      "sha256": "62595bdb2f0e7a2cd7725ff9458c1f5b651bcb412a877054ab29e6af913b07ac"
+      "sha256": "8a4a2c025b7ebc6a6d1caed215ee462fcdcceb1702abd3f32417f3a9b209b488"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/native/mub6_g1_variety.rs",
-        "sha256": "62595bdb2f0e7a2cd7725ff9458c1f5b651bcb412a877054ab29e6af913b07ac"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_g1_variety.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/native/mub6_g1_variety.rs and live SHA-256 8a4a2c025b7ebc6a6d1caed215ee462fcdcceb1702abd3f32417f3a9b209b488.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/native/mub6_g1_variety.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "62595bdb2f0e7a2cd7725ff9458c1f5b651bcb412a877054ab29e6af913b07ac",
-    "subject": "code/rust/src/mub/native/mub6_g1_variety.rs"
+    "symbols": [
+      "NUM_DEPHASED_ENTRIES",
+      "NUM_COORDINATES_50",
+      "NUM_CONSTRAINTS_55",
+      "HadamardPoint50",
+      "VarietyEvaluationReport",
+      "evaluate_variety_constraints",
+      "CornerBranch",
+      "evaluate_corner_minor_3x3_real",
+      "factor_corner_minor_branch",
+      "TriadCompatibilityResult",
+      "compute_transition_matrix",
+      "check_triad_compatibility",
+      "CrossOrbitTriad",
+      "CirculationResult",
+      "verify_cross_orbit_triad_circulation",
+      "NUM_GAMMA_PERMUTATIONS_20",
+      "GAMMA_SUBSETS_20",
+      "canonical_gamma1_permutations",
+      "canonical_gamma2_permutations",
+      "evaluate_matolcsi_g_gamma",
+      "evaluate_matolcsi_gh_sq",
+      "MatolcsiSingleMatrixReport",
+      "try_evaluate_matolcsi_conjecture2_matrix",
+      "evaluate_matolcsi_conjecture2_matrix",
+      "MatolcsiG1CertificationReceipt",
+      "certify_matolcsi_conjecture2_g1",
+      "audit_source_zero_float"
+    ]
   },
   "contract_history": [
     {
@@ -398,10 +410,66 @@
         "subject": "code/rust/src/mub/native/mub6_g1_variety.rs"
       },
       "sha256": "9b43ca8a4d97be99684d245eb73c72e275bcd594594cce686cfa66805fdc7ae5"
+    },
+    {
+      "bytes": 1896,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_g1_variety.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_g1_variety.rs\",\n    \"sha256\": \"8a4a2c025b7ebc6a6d1caed215ee462fcdcceb1702abd3f32417f3a9b209b488\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:native:mub6_g1_variety.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/native/mub6_g1_variety.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"NUM_DEPHASED_ENTRIES\",\n    \"NUM_COORDINATES_50\",\n    \"NUM_CONSTRAINTS_55\",\n    \"HadamardPoint50\",\n    \"VarietyEvaluationReport\",\n    \"evaluate_variety_constraints\",\n    \"CornerBranch\",\n    \"evaluate_corner_minor_3x3_real\",\n    \"factor_corner_minor_branch\",\n    \"TriadCompatibilityResult\",\n    \"compute_transition_matrix\",\n    \"check_triad_compatibility\",\n    \"CrossOrbitTriad\",\n    \"CirculationResult\",\n    \"verify_cross_orbit_triad_circulation\",\n    \"NUM_GAMMA_PERMUTATIONS_20\",\n    \"GAMMA_SUBSETS_20\",\n    \"canonical_gamma1_permutations\",\n    \"canonical_gamma2_permutations\",\n    \"evaluate_matolcsi_g_gamma\",\n    \"evaluate_matolcsi_gh_sq\",\n    \"MatolcsiSingleMatrixReport\",\n    \"try_evaluate_matolcsi_conjecture2_matrix\",\n    \"evaluate_matolcsi_conjecture2_matrix\",\n    \"MatolcsiG1CertificationReceipt\",\n    \"certify_matolcsi_conjecture2_g1\",\n    \"audit_source_zero_float\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/native/mub6_g1_variety.rs and live SHA-256 8a4a2c025b7ebc6a6d1caed215ee462fcdcceb1702abd3f32417f3a9b209b488.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_g1_variety.rs",
+          "sha256": "8a4a2c025b7ebc6a6d1caed215ee462fcdcceb1702abd3f32417f3a9b209b488"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_g1_variety.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/native/mub6_g1_variety.rs and live SHA-256 8a4a2c025b7ebc6a6d1caed215ee462fcdcceb1702abd3f32417f3a9b209b488.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/native/mub6_g1_variety.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "NUM_DEPHASED_ENTRIES",
+          "NUM_COORDINATES_50",
+          "NUM_CONSTRAINTS_55",
+          "HadamardPoint50",
+          "VarietyEvaluationReport",
+          "evaluate_variety_constraints",
+          "CornerBranch",
+          "evaluate_corner_minor_3x3_real",
+          "factor_corner_minor_branch",
+          "TriadCompatibilityResult",
+          "compute_transition_matrix",
+          "check_triad_compatibility",
+          "CrossOrbitTriad",
+          "CirculationResult",
+          "verify_cross_orbit_triad_circulation",
+          "NUM_GAMMA_PERMUTATIONS_20",
+          "GAMMA_SUBSETS_20",
+          "canonical_gamma1_permutations",
+          "canonical_gamma2_permutations",
+          "evaluate_matolcsi_g_gamma",
+          "evaluate_matolcsi_gh_sq",
+          "MatolcsiSingleMatrixReport",
+          "try_evaluate_matolcsi_conjecture2_matrix",
+          "evaluate_matolcsi_conjecture2_matrix",
+          "MatolcsiG1CertificationReceipt",
+          "certify_matolcsi_conjecture2_g1",
+          "audit_source_zero_float"
+        ]
+      },
+      "sha256": "de18e8a6638ead2a0cefd55c1d55163b4c546b9cbd2b377c0b4f14ca90c6fa5e"
     }
   ],
-  "current_contract": "9b43ca8a4d97be99684d245eb73c72e275bcd594594cce686cfa66805fdc7ae5",
-  "current_scoring": "b92afc55239e0efdcc93755b87dd025b1db16895030a5fc301269680b4994c7f",
+  "current_contract": "de18e8a6638ead2a0cefd55c1d55163b4c546b9cbd2b377c0b4f14ca90c6fa5e",
+  "current_scoring": "43b86b948f20e06bb51fa55e80f3bbb6e7b3cba8ed6c2c2093239bd3a21b8fc1",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/omega_native/mub6_g1_variety.rs.contract.yaml": "b2acc17a61568d32154221c7b364369a7932f8c6ccd1ded6c26a5f47942f8909",
@@ -1574,6 +1642,63 @@
         "score_token": null
       },
       "sha256": "b92afc55239e0efdcc93755b87dd025b1db16895030a5fc301269680b4994c7f"
+    },
+    {
+      "bytes": 1822,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_g1_variety.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_g1_variety.rs\",\n    \"sha256\": \"8a4a2c025b7ebc6a6d1caed215ee462fcdcceb1702abd3f32417f3a9b209b488\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_g1_variety.rs, AuthorityEffect=None, and 27 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Reachable production panic risk detected by static scan: prod_unwrap_count=0, prod_panic_count=1.\",\n    \"G4\": \"Static test inventory counts own_tests=10, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=114, max_nesting=3 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 885,\n    \"file_total_ccn\": 112,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 114,\n    \"max_nesting\": 3,\n    \"method_count\": 43\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/mub/native/mub6_g1_variety.rs\",\n      \"sha256\": \"8a4a2c025b7ebc6a6d1caed215ee462fcdcceb1702abd3f32417f3a9b209b488\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_g1_variety.rs",
+          "sha256": "8a4a2c025b7ebc6a6d1caed215ee462fcdcceb1702abd3f32417f3a9b209b488"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_g1_variety.rs, AuthorityEffect=None, and 27 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Reachable production panic risk detected by static scan: prod_unwrap_count=0, prod_panic_count=1.",
+          "G4": "Static test inventory counts own_tests=10, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=114, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/mub/native/mub6_g1_variety.rs",
+            "sha256": "8a4a2c025b7ebc6a6d1caed215ee462fcdcceb1702abd3f32417f3a9b209b488"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 114,
+          "file_max_ccn": 9,
+          "file_nloc": 885,
+          "file_total_ccn": 112,
+          "max_nesting": 3,
+          "method_count": 43
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "43b86b948f20e06bb51fa55e80f3bbb6e7b3cba8ed6c2c2093239bd3a21b8fc1"
     }
   ]
 }

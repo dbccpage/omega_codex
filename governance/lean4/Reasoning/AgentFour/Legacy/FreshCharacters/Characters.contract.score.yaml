@@ -1,0 +1,160 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean",
+      "sha256": "f65731f58444e06896a73eba1561cf800d573ae65a3fdc2b0b83a290b016c90f"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean",
+        "sha256": "f65731f58444e06896a73eba1561cf800d573ae65a3fdc2b0b83a290b016c90f"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean (217 lines, 9288 bytes): 14 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "freshMembers",
+      "freshMembers_length",
+      "exponent",
+      "exponent_eq_repAdd",
+      "freshExp",
+      "exponent_step_injective",
+      "is",
+      "IsCharacter",
+      "exponent_is_character",
+      "character_determined_by_unit",
+      "characters_are_steps",
+      "map_const_replicate",
+      "exponent_zero_step",
+      "freshExp_zero",
+      "freshExp_length",
+      "exponent_embed",
+      "freshExp_wf",
+      "additive_step_zero_total",
+      "additive_trivial_total_ne_freshCount"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1581,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean\",\n    \"sha256\": \"f65731f58444e06896a73eba1561cf800d573ae65a3fdc2b0b83a290b016c90f\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean\",\n      \"sha256\": \"f65731f58444e06896a73eba1561cf800d573ae65a3fdc2b0b83a290b016c90f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean (217 lines, 9288 bytes): 14 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"freshMembers\",\n    \"freshMembers_length\",\n    \"exponent\",\n    \"exponent_eq_repAdd\",\n    \"freshExp\",\n    \"exponent_step_injective\",\n    \"is\",\n    \"IsCharacter\",\n    \"exponent_is_character\",\n    \"character_determined_by_unit\",\n    \"characters_are_steps\",\n    \"map_const_replicate\",\n    \"exponent_zero_step\",\n    \"freshExp_zero\",\n    \"freshExp_length\",\n    \"exponent_embed\",\n    \"freshExp_wf\",\n    \"additive_step_zero_total\",\n    \"additive_trivial_total_ne_freshCount\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean",
+          "sha256": "f65731f58444e06896a73eba1561cf800d573ae65a3fdc2b0b83a290b016c90f"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean",
+            "sha256": "f65731f58444e06896a73eba1561cf800d573ae65a3fdc2b0b83a290b016c90f"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean (217 lines, 9288 bytes): 14 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "freshMembers",
+          "freshMembers_length",
+          "exponent",
+          "exponent_eq_repAdd",
+          "freshExp",
+          "exponent_step_injective",
+          "is",
+          "IsCharacter",
+          "exponent_is_character",
+          "character_determined_by_unit",
+          "characters_are_steps",
+          "map_const_replicate",
+          "exponent_zero_step",
+          "freshExp_zero",
+          "freshExp_length",
+          "exponent_embed",
+          "freshExp_wf",
+          "additive_step_zero_total",
+          "additive_trivial_total_ne_freshCount"
+        ]
+      },
+      "sha256": "c7cb80ab8b394048b26041e87a76716d5066696a4a166ac389f7894341573e16"
+    }
+  ],
+  "current_contract": "c7cb80ab8b394048b26041e87a76716d5066696a4a166ac389f7894341573e16",
+  "current_scoring": "5da24877ef92df09b46388187f6045a974c5ac7e9d5a3e2fabdf53ea49c28f17",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1066,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean\",\n    \"sha256\": \"f65731f58444e06896a73eba1561cf800d573ae65a3fdc2b0b83a290b016c90f\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean\",\n      \"sha256\": \"f65731f58444e06896a73eba1561cf800d573ae65a3fdc2b0b83a290b016c90f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 4,\n    \"line_count\": 217,\n    \"size_bytes\": 9288,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 14\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean",
+          "sha256": "f65731f58444e06896a73eba1561cf800d573ae65a3fdc2b0b83a290b016c90f"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Characters.lean",
+            "sha256": "f65731f58444e06896a73eba1561cf800d573ae65a3fdc2b0b83a290b016c90f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 4,
+          "line_count": 217,
+          "size_bytes": 9288,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 14
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5da24877ef92df09b46388187f6045a974c5ac7e9d5a3e2fabdf53ea49c28f17"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/PointingExtraction.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/PointingExtraction.lean",
+      "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PointingExtraction.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/PointingExtraction.lean",
+        "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/PointingExtraction.lean (194 lines, 9311 bytes): 14 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SingleEdge",
+      "UniqueChoice",
+      "PointingExtraction",
+      "singleEdge_irrefl",
+      "singleEdge_pair_unique",
+      "singleEdge_edge",
+      "pointingExtraction_of_uniqueChoice",
+      "optR",
+      "optR_singleEdge",
+      "getSome",
+      "getSome_spec",
+      "uniqueChoice_of_pointingExtraction",
+      "pointingExtraction_iff_uniqueChoice",
+      "uniqueChoice_bool",
+      "one_occurrence_pointing",
+      "one_occurrence_singleEdge_iff",
+      "pairs",
+      "firstEdge",
+      "mem_pairs",
+      "firstEdge_finds",
+      "firstEdge_is_pointing"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1580,
+      "original_paths": [
+        "lean4/WitnessedDifference/PointingExtraction.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/PointingExtraction.lean\",\n    \"sha256\": \"9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/PointingExtraction.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/PointingExtraction.lean\",\n      \"sha256\": \"9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/PointingExtraction.lean (194 lines, 9311 bytes): 14 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SingleEdge\",\n    \"UniqueChoice\",\n    \"PointingExtraction\",\n    \"singleEdge_irrefl\",\n    \"singleEdge_pair_unique\",\n    \"singleEdge_edge\",\n    \"pointingExtraction_of_uniqueChoice\",\n    \"optR\",\n    \"optR_singleEdge\",\n    \"getSome\",\n    \"getSome_spec\",\n    \"uniqueChoice_of_pointingExtraction\",\n    \"pointingExtraction_iff_uniqueChoice\",\n    \"uniqueChoice_bool\",\n    \"one_occurrence_pointing\",\n    \"one_occurrence_singleEdge_iff\",\n    \"pairs\",\n    \"firstEdge\",\n    \"mem_pairs\",\n    \"firstEdge_finds\",\n    \"firstEdge_is_pointing\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/PointingExtraction.lean",
+          "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PointingExtraction.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/PointingExtraction.lean",
+            "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/PointingExtraction.lean (194 lines, 9311 bytes): 14 theorems/lemmas, 7 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SingleEdge",
+          "UniqueChoice",
+          "PointingExtraction",
+          "singleEdge_irrefl",
+          "singleEdge_pair_unique",
+          "singleEdge_edge",
+          "pointingExtraction_of_uniqueChoice",
+          "optR",
+          "optR_singleEdge",
+          "getSome",
+          "getSome_spec",
+          "uniqueChoice_of_pointingExtraction",
+          "pointingExtraction_iff_uniqueChoice",
+          "uniqueChoice_bool",
+          "one_occurrence_pointing",
+          "one_occurrence_singleEdge_iff",
+          "pairs",
+          "firstEdge",
+          "mem_pairs",
+          "firstEdge_finds",
+          "firstEdge_is_pointing"
+        ]
+      },
+      "sha256": "960babed72940226d05632d14be152eb14eab1447192b905cf455fa511b6a413"
+    }
+  ],
+  "current_contract": "960babed72940226d05632d14be152eb14eab1447192b905cf455fa511b6a413",
+  "current_scoring": "d319f881e5b4da7e819efb9fe9755b5384832f41c335091e1233dbe82a3b9e08",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1036,
+      "original_paths": [
+        "lean4/WitnessedDifference/PointingExtraction.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/PointingExtraction.lean\",\n    \"sha256\": \"9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/PointingExtraction.lean\",\n      \"sha256\": \"9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 7,\n    \"line_count\": 194,\n    \"size_bytes\": 9311,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 14\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/PointingExtraction.lean",
+          "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/PointingExtraction.lean",
+            "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 7,
+          "line_count": 194,
+          "size_bytes": 9311,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 14
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "d319f881e5b4da7e819efb9fe9755b5384832f41c335091e1233dbe82a3b9e08"
+    }
+  ]
+}

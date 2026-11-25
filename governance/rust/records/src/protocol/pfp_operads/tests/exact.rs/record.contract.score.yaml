@@ -1,0 +1,159 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/exact.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/exact.rs",
+      "sha256": "2855e9d70aa6f6b437cbf863444682305767b9b579e55ba2be0a5690bf0cc251"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-exact.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact rationals, row reduction, the rank test on a linear system, and polynomial values. AuthorityEffect: None. Contract: urn:pfp-operads:exact-tests:v1",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "q",
+      "whole",
+      "row",
+      "matrix",
+      "text",
+      "an_integer_and_the_form_p_over_q_are_rationals",
+      "a_rational_is_read_at_any_size",
+      "any_other_text_is_not_a_rational",
+      "no_other_kind_of_value_is_a_rational",
+      "a_list_is_read_whole_or_not_at_all",
+      "a_rational_is_written_in_lowest_terms_with_its_denominator",
+      "row_reduction_gives_the_reduced_form_and_the_pivot_columns",
+      "row_reduction_swaps_rows_and_skips_a_column_with_no_pivot",
+      "row_reduction_clears_the_rows_above_a_pivot_and_leaves_fractions_exact",
+      "row_reduction_stops_when_every_row_has_a_pivot",
+      "an_empty_or_zero_matrix_has_no_pivot",
+      "a_short_row_is_read_as_ending_in_zeros",
+      "rank_counts_the_independent_rows",
+      "a_system_with_one_solution_is_unique_and_the_solution_is_exact",
+      "more_equations_than_unknowns_can_still_have_one_solution",
+      "a_system_whose_ranks_differ_is_inconsistent",
+      "a_consistent_system_with_too_little_rank_is_underdetermined",
+      "a_polynomial_is_evaluated_exactly_with_the_constant_term_first"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2092,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/exact.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/exact.rs\",\n    \"sha256\": \"2855e9d70aa6f6b437cbf863444682305767b9b579e55ba2be0a5690bf0cc251\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-exact.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact rationals, row reduction, the rank test on a linear system, and polynomial values. AuthorityEffect: None. Contract: urn:pfp-operads:exact-tests:v1\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"q\",\n    \"whole\",\n    \"row\",\n    \"matrix\",\n    \"text\",\n    \"an_integer_and_the_form_p_over_q_are_rationals\",\n    \"a_rational_is_read_at_any_size\",\n    \"any_other_text_is_not_a_rational\",\n    \"no_other_kind_of_value_is_a_rational\",\n    \"a_list_is_read_whole_or_not_at_all\",\n    \"a_rational_is_written_in_lowest_terms_with_its_denominator\",\n    \"row_reduction_gives_the_reduced_form_and_the_pivot_columns\",\n    \"row_reduction_swaps_rows_and_skips_a_column_with_no_pivot\",\n    \"row_reduction_clears_the_rows_above_a_pivot_and_leaves_fractions_exact\",\n    \"row_reduction_stops_when_every_row_has_a_pivot\",\n    \"an_empty_or_zero_matrix_has_no_pivot\",\n    \"a_short_row_is_read_as_ending_in_zeros\",\n    \"rank_counts_the_independent_rows\",\n    \"a_system_with_one_solution_is_unique_and_the_solution_is_exact\",\n    \"more_equations_than_unknowns_can_still_have_one_solution\",\n    \"a_system_whose_ranks_differ_is_inconsistent\",\n    \"a_consistent_system_with_too_little_rank_is_underdetermined\",\n    \"a_polynomial_is_evaluated_exactly_with_the_constant_term_first\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/exact.rs",
+          "sha256": "2855e9d70aa6f6b437cbf863444682305767b9b579e55ba2be0a5690bf0cc251"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-exact.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact rationals, row reduction, the rank test on a linear system, and polynomial values. AuthorityEffect: None. Contract: urn:pfp-operads:exact-tests:v1",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "q",
+          "whole",
+          "row",
+          "matrix",
+          "text",
+          "an_integer_and_the_form_p_over_q_are_rationals",
+          "a_rational_is_read_at_any_size",
+          "any_other_text_is_not_a_rational",
+          "no_other_kind_of_value_is_a_rational",
+          "a_list_is_read_whole_or_not_at_all",
+          "a_rational_is_written_in_lowest_terms_with_its_denominator",
+          "row_reduction_gives_the_reduced_form_and_the_pivot_columns",
+          "row_reduction_swaps_rows_and_skips_a_column_with_no_pivot",
+          "row_reduction_clears_the_rows_above_a_pivot_and_leaves_fractions_exact",
+          "row_reduction_stops_when_every_row_has_a_pivot",
+          "an_empty_or_zero_matrix_has_no_pivot",
+          "a_short_row_is_read_as_ending_in_zeros",
+          "rank_counts_the_independent_rows",
+          "a_system_with_one_solution_is_unique_and_the_solution_is_exact",
+          "more_equations_than_unknowns_can_still_have_one_solution",
+          "a_system_whose_ranks_differ_is_inconsistent",
+          "a_consistent_system_with_too_little_rank_is_underdetermined",
+          "a_polynomial_is_evaluated_exactly_with_the_constant_term_first"
+        ]
+      },
+      "sha256": "55b96af7a641d0ad098ffcad1d9706cd836c69a4b3609afe63195e55fdd966d2"
+    }
+  ],
+  "current_contract": "55b96af7a641d0ad098ffcad1d9706cd836c69a4b3609afe63195e55fdd966d2",
+  "current_scoring": "54c254a42002a5b03401bd10940e471ef3567838fc7c23c5aa13aa649e992149",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1522,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/exact.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/exact.rs\",\n    \"sha256\": \"2855e9d70aa6f6b437cbf863444682305767b9b579e55ba2be0a5690bf0cc251\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=18 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=1, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/exact.rs\",\n      \"sha256\": \"2855e9d70aa6f6b437cbf863444682305767b9b579e55ba2be0a5690bf0cc251\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 2\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/exact.rs",
+          "sha256": "2855e9d70aa6f6b437cbf863444682305767b9b579e55ba2be0a5690bf0cc251"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=18 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=1, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/exact.rs",
+            "sha256": "2855e9d70aa6f6b437cbf863444682305767b9b579e55ba2be0a5690bf0cc251"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "54c254a42002a5b03401bd10940e471ef3567838fc7c23c5aa13aa649e992149"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/FormExhaustionSteps.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/FormExhaustionSteps.lean",
+      "sha256": "a9b0e39b05d09d2cd6c28f155381ab5ca740dd35a93b519505c216d09847bc27"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FormExhaustionSteps.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/FormExhaustionSteps.lean",
+        "sha256": "a9b0e39b05d09d2cd6c28f155381ab5ca740dd35a93b519505c216d09847bc27"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/FormExhaustionSteps.lean (102 lines, 5054 bytes): 13 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "context_transport",
+      "distinguishes_extend",
+      "distinguishes_step_keep",
+      "exhausted_step_keep",
+      "fresh_form_exhausted",
+      "genesis_has_no_form",
+      "genesis_admits_exhausted",
+      "twoPoint_distinguishes",
+      "exhausted_of_no_two",
+      "exhaustion_begun_by_inst",
+      "exhaustion_begun_by_rule",
+      "exhaustion_ended_by_datum",
+      "exhaustion_ended_by_inst"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1437,
+      "original_paths": [
+        "lean4/WitnessedDifference/FormExhaustionSteps.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/FormExhaustionSteps.lean\",\n    \"sha256\": \"a9b0e39b05d09d2cd6c28f155381ab5ca740dd35a93b519505c216d09847bc27\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/FormExhaustionSteps.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/FormExhaustionSteps.lean\",\n      \"sha256\": \"a9b0e39b05d09d2cd6c28f155381ab5ca740dd35a93b519505c216d09847bc27\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/FormExhaustionSteps.lean (102 lines, 5054 bytes): 13 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"context_transport\",\n    \"distinguishes_extend\",\n    \"distinguishes_step_keep\",\n    \"exhausted_step_keep\",\n    \"fresh_form_exhausted\",\n    \"genesis_has_no_form\",\n    \"genesis_admits_exhausted\",\n    \"twoPoint_distinguishes\",\n    \"exhausted_of_no_two\",\n    \"exhaustion_begun_by_inst\",\n    \"exhaustion_begun_by_rule\",\n    \"exhaustion_ended_by_datum\",\n    \"exhaustion_ended_by_inst\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/FormExhaustionSteps.lean",
+          "sha256": "a9b0e39b05d09d2cd6c28f155381ab5ca740dd35a93b519505c216d09847bc27"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FormExhaustionSteps.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/FormExhaustionSteps.lean",
+            "sha256": "a9b0e39b05d09d2cd6c28f155381ab5ca740dd35a93b519505c216d09847bc27"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/FormExhaustionSteps.lean (102 lines, 5054 bytes): 13 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "context_transport",
+          "distinguishes_extend",
+          "distinguishes_step_keep",
+          "exhausted_step_keep",
+          "fresh_form_exhausted",
+          "genesis_has_no_form",
+          "genesis_admits_exhausted",
+          "twoPoint_distinguishes",
+          "exhausted_of_no_two",
+          "exhaustion_begun_by_inst",
+          "exhaustion_begun_by_rule",
+          "exhaustion_ended_by_datum",
+          "exhaustion_ended_by_inst"
+        ]
+      },
+      "sha256": "0da5a83728d4bbcc6cc63e5e4250f58df6ab7be55e5d87b69c2cd1b574b899f2"
+    }
+  ],
+  "current_contract": "0da5a83728d4bbcc6cc63e5e4250f58df6ab7be55e5d87b69c2cd1b574b899f2",
+  "current_scoring": "5c68a3b80ac81fe42f68db7dd54bd91f3f105e4c00b049ff6ef99257418eae82",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1038,
+      "original_paths": [
+        "lean4/WitnessedDifference/FormExhaustionSteps.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/FormExhaustionSteps.lean\",\n    \"sha256\": \"a9b0e39b05d09d2cd6c28f155381ab5ca740dd35a93b519505c216d09847bc27\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/FormExhaustionSteps.lean\",\n      \"sha256\": \"a9b0e39b05d09d2cd6c28f155381ab5ca740dd35a93b519505c216d09847bc27\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 102,\n    \"size_bytes\": 5054,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 13\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/FormExhaustionSteps.lean",
+          "sha256": "a9b0e39b05d09d2cd6c28f155381ab5ca740dd35a93b519505c216d09847bc27"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/FormExhaustionSteps.lean",
+            "sha256": "a9b0e39b05d09d2cd6c28f155381ab5ca740dd35a93b519505c216d09847bc27"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 102,
+          "size_bytes": 5054,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 13
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5c68a3b80ac81fe42f68db7dd54bd91f3f105e4c00b049ff6ef99257418eae82"
+    }
+  ]
+}

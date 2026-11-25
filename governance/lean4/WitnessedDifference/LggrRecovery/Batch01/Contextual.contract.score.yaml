@@ -1,0 +1,124 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+      "sha256": "4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+        "sha256": "4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean (31 lines, 1127 bytes): 1 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "pvii_c14"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1115,
+      "original_paths": [
+        "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean\",\n    \"sha256\": \"4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LggrRecovery/Batch01/Contextual.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean\",\n      \"sha256\": \"4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean (31 lines, 1127 bytes): 1 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"pvii_c14\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+          "sha256": "4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+            "sha256": "4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean (31 lines, 1127 bytes): 1 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "pvii_c14"
+        ]
+      },
+      "sha256": "17cf220e1dfe5c71db8a20ce74faee12fa18eefa22aba7f58fe65eef1c5d3623"
+    }
+  ],
+  "current_contract": "17cf220e1dfe5c71db8a20ce74faee12fa18eefa22aba7f58fe65eef1c5d3623",
+  "current_scoring": "3268d8aff451ab2e25379bf74d0389d21e4487b87ae3cee20f612d126d37b36b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1060,
+      "original_paths": [
+        "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean\",\n    \"sha256\": \"4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean\",\n      \"sha256\": \"4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 31,\n    \"size_bytes\": 1127,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 1\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+          "sha256": "4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
+            "sha256": "4b9eeaf08a00086e308cb888c022faa8c6a7aa8984817b65fc72398159815631"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L1",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 31,
+          "size_bytes": 1127,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 1
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "3268d8aff451ab2e25379bf74d0389d21e4487b87ae3cee20f612d126d37b36b"
+    }
+  ]
+}

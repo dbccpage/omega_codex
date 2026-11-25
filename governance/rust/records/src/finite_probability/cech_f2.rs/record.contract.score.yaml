@@ -3,40 +3,34 @@
   "artifact": "code/rust/src/finite_probability/cech_f2.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/cech_f2.rs",
-      "sha256": "bbcbacd4ff3c149ad2876ee849930077b675857a15ec6975ef26ec7ea6b2333c"
+      "sha256": "a23cbeacf1242cc674fe429f277aeb96ba5fc54a6574211509c24b40cd5232ad"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/cech_f2.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
+    "contract_urn": "urn:tfqm:source:src:finite_probability:cech_f2",
     "evidence": [
       {
         "path": "code/rust/src/finite_probability/cech_f2.rs",
-        "sha256": "bbcbacd4ff3c149ad2876ee849930077b675857a15ec6975ef26ec7ea6b2333c"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        "sha256": "a23cbeacf1242cc674fe429f277aeb96ba5fc54a6574211509c24b40cd5232ad"
       }
     ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Distinct global-incidence and zero-sum-local overlap maps, exact over F2.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "bbcbacd4ff3c149ad2876ee849930077b675857a15ec6975ef26ec7ea6b2333c",
-    "subject": "code/rust/src/finite_probability/cech_f2.rs"
+    "symbols": [
+      "Certificate",
+      "rank",
+      "certify"
+    ]
   },
   "contract_history": [
     {
@@ -146,10 +140,48 @@
         "subject": "code/rust/src/finite_probability/cech_f2.rs"
       },
       "sha256": "44d281d784b8f7f65e2aaf5c5ce1f80c96431b8123cd5dd903935a0c4e3d72df"
+    },
+    {
+      "bytes": 1102,
+      "original_paths": [
+        "code/rust/src/finite_probability/cech_f2.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/cech_f2.rs\",\n    \"sha256\": \"a23cbeacf1242cc674fe429f277aeb96ba5fc54a6574211509c24b40cd5232ad\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/cech_f2.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:cech_f2\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Distinct global-incidence and zero-sum-local overlap maps, exact over F2.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Certificate\",\n    \"rank\",\n    \"certify\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/cech_f2.rs\",\n      \"sha256\": \"a23cbeacf1242cc674fe429f277aeb96ba5fc54a6574211509c24b40cd5232ad\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/cech_f2.rs",
+          "sha256": "a23cbeacf1242cc674fe429f277aeb96ba5fc54a6574211509c24b40cd5232ad"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/cech_f2.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:cech_f2",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/cech_f2.rs",
+            "sha256": "a23cbeacf1242cc674fe429f277aeb96ba5fc54a6574211509c24b40cd5232ad"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Distinct global-incidence and zero-sum-local overlap maps, exact over F2.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Certificate",
+          "rank",
+          "certify"
+        ]
+      },
+      "sha256": "755cb30e93e0120aaf79442fc6a4ff364693c7acd4c907017cd730c035bd4e15"
     }
   ],
-  "current_contract": "44d281d784b8f7f65e2aaf5c5ce1f80c96431b8123cd5dd903935a0c4e3d72df",
-  "current_scoring": "ae220f20723b27ce4d695491cea19d39b807d79230c86105151c7fe6edae59c7",
+  "current_contract": "755cb30e93e0120aaf79442fc6a4ff364693c7acd4c907017cd730c035bd4e15",
+  "current_scoring": "b7740ce6803482943477915e9617d100301e18f76b3ddcc44a16c151639484c6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/cech_f2.rs.contract.yaml": "1eb4f0ceffed1c6cc8d8a283240dd3e2473a24f08eaa7d3f843e3ed9e5db0aa6",
@@ -429,6 +461,63 @@
         "score_token": null
       },
       "sha256": "ae220f20723b27ce4d695491cea19d39b807d79230c86105151c7fe6edae59c7"
+    },
+    {
+      "bytes": 1637,
+      "original_paths": [
+        "code/rust/src/finite_probability/cech_f2.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/cech_f2.rs\",\n    \"sha256\": \"a23cbeacf1242cc674fe429f277aeb96ba5fc54a6574211509c24b40cd5232ad\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=3, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=25, max_nesting=3 -> C.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/cech_f2.rs\",\n      \"sha256\": \"a23cbeacf1242cc674fe429f277aeb96ba5fc54a6574211509c24b40cd5232ad\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=174, methods=9, public_symbols=3).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 25,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 174,\n    \"max_nesting\": 3,\n    \"own_tests\": 3,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/cech_f2.rs",
+          "sha256": "a23cbeacf1242cc674fe429f277aeb96ba5fc54a6574211509c24b40cd5232ad"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Reachable production path contains prod_unwrap_count=3, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=25, max_nesting=3 -> C."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/cech_f2.rs",
+            "sha256": "a23cbeacf1242cc674fe429f277aeb96ba5fc54a6574211509c24b40cd5232ad"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=174, methods=9, public_symbols=3).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 25,
+          "file_max_ccn": 9,
+          "file_nloc": 174,
+          "max_nesting": 3,
+          "own_tests": 3
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "b7740ce6803482943477915e9617d100301e18f76b3ddcc44a16c151639484c6"
     }
   ]
 }

@@ -1,0 +1,159 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
+      "sha256": "e4533621e83f7a90dad2a6e8de9ccacc9eb7977ba7510a1b0e9b7a8613c3704e"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/packets.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:packets",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
+        "sha256": "e4533621e83f7a90dad2a6e8de9ccacc9eb7977ba7510a1b0e9b7a8613c3704e"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Candidate packets, host round records, and frontier state. Merge spec sections 6.3–6.5. The separation those sections describe is enforced here **by type, not by validation**: - [`CandidateMovePacket`] is what an untrusted generator emits. It has no field for a digest, a canonical id, a verification",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SealError",
+      "MoveKind",
+      "Finding",
+      "Obligation",
+      "CandidateMovePacket",
+      "ParseResult",
+      "Disposition",
+      "LocalReplayStatus",
+      "RoundRecord",
+      "StopReason",
+      "Budget",
+      "FrontierState",
+      "TerminalProposal"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1589,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/packets.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/packets.rs\",\n    \"sha256\": \"e4533621e83f7a90dad2a6e8de9ccacc9eb7977ba7510a1b0e9b7a8613c3704e\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/packets.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:symbol_host_runtime:src:packets\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Candidate packets, host round records, and frontier state. Merge spec sections 6.3–6.5. The separation those sections describe is enforced here **by type, not by validation**: - [`CandidateMovePacket`] is what an untrusted generator emits. It has no field for a digest, a canonical id, a verification\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SealError\",\n    \"MoveKind\",\n    \"Finding\",\n    \"Obligation\",\n    \"CandidateMovePacket\",\n    \"ParseResult\",\n    \"Disposition\",\n    \"LocalReplayStatus\",\n    \"RoundRecord\",\n    \"StopReason\",\n    \"Budget\",\n    \"FrontierState\",\n    \"TerminalProposal\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/packets.rs\",\n      \"sha256\": \"e4533621e83f7a90dad2a6e8de9ccacc9eb7977ba7510a1b0e9b7a8613c3704e\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
+          "sha256": "e4533621e83f7a90dad2a6e8de9ccacc9eb7977ba7510a1b0e9b7a8613c3704e"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/packets.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:packets",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
+            "sha256": "e4533621e83f7a90dad2a6e8de9ccacc9eb7977ba7510a1b0e9b7a8613c3704e"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Candidate packets, host round records, and frontier state. Merge spec sections 6.3–6.5. The separation those sections describe is enforced here **by type, not by validation**: - [`CandidateMovePacket`] is what an untrusted generator emits. It has no field for a digest, a canonical id, a verification",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SealError",
+          "MoveKind",
+          "Finding",
+          "Obligation",
+          "CandidateMovePacket",
+          "ParseResult",
+          "Disposition",
+          "LocalReplayStatus",
+          "RoundRecord",
+          "StopReason",
+          "Budget",
+          "FrontierState",
+          "TerminalProposal"
+        ]
+      },
+      "sha256": "3ed98417b9ac675145926098f0d3d94909709115a1e07b27e1f2a4e9b0c10ab9"
+    }
+  ],
+  "current_contract": "3ed98417b9ac675145926098f0d3d94909709115a1e07b27e1f2a4e9b0c10ab9",
+  "current_scoring": "a42ee2e2d890139fa63c8a5b94a03963c884ac71850d1638216b291394fb3452",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1651,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/packets.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/packets.rs\",\n    \"sha256\": \"e4533621e83f7a90dad2a6e8de9ccacc9eb7977ba7510a1b0e9b7a8613c3704e\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=14, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=13, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/packets.rs\",\n      \"sha256\": \"e4533621e83f7a90dad2a6e8de9ccacc9eb7977ba7510a1b0e9b7a8613c3704e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=549, methods=32, public_symbols=13).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 13,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 549,\n    \"max_nesting\": 1,\n    \"own_tests\": 14,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
+          "sha256": "e4533621e83f7a90dad2a6e8de9ccacc9eb7977ba7510a1b0e9b7a8613c3704e"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=14, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=13, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
+            "sha256": "e4533621e83f7a90dad2a6e8de9ccacc9eb7977ba7510a1b0e9b7a8613c3704e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=549, methods=32, public_symbols=13).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 13,
+          "file_max_ccn": 10,
+          "file_nloc": 549,
+          "max_nesting": 1,
+          "own_tests": 14
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "a42ee2e2d890139fa63c8a5b94a03963c884ac71850d1638216b291394fb3452"
+    }
+  ]
+}

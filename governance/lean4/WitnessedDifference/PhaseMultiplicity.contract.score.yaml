@@ -1,0 +1,198 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+      "sha256": "ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PhaseMultiplicity.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+        "sha256": "ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/PhaseMultiplicity.lean (363 lines, 17950 bytes): 28 theorems/lemmas, 10 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "neg",
+      "rep",
+      "Invariant",
+      "Separates",
+      "Realizable",
+      "neg_lt",
+      "neg_cases",
+      "neg_neg",
+      "rep_le",
+      "rep_eq_self",
+      "rep_cases",
+      "rep_eq_iff",
+      "orbit_count",
+      "rep_invariant",
+      "readout_factors",
+      "distinct_below_card",
+      "idx",
+      "mem_idx",
+      "length_idx",
+      "idx_pairwise",
+      "multiplicity_bound",
+      "rep_separates",
+      "realizable_iff",
+      "signs_iff",
+      "three_needs_four",
+      "finite_order_suffices",
+      "invariance_needed",
+      "index_bound_needed",
+      "order_four_boundary",
+      "weights",
+      "mix",
+      "ipow",
+      "mu4Readout",
+      "sign_pair",
+      "mu4_triple",
+      "mu4_readout_invariant",
+      "mu4_readout_values",
+      "mu4_realizes_three"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1778,
+      "original_paths": [
+        "lean4/WitnessedDifference/PhaseMultiplicity.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/PhaseMultiplicity.lean\",\n    \"sha256\": \"ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/PhaseMultiplicity.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/PhaseMultiplicity.lean\",\n      \"sha256\": \"ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/PhaseMultiplicity.lean (363 lines, 17950 bytes): 28 theorems/lemmas, 10 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"neg\",\n    \"rep\",\n    \"Invariant\",\n    \"Separates\",\n    \"Realizable\",\n    \"neg_lt\",\n    \"neg_cases\",\n    \"neg_neg\",\n    \"rep_le\",\n    \"rep_eq_self\",\n    \"rep_cases\",\n    \"rep_eq_iff\",\n    \"orbit_count\",\n    \"rep_invariant\",\n    \"readout_factors\",\n    \"distinct_below_card\",\n    \"idx\",\n    \"mem_idx\",\n    \"length_idx\",\n    \"idx_pairwise\",\n    \"multiplicity_bound\",\n    \"rep_separates\",\n    \"realizable_iff\",\n    \"signs_iff\",\n    \"three_needs_four\",\n    \"finite_order_suffices\",\n    \"invariance_needed\",\n    \"index_bound_needed\",\n    \"order_four_boundary\",\n    \"weights\",\n    \"mix\",\n    \"ipow\",\n    \"mu4Readout\",\n    \"sign_pair\",\n    \"mu4_triple\",\n    \"mu4_readout_invariant\",\n    \"mu4_readout_values\",\n    \"mu4_realizes_three\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+          "sha256": "ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PhaseMultiplicity.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+            "sha256": "ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/PhaseMultiplicity.lean (363 lines, 17950 bytes): 28 theorems/lemmas, 10 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "neg",
+          "rep",
+          "Invariant",
+          "Separates",
+          "Realizable",
+          "neg_lt",
+          "neg_cases",
+          "neg_neg",
+          "rep_le",
+          "rep_eq_self",
+          "rep_cases",
+          "rep_eq_iff",
+          "orbit_count",
+          "rep_invariant",
+          "readout_factors",
+          "distinct_below_card",
+          "idx",
+          "mem_idx",
+          "length_idx",
+          "idx_pairwise",
+          "multiplicity_bound",
+          "rep_separates",
+          "realizable_iff",
+          "signs_iff",
+          "three_needs_four",
+          "finite_order_suffices",
+          "invariance_needed",
+          "index_bound_needed",
+          "order_four_boundary",
+          "weights",
+          "mix",
+          "ipow",
+          "mu4Readout",
+          "sign_pair",
+          "mu4_triple",
+          "mu4_readout_invariant",
+          "mu4_readout_values",
+          "mu4_realizes_three"
+        ]
+      },
+      "sha256": "bbf756781f2314a7524b2119b364e0bb3a4899a0b5be48992f175eff40bf9839"
+    }
+  ],
+  "current_contract": "bbf756781f2314a7524b2119b364e0bb3a4899a0b5be48992f175eff40bf9839",
+  "current_scoring": "8e04588cf1fae8310ea69594ccc40e2f2c97da79337225b5cdec6b19af6d4d48",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1036,
+      "original_paths": [
+        "lean4/WitnessedDifference/PhaseMultiplicity.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/PhaseMultiplicity.lean\",\n    \"sha256\": \"ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/PhaseMultiplicity.lean\",\n      \"sha256\": \"ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 10,\n    \"line_count\": 363,\n    \"size_bytes\": 17950,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 28\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+          "sha256": "ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/PhaseMultiplicity.lean",
+            "sha256": "ac658b2da3eb7d5596207360b6492dc8641b2059545811e16a19d3dcc046c9f2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 10,
+          "line_count": 363,
+          "size_bytes": 17950,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 28
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "8e04588cf1fae8310ea69594ccc40e2f2c97da79337225b5cdec6b19af6d4d48"
+    }
+  ]
+}

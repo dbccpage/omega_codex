@@ -1,0 +1,255 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
+      "sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:LggrCarrierRecovery:CarrierRecovery",
+    "symbols": [
+      "toOmega",
+      "fromOmega",
+      "from_to",
+      "to_from",
+      "bool_int_transport",
+      "local_product_transport",
+      "delta_transport",
+      "recover_I4",
+      "recover_I5",
+      "recover_I1",
+      "recover_I2",
+      "recover_I3",
+      "recover_I6",
+      "diagnosticFactor",
+      "recover_I7a",
+      "recover_I7b"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean at sha256 a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
+        "sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"
+      }
+    ]
+  },
+  "current_contract": "db0037b24d82731c397adf1d2faeeec366001a15838180cb7dc8128cf0e5525a",
+  "current_scoring": "7f6116839a54af026aa4414ccd995028658623da3f6b451327a1d113c8953e39",
+  "contract_history": [
+    {
+      "sha256": "00a7b9b1571fdf2f557aae2192bfe8cc026776c21224167bd2b5567fdad4d750",
+      "bytes": 1547,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean",
+          "sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:09_information:lggr_carrier_recovery:CarrierRecovery",
+        "symbols": [
+          "toOmega",
+          "fromOmega",
+          "from_to",
+          "to_from",
+          "bool_int_transport",
+          "local_product_transport",
+          "delta_transport",
+          "recover_I4",
+          "recover_I5",
+          "recover_I1",
+          "recover_I2",
+          "recover_I3",
+          "recover_I6",
+          "diagnosticFactor",
+          "recover_I7a",
+          "recover_I7b"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean at sha256 a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean",
+            "sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean\",\n    \"sha256\": \"a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:09_information:lggr_carrier_recovery:CarrierRecovery\",\n  \"symbols\": [\n    \"toOmega\",\n    \"fromOmega\",\n    \"from_to\",\n    \"to_from\",\n    \"bool_int_transport\",\n    \"local_product_transport\",\n    \"delta_transport\",\n    \"recover_I4\",\n    \"recover_I5\",\n    \"recover_I1\",\n    \"recover_I2\",\n    \"recover_I3\",\n    \"recover_I6\",\n    \"diagnosticFactor\",\n    \"recover_I7a\",\n    \"recover_I7b\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean at sha256 a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean\",\n      \"sha256\": \"a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean"
+      ]
+    },
+    {
+      "sha256": "db0037b24d82731c397adf1d2faeeec366001a15838180cb7dc8128cf0e5525a",
+      "bytes": 1539,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
+          "sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:LggrCarrierRecovery:CarrierRecovery",
+        "symbols": [
+          "toOmega",
+          "fromOmega",
+          "from_to",
+          "to_from",
+          "bool_int_transport",
+          "local_product_transport",
+          "delta_transport",
+          "recover_I4",
+          "recover_I5",
+          "recover_I1",
+          "recover_I2",
+          "recover_I3",
+          "recover_I6",
+          "diagnosticFactor",
+          "recover_I7a",
+          "recover_I7b"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean at sha256 a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
+            "sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean\",\n    \"sha256\": \"a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N09Information:LggrCarrierRecovery:CarrierRecovery\",\n  \"symbols\": [\n    \"toOmega\",\n    \"fromOmega\",\n    \"from_to\",\n    \"to_from\",\n    \"bool_int_transport\",\n    \"local_product_transport\",\n    \"delta_transport\",\n    \"recover_I4\",\n    \"recover_I5\",\n    \"recover_I1\",\n    \"recover_I2\",\n    \"recover_I3\",\n    \"recover_I6\",\n    \"diagnosticFactor\",\n    \"recover_I7a\",\n    \"recover_I7b\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean at sha256 a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean\",\n      \"sha256\": \"a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "0f3f954f7954b013cd2d173aecca927a8608e205b50f6f03698311f46d00c0e5",
+      "bytes": 1246,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean",
+          "sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 128,
+          "size_bytes": 7138,
+          "theorem_count": 13,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 16
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean",
+            "sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean\",\n    \"sha256\": \"a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 128,\n    \"size_bytes\": 7138,\n    \"theorem_count\": 13,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 16\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean\",\n      \"sha256\": \"a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean"
+      ]
+    },
+    {
+      "sha256": "7f6116839a54af026aa4414ccd995028658623da3f6b451327a1d113c8953e39",
+      "bytes": 1242,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
+          "sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 128,
+          "size_bytes": 7138,
+          "theorem_count": 13,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 16
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
+            "sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean\",\n    \"sha256\": \"a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 128,\n    \"size_bytes\": 7138,\n    \"theorem_count\": 13,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 16\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean\",\n      \"sha256\": \"a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean"
+      ]
+    }
+  ]
+}

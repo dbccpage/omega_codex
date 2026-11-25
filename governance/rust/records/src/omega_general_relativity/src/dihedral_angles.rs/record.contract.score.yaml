@@ -1,0 +1,145 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/omega_general_relativity/src/dihedral_angles.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/omega_general_relativity/src/dihedral_angles.rs",
+      "sha256": "18d1a81471f4777b46fa35c2160c0300a4f46de105538880cae41c9220bf3318"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/omega_general_relativity/src/dihedral_angles.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:omega_general_relativity:src:dihedral_angles",
+    "evidence": [
+      {
+        "path": "code/rust/src/omega_general_relativity/src/dihedral_angles.rs",
+        "sha256": "18d1a81471f4777b46fa35c2160c0300a4f46de105538880cae41c9220bf3318"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Dihedral angles at hinges in 2D, 3D, and 4D simplicial manifolds. - In 2D: hinge is a 0-simplex (vertex), angle is interior triangle angle. - In 3D: hinge is a 1-simplex (edge), dihedral angle between triangular faces of tetrahedron. - In 4D: hinge is a 2-simplex (triangle), dihedral angle between t",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DEFAULT_ANGLE_TOL",
+      "triangle_angle_at",
+      "tetrahedron_dihedral_angle_at_edge",
+      "pentachoron_dihedral_angle_at_triangle",
+      "BoundaryRecordd8431438",
+      "BoundaryErrord8431438"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1552,
+      "original_paths": [
+        "code/rust/src/omega_general_relativity/src/dihedral_angles.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/omega_general_relativity/src/dihedral_angles.rs\",\n    \"sha256\": \"18d1a81471f4777b46fa35c2160c0300a4f46de105538880cae41c9220bf3318\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/omega_general_relativity/src/dihedral_angles.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:omega_general_relativity:src:dihedral_angles\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Dihedral angles at hinges in 2D, 3D, and 4D simplicial manifolds. - In 2D: hinge is a 0-simplex (vertex), angle is interior triangle angle. - In 3D: hinge is a 1-simplex (edge), dihedral angle between triangular faces of tetrahedron. - In 4D: hinge is a 2-simplex (triangle), dihedral angle between t\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DEFAULT_ANGLE_TOL\",\n    \"triangle_angle_at\",\n    \"tetrahedron_dihedral_angle_at_edge\",\n    \"pentachoron_dihedral_angle_at_triangle\",\n    \"BoundaryRecordd8431438\",\n    \"BoundaryErrord8431438\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/omega_general_relativity/src/dihedral_angles.rs\",\n      \"sha256\": \"18d1a81471f4777b46fa35c2160c0300a4f46de105538880cae41c9220bf3318\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/omega_general_relativity/src/dihedral_angles.rs",
+          "sha256": "18d1a81471f4777b46fa35c2160c0300a4f46de105538880cae41c9220bf3318"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/omega_general_relativity/src/dihedral_angles.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:omega_general_relativity:src:dihedral_angles",
+        "evidence": [
+          {
+            "path": "code/rust/src/omega_general_relativity/src/dihedral_angles.rs",
+            "sha256": "18d1a81471f4777b46fa35c2160c0300a4f46de105538880cae41c9220bf3318"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Dihedral angles at hinges in 2D, 3D, and 4D simplicial manifolds. - In 2D: hinge is a 0-simplex (vertex), angle is interior triangle angle. - In 3D: hinge is a 1-simplex (edge), dihedral angle between triangular faces of tetrahedron. - In 4D: hinge is a 2-simplex (triangle), dihedral angle between t",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DEFAULT_ANGLE_TOL",
+          "triangle_angle_at",
+          "tetrahedron_dihedral_angle_at_edge",
+          "pentachoron_dihedral_angle_at_triangle",
+          "BoundaryRecordd8431438",
+          "BoundaryErrord8431438"
+        ]
+      },
+      "sha256": "0490392561c0a2d416aa8d71504f28e7f893e5d63ee4b08d35f2eb2d8947887d"
+    }
+  ],
+  "current_contract": "0490392561c0a2d416aa8d71504f28e7f893e5d63ee4b08d35f2eb2d8947887d",
+  "current_scoring": "fb3a3ca2798925617f12a52838b955d199c04952c3c2686faa63ed6cabd8a044",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1650,
+      "original_paths": [
+        "code/rust/src/omega_general_relativity/src/dihedral_angles.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/omega_general_relativity/src/dihedral_angles.rs\",\n    \"sha256\": \"18d1a81471f4777b46fa35c2160c0300a4f46de105538880cae41c9220bf3318\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Floating-point types used without formal numerical error-bound verification.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=31, max_nesting=2 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/omega_general_relativity/src/dihedral_angles.rs\",\n      \"sha256\": \"18d1a81471f4777b46fa35c2160c0300a4f46de105538880cae41c9220bf3318\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=272, methods=18, public_symbols=6).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 31,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 272,\n    \"max_nesting\": 2,\n    \"own_tests\": 2,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/omega_general_relativity/src/dihedral_angles.rs",
+          "sha256": "18d1a81471f4777b46fa35c2160c0300a4f46de105538880cae41c9220bf3318"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Floating-point types used without formal numerical error-bound verification.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=31, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/omega_general_relativity/src/dihedral_angles.rs",
+            "sha256": "18d1a81471f4777b46fa35c2160c0300a4f46de105538880cae41c9220bf3318"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=272, methods=18, public_symbols=6).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 31,
+          "file_max_ccn": 6,
+          "file_nloc": 272,
+          "max_nesting": 2,
+          "own_tests": 2
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "fb3a3ca2798925617f12a52838b955d199c04952c3c2686faa63ed6cabd8a044"
+    }
+  ]
+}

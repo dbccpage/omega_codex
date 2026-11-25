@@ -3,40 +3,27 @@
   "artifact": "code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs",
-      "sha256": "0e7480fcde23a080f8f36e390eb1a7679f4c07f3a3606001a91f48c28620f515"
+      "sha256": "abd3c92721da7d7f93fd188f02db90814af030543a87baf8397efc524ca274de"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs",
-        "sha256": "0e7480fcde23a080f8f36e390eb1a7679f4c07f3a3606001a91f48c28620f515"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:bin:mub6_prompt05_campaign_checks.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs and live SHA-256 abd3c92721da7d7f93fd188f02db90814af030543a87baf8397efc524ca274de.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "0e7480fcde23a080f8f36e390eb1a7679f4c07f3a3606001a91f48c28620f515",
-    "subject": "code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs"
+    "symbols": [
+      "run",
+      "main"
+    ]
   },
   "contract_history": [
     {
@@ -217,10 +204,41 @@
         "subject": "code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs"
       },
       "sha256": "d02bb49c9930b33ce75dba30b3faee6bb4f51698405f556963b2b11d2b080f18"
+    },
+    {
+      "bytes": 1082,
+      "original_paths": [
+        "code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs\",\n    \"sha256\": \"abd3c92721da7d7f93fd188f02db90814af030543a87baf8397efc524ca274de\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:bin:mub6_prompt05_campaign_checks.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"run\",\n    \"main\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs and live SHA-256 abd3c92721da7d7f93fd188f02db90814af030543a87baf8397efc524ca274de.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs",
+          "sha256": "abd3c92721da7d7f93fd188f02db90814af030543a87baf8397efc524ca274de"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:bin:mub6_prompt05_campaign_checks.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs and live SHA-256 abd3c92721da7d7f93fd188f02db90814af030543a87baf8397efc524ca274de.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "run",
+          "main"
+        ]
+      },
+      "sha256": "751f55dc082f19140dc8b3f7873758f07ec92cc2808877791eeef0c315a16906"
     }
   ],
-  "current_contract": "d02bb49c9930b33ce75dba30b3faee6bb4f51698405f556963b2b11d2b080f18",
-  "current_scoring": "c7c45dff1e0637396f250f16233527db615c5d8b9cfad57a9b8ab6f6a2d1195f",
+  "current_contract": "751f55dc082f19140dc8b3f7873758f07ec92cc2808877791eeef0c315a16906",
+  "current_scoring": "1aebb1fc4f44e7f3e0298efb34d9c2f51595126b5828302f9b03c1e876a7eeb6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs.contract.yaml": "c65df929e54ed6eed65b6147f5379218b17e23c420a42b54fc9e2fac37fb43a8",
@@ -775,6 +793,58 @@
         "score_token": null
       },
       "sha256": "c7c45dff1e0637396f250f16233527db615c5d8b9cfad57a9b8ab6f6a2d1195f"
+    },
+    {
+      "bytes": 1616,
+      "original_paths": [
+        "code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs\",\n    \"sha256\": \"abd3c92721da7d7f93fd188f02db90814af030543a87baf8397efc524ca274de\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:bin:mub6_prompt05_campaign_checks.rs, AuthorityEffect=None, and 2 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=3, max_nesting=1 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 30,\n    \"file_total_ccn\": 10,\n    \"file_max_ccn\": 8,\n    \"cognitive_upper_bound\": 3,\n    \"max_nesting\": 1,\n    \"method_count\": 2\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs",
+          "sha256": "abd3c92721da7d7f93fd188f02db90814af030543a87baf8397efc524ca274de"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:bin:mub6_prompt05_campaign_checks.rs, AuthorityEffect=None, and 2 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=3, max_nesting=1 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 3,
+          "file_max_ccn": 8,
+          "file_nloc": 30,
+          "file_total_ccn": 10,
+          "max_nesting": 1,
+          "method_count": 2
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "1aebb1fc4f44e7f3e0298efb34d9c2f51595126b5828302f9b03c1e876a7eeb6"
     }
   ]
 }

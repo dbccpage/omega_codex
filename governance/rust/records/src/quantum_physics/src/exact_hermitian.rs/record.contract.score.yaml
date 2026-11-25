@@ -1,0 +1,168 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/exact_hermitian.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/exact_hermitian.rs",
+      "sha256": "05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:exact_hermitian.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/exact_hermitian.rs and live SHA-256 05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Exact physical Hermitian admission, rational spectral resolutions and local reductions on the canonical BasicMatrix<GaussianRat> carrier. Generic matrix arithmetic, elimination and involution are implemented by LA. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AUTHORITY_FENCE",
+      "ExactHermitianError",
+      "gi",
+      "gq",
+      "check_rational_scalar",
+      "check_well_formed",
+      "square_dim",
+      "check_hermitian",
+      "is_hermitian",
+      "realify",
+      "is_psd",
+      "is_positive_semidefinite",
+      "is_positive_definite",
+      "PsdDecision",
+      "decide_psd",
+      "hermitian_trace",
+      "eigen_residual",
+      "exact_limits",
+      "SpectrumError",
+      "SpectralResolution",
+      "spectral_resolution",
+      "partial_trace_first",
+      "partial_trace_second",
+      "partial_transpose_second"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1747,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/exact_hermitian.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/exact_hermitian.rs\",\n    \"sha256\": \"05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:exact_hermitian.rs\",\n  \"purpose\": \"Exact physical Hermitian admission, rational spectral resolutions and local reductions on the canonical BasicMatrix<GaussianRat> carrier. Generic matrix arithmetic, elimination and involution are implemented by LA. AuthorityEffect: None.\",\n  \"symbols\": [\n    \"AUTHORITY_FENCE\",\n    \"ExactHermitianError\",\n    \"gi\",\n    \"gq\",\n    \"check_rational_scalar\",\n    \"check_well_formed\",\n    \"square_dim\",\n    \"check_hermitian\",\n    \"is_hermitian\",\n    \"realify\",\n    \"is_psd\",\n    \"is_positive_semidefinite\",\n    \"is_positive_definite\",\n    \"PsdDecision\",\n    \"decide_psd\",\n    \"hermitian_trace\",\n    \"eigen_residual\",\n    \"exact_limits\",\n    \"SpectrumError\",\n    \"SpectralResolution\",\n    \"spectral_resolution\",\n    \"partial_trace_first\",\n    \"partial_trace_second\",\n    \"partial_transpose_second\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/exact_hermitian.rs and live SHA-256 05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/exact_hermitian.rs",
+          "sha256": "05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:exact_hermitian.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/exact_hermitian.rs and live SHA-256 05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Exact physical Hermitian admission, rational spectral resolutions and local reductions on the canonical BasicMatrix<GaussianRat> carrier. Generic matrix arithmetic, elimination and involution are implemented by LA. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AUTHORITY_FENCE",
+          "ExactHermitianError",
+          "gi",
+          "gq",
+          "check_rational_scalar",
+          "check_well_formed",
+          "square_dim",
+          "check_hermitian",
+          "is_hermitian",
+          "realify",
+          "is_psd",
+          "is_positive_semidefinite",
+          "is_positive_definite",
+          "PsdDecision",
+          "decide_psd",
+          "hermitian_trace",
+          "eigen_residual",
+          "exact_limits",
+          "SpectrumError",
+          "SpectralResolution",
+          "spectral_resolution",
+          "partial_trace_first",
+          "partial_trace_second",
+          "partial_transpose_second"
+        ]
+      },
+      "sha256": "008af8876abbd37839b51a2abc24b0a634132517371f56f864485011762b5a22"
+    }
+  ],
+  "current_contract": "008af8876abbd37839b51a2abc24b0a634132517371f56f864485011762b5a22",
+  "current_scoring": "3d4401af2b5b3d61a215c148aa85b94725c22ab8bba89377a02614c5c7cd5b48",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1860,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/exact_hermitian.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/exact_hermitian.rs\",\n    \"sha256\": \"05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:exact_hermitian.rs, AuthorityEffect=None, and 24 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=9, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=48, max_nesting=2 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 636,\n    \"file_total_ccn\": 133,\n    \"file_max_ccn\": 10,\n    \"cognitive_upper_bound\": 48,\n    \"max_nesting\": 2,\n    \"method_count\": 47\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/exact_hermitian.rs\",\n      \"sha256\": \"05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/exact_hermitian.rs",
+          "sha256": "05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:exact_hermitian.rs, AuthorityEffect=None, and 24 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=9, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=48, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/exact_hermitian.rs",
+            "sha256": "05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 48,
+          "file_max_ccn": 10,
+          "file_nloc": 636,
+          "file_total_ccn": 133,
+          "max_nesting": 2,
+          "method_count": 47
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "3d4401af2b5b3d61a215c148aa85b94725c22ab8bba89377a02614c5c7cd5b48"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/prompt_civilization/src/rank_port.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/prompt_civilization/src/rank_port.rs",
+      "sha256": "0a1eea7901c08ca79133ccb44bfa724cf620b4af65161f80aa1e8701feafca2b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-rank_port.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact rank operations for the Python compatibility API. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "execute",
+      "BoundaryRecord6e8eaa6e",
+      "BoundaryError6e8eaa6e",
+      "refuse",
+      "decode",
+      "count",
+      "limit",
+      "graph",
+      "alpha",
+      "node_quality",
+      "build_transition_row",
+      "matrix",
+      "wire_matrix",
+      "rational_matrix",
+      "is_valid_candidate_rank",
+      "check_declared_vs_expected",
+      "parse_candidate_rank",
+      "is_stationary_rank",
+      "is_square_matrix",
+      "verify",
+      "infer_solve_nodes",
+      "resolve_solve_nodes",
+      "build_solve_system",
+      "validate_solve_limits",
+      "reduce_solve_system",
+      "solve",
+      "execute_community",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1756,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/src/rank_port.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/src/rank_port.rs\",\n    \"sha256\": \"0a1eea7901c08ca79133ccb44bfa724cf620b4af65161f80aa1e8701feafca2b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-rank_port.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact rank operations for the Python compatibility API. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"execute\",\n    \"BoundaryRecord6e8eaa6e\",\n    \"BoundaryError6e8eaa6e\",\n    \"refuse\",\n    \"decode\",\n    \"count\",\n    \"limit\",\n    \"graph\",\n    \"alpha\",\n    \"node_quality\",\n    \"build_transition_row\",\n    \"matrix\",\n    \"wire_matrix\",\n    \"rational_matrix\",\n    \"is_valid_candidate_rank\",\n    \"check_declared_vs_expected\",\n    \"parse_candidate_rank\",\n    \"is_stationary_rank\",\n    \"is_square_matrix\",\n    \"verify\",\n    \"infer_solve_nodes\",\n    \"resolve_solve_nodes\",\n    \"build_solve_system\",\n    \"validate_solve_limits\",\n    \"reduce_solve_system\",\n    \"solve\",\n    \"execute_community\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/src/rank_port.rs",
+          "sha256": "0a1eea7901c08ca79133ccb44bfa724cf620b4af65161f80aa1e8701feafca2b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-rank_port.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact rank operations for the Python compatibility API. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "execute",
+          "BoundaryRecord6e8eaa6e",
+          "BoundaryError6e8eaa6e",
+          "refuse",
+          "decode",
+          "count",
+          "limit",
+          "graph",
+          "alpha",
+          "node_quality",
+          "build_transition_row",
+          "matrix",
+          "wire_matrix",
+          "rational_matrix",
+          "is_valid_candidate_rank",
+          "check_declared_vs_expected",
+          "parse_candidate_rank",
+          "is_stationary_rank",
+          "is_square_matrix",
+          "verify",
+          "infer_solve_nodes",
+          "resolve_solve_nodes",
+          "build_solve_system",
+          "validate_solve_limits",
+          "reduce_solve_system",
+          "solve",
+          "execute_community",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "6878266237d31a301cb6fefc48ed345cb8f0028cba9c49067d5ae4c8fa8b90a6"
+    }
+  ],
+  "current_contract": "6878266237d31a301cb6fefc48ed345cb8f0028cba9c49067d5ae4c8fa8b90a6",
+  "current_scoring": "f799dc62c16e2a58b8acb0e562b27439e1d29c4ec9599af08299bcd44354ec97",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1668,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/src/rank_port.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/src/rank_port.rs\",\n    \"sha256\": \"0a1eea7901c08ca79133ccb44bfa724cf620b4af65161f80aa1e8701feafca2b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=2; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=54, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/src/rank_port.rs\",\n      \"sha256\": \"0a1eea7901c08ca79133ccb44bfa724cf620b4af65161f80aa1e8701feafca2b\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/tests/rank_port.rs\",\n      \"sha256\": \"3515a7d08479c03d1a834e128147dd573515eb18641e572dd621b415c4ece266\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/src/rank_port.rs",
+          "sha256": "0a1eea7901c08ca79133ccb44bfa724cf620b4af65161f80aa1e8701feafca2b"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=2; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=54, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/src/rank_port.rs",
+            "sha256": "0a1eea7901c08ca79133ccb44bfa724cf620b4af65161f80aa1e8701feafca2b"
+          },
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/tests/rank_port.rs",
+            "sha256": "3515a7d08479c03d1a834e128147dd573515eb18641e572dd621b415c4ece266"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "f799dc62c16e2a58b8acb0e562b27439e1d29c4ec9599af08299bcd44354ec97"
+    }
+  ]
+}

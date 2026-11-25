@@ -1,0 +1,144 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+      "sha256": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrIDecomposition.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+        "sha256": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/LggrIDecomposition.lean (78 lines, 3960 bytes): 11 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "omega_egd_zdr_partition",
+      "source_decomposition_from_omega",
+      "source_subtraction_from_omega",
+      "source_count_bounds",
+      "empty_decomposition",
+      "truncated_subtraction_is_insufficient",
+      "pointwise_egd_iff_ngd_or_pgd",
+      "egd_count_eq_ngd_plus_pgd",
+      "egd_zdr_count_partition",
+      "egd_count_eq_length_minus_zdr_count",
+      "E7_egd_decomposition"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1425,
+      "original_paths": [
+        "lean4/WitnessedDifference/LggrIDecomposition.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/LggrIDecomposition.lean\",\n    \"sha256\": \"bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LggrIDecomposition.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/LggrIDecomposition.lean\",\n      \"sha256\": \"bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/LggrIDecomposition.lean (78 lines, 3960 bytes): 11 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"omega_egd_zdr_partition\",\n    \"source_decomposition_from_omega\",\n    \"source_subtraction_from_omega\",\n    \"source_count_bounds\",\n    \"empty_decomposition\",\n    \"truncated_subtraction_is_insufficient\",\n    \"pointwise_egd_iff_ngd_or_pgd\",\n    \"egd_count_eq_ngd_plus_pgd\",\n    \"egd_zdr_count_partition\",\n    \"egd_count_eq_length_minus_zdr_count\",\n    \"E7_egd_decomposition\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+          "sha256": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrIDecomposition.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+            "sha256": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/LggrIDecomposition.lean (78 lines, 3960 bytes): 11 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "omega_egd_zdr_partition",
+          "source_decomposition_from_omega",
+          "source_subtraction_from_omega",
+          "source_count_bounds",
+          "empty_decomposition",
+          "truncated_subtraction_is_insufficient",
+          "pointwise_egd_iff_ngd_or_pgd",
+          "egd_count_eq_ngd_plus_pgd",
+          "egd_zdr_count_partition",
+          "egd_count_eq_length_minus_zdr_count",
+          "E7_egd_decomposition"
+        ]
+      },
+      "sha256": "20f46feffdd275cd080e5cd9a5c2d1ea17d324501cf1457267ea2db510c6a534"
+    }
+  ],
+  "current_contract": "20f46feffdd275cd080e5cd9a5c2d1ea17d324501cf1457267ea2db510c6a534",
+  "current_scoring": "3b472b334e04017e81e02bef0d7cd063beb71fc44648fd8cfe856fe3955cb331",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1035,
+      "original_paths": [
+        "lean4/WitnessedDifference/LggrIDecomposition.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/LggrIDecomposition.lean\",\n    \"sha256\": \"bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/LggrIDecomposition.lean\",\n      \"sha256\": \"bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 78,\n    \"size_bytes\": 3960,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 11\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+          "sha256": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/LggrIDecomposition.lean",
+            "sha256": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 78,
+          "size_bytes": 3960,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 11
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "3b472b334e04017e81e02bef0d7cd063beb71fc44648fd8cfe856fe3955cb331"
+    }
+  ]
+}
