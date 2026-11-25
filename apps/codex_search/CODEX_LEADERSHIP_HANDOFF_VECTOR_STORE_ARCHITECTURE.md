@@ -71,9 +71,9 @@ flowchart LR
 | Tier | Command / API Surface | LLM Token Cost | Best Used For | Why It Prevents Waste |
 | --- | --- | ---: | --- | --- |
 | **Tier 0** | Query `vector_store_documents.tsv` + prior `triage_ledger.jsonl` | `0` | Checking whether a paper was already reviewed and pinned | Eliminates monthly re-reading of already-triaged papers |
-| **Tier 1** | `python operations/vector_store/vector_store_workflow.py search --corpus ...` | `0` | Finding exact chunk passages and `(store_id, file_id)` pointers | Semantic retrieval without paying for model generation |
-| **Tier 2** | `python operations/vector_store/vector_store_workflow.py read --file-id ...` | `0` | Inspecting parsed text of a single candidate source before coding | Fetches 1 vetted file instead of dumping 20 docs into context |
-| **Tier 3** | `python operations/vector_store/vector_store_workflow.py astra --balanced --audit-out ...` | `~40.9k–44.0k` | Cross-referencing `omega_codex` + external literature at milestone kickoff | Saves `file_search_call.results` to audit `turnXfileY` citations; prevents blind hallucinated citations |
+| **Tier 1** | `python apps/codex_search/vector_store_workflow.py search --corpus ...` | `0` | Finding exact chunk passages and `(store_id, file_id)` pointers | Semantic retrieval without paying for model generation |
+| **Tier 2** | `python apps/codex_search/vector_store_workflow.py read --file-id ...` | `0` | Inspecting parsed text of a single candidate source before coding | Fetches 1 vetted file instead of dumping 20 docs into context |
+| **Tier 3** | `python apps/codex_search/vector_store_workflow.py astra --balanced --audit-out ...` | `~40.9k–44.0k` | Cross-referencing `omega_codex` + external literature at milestone kickoff | Saves `file_search_call.results` to audit `turnXfileY` citations; prevents blind hallucinated citations |
 
 > **Mathematics Integrity Rule:** Parsed vector-store text comes from Markdown conversions. Whenever subscripts, matrices, or diagrams affect an argument (as occurred in `LIB-001079` Table 1 vs Section 4), inspect the primary PDF or primary repository fixture alongside the host script.
 

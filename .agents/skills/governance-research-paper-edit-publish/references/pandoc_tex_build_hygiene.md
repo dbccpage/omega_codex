@@ -28,7 +28,7 @@ characters.
 
 `∖ \setminus`, `∩ \cap`, `∪ \cup`, `ε \varepsilon`, `⁻ ^-`, `↦ \mapsto`,
 `∅ \emptyset`, `⋯ \cdots`, `⊆ \subseteq`, `⊂ \subset`, `₅ _5`. The kit preamble
-(`ops/research_papers/kits/obstruction_paper_kit/obstruction_preamble.tex`) defines
+(`apps/codex_papers/kits/obstruction_paper_kit/obstruction_preamble.tex`) defines
 `\um{#1}` as `\ensuremath{#1}`. `describe_missing_glyphs()` prints the
 suggested line for each known glyph.
 

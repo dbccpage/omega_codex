@@ -1,6 +1,6 @@
 # Anomalon host instructions
 
-This is a pinned Anomalon reference snapshot. [Omega Codexâ€™s repository instructions](../AGENTS.md) govern work in this checkout. The [paper tool guide](../ops/research_papers/README.md) describes the workflows wired into Codex. The host hook definitions remain reference files.
+This is a pinned Anomalon reference snapshot. [Omega Codexâ€™s repository instructions](../AGENTS.md) govern work in this checkout. The [paper tool guide](../apps/codex_papers/README.md) describes the workflows wired into Codex. The host hook definitions remain reference files.
 
 ## Upstream workspace governance
 

@@ -5,7 +5,7 @@ Open the [wall overview](reconstruction_wall.svg), the [interactive reconstructi
 On the Floor, [DER-9167 · An edge without nodes](reconstruction_map.html#DER-9167) compares two disjoint strokes with two that share one end. The [derivation and Lean receipt](../dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md) give the terms for each comparison.
 
 To rebuild this edition and its offline ZIP from the repository root, run
-`python3 -B ops/atlas/refresh_wall_atlas.py --zip omega-codex-wall-atlas.zip`.
+`python3 -B apps/codex_search/atlas/refresh_wall_atlas.py --zip omega-codex-wall-atlas.zip`.
 Use `--revision COMMIT` to select another committed DAG edition. The build uses Python, Git, Playwright with Chromium, and Inkscape.
 
 The [cognitive-warfare archive](archive/100_cognitive_warfare/README.md) holds the paper library and its source editions. The [TFQM source guide](archive/tfqm/source_guide.md) links the integrated books to their provenance.
