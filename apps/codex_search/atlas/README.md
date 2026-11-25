@@ -4,7 +4,7 @@ Start a derivation slice from an indexed Git snapshot. The exporter reads commit
 
 ```sh
 python apps/codex_search/atlas/export_vertex_ai_markdown.py --revision HEAD
-python apps/codex_search/atlas/omega_memory.py build-db --export-dir build/omega_memory_export
+python apps/codex_search/atlas/omega_memory.py build-db --export-dir apps/codex_search
 python apps/codex_search/atlas/omega_memory.py build-packet "OWE-51 DER-52" --token-budget 3000
 ```
 
@@ -20,9 +20,12 @@ python apps/codex_search/atlas/omega_memory.py fetch-source PATH --revision COMM
 
 ```sh
 python apps/codex_search/atlas/omega_memory.py work-queue --limit 0
-python apps/codex_search/atlas/omega_memory.py work-queue --queue Q4 --limit 10
+python apps/codex_search/atlas/omega_memory.py work-queue --queue Q4 --subject 68Q45 --limit 10
+python apps/codex_search/atlas/omega_memory.py search "quotient" --subject 68Q45 --limit 8
 python apps/codex_search/atlas/omega_memory.py get-dependencies DER-52 --depth 2 --term-cluster
 ```
+
+Result cards and bounded packets include the reviewed subject classifications from [dag/taxonomy/dag_subjects.tsv](../../../dag/taxonomy/dag_subjects.tsv) (`MSC2020`, `PhySH`, `PhilPapers` codes, claim role, and descriptive slug). Pass `--subject` with a controlled code (such as `68Q45` or `03B`), vocabulary key (`quantum-channels`), or subject label to scope `search` or `work-queue`, or look up a claim by its descriptive slug with `get-result`.
 
 The work queues are disjoint. The first matching row below determines the assignment. Counts cover the entire snapshot. The limit bounds the displayed IDs in each queue.
 

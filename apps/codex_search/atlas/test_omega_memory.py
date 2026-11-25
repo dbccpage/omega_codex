@@ -642,6 +642,11 @@ class TestExporterAndResearchMemory(unittest.TestCase):
         self.assertIn("ENABLE ROW LEVEL SECURITY;", sql_text)
         self.assertIn("REVOKE ALL ON SCHEMA omega_memory FROM PUBLIC;", sql_text)
         self.assertIn("WHERE s.is_published = TRUE", sql_text)
+        alter_pos = sql_text.index("ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS primary_subject_code TEXT;")
+        fts_upgrade_pos = sql_text.index("position('primary_subject_code' IN cur_fts_expr) = 0")
+        subj_idx_pos = sql_text.index("CREATE INDEX IF NOT EXISTS idx_claim_versions_subj_code")
+        self.assertLess(alter_pos, subj_idx_pos)
+        self.assertLess(fts_upgrade_pos, subj_idx_pos)
 
         # Execute relational key + foreign-key enforcement test in SQLite with foreign_keys=ON
         conn = sqlite3.connect(":memory:")
@@ -1120,6 +1125,520 @@ class TestExporterAndResearchMemory(unittest.TestCase):
                 [c["embedding_text_sha256"] for c in chks1],
                 [c["embedding_text_sha256"] for c in chks2],
             )
+
+    def test_taxonomy_relocations_legacy_fts_migration_and_default_paths(self):
+        """Verify end-to-end:
+        1. Legacy 8-column `fts_cards` DB migrates in place to 9-column `fts_cards` while keeping prior snapshots searchable.
+        2. `dag/taxonomy/dag_subjects.tsv`, `vocabulary.json`, and `atlas_relocations.tsv` integrate into `ResultCard`,
+           `claim_subjects`, `fts_cards`, `get-result` (by descriptive slug), `search --subject`, `work-queue --subject`,
+           and bounded `build-packet` (`packet_wire_size == estimated_tokens_used <= token_budget`).
+        3. Default CLI export and DB paths resolve under `<repo_root>/apps/codex_search` and never create `<repo_root>/build`.
+        """
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            subprocess.run(["git", "init"], cwd=tmp, check=True, stdout=subprocess.DEVNULL)
+            subprocess.run(["git", "config", "user.email", "test@example.com"], cwd=tmp, check=True)
+            subprocess.run(["git", "config", "user.name", "Test"], cwd=tmp, check=True)
+
+            # 1. Seed a legacy 8-column fts_cards SQLite database at the default location `<tmp>/apps/codex_search/omega_memory.sqlite3`
+            default_dir = tmp / "apps/codex_search"
+            default_dir.mkdir(parents=True)
+            db_path = default_dir / "omega_memory.sqlite3"
+            legacy_snap = "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640"
+            legacy_card = {
+                "result_id": "DER-01",
+                "claim_version": legacy_snap,
+                "snapshot_revision": legacy_snap,
+                "code": "DER-01",
+                "title": "Legacy Primitive Difference Snapshot Card",
+                "layer": "1_TEST",
+                "bucket": "DERIVED",
+                "status_detail": "DERIVED",
+                "effective_status": "ESTABLISHED",
+                "tripartite_classification": "NON_PERFECTED",
+                "statement": "Legacy snapshot uniquequibbletoken statement.",
+                "holds_on": [],
+                "holds_on_definitions": {},
+                "defines_terms": [],
+                "discharged_by": [],
+                "incoming_dependencies": [],
+                "outgoing_dependencies": [],
+                "lean_module": None,
+                "lean_file": None,
+                "lean_theorems": [],
+                "lean_receipt": None,
+                "rust_checks": [],
+                "rust_modules": [],
+                "doc_refs": [],
+                "verification_mode": "NONE",
+                "receipt_binding_scope": "LEAN_OR_PROSE_ONLY",
+                "counterexamples_and_excluded_scope": [],
+            }
+            conn = sqlite3.connect(str(db_path))
+            conn.executescript(
+                """
+                CREATE TABLE snapshots (
+                    snapshot_revision TEXT PRIMARY KEY,
+                    declared_input_scope TEXT,
+                    total_cards INTEGER,
+                    total_sections INTEGER,
+                    total_chunks INTEGER
+                );
+                CREATE TABLE result_cards (
+                    snapshot_revision TEXT,
+                    result_id TEXT,
+                    code TEXT,
+                    title TEXT,
+                    layer TEXT,
+                    bucket TEXT,
+                    status_detail TEXT,
+                    effective_status TEXT,
+                    tripartite_classification TEXT,
+                    statement TEXT,
+                    holds_on_json TEXT,
+                    holds_on_definitions_json TEXT,
+                    defines_terms_json TEXT,
+                    discharged_by_json TEXT,
+                    incoming_dependencies_json TEXT,
+                    outgoing_dependencies_json TEXT,
+                    lean_module TEXT,
+                    lean_file TEXT,
+                    lean_theorems_json TEXT,
+                    lean_receipt TEXT,
+                    rust_checks_json TEXT,
+                    rust_modules_json TEXT,
+                    doc_refs_json TEXT,
+                    verification_mode TEXT,
+                    receipt_binding_scope TEXT,
+                    counterexamples_json TEXT,
+                    card_json TEXT,
+                    PRIMARY KEY (snapshot_revision, result_id)
+                );
+                CREATE VIRTUAL TABLE fts_cards USING fts5(
+                    snapshot_revision UNINDEXED,
+                    result_id,
+                    code,
+                    title,
+                    statement,
+                    holds_on,
+                    lean_theorems,
+                    counterexamples
+                );
+                """
+            )
+            with conn:
+                conn.execute("INSERT INTO snapshots VALUES (?, 'legacy', 1, 0, 0)", (legacy_snap,))
+                conn.execute(
+                    "INSERT INTO result_cards VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (
+                        legacy_snap,
+                        "DER-01",
+                        "DER-01",
+                        legacy_card["title"],
+                        "1_TEST",
+                        "DERIVED",
+                        "DERIVED",
+                        "ESTABLISHED",
+                        "NON_PERFECTED",
+                        legacy_card["statement"],
+                        "[]",
+                        "{}",
+                        "[]",
+                        "[]",
+                        "[]",
+                        "[]",
+                        None,
+                        None,
+                        "[]",
+                        None,
+                        "[]",
+                        "[]",
+                        "[]",
+                        "NONE",
+                        "LEAN_OR_PROSE_ONLY",
+                        "[]",
+                        json.dumps(legacy_card),
+                    ),
+                )
+                conn.execute(
+                    "INSERT INTO fts_cards VALUES (?,?,?,?,?,?,?,?)",
+                    (legacy_snap, "DER-01", "DER-01", legacy_card["title"], legacy_card["statement"], "", "", ""),
+                )
+            conn.close()
+
+            # 2. Create Git fixture with relocated atlas summary + taxonomy tables
+            relocated_md_dir = tmp / "dag/derivations/08_spine/atlas_summaries"
+            relocated_md_dir.mkdir(parents=True)
+            relocated_bytes = b"# DER-16200: Local tableau\n\nLocal tableau automata characterization.\n"
+            (relocated_md_dir / "der_16200_local_tableau.md").write_bytes(relocated_bytes)
+            relocated_git_oid = hashlib.sha1(
+                f"blob {len(relocated_bytes)}\0".encode("ascii") + relocated_bytes
+            ).hexdigest()
+
+            tampered_bytes = b"# Tampered\n\nDifferent content.\n"
+            (relocated_md_dir / "der_99999_tampered.md").write_bytes(tampered_bytes)
+
+            tax_dir = tmp / "dag/taxonomy"
+            tax_dir.mkdir(parents=True)
+            (tax_dir / "vocabulary.json").write_text(
+                json.dumps([
+                    {"key": "automata", "system": "MSC2020", "code": "68Q45", "label": "Formal languages and automata"},
+                    {"key": "logic", "system": "MSC2020", "code": "03B35", "label": "Mechanization of proofs"},
+                ]),
+                encoding="utf-8",
+            )
+            (tax_dir / "dag_subjects.tsv").write_text(
+                "dag_id\ttitle\tbucket\tstatus_detail\tdag_layer\tsource_stage\tsource_stage_context\t"
+                "supplies_terms_edges_out\tclaim_role\trole_basis\ttopic_review\tprimary\tsecondary\t"
+                "title_matches\tcode_matches\tlean_module_stem_matches\tdescriptive_slug\tmatching_subject_source\t"
+                "reviewed_against\treview_comparison\trationale\n"
+                "DER-16200\tLocal Tableau Automata\tDERIVED\tDERIVED\t8_SPINE\t\t\t0\t"
+                "characterization\tstatement-review\tstatement-reviewed\tautomata\tlogic\t"
+                "automata\t\t\tlocal-tableau\t\t\t\tFinite tableau characterization.\n"
+                "OWE-99\tOpen Proof Mechanization\tOWED\tOPEN_PROOF_OBLIGATION\t8_SPINE\t\t\t0\t"
+                "open-obligation\tstatement-review\tstatement-reviewed\tlogic\t\t"
+                "logic\t\t\topen-mechanization\t\t\t\tRemains open.\n",
+                encoding="utf-8",
+            )
+            (tax_dir / "atlas_relocations.tsv").write_text(
+                "registered_path\tcurrent_path\tmove_commit\tidentical_git_blob\n"
+                f"atlas/der_16200_local_tableau.md\tdag/derivations/08_spine/atlas_summaries/der_16200_local_tableau.md\tabc\t{relocated_git_oid}\n"
+                f"atlas/der_99999_tampered.md\tdag/derivations/08_spine/atlas_summaries/der_99999_tampered.md\tabc\t{'f' * 40}\n",
+                encoding="utf-8",
+            )
+            dag_obj = {
+                "nodes": [
+                    {
+                        "id": "DER-16200",
+                        "code": "DER-16200",
+                        "title": "Local Tableau Automata",
+                        "bucket": "DERIVED",
+                        "status_detail": "DERIVED",
+                        "layer": "8_SPINE",
+                        "statement": "Finite local tableau construction.",
+                        "holds_on": [],
+                        "defines_terms": [],
+                        "artifacts": {"doc_refs": ["atlas/der_16200_local_tableau.md"]},
+                    },
+                    {
+                        "id": "OWE-99",
+                        "code": "OWE-99",
+                        "title": "Open Proof Mechanization",
+                        "bucket": "OWED",
+                        "status_detail": "OPEN_PROOF_OBLIGATION",
+                        "layer": "8_SPINE",
+                        "statement": "Open obligation with tampered relocation reference.",
+                        "holds_on": [],
+                        "defines_terms": [],
+                        "artifacts": {"doc_refs": ["atlas/der_99999_tampered.md"]},
+                    },
+                ],
+                "edges": [],
+            }
+            (tmp / "dag/derivation_dag.json").write_text(json.dumps(dag_obj), encoding="utf-8")
+            subprocess.run(["git", "add", "dag"], cwd=tmp, check=True)
+            subprocess.run(["git", "commit", "-m", "taxonomy fixture"], cwd=tmp, check=True, stdout=subprocess.DEVNULL)
+
+            # 3. Run exporter and build-db using DEFAULT paths (no --output-dir, no --db, no --export-dir!)
+            subprocess.run(
+                [sys.executable, str(EXPORTER_SCRIPT), "--repo-root", str(tmp), "--revision", "HEAD"],
+                cwd=tmp,
+                check=True,
+                stdout=subprocess.DEVNULL,
+            )
+            from apps.codex_search.atlas.controllers import run_memory_cli
+            import io
+            from contextlib import redirect_stdout
+
+            buf = io.StringIO()
+            with redirect_stdout(buf):
+                run_memory_cli(["build-db"], repo_root=tmp)
+            build_out = json.loads(buf.getvalue())
+            self.assertEqual(Path(build_out["db_path"]), db_path.resolve())
+            self.assertFalse((tmp / "build").exists(), "Exporter/CLI must never re-create <repo_root>/build")
+
+            # 4. Verify legacy snapshot survived 8->9 column fts_cards migration and remains FTS-searchable
+            legacy_hits = memory_mod.cmd_search(db_path, "uniquequibbletoken", snapshot="d023168a7")
+            self.assertEqual(len(legacy_hits["result_card_hits"]), 1)
+            self.assertEqual(legacy_hits["result_card_hits"][0]["result_id"], "DER-01")
+
+            # 5. Verify relocation resolution (verified OID accepted, tampered OID rejected)
+            r_slug = memory_mod.cmd_get_result(db_path, "local-tableau")
+            self.assertTrue(r_slug["found"])
+            self.assertIn("descriptive_slug", r_slug["matched_via"])
+            self.assertEqual(
+                r_slug["result_card"]["evidence_state"]["existing_doc_refs"],
+                ["dag/derivations/08_spine/atlas_summaries/der_16200_local_tableau.md"],
+            )
+            r_owe = memory_mod.cmd_get_result(db_path, "OWE-99")
+            self.assertEqual(r_owe["result_card"]["evidence_state"]["existing_doc_refs"], [])
+
+            # 6. Verify subject FTS search, `--subject` filtering on search & work-queue, and packet budget wire size
+            s_code = memory_mod.cmd_search(db_path, "68Q45")
+            self.assertEqual([h["result_id"] for h in s_code["result_card_hits"]], ["DER-16200"])
+            s_wild = memory_mod.cmd_search(db_path, "*", subject="03B35")
+            self.assertEqual(sorted(h["result_id"] for h in s_wild["result_card_hits"]), ["DER-16200", "OWE-99"])
+            s_only_aut = memory_mod.cmd_search(db_path, "*", subject="68Q45")
+            self.assertEqual([h["result_id"] for h in s_only_aut["result_card_hits"]], ["DER-16200"])
+
+            wq_aut = memory_mod.cmd_work_queue(db_path, None, None, 10, subject="68Q45")
+            self.assertEqual(wq_aut["queues"]["Q3"]["count"], 1)
+            self.assertEqual(wq_aut["queues"]["Q4"]["count"], 0)
+
+            pkt = memory_mod.cmd_build_packet(db_path, "DER-16200", token_budget=3000)
+            self.assertEqual(memory_mod.packet_wire_size(pkt), pkt["estimated_tokens_used"])
+            self.assertLessEqual(pkt["estimated_tokens_used"], 3000)
+            self.assertIn("68Q45", pkt["included_result_cards"][0]["subject_taxonomy"]["primary"])
+
+    def test_subject_search_finds_qualifying_card_ranked_past_200_other_subjects(self):
+        """PR #564 review regression 1:
+        Place a qualifying card (`DER-225`, subject `68Q45`) behind >200 higher-ranked BM25 cards from
+        another subject (`03B`) and verify a small-limit filtered search (`limit=5, subject='68Q45'`) returns it.
+        """
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            db_path = tmp / "deep_subject.sqlite3"
+            exp_dir = tmp / "exp"
+            exp_dir.mkdir()
+            snap = "3333444455556666"
+
+            cards: list[dict] = []
+            for idx in range(1, 225):
+                rid = f"DER-{idx:03d}"
+                cards.append(
+                    {
+                        "result_id": rid,
+                        "claim_version": snap,
+                        "snapshot_revision": snap,
+                        "code": rid,
+                        "title": f"Logic witness card {idx}",
+                        "layer": "1_TEST",
+                        "bucket": "DERIVED",
+                        "status_detail": "DERIVED",
+                        "effective_status": "ESTABLISHED",
+                        "tripartite_classification": "NON_PERFECTED",
+                        "statement": "witness witness witness",
+                        "holds_on": [],
+                        "holds_on_definitions": {},
+                        "defines_terms": [],
+                        "discharged_by": [],
+                        "incoming_dependencies": [],
+                        "outgoing_dependencies": [],
+                        "lean_module": None,
+                        "lean_file": None,
+                        "lean_theorems": [],
+                        "lean_receipt": None,
+                        "rust_checks": [],
+                        "rust_modules": [],
+                        "doc_refs": [],
+                        "verification_mode": "NONE",
+                        "receipt_binding_scope": "LEAN_OR_PROSE_ONLY",
+                        "counterexamples_and_excluded_scope": [],
+                        "subject_taxonomy": {
+                            "topic_review": "statement-reviewed",
+                            "claim_role": "theorem",
+                            "role_basis": "statement-review",
+                            "descriptive_slug": f"logic-witness-{idx}",
+                            "primary_subject": {
+                                "key": "logic",
+                                "system": "MSC2020",
+                                "code": "03B",
+                                "label": "General logic",
+                                "role": "primary",
+                            },
+                            "secondary_subjects": [],
+                        },
+                    }
+                )
+
+            cards.append(
+                {
+                    "result_id": "DER-225",
+                    "claim_version": snap,
+                    "snapshot_revision": snap,
+                    "code": "DER-225",
+                    "title": "Deep automata card",
+                    "layer": "1_TEST",
+                    "bucket": "DERIVED",
+                    "status_detail": "DERIVED",
+                    "effective_status": "ESTABLISHED",
+                    "tripartite_classification": "NON_PERFECTED",
+                    "statement": "witness " + ("contextpadding " * 180),
+                    "holds_on": [],
+                    "holds_on_definitions": {},
+                    "defines_terms": [],
+                    "discharged_by": [],
+                    "incoming_dependencies": [],
+                    "outgoing_dependencies": [],
+                    "lean_module": None,
+                    "lean_file": None,
+                    "lean_theorems": [],
+                    "lean_receipt": None,
+                    "rust_checks": [],
+                    "rust_modules": [],
+                    "doc_refs": [],
+                    "verification_mode": "NONE",
+                    "receipt_binding_scope": "LEAN_OR_PROSE_ONLY",
+                    "counterexamples_and_excluded_scope": [],
+                    "subject_taxonomy": {
+                        "topic_review": "statement-reviewed",
+                        "claim_role": "characterization",
+                        "role_basis": "statement-review",
+                        "descriptive_slug": "deep-automata-witness",
+                        "primary_subject": {
+                            "key": "automata",
+                            "system": "MSC2020",
+                            "code": "68Q45",
+                            "label": "Formal languages and automata",
+                            "role": "primary",
+                        },
+                        "secondary_subjects": [],
+                    },
+                }
+            )
+
+            cards_raw = "".join(json.dumps(c) + "\n" for c in cards).encode("utf-8")
+            (exp_dir / "result_cards.jsonl").write_bytes(cards_raw)
+            (exp_dir / "vertex_ai_sections.jsonl").write_bytes(b"")
+            (exp_dir / "vertex_ai_chunks.jsonl").write_bytes(b"")
+            (exp_dir / "vertex_ai_manifest.jsonl").write_bytes(b"")
+            (exp_dir / "export_summary.json").write_text(
+                json.dumps(
+                    {
+                        "snapshot_revision": snap,
+                        "declared_input_scope": "test",
+                        "total_result_cards": len(cards),
+                        "total_exported_sections": 0,
+                        "total_exported_chunks": 0,
+                        "manifest_rows": 0,
+                        "result_cards_jsonl_sha256": hashlib.sha256(cards_raw).hexdigest(),
+                        "sections_jsonl_sha256": hashlib.sha256(b"").hexdigest(),
+                        "chunks_jsonl_sha256": hashlib.sha256(b"").hexdigest(),
+                        "manifest_jsonl_sha256": hashlib.sha256(b"").hexdigest(),
+                    }
+                ),
+                encoding="utf-8",
+            )
+            memory_mod.cmd_build_db(exp_dir, db_path)
+
+            unfiltered_top_210 = memory_mod.cmd_search(db_path, "witness", limit=210)
+            self.assertNotIn(
+                "DER-225",
+                [h["result_id"] for h in unfiltered_top_210["result_card_hits"]],
+                "DER-225 must rank past global position 210 so the regression genuinely tests >200 overfetch",
+            )
+
+            filtered_small = memory_mod.cmd_search(db_path, "witness", limit=5, subject="68Q45")
+            self.assertEqual([h["result_id"] for h in filtered_small["result_card_hits"]], ["DER-225"])
+
+            filtered_one = memory_mod.cmd_search(db_path, "witness", limit=1, subject="68Q45")
+            self.assertEqual([h["result_id"] for h in filtered_one["result_card_hits"]], ["DER-225"])
+
+    def test_export_snapshot_rejects_blank_or_missing_relocation_hash_end_to_end(self):
+        """PR #564 review regression 2:
+        Exercise `ExportSnapshotUseCase` with `FileSystemExportBundleWriter` when `atlas_relocations.tsv`
+        has (a) a blank `identical_git_blob` and (b) no `identical_git_blob` column. Neither case may
+        resolve `existing_doc_refs`, emit `reported_by_source`, assign document ownership, or attach an
+        `asserted_section` source pointer on `dag/derivations/unrelated.md`.
+        """
+        from apps.codex_search.atlas.infrastructure import FileSystemExportBundleWriter
+        from apps.codex_search.atlas.use_cases import ExportSnapshotUseCase
+
+        class DummyGit:
+            pass
+
+        unrelated_bytes = b"# Unrelated Note\n\nCompletely unrelated prose naming no claim identifier.\n"
+        unrelated_oid = hashlib.sha1(
+            f"blob {len(unrelated_bytes)}\0".encode("ascii") + unrelated_bytes
+        ).hexdigest().encode("ascii")
+        dag_bytes = json.dumps(
+            {
+                "nodes": [
+                    {
+                        "id": "DER-01",
+                        "code": "DER-01",
+                        "title": "Claim citing absent relocated path",
+                        "bucket": "DERIVED",
+                        "status_detail": "DERIVED",
+                        "layer": "1_TEST",
+                        "statement": "Test claim.",
+                        "holds_on": [],
+                        "defines_terms": [],
+                        "artifacts": {"doc_refs": ["atlas/missing.md"]},
+                    }
+                ],
+                "edges": [],
+            }
+        ).encode("utf-8")
+        dag_oid = hashlib.sha1(f"blob {len(dag_bytes)}\0".encode("ascii") + dag_bytes).hexdigest().encode("ascii")
+
+        cases = {
+            "blank_hash": (
+                "registered_path\tcurrent_path\tmove_commit\tidentical_git_blob\n"
+                "atlas/missing.md\tdag/derivations/unrelated.md\tabc123\t\n"
+            ),
+            "missing_hash_column": (
+                "registered_path\tcurrent_path\tmove_commit\n"
+                "atlas/missing.md\tdag/derivations/unrelated.md\tabc123\n"
+            ),
+        }
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp = Path(tmpdir)
+            use_case = ExportSnapshotUseCase(DummyGit(), FileSystemExportBundleWriter())
+            for label, tsv_text in cases.items():
+                with self.subTest(case=label):
+                    tsv_bytes = tsv_text.encode("utf-8")
+                    tsv_oid = hashlib.sha1(
+                        f"blob {len(tsv_bytes)}\0".encode("ascii") + tsv_bytes
+                    ).hexdigest().encode("ascii")
+                    files = {
+                        "dag/derivation_dag.json": dag_bytes,
+                        "dag/derivations/unrelated.md": unrelated_bytes,
+                        "dag/taxonomy/atlas_relocations.tsv": tsv_bytes,
+                    }
+                    blobs = {
+                        "dag/derivation_dag.json": dag_oid,
+                        "dag/derivations/unrelated.md": unrelated_oid,
+                        "dag/taxonomy/atlas_relocations.tsv": tsv_oid,
+                    }
+                    out_dir = tmp / label
+                    res = use_case.export_from_blobs(
+                        commit_sha="4444555566667777",
+                        blobs=blobs,
+                        read_blob=files.__getitem__,
+                        out_dir=out_dir,
+                    )
+                    self.assertTrue(res.is_ok)
+
+                    cards = [
+                        json.loads(line)
+                        for line in (out_dir / "result_cards.jsonl").read_text(encoding="utf-8").splitlines()
+                    ]
+                    self.assertEqual(len(cards), 1)
+                    card = cards[0]
+                    self.assertEqual(card["evidence_state"]["existing_doc_refs"], [])
+                    self.assertFalse(card["evidence_state"]["prose_referenced"])
+                    self.assertNotIn("reported_by_source", card["verification_types"])
+                    self.assertEqual(
+                        [sp for sp in card["source_spans"] if sp["source_path"] == "dag/derivations/unrelated.md"],
+                        [],
+                    )
+
+                    manifest = [
+                        json.loads(line)
+                        for line in (out_dir / "vertex_ai_manifest.jsonl").read_text(encoding="utf-8").splitlines()
+                    ]
+                    unrelated_man = next(m for m in manifest if m["path"] == "dag/derivations/unrelated.md")
+                    self.assertEqual(unrelated_man["owners"], [])
+
+                    sections = [
+                        json.loads(line)
+                        for line in (out_dir / "vertex_ai_sections.jsonl").read_text(encoding="utf-8").splitlines()
+                    ]
+                    self.assertEqual(len(sections), 1)
+                    self.assertEqual(sections[0]["asserted_claims"], [])
+                    self.assertEqual(sections[0]["document_owner_claims"], [])
 
 
 if __name__ == "__main__":

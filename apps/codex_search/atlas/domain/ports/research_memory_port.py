@@ -69,6 +69,7 @@ class ResearchMemoryStorePort(Protocol):
         limit: int = 10,
         snapshot: str | None = None,
         include_historical: bool = False,
+        subject: str | None = None,
     ) -> Result[dict[str, Any], Refusal]:
         """Execute combined exact lookup + FTS5 BM25 search over cards and chunks."""
         ...

@@ -87,9 +87,14 @@ CREATE TABLE IF NOT EXISTS omega_memory.claim_versions (
     doc_refs TEXT[] NOT NULL DEFAULT '{}',
     receipt_binding_scope TEXT NOT NULL,
     counterexamples TEXT[] NOT NULL DEFAULT '{}',
+    primary_subject_key TEXT,
+    primary_subject_code TEXT,
+    claim_role TEXT,
+    descriptive_slug TEXT,
+    subject_taxonomy JSONB,
     content_sha256 TEXT NOT NULL,
     fts_doc TSVECTOR GENERATED ALWAYS AS (
-        setweight(to_tsvector('english', coalesce(claim_id, '') || ' ' || coalesce(code, '')), 'A') ||
+        setweight(to_tsvector('english', coalesce(claim_id, '') || ' ' || coalesce(code, '') || ' ' || coalesce(primary_subject_code, '') || ' ' || coalesce(descriptive_slug, '')), 'A') ||
         setweight(to_tsvector('english', coalesce(title, '')), 'A') ||
         setweight(to_tsvector('english', coalesce(statement, '')), 'B')
     ) STORED,
@@ -97,9 +102,80 @@ CREATE TABLE IF NOT EXISTS omega_memory.claim_versions (
     PRIMARY KEY (claim_id, claim_version)
 );
 
+-- Idempotent upgrade migration for existing PostgreSQL / Supabase deployments created before subject taxonomy:
+-- `CREATE TABLE IF NOT EXISTS` leaves an existing `claim_versions` relation unchanged, so add missing columns
+-- and refresh `fts_doc` before creating indexes that reference `primary_subject_code` or `fts_doc`.
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS primary_subject_key TEXT;
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS primary_subject_code TEXT;
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS claim_role TEXT;
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS descriptive_slug TEXT;
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS subject_taxonomy JSONB;
+
+DO $$
+DECLARE
+    has_fts_col BOOLEAN;
+    cur_fts_expr TEXT;
+BEGIN
+    SELECT EXISTS (
+        SELECT 1
+          FROM pg_attribute a
+          JOIN pg_class c ON c.oid = a.attrelid
+          JOIN pg_namespace n ON n.oid = c.relnamespace
+         WHERE n.nspname = 'omega_memory'
+           AND c.relname = 'claim_versions'
+           AND a.attname = 'fts_doc'
+           AND NOT a.attisdropped
+    ) INTO has_fts_col;
+
+    IF has_fts_col THEN
+        SELECT pg_get_expr(d.adbin, d.adrelid)
+          INTO cur_fts_expr
+          FROM pg_attribute a
+          JOIN pg_attrdef d ON d.adrelid = a.attrelid AND d.adnum = a.attnum
+          JOIN pg_class c ON c.oid = a.attrelid
+          JOIN pg_namespace n ON n.oid = c.relnamespace
+         WHERE n.nspname = 'omega_memory'
+           AND c.relname = 'claim_versions'
+           AND a.attname = 'fts_doc'
+           AND NOT a.attisdropped;
+
+        IF cur_fts_expr IS NULL OR position('primary_subject_code' IN cur_fts_expr) = 0 THEN
+            ALTER TABLE omega_memory.claim_versions DROP COLUMN fts_doc;
+            has_fts_col := FALSE;
+        END IF;
+    END IF;
+
+    IF NOT has_fts_col THEN
+        ALTER TABLE omega_memory.claim_versions ADD COLUMN fts_doc TSVECTOR GENERATED ALWAYS AS (
+            setweight(to_tsvector('english', coalesce(claim_id, '') || ' ' || coalesce(code, '') || ' ' || coalesce(primary_subject_code, '') || ' ' || coalesce(descriptive_slug, '')), 'A') ||
+            setweight(to_tsvector('english', coalesce(title, '')), 'A') ||
+            setweight(to_tsvector('english', coalesce(statement, '')), 'B')
+        ) STORED;
+    END IF;
+END
+$$;
+
 CREATE INDEX IF NOT EXISTS idx_claim_versions_fts ON omega_memory.claim_versions USING GIN (fts_doc);
 CREATE INDEX IF NOT EXISTS idx_claim_versions_status ON omega_memory.claim_versions (effective_status);
 CREATE INDEX IF NOT EXISTS idx_claim_versions_ver_types ON omega_memory.claim_versions USING GIN (verification_types);
+CREATE INDEX IF NOT EXISTS idx_claim_versions_subj_code ON omega_memory.claim_versions (primary_subject_code);
+
+-- 4a. Controlled Subject Classifications (MSC2020, APS PhySH, PhilPapers)
+CREATE TABLE IF NOT EXISTS omega_memory.claim_subjects (
+    claim_id TEXT NOT NULL,
+    claim_version TEXT NOT NULL,
+    subject_role TEXT NOT NULL, -- 'primary' or 'secondary'
+    subject_key TEXT NOT NULL,
+    subject_system TEXT NOT NULL,
+    subject_code TEXT NOT NULL,
+    subject_label TEXT NOT NULL,
+    PRIMARY KEY (claim_id, claim_version, subject_role, subject_key),
+    FOREIGN KEY (claim_id, claim_version)
+        REFERENCES omega_memory.claim_versions(claim_id, claim_version) ON DELETE CASCADE
+);
+
+CREATE INDEX IF NOT EXISTS idx_claim_subjects_key ON omega_memory.claim_subjects (subject_key, claim_version);
+CREATE INDEX IF NOT EXISTS idx_claim_subjects_code ON omega_memory.claim_subjects (subject_code, claim_version);
 
 -- 4b. Versioned Claim-to-Term Bindings (Referential integrity between claim_versions and term_versions)
 CREATE TABLE IF NOT EXISTS omega_memory.claim_version_terms (
@@ -370,6 +446,7 @@ ALTER TABLE omega_memory.snapshots ENABLE ROW LEVEL SECURITY;
 ALTER TABLE omega_memory.storage_objects ENABLE ROW LEVEL SECURITY;
 ALTER TABLE omega_memory.term_versions ENABLE ROW LEVEL SECURITY;
 ALTER TABLE omega_memory.claim_versions ENABLE ROW LEVEL SECURITY;
+ALTER TABLE omega_memory.claim_subjects ENABLE ROW LEVEL SECURITY;
 ALTER TABLE omega_memory.claim_version_terms ENABLE ROW LEVEL SECURITY;
 ALTER TABLE omega_memory.inference_steps ENABLE ROW LEVEL SECURITY;
 ALTER TABLE omega_memory.step_premises ENABLE ROW LEVEL SECURITY;
@@ -389,6 +466,7 @@ BEGIN
             'storage_objects',
             'term_versions',
             'claim_versions',
+            'claim_subjects',
             'claim_version_terms',
             'inference_steps',
             'step_premises',

@@ -5,8 +5,11 @@ from __future__ import annotations
 from contextlib import nullcontext
 import hashlib
 import json
+from pathlib import Path
 import unittest
 
+from apps.codex_search.atlas.controllers import AtlasContainer, build_exporter_parser, build_memory_parser
+from apps.codex_search.atlas.domain.models import ResultCard
 from apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal
 from apps.codex_search.atlas.use_cases import (
     BuildPacketUseCase,
@@ -15,6 +18,7 @@ from apps.codex_search.atlas.use_cases import (
     GetTermClusterUseCase,
     OpenAIInventoryUseCase,
     OpenAISearchUseCase,
+    SearchMemoryUseCase,
     WorkQueueUseCase,
 )
 
@@ -121,30 +125,41 @@ class FakeMemoryStore:
         del snapshot, source_path
         return Ok((self.snapshot, self.claim_sections))
 
-    def search(self, query: str, limit: int = 10, snapshot=None, include_historical: bool = False):
+    def search(
+        self,
+        query: str,
+        limit: int = 10,
+        snapshot=None,
+        include_historical: bool = False,
+        subject: str | None = None,
+    ):
         del limit, snapshot, include_historical
         exact = []
         for tok in query.split():
             if tok.upper() in self.cards:
+                card = self.cards[tok.upper()]
+                if not ResultCard.from_dict(card).matches_subject(subject):
+                    continue
                 exact.append(
                     {
                         "found": True,
                         "matched_via": "result_id",
-                        "result_card": self.cards[tok.upper()],
+                        "result_card": card,
                         "discharging_results": [],
                     }
                 )
-        return Ok(
-            {
-                "query": query,
-                "fts_query": query,
-                "snapshot_revision": self.snapshot,
-                "include_historical": False,
-                "exact_matches": exact,
-                "result_card_hits": [],
-                "chunk_hits": [],
-            }
-        )
+        out = {
+            "query": query,
+            "fts_query": query,
+            "snapshot_revision": self.snapshot,
+            "include_historical": False,
+            "exact_matches": exact,
+            "result_card_hits": [],
+            "chunk_hits": [],
+        }
+        if subject is not None:
+            out["subject_filter"] = subject
+        return Ok(out)
 
 
 class FakeOpenAIPort:
@@ -253,6 +268,62 @@ class UseCaseRopTests(unittest.TestCase):
 
         checked = CheckCardUseCase(store, git).execute("OWE-51", "dag/derivations/test.md", None).unwrap()
         self.assertEqual(len(checked["fields"]), 5)
+
+    def test_work_queue_and_search_subject_filter_and_default_paths(self) -> None:
+        c_aut = _sample_card("OWE-51")
+        c_aut["primary_subject_code"] = "68Q45"
+        c_aut["descriptive_slug"] = "turing-bridge"
+        c_aut["subject_taxonomy"] = {
+            "topic_review": "statement-reviewed",
+            "claim_role": "open-obligation",
+            "role_basis": "statement-review",
+            "descriptive_slug": "turing-bridge",
+            "primary_subject": {
+                "key": "automata",
+                "system": "MSC2020",
+                "code": "68Q45",
+                "label": "Formal languages and automata",
+                "role": "primary",
+            },
+            "secondary_subjects": [],
+        }
+        c_other = _sample_card("OWE-52")
+        c_other["subject_taxonomy"] = {
+            "topic_review": "statement-reviewed",
+            "claim_role": "open-obligation",
+            "role_basis": "statement-review",
+            "descriptive_slug": "other-claim",
+            "primary_subject": {
+                "key": "logic",
+                "system": "MSC2020",
+                "code": "03B",
+                "label": "General logic",
+                "role": "primary",
+            },
+            "secondary_subjects": [],
+        }
+        store = FakeMemoryStore("aaaa1111", {"OWE-51": c_aut, "OWE-52": c_other}, {})
+        wq = WorkQueueUseCase(store).execute(None, "Q4", 10, subject="68Q45").unwrap()
+        self.assertEqual(wq["subject_filter"], "68Q45")
+        self.assertEqual(wq["queues"]["Q4"]["count"], 1)
+        self.assertEqual(wq["queues"]["Q4"]["items"][0]["result_id"], "OWE-51")
+        self.assertEqual(wq["queues"]["Q4"]["items"][0]["primary_subject_code"], "68Q45")
+
+        srch = SearchMemoryUseCase(store).execute("OWE-51 OWE-52", subject="68Q45").unwrap()
+        self.assertEqual([m["result_card"]["result_id"] for m in srch["exact_matches"]], ["OWE-51"])
+
+        pkt = BuildPacketUseCase(store).execute("OWE-51", token_budget=3000, max_budget=4000).unwrap()
+        self.assertIn("subject_taxonomy", pkt.included_result_cards[0])
+        self.assertIn("68Q45", pkt.included_result_cards[0]["subject_taxonomy"]["primary"])
+
+        fake_root = Path("/tmp/omega_repo_check")
+        container = AtlasContainer(repo_root=fake_root)
+        self.assertEqual(container.db_path, fake_root.resolve() / "apps" / "codex_search" / "omega_memory.sqlite3")
+        mem_parser = build_memory_parser(default_db=container.db_path)
+        parsed_build = mem_parser.parse_args(["build-db"])
+        self.assertEqual(Path(parsed_build.export_dir), fake_root.resolve() / "apps" / "codex_search")
+        exp_parser = build_exporter_parser()
+        self.assertNotIn("build/omega_memory_export", exp_parser.format_help())
 
 
 if __name__ == "__main__":

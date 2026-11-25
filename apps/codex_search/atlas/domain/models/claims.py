@@ -114,6 +114,152 @@ class MotivationLink:
 
 
 @dataclass(frozen=True)
+class SubjectEntry:
+    """Controlled subject classification entry (MSC2020, PhySH, or PhilPapers)."""
+
+    key: str
+    system: str
+    code: str
+    label: str
+    role: str = "primary"
+
+    @property
+    def display(self) -> str:
+        return f"{self.system} {self.code}".strip()
+
+    def to_dict(self) -> dict[str, str]:
+        return {
+            "key": self.key,
+            "system": self.system,
+            "code": self.code,
+            "label": self.label,
+            "role": self.role,
+        }
+
+    @classmethod
+    def from_dict(cls, data: dict[str, Any]) -> "SubjectEntry":
+        return cls(
+            key=str(data.get("key", "")),
+            system=str(data.get("system", "")),
+            code=str(data.get("code", "")),
+            label=str(data.get("label", "")),
+            role=str(data.get("role", "primary")),
+        )
+
+
+@dataclass(frozen=True)
+class SubjectClassification:
+    """Reviewed subject taxonomy record bound to a canonical DAG claim."""
+
+    topic_review: str
+    claim_role: str
+    role_basis: str
+    descriptive_slug: str
+    primary_subject: SubjectEntry | None
+    secondary_subjects: tuple[SubjectEntry, ...] = ()
+    source_stage_context: str = ""
+    matching_subject_source: str = ""
+    reviewed_against: str = ""
+    review_comparison: str = ""
+    rationale: str = ""
+
+    def all_subjects(self) -> tuple[SubjectEntry, ...]:
+        head = (self.primary_subject,) if self.primary_subject is not None else ()
+        return head + self.secondary_subjects
+
+    def to_dict(self) -> dict[str, Any]:
+        return {
+            "topic_review": self.topic_review,
+            "claim_role": self.claim_role,
+            "role_basis": self.role_basis,
+            "descriptive_slug": self.descriptive_slug,
+            "primary_subject": self.primary_subject.to_dict() if self.primary_subject is not None else None,
+            "secondary_subjects": [s.to_dict() for s in self.secondary_subjects],
+            "source_stage_context": self.source_stage_context,
+            "matching_subject_source": self.matching_subject_source,
+            "reviewed_against": self.reviewed_against,
+            "review_comparison": self.review_comparison,
+            "rationale": self.rationale,
+        }
+
+    @classmethod
+    def from_dict(cls, data: dict[str, Any]) -> "SubjectClassification":
+        prim_raw = data.get("primary_subject")
+        prim = SubjectEntry.from_dict(prim_raw) if isinstance(prim_raw, dict) else None
+        sec_raw = data.get("secondary_subjects") or ()
+        secs = tuple(SubjectEntry.from_dict(s) for s in sec_raw if isinstance(s, dict))
+        return cls(
+            topic_review=str(data.get("topic_review", "")),
+            claim_role=str(data.get("claim_role", "")),
+            role_basis=str(data.get("role_basis", "")),
+            descriptive_slug=str(data.get("descriptive_slug", "")),
+            primary_subject=prim,
+            secondary_subjects=secs,
+            source_stage_context=str(data.get("source_stage_context", "")),
+            matching_subject_source=str(data.get("matching_subject_source", "")),
+            reviewed_against=str(data.get("reviewed_against", "")),
+            review_comparison=str(data.get("review_comparison", "")),
+            rationale=str(data.get("rationale", "")),
+        )
+
+    def compact_dict(self) -> dict[str, Any]:
+        out: dict[str, Any] = {
+            "topic_review": self.topic_review,
+            "claim_role": self.claim_role,
+        }
+        if self.descriptive_slug:
+            out["descriptive_slug"] = self.descriptive_slug
+        if self.primary_subject is not None:
+            out["primary"] = (
+                f"{self.primary_subject.system} {self.primary_subject.code}: "
+                f"{self.primary_subject.label} ({self.primary_subject.key})"
+            )
+        if self.secondary_subjects:
+            out["secondary"] = [
+                f"{s.system} {s.code}: {s.label} ({s.key})" for s in self.secondary_subjects
+            ]
+        if self.rationale:
+            out["rationale"] = self.rationale
+        return out
+
+    def fts_text(self) -> str:
+        parts: list[str] = []
+        if self.descriptive_slug:
+            parts.append(self.descriptive_slug)
+            parts.append(self.descriptive_slug.replace("-", " "))
+        if self.claim_role:
+            parts.append(self.claim_role.replace("-", " "))
+        for subj in self.all_subjects():
+            for piece in (subj.key, subj.key.replace("-", " "), subj.system, subj.code, subj.label):
+                if piece and piece not in parts:
+                    parts.append(piece)
+        return " ".join(parts)
+
+    def matches_subject(self, subject_filter: str) -> bool:
+        needle = subject_filter.strip().lower()
+        if not needle:
+            return True
+        if self.descriptive_slug and self.descriptive_slug.lower() == needle:
+            return True
+        for subj in self.all_subjects():
+            code_low = subj.code.lower()
+            if (
+                subj.key.lower() == needle
+                or code_low == needle
+                or subj.display.lower() == needle
+                or needle in subj.label.lower()
+                or (
+                    subj.system == "MSC2020"
+                    and len(needle) >= 2
+                    and needle[0].isdigit()
+                    and code_low.startswith(needle)
+                )
+            ):
+                return True
+        return False
+
+
+@dataclass(frozen=True)
 class ResultCard:
     """Layer-2 Result Card aggregate root holding contract, evidence, steps, and pointers."""
 
@@ -141,6 +287,19 @@ class ResultCard:
         if not isinstance(raw, dict):
             return None
         return EvidenceState.from_dict(raw)
+
+    @property
+    def subject_taxonomy(self) -> SubjectClassification | None:
+        raw = self.payload.get("subject_taxonomy")
+        if not isinstance(raw, dict):
+            return None
+        return SubjectClassification.from_dict(raw)
+
+    def matches_subject(self, subject_filter: str | None) -> bool:
+        if not subject_filter or not subject_filter.strip():
+            return True
+        tax = self.subject_taxonomy
+        return tax.matches_subject(subject_filter) if tax is not None else False
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> "ResultCard":

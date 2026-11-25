@@ -11,6 +11,7 @@ from ..models import (
     BudgetStatus,
     EvidencePacket,
     ResultCard,
+    SubjectClassification,
     TokenBudget,
     estimate_tokens,
     packet_wire_size,
@@ -149,6 +150,10 @@ def assemble_evidence_packet(
             "negative_witnesses": c.get("negative_witnesses", []),
             "counterexamples_and_excluded_scope": c["counterexamples_and_excluded_scope"],
         }
+        raw_tax = c.get("subject_taxonomy")
+        compact_tax = SubjectClassification.from_dict(raw_tax).compact_dict() if isinstance(raw_tax, dict) else None
+        if compact_tax is not None:
+            compact_card["subject_taxonomy"] = compact_tax
 
         new_terms = dict(included_terms)
         for t, defs in c.get("holds_on_definitions", {}).items():
@@ -194,6 +199,14 @@ def assemble_evidence_packet(
             }
             compact_card["source_spans"] = compact_card["source_spans"][:1]
             compact_card["packet_detail"] = "claim_terms_and_typed_links"
+            if compact_tax is not None:
+                minimal_tax = {
+                    k: compact_tax[k]
+                    for k in ("topic_review", "claim_role", "descriptive_slug", "primary")
+                    if k in compact_tax
+                }
+                if minimal_tax:
+                    compact_card["subject_taxonomy"] = minimal_tax
             new_terms = dict(included_terms)
             for term, definitions in c.get("holds_on_definitions", {}).items():
                 if term in new_terms:
@@ -400,7 +413,7 @@ def assemble_evidence_packet(
         missing_evidence_warnings,
         omitted_by_budget,
         prelim_status.value,
-        0,
+        token_budget,
     )
     final_tokens = packet_wire_size(final_pkt)
 
@@ -414,7 +427,7 @@ def assemble_evidence_packet(
             missing_evidence_warnings,
             omitted_by_budget,
             prelim_status.value,
-            0,
+            token_budget,
         )
         final_tokens = packet_wire_size(final_pkt)
 
@@ -440,12 +453,27 @@ def assemble_evidence_packet(
             missing_evidence_warnings,
             omitted_by_budget,
             prelim_status.value,
-            0,
+            token_budget,
+        )
+        final_tokens = packet_wire_size(final_pkt)
+
+    if final_tokens <= token_budget:
+        final_pkt = render_packet(
+            included_cards,
+            included_terms,
+            included_dependencies,
+            included_passages,
+            missing_evidence_warnings,
+            omitted_by_budget,
+            prelim_status.value,
+            final_tokens,
         )
         final_tokens = packet_wire_size(final_pkt)
 
     if final_tokens > token_budget:
-        final_pkt = render_packet([], {}, [], [], [], [], BudgetStatus.INSUFFICIENT_CONTEXT_BUDGET.value, 0)
+        final_pkt = render_packet([], {}, [], [], [], [], BudgetStatus.INSUFFICIENT_CONTEXT_BUDGET.value, token_budget)
+        final_tokens = packet_wire_size(final_pkt)
+        final_pkt = render_packet([], {}, [], [], [], [], BudgetStatus.INSUFFICIENT_CONTEXT_BUDGET.value, final_tokens)
         final_tokens = packet_wire_size(final_pkt)
         if final_tokens > token_budget:
             return Err(

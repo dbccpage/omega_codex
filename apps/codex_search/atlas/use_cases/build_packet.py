@@ -96,7 +96,12 @@ class BuildPacketUseCase:
                 (card, reason) for card, reason in candidate_cards if reason.startswith(("exact_match", "discharges "))
             ]
         requested_docs = {
-            path for match in search_res["exact_matches"] for path in match["result_card"].get("doc_refs", [])
+            path
+            for match in search_res["exact_matches"]
+            for path in (
+                *(match["result_card"].get("doc_refs") or ()),
+                *((match["result_card"].get("evidence_state") or {}).get("existing_doc_refs") or ()),
+            )
         }
         requested_ids = {match["result_card"]["result_id"] for match in search_res["exact_matches"]}
 

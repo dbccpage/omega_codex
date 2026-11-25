@@ -52,7 +52,7 @@ class AtlasContainer:
         self.db_path = (
             Path(db_path).resolve()
             if db_path is not None
-            else self.repo_root / "build" / "omega_memory_export" / "omega_memory.sqlite3"
+            else self.repo_root / "apps" / "codex_search" / "omega_memory.sqlite3"
         )
         self.fs = LocalFileSystemAdapter()
         self.git = SubprocessGitRepository(self.repo_root)

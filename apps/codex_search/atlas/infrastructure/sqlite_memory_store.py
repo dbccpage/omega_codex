@@ -9,9 +9,21 @@ import re
 import sqlite3
 from typing import Any, Callable, Iterable
 
-from apps.codex_search.atlas.domain.models import ExportSummary, SnapshotRevision
+from apps.codex_search.atlas.domain.models import (
+    ExportSummary,
+    ResultCard,
+    SnapshotRevision,
+    SubjectClassification,
+)
 from apps.codex_search.atlas.domain.rop import AtlasErrorCode, Err, Ok, Refusal, Result
 from apps.codex_search.atlas.domain.services import sanitize_fts_query
+
+
+def _card_subjects_fts_text(c: dict[str, Any]) -> str:
+    raw_tax = c.get("subject_taxonomy")
+    if isinstance(raw_tax, dict):
+        return SubjectClassification.from_dict(raw_tax).fts_text()
+    return ""
 
 
 def init_db(conn: sqlite3.Connection) -> None:
@@ -55,6 +67,12 @@ def init_db(conn: sqlite3.Connection) -> None:
             receipt_binding_scope TEXT,
             counterexamples_json TEXT,
             card_json TEXT,
+            primary_subject_key TEXT DEFAULT '',
+            primary_subject_code TEXT DEFAULT '',
+            claim_role TEXT DEFAULT '',
+            descriptive_slug TEXT DEFAULT '',
+            topic_review TEXT DEFAULT '',
+            subjects_json TEXT DEFAULT '[]',
             PRIMARY KEY (snapshot_revision, result_id)
         );
 
@@ -62,6 +80,19 @@ def init_db(conn: sqlite3.Connection) -> None:
         CREATE INDEX IF NOT EXISTS idx_cards_code ON result_cards(code);
         CREATE INDEX IF NOT EXISTS idx_cards_lean_module ON result_cards(lean_module);
         CREATE INDEX IF NOT EXISTS idx_cards_effective_status ON result_cards(effective_status);
+
+        CREATE TABLE IF NOT EXISTS claim_subjects (
+            snapshot_revision TEXT,
+            result_id TEXT,
+            subject_role TEXT,
+            subject_key TEXT,
+            subject_system TEXT,
+            subject_code TEXT,
+            subject_label TEXT
+        );
+        CREATE INDEX IF NOT EXISTS idx_claim_subj_key ON claim_subjects(subject_key);
+        CREATE INDEX IF NOT EXISTS idx_claim_subj_code ON claim_subjects(subject_code);
+        CREATE INDEX IF NOT EXISTS idx_claim_subj_rid ON claim_subjects(result_id);
 
         CREATE TABLE IF NOT EXISTS claim_theorems (
             snapshot_revision TEXT,
@@ -185,7 +216,8 @@ def init_db(conn: sqlite3.Connection) -> None:
             statement,
             holds_on,
             lean_theorems,
-            counterexamples
+            counterexamples,
+            subjects
         );
 
         CREATE VIRTUAL TABLE IF NOT EXISTS fts_chunks USING fts5(
@@ -203,9 +235,60 @@ def init_db(conn: sqlite3.Connection) -> None:
         );
         """
     )
-    cols = [r[1] for r in conn.execute("PRAGMA table_info(inference_steps)").fetchall()]
-    if "grouping_origin" not in cols:
-        conn.execute("ALTER TABLE inference_steps ADD COLUMN grouping_origin TEXT DEFAULT 'structural_dag_inferred'")
+    with conn:
+        cols = [r[1] for r in conn.execute("PRAGMA table_info(inference_steps)").fetchall()]
+        if "grouping_origin" not in cols:
+            conn.execute("ALTER TABLE inference_steps ADD COLUMN grouping_origin TEXT DEFAULT 'structural_dag_inferred'")
+
+        rc_cols = {r[1] for r in conn.execute("PRAGMA table_info(result_cards)").fetchall()}
+        for col_name, col_ddl in (
+            ("primary_subject_key", "TEXT DEFAULT ''"),
+            ("primary_subject_code", "TEXT DEFAULT ''"),
+            ("claim_role", "TEXT DEFAULT ''"),
+            ("descriptive_slug", "TEXT DEFAULT ''"),
+            ("topic_review", "TEXT DEFAULT ''"),
+            ("subjects_json", "TEXT DEFAULT '[]'"),
+        ):
+            if col_name not in rc_cols:
+                conn.execute(f"ALTER TABLE result_cards ADD COLUMN {col_name} {col_ddl}")
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_cards_primary_subject_key ON result_cards(primary_subject_key)")
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_cards_primary_subject_code ON result_cards(primary_subject_code)")
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_cards_descriptive_slug ON result_cards(descriptive_slug)")
+
+        fts_cols = [r[1] for r in conn.execute("PRAGMA table_info(fts_cards)").fetchall()]
+        if "subjects" not in fts_cols:
+            conn.execute("DROP TABLE IF EXISTS fts_cards")
+            conn.execute(
+                """
+                CREATE VIRTUAL TABLE fts_cards USING fts5(
+                    snapshot_revision UNINDEXED,
+                    result_id,
+                    code,
+                    title,
+                    statement,
+                    holds_on,
+                    lean_theorems,
+                    counterexamples,
+                    subjects
+                )
+                """
+            )
+            for snap_val, raw_card in conn.execute("SELECT snapshot_revision, card_json FROM result_cards").fetchall():
+                c_obj = json.loads(raw_card)
+                conn.execute(
+                    "INSERT INTO fts_cards VALUES (?,?,?,?,?,?,?,?,?)",
+                    (
+                        snap_val,
+                        c_obj["result_id"],
+                        c_obj.get("code", ""),
+                        c_obj.get("title", ""),
+                        c_obj.get("statement", ""),
+                        " ".join(c_obj.get("holds_on", [])),
+                        " ".join(c_obj.get("lean_theorems", [])),
+                        " ".join(c_obj.get("counterexamples_and_excluded_scope", [])),
+                        _card_subjects_fts_text(c_obj),
+                    ),
+                )
 
 
 def resolve_snapshot_on_conn(conn: sqlite3.Connection, requested: str | None = None) -> Result[str, Refusal]:
@@ -263,6 +346,7 @@ class SqliteResearchMemoryStore:
                 for tbl in (
                     "snapshots",
                     "result_cards",
+                    "claim_subjects",
                     "claim_theorems",
                     "claim_dependencies",
                     "inference_steps",
@@ -289,8 +373,47 @@ class SqliteResearchMemoryStore:
                                 f"claim_version={row_ver!r}, expected {snap!r}"
                             )
                         rid = c["result_id"]
+                        raw_tax = c.get("subject_taxonomy")
+                        tax_obj = SubjectClassification.from_dict(raw_tax) if isinstance(raw_tax, dict) else None
+                        all_subjs = [s.to_dict() for s in tax_obj.all_subjects()] if tax_obj is not None else []
                         conn.execute(
-                            "INSERT INTO result_cards VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                            """
+                            INSERT INTO result_cards (
+                                snapshot_revision,
+                                result_id,
+                                code,
+                                title,
+                                layer,
+                                bucket,
+                                status_detail,
+                                effective_status,
+                                tripartite_classification,
+                                statement,
+                                holds_on_json,
+                                holds_on_definitions_json,
+                                defines_terms_json,
+                                discharged_by_json,
+                                incoming_dependencies_json,
+                                outgoing_dependencies_json,
+                                lean_module,
+                                lean_file,
+                                lean_theorems_json,
+                                lean_receipt,
+                                rust_checks_json,
+                                rust_modules_json,
+                                doc_refs_json,
+                                verification_mode,
+                                receipt_binding_scope,
+                                counterexamples_json,
+                                card_json,
+                                primary_subject_key,
+                                primary_subject_code,
+                                claim_role,
+                                descriptive_slug,
+                                topic_review,
+                                subjects_json
+                            ) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+                            """,
                             (
                                 snap,
                                 rid,
@@ -319,8 +442,20 @@ class SqliteResearchMemoryStore:
                                 c.get("receipt_binding_scope", ""),
                                 json.dumps(c.get("counterexamples_and_excluded_scope", [])),
                                 line.strip(),
+                                tax_obj.primary_subject.key if (tax_obj and tax_obj.primary_subject) else "",
+                                tax_obj.primary_subject.code if (tax_obj and tax_obj.primary_subject) else "",
+                                tax_obj.claim_role if tax_obj else "",
+                                tax_obj.descriptive_slug if tax_obj else "",
+                                tax_obj.topic_review if tax_obj else "",
+                                json.dumps(all_subjs),
                             ),
                         )
+                        if tax_obj is not None:
+                            for subj in tax_obj.all_subjects():
+                                conn.execute(
+                                    "INSERT INTO claim_subjects VALUES (?,?,?,?,?,?,?)",
+                                    (snap, rid, subj.role, subj.key, subj.system, subj.code, subj.label),
+                                )
                         for thm in c.get("lean_theorems", []):
                             conn.execute(
                                 "INSERT INTO claim_theorems VALUES (?,?,?,?,?)",
@@ -383,7 +518,7 @@ class SqliteResearchMemoryStore:
                                 ),
                             )
                         conn.execute(
-                            "INSERT INTO fts_cards VALUES (?,?,?,?,?,?,?,?)",
+                            "INSERT INTO fts_cards VALUES (?,?,?,?,?,?,?,?,?)",
                             (
                                 snap,
                                 rid,
@@ -393,6 +528,7 @@ class SqliteResearchMemoryStore:
                                 " ".join(c.get("holds_on", [])),
                                 " ".join(c.get("lean_theorems", [])),
                                 " ".join(c.get("counterexamples_and_excluded_scope", [])),
+                                tax_obj.fts_text() if tax_obj is not None else "",
                             ),
                         )
                         cards_count += 1
@@ -568,6 +704,24 @@ class SqliteResearchMemoryStore:
                 ).fetchone()
                 matched_via = f"lean_theorem ({identifier} -> {', '.join(rids)})"
         if not row:
+            srows = conn.execute(
+                """
+                SELECT result_id, card_json
+                FROM result_cards
+                WHERE snapshot_revision = ? AND descriptive_slug != '' AND LOWER(descriptive_slug) = LOWER(?)
+                ORDER BY CASE WHEN bucket = 'DERIVED' THEN 0 ELSE 1 END, result_id
+                """,
+                (snap, identifier.strip()),
+            ).fetchall()
+            if srows:
+                rids = [r[0] for r in srows]
+                row = (srows[0][1],)
+                matched_via = (
+                    f"descriptive_slug ({identifier})"
+                    if len(rids) == 1
+                    else f"descriptive_slug ({identifier} -> {', '.join(rids)})"
+                )
+        if not row:
             return {"found": False, "query": identifier, "snapshot_revision": snap}
 
         card = json.loads(row[0])
@@ -637,7 +791,7 @@ class SqliteResearchMemoryStore:
                     if not row:
                         continue
                     c = json.loads(row[0])
-                    cards_found[c["result_id"]] = {
+                    node_info: dict[str, Any] = {
                         "result_id": c["result_id"],
                         "title": c["title"],
                         "bucket": c["bucket"],
@@ -646,6 +800,11 @@ class SqliteResearchMemoryStore:
                         "holds_on": c["holds_on"],
                         "discharged_by": c["discharged_by"],
                     }
+                    if c.get("primary_subject_code"):
+                        node_info["primary_subject_code"] = c["primary_subject_code"]
+                    if c.get("descriptive_slug"):
+                        node_info["descriptive_slug"] = c["descriptive_slug"]
+                    cards_found[c["result_id"]] = node_info
                     for d in c.get("discharged_by", []):
                         edges_traversed.append({"from": d, "to": c["result_id"], "kind": "discharges"})
                         if d.upper() not in visited:
@@ -673,7 +832,7 @@ class SqliteResearchMemoryStore:
                 ).fetchone()
                 if row:
                     c = json.loads(row[0])
-                    cards_found[c["result_id"]] = {
+                    node_info: dict[str, Any] = {
                         "result_id": c["result_id"],
                         "title": c["title"],
                         "bucket": c["bucket"],
@@ -682,6 +841,11 @@ class SqliteResearchMemoryStore:
                         "holds_on": c["holds_on"],
                         "discharged_by": c["discharged_by"],
                     }
+                    if c.get("primary_subject_code"):
+                        node_info["primary_subject_code"] = c["primary_subject_code"]
+                    if c.get("descriptive_slug"):
+                        node_info["descriptive_slug"] = c["descriptive_slug"]
+                    cards_found[c["result_id"]] = node_info
 
             return Ok(
                 {
@@ -756,6 +920,7 @@ class SqliteResearchMemoryStore:
         limit: int = 10,
         snapshot: str | None = None,
         include_historical: bool = False,
+        subject: str | None = None,
     ) -> Result[dict[str, Any], Refusal]:
         with closing(self._connect()) as conn:
             snap_res = resolve_snapshot_on_conn(conn, snapshot)
@@ -763,117 +928,163 @@ class SqliteResearchMemoryStore:
                 return Err(snap_res.unwrap_err())
             snap = snap_res.unwrap()
 
+            allowed_rids: set[str] | None = None
+            allowed_cards_by_rid: dict[str, dict[str, Any]] = {}
+            if subject and subject.strip():
+                allowed_rids = set()
+                for rid_val, raw_c in conn.execute(
+                    "SELECT result_id, card_json FROM result_cards WHERE snapshot_revision = ? ORDER BY result_id",
+                    (snap,),
+                ).fetchall():
+                    c_parsed = json.loads(raw_c)
+                    if ResultCard.from_dict(c_parsed).matches_subject(subject):
+                        allowed_rids.add(rid_val)
+                        allowed_cards_by_rid[rid_val] = c_parsed
+
             exact_matches: list[dict[str, Any]] = []
             cand_tokens = re.findall(r"\b(?:DER|OWE|TFQ|IMG)[-_][0-9]{1,5}\b|\b[A-Za-z0-9_]{4,}\b", query)
+            for slug_tok in re.findall(r"\b[a-z0-9]+(?:-[a-z0-9]+)+\b", query.lower()):
+                if not re.match(r"^(?:der|owe|tfq|img)-[0-9]{1,5}$", slug_tok):
+                    cand_tokens.append(slug_tok)
             seen_exact: set[str] = set()
             for tok in cand_tokens:
                 norm_tok = tok.replace("_", "-") if re.match(r"^(?:DER|OWE|TFQ|IMG)_", tok, re.IGNORECASE) else tok
                 res = self._get_result_on_conn(conn, norm_tok, snap, follow_discharge=True)
                 if res.get("found"):
                     rid = res["result_card"]["result_id"]
+                    if allowed_rids is not None and rid not in allowed_rids:
+                        continue
                     if rid not in seen_exact:
                         seen_exact.add(rid)
                         exact_matches.append(res)
 
             fts_q = sanitize_fts_query(query)
 
+            def _format_card_hit(c: dict[str, Any], score: float) -> dict[str, Any]:
+                hit: dict[str, Any] = {
+                    "result_id": c["result_id"],
+                    "bm25_score": score,
+                    "code": c["code"],
+                    "title": c["title"],
+                    "bucket": c["bucket"],
+                    "status_detail": c["status_detail"],
+                    "effective_status": c["effective_status"],
+                    "verification_types": c.get("verification_types", []),
+                    "holds_on": c["holds_on"],
+                    "discharged_by": c["discharged_by"],
+                    "statement": c["statement"],
+                    "lean_theorems": c["lean_theorems"][:10],
+                    "rust_checks": c["rust_checks"],
+                }
+                if isinstance(c.get("subject_taxonomy"), dict):
+                    hit["subject_taxonomy"] = SubjectClassification.from_dict(c["subject_taxonomy"]).compact_dict()
+                return hit
+
             card_hits: list[dict[str, Any]] = []
-            for row in conn.execute(
-                """
-                SELECT result_id, bm25(fts_cards) AS score
-                FROM fts_cards
-                WHERE snapshot_revision = ? AND fts_cards MATCH ?
-                ORDER BY score ASC
-                LIMIT ?
-                """,
-                (snap, fts_q, limit * 2),
-            ).fetchall():
-                rid, score = row
-                crow = conn.execute(
-                    "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
-                    (snap, rid),
-                ).fetchone()
-                if crow:
-                    c = json.loads(crow[0])
-                    card_hits.append(
-                        {
-                            "result_id": rid,
-                            "bm25_score": score,
-                            "code": c["code"],
-                            "title": c["title"],
-                            "bucket": c["bucket"],
-                            "status_detail": c["status_detail"],
-                            "effective_status": c["effective_status"],
-                            "verification_types": c.get("verification_types", []),
-                            "holds_on": c["holds_on"],
-                            "discharged_by": c["discharged_by"],
-                            "statement": c["statement"],
-                            "lean_theorems": c["lean_theorems"][:10],
-                            "rust_checks": c["rust_checks"],
-                        }
-                    )
+            if limit > 0:
+                if allowed_rids is not None:
+                    if allowed_rids and fts_q == '""':
+                        for rid in sorted(allowed_rids)[:limit]:
+                            card_hits.append(_format_card_hit(allowed_cards_by_rid[rid], 0.0))
+                    elif allowed_rids and fts_q != '""':
+                        cursor_cards = conn.execute(
+                            """
+                            SELECT result_id, bm25(fts_cards) AS score
+                            FROM fts_cards
+                            WHERE snapshot_revision = ? AND fts_cards MATCH ?
+                            ORDER BY score ASC
+                            """,
+                            (snap, fts_q),
+                        )
+                        for rid, score in cursor_cards:
+                            if rid not in allowed_rids:
+                                continue
+                            card_hits.append(_format_card_hit(allowed_cards_by_rid[rid], score))
+                            if len(card_hits) >= limit:
+                                break
+                elif fts_q != '""':
+                    for rid, score in conn.execute(
+                        """
+                        SELECT result_id, bm25(fts_cards) AS score
+                        FROM fts_cards
+                        WHERE snapshot_revision = ? AND fts_cards MATCH ?
+                        ORDER BY score ASC
+                        LIMIT ?
+                        """,
+                        (snap, fts_q, limit),
+                    ).fetchall():
+                        crow = conn.execute(
+                            "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
+                            (snap, rid),
+                        ).fetchone()
+                        if crow:
+                            card_hits.append(_format_card_hit(json.loads(crow[0]), score))
 
             chunk_hits: list[dict[str, Any]] = []
             seen_chunk_shas: set[str] = set()
             inc_hist_flag = 1 if include_historical else 0
-            cursor = conn.execute(
-                """
-                SELECT
-                    fts_chunks.chunk_id,
-                    bm25(fts_chunks) AS score,
-                    chunks.chunk_json,
-                    chunks.embedding_text_sha256
-                FROM fts_chunks
-                JOIN chunks
-                  ON chunks.snapshot_revision = fts_chunks.snapshot_revision
-                 AND chunks.chunk_id = fts_chunks.chunk_id
-                WHERE fts_chunks.snapshot_revision = ?
-                  AND fts_chunks MATCH ?
-                  AND chunks.role != 'generated_index'
-                  AND (? = 1 OR chunks.edition NOT IN ('tfqm_pinned', 'archive_snapshot', 'recovered_source'))
-                ORDER BY score ASC
-                """,
-                (snap, fts_q, inc_hist_flag),
-            )
-            for _, score, cjson, emb_sha in cursor:
-                if emb_sha in seen_chunk_shas:
-                    continue
-                seen_chunk_shas.add(emb_sha)
-                ck = json.loads(cjson)
-                chunk_hits.append(
-                    {
-                        "chunk_id": ck["chunk_id"],
-                        "parent_section_id": ck["parent_section_id"],
-                        "bm25_score": score,
-                        "source_path": ck["source_path"],
-                        "line_span": ck["line_span"],
-                        "source_blob_sha256": ck.get("source_blob_sha256"),
-                        "source_category": ck["source_category"],
-                        "edition": ck["edition"],
-                        "role": ck["role"],
-                        "section_status": ck["section_status"],
-                        "asserted_claims": ck["asserted_claims"],
-                        "holds_on": ck["holds_on"],
-                        "claims_by_id": ck["claims_by_id"],
-                        "word_count": ck["word_count"],
-                        "embedding_text_sha256": ck["embedding_text_sha256"],
-                        "text": ck["text"],
-                    }
+            if limit > 0 and fts_q != '""' and (allowed_rids is None or bool(allowed_rids)):
+                cursor = conn.execute(
+                    """
+                    SELECT
+                        fts_chunks.chunk_id,
+                        bm25(fts_chunks) AS score,
+                        chunks.chunk_json,
+                        chunks.embedding_text_sha256
+                    FROM fts_chunks
+                    JOIN chunks
+                      ON chunks.snapshot_revision = fts_chunks.snapshot_revision
+                     AND chunks.chunk_id = fts_chunks.chunk_id
+                    WHERE fts_chunks.snapshot_revision = ?
+                      AND fts_chunks MATCH ?
+                      AND chunks.role != 'generated_index'
+                      AND (? = 1 OR chunks.edition NOT IN ('tfqm_pinned', 'archive_snapshot', 'recovered_source'))
+                    ORDER BY score ASC
+                    """,
+                    (snap, fts_q, inc_hist_flag),
                 )
-                if len(chunk_hits) >= limit:
-                    break
+                for _, score, cjson, emb_sha in cursor:
+                    if emb_sha in seen_chunk_shas:
+                        continue
+                    ck = json.loads(cjson)
+                    if allowed_rids is not None and not any(cid in allowed_rids for cid in ck.get("asserted_claims", [])):
+                        continue
+                    seen_chunk_shas.add(emb_sha)
+                    chunk_hits.append(
+                        {
+                            "chunk_id": ck["chunk_id"],
+                            "parent_section_id": ck["parent_section_id"],
+                            "bm25_score": score,
+                            "source_path": ck["source_path"],
+                            "line_span": ck["line_span"],
+                            "source_blob_sha256": ck.get("source_blob_sha256"),
+                            "source_category": ck["source_category"],
+                            "edition": ck["edition"],
+                            "role": ck["role"],
+                            "section_status": ck["section_status"],
+                            "asserted_claims": ck["asserted_claims"],
+                            "holds_on": ck["holds_on"],
+                            "claims_by_id": ck["claims_by_id"],
+                            "word_count": ck["word_count"],
+                            "embedding_text_sha256": ck["embedding_text_sha256"],
+                            "text": ck["text"],
+                        }
+                    )
+                    if len(chunk_hits) >= limit:
+                        break
 
-            return Ok(
-                {
-                    "query": query,
-                    "fts_query": fts_q,
-                    "snapshot_revision": snap,
-                    "include_historical": include_historical,
-                    "exact_matches": exact_matches,
-                    "result_card_hits": card_hits[:limit],
-                    "chunk_hits": chunk_hits[:limit],
-                }
-            )
+            out: dict[str, Any] = {
+                "query": query,
+                "fts_query": fts_q,
+                "snapshot_revision": snap,
+                "include_historical": include_historical,
+                "exact_matches": exact_matches,
+                "result_card_hits": card_hits[:limit],
+                "chunk_hits": chunk_hits[:limit],
+            }
+            if subject is not None:
+                out["subject_filter"] = subject
+            return Ok(out)
 
     def resolve_bundle_and_replace(
         self,

@@ -19,20 +19,25 @@ DEFAULT_OPENAI_STORES = [
 
 def build_memory_parser(default_db: Path | None = None) -> argparse.ArgumentParser:
     if default_db is None:
-        default_db = Path(__file__).resolve().parents[4] / "build" / "omega_memory_export" / "omega_memory.sqlite3"
+        default_db = Path(__file__).resolve().parents[4] / "apps" / "codex_search" / "omega_memory.sqlite3"
+    default_export = default_db.parent
     parser = argparse.ArgumentParser(description="Omega Codex Free Local Research Memory (SQLite + FTS5 + Packet Builder)")
     parser.add_argument(
         "--db",
         default=str(default_db),
-        help="Path to SQLite research memory database (defaults to <repo_root>/build/omega_memory_export/omega_memory.sqlite3)",
+        help="Path to SQLite research memory database (defaults to <repo_root>/apps/codex_search/omega_memory.sqlite3)",
     )
     sub = parser.add_subparsers(dest="cmd", required=True)
 
     p_build = sub.add_parser("build-db", help="Ingest exported JSONL files into SQLite + FTS5 database")
-    p_build.add_argument("--export-dir", required=True, help="Directory containing export_summary.json and JSONL files")
+    p_build.add_argument(
+        "--export-dir",
+        default=str(default_export),
+        help="Directory containing export_summary.json and JSONL files (defaults to <repo_root>/apps/codex_search)",
+    )
 
-    p_get = sub.add_parser("get-result", help="Lookup an exact claim ID, code, or Lean theorem name")
-    p_get.add_argument("identifier", help="Claim ID (e.g. OWE-20, DER-84), code, or Lean theorem name")
+    p_get = sub.add_parser("get-result", help="Lookup an exact claim ID, code, descriptive slug, or Lean theorem name")
+    p_get.add_argument("identifier", help="Claim ID (e.g. OWE-20, DER-84), code, descriptive slug, or Lean theorem name")
     p_get.add_argument("--snapshot", default=None, help="Optional snapshot commit prefix")
 
     p_dep = sub.add_parser("get-dependencies", help="Traverse typed dependencies and discharge links")
@@ -46,6 +51,7 @@ def build_memory_parser(default_db: Path | None = None) -> argparse.ArgumentPars
     p_queue.add_argument("--queue", choices=("Q1", "Q2", "Q3", "Q4"))
     p_queue.add_argument("--snapshot")
     p_queue.add_argument("--limit", type=int, default=10, help="Maximum sample per queue (0 gives counts)")
+    p_queue.add_argument("--subject", default=None, help="Filter queued cards by subject key, code (e.g. 68Q45), or label")
 
     p_delta = sub.add_parser("embedding-delta", help="Compare active text hashes between indexed snapshots")
     p_delta.add_argument("--from-snapshot", required=True)
@@ -62,6 +68,7 @@ def build_memory_parser(default_db: Path | None = None) -> argparse.ArgumentPars
     p_search.add_argument("--limit", type=int, default=8, help="Max hits per category")
     p_search.add_argument("--snapshot", default=None, help="Optional snapshot commit prefix")
     p_search.add_argument("--include-historical", action="store_true", help="Include tfqm_pinned and historical archive chunks")
+    p_search.add_argument("--subject", default=None, help="Filter hits by controlled subject key, code (e.g. 68Q45), or label")
 
     p_fetch = sub.add_parser("fetch-source", help="Fetch exact source lines from Git at snapshot revision")
     p_fetch.add_argument("path", help="Repository-relative file path")
@@ -89,7 +96,7 @@ def build_memory_parser(default_db: Path | None = None) -> argparse.ArgumentPars
 
 def run_memory_cli(argv: Sequence[str] | None = None, repo_root: Path | None = None) -> int:
     root = Path(repo_root).resolve() if repo_root else Path(__file__).resolve().parents[4]
-    default_db = root / "build" / "omega_memory_export" / "omega_memory.sqlite3"
+    default_db = root / "apps" / "codex_search" / "omega_memory.sqlite3"
     parser = build_memory_parser(default_db=default_db)
     args = parser.parse_args(list(argv) if argv is not None else None)
     db_path = Path(args.db).resolve()
@@ -109,7 +116,9 @@ def run_memory_cli(argv: Sequence[str] | None = None, repo_root: Path | None = N
                 container.get_dependencies().execute(args.result_id, depth=args.depth, snapshot=args.snapshot)
             )
     elif args.cmd == "work-queue":
-        res = unwrap_or_value_error(container.work_queue().execute(args.snapshot, args.queue, args.limit))
+        res = unwrap_or_value_error(
+            container.work_queue().execute(args.snapshot, args.queue, args.limit, subject=args.subject)
+        )
     elif args.cmd == "embedding-delta":
         res = unwrap_or_value_error(container.embedding_delta().execute(args.from_snapshot, args.snapshot, args.limit))
     elif args.cmd == "check-card":
@@ -117,7 +126,11 @@ def run_memory_cli(argv: Sequence[str] | None = None, repo_root: Path | None = N
     elif args.cmd == "search":
         res = unwrap_or_value_error(
             container.search_memory().execute(
-                args.query, limit=args.limit, snapshot=args.snapshot, include_historical=args.include_historical
+                args.query,
+                limit=args.limit,
+                snapshot=args.snapshot,
+                include_historical=args.include_historical,
+                subject=args.subject,
             )
         )
     elif args.cmd == "fetch-source":
