@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6129",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6129",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::motivates_bridge::OWE-6129",
+    "EDGE::DER-36129::extends_to::OWE-6129",
+    "EDGE::OWE-3000::supplies_terms::OWE-6129"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36129. Recovered claim (low value): A step table is a Markov kernel iff weights are nonnegative and each row sums to exactly 1; a row summing to 3/2 is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/step_weights/lean/StepWeights.lean:pos_rows_sum_to_one,own_neg_rows_sum_to_one. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/step-weights-stochastic; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/step_weights/spec.py; pfp/infrastructure/tower_research/level_engine/payload/step_weights/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6d808bf912764c7ce776def069539f068eb217ed74b35ad066271b4c12b9d0a5",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "finite-markov-row-validator",
+      "role": "primary",
+      "statement_sha256": "6d808bf912764c7ce776def069539f068eb217ed74b35ad066271b4c12b9d0a5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-markov-row-validator",
+      "role": "secondary",
+      "statement_sha256": "6d808bf912764c7ce776def069539f068eb217ed74b35ad066271b4c12b9d0a5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36129",
+      "edge_note_sha256": "e8d1ccd043799aeb5e61ccb2dcd857ae73ad7a19cf4164e6ec9d71413b90ad91",
+      "statement_sha256": "39a514ac36a6b42ecf326af8493f3ccf4d2e4f3c44d90f0091e16903bc4b59ae"
+    },
+    "rationale": "Acceptance requires nonnegative entries and unit row sums. The row of total mass three halves is refused.",
+    "reviewed_statement_sha256": "6d808bf912764c7ce776def069539f068eb217ed74b35ad066271b4c12b9d0a5",
+    "slug": "finite-markov-row-validator",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A step table is a Markov kernel iff weights are nonnegative and each row sums to exactly 1; a row summing …"
+}

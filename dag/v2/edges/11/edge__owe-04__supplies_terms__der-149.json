@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-149",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The counted seed puts multiplicities on assertions; worked example only, OWE-04 is not discharged. Reachability is stated over step sequences with step counts.",
+  "note_sha256": "b380ea4585a6bb0a0f8aeb2f6d2d5002745a2daf92658842bae245e70db782a7",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M1_carrier_multiplicity",
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-149"
+}

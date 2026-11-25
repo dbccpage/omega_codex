@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "114d39d1bae8c81de0b0f00e9552e1df14fe9c9ba8628a980aa5b1344d49d267",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_363_fixed_basis_fit_fixture.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4078",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4078",
+  "incoming_edge_ids": [
+    "EDGE::DER-363::motivates_bridge::OWE-4078",
+    "EDGE::OWE-3000::supplies_terms::OWE-4078"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): General (all n,B,C) algebra: X_c(x)X_c summed is M(w w^T); with U fixed M is linear and |M(G)-T|^2 is convex quadratic with Hessian 2A, A=K(x)K, K[b][d]=(u_b.u_d)^2; if sum k_b P_b=0 then G+t k k^T keeps residual and PSD. Read in dag/derivations/29_computation/der_363_fixed_basis_fit_fixture.md (sha256 114d39d1bae8), sec. 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ee4bd497f4b155cf9b537979611a79d5f1001bc92eb448caae2326ae41bafdb7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "fixed-basis-tensor-fit-gram-hessian",
+      "role": "primary",
+      "statement_sha256": "ee4bd497f4b155cf9b537979611a79d5f1001bc92eb448caae2326ae41bafdb7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "fixed-basis-tensor-fit-gram-hessian",
+      "role": "secondary",
+      "statement_sha256": "ee4bd497f4b155cf9b537979611a79d5f1001bc92eb448caae2326ae41bafdb7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The residual least-squares objective has Hessian twice the Kronecker product of the projector Gram matrix with itself in full matrix coordinates. Positive semidefinite kernel updates leave the fitted tensor invariant.",
+    "reviewed_statement_sha256": "ee4bd497f4b155cf9b537979611a79d5f1001bc92eb448caae2326ae41bafdb7",
+    "slug": "fixed-basis-tensor-fit-gram-hessian",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "General (all n,B,C) algebra: X_c(x)X_c summed is M(w w^T); with U fixed M is linear and |M(G)-T|^2 is …"
+}

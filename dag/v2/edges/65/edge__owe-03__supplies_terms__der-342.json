@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-342",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The declared additive cost is the number of edges flipped.",
+  "note_sha256": "9a66702335406ff1acc017c4bb0b9821082af9cd98518727a178189aeb00f3d9",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-342"
+}

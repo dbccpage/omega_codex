@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-152::extends_to::DER-10541",
+  "edge_terms_docs": [],
+  "from_id": "DER-152",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the call-share numerals beside the query budget at DER-152.",
+  "note_sha256": "3eafe953c917c294163afc780db1fb8f099da7ade32d4a3559dc070b86426e8d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10541"
+}

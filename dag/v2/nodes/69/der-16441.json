@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteGaugeIdentities",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/FiniteGaugeIdentities.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621",
+      "theorems": [
+        "gs001_maximal_symmetry_direction_independence_and_gauge_proportionality",
+        "unit_transport_without_radial_decomposition"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-PROOF-3350",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16441",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16441"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16441::motivates_bridge::OWE-3350"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Compatible contractions transporting all units force the gauge to be constant on units. Homogeneity yields proportionality for vectors represented by a scaled unit. In the natural-number two-axis model N(x,y)=x+2y and j(x,y)=x+y are both homogeneous. Identity transports the only unit (1,0), yet j(0,1)=1 while j(1,0)N(0,1)=2. Invariance on a single edge orbit gives uniform weights.",
+  "statement_sha256": "8589e10de6cef0e0797047ffd64ae2cbe29ea51ff39573caa7fd3463faa6b769",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "unit-transport-proportionality-scope",
+      "role": "primary",
+      "statement_sha256": "8589e10de6cef0e0797047ffd64ae2cbe29ea51ff39573caa7fd3463faa6b769",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "unit-transport-proportionality-scope",
+      "role": "secondary",
+      "statement_sha256": "8589e10de6cef0e0797047ffd64ae2cbe29ea51ff39573caa7fd3463faa6b769",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied unit transport gives proportionality on represented directions and the two-axis example tests the scope.",
+    "reviewed_statement_sha256": "8589e10de6cef0e0797047ffd64ae2cbe29ea51ff39573caa7fd3463faa6b769",
+    "slug": "unit-transport-proportionality-scope",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unit transport, radial proportionality and a missing unit direction"
+}

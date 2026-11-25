@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eb4246f8693b9b4aa2a8559431e6641137437b4284dc3bde7a0cd41b988fa6ca",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "H3-TWENTYSECOND-OPEN-REMAINDER",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-5019",
+  "incoming_edge_ids": [
+    "EDGE::DER-9323::motivates_bridge::OWE-5019",
+    "EDGE::DER-9354::motivates_bridge::OWE-5019",
+    "EDGE::OWE-01::supplies_terms::OWE-5019"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Historical helper declarations of the twentysecond seed are not restated one by one. DER-9323 works on a chosen excess list, not on the pin's operations. merge_loses on ninth size, two_additions_return_iff for every atom, recorded as the pair (n, plain length), identify_takes for every even drop, and readBack_none_phi stay open. This node records that open remainder.",
+  "statement_sha256": "0b6cf809b070313fe69b133f56724bc26b38335bdbf087c7d6a488f006be32b8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "twenty-second-seed-transfer-to-the-original-merge-and-readback-operations",
+      "role": "primary",
+      "statement_sha256": "0b6cf809b070313fe69b133f56724bc26b38335bdbf087c7d6a488f006be32b8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "twenty-second-seed-transfer-to-the-original-merge-and-readback-operations",
+      "role": "secondary",
+      "statement_sha256": "0b6cf809b070313fe69b133f56724bc26b38335bdbf087c7d6a488f006be32b8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "twenty-second-seed-transfer-to-the-original-merge-and-readback-operations",
+      "role": "secondary",
+      "statement_sha256": "0b6cf809b070313fe69b133f56724bc26b38335bdbf087c7d6a488f006be32b8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The open terms concern merge loss, paired undo, recorded plain length and the original identification and missing-readback laws.",
+    "reviewed_statement_sha256": "0b6cf809b070313fe69b133f56724bc26b38335bdbf087c7d6a488f006be32b8",
+    "slug": "twenty-second-seed-transfer-to-the-original-merge-and-readback-operations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unrestated helpers of the twentysecond seed"
+}

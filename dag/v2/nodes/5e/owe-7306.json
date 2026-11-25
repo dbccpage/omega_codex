@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "97bc141fc485a6cc256b812c76d4f8a3ea7bbaf2c6b80db3bfd5439801eaf966",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m5"
+    },
+    {
+      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M5-EFNF-PERMISSION",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7306",
+  "incoming_edge_ids": [
+    "EDGE::OWE-7999::supplies_terms::OWE-7306"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.security.efnf declares this proof obligation, whitespace collapsed: id efnf.permission_soundness_precondition, status open_proof_obligation, note Independent verification that pi_U correctly implements declared authorization policy. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "ac8b5d94400784d47ae11f4b369b34a14ff3dbcad1e4a63fe00d67ddba9fdff7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "independent-soundness-of-permission-projection",
+      "role": "primary",
+      "statement_sha256": "ac8b5d94400784d47ae11f4b369b34a14ff3dbcad1e4a63fe00d67ddba9fdff7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "independent-soundness-of-permission-projection",
+      "role": "secondary",
+      "statement_sha256": "ac8b5d94400784d47ae11f4b369b34a14ff3dbcad1e4a63fe00d67ddba9fdff7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source asks for a check that the finite user projection implements the declared permission rule.",
+    "reviewed_statement_sha256": "ac8b5d94400784d47ae11f4b369b34a14ff3dbcad1e4a63fe00d67ddba9fdff7",
+    "slug": "independent-soundness-of-permission-projection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open EFNF obligation on a permission-soundness precondition"
+}

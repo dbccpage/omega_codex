@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11010::motivates_bridge::OWE-9010",
+  "edge_terms_docs": [],
+  "from_id": "DER-11010",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The count against every later report and the chromatic-number statement stay owed beside the checked equivalence.",
+  "note_sha256": "64f54a8d0d666466ce088a028282568c4465503e5b7bb2069961b645513d310e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-9010"
+}

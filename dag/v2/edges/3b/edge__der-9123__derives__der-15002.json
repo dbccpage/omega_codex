@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9123::derives::DER-15002",
+  "edge_terms_docs": [],
+  "from_id": "DER-9123",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.ConstructiveOrderedField for generic ordered-field ComplexOf F cancellation and K = 2 countermodel over Q(sqrt 2).",
+  "note_sha256": "7139b3061a4f52ad20ebb7c52f68d2d9685759d8fb2762f8799e7c6ebdf5d950",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15002"
+}

@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f7b534d196c557d826e0a91418348d5116d95ed45c85959ad40a416a051590e0",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "EXHAUSTION-STEP-KEEP-ON-RUNG-REGIMES",
+  "defines_terms": [
+    "exhaustion_step_keep_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "exhaustion_step_keep_terms"
+  ],
+  "id": "OWE-40",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::motivates_bridge::OWE-40",
+    "EDGE::DER-16106::extends_to::OWE-40"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N12",
+    "N30",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16106 on the stated terms. The permitted single events preserve exhaustion or distinguishing of the named form under their respective exclusions. Fresh forms are exhausted, the empty genesis has none, and admitting a unary form gives one. Four checked event witnesses start or end exhaustion. Historical obligation: OWED: For RungRegime r, an event e with stepRung r e = some r', and a form f below the form count of r, show that if e is neither admitDatum nor admitInst then Exhausted r f implies Exhausted r' f, and that if e is neither admitInst nor admitRuleAll then Distinguishes r f implies Distinguishes r' f; also that a fresh form of a well-formed regime is exhausted, that genesisRegime has no admitted exhausted form (no f below its form count with Exhausted genesisRegime f), that one form admission of arity one from genesisRegime reaches a regime with an admitted exhausted form, and the four exhibits of the source in which a single event begins or ends exhaustion (exhaustion_begun_by_inst, exhaustion_begun_by_rule, exhaustion_ended_by_datum, exhaustion_ended_by_inst). These are legacy theorems on the legacy carrier; the owed item is their statement on RungRegime, one port. Carried today in WitnessedDifference.RungIso (DER-106): exhausted_iff_not_distinguishes, exhausted_of_rule, exhausted_of_no_inst, exhaustion_instances, exhausted_iso and exhausted_of_le_one (every form of a regime with at most one datum is exhausted); WitnessedDifference.TwoNessFloor (DER-137) carries holdsTwo_step_keep, which is a statement on pairs of data and not on a form; it is a contextual neighbour with the event hypotheses of the second item, alongside the parent DER-106, and not a partial result or a proof dependency (no edge). Source: 19L57G1@217130a research/second_response/lean/SecondResponse/ExhaustStep.lean (exhausted_step_keep, distinguishes_step_keep, fresh_form_exhausted) and Exhaust.lean; WAVE2_REPORT section 8 item 2. Admission: none is used by the carried results; a use of these step-keep statements before they are derived would assume an event-by-event analysis of Exhausted on RungRegime, which differs from the legacy carrier in its well-formedness clauses. Discharge: core-only Lean theorems of the stated shapes on RungRegime, each hypothesis stated as the clause it reads, or a carried fixture showing the legacy form fails on RungRegime together with the corrected statement.",
+  "statement_sha256": "b22844ad312f23bec6066913db218f9659cc322070dd03fa4fa899a674185c1b",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "one-event-preservation-of-form-exhaustion-under-the-stated-exclusions",
+      "role": "primary",
+      "statement_sha256": "b22844ad312f23bec6066913db218f9659cc322070dd03fa4fa899a674185c1b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "one-event-preservation-of-form-exhaustion-under-the-stated-exclusions",
+      "role": "secondary",
+      "statement_sha256": "b22844ad312f23bec6066913db218f9659cc322070dd03fa4fa899a674185c1b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each preservation clause carries its own forbidden event types, with explicit entering and leaving examples.",
+    "reviewed_statement_sha256": "b22844ad312f23bec6066913db218f9659cc322070dd03fa4fa899a674185c1b",
+    "slug": "one-event-preservation-of-form-exhaustion-under-the-stated-exclusions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exhaustion and distinguishing kept by supply, requirement, form and rule events on rung regimes"
+}

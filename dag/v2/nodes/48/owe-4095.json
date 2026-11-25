@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "7ae14f9b4fe6020c3fe65661d803ac66c974ae9203f62552505056f864c110af",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/incidence_identity.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4095",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4095",
+  "incoming_edge_ids": [
+    "EDGE::DER-9140::motivates_bridge::OWE-4095",
+    "EDGE::OWE-3000::supplies_terms::OWE-4095"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Of all 4,096 subsets of the 12 cross-incidence links for three incidences, exactly 243 admit a completion and 3,853 force local collapse; closure agrees with partition enumeration; 2,916 forced and 49,152 possible-identity queries checked. Read in dag/derivations/09_information/incidence_identity.md (sha256 c29de4eb44a3), Reproduction. A check exists (code/rust/tests/spine/distinction.rs (counts printed, agreement asserted)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f787dab503a45143cf7c7b39db795c9e4458e4ed19c3bc55f3ec086340679524",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "three-incidence-link-completion-and-identity-query-census",
+      "role": "primary",
+      "statement_sha256": "f787dab503a45143cf7c7b39db795c9e4458e4ed19c3bc55f3ec086340679524",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "three-incidence-link-completion-and-identity-query-census",
+      "role": "secondary",
+      "statement_sha256": "f787dab503a45143cf7c7b39db795c9e4458e4ed19c3bc55f3ec086340679524",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "three-incidence-link-completion-and-identity-query-census",
+      "role": "secondary",
+      "statement_sha256": "f787dab503a45143cf7c7b39db795c9e4458e4ed19c3bc55f3ec086340679524",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The closure and partition procedures are compared on all 4096 link subsets. The identity counters count queries checked, including negative answers.",
+    "reviewed_statement_sha256": "f787dab503a45143cf7c7b39db795c9e4458e4ed19c3bc55f3ec086340679524",
+    "slug": "three-incidence-link-completion-and-identity-query-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Of all 4,096 subsets of the 12 cross-incidence links for three incidences, exactly 243 admit a completion …"
+}

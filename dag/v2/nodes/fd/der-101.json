@@ -1,0 +1,199 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FamilyKnowledge.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FamilyKnowledge",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_family_knowledge_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b0e988adea25e7c18bc1a6d030b9125e37d7f0f45f29f542fdf2e4f5151eb3a0",
+      "theorems": [
+        "sigEq_iff_sig",
+        "factors_of_determined",
+        "knows_iff_factorsOn",
+        "knows_member",
+        "knows_mono",
+        "knows_comp",
+        "same_partition_knows",
+        "not_knows_iff_witness",
+        "mem_dd",
+        "nodup_dd",
+        "mem_del_of_ne",
+        "length_del_of_mem",
+        "nodup_length_le",
+        "valueCount_le",
+        "valueCount_lt",
+        "information_le_carrier",
+        "information_le_of_sigEq",
+        "information_mono",
+        "information_congr_mem",
+        "sig_append",
+        "information_append_of_knows",
+        "information_lt_of_not_knows",
+        "knows_iff_information_eq",
+        "sigEq_single",
+        "exists_separator_of_not_sigEq",
+        "not_knows_single_iff",
+        "exceeds_iff",
+        "exceeds_nil_iff",
+        "empty_family_exceeds_constant",
+        "exceeds_pair",
+        "exceeds_member_count",
+        "exceeds_three_data",
+        "no_exceeding_on_two_points",
+        "no_exceeding_single_member",
+        "exceeds_three_two",
+        "exceeds_three_two_resolution",
+        "exceeds_minimum",
+        "correspondence_matters",
+        "knows_rename",
+        "knows_rename_needs_inverse",
+        "sigEq_append_of_known",
+        "aggregates_inert_knows",
+        "aggregates_inert",
+        "unknown_member_adds",
+        "essential_iff",
+        "duplicate_inert",
+        "aggregate_hides_exceeding",
+        "consensus_after_loss",
+        "information_without_determination",
+        "residual_answerable",
+        "constant_member_keeps_residual",
+        "knows_of_known_members",
+        "ballot_known",
+        "ballot_compression",
+        "settled_transfer",
+        "sincere_known",
+        "ballot_loses_exceeding",
+        "injective_ballot_keeps",
+        "classRep_sig",
+        "knows_iff_classRep"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "f75f50ef33fcfbff05ea84ca2c2d966fff24789e4976dca78e4ae622e579d056",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_family_knowledge_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_family_knowledge_mutations"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "3e588c2024a795bd981ed2c05abd159239d0836071ac71bd05a34a1881f9c58d",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/family_knowledge.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7d6b20434f0fa5f1cf0852c11a3014268d71339fbed053e7ebba5131e2a764f9",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_101_family_knowledge_exceeds_correspondence_ballot.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "L57-FAMILY-KNOWLEDGE-EXCEEDS-CORRESPONDENCE-BALLOT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-101",
+  "incoming_edge_ids": [
+    "EDGE::DER-24::derives::DER-101",
+    "EDGE::DER-34::derives::DER-101",
+    "EDGE::DER-43::derives::DER-101",
+    "EDGE::OWE-01::supplies_terms::DER-101"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-101::derives::DER-122",
+    "EDGE::DER-101::derives::DER-123",
+    "EDGE::DER-101::derives::DER-167",
+    "EDGE::DER-101::extends_to::DER-11010",
+    "EDGE::DER-101::extends_to::DER-31701",
+    "EDGE::DER-101::extends_to::DER-31708",
+    "EDGE::DER-101::motivates_bridge::OWE-19",
+    "EDGE::DER-101::motivates_bridge::OWE-3708",
+    "EDGE::DER-101::motivates_bridge::OWE-3709",
+    "EDGE::DER-101::motivates_bridge::OWE-3710",
+    "EDGE::DER-101::motivates_bridge::OWE-3711",
+    "EDGE::DER-101::motivates_bridge::OWE-3712",
+    "EDGE::DER-101::motivates_bridge::OWE-3713",
+    "EDGE::DER-101::motivates_bridge::OWE-3737",
+    "EDGE::DER-101::motivates_bridge::OWE-6253"
+  ],
+  "research_map_refs": [
+    "N15",
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/FamilyKnowledge.lean (core-only reconstruction of 19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/{Institution,Chain,Policy}.lean and research/institution_forces/lean/ResearchInstitutionForces/Ballot.lean, with 19L57G1@217130a:research/two_theorems/lean/ResearchTwoTheorems/Institution.lean consulted for Knows and information; formal distinction over families of presentations Nat -> Nat on a List Nat carrier, not a model of any institution or voting procedure): Knows D Q q is determination of q by the joint signature of the family Q on D (SigEq), with knows_iff_factorsOn linking it to factoring through the joint signature and knows_iff_classRep to factoring through the first-datum representative map that the source's joint presentation computes, and information is the number of distinct joint signatures on D (a class count, not bits; information_le_carrier). Adding q to Q leaves information unchanged iff Q knows q and otherwise strictly raises it (information_append_of_knows, information_lt_of_not_knows, knows_iff_information_eq). exceeds_iff states the exact condition for a family to know q while no member does: every q-separated pair is separated by some member and every member merges some q-separated pair. For a nonempty exceeding family, at least 2 members and 3 pairwise distinct data are needed (exceeds_pair, exceeds_member_count, exceeds_three_data, no_exceeding_on_two_points, no_exceeding_single_member), attained by [p1, p2] on [0,1,2] with q3 (exceeds_three_two, exceeds_three_two_resolution, exceeds_minimum; task: family knows q while no member does; comparison class: families of Nat -> Nat on List Nat carriers; cost measures: number of members and number of pairwise distinct data). The shared datum index is an admission: re-indexing one member destroys the knowledge (correspondence_matters) while one renaming applied everywhere preserves it (knows_rename). Members already known add nothing (aggregates_inert, aggregates_inert_knows); a member is essential iff the rest do not know it (essential_iff); duplicates are inert (duplicate_inert); on [0,1,2,3] the family [parity, half] and the single member id induce one partition though only the family exceeds (aggregate_hides_exceeding, same_partition_knows); dropping p2 turns the verdict on the pair (0,2) from separated to merged and loses q3 (consensus_after_loss); [parity] has information 2 and does not know half (information_without_determination); adjoining the indicator of x removes the residual pair (x,y) (residual_answerable). Ballots: what composed members know the family knows (knows_of_known_members, ballot_compression, sincere_known), and the converse fails on four points while an injective ballot map keeps the knowledge (ballot_loses_exceeding, injective_ballot_keeps). Negative fixtures, decided: empty_family_exceeds_constant, knows_rename_needs_inverse, unknown_member_adds, constant_member_keeps_residual. Differences from the source: proof scripts rewritten from the statements (statements, tables and decided fixtures follow the source closely), Knows is defined by determination and linked to factoring, information uses a local deduplication count, the aggregate result states equal partitions instead of equal sealed presentations, residuals are a relation, and the source remark that the witness admits no cheaper resolution is not carried. OPEN/OWED: no bound on information beyond |D|, no link to the Regime4 class-count lemmas, the root-library FactorsOn is not identified with the local one, and the Chain.lean and Policy.lean results other than the two named are not carried.",
+  "statement_sha256": "dd4f2be814bf6b83f68b55738d57d4385c3dab05a0f8ceb81d0ab8d9693e7561",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "joint-signature-determination-and-member-minima",
+      "role": "primary",
+      "statement_sha256": "dd4f2be814bf6b83f68b55738d57d4385c3dab05a0f8ceb81d0ab8d9693e7561",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "joint-signature-determination-and-member-minima",
+      "role": "secondary",
+      "statement_sha256": "dd4f2be814bf6b83f68b55738d57d4385c3dab05a0f8ceb81d0ab8d9693e7561",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "joint-signature-determination-and-member-minima",
+      "role": "secondary",
+      "statement_sha256": "dd4f2be814bf6b83f68b55738d57d4385c3dab05a0f8ceb81d0ab8d9693e7561",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A family determines a target exactly when its joint fibers refine the target fibers. Exceeding every member separately needs two members and three distinct data on the declared class.",
+    "reviewed_statement_sha256": "dd4f2be814bf6b83f68b55738d57d4385c3dab05a0f8ceb81d0ab8d9693e7561",
+    "slug": "joint-signature-determination-and-member-minima",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Family Knowledge: Exact Exceeding Condition, Minimal Counts, Correspondence, Aggregation Loss and Ballot Compression"
+}

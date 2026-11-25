@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15011::motivates_bridge::OWE-10701",
+  "edge_terms_docs": [],
+  "from_id": "DER-15011",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Certifies the radical-free rational algebraic core of d = 3 and d = 4 Schlafli and narrows OWE-10701 part (a) to an analytic differentiable-angle realization while keeping OWE-10701 open.",
+  "note_sha256": "393335089339f9d866ffaf8c5d4cb1453df3ce654f12dc9bb8feef0a0f08052d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10701"
+}

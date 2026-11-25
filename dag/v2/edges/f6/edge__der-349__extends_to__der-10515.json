@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-349::extends_to::DER-10515",
+  "edge_terms_docs": [],
+  "from_id": "DER-349",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records a finite joint-constraint obstruction beside the accountability instances at DER-349.",
+  "note_sha256": "ea4896f91e5f54aff109f9b40678c55ce4f61a4e21f3837c59e96aec31bd274c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10515"
+}

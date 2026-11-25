@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::extends_to::DER-140",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Sits beside MinimalSeparation separable4 (context enumeration on Regime4) without importing it; adds a row and column criterion on RungRegime.",
+  "note_sha256": "d7dce8452bd4713d41a01fae5079192c738ec5c5dd66f7da3dd69d59ba321ca8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-140"
+}

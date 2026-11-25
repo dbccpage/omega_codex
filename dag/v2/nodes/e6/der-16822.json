@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOneRetained.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOneRetained",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneRetained.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "14b3a81f5330008cfc5cd054cd995308466befdbcd24710e623ebdd040c2943b",
+      "theorems": [
+        "supply_no_op",
+        "genesis_underivable"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "A1-OWE-3285-PAIRED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16822",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16822"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16822::extends_to::OWE-3285"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every bare supply returns the same regime. In the empty genesis regime neither an instance nor an applicable rule supplies a derivation.",
+  "statement_sha256": "0a6e51bc45e915dc053c899fef526849c391bedff776aa428e5a6ec92c0d41e1",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "bare-supply-inertia-and-empty-genesis-underivability",
+      "role": "primary",
+      "statement_sha256": "0a6e51bc45e915dc053c899fef526849c391bedff776aa428e5a6ec92c0d41e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "bare-supply-inertia-and-empty-genesis-underivability",
+      "role": "secondary",
+      "statement_sha256": "0a6e51bc45e915dc053c899fef526849c391bedff776aa428e5a6ec92c0d41e1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Bare supply preserves the regime. The empty genesis regime supplies neither an instance nor an applicable rule.",
+    "reviewed_statement_sha256": "0a6e51bc45e915dc053c899fef526849c391bedff776aa428e5a6ec92c0d41e1",
+    "slug": "bare-supply-inertia-and-empty-genesis-underivability",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bare supply preserves the regime and genesis derives no instance"
+}

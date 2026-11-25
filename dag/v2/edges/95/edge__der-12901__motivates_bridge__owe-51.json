@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12901::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-12901",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "A supplied sign-reversing involution gives a sign-free presentation of one signed sum; finding such an involution is not addressed and the open question is not answered.",
+  "note_sha256": "db38d303aa965b8453d8d94ba3fd686bdaa2fa865ce13a85c4264ea3b4f1689b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

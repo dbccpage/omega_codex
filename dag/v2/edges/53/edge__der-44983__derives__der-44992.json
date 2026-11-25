@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44983::derives::DER-44992",
+  "edge_terms_docs": [],
+  "from_id": "DER-44983",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "connects signed matchgate cancellation to finite pushforward non-commutation with support.",
+  "note_sha256": "1c1ecf1216fdf4fc7a4c931ee47f8e73497de93ba3afc5df28e8680fd4263a62",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44992"
+}

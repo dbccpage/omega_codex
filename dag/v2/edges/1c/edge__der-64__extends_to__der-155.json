@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-64::extends_to::DER-155",
+  "edge_terms_docs": [],
+  "from_id": "DER-64",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the Int holonomy necessity without importing it; adds the Bool general-walk necessity and the converse given root paths",
+  "note_sha256": "f7b421c66d97780a90e8f0b13bbe02e071cb309b9a056a125c4ec1d4587007de",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-155"
+}

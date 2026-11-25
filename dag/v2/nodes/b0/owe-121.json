@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "303c14d819e1d5ec1729d130105696698681fdca9e321e6713844fedfd421e73",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/der_349_accountability_instances.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "ACCOUNTABILITY-OPERATIONAL-INSTITUTIONAL-LAYER",
+  "defines_terms": [
+    "accountability_operational_binding_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "accountability_operational_binding_terms"
+  ],
+  "id": "OWE-121",
+  "incoming_edge_ids": [
+    "EDGE::DER-349::motivates_bridge::OWE-121"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14",
+    "RT-07",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: DER-349 states the fibre criterion for the justified no-change, for the kinds of local green and global red, and for obligations, over supplied abstract models. It establishes nothing about a running system or an institution. Owed, each as a separate item: (1) a proposal type in an engine with an explicit no-change variant and a check that a deployed responder meets Correct on a declared set of presentations; in the repositories audited on 2026-11-14 no proposal type has such a variant. (2) Authority: a statement that separates who proposes, who evaluates and who authorizes by something other than supplied labels; DER-189 and TFQ-0684 give the split-class statement for authorization, and the fixtures of DER-349 compare role and identity strings only. (3) Time: a validity window for evidence and a statement of what stale evidence supports; the Rust check of DER-349 withholds evaluation on stale evidence by rule, with no Lean statement. (4) Dependent sensors: a count of independent observations under a declared dependence model, with rates; DER-349 has two stipulated fixtures only. (5) Model membership: whether the admitted presentations contain the actual situation. No replay or recomputation inside the model can discharge this item; it needs an attestation from outside the model, and what such an attestation is stays open. (6) One statement covering the three kinds of local green and global red together, including the empty report class of DER-15 and DER-117 and a common-action failure that no pair of presentations shows (the three-model fixture of DER-117). (7) A check that a system obeys CertRule, including a handoff summary that carries every obligation that is not discharged. Discharge of an item needs its own statement, model and check; citing DER-349 or a passing fixture run does not discharge any of them. Admission reserved for the layer: accountability_operational_binding_terms.",
+  "statement_sha256": "b5969e6edcf787a3e010b5ce6b6754ce809fbf4ebae45f61ae3114624b1a49c2",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "operational-accountability-evidence-and-model-membership",
+      "role": "primary",
+      "statement_sha256": "b5969e6edcf787a3e010b5ce6b6754ce809fbf4ebae45f61ae3114624b1a49c2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "operational-accountability-evidence-and-model-membership",
+      "role": "secondary",
+      "statement_sha256": "b5969e6edcf787a3e010b5ce6b6754ce809fbf4ebae45f61ae3114624b1a49c2",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "operational-accountability-evidence-and-model-membership",
+      "role": "secondary",
+      "statement_sha256": "b5969e6edcf787a3e010b5ce6b6754ce809fbf4ebae45f61ae3114624b1a49c2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The open items include deployed no-change behavior, authority, stale evidence, sensor dependence, attestation of model membership, joint obstruction and certificate handoff.",
+    "reviewed_statement_sha256": "b5969e6edcf787a3e010b5ce6b6754ce809fbf4ebae45f61ae3114624b1a49c2",
+    "slug": "operational-accountability-evidence-and-model-membership",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Authority beyond Supplied Labels, Time and Stale Evidence, Dependent Sensors, and Whether the Admitted Model Contains the Actual Situation"
+}

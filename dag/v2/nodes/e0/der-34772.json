@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwoAgentSix.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwoAgentSix",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8",
+      "theorems": [
+        "ising_char_poly_factorization"
+      ]
+    },
+    {
+      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_6/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "GRADE-TWO-RESULT-4772",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-34772",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-34772"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-34772::extends_to::OWE-4772"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The characteristic determinant of the two-site one-bond transverse Ising matrix factors as (x²−J²)(x²−J²−4h²), as an integer polynomial identity.",
+  "statement_sha256": "b3d2e4670003b10257b58c9cc9f107f3b7f9b9602533d79bb7db92009392a3b2",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-site-transverse-ising-characteristic-factorization",
+      "role": "primary",
+      "statement_sha256": "b3d2e4670003b10257b58c9cc9f107f3b7f9b9602533d79bb7db92009392a3b2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "two-site-transverse-ising-characteristic-factorization",
+      "role": "secondary",
+      "statement_sha256": "b3d2e4670003b10257b58c9cc9f107f3b7f9b9602533d79bb7db92009392a3b2",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The characteristic determinant factors as the two stated quadratics in the integer polynomial model.",
+    "reviewed_statement_sha256": "b3d2e4670003b10257b58c9cc9f107f3b7f9b9602533d79bb7db92009392a3b2",
+    "slug": "two-site-transverse-ising-characteristic-factorization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two-site open Ising determinant"
+}

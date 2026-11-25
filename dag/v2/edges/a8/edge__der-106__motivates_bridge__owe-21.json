@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-106::motivates_bridge::OWE-21",
+  "edge_terms_docs": [],
+  "from_id": "DER-106",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The regime isomorphism module carries transport of HasDemand under a uniform stake while leaving its decidability unstated.",
+  "note_sha256": "12559e36718724c8c3b236a0be6b285bd597d9449b06b9698d5f6e8788c26ada",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-21"
+}

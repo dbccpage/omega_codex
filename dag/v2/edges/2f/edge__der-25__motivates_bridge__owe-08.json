@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-25::motivates_bridge::OWE-08",
+  "edge_terms_docs": [],
+  "from_id": "DER-25",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Exact period-4 iff sheet-flip holonomy and minimal n = 3 stick threshold isolate the remaining open questions in OWE-08: forcing non-trivial holonomy over trivial holonomy and selecting n = 10 over n = 3.",
+  "note_sha256": "a4c9af9af577c61af1f09cbf42977461d60ae9072470e7bfe1b6c34bb83a0eea",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-08"
+}

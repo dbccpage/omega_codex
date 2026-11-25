@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ExactMeasurementTables.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ExactMeasurementTables",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ExactMeasurementTables.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028",
+      "theorems": [
+        "split_weights_pos_unit_size",
+        "split_weights_pos_split_members",
+        "split_weights_pos_complete",
+        "split_weights_pos_weights_exact"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "QUEUE-PROOF-3385",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16466",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16466"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16466::extends_to::OWE-3385"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The computational projectors form a complete measurement on (3/5, 4i/5). The exact outcome weights are 9/25 and 16/25.",
+  "statement_sha256": "b2baf74d266c6223d54a2d3c284acaa4129ff74161d6f4b098948a1e78ee5254",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "computational-projector-probabilities",
+      "role": "primary",
+      "statement_sha256": "b2baf74d266c6223d54a2d3c284acaa4129ff74161d6f4b098948a1e78ee5254",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "computational-projector-probabilities",
+      "role": "secondary",
+      "statement_sha256": "b2baf74d266c6223d54a2d3c284acaa4129ff74161d6f4b098948a1e78ee5254",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified vector gives the two exact outcome weights under the computational projectors.",
+    "reviewed_statement_sha256": "b2baf74d266c6223d54a2d3c284acaa4129ff74161d6f4b098948a1e78ee5254",
+    "slug": "computational-projector-probabilities",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact computational measurement weights for a complex unit state"
+}

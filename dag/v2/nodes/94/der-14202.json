@@ -1,0 +1,149 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SuccessionTranslationTotals.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SuccessionTranslationTotals",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_succession_translation_totals_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6caae7c3aacbe021c88a4f1f4e938ea5b281caafef07b9ee746b3f1fbdc44e69",
+      "theorems": [
+        "sim_endpoints_agree",
+        "owe34_fixed_enc_branchHost_nonunique",
+        "owe34_regHost_fixed_enc_stutter",
+        "owe34_unfixed_enc_occHost_diverges",
+        "sim_tr_unique_of_runInjective",
+        "run_occStep_eq_append",
+        "list_append_left_cancel",
+        "occStep_runInjective",
+        "occStep_sim_tr_unique",
+        "relCount_cons_same",
+        "relCount_cons_other",
+        "relCount_partition",
+        "relCount_del_same",
+        "relCount_del_other",
+        "relCount_mapT",
+        "totals_empty16",
+        "totals_potential",
+        "totals_mass",
+        "relCount_partner",
+        "totals_swap",
+        "step16_to_totals_step",
+        "reach16_to_totals_run",
+        "owe35_totals_homomorphism",
+        "rst_lower_and_mass_via_totals",
+        "totals_step_oneTerm_identify_gap",
+        "pairX_wf",
+        "pairY_wf",
+        "totals_step_pair_fibre_gap"
+      ]
+    },
+    {
+      "bound_sha256": "d2a7c17a6adebf817b8fc1ac873271ab1e3850b0c9c8bfffac7541de196803d7",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_code_universe_stage2.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_code_universe_stage2"
+    },
+    {
+      "bound_sha256": "0f5f5c79fc777c34c97d6d705732dc1ebcc8b96b16fc0e3e16dea18266db7f0f",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_code_universe_stage2_mutations"
+    },
+    {
+      "content_sha256": "3cfb639669e977f2cbdc652d3d07622c658e7ab82d3b00fc19e263b562b09372",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/code_universe_stage2.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c91fb62613d210d88a3a9971c9f25982b1297f2fb9a134f5dbcc98f6cb3a5330",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "UNIVERSES-STAGE2-R3-TRANSLATION-AND-RECORD-TOTALS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-14202",
+  "incoming_edge_ids": [
+    "EDGE::DER-127::derives::DER-14202",
+    "EDGE::DER-144::derives::DER-14202",
+    "EDGE::DER-70::derives::DER-14202",
+    "EDGE::OWE-01::supplies_terms::DER-14202",
+    "EDGE::OWE-03::supplies_terms::DER-14202",
+    "EDGE::OWE-04::supplies_terms::DER-14202"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module replays endpoint agreement across 62 histories, the 5-state MonotoneHost fixed-enc trace/core divergence, and unique tr selection on occStep across 31 candidate lists for OWE-34, and checks 4986 bounded RSt16 states and over 40000 Step16 transitions (including over 20000 Identify transitions with multi-atom glue collision and non-lifting aggregate Step boundaries) for OWE-35."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14202::extends_to::OWE-35",
+    "EDGE::DER-14202::motivates_bridge::OWE-34"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N15",
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/SuccessionTranslationTotals.lean (structural obstruction and operational specification homomorphism; imports SimulationCycleCollapse, FeedbackRecordCost, and AdmissionCount; dependencies within propext and Quot.sound): Part A (OWE-34) establishes endpoint state readout agreement for fixed encoding enc across all source histories (sim_endpoints_agree), constructs a 5-state MonotoneHost branchHost where two commuting translations sharing enc diverge on tr, step count, intermediate core values, and off-image core values (owe34_fixed_enc_branchHost_nonunique, alongside owe34_regHost_fixed_enc_stutter and owe34_unfixed_enc_occHost_diverges, showing selection data is needed in the unrestricted class and retiring translation_event_list_selection_terms as NEEDED DER-14202), and establishes that run-injectivity on the encoded image is one sufficient condition for unique tr determination (sim_tr_unique_of_runInjective, occStep_sim_tr_unique). Part B (OWE-35) defines totals : RSt -> Totals across all RSt states with zero well-formedness precondition, establishing totals_empty16, totals_potential, totals_mass, totals_swap, step16_to_totals_step across all five Step16 constructors including identify, reach16_to_totals_run, owe35_totals_homomorphism, and rst_lower_and_mass_via_totals (discharging OWE-35 as DISCHARGED_BY DER-14202), while totals_step_oneTerm_identify_gap and totals_step_pair_fibre_gap show that aggregate Step does not lift back to Step16 on reachable well-formed states.",
+  "statement_sha256": "b56b761d93306c60d83a374bfe2e20184bc1fe927f66cc0962e0f320c0a8a646",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "commuting-simulation-event-list-ambiguity-and-all-state-totals-transport",
+      "role": "primary",
+      "statement_sha256": "b56b761d93306c60d83a374bfe2e20184bc1fe927f66cc0962e0f320c0a8a646",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "commuting-simulation-event-list-ambiguity-and-all-state-totals-transport",
+      "role": "secondary",
+      "statement_sha256": "b56b761d93306c60d83a374bfe2e20184bc1fe927f66cc0962e0f320c0a8a646",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "commuting-simulation-event-list-ambiguity-and-all-state-totals-transport",
+      "role": "secondary",
+      "statement_sha256": "b56b761d93306c60d83a374bfe2e20184bc1fe927f66cc0962e0f320c0a8a646",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Endpoint agreement can coexist with distinct translations. Run injectivity suffices for uniqueness, and the aggregate totals carry the declared steps with separate converse obstructions.",
+    "reviewed_statement_sha256": "b56b761d93306c60d83a374bfe2e20184bc1fe927f66cc0962e0f320c0a8a646",
+    "slug": "commuting-simulation-event-list-ambiguity-and-all-state-totals-transport",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Commuting-translation event-list non-uniqueness vs run-injective sufficient uniqueness and all-states leftover-record to aggregate-totals step/potential homomorphism"
+}

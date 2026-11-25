@@ -1,0 +1,139 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "84d5d41589a2b5aeb7cb89e8386a597b9724554d57c110ebac2387de32646ef4",
+      "crate": "normal_forms",
+      "file": "code/rust/src/checks/normal_forms/tests/composition_examples.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:composition_examples"
+    },
+    {
+      "bound_sha256": "0685e2890f59202738844ea41979f9c3e5737ccdaf95d188205fcefdc7d064c2",
+      "crate": "normal_forms",
+      "file": "code/rust/src/checks/normal_forms/tests/composition_multi_hop.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:composition_multi_hop"
+    },
+    {
+      "content_sha256": "472a8c56ecddb3969ac3312560e9dec9ae3427ee754a5cd22880311b96ddff12",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/normal_forms/src/composition/examples.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "362111f9ede5b444c8a40b61d0a70fa82269a2bd9ff4620f745a9a3dadc559eb",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/normal_forms/src/composition/ledger.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "b5bc09bf6ca11c55ddb3e6e32cdd537058a5dd578ed05a74f2dc19a635d3ad76",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/normal_forms/src/composition/mod.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "e195808151d67019c250ed0e7e715bdf51a6c3c698270644a7d12516ec23cfb1",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/normal_forms/src/composition/pyhelp.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "014f3d37826b7710c99a878601b014cf0f25baf31ea88e71f43017cb1bb6da8a",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/normal_forms/src/composition/relational_hop.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "57021e7845b055a1f23baa3e5e9556905adbd1cc6c346512b1df50f722ee2c6c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/normal_forms/src/composition/stream_hops.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "6815d4192c8f92b6ddff9165e5bef22ec8be9738c45d40586fc0c9ad839ba949",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/normal_forms/src/composition/transport_hops.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "dfa88f4ed1913f8a2ba0b8fd1872ac61914ccf815a8e7f85a212c614ad7d81e9",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/normal_forms/src/composition/watermark.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "f5c68022201a9c9663373b2a21de87ffa95ea46188e37f4088f5036ba54d0296",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m13_rust_port.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "SNF-M13-RUST-COMPOSITION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10054",
+  "incoming_edge_ids": [
+    "EDGE::DER-10052::derives::DER-10054",
+    "EDGE::DER-10053::derives::DER-10054",
+    "EDGE::OWE-01::supplies_terms::DER-10054"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10054::derives::DER-10055",
+    "EDGE::DER-10054::motivates_bridge::OWE-7304",
+    "EDGE::DER-10054::motivates_bridge::OWE-7325"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The Rust module code/rust/src/checks/normal_forms/src/composition ports the multi-hop composition pipeline, the sealed loss ledger and the four example modules it is built from from the simplex-normal-forms Python package at source commit 17a9adf. Its 36 tests in 2 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
+  "statement_sha256": "437ebfc716f7ae16f847bd2304c16289b17083cfca81b4cfac1ff0279700cb2f",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "composition-and-loss-ledger-port-fixture-parity",
+      "role": "primary",
+      "statement_sha256": "437ebfc716f7ae16f847bd2304c16289b17083cfca81b4cfac1ff0279700cb2f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "composition-and-loss-ledger-port-fixture-parity",
+      "role": "secondary",
+      "statement_sha256": "437ebfc716f7ae16f847bd2304c16289b17083cfca81b4cfac1ff0279700cb2f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A60",
+      "key": "coding-and-cryptography",
+      "label": "Cryptography",
+      "review_slug": "composition-and-loss-ledger-port-fixture-parity",
+      "role": "secondary",
+      "statement_sha256": "437ebfc716f7ae16f847bd2304c16289b17083cfca81b4cfac1ff0279700cb2f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered tests compare the ported multi-hop composition and sealed loss ledger against its pinned reference output.",
+    "reviewed_statement_sha256": "437ebfc716f7ae16f847bd2304c16289b17083cfca81b4cfac1ff0279700cb2f",
+    "slug": "composition-and-loss-ledger-port-fixture-parity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust port of the normal forms multi-hop composition matches pinned Python outputs"
+}

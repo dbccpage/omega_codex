@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "35ead906b0bd856fe6dcc2f64076d941d14fc5f459e819ec868d20ceb28df34d",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9123_constructive_ordered_field.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4089",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4089",
+  "incoming_edge_ids": [
+    "EDGE::DER-32089::extends_to::OWE-4089",
+    "EDGE::DER-9126::motivates_bridge::OWE-4089",
+    "EDGE::OWE-3000::supplies_terms::OWE-4089"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-32089 (activation_derivative_formula, activation_first_order_condition, arbitrary_derivative_label). Recovered claim (low value): LGGR F2 archived Lean leaf shows only an integer expression identity and a rearrangement, insufficient for differentiability or Fermat Read in dag/derivations/09_information/der_9123_constructive_ordered_field.md (sha256 ad475a301d12), Source and placement. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4020dd6384b7ad4f8856d1f1e69acda82a810dd49deea88b02410085d525a4a3",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "integer-activation-rearrangement-with-unvalidated-derivative-label",
+      "role": "primary",
+      "statement_sha256": "4020dd6384b7ad4f8856d1f1e69acda82a810dd49deea88b02410085d525a4a3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "integer-activation-rearrangement-with-unvalidated-derivative-label",
+      "role": "secondary",
+      "statement_sha256": "4020dd6384b7ad4f8856d1f1e69acda82a810dd49deea88b02410085d525a4a3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Lean identity and zero-expression rearrangement hold for supplied integers. Assigning seven to a derivative label of the constant example remains possible in those terms.",
+    "reviewed_statement_sha256": "4020dd6384b7ad4f8856d1f1e69acda82a810dd49deea88b02410085d525a4a3",
+    "slug": "integer-activation-rearrangement-with-unvalidated-derivative-label",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR F2 archived Lean leaf shows only an integer expression identity and a rearrangement, insufficient for …"
+}

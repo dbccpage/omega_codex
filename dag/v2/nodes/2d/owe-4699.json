@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "0ab29fbe606293c5873dbb5cfac33ef26740e2cc7994da7d2994459643227e5c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_10.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4699",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4699",
+  "incoming_edge_ids": [
+    "EDGE::DER-11507::extends_to::OWE-4699",
+    "EDGE::DER-262::motivates_bridge::OWE-4699",
+    "EDGE::OWE-3000::supplies_terms::OWE-4699"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-11507. Recovered claim (low value): Exact Cayley (implicit midpoint) step conserves <H> exactly; for H = 3/2 Z + 2X, s = 1/5 gives -i(3Z+4X)/5, flip weight 16/25 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_10.md (sha256 0ab29fbe6062), row quantum_hamiltonian.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5831a1132ac86c11f303b151e86ee5bfa1f22022b77b8d7b5f299752d8858e58",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "cayley-step-energy-conservation-and-two-by-two-flip-weight",
+      "role": "primary",
+      "statement_sha256": "5831a1132ac86c11f303b151e86ee5bfa1f22022b77b8d7b5f299752d8858e58",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "cayley-step-energy-conservation-and-two-by-two-flip-weight",
+      "role": "secondary",
+      "statement_sha256": "5831a1132ac86c11f303b151e86ee5bfa1f22022b77b8d7b5f299752d8858e58",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-11507",
+      "edge_note_sha256": "f9e2443504570d63c1cf02dae60fd354ec07808d88304e8da4604a8ea8c5d111",
+      "statement_sha256": "5f3730296ce4c92c511c3f7fed55f8c4365e27dedd30d1a1a99741755bd33957"
+    },
+    "rationale": "The abstract Cayley statement uses the resolvent inverse. The named two-by-two fixture verifies its energy and flip-weight examples.",
+    "reviewed_statement_sha256": "5831a1132ac86c11f303b151e86ee5bfa1f22022b77b8d7b5f299752d8858e58",
+    "slug": "cayley-step-energy-conservation-and-two-by-two-flip-weight",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact Cayley (implicit midpoint) step conserves <H> exactly; for H = 3/2 Z + 2X, s = 1/5 gives …"
+}

@@ -1,0 +1,134 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RecordDetermination.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RecordDetermination",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_record_determination_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "448c88a2e7b73cdb2fb81d77765d87ac3eb9bfffb54fd9d26422d43e5d2321c8",
+      "theorems": [
+        "determined_eq_allAlong",
+        "determined_factive",
+        "determined_positive_introspection",
+        "own_record_determined",
+        "determined_refinement",
+        "refinement_of_preservation",
+        "gate_sound_determined",
+        "gate_sound_greatest",
+        "determined_fiber_constant",
+        "determined_negative_introspection",
+        "determined_and",
+        "determined_mono",
+        "truth_without_determination",
+        "finer_determines_more",
+        "unsound_gate_not_determined"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "8207682a95fe600452117b02d6b117076c1418cb25df5cddd04cb298969f0b0b",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_record_determination_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_record_determination_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_record_determination_mutations"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "c17bd739dd6387ece566d90db44dad597d84558393708bbcc477061a02cdf059",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/detector_and_determination.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c1586b270d246b620e293af2c5e12245e5635ae7504524848c007555d3a075b0",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_160_record_relative_determination_operator.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-RECORD-RELATIVE-DETERMINATION-OPERATOR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-160",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::extends_to::DER-160",
+    "EDGE::DER-118::derives::DER-160",
+    "EDGE::DER-52::extends_to::DER-160",
+    "EDGE::OWE-01::supplies_terms::DER-160"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-160::derives::DER-14800",
+    "EDGE::DER-160::motivates_bridge::OWE-6078"
+  ],
+  "research_map_refs": [
+    "N09",
+    "N15",
+    "N21"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/RecordDetermination.lean (core-only reconstruction of CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean determined_is_true, positive_introspection, own_record_is_determined, refinement_preserves_determination, fiber_soundness_is_maximal; layer formal distinction, no epistemic or institutional reading): for a supplied record map r and proposition p, Determined r p x := forall y, r y = r x -> p y is definitionally equal to UniversalImageDescent.allAlong r p (r x) (determined_eq_allAlong); it is factive (determined_factive), positively introspective (determined_positive_introspection), holds for the own-record proposition (own_record_determined), is preserved by refinement s x = s y -> r x = r y (determined_refinement) with the converse that preservation for all propositions forces refinement (refinement_of_preservation); a sound gate on records gives gate (r x) -> Determined r safe x, derived from allAlong_maximal (gate_sound_determined), and the gate allAlong r safe on records is sound and above every sound gate on records (gate_sound_greatest), which is the imported allAlong_greatest_sound applied to r and safe, restated in the record vocabulary with nothing new derived; determination is constant on record fibers (determined_fiber_constant), has constructive negative introspection (determined_negative_introspection), commutes with conjunction (determined_and) and is monotone in the proposition (determined_mono). Negative fixtures on Bool with the constant record: a true proposition that is not determined (truth_without_determination), a finer record determining what the coarser one does not (finer_determines_more), an unsound gate whose accepted record has an unsafe point in its fiber (unsound_gate_not_determined). Differences from the source: universe-polymorphic types; the gate statement is derived from allAlong_maximal instead of re-derived; the converse of refinement is added; DER-11 (function-level factorization through a finite report decoding iff fiber-constant, labelled knows-iff-determined in the legacy registry) is a different statement and is not restated. Admissions: Lean core host, record map and propositions supplied, no fiber-enumeration procedure, Prop-valued with no decidability. No minimum is claimed. OPEN/OWED: any reading of Determined as an agent-level notion; fiber enumeration procedures.",
+  "statement_sha256": "aaf0f4218a1ad3effbc3808a8026f401e5a03433328312ad4b634e66389fddb7",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "record-fibre-determination-and-greatest-sound-gate",
+      "role": "primary",
+      "statement_sha256": "aaf0f4218a1ad3effbc3808a8026f401e5a03433328312ad4b634e66389fddb7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "record-fibre-determination-and-greatest-sound-gate",
+      "role": "secondary",
+      "statement_sha256": "aaf0f4218a1ad3effbc3808a8026f401e5a03433328312ad4b634e66389fddb7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A proposition holds at all states in the record fibre exactly when the declared determination holds. The record gate is greatest among sound gates and respects refinement.",
+    "reviewed_statement_sha256": "aaf0f4218a1ad3effbc3808a8026f401e5a03433328312ad4b634e66389fddb7",
+    "slug": "record-fibre-determination-and-greatest-sound-gate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Record-Relative Determination Operator: Factivity, Introspection, Refinement and Sound Gates"
+}

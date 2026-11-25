@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-10546",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Lean core host admission for the erasure and garbling numerals.",
+  "note_sha256": "7e8433cd14b0c3c22150bdd02b30a99a214229f0139899555f469f0eb11a847b",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-10546"
+}

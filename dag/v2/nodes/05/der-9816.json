@@ -1,0 +1,137 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/BookedPhase/ChoiCCZ.lean",
+      "kind": "lean_decl",
+      "module": "BookedPhase.ChoiCCZ",
+      "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/choi_ccz/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "898b026afb9a8aa6f520cc06b679c6407ef363671dcebac70cea23fec4c9d3ff",
+      "theorems": [
+        "basis2_correct",
+        "rel2_init",
+        "rel2H_wire",
+        "rel2H_phase",
+        "rel2_step",
+        "rel2_foldl",
+        "foldl_h2",
+        "foldl_len2",
+        "cubVal_append",
+        "cubVal_map",
+        "cubVal_even",
+        "cqTerm_big",
+        "inner_kernel",
+        "bigCQ_book",
+        "choiInnerCCZ_correct",
+        "ip_choi2",
+        "nrm_choi2",
+        "pairs_conv",
+        "projEquivCCZ_correct",
+        "projEquivCCZU_correct",
+        "ccz_sq_id",
+        "ccz_not_id",
+        "ccz_symm",
+        "toffoli_sq_id",
+        "ccz_branches"
+      ]
+    },
+    {
+      "bound_sha256": "c971f7223ec37681a667e52f7cc3218eeb0078ea3c9fd114676777332a1b6554",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_booked_phase.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_booked_phase"
+    },
+    {
+      "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_booked_phase_mutations"
+    },
+    {
+      "content_sha256": "e0f1849a685b0f460f5e8dadeb9e24c0c1ee37ded1b226a4c73a98ffa7d1cea3",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase_registered/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ea41fa70c284094efe0488ee451664206b6b36ed23962d19272de3a1ab07f43a",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase/llm.txt",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "BOOKED-PHASE-CCZ-MAP-EQUIVALENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9816",
+  "incoming_edge_ids": [
+    "EDGE::DER-9815::derives::DER-9816",
+    "EDGE::OWE-01::supplies_terms::DER-9816"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays the CCZ squared fixture and its negative control."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9816::derives::DER-9817"
+  ],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/BookedPhase/ChoiCCZ.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/ChoiCCZ.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Normalised (DER-9815).) The Choi construction extends to Clifford+CCZ circuits as one booked cubic evaluation (choiSumCCZ, choiEvalCCZ), giving decision procedures for map equivalence up to a scalar and, normalised, up to a global phase under the complex-scalar interpretation (projEquivCCZ_correct, projEquivCCZU_correct). Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "67046eaa26f39194f0efc72c04a9b9407673c0029be3756ba0f88b1450f01a34",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "clifford-ccz-choi-comparison-by-cubic-evaluation",
+      "role": "primary",
+      "statement_sha256": "67046eaa26f39194f0efc72c04a9b9407673c0029be3756ba0f88b1450f01a34",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "clifford-ccz-choi-comparison-by-cubic-evaluation",
+      "role": "secondary",
+      "statement_sha256": "67046eaa26f39194f0efc72c04a9b9407673c0029be3756ba0f88b1450f01a34",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "clifford-ccz-choi-comparison-by-cubic-evaluation",
+      "role": "secondary",
+      "statement_sha256": "67046eaa26f39194f0efc72c04a9b9407673c0029be3756ba0f88b1450f01a34",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The booked cubic Choi sum gives the stated proportional and normalized map equivalence tests under the circuit terms.",
+    "reviewed_statement_sha256": "67046eaa26f39194f0efc72c04a9b9407673c0029be3756ba0f88b1450f01a34",
+    "slug": "clifford-ccz-choi-comparison-by-cubic-evaluation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Clifford+CCZ map equivalence up to a phase"
+}

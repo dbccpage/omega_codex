@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ReadyIntake.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ReadyIntake",
+      "receipt_path": "dag/derivations/integration/ready_intake_50/evidence/ReadyIntake.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a464f4669241f1ac07bc8dc1c4e44ba710006d041a21a975cc980f22b3d9c2a0",
+      "theorems": [
+        "phase_point_completeness",
+        "fourier_phase_points",
+        "affine_line_tables",
+        "magic_negativity_conventions"
+      ]
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "69eac2ae316cc6aefb8bef5707450c7a67804f2b4cdd8a7828224ae673c703f3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "READY-INTAKE-3005",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16304",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16304"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16304::extends_to::OWE-3005"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Displaced parity matrices give the qutrit Born pairing and Fourier covariance. All twelve affine lines have stabilizer tables. The sign state (1,1,−1) has W(0,0)=−1/9, negative mass 2/9 and excess of the ℓ¹ norm over one of 4/9.",
+  "statement_sha256": "b766681edf200e52830e43e8bb544ce59fb48333553e0399da4a5681f90cd334",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "qutrit-displaced-parity-and-negativity",
+      "role": "primary",
+      "statement_sha256": "b766681edf200e52830e43e8bb544ce59fb48333553e0399da4a5681f90cd334",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "qutrit-displaced-parity-and-negativity",
+      "role": "secondary",
+      "statement_sha256": "b766681edf200e52830e43e8bb544ce59fb48333553e0399da4a5681f90cd334",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "qutrit-displaced-parity-and-negativity",
+      "role": "secondary",
+      "statement_sha256": "b766681edf200e52830e43e8bb544ce59fb48333553e0399da4a5681f90cd334",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named finite matrices give the pairing and covariance and the explicit state gives the stated negative mass.",
+    "reviewed_statement_sha256": "b766681edf200e52830e43e8bb544ce59fb48333553e0399da4a5681f90cd334",
+    "slug": "qutrit-displaced-parity-and-negativity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Displaced parity matrices give the qutrit Born pairing and Fourier covariance"
+}

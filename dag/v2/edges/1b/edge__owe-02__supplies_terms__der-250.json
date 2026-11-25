@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-02::supplies_terms::DER-250",
+  "edge_terms_docs": [],
+  "from_id": "OWE-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "PrimitivePassage requires the off-diagonal assertion guard S1_off_diagonal_pair_witness (wfPair).",
+  "note_sha256": "fc4488a1f214505546f6459f60533471f0cc88703a46d88cd2d1baaa9f4f2d2d",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S1_off_diagonal_pair_witness"
+  ],
+  "to_id": "DER-250"
+}

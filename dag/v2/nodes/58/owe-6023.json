@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6023",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6023",
+  "incoming_edge_ids": [
+    "EDGE::DER-16499::extends_to::OWE-6023",
+    "EDGE::DER-199::motivates_bridge::OWE-6023",
+    "EDGE::OWE-3000::supplies_terms::OWE-6023"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16499. Recovered claim (low value): Squared aggregate cannot see curvature: (1,-1,0) and (1,1,0) both have sum of squares 2 but d1 values 0 and 2. Legacy source: papers/non_pfp/003_degree_wise_dsl/lean4/DegreeSeparation.lean:squaredAggregate_sign_collision. Listed in the legacy claim map legacy_2026-11-10/PFP-13.map.json as PFP-13/dsl-sign-collision; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a1e66f95906fe5917dd8e3cfd9c5c7b4b0155e264d3608ebede008a0e54baa42",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "equal-squared-aggregate-different-face-curvature",
+      "role": "primary",
+      "statement_sha256": "a1e66f95906fe5917dd8e3cfd9c5c7b4b0155e264d3608ebede008a0e54baa42",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "equal-squared-aggregate-different-face-curvature",
+      "role": "secondary",
+      "statement_sha256": "a1e66f95906fe5917dd8e3cfd9c5c7b4b0155e264d3608ebede008a0e54baa42",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "equal-squared-aggregate-different-face-curvature",
+      "role": "secondary",
+      "statement_sha256": "a1e66f95906fe5917dd8e3cfd9c5c7b4b0155e264d3608ebede008a0e54baa42",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two signed cochains have identical sums of squares and face values zero and two. The aggregate loses that curvature distinction.",
+    "reviewed_statement_sha256": "a1e66f95906fe5917dd8e3cfd9c5c7b4b0155e264d3608ebede008a0e54baa42",
+    "slug": "equal-squared-aggregate-different-face-curvature",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Squared aggregate cannot see curvature: (1,-1,0) and (1,1,0) both have sum of squares 2 but d1 values 0 and 2."
+}

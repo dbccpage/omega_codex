@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Representation.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Representation",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/Representation.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0692d5e9c7e23d5249991639d0c3724aca7986404028ccb235be2f28d13e4e7a",
+      "theorems": [
+        "unique_acceptance_breaks"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f7e513883be1f5a7f2b64da2ec35b4ad4fc0fe406abf5c1e35c743c0be32cf85",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N003RepresentationAbundanceIsNotPhysicalAuthority/Lean4/Representation.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4632",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24632",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24632"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24632::extends_to::OWE-4632"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Unique acceptance breaks under representation plenitude.",
+  "statement_sha256": "c290177dddd56793d6b8d50c4afdb44a28d674c61cbc1403928c2befeb245cbf",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "representation-plurality-breaks-unique-acceptance",
+      "role": "primary",
+      "statement_sha256": "c290177dddd56793d6b8d50c4afdb44a28d674c61cbc1403928c2befeb245cbf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "representation-plurality-breaks-unique-acceptance",
+      "role": "secondary",
+      "statement_sha256": "c290177dddd56793d6b8d50c4afdb44a28d674c61cbc1403928c2befeb245cbf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A second accepted representation of the same observed value breaks uniqueness at the representation level.",
+    "reviewed_statement_sha256": "c290177dddd56793d6b8d50c4afdb44a28d674c61cbc1403928c2befeb245cbf",
+    "slug": "representation-plurality-breaks-unique-acceptance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unique acceptance breaks under representation plenitude"
+}

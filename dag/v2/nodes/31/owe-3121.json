@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3121",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3121",
+  "incoming_edge_ids": [
+    "EDGE::DER-105::motivates_bridge::OWE-3121",
+    "EDGE::OWE-3000::supplies_terms::OWE-3121"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Every Regime4 state has a canonical key (sorted data, sorted pairs under sortPair4, normalised mark list) such that two states are Iso4-isomorphic iff their keys are equal. The key therefore classifies regimes up to renaming, and orbits are enumerable by key. Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-0.map.json as genesis_computation-0/regime4-canonical-key; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "edd42174866bd50992d8f6a0b4a0c05d878392c3d0b9014677c20737ffac57a0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "regime4-canonical-key-classifies-renamings",
+      "role": "primary",
+      "statement_sha256": "edd42174866bd50992d8f6a0b4a0c05d878392c3d0b9014677c20737ffac57a0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "regime4-canonical-key-classifies-renamings",
+      "role": "secondary",
+      "statement_sha256": "edd42174866bd50992d8f6a0b4a0c05d878392c3d0b9014677c20737ffac57a0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target compares isomorphism of the declared finite regime type with equality of its normalized keys.",
+    "reviewed_statement_sha256": "edd42174866bd50992d8f6a0b4a0c05d878392c3d0b9014677c20737ffac57a0",
+    "slug": "regime4-canonical-key-classifies-renamings",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Every Regime4 state has a canonical key (sorted data, sorted pairs under sortPair4, normalised mark list) …"
+}

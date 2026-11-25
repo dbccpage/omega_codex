@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9136::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "DER-9136",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Realizes normalized supplied weights on rational coordinate blocks. The selection of the weights and the phase and pairing bridge remain open.",
+  "note_sha256": "28cd06d63ea9fc30ac8852e3e221f56a5133ec7e73dbc72fea85ba3c5a6b3497",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

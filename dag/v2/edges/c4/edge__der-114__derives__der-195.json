@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-114::derives::DER-195",
+  "edge_terms_docs": [],
+  "from_id": "DER-114",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses hol and pot of CycleL1Minimum: the components of relHol6 are 2-cycle holonomies reduced modulo 6",
+  "note_sha256": "5286cac2578267dc32a6f86b8e38fb505ddbb878c077a2605111261dbb3835c2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-195"
+}

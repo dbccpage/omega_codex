@@ -1,0 +1,168 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SignedBellReconstruction.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SignedBellReconstruction",
+      "receipt_path": "dag/derivations/03_finite_obstruction/signed_bell_reconstruction/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6b1d61521d653d9dfcb20a8f662a2215456c498b2a8c7596459645a58dd8d826",
+      "theorems": [
+        "deterministic_chsh",
+        "binary_cell_from_moments",
+        "report_section",
+        "chsh_from_report",
+        "isotropic_minimum",
+        "isotropic_positive_iff",
+        "section_negativity_need_not_be_minimal",
+        "bound",
+        "cost_nonneg",
+        "cost_zero_iff",
+        "isotropic_section_exact",
+        "optimal_negative_mass",
+        "section_cost",
+        "section_reports"
+      ]
+    },
+    {
+      "bound_sha256": "aa0c6e34a716b3ff97a825adf37f7f7fc2cfb476d55b5c6f09a826e957d28230",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_signed_bell_reconstruction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_signed_bell_reconstruction"
+    },
+    {
+      "bound_sha256": "75dbcd447936a4e0c808f1b629e8a5a368c5062a5a530522e00e78361fb41785",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_cf_negative_mass.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cf_negative_mass"
+    },
+    {
+      "content_sha256": "0b13afca71b42a8b6e873cdd3d32dc68a57efa5ffe175b06b403ec67617df349",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/signed_bell_reconstruction/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "SIGNED-MARGINAL-RECONSTRUCTION-POSITIVITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9159",
+  "incoming_edge_ids": [
+    "EDGE::DER-164::derives::DER-9159",
+    "EDGE::OWE-01::supplies_terms::DER-9159"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The first Rust test sums all binary context cells over 560 numerator-and-denominator cases and checks the positive alternative control. The independently certified LP check already compares the isotropic negative mass and contextual fraction on its declared fixtures."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9159::derives::DER-16601",
+    "EDGE::DER-9159::derives::DER-16607",
+    "EDGE::DER-9159::derives::DER-16608",
+    "EDGE::DER-9159::derives::DER-9161",
+    "EDGE::DER-9159::derives::DER-9165",
+    "EDGE::DER-9159::extends_to::DER-31662",
+    "EDGE::DER-9159::extends_to::DER-31806",
+    "EDGE::DER-9159::extends_to::DER-31877",
+    "EDGE::DER-9159::extends_to::DER-31997",
+    "EDGE::DER-9159::motivates_bridge::OWE-3012",
+    "EDGE::DER-9159::motivates_bridge::OWE-3013",
+    "EDGE::DER-9159::motivates_bridge::OWE-3014",
+    "EDGE::DER-9159::motivates_bridge::OWE-3015",
+    "EDGE::DER-9159::motivates_bridge::OWE-3016",
+    "EDGE::DER-9159::motivates_bridge::OWE-3017",
+    "EDGE::DER-9159::motivates_bridge::OWE-3018",
+    "EDGE::DER-9159::motivates_bridge::OWE-3226",
+    "EDGE::DER-9159::motivates_bridge::OWE-3228",
+    "EDGE::DER-9159::motivates_bridge::OWE-3229",
+    "EDGE::DER-9159::motivates_bridge::OWE-3232",
+    "EDGE::DER-9159::motivates_bridge::OWE-3233",
+    "EDGE::DER-9159::motivates_bridge::OWE-3234",
+    "EDGE::DER-9159::motivates_bridge::OWE-3236",
+    "EDGE::DER-9159::motivates_bridge::OWE-3241",
+    "EDGE::DER-9159::motivates_bridge::OWE-3242",
+    "EDGE::DER-9159::motivates_bridge::OWE-3243",
+    "EDGE::DER-9159::motivates_bridge::OWE-3244",
+    "EDGE::DER-9159::motivates_bridge::OWE-3245",
+    "EDGE::DER-9159::motivates_bridge::OWE-3246",
+    "EDGE::DER-9159::motivates_bridge::OWE-3247",
+    "EDGE::DER-9159::motivates_bridge::OWE-3993",
+    "EDGE::DER-9159::motivates_bridge::OWE-3994",
+    "EDGE::DER-9159::motivates_bridge::OWE-3995",
+    "EDGE::DER-9159::motivates_bridge::OWE-3996",
+    "EDGE::DER-9159::motivates_bridge::OWE-3997",
+    "EDGE::DER-9159::motivates_bridge::OWE-4002",
+    "EDGE::DER-9159::motivates_bridge::OWE-4003",
+    "EDGE::DER-9159::motivates_bridge::OWE-4004",
+    "EDGE::DER-9159::motivates_bridge::OWE-4005",
+    "EDGE::DER-9159::motivates_bridge::OWE-4006",
+    "EDGE::DER-9159::motivates_bridge::OWE-4007",
+    "EDGE::DER-9159::motivates_bridge::OWE-4008",
+    "EDGE::DER-9159::motivates_bridge::OWE-4009",
+    "EDGE::DER-9159::motivates_bridge::OWE-4014",
+    "EDGE::DER-9159::motivates_bridge::OWE-4015",
+    "EDGE::DER-9159::motivates_bridge::OWE-4017",
+    "EDGE::DER-9159::motivates_bridge::OWE-4018",
+    "EDGE::DER-9159::motivates_bridge::OWE-4019",
+    "EDGE::DER-9159::motivates_bridge::OWE-4020"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied binary two-setting report, a signed section reproduces all reported moments after the declared scaling. On the supplied isotropic CHSH family with visibility p/d between zero and one and d positive, the minimum negative mass of normalized signed extensions is max(0,p/d-1/2), attained by the signed section, and a nonnegative joint exists exactly when 2p is at most d. For an all-correlations-one report the canonical signed section has negative mass 3/8 but the same report has a nonnegative joint. The scope is finite signed weights at a common integer scale.",
+  "statement_sha256": "47f37ef35f269966b19c215ca26bca0923565e3d13c241bd55b987e45893b77e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "minimum-negative-mass-of-isotropic-bell-extensions",
+      "role": "primary",
+      "statement_sha256": "47f37ef35f269966b19c215ca26bca0923565e3d13c241bd55b987e45893b77e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "minimum-negative-mass-of-isotropic-bell-extensions",
+      "role": "secondary",
+      "statement_sha256": "47f37ef35f269966b19c215ca26bca0923565e3d13c241bd55b987e45893b77e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "minimum-negative-mass-of-isotropic-bell-extensions",
+      "role": "secondary",
+      "statement_sha256": "47f37ef35f269966b19c215ca26bca0923565e3d13c241bd55b987e45893b77e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the supplied isotropic family the signed section attains the stated negative-mass floor. A separate report distinguishes canonical-section negativity from positive feasibility.",
+    "reviewed_statement_sha256": "47f37ef35f269966b19c215ca26bca0923565e3d13c241bd55b987e45893b77e",
+    "slug": "minimum-negative-mass-of-isotropic-bell-extensions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Signed reconstruction and positive joint feasibility"
+}

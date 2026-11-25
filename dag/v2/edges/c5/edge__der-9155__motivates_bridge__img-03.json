@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9155::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "DER-9155",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The scoped repair comparison leaves the scalar and phase bridge open.",
+  "note_sha256": "e47a85f5b238bbd71fb8a6063ef1ad19be53fc37db7dbeed21eea6be22f5e520",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

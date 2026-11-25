@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "974c809a725d092baf0af3c6854c442f6ed2e0dd2b742c6212b16224b592ac14",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_73_wdp_batch_11_obstruction_and_window_synthesis.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4034",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4034",
+  "incoming_edge_ids": [
+    "EDGE::DER-73::motivates_bridge::OWE-4034",
+    "EDGE::OWE-3000::supplies_terms::OWE-4034"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Prose: finite-window obstruction bounds, local-global overlap compatibility certificates, additive defect subadditivity. Read in dag/derivations/06_wdp/der_73_wdp_batch_11_obstruction_and_window_synthesis.md (sha256 2cbbe5157b73), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "761c5dd6517fcfc34a0eca6cd8dab568fca7b53f1a6edf6936f4a964f23a3af2",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "finite-window-overlap-and-additive-defect-bounds",
+      "role": "primary",
+      "statement_sha256": "761c5dd6517fcfc34a0eca6cd8dab568fca7b53f1a6edf6936f4a964f23a3af2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "finite-window-overlap-and-additive-defect-bounds",
+      "role": "secondary",
+      "statement_sha256": "761c5dd6517fcfc34a0eca6cd8dab568fca7b53f1a6edf6936f4a964f23a3af2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "finite-window-overlap-and-additive-defect-bounds",
+      "role": "secondary",
+      "statement_sha256": "761c5dd6517fcfc34a0eca6cd8dab568fca7b53f1a6edf6936f4a964f23a3af2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical prose groups compatibility and subadditivity. The current batch declarations concern changing counts, duration, recurrence, observation classes and exhaustion.",
+    "reviewed_statement_sha256": "761c5dd6517fcfc34a0eca6cd8dab568fca7b53f1a6edf6936f4a964f23a3af2",
+    "slug": "finite-window-overlap-and-additive-defect-bounds",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prose: finite-window obstruction bounds, local-global overlap compatibility certificates, additive defect …"
+}

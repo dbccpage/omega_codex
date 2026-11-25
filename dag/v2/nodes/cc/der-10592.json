@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/MinimumRSI.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.MinimumRSI",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/minimum_rsi_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
+      "theorems": [
+        "program_result_and_cost",
+        "all_programs_same_output",
+        "successor_removes_one_tap",
+        "strict_step_cost",
+        "delete_card_fixed"
+      ]
+    },
+    {
+      "bound_sha256": "1c33d6474523a67b914ba49e34b966c64020860aec69f11451354712896a6c84",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/minimum_rsi.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:minimum_rsi"
+    },
+    {
+      "content_sha256": "60f8db6ce0f1c4466cd2dd6ebd1a42ce8b1a955c5b68bc46cd19760ee8a6df46",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/minimum_rsi.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "CW-M24-MINIMUM-RSI",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10592",
+  "incoming_edge_ids": [
+    "EDGE::DER-154::extends_to::DER-10592",
+    "EDGE::OWE-01::supplies_terms::DER-10592"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.MinimumRSI, 5 theorems check the following. A card is a list of tap and delete instructions, and program n is n taps followed by delete. Program n on any input returns the input with its first tap removed, at cost n + 1, so all programs give the same output. One step turns program n + 1 into program n at strictly lower cost, and program 0 is fixed by the step. The only axiom used is propext. The Rust port code/rust/src/cognitive_warfare/src/minimum_rsi.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/minimum_rsi.rs (1 test) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "f83b415784e0e5c50321b8923644444120772067b7c9cb45805aee0ddf119748",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "tap-delete-program-step-preserves-output-and-reduces-cost",
+      "role": "primary",
+      "statement_sha256": "f83b415784e0e5c50321b8923644444120772067b7c9cb45805aee0ddf119748",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "tap-delete-program-step-preserves-output-and-reduces-cost",
+      "role": "secondary",
+      "statement_sha256": "f83b415784e0e5c50321b8923644444120772067b7c9cb45805aee0ddf119748",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each program deletes the first tap and costs its length. Shortening a positive tap prefix preserves the output and lowers that cost, and the zero-prefix program is fixed.",
+    "reviewed_statement_sha256": "f83b415784e0e5c50321b8923644444120772067b7c9cb45805aee0ddf119748",
+    "slug": "tap-delete-program-step-preserves-output-and-reduces-cost",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Tap and delete card programs"
+}

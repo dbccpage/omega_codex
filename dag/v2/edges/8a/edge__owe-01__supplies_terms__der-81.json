@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-81",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "BookkeepingObstruction Slice S6 requires the Lean 4.33.0 core host substrate (S0).",
+  "note_sha256": "867f742181702b55836bb5629b3c6cdfad36e5532d9599b976401fa099066c64",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-81"
+}

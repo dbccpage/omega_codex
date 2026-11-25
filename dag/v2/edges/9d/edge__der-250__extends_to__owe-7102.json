@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-250::extends_to::OWE-7102",
+  "edge_terms_docs": [],
+  "from_id": "DER-250",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "extension_resolves clears the pair when a live, licensed, funded state executes a valid separating column. Discharged by DER-250.",
+  "note_sha256": "8146fd5ab059c272a687667590c12fbc67f0c06f5b75f3f39b8756ec4a2270be",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7102"
+}

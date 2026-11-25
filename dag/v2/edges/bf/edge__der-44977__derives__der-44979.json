@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44977::derives::DER-44979",
+  "edge_terms_docs": [],
+  "from_id": "DER-44977",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses AllMixed, mergePort, and countModels from DER-44977 to establish Fano-free obstructions, parsimonious AG(2,3) compression, and hyperforest transparency.",
+  "note_sha256": "15b5c73bcc91e0596004ce1cae77468665f3ddec861e9eb0d8445c0325e11cd7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44979"
+}

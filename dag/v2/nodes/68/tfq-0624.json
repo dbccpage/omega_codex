@@ -1,0 +1,142 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/TrotterObservableFiltering.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.TrotterObservableFiltering",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_trotter_observable_filtering_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3c4d7615a613afc7f3e49b4cdd39fd63c50cd0e86f79755eb92ec13d26529c7f",
+      "theorems": [
+        "paired_bound",
+        "pair_normalization",
+        "square_bound",
+        "energy_bound",
+        "margin_positivity",
+        "uniform_envelope_positive",
+        "threshold_must_be_strict",
+        "m1_value_cross_multiplication",
+        "staggered_difference",
+        "subdivision_square",
+        "quotient_adapter_iff",
+        "kills_repairs_iff_translation_invariance",
+        "projector_adapter_kills_fixed_repairs",
+        "exact_cochain_period",
+        "constant_is_not_exact"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c6c7cfc83105a32e3b60edfa79ebc21f569fd1ca2059e3026e2746fb50182689",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0624_wdp_qs10_trotter_observable_filtering_entanglement_witness.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "75b48b3b5fdbed5f3d4ca2bc9fae6bce2cf5f7061371869078ad022bf6cc4007",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "PGW-WDP-QS10-TROTTER-FILTER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0624",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0624",
+    "EDGE::TFQ-0623::derives::TFQ-0624"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0625"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0623"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
+    "stage": "06_wdp",
+    "uuid": "65a23200-0636-5098-9c5b-a3e25db65f7f"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0624::derives::TFQ-0625"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp qs10 trotter observable filtering entanglement witness formalizes exact relations verified by Lean theorems paired_bound, pair_normalization over declared finite carriers.",
+  "statement_sha256": "b6620b6a614b20b69fcfbd4328534ae7be9f03073aaac884178f3fe4e5cb2c09",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-observable-filtering-bounds-and-strict-margin",
+      "role": "primary",
+      "statement_sha256": "b6620b6a614b20b69fcfbd4328534ae7be9f03073aaac884178f3fe4e5cb2c09",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "finite-observable-filtering-bounds-and-strict-margin",
+      "role": "secondary",
+      "statement_sha256": "b6620b6a614b20b69fcfbd4328534ae7be9f03073aaac884178f3fe4e5cb2c09",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "finite-observable-filtering-bounds-and-strict-margin",
+      "role": "secondary",
+      "statement_sha256": "b6620b6a614b20b69fcfbd4328534ae7be9f03073aaac884178f3fe4e5cb2c09",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The bundle checks paired normalization, square and energy bounds, strict witness margins and finite filter quotient controls.",
+    "reviewed_statement_sha256": "b6620b6a614b20b69fcfbd4328534ae7be9f03073aaac884178f3fe4e5cb2c09",
+    "slug": "finite-observable-filtering-bounds-and-strict-margin",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Qs10 Trotter Observable Filtering Entanglement Witness"
+}

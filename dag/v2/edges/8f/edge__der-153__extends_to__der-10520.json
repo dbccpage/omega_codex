@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-153::extends_to::DER-10520",
+  "edge_terms_docs": [],
+  "from_id": "DER-153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records a constant-report section obstruction beside the fibre minimum at DER-153.",
+  "note_sha256": "d9185f47493d8d709bce8d6b2a4f37e080856bfbd1a2409c83104d1b9323c0ec",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10520"
+}

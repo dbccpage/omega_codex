@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-56::derives::DER-16117",
+  "edge_terms_docs": [],
+  "from_id": "DER-56",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "DER-56 supplies the carrier, definition or earlier bound used in this derivation.",
+  "note_sha256": "0b2533d01ceccfe11defa874d902a1e835adb2131233d21a760f255fcf7251a5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16117"
+}

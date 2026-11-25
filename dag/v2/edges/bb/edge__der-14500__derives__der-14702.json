@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14500::derives::DER-14702",
+  "edge_terms_docs": [],
+  "from_id": "DER-14500",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.GraphTallyCohomology for SpanningForestData, compCount, and H1Class separating b1 = 0 scalar shift graphs from b1 = 1 spinor diamonds.",
+  "note_sha256": "ef7ebe87b36ff3de97337533357e19e55c8efc352d5e2f81bb999621ed3cef56",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14702"
+}

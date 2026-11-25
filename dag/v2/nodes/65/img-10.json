@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "IMAGINED",
+  "claim_role": "planned-target",
+  "code": "STAGE-13-COSMOS-SELF-HOSTING-METATHEORY",
+  "defines_terms": [
+    "internal_syntax_encoding_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "internal_syntax_encoding_terms"
+  ],
+  "id": "IMG-10",
+  "incoming_edge_ids": [
+    "EDGE::DER-108::extends_to::IMG-10",
+    "EDGE::DER-14901::motivates_bridge::IMG-10",
+    "EDGE::DER-17::extends_to::IMG-10",
+    "EDGE::DER-62::extends_to::IMG-10",
+    "EDGE::DER-68::extends_to::IMG-10",
+    "EDGE::DER-69::extends_to::IMG-10",
+    "EDGE::DER-703::extends_to::IMG-10",
+    "EDGE::DER-75::extends_to::IMG-10"
+  ],
+  "layer": "7_IMAGINED_COSMOS_EXTENSION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N12",
+    "N18",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Extend the internal metatheory slice (InternalMetatheory.lean) into a self-hosting finite syntax, type checker, and reflective stage compiler capable of internalizing each stage of the derivation DAG along the diagonal tower.",
+  "statement_sha256": "1e55ce557f3b3b1be3ad2ae72e0c86e5c0f90560743a1f15cbe928a5149405e0",
+  "status_detail": "PLANNED_STAGE",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "self-hosted-proof-checking",
+      "role": "primary",
+      "statement_sha256": "1e55ce557f3b3b1be3ad2ae72e0c86e5c0f90560743a1f15cbe928a5149405e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "self-hosted-proof-checking",
+      "role": "secondary",
+      "statement_sha256": "1e55ce557f3b3b1be3ad2ae72e0c86e5c0f90560743a1f15cbe928a5149405e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "self-hosted-proof-checking",
+      "role": "secondary",
+      "statement_sha256": "1e55ce557f3b3b1be3ad2ae72e0c86e5c0f90560743a1f15cbe928a5149405e0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target is an internal syntax, checker, and reflection mechanism for a declared stage tower.",
+    "reviewed_statement_sha256": "1e55ce557f3b3b1be3ad2ae72e0c86e5c0f90560743a1f15cbe928a5149405e0",
+    "slug": "self-hosted-proof-checking",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Self-Hosting Cosmos Internal Mathematics, Proof Checker, and Reflective Closure"
+}

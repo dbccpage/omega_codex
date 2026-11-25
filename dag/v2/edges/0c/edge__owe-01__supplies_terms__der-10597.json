@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-10597",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Lean core host admission for the shared report ranking exists exactly for acyclic relations.",
+  "note_sha256": "e2c184a3f8e41ddd1b3ae48119dd1075a552ed3ae7cdfcc6f5cbe1897bb4ef49",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-10597"
+}

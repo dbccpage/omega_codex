@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44986::derives::DER-44991",
+  "edge_terms_docs": [],
+  "from_id": "DER-44986",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "upgrades FinLinWire equisatisfiable compilation by removing 2^U unused flags and quadratic chain blowup.",
+  "note_sha256": "1c72cdc3855378574b844fc779de1076a4284ad1d1e3c02bb308709bb664e9c6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44991"
+}

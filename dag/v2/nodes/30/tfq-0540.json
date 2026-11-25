@@ -1,0 +1,122 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Symmetry.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Symmetry",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_symmetry_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "732e3d193fc9774a145c137a25c2c57ad6fca1ad8c0515338a029a1164dba773",
+      "theorems": [
+        "invariant_point_forces_all_equal",
+        "no_fully_invariant_point",
+        "invariant_set_empty_or_univ",
+        "no_invariant_oriented_edge"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e7f89eef7eaceda547560945bf48f88f08a1d7c320246f8c26ad59f747c51c38",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0540_wdp_asymmetry_injection_ledger.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4779c5880dd46a888e08cfd332e69dd27592cc8cb49bfb94194d921c1815a487",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch03_symmetry_retention.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "PGW-WDP-ASYMMETRY-INJECTION-LEDGER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0540",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0540",
+    "EDGE::TFQ-0539::derives::TFQ-0540"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0541"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0539"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch03_symmetry_retention.rs",
+    "stage": "06_wdp",
+    "uuid": "e062b03f-acd7-56c6-99c0-f546bcb9abc1"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0540::derives::TFQ-0541"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Action of Sym(n) on n distinct items contains no fully invariant point, obstructing equivariant selection without symmetry breaking.",
+  "statement_sha256": "93a7a28d8ebb9d21c32937c0b8347b291b93827414d95b9f0308deedef8b75b6",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "full-permutation-invariance-precludes-point-selection",
+      "role": "primary",
+      "statement_sha256": "93a7a28d8ebb9d21c32937c0b8347b291b93827414d95b9f0308deedef8b75b6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "full-permutation-invariance-precludes-point-selection",
+      "role": "secondary",
+      "statement_sha256": "93a7a28d8ebb9d21c32937c0b8347b291b93827414d95b9f0308deedef8b75b6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An invariant point under all permutations would identify it with every point it can be swapped with. The declared distinctness terms obstruct such a selector.",
+    "reviewed_statement_sha256": "93a7a28d8ebb9d21c32937c0b8347b291b93827414d95b9f0308deedef8b75b6",
+    "slug": "full-permutation-invariance-precludes-point-selection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Asymmetry Injection and Equivariant Selection Obstruction"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::derives::DER-93",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "AdmissionAcyclicity imports MinimalSeparation (Regime4, Item4, applyItem4, applyDelta4, insertNew4, mem_insertNew4_iff, U0_4, U1_4).",
+  "note_sha256": "604c47c03fbd3b4615de094813c7620c5fda487e9567f6effd0e7db1242f0348",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-93"
+}

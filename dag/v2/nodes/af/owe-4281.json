@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b55340336e0a7ccd862ab40772f1077ef20157626f8303baf5c6278ab22c1bab",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/03_mssn_and_arithmetic.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4281",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4281",
+  "incoming_edge_ids": [
+    "EDGE::DER-24281::extends_to::OWE-4281",
+    "EDGE::DER-40::motivates_bridge::OWE-4281",
+    "EDGE::OWE-3000::supplies_terms::OWE-4281"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "price_evidence": {
+    "derivation": "DER-24281",
+    "lean_theorems": [
+      "selfStep",
+      "unary_loop"
+    ]
+  },
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-24281. The identity context on the one-element carrier respects its sole equivalence class. The permitted loop a→a lifts to every nested shell, so no reduct can be normal. Recovered claim (low value): Theorem 1 (rewrite form): a unary lift suffices iff obstruction equivalence is a congruence under admissible contexts Read in dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/03_mssn_and_arithmetic.md (sha256 b55340336e0a), Section 9. The reader could not decide whether a node carries it (DER-40). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "11ac7e27577aa44137101f2c14cdbcbccf5ec2dc329ea0ff3659f4adf6db6d7e",
+  "status_detail": "PRICED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "congruence-and-unary-lift-normal-form-obligation",
+      "role": "primary",
+      "statement_sha256": "11ac7e27577aa44137101f2c14cdbcbccf5ec2dc329ea0ff3659f4adf6db6d7e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "congruence-and-unary-lift-normal-form-obligation",
+      "role": "secondary",
+      "statement_sha256": "11ac7e27577aa44137101f2c14cdbcbccf5ec2dc329ea0ff3659f4adf6db6d7e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "priced-obligation-counterexample",
+      "dag_id": "DER-24281",
+      "statement_sha256": "23345ecf7d9a4451d5a1b20c0fecbda9d77843d8d93b549b0135b0c35dc2ff7b"
+    },
+    "rationale": "The historical statement connects unary lifting to congruence. A congruent identity context still admits a self-loop in every shell, so a normal-result guarantee needs an additional term.",
+    "reviewed_statement_sha256": "11ac7e27577aa44137101f2c14cdbcbccf5ec2dc329ea0ff3659f4adf6db6d7e",
+    "slug": "congruence-and-unary-lift-normal-form-obligation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Theorem 1 (rewrite form): a unary lift suffices iff obstruction equivalence is a congruence under …"
+}

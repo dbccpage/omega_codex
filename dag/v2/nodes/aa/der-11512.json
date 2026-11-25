@@ -1,0 +1,134 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/PhaseKernels/DestinationCost.lean",
+      "kind": "lean_decl",
+      "module": "PhaseKernels.DestinationCost",
+      "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/destination_cost/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e036313386dd20ac76ddf4156d39ce3569e274c11a5d5ef94028541ab3dd00c1",
+      "theorems": [
+        "mem_split_nat",
+        "mem_append_of_ne_nat",
+        "length_append_cons_nat",
+        "nodup_sub_le_nat",
+        "natsBelow_length",
+        "mem_natsBelow",
+        "natsBelow_nodup",
+        "nodup_map_below",
+        "filter_ne_length_lt",
+        "inj_below_surj",
+        "surj_below_inj",
+        "mod_lin_solve",
+        "dest_exp_diff",
+        "sumTo_zero",
+        "sumTo_add",
+        "sumTo_swap",
+        "odd_prime_ge_three",
+        "dest_mode_vanishes",
+        "dest_linear_surj",
+        "dest_linear_inj",
+        "dest_nonzero_coefficient",
+        "dest_uniform_coefficient",
+        "dest_mass_keeping_iff",
+        "dest_bump_breaks_row_pair",
+        "dest_const_keeps_row_pair"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "63693cc1067414a1a42625aa2def8140d9ac61af5610a6ad2751c94a3eb76fa9",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_phase_kernels_m5_extensions"
+    },
+    {
+      "content_sha256": "2a7d146cd9f8efe4b05b4c1d16d73522c5383123b921839a203f968076bf9466",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phase_kernels/destination_cost.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "bfe4560aea2eb163f0cd3cad92a0a115951f68ce2128d426dbdbbd536e31c42c",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PHASE-KERNELS-DESTINATION-QUADRATIC-COST-ALL-ODD-PRIMES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11512",
+  "incoming_edge_ids": [
+    "EDGE::DER-11506::derives::DER-11512",
+    "EDGE::OWE-01::supplies_terms::DER-11512"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-11512::extends_to::OWE-9503"
+  ],
+  "research_map_refs": [
+    "N20",
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/PhaseKernels/DestinationCost.lean, discharges OWE-9503 at every odd prime p: for K(y, x) = z^(alpha(x)(x - y)^2) with z of exact order p, character projection over d < p and finite pigeonhole establish that distinct rows pair to zero iff alpha(x) == alpha(0) mod p for all x < p and p does not divide alpha(0) (dest_mass_keeping_iff, dest_uniform_coefficient, dest_nonzero_coefficient).",
+  "statement_sha256": "b3068478b4d89c414659816d07408c9805ab146a813c1d4c3b6639771524c59d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "destination-indexed-coefficient-orthogonality-iff-nonzero-constant",
+      "role": "primary",
+      "statement_sha256": "b3068478b4d89c414659816d07408c9805ab146a813c1d4c3b6639771524c59d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "destination-indexed-coefficient-orthogonality-iff-nonzero-constant",
+      "role": "secondary",
+      "statement_sha256": "b3068478b4d89c414659816d07408c9805ab146a813c1d4c3b6639771524c59d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "destination-indexed-coefficient-orthogonality-iff-nonzero-constant",
+      "role": "secondary",
+      "statement_sha256": "b3068478b4d89c414659816d07408c9805ab146a813c1d4c3b6639771524c59d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Character projection and the finite pigeonhole argument force the destination coefficients to be constant modulo the odd prime and nonzero.",
+    "reviewed_statement_sha256": "b3068478b4d89c414659816d07408c9805ab146a813c1d4c3b6639771524c59d",
+    "slug": "destination-indexed-coefficient-orthogonality-iff-nonzero-constant",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Destination-Indexed Quadratic Step Cost on Z/p Keeps Mass Iff Alpha Is Constant and Nonzero Modulo p at Every Odd Prime"
+}

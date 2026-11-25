@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-59",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-59 requires host/mechanism admissions supplied by OWE-01.",
+  "note_sha256": "fce6bd8d2a411a9ffe3f8e6036c0575b817f209f01b2fb39e2d0f0597239da89",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-59"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44982::derives::DER-44991",
+  "edge_terms_docs": [],
+  "from_id": "DER-44982",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses deterministic relOr3 gate and ag23TenPatch exact x1 blocks for U = 0 sparse compilation.",
+  "note_sha256": "52afcdc2b7bcf91e76bf6bae46120a41de3bdf77dc9292922566472751176d1b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44991"
+}

@@ -1,6 +1,6 @@
 """Infrastructure adapters for Lean mechanization ports."""
 
-from omega_engine_research_papers.infrastructure.mechanization.filesystem_source import (
+from apps.codex_papers.infrastructure.mechanization.filesystem_source import (
     FilesystemMechanizationSource,
 )
 

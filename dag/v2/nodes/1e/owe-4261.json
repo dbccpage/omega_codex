@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4261",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4261",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4261",
+    "EDGE::TFQ-0553::motivates_bridge::OWE-4261"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Diagonal evaluation fiber of every finite observer O_k contains two non-isomorphic regimes Read in lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean (sha256 28018b9f0037), diagonal_fiber_non_singleton, line 210. A check exists (lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean:diagonal_fiber_non_singleton) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f97e90b1d57aea7e5ab0e8f7c9067bd9e4bcdec4e4be5801027b5f5536913287",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "nonisomorphic-finite-observer-fiber",
+      "role": "primary",
+      "statement_sha256": "f97e90b1d57aea7e5ab0e8f7c9067bd9e4bcdec4e4be5801027b5f5536913287",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "nonisomorphic-finite-observer-fiber",
+      "role": "secondary",
+      "statement_sha256": "f97e90b1d57aea7e5ab0e8f7c9067bd9e4bcdec4e4be5801027b5f5536913287",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "nonisomorphic-finite-observer-fiber",
+      "role": "secondary",
+      "statement_sha256": "f97e90b1d57aea7e5ab0e8f7c9067bd9e4bcdec4e4be5801027b5f5536913287",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite diagonal construction supplies a nonisomorphic pair with equal readings for the declared observer budget.",
+    "reviewed_statement_sha256": "f97e90b1d57aea7e5ab0e8f7c9067bd9e4bcdec4e4be5801027b5f5536913287",
+    "slug": "nonisomorphic-finite-observer-fiber",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Diagonal evaluation fiber of every finite observer O_k contains two non-isomorphic regimes"
+}

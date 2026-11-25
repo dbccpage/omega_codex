@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-38::derives::DER-47",
+  "edge_terms_docs": [],
+  "from_id": "DER-38",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "CochainTransport repair relation grounds unique tree-zero gauge representatives.",
+  "note_sha256": "eb0439c82884a239917fa143cf20fd6d2bfa66edff4aa38e51116e497419115d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-47"
+}

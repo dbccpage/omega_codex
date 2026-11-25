@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6ef467c489ee5b45dc84d04fefe2ed29c55d498892a5cb7ec8be4c75220e019b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_08.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4753",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4753",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4753"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4753::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): 2x2 adjugate identity A adj(A) = det(A) I holds identically, so AdjugateError::Identity is unreachable. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_08.md (sha256 6ef467c489ee), lib.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4bb12a5349af285e1afb28e051f5f5dd1eff8697586c5db8e15515aba12e7828",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-by-two-adjugate-identity-refusal-unreachable",
+      "role": "primary",
+      "statement_sha256": "4bb12a5349af285e1afb28e051f5f5dd1eff8697586c5db8e15515aba12e7828",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "two-by-two-adjugate-identity-refusal-unreachable",
+      "role": "secondary",
+      "statement_sha256": "4bb12a5349af285e1afb28e051f5f5dd1eff8697586c5db8e15515aba12e7828",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The product has both diagonal entries equal to the determinant and both off-diagonals zero whenever the integer computation succeeds.",
+    "reviewed_statement_sha256": "4bb12a5349af285e1afb28e051f5f5dd1eff8697586c5db8e15515aba12e7828",
+    "slug": "two-by-two-adjugate-identity-refusal-unreachable",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "2x2 adjugate identity A adj(A) = det(A) I holds identically, so AdjugateError::Identity is unreachable."
+}

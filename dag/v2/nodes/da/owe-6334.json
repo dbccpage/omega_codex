@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6334",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6334",
+  "incoming_edge_ids": [
+    "EDGE::DER-105::motivates_bridge::OWE-6334",
+    "EDGE::OWE-3000::supplies_terms::OWE-6334"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Completion.rule1_repair_or_extension, obstC_conditions_independent, witness_not_separation, separation_not_witness, meta_distinctness_inert. Legacy source: textbook/units/46_rule_1_in_a_fixed_kernel.md:Completion.rule1_repair_or_extension. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-04.map.json as L57-textbook-04/rule1-fixed-kernel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e2ceff55f212f932703f573a16a36ac16906c4ea806e46c8d1f1365e97ad8a35",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "fixed-kernel-rule-one-repair-or-extension-terms-and-controls",
+      "role": "primary",
+      "statement_sha256": "e2ceff55f212f932703f573a16a36ac16906c4ea806e46c8d1f1365e97ad8a35",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "fixed-kernel-rule-one-repair-or-extension-terms-and-controls",
+      "role": "secondary",
+      "statement_sha256": "e2ceff55f212f932703f573a16a36ac16906c4ea806e46c8d1f1365e97ad8a35",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "fixed-kernel-rule-one-repair-or-extension-terms-and-controls",
+      "role": "secondary",
+      "statement_sha256": "e2ceff55f212f932703f573a16a36ac16906c4ea806e46c8d1f1365e97ad8a35",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The listed declarations concern repair or extension inside one kernel, with independent conditions and separate witness and separation comparisons.",
+    "reviewed_statement_sha256": "e2ceff55f212f932703f573a16a36ac16906c4ea806e46c8d1f1365e97ad8a35",
+    "slug": "fixed-kernel-rule-one-repair-or-extension-terms-and-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Completion.rule1_repair_or_extension, obstC_conditions_independent, witness_not_separation, …"
+}

@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ec1d3e314c41eadb1658f7e774d611ea3fc562fcfc6d673e6202802579d9dbfb",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M02-CARRIED-FIBRE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8005",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::motivates_bridge::OWE-8005",
+    "EDGE::OWE-01::supplies_terms::OWE-8005"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The static fibre criterion remains at DER-117 and TFQ-0626, the query budget remains at DER-152, and the contract reading remains at DER-153. Statistical and institutional readings of those files stay owed because they are not finite theorems in CognitiveWarfare.Paper001Contextual.",
+  "statement_sha256": "2adb0eafec445f0faa1eeff3bd9148b8b1e5a2ac1bed5b56c7598ffcfea32478",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "contextual-fibre-and-query-institutional-interpretation",
+      "role": "primary",
+      "statement_sha256": "2adb0eafec445f0faa1eeff3bd9148b8b1e5a2ac1bed5b56c7598ffcfea32478",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "contextual-fibre-and-query-institutional-interpretation",
+      "role": "secondary",
+      "statement_sha256": "2adb0eafec445f0faa1eeff3bd9148b8b1e5a2ac1bed5b56c7598ffcfea32478",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "contextual-fibre-and-query-institutional-interpretation",
+      "role": "secondary",
+      "statement_sha256": "2adb0eafec445f0faa1eeff3bd9148b8b1e5a2ac1bed5b56c7598ffcfea32478",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The static fibre, query-budget and contract statements have registrations. Their statistical and institutional readings still require their own terms.",
+    "reviewed_statement_sha256": "2adb0eafec445f0faa1eeff3bd9148b8b1e5a2ac1bed5b56c7598ffcfea32478",
+    "slug": "contextual-fibre-and-query-institutional-interpretation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Statistical readings of the fibre and query files stay owed"
+}

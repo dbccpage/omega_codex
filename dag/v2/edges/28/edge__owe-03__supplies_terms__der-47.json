@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-47",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses S5 additive cochain group structure for potential shifts and chord holonomy.",
+  "note_sha256": "f4fae6a7d9c00cdc86447979cec2414a34a5802b2afe66230877c78bf59792ae",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-47"
+}

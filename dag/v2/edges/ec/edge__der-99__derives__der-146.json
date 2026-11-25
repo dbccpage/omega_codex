@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-99::derives::DER-146",
+  "edge_terms_docs": [],
+  "from_id": "DER-99",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports TwoRelationChangeCost: addStep_size, and through it the state, the four changes and the identification of PairExcessCost.",
+  "note_sha256": "e5865e27a0ac6594c5c947e858a609c347872da07902cd11bc62c8407c2b5aaf",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-146"
+}

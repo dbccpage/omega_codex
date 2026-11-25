@@ -1,0 +1,156 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FiniteProcessComposition",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_process_composition_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "380d6c4243690dc49e779b1ee2e0cedf58d50a7732b055fc7d643f0fa7b0ddf0",
+      "theorems": [
+        "mdagger_involutive",
+        "mdagger_mmul",
+        "mmul_assoc",
+        "frobenius_dagger",
+        "gram_zero",
+        "madd_zero_right",
+        "post_mass_eq_readout_numerator",
+        "post_mass_partition",
+        "postFactor_compose",
+        "gmul_zero_right",
+        "gadd_zero_self",
+        "postFactor_zero",
+        "unitary_mass_preserving",
+        "unitary_reversible",
+        "x_gate_unitary",
+        "x_gate_transports_basis_factor",
+        "x_gate_round_trip",
+        "two_mul_sq",
+        "two_mul_add_one_sq",
+        "nat_sq_parity_decomp",
+        "nat_two_mul_sq_ne_sq",
+        "int_two_mul_sq_ne_sq"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "ed8df5a15c2bbc292f6c58dbd157c313934bd4b43ed5e05b381e7f37c731826e",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/finite_process_composition.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4767e87f38cae43477e46d9a8bf07187da8c348e6b647a6dfd42d228d34efa14",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0650_wdp_sc03_finite_process_composition_unitary_reversal.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC03-PROCESS-COMP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0650",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0650",
+    "EDGE::TFQ-0649::derives::TFQ-0650"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0651"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0649"
+    ],
+    "stage": "06_wdp",
+    "uuid": "19d41d8c-a5e8-5435-86ea-a85ab8d150ed"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0650::derives::TFQ-0651"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc03 finite process composition unitary reversal formalizes exact relations verified by Lean theorems mdagger_involutive, mmul_assoc over declared finite carriers.",
+  "statement_sha256": "bab84d438e463ea976da10910067fc1f70785ffc0a16d4877d2e91ddc658b3bd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-matrix-process-composition-and-unitary-reversal",
+      "role": "primary",
+      "statement_sha256": "bab84d438e463ea976da10910067fc1f70785ffc0a16d4877d2e91ddc658b3bd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "finite-matrix-process-composition-and-unitary-reversal",
+      "role": "secondary",
+      "statement_sha256": "bab84d438e463ea976da10910067fc1f70785ffc0a16d4877d2e91ddc658b3bd",
+      "system": "PhySH"
+    },
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "finite-matrix-process-composition-and-unitary-reversal",
+      "role": "secondary",
+      "statement_sha256": "bab84d438e463ea976da10910067fc1f70785ffc0a16d4877d2e91ddc658b3bd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Matrix composition and adjoints give the stated normalization and post-factor laws. A unitary preserves mass and supplies a reverse.",
+    "reviewed_statement_sha256": "bab84d438e463ea976da10910067fc1f70785ffc0a16d4877d2e91ddc658b3bd",
+    "slug": "finite-matrix-process-composition-and-unitary-reversal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc03 Finite Process Composition Unitary Reversal"
+}

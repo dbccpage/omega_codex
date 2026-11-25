@@ -1,0 +1,125 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/ReachCertificate.lean",
+      "kind": "lean_decl",
+      "module": "Computation.ReachCertificate",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/computation_reach_certificate_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+      "theorems": [
+        "readWord_shift",
+        "length_encodeWords_cons",
+        "decodeWordsFuel_encode",
+        "decode_encodeWords",
+        "wordsToRules_rulesToWords",
+        "decode_encodeRules",
+        "wordsToCert_certToWords",
+        "decode_encodeCert",
+        "checkWord_encodeInput",
+        "checkWord_sound",
+        "checkWord_complete",
+        "swap_input_word",
+        "swap_input_word_accepted",
+        "malformed_input_refused"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "bd688ae1987b2a2545302823a7073bfbf934fd87c3c4e18ed5d68c36bbd1ff44",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_check_reach_certificate.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_reach_certificate"
+    },
+    {
+      "content_sha256": "a6acccf0990d0c5fcfba1e44a31f581f85f1c08e8810d33a5df667ba14442c79",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/own_language.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4ab6f42ae6c936a931b5d4210e658c595d9777e945900de5dc5169e99a1dd11c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_703_checker_inputs_are_words.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "SPINE-R7-CHECKER-INPUTS-ARE-WORDS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-703",
+  "incoming_edge_ids": [
+    "EDGE::DER-702::derives::DER-703",
+    "EDGE::OWE-01::supplies_terms::DER-703"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-703::derives::DER-14901",
+    "EDGE::DER-703::derives::DER-812",
+    "EDGE::DER-703::extends_to::IMG-10"
+  ],
+  "research_map_refs": [
+    "N02",
+    "N12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/ReachCertificate.lean (spine rung 7; layer operational specification): every mark is shifted up by one so that 0 is the one separator (shift); a list of words is each shifted word followed by 0 (encodeWords), read back word by word (readWord_shift) and decoded to the same list (decode_encodeWords, through decodeWordsFuel_encode and length_encodeWords_cons). A rule system is the word list l1, r1, l2, r2, ... (wordsToRules_rulesToWords, decode_encodeRules); a certificate is the word list of its moves [i, k] (wordsToCert_certToWords, decode_encodeCert). The whole input (RL, s, t, c) is one word, the encoded list of four words (encodeInput); the checker checkWord reads one word and on encoded inputs agrees with check (checkWord_encodeInput), so it is sound (checkWord_sound) and complete (checkWord_complete) there. Fixtures: the swap input of DER-702 is the word 3 4 1 4 3 1 0 2 3 3 0 3 3 2 0 2 2 1 2 3 1 0 (swap_input_word), accepted (swap_input_word_accepted); the word 5 0 is refused (malformed_input_refused). The Rust checker of code/rust/src/spine/own_language.rs uses u32 marks, so its encoders are checked: a mark is refused above u32::MAX - 1 in a word and above u32::MAX - 2 in a rule or move (two shifts), and every value within those bounds round-trips; it produces the same word as Lean and accepts every censused certificate through its encoded input. Not here: the checker written as a rule system of the Codex, or a checker of its own encoding.",
+  "statement_sha256": "67e7e65e2ca1b729f88f573ee1d2ed56df888527bd687cd8581d2c4b91856ee9",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "word-encoding-of-rewrite-systems-and-reach-certificates",
+      "role": "primary",
+      "statement_sha256": "67e7e65e2ca1b729f88f573ee1d2ed56df888527bd687cd8581d2c4b91856ee9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "word-encoding-of-rewrite-systems-and-reach-certificates",
+      "role": "secondary",
+      "statement_sha256": "67e7e65e2ca1b729f88f573ee1d2ed56df888527bd687cd8581d2c4b91856ee9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "word-encoding-of-rewrite-systems-and-reach-certificates",
+      "role": "secondary",
+      "statement_sha256": "67e7e65e2ca1b729f88f573ee1d2ed56df888527bd687cd8581d2c4b91856ee9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Shifting marks reserves zero as a separator. Encoding and decoding recover the staged rule and certificate lists, so the word checker agrees on those inputs.",
+    "reviewed_statement_sha256": "67e7e65e2ca1b729f88f573ee1d2ed56df888527bd687cd8581d2c4b91856ee9",
+    "slug": "word-encoding-of-rewrite-systems-and-reach-certificates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The Checker's Inputs Are Words over Marks: Rule Systems, Certificates and Whole Inputs Encoded with One Separator, Decoded Back, and Checked from One Word"
+}

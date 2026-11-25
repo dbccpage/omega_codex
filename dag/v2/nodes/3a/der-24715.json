@@ -1,0 +1,106 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/Gram.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.Gram",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_5/Gram.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2b7dadfcea39a253c7a02341d177295cc3eeb354e56f4e700bb3c4aba8a7afa5",
+      "theorems": [
+        "extendSpan",
+        "matchSpan",
+        "rightLinear",
+        "gram_feasible",
+        "symmetric_dot",
+        "linear_dot",
+        "norm_nonnegative",
+        "definite_dot",
+        "rational_gram_feasible",
+        "solution_translate"
+      ]
+    },
+    {
+      "bound_sha256": "5e98b86a09b546abfb5f6b1fff5cee79b212a692d83c9022c8f61e4d0cf7cf26",
+      "crate": "checks_g04",
+      "file": "code/rust/src/checks/checks_g04/tests/test_gamma_reconciliation.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_gamma_reconciliation"
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cfcaff34722188e642be99f96ad957d12baf0af670585673244628e7eabb22e6",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8fe92603b505b0161aa53ba20bbf4f53130a9dd8f9ede36cf5c2b583ed2691fa",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_engine/src/solver_of_solvers.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4715",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24715",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24715"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24715::extends_to::OWE-4715"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For any finite list of rational face rows and any edge cochain, a rational combination of those rows matches all face evaluations. Thus the transpose block solves (d₁B)γ₀ = d₁ω, even with dependent rows. Every other solution differs by a kernel element.",
+  "statement_sha256": "27851f7f43ac390fb320fb34740764d2a5da1bdf61fea4982b2f621635dae2e5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-face-row-gram-consistency-and-kernel-ambiguity",
+      "role": "primary",
+      "statement_sha256": "27851f7f43ac390fb320fb34740764d2a5da1bdf61fea4982b2f621635dae2e5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "rational-face-row-gram-consistency-and-kernel-ambiguity",
+      "role": "secondary",
+      "statement_sha256": "27851f7f43ac390fb320fb34740764d2a5da1bdf61fea4982b2f621635dae2e5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A rational row combination matches the face evaluations of any supplied edge vector, including dependent rows. Solution differences lie in the kernel.",
+    "reviewed_statement_sha256": "27851f7f43ac390fb320fb34740764d2a5da1bdf61fea4982b2f621635dae2e5",
+    "slug": "rational-face-row-gram-consistency-and-kernel-ambiguity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For any finite list of rational face rows and any edge cochain, a rational combination of those rows matches all face evaluations"
+}

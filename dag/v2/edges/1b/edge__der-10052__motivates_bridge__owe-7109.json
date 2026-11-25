@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10052::motivates_bridge::OWE-7109",
+  "edge_terms_docs": [],
+  "from_id": "DER-10052",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The SN forms port replays the nf.derivation.pdnf fixtures against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "d2bf40ac0ac618eeccbcd589137e307e435848cb34af94864e932441d5a2310a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7109"
+}

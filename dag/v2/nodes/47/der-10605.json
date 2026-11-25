@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/CapabilityAdequacy.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.CapabilityAdequacy",
+      "receipt_path": "dag/derivations/cw_migration/evidence/capability_adequacy_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d6a72e441714151f1555133235c53038e8a15a77778ad67f1b44fc155b84efee",
+      "theorems": [
+        "adequate_iff_decoder",
+        "adequate_iff_separates",
+        "clone_preserves_adequacy",
+        "same_public_different_capability_no_decoder",
+        "omitted_transfer_task",
+        "shifted_scope_restores_separation",
+        "threshold_can_collapse_the_comparison",
+        "missing_source_no_public_decoder",
+        "accessible_source_reveals_the_declared_capability",
+        "missing_source_distinct_from_negative_answer"
+      ]
+    },
+    {
+      "content_sha256": "45d6c694dd060ee90750137fa26fc9b80b340104039d561819e5c57e8de1c427",
+      "kind": "local_disk",
+      "path": "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-AST03-CAPABILITY-ADEQUACY",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10605",
+  "incoming_edge_ids": [
+    "EDGE::DER-13010::derives::DER-10605",
+    "EDGE::OWE-01::supplies_terms::DER-10605"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied list of candidate models, a fixed observation map with decidable equality on observations, and a separately declared profile with a fallback value, equality of observations implies equality of profiles on the list exactly when a decoder recovers the profile there. With decidable profile equality the pair-separation criterion is equivalent. Cloning the observation preserves adequacy. Two candidate models pass the precommitted calibration scope and differ on a transfer task. The supplied transfer scope and threshold two separate them, while threshold one does not. Missing sources yield the same public record and preclude a decoder for that profile. An accessible source separates the two models in this fixture and absence stays distinct from a negative answer. The theorem takes the candidate list and profile as inputs.",
+  "statement_sha256": "542031c540b128e9b69e727206fdc4dccd5d3bab7577e589d356e327bb68f763",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-observation-adequacy-iff-profile-recovery",
+      "role": "primary",
+      "statement_sha256": "542031c540b128e9b69e727206fdc4dccd5d3bab7577e589d356e327bb68f763",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-observation-adequacy-iff-profile-recovery",
+      "role": "secondary",
+      "statement_sha256": "542031c540b128e9b69e727206fdc4dccd5d3bab7577e589d356e327bb68f763",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the supplied list, adequacy is exactly fibre constancy and has a decoder. The calibration, transfer and missing-source fixtures use distinct target profiles and terms.",
+    "reviewed_statement_sha256": "542031c540b128e9b69e727206fdc4dccd5d3bab7577e589d356e327bb68f763",
+    "slug": "finite-observation-adequacy-iff-profile-recovery",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite observation adequacy for a declared capability profile"
+}

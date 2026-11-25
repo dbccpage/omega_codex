@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f3ef18676c9dcf18f4138cef47398ecd9d1d8bf7727b7811d475384780e60861",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3950",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3950",
+  "incoming_edge_ids": [
+    "EDGE::DER-01::motivates_bridge::OWE-3950",
+    "EDGE::DER-16602::extends_to::OWE-3950",
+    "EDGE::OWE-3000::supplies_terms::OWE-3950"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16602. Recovered claim (low value): Irreflexive relation census for n<=3 enumerated; n=4 analytic Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py (sha256 f3ef18676c9d), census. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "64effe26c5e52246db3adba9eaa9c13a9cb8663f3353668a8e9ae3b36b2150cb",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "small-irreflexive-relation-counts-and-the-four-label-formula",
+      "role": "primary",
+      "statement_sha256": "64effe26c5e52246db3adba9eaa9c13a9cb8663f3353668a8e9ae3b36b2150cb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "small-irreflexive-relation-counts-and-the-four-label-formula",
+      "role": "secondary",
+      "statement_sha256": "64effe26c5e52246db3adba9eaa9c13a9cb8663f3353668a8e9ae3b36b2150cb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16602",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "b010567d1cdd24c93d3c3cbd89fc6784c2f4ca4b846f164d7fbe0390b30648c5"
+    },
+    "rationale": "The first three finite counts are checked by enumeration. The fourth is obtained by the general off-diagonal formula.",
+    "reviewed_statement_sha256": "64effe26c5e52246db3adba9eaa9c13a9cb8663f3353668a8e9ae3b36b2150cb",
+    "slug": "small-irreflexive-relation-counts-and-the-four-label-formula",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Irreflexive relation census for n<=3 enumerated; n=4 analytic"
+}

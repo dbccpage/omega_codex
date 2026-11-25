@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-133::derives::DER-170",
+  "edge_terms_docs": [],
+  "from_id": "DER-133",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The finite computation instantiates 11 statements of this module at a stated bound and extends none of them beyond it.",
+  "note_sha256": "2ab59516ab4514fc54e08716c78010689ce9e1881ea6aa507a4a42dcf68389ac",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-170"
+}

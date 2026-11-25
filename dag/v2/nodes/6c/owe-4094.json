@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "7ae14f9b4fe6020c3fe65661d803ac66c974ae9203f62552505056f864c110af",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/incidence_identity.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4094",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4094",
+  "incoming_edge_ids": [
+    "EDGE::DER-31746::extends_to::OWE-4094",
+    "EDGE::DER-9140::motivates_bridge::OWE-4094",
+    "EDGE::OWE-3000::supplies_terms::OWE-4094"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31746 (local_exclusions). Recovered claim (low value): Census: of 15 partitions of four poles 7 satisfy both local exclusions; of 203 partitions of six poles 87 satisfy all three. Read in dag/derivations/09_information/incidence_identity.md (sha256 c29de4eb44a3), Reproduction. A check exists (code/rust/tests/spine/distinction.rs (assert admissible.len()==87)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "07e4fa244e78245770456cef80c2455c718df74c0d041c4ce80613f267b79742",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "local-exclusion-partition-counts-on-four-and-six-poles",
+      "role": "primary",
+      "statement_sha256": "07e4fa244e78245770456cef80c2455c718df74c0d041c4ce80613f267b79742",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "local-exclusion-partition-counts-on-four-and-six-poles",
+      "role": "secondary",
+      "statement_sha256": "07e4fa244e78245770456cef80c2455c718df74c0d041c4ce80613f267b79742",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "local-exclusion-partition-counts-on-four-and-six-poles",
+      "role": "secondary",
+      "statement_sha256": "07e4fa244e78245770456cef80c2455c718df74c0d041c4ce80613f267b79742",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The census counts set partitions satisfying the designated within-incidence exclusions on four and six poles.",
+    "reviewed_statement_sha256": "07e4fa244e78245770456cef80c2455c718df74c0d041c4ce80613f267b79742",
+    "slug": "local-exclusion-partition-counts-on-four-and-six-poles",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Census: of 15 partitions of four poles 7 satisfy both local exclusions; of 203 partitions of six poles 87 …"
+}

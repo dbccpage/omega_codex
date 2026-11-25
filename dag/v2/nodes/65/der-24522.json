@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteFixturesA.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteFixturesA",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesA.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d27df32f7636d2acb173047c7033711a592b194ac1ad1cc5155c921647159428",
+      "theorems": [
+        "JointPayoffsVerdicts"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "79af1f8d61596e2a386312b7b3baabf45d83b3cbfa8b7d899064c75aca757c15",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/JointPayoffs.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4522",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24522",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24522"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24522::extends_to::OWE-4522"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Prisoner's dilemma payoffs (3,3),(0,5),(5,0),(1,1) match the claimed entries; mut fails.",
+  "statement_sha256": "4bc43f522084f4840ba6c2424b7691ca098914ed117017c8ba3eb4bbd03ab9d8",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "91A",
+      "key": "game-theory",
+      "label": "Game theory",
+      "review_slug": "prisoners-dilemma-payoff-table",
+      "role": "primary",
+      "statement_sha256": "4bc43f522084f4840ba6c2424b7691ca098914ed117017c8ba3eb4bbd03ab9d8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named verification compares the declared four payoff entries and their perturbed control.",
+    "reviewed_statement_sha256": "4bc43f522084f4840ba6c2424b7691ca098914ed117017c8ba3eb4bbd03ab9d8",
+    "slug": "prisoners-dilemma-payoff-table",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prisoner's dilemma payoffs (3,3),(0,5),(5,0),(1,1) match the claimed entries; mut fails."
+}

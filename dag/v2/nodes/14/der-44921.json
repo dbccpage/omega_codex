@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.GenesisResults",
+      "receipt_path": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a",
+      "theorems": [
+        "family_missed",
+        "i5_boundary_is_A",
+        "i5_boundary_is_F"
+      ]
+    },
+    {
+      "content_sha256": "c37f2bd651d57c87ec0d2150c16a5302de371d26f1762790b510c67c18bcdfc1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f19521f7f721abe395a13de2d0d2e0de0c1ea5684b742e209e60a7d0ee476712",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d1f26cc4b3765e06b22bfca6fa643e36c1ce0b2dd9055f9c089d99f7fdc3e706",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/InterpreterBoundary.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "A4-GENESIS-4921",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44921",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-44921"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44921::extends_to::OWE-4921"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Some world-event interpreter differs from every interpreter in the descriptor list. In the supplied two-endpoint boundary setting the declared relations satisfy predicates A and F, including the specified retention and protection.",
+  "statement_sha256": "b317bd4573017e7fa5c316364db82534d649bd0942d295a0cd8203dbaf7245ee",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "descriptor-family-misses-an-interpreter-and-boundary-fixture",
+      "role": "primary",
+      "statement_sha256": "b317bd4573017e7fa5c316364db82534d649bd0942d295a0cd8203dbaf7245ee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "descriptor-family-misses-an-interpreter-and-boundary-fixture",
+      "role": "secondary",
+      "statement_sha256": "b317bd4573017e7fa5c316364db82534d649bd0942d295a0cd8203dbaf7245ee",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A world-event interpreter lies outside the supplied finite family. The separate two-endpoint boundary fixture realizes the declared A and F predicates.",
+    "reviewed_statement_sha256": "b317bd4573017e7fa5c316364db82534d649bd0942d295a0cd8203dbaf7245ee",
+    "slug": "descriptor-family-misses-an-interpreter-and-boundary-fixture",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A missed interpreter and a declared boundary"
+}

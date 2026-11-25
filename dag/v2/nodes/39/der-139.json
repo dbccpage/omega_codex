@@ -1,0 +1,148 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RungSuccessionCount.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RungSuccessionCount",
+      "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_succession_count_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "65afaa74905df4a1e9ab4b6da3a0abb7d5ba7e820e3f43e325761f43264a0302",
+      "theorems": [
+        "changingCount_eq_size_diff",
+        "changes_eq_size_sub",
+        "changes_path_free",
+        "changes_from_genesis",
+        "changeW_supply",
+        "admittingCount_cons",
+        "changeW_le_admitting",
+        "changes_le_admitting",
+        "changes_le_admitting_le_every",
+        "every_not_given_base",
+        "admitting_not_given_base",
+        "changing_not_of_regime",
+        "no_return",
+        "law_fixture",
+        "order_fixture",
+        "no_return_instance",
+        "stutter_returns"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "000c03fbe8a001c5c89e7c6297e0f57fee30e533551ce803ad871a61db9b1232",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_rung_succession_count_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_rung_succession_count_mutations"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "dda0522bc47e6a9fdc76523256fa54401bc3d99a4fe71c8ea8238ca1f350a8a4",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/rung_counts.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7b3bf008ea011f7506089a60879e46040d8828035fa55c28e90cbbd805fe3a0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_139_rung_succession_count_exact_changing.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "L57-RUNG-SUCCESSION-COUNT-EXACT-CHANGING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-139",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::derives::DER-139",
+    "EDGE::DER-134::derives::DER-139",
+    "EDGE::DER-500::extends_to::DER-139",
+    "EDGE::DER-73::derives::DER-139",
+    "EDGE::OWE-01::supplies_terms::DER-139",
+    "EDGE::OWE-03::supplies_terms::DER-139",
+    "EDGE::OWE-04::supplies_terms::DER-139"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-139::extends_to::OWE-6300",
+    "EDGE::DER-139::motivates_bridge::OWE-3673"
+  ],
+  "research_map_refs": [
+    "N12",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/RungSuccessionCount.lean (core-only reconstruction of 19L57G1@217130a:research/second_succession/lean/SecondSuccession/Count.lean, Readings.lean and research/second_symmetry/lean/SecondSymmetry/Grow.lean; layer formal distinction): for a replayed history the changing count equals the element count of the regime reached minus the base's, in Nat and Option form (changes_eq_size_sub, changingCount_eq_size_diff), is path-free (changes_path_free) and from genesis equals the element count reached (changes_from_genesis); it is at most the admitting count for every base and history, which is at most the every count (changes_le_admitting, changes_le_admitting_le_every); no function of base and regime reached gives the every or admitting count and none of the regime alone gives the changing count (every_not_given_base, admitting_not_given_base, changing_not_of_regime); after a changing first event no history returns to the base and the element count has risen (no_return). The exact law itself is cited from RungRoundCounts.elems_eq_base_add_changes. Negative fixtures: stutter_returns (no_return needs a changing first event), order_fixture (both inequalities strict), law_fixture. Minima: none. Admissions without a catalog key, named in the module: chosen CHANGING reading of a round, chosen carrier RungRegime, DecidableEq RungRegime, non-definability limited to functions of the stated arguments. Differences from the source: law cited, Nat changes tied to Option changingCount, regime no_return derived from the law with no Clean hypothesis. OPEN/OWED: none beyond the cited duplicates.",
+  "statement_sha256": "2537e094b8b8d308dfca2736feb4bb4699484f1c1de105a99f19ac1db3b4b8b5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "changing-round-count-is-endpoint-size-difference",
+      "role": "primary",
+      "statement_sha256": "2537e094b8b8d308dfca2736feb4bb4699484f1c1de105a99f19ac1db3b4b8b5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "changing-round-count-is-endpoint-size-difference",
+      "role": "secondary",
+      "statement_sha256": "2537e094b8b8d308dfca2736feb4bb4699484f1c1de105a99f19ac1db3b4b8b5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "changing-round-count-is-endpoint-size-difference",
+      "role": "secondary",
+      "statement_sha256": "2537e094b8b8d308dfca2736feb4bb4699484f1c1de105a99f19ac1db3b4b8b5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The count of changing events equals the final size minus the starting size. It is independent of route for these endpoints, with a separate bound by the accepting count.",
+    "reviewed_statement_sha256": "2537e094b8b8d308dfca2736feb4bb4699484f1c1de105a99f19ac1db3b4b8b5",
+    "slug": "changing-round-count-is-endpoint-size-difference",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Changing-Count Succession on RungRegime: Element Difference, Path-Freeness, Order, Non-Definability and Regime No-Return"
+}

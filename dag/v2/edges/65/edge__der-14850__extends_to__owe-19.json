@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14850::extends_to::OWE-19",
+  "edge_terms_docs": [],
+  "from_id": "DER-14850",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Constructively discharges OWE-19 across all 1 <= N <= n (and N < n exact-N classes) via cappedProbeProto + cappedEval and Chartrand-Geller lower bounds, retiring at_most_n_probe_count_terms on R4.",
+  "note_sha256": "4f7848e9568ad1c1b6d3d5fa71b8a3c73131f45bc2ae030971d73149ef486594",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-19"
+}

@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TreeOperations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TreeOperations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TreeOperations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d",
+      "theorems": [
+        "source_documents_preserved_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4553",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24553",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24553"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24553::extends_to::OWE-4553"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The DPO step preserves source documents and retained attributes (source_documents_preserved, retained_attributes).",
+  "statement_sha256": "e8b13e07ec57eaac1e41448d090aa74d06ba18b406df77fb2f7e568ed6a3904a",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "double-pushout-retention",
+      "role": "primary",
+      "statement_sha256": "e8b13e07ec57eaac1e41448d090aa74d06ba18b406df77fb2f7e568ed6a3904a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "double-pushout-retention",
+      "role": "secondary",
+      "statement_sha256": "e8b13e07ec57eaac1e41448d090aa74d06ba18b406df77fb2f7e568ed6a3904a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "double-pushout-retention",
+      "role": "secondary",
+      "statement_sha256": "e8b13e07ec57eaac1e41448d090aa74d06ba18b406df77fb2f7e568ed6a3904a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified double-pushout step preserves the stated sources and retained attributes.",
+    "reviewed_statement_sha256": "e8b13e07ec57eaac1e41448d090aa74d06ba18b406df77fb2f7e568ed6a3904a",
+    "slug": "double-pushout-retention",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The DPO step preserves source documents and retained attributes"
+}

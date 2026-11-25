@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-258::motivates_bridge::DER-36086",
+  "edge_terms_docs": [],
+  "from_id": "DER-258",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6086 cites DER-258.",
+  "note_sha256": "63b132608656dbea8a3b1d7f0165ad63f006eddff49d9a6690c8e9523b020926",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36086"
+}

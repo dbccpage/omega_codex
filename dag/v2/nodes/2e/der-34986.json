@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Aliases.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Aliases",
+      "receipt_path": "dag/derivations/integration/agent4_final_grade_one/Aliases.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b5fb8eb5d395395a789018dd7b12516eabe9545c728e096ee22d0032ab654bc3",
+      "theorems": [
+        "swap_names"
+      ]
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad8aefa663a44761068864baa7d465c4fd3af39679c2163957c4eaa03a91d2bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65bdd9d84e16f323e6918efbd9660f797259685641e22cac1b72ab405a0ddb38",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "A4-FINAL-4986",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-34986",
+  "incoming_edge_ids": [
+    "EDGE::DER-9102::motivates_bridge::DER-34986",
+    "EDGE::OWE-01::supplies_terms::DER-34986"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-34986::extends_to::OWE-4986"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The binary transposition restores the ordered pair on its second application. Repeating the recorded suffix operation sends op to op_p10_p10, violating the identity law on identifiers.",
+  "statement_sha256": "b6f5286aaa7c4fcdcdca06359239a66f105c279a47ffd5536488aedc1a1b4caa",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "identifier-suffixing-fails-the-transposition-action-law",
+      "role": "primary",
+      "statement_sha256": "b6f5286aaa7c4fcdcdca06359239a66f105c279a47ffd5536488aedc1a1b4caa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "identifier-suffixing-fails-the-transposition-action-law",
+      "role": "secondary",
+      "statement_sha256": "b6f5286aaa7c4fcdcdca06359239a66f105c279a47ffd5536488aedc1a1b4caa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Applying the binary transposition twice restores the pair. Two recorded suffixes give a different identifier.",
+    "reviewed_statement_sha256": "b6f5286aaa7c4fcdcdca06359239a66f105c279a47ffd5536488aedc1a1b4caa",
+    "slug": "identifier-suffixing-fails-the-transposition-action-law",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Repeated swaps preserve inputs and change the name"
+}

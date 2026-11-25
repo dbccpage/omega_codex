@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "IMAGINED",
+  "claim_role": "planned-target",
+  "code": "STAGE-10-FINITE-GAUGE-SECTORS",
+  "defines_terms": [
+    "gauge_group_fiber_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "gauge_group_fiber_terms"
+  ],
+  "id": "IMG-07",
+  "incoming_edge_ids": [
+    "EDGE::DER-14701::motivates_bridge::IMG-07",
+    "EDGE::DER-205::extends_to::IMG-07",
+    "EDGE::DER-261::extends_to::IMG-07",
+    "EDGE::DER-64::extends_to::IMG-07",
+    "EDGE::DER-65::extends_to::IMG-07",
+    "EDGE::DER-71::extends_to::IMG-07",
+    "EDGE::IMG-01::extends_to::IMG-07",
+    "EDGE::OWE-3811::motivates_bridge::IMG-07"
+  ],
+  "layer": "7_IMAGINED_COSMOS_EXTENSION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Extend C2 link holonomy on simplicial 2-complexes to non-abelian gauge groupoids, Wilson plaquette actions, discrete Gauss law constraints, and anomaly cancellation checks.",
+  "statement_sha256": "5f6b02dc29a79d0b0e5e73c4406a506abe6ea9c9d1d27a960a580a7090871d90",
+  "status_detail": "PLANNED_STAGE",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "finite-lattice-gauge-theory",
+      "role": "primary",
+      "statement_sha256": "5f6b02dc29a79d0b0e5e73c4406a506abe6ea9c9d1d27a960a580a7090871d90",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "finite-lattice-gauge-theory",
+      "role": "secondary",
+      "statement_sha256": "5f6b02dc29a79d0b0e5e73c4406a506abe6ea9c9d1d27a960a580a7090871d90",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "finite-lattice-gauge-theory",
+      "role": "secondary",
+      "statement_sha256": "5f6b02dc29a79d0b0e5e73c4406a506abe6ea9c9d1d27a960a580a7090871d90",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The intended construction covers link holonomy, Wilson plaquette actions, and multiple gauge sectors.",
+    "reviewed_statement_sha256": "5f6b02dc29a79d0b0e5e73c4406a506abe6ea9c9d1d27a960a580a7090871d90",
+    "slug": "finite-lattice-gauge-theory",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite Lattice Gauge Theory: U(1) QED, SU(2)xU(1) Electroweak, and SU(3) Color"
+}

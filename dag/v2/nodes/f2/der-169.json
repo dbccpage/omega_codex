@@ -1,0 +1,110 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.NaturalSectionHolonomy",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_natural_section_holonomy_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
+      "theorems": [
+        "section_iff_loops_fixed",
+        "section_iff_generators",
+        "chainFlip_const_natural",
+        "squareFlip_no_natural_section",
+        "starFlip_no_natural_section",
+        "square3_no_section",
+        "star3_has_section",
+        "adjacency_separation_two_labels"
+      ]
+    },
+    {
+      "bound_sha256": "58e641089c310afa3b7a765d17f88cc9645977078ab4561d4648d031931fff2b",
+      "crate": "checks_g04",
+      "file": "code/rust/src/checks/checks_g04/src/bin/check_natural_section_holonomy_census.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_natural_section_holonomy_census"
+    },
+    {
+      "bound_sha256": "79672606f4e1c5400eeaf684f6f5fb968a9b4e1a1af72518647b9148d822a7f2",
+      "crate": "checks_g04",
+      "file": "code/rust/src/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_natural_section_holonomy_census"
+    },
+    {
+      "content_sha256": "b80c37ef1b30460f5d47cc70bf7c0dadb4f5001486329929bb4929ccf6914e5a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "FINITE-COMPUTATION-NATURAL-SECTION-HOLONOMY-CENSUS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-169",
+  "incoming_edge_ids": [
+    "EDGE::DER-132::derives::DER-169",
+    "EDGE::OWE-01::supplies_terms::DER-169"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "FINITE_COMPUTATION. Part A (added here): every assignment of permutations of k points to the arrows (one per edge) of chains P2..P6, triangle, square, star K1,3 and the 2x3 ladder at k=2,3, and of P2..P4, triangle, square, star at k=4 (665064 assignments; k=4 on P5, P6, ladder not run): an exhaustive section search and the holonomy criterion (breadth-first tree, generators, group closure) agree on every (assignment, start point), 0 disagreements; all 23816 chain assignments admit a section; with / without a section 332676 / 332388, e.g. square k=4 207360 / 124416. Part B, reproduced from the legacy receipts: hard-core hop fixtures (k particles hop to empty neighbour sites; section an ordered index pair) at k=2,3,4 give the legacy objects, arrows, group orders (ladder 2, 6, 24; square k=3 order 3; square plus edge k=4 components 1, 3, 2), verdicts and odd-generator counts under the legacy tree order (ladder 8). Added here: the reversed-order odd count (ladder 10) and the uniform flip at k=2 (chains, square, star, ladder clean; triangle obstructed; the legacy claim covers chains and the square). The odd count depends on the tree order; group orders and section verdicts do not. Negative cases refused: a claimed section failing one arrow, the arrow-wise criterion (P2), the parity criterion (k=3 square). Cost: 665101 items (665064 assignments + 37 configuration graphs), an item count, not a bound on work. Same shape as section_iff_loops_fixed and section_iff_generators of DER-132 with constant roots; echoes chainFlip_const_natural, squareFlip_no_natural_section, starFlip_no_natural_section, square3_no_section, star3_has_section. A pass does not show the criterion without hroot or for larger graphs, k or other families. Source: 19L57G1@217130a.",
+  "statement_sha256": "75ad3b14be11b782adbf1427702abda3bc728305902817e71eb5618f56a17935",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "natural-section-search-and-holonomy-census-on-listed-graphs",
+      "role": "primary",
+      "statement_sha256": "75ad3b14be11b782adbf1427702abda3bc728305902817e71eb5618f56a17935",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "natural-section-search-and-holonomy-census-on-listed-graphs",
+      "role": "secondary",
+      "statement_sha256": "75ad3b14be11b782adbf1427702abda3bc728305902817e71eb5618f56a17935",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "natural-section-search-and-holonomy-census-on-listed-graphs",
+      "role": "secondary",
+      "statement_sha256": "75ad3b14be11b782adbf1427702abda3bc728305902817e71eb5618f56a17935",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite systems use the specified graphs, fibre sizes and permutation labels. The hop fixtures check group orders and the tree-sensitive odd-generator counts.",
+    "reviewed_statement_sha256": "75ad3b14be11b782adbf1427702abda3bc728305902817e71eb5618f56a17935",
+    "slug": "natural-section-search-and-holonomy-census-on-listed-graphs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bounded census: natural sections, holonomy criterion vs section search, hop-fixture group orders"
+}

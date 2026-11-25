@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "accd9dfe471c4c39d531c402668225fb25e0e0a192658471439f61b9c19f3ff9",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3970",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3970",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::motivates_bridge::OWE-3970",
+    "EDGE::DER-31959::extends_to::OWE-3970",
+    "EDGE::OWE-3000::supplies_terms::OWE-3970"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31959 (genesis_inertia). Recovered claim (low value): Genesis inertia: nothing derivable at genesis; supply is a no-op (genesis_underivable, supply_no_op, underivable_of_empty). Read in dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md (sha256 accd9dfe471c), genesis steps. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Inertia.lean:genesis_underivable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5c5ef76828021d4843c66df7e52abc2ea676b79a740beebb589c3aa16b6f220c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "empty-genesis-underivability-and-no-op-supply-step",
+      "role": "primary",
+      "statement_sha256": "5c5ef76828021d4843c66df7e52abc2ea676b79a740beebb589c3aa16b6f220c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "empty-genesis-underivability-and-no-op-supply-step",
+      "role": "secondary",
+      "statement_sha256": "5c5ef76828021d4843c66df7e52abc2ea676b79a740beebb589c3aa16b6f220c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The empty-instance result accompanies a presented supply step that returns the same named empty regime.",
+    "reviewed_statement_sha256": "5c5ef76828021d4843c66df7e52abc2ea676b79a740beebb589c3aa16b6f220c",
+    "slug": "empty-genesis-underivability-and-no-op-supply-step",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Genesis inertia: nothing derivable at genesis; supply is a no-op (genesis_underivable, supply_no_op, …"
+}

@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteGaugeIdentities",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/FiniteGaugeIdentities.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621",
+      "theorems": [
+        "ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "QUEUE-PROOF-3355",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16443",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16443"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16443::extends_to::OWE-3355"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The two-site skew-Hermitian generator has zero squared-norm derivative. The supplied stochastic Laplacian example gives −8.",
+  "statement_sha256": "6dbf0501c9e05c1eaa0555c9c4275e20dd045f87a71fb5070f4c3b8c7acca996",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "skew-hermitian-and-stochastic-norm-derivatives",
+      "role": "primary",
+      "statement_sha256": "6dbf0501c9e05c1eaa0555c9c4275e20dd045f87a71fb5070f4c3b8c7acca996",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "skew-hermitian-and-stochastic-norm-derivatives",
+      "role": "secondary",
+      "statement_sha256": "6dbf0501c9e05c1eaa0555c9c4275e20dd045f87a71fb5070f4c3b8c7acca996",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared skew-Hermitian example preserves the squared-norm derivative and the stochastic control gives a nonzero derivative.",
+    "reviewed_statement_sha256": "6dbf0501c9e05c1eaa0555c9c4275e20dd045f87a71fb5070f4c3b8c7acca996",
+    "slug": "skew-hermitian-and-stochastic-norm-derivatives",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A skew-Hermitian generator and a dissipative stochastic example"
+}

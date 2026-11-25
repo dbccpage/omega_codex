@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-75::extends_to::DER-261",
+  "edge_terms_docs": [],
+  "from_id": "DER-75",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "WdpBatch13.signed_vs_unsigned_trace_discrepancy flips one Jordan-Wigner boundary sign in a 2x2 trace; here the Z string for every mode, with stringless_first_failure showing the strings are needed for anticommutation; cited, not imported.",
+  "note_sha256": "754b8846d505811cf7a025669bd2e9cecf9ff91892388087de62e98e6f5ba406",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-261"
+}

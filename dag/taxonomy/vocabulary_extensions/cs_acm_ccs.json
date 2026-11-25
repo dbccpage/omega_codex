@@ -1,0 +1,26 @@
+[
+  {
+    "key": "formal-verification-and-type-systems",
+    "system": "ACM_CCS",
+    "code": "10003752",
+    "label": "Theory of computation and formal verification",
+    "url": "https://dl.acm.org/ccs",
+    "title_pattern": "\\b(formal verification|program logic|model checking|type soundness)\\b"
+  },
+  {
+    "key": "distributed-computing-consensus",
+    "system": "ACM_CCS",
+    "code": "10010520",
+    "label": "Distributed computing and consensus protocols",
+    "url": "https://dl.acm.org/ccs",
+    "title_pattern": "\\b(distributed consensus|state machine replication|linearizability|raft|paxos)\\b"
+  },
+  {
+    "key": "database-relational-theory",
+    "system": "ACM_CCS",
+    "code": "10002951",
+    "label": "Information systems and relational data models",
+    "url": "https://dl.acm.org/ccs",
+    "title_pattern": "\\b(relational database\\w*|pgvector|mvcc|query optimization|vector index\\w*)\\b"
+  }
+]

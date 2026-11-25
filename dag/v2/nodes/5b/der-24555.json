@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TreeOperations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TreeOperations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TreeOperations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d",
+      "theorems": [
+        "hint_sequences_preserve_boundary"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4555",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24555",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24555"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24555::extends_to::OWE-4555"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every hint rewrite sequence preserves the protected boundary (hint_sequences_preserve_boundary).",
+  "statement_sha256": "58a613028e4eb19a5f798a62e765b1cf2df7933aa6cf89a2f1e418ebc826b5ab",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "hint-rewrite-boundary-invariance",
+      "role": "primary",
+      "statement_sha256": "58a613028e4eb19a5f798a62e765b1cf2df7933aa6cf89a2f1e418ebc826b5ab",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "hint-rewrite-boundary-invariance",
+      "role": "secondary",
+      "statement_sha256": "58a613028e4eb19a5f798a62e765b1cf2df7933aa6cf89a2f1e418ebc826b5ab",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A protected boundary persists through every declared hint rewrite sequence.",
+    "reviewed_statement_sha256": "58a613028e4eb19a5f798a62e765b1cf2df7933aa6cf89a2f1e418ebc826b5ab",
+    "slug": "hint-rewrite-boundary-invariance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Every hint rewrite sequence preserves the protected boundary (hint_sequences_preserve_boundary)."
+}

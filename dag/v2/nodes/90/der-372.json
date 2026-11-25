@@ -1,0 +1,108 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WolandFirstBindingMismatch.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WolandFirstBindingMismatch",
+      "receipt_path": "dag/derivations/06_wdp/woland_first_binding_mismatch/evidence/lean_receipts/woland_first_binding_mismatch_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7f0841340533e33e2ab6d56108fd90d92b89d7f8d6f0a5bc61b82ed0b7f74e85",
+      "theorems": [
+        "acceptance_first_iff",
+        "receipt_first_iff",
+        "acceptance_none_iff",
+        "receipt_none_iff",
+        "absent_acceptance_source_matches_empty",
+        "unbound_receipt_source_ignored"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "e54d7af24c6e4c22fd2c92ddffccbfdc8e7af54f470a9c63ceacdd658f1eedc5",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_woland_first_binding_mismatch.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_woland_first_binding_mismatch"
+    },
+    {
+      "content_sha256": "53784a0d6e368b8fb6abb4af73787fd9f5213965999a52c536f9da343331fe95",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_first_binding_mismatch/evidence/rust_verification.json",
+      "role": "rust_verification_receipt"
+    },
+    {
+      "content_sha256": "32e54c09a288a14102e978e0e4eee307e3a9433fd0a2cd8c567388ca68f25888",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_first_binding_mismatch/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "53784a0d6e368b8fb6abb4af73787fd9f5213965999a52c536f9da343331fe95",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_first_binding_mismatch/evidence/rust_verification.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WOLAND-FIRST-BINDING-MISMATCH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-372",
+  "incoming_edge_ids": [
+    "EDGE::DER-371::derives::DER-372",
+    "EDGE::OWE-01::supplies_terms::DER-372"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Woland reports the first mismatched binding field. Current acceptance uses CHECKER_ID, COMMAND, SOURCE in that order, comparing an absent source as the empty string. Receipt binding uses CHECKER_ID, COMMAND, INITIAL_TASK, SOURCE in that order, and checks source only when the action binds a nonempty source. Each returned field differs and every earlier applicable field agrees. No mismatch is returned exactly when all applicable comparisons agree.",
+  "statement_sha256": "958a513d34134c007f5280c1e409634f73f5b4597c143b835197150af59c3109",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "first-mismatched-binding-field-for-current-acceptance-and-receipts",
+      "role": "primary",
+      "statement_sha256": "958a513d34134c007f5280c1e409634f73f5b4597c143b835197150af59c3109",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "first-mismatched-binding-field-for-current-acceptance-and-receipts",
+      "role": "secondary",
+      "statement_sha256": "958a513d34134c007f5280c1e409634f73f5b4597c143b835197150af59c3109",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two ordered comparisons return the earliest applicable mismatch, using their distinct empty-source rules.",
+    "reviewed_statement_sha256": "958a513d34134c007f5280c1e409634f73f5b4597c143b835197150af59c3109",
+    "slug": "first-mismatched-binding-field-for-current-acceptance-and-receipts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Woland first mismatched binding field"
+}

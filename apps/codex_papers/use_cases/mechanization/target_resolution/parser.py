@@ -5,13 +5,13 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from omega_engine_operations.domain.rop import Err, Ok, Refusal, Result
-from omega_engine_research_papers.domain.mechanization.target_resolution_models import (
+from apps.codex_papers.domain.rop import Err, Ok, Refusal, Result
+from apps.codex_papers.domain.mechanization.target_resolution_models import (
     EXTERNAL_ROOTS,
     LakeLibSpec,
     LeanWorkspacePort,
 )
-from omega_engine_research_papers.use_cases.mechanization.io_result import io_result
+from apps.codex_papers.use_cases.mechanization.io_result import io_result
 
 _LEAN_LIB = re.compile(
     r"lean_lib\s+[«\"]?([A-Za-z0-9_]+)[»\"]?\s*(?:where)?(.*?)(?=\nlean_lib|\Z)",

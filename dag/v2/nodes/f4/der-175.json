@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/FiniteToContinuum/CharacterOrthogonality.lean",
+      "kind": "lean_decl",
+      "module": "FiniteToContinuum.CharacterOrthogonality",
+      "receipt_path": "dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_character_orthogonality_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c",
+      "theorems": [
+        "zero_add",
+        "add_right_cancel",
+        "mul_zero",
+        "neg_unique",
+        "mul_neg_one",
+        "shift_sum",
+        "periodic_shift",
+        "mul_sum",
+        "translate",
+        "nontrivial_sum_zero",
+        "trivial_sum",
+        "normalized_trivial",
+        "normalized_nontrivial",
+        "int_no_zero_divisors",
+        "sign_character_sum_zero",
+        "gaussian_z4_sums",
+        "group_ring_cancellation_fails"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "8becea44f9e5b48fc71a0cf591fe4a12aa04b26b0704d6352941059a2f9c87d1",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_ftc_lean_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_ftc_lean_mutations"
+    },
+    {
+      "content_sha256": "cf15dcf8edccb205d3279b0a10f0bcaffff234ad583c358bebb39997b1d28fb5",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/completions/characters.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dc9a7d1855a2548256b5fa3ed2da162f181d460a39b874d6142d5366d5ece56b",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FTC-EXACT-CHARACTER-ORTHOGONALITY",
+  "defines_terms": [],
+  "evidence_class": "FORMALLY_CORRESPONDENT",
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-175",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-175"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-175::derives::DER-176",
+    "EDGE::DER-175::derives::DER-345",
+    "EDGE::DER-175::extends_to::IMG-03",
+    "EDGE::DER-175::motivates_bridge::OWE-3003",
+    "EDGE::DER-175::motivates_bridge::OWE-3123",
+    "EDGE::DER-175::motivates_bridge::OWE-48",
+    "EDGE::DER-175::motivates_bridge::OWE-6097",
+    "EDGE::DER-175::motivates_bridge::OWE-6120"
+  ],
+  "research_map_refs": [
+    "N23",
+    "N30",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/FiniteToContinuum/CharacterOrthogonality.lean (core-only port, for Z/N, of the three lemmas of atlas/finite_to_continuum/lean4/CharacterOrthogonality.lean, which state them for any finite abelian group with Mathlib and Classical.propDecidable; the field there is replaced by Scalars, a structure whose fields are the commutative ring laws, and the absence of zero divisors is the separate premise NoZeroDivisors). A character of Z/N is chi : Nat -> R with chi 0 = 1, chi (x+y) = chi x chi y and chi N = 1; sumTo f N = f 0 + ... + f (N-1). Ring consequences zero_add, add_right_cancel, mul_zero, neg_unique, mul_neg_one, shift_sum, periodic_shift, mul_sum; translation invariance of the character sum (translate); a character with one value different from 1 sums to zero, the step that uses NoZeroDivisors (nontrivial_sum_zero); the trivial character sums to N copies of 1 (trivial_sum); the legacy single statement with an if, split in two: with an inverse of N ones the trivial sum normalizes to 1, and a nontrivial sum is zero after any scaling (normalized_trivial, normalized_nontrivial). Fixtures: the integers form Scalars without zero divisors (int_no_zero_divisors) and the sign character of Z/2 sums to zero, an application of nontrivial_sum_zero (sign_character_sum_zero); over the Gaussian integers the characters x -> i^(k x) of Z/4 sum to 4, 0, 0, 0, a direct computation on Gaussian-integer pairs, not an instance of Scalars (gaussian_z4_sums). Negative control: the group ring Z[C2] satisfies every Scalars law, has zero divisors, and its character x -> g^x has chi 1 different from 1 and sum 1 + g different from 0 (group_ring_cancellation_fails), so the cancellation needs the premise. Admissions: S0_lean_core_host; the ring laws and NoZeroDivisors are hypotheses of each statement, not axioms. OPEN/OWED, not carried: finite abelian groups other than Z/N; the pairwise form sum chi_k conj(chi_m) = N [k = m]; the normalized sum as an integral over the circle (OWED OWE-48).",
+  "statement_sha256": "047a3331ca97e3ac90b6d485b814bd0775a94c8ec595992cb1a6701bc6d4beee",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "finite-character-orthogonality",
+      "role": "primary",
+      "statement_sha256": "047a3331ca97e3ac90b6d485b814bd0775a94c8ec595992cb1a6701bc6d4beee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "finite-character-orthogonality",
+      "role": "secondary",
+      "statement_sha256": "047a3331ca97e3ac90b6d485b814bd0775a94c8ec595992cb1a6701bc6d4beee",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The normalization and cancellation are exact on the declared cyclic group and scalar domain. A group-ring counterexample tests the no-zero-divisors term.",
+    "reviewed_statement_sha256": "047a3331ca97e3ac90b6d485b814bd0775a94c8ec595992cb1a6701bc6d4beee",
+    "slug": "finite-character-orthogonality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact Character Orthogonality over Scalars without Zero Divisors, with a Group-Ring Negative Control"
+}

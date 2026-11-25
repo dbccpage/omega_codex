@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m3"
+    },
+    {
+      "content_sha256": "361d1b4828866c6bdd9c3d96fba652dc20071969a75c71787ac55e3a615be6fd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M3-SCNF-DECLARED",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7121",
+  "incoming_edge_ids": [
+    "EDGE::OWE-7999::supplies_terms::OWE-7121"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.measures_are_declared_not_derived, status declared_upstream, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "017e645698e34da13f2ea7a188e923a706a526a532f7e427ae22e2dfc07022b3",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "separation-cost-measures-as-supplied-terms",
+      "role": "primary",
+      "statement_sha256": "017e645698e34da13f2ea7a188e923a706a526a532f7e427ae22e2dfc07022b3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "separation-cost-measures-as-supplied-terms",
+      "role": "secondary",
+      "statement_sha256": "017e645698e34da13f2ea7a188e923a706a526a532f7e427ae22e2dfc07022b3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The choice of cost ordering is part of the separation comparison. The contract records the source of that choice.",
+    "reviewed_statement_sha256": "017e645698e34da13f2ea7a188e923a706a526a532f7e427ae22e2dfc07022b3",
+    "slug": "separation-cost-measures-as-supplied-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open SCNF obligation on measures that are declared"
+}

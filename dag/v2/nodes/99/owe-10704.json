@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ae05e8f75429666549f15bc73c2cf915d433e2abc64d6106779560fa80db2a77",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "GRAVITY-UNITS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10704",
+  "incoming_edge_ids": [
+    "EDGE::DER-12701::motivates_bridge::OWE-10704",
+    "EDGE::DER-12710::extends_to::OWE-10704",
+    "EDGE::OWE-01::supplies_terms::OWE-10704"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-12710. OWED: no node supplies a unit of length, Newton's constant, the Planck length or the Barbero-Immirzi parameter gamma. DER-12700 counts lengths in an unnamed integer unit and DER-12701 counts area levels in the unit of the square root of the Casimir. Owed: a declared unit with its terms, or a decisive negative that the finite chain fixes none (compare the hbar negative of PR #293, which forced a denominator and no physical size).",
+  "statement_sha256": "3126602e30d0406968a82ae104c003dfe1505d8f21636f856e4a0df460bf3c83",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "positive-integer-rescaling-preserves-box-stationarity",
+      "role": "primary",
+      "statement_sha256": "3126602e30d0406968a82ae104c003dfe1505d8f21636f856e4a0df460bf3c83",
+      "system": "MSC2020"
+    },
+    {
+      "code": "6d5b9a32-cad0-4d9f-a837-b0f239f5cdc6",
+      "key": "quantum-gravity",
+      "label": "Quantum gravity",
+      "review_slug": "positive-integer-rescaling-preserves-box-stationarity",
+      "role": "secondary",
+      "statement_sha256": "3126602e30d0406968a82ae104c003dfe1505d8f21636f856e4a0df460bf3c83",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-12710",
+      "edge_note_sha256": "113b4c3e24456faeb49d55f8a9e725c60b2c3f073602c9617ef8a383ada1ea8a",
+      "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548"
+    },
+    "rationale": "The reported discharge is a scale invariance of the fixed-angle box law, leaving the physical unit and constants to additional terms.",
+    "reviewed_statement_sha256": "3126602e30d0406968a82ae104c003dfe1505d8f21636f856e4a0df460bf3c83",
+    "slug": "positive-integer-rescaling-preserves-box-stationarity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Units: Newton's constant, the Planck length and the Barbero-Immirzi parameter are not in the Codex"
+}

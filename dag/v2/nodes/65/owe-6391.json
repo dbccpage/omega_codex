@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6391",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6391",
+  "incoming_edge_ids": [
+    "EDGE::DER-217::motivates_bridge::OWE-6391",
+    "EDGE::OWE-3000::supplies_terms::OWE-6391"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): The fixture labelled S^2 x S^2 (declared Betti 1,0,2,0,1) has matrices with ranks (3,1,0,0), so Betti are (1,0,1,2,1) and chi=1, not 4; the declared topology is refuted. Legacy source: workflows/wf18_dossier_replay_campaign/pilots/pilot_0000191/misc/source/claim.md:1. Listed in the legacy claim map legacy_2026-11-10/PFP-54.map.json as PFP-54/declared-topology-mismatch; main carries only a special case or weaker form (code/rust/src/checks/checks_g06/src/dossier_homology.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5af9768a8290c14a8f6b16f1680f459e7b98a0a054e3e8e8ad0488ee0479aa20",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "declared-product-space-refuted-by-cell-boundary-betti-numbers",
+      "role": "primary",
+      "statement_sha256": "5af9768a8290c14a8f6b16f1680f459e7b98a0a054e3e8e8ad0488ee0479aa20",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "declared-product-space-refuted-by-cell-boundary-betti-numbers",
+      "role": "secondary",
+      "statement_sha256": "5af9768a8290c14a8f6b16f1680f459e7b98a0a054e3e8e8ad0488ee0479aa20",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "declared-product-space-refuted-by-cell-boundary-betti-numbers",
+      "role": "secondary",
+      "statement_sha256": "5af9768a8290c14a8f6b16f1680f459e7b98a0a054e3e8e8ad0488ee0479aa20",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied ranks give Betti numbers 1,0,1,2,1 and Euler characteristic one. These disagree with the stated product-space fixture.",
+    "reviewed_statement_sha256": "5af9768a8290c14a8f6b16f1680f459e7b98a0a054e3e8e8ad0488ee0479aa20",
+    "slug": "declared-product-space-refuted-by-cell-boundary-betti-numbers",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The fixture labelled S^2 x S^2 (declared Betti 1,0,2,0,1) has matrices with ranks (3,1,0,0), so Betti are …"
+}

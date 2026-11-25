@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13010::derives::DER-13013",
+  "edge_terms_docs": [],
+  "from_id": "DER-13010",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Solver gate incorporates DER-13010 summary sufficiency.",
+  "note_sha256": "b82369a7d9e62b519ff2614520914b583f4cf3670b7fb285fb13cce337ade23b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-13013"
+}

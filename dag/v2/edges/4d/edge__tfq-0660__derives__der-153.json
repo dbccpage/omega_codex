@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0660::derives::DER-153",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0660",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ComponentReports and applies fiber_diameter_le to absMetric (pair_floor), and uses Collision and not_fiber_constant_iff_collision",
+  "note_sha256": "f7c223da658a4c2962b4b706c8afb603d5cabf4a8637dedec23015b88869438a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-153"
+}

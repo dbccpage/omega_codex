@@ -1,0 +1,129 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Factorization.EvalAuthFactor",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_eval_auth_factor_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf",
+      "theorems": [
+        "no_joint_close_auth_split",
+        "no_joint_close_eval_split",
+        "modelA_eval_exact",
+        "modelA_auth_splits",
+        "modelA_no_joint_close",
+        "modelB_eval_splits",
+        "modelB_no_joint_close",
+        "modelC_joint_close",
+        "license_in_report_is_fiber_constant",
+        "extra_recovers_A"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ae4506e2d64e077445118df4ca2254da31d5ae03d0aee7ffbe37695150a34845",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0684_evaluator_authorization_boundary_factorization_obstruction.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b23c043c4a092b4d40c7fdfd777398911f6ce6270fd9e3de261425104e6b8603",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/covering_edge.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "PO-FACTORIZATION-EVAL-AUTH-FACTOR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0684",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0684",
+    "EDGE::TFQ-0683::derives::TFQ-0684"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0685"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0683"
+    ],
+    "primary_rust_module": "code/rust/src/po/covering_edge.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "1d15c118-9e23-505c-a6eb-2ed601d3a6ed"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0684::derives::TFQ-0685",
+    "EDGE::TFQ-0684::extends_to::DER-189"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Separation and factorization obstruction between passive evaluator readout kernels and administrative authorization boundaries. Constructively formalized in Lean 4.33.0 module ProjectionObstruction.Factorization.EvalAuthFactor across 10 checked declaration(s).",
+  "statement_sha256": "f6911c6f5adfc4206719ebe796fbdfdc1220b0e79db74b1c36f2314e6915590b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "independent-evaluator-and-authorization-fibre-obstructions",
+      "role": "primary",
+      "statement_sha256": "f6911c6f5adfc4206719ebe796fbdfdc1220b0e79db74b1c36f2314e6915590b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "independent-evaluator-and-authorization-fibre-obstructions",
+      "role": "secondary",
+      "statement_sha256": "f6911c6f5adfc4206719ebe796fbdfdc1220b0e79db74b1c36f2314e6915590b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Equal reports can split evaluation or authorization in the two displayed models. A further model and an enlarged report give the stated recovery cases.",
+    "reviewed_statement_sha256": "f6911c6f5adfc4206719ebe796fbdfdc1220b0e79db74b1c36f2314e6915590b",
+    "slug": "independent-evaluator-and-authorization-fibre-obstructions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Evaluator Authorization Boundary Factorization Obstruction"
+}

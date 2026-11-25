@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13011::derives::DER-13013",
+  "edge_terms_docs": [],
+  "from_id": "DER-13011",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Solver gate incorporates DER-13011 contextual consistency.",
+  "note_sha256": "adc5743eb554f56485c6464f696290a019bb672b1e5e508a92225b7eefbaf417",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-13013"
+}

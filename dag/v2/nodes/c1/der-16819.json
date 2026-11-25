@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOneRetained.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOneRetained",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneRetained.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "14b3a81f5330008cfc5cd054cd995308466befdbcd24710e623ebdd040c2943b",
+      "theorems": [
+        "D2_S2_collapse_equiv"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "A1-OWE-3196-PAIRED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16819",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16819"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16819::extends_to::OWE-3196"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every c from Bool the oriented edge has a collision exactly when its symmetric closure does.",
+  "statement_sha256": "3cdf5db7ff2dd0d3099f31be47a74f188b27bd61740328f902a3da1b0ffda95e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "oriented-and-symmetric-boolean-collision-profiles",
+      "role": "primary",
+      "statement_sha256": "3cdf5db7ff2dd0d3099f31be47a74f188b27bd61740328f902a3da1b0ffda95e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "oriented-and-symmetric-boolean-collision-profiles",
+      "role": "secondary",
+      "statement_sha256": "3cdf5db7ff2dd0d3099f31be47a74f188b27bd61740328f902a3da1b0ffda95e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each map out of Bool collapses the chosen oriented edge exactly when it collapses an edge in the symmetric closure.",
+    "reviewed_statement_sha256": "3cdf5db7ff2dd0d3099f31be47a74f188b27bd61740328f902a3da1b0ffda95e",
+    "slug": "oriented-and-symmetric-boolean-collision-profiles",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Directed and symmetric Boolean collision profiles agree"
+}

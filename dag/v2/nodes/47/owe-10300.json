@@ -1,0 +1,75 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "c3ebfc0cc16e03dcaf4e3e88ee622769d0e6fb0b27f5b97e5eafd9a973f896a1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12300_power_chart_selector.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "09a84c22d54ab8c89f3dc34fa6c3cc779212f7f02dff3203a4769b0c87f41ebe",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12302_weight_keeping_not_forced.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "READOUT-KEEPS-WEIGHT-UNDER-MIXING-TERMS",
+  "defines_terms": [
+    "mixing_weight_keeping_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "mixing_weight_keeping_terms"
+  ],
+  "id": "OWE-10300",
+  "incoming_edge_ids": [
+    "EDGE::DER-12300::motivates_bridge::OWE-10300",
+    "EDGE::DER-12302::motivates_bridge::OWE-10300",
+    "EDGE::DER-12308::motivates_bridge::OWE-10300",
+    "EDGE::OWE-10302::motivates_bridge::OWE-10300"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10300::motivates_bridge::IMG-03",
+    "EDGE::OWE-10300::supplies_terms::DER-14601"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: DER-12300 checks in Lean that, among two-sector power charts with exponent p >= 1 and positive weights, keeping weight under the exchange (a, b) to (a + b, a - b) for every integer state selects equal weights and p = 2, and that the swap alone selects nothing. The selector uses one term that nothing upstream supplies: a readout must keep weight under the mixing map, for all states and with one scale. Status 2026-11-18: DER-12302 checks in Lean that this term does not follow from finite carriers, additivity over disjoint pieces, reversible recoding and normalisation (|a| + |b| satisfies all four and needs scale 2 at (1, 0) and 1 at (1, 1)). So the term is independent of those four and stays a term, not a derived result. Owed now: derive it from something beyond those four (OWE-10302 names two candidates), or record it as a term IMG-03 holds on and say what is lost without it. Until then the step from the L1 gauges (DER-11040) to the equal-weight square (DER-12300) is conditional on this term, and IMG-03 stays IMAGINED.",
+  "statement_sha256": "c319ed1d8980cbc601e83233c708c5a5ca0b7947e61e44f529f19032e1239f61",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "two-sector-mixing-invariant-weight",
+      "role": "primary",
+      "statement_sha256": "c319ed1d8980cbc601e83233c708c5a5ca0b7947e61e44f529f19032e1239f61",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-sector-mixing-invariant-weight",
+      "role": "secondary",
+      "statement_sha256": "c319ed1d8980cbc601e83233c708c5a5ca0b7947e61e44f529f19032e1239f61",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "One universal normalization scale under mixing selects the square chart in the stated family. An additive absolute-value control refutes the proposed inference from the earlier terms.",
+    "reviewed_statement_sha256": "c319ed1d8980cbc601e83233c708c5a5ca0b7947e61e44f529f19032e1239f61",
+    "slug": "two-sector-mixing-invariant-weight",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Why a readout should keep weight, up to one scale, under the two-sector mixing map for every state"
+}

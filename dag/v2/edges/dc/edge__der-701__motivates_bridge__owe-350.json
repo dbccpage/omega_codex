@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-701::motivates_bridge::OWE-350",
+  "edge_terms_docs": [],
+  "from_id": "DER-701",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the truncated form is stated in Lean; the untruncated form needs univalent identity types, which Lean does not have.",
+  "note_sha256": "37f20a76165255b8f6e302b269eb8e8e9d144de57fdbf6295bf2c85081b85284",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-350"
+}

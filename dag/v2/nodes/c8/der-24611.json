@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteCochainNorms",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694",
+      "theorems": [
+        "potential_v1_le_edge0"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "INTAKE-RESULT-4611",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24611",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24611"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24611::extends_to::OWE-4611"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "|p(v1)| <= |edge0 value| for gauge-fixed p.",
+  "statement_sha256": "1788accec46d1a4c3af82bdf4011c1141dc0bb46ac32540e0930aea154e29e8b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "first-gauge-fixed-potential-bound",
+      "role": "primary",
+      "statement_sha256": "1788accec46d1a4c3af82bdf4011c1141dc0bb46ac32540e0930aea154e29e8b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "first-gauge-fixed-potential-bound",
+      "role": "secondary",
+      "statement_sha256": "1788accec46d1a4c3af82bdf4011c1141dc0bb46ac32540e0930aea154e29e8b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A gauge-fixed vertex potential is bounded by the first edge magnitude.",
+    "reviewed_statement_sha256": "1788accec46d1a4c3af82bdf4011c1141dc0bb46ac32540e0930aea154e29e8b",
+    "slug": "first-gauge-fixed-potential-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "|p(v1)| <= |edge0 value| for gauge-fixed p"
+}

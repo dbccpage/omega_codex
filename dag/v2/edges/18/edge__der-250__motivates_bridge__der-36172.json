@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-250::motivates_bridge::DER-36172",
+  "edge_terms_docs": [],
+  "from_id": "DER-250",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6172 cites DER-250.",
+  "note_sha256": "cce3f0022988da14c27ef29c7ff5cea1d9d83e02506d491ae42090083ac6a393",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36172"
+}

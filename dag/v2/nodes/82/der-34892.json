@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Remainder.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Remainder",
+      "receipt_path": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d",
+      "theorems": [
+        "scanned_bound",
+        "mertens_endpoints"
+      ]
+    },
+    {
+      "bound_sha256": "5460851b9982becf8e3e8140ad1c1b81490fd0085f5fb550f16f380591afd01e",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_remainder.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_agent_four_remainder"
+    },
+    {
+      "content_sha256": "0f9bcc5054719a028f0a162c08007a24745da6c5e3f63e3866c8f939b967686a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "42090bd41137012364b21ba29fc3e40a547a0c2c07c2c2b2e11f5d501e838fba",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "A4-REMAINDER-4892",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-34892",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-34892"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-34892::extends_to::OWE-4892"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the ordinary Möbius summatory function the exact maximum of M(n)²/n over 2 through 1,000,000 is 4/5, attained only at 5. Including 1 gives maximum 1 only at 1. The result is a bounded integer computation.",
+  "statement_sha256": "2666e9729ea76b5179152c680725fe057e640ab92f78707442578a98e000b82f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "bounded-mertens-ratio-extrema-with-and-without-one",
+      "role": "primary",
+      "statement_sha256": "2666e9729ea76b5179152c680725fe057e640ab92f78707442578a98e000b82f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "bounded-mertens-ratio-extrema-with-and-without-one",
+      "role": "secondary",
+      "statement_sha256": "2666e9729ea76b5179152c680725fe057e640ab92f78707442578a98e000b82f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two finite ranges start at different indices. Lean verifies the endpoint arithmetic and gives a bound conditional on the supplied scanned samples passing the test.",
+    "reviewed_statement_sha256": "2666e9729ea76b5179152c680725fe057e640ab92f78707442578a98e000b82f",
+    "slug": "bounded-mertens-ratio-extrema-with-and-without-one",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact bounded Mertens extrema on both source ranges"
+}

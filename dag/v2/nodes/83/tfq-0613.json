@@ -1,0 +1,221 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Factorization.ShortTimeJets",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_short_time_jets_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "55d46243ad8fd7ce9e920469663965853c6aa02fa4426dea26249ba949ac03b2",
+      "theorems": [
+        "one_site_rising",
+        "two_site_rising",
+        "one_site_factor",
+        "two_site_factor",
+        "sum_of_two_equal_bounds",
+        "factorial_normalization",
+        "integral_remainder_normalization",
+        "first_remainder",
+        "second_remainder",
+        "third_remainder",
+        "short_time_two_site_defect_lower_bound",
+        "short_time_two_site_defect_positive_window",
+        "connected_cumulant_steiner_onset_factor"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4fc80d253bb5d14eac513b24afd951da1a5f016733d0b052c12d5432f055d6bd",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0613_po000_connected_cumulants_steiner_tree_onset.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/core_types.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "PGW-PO-000-STEINER-CUMULANTS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0613",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0613",
+    "EDGE::TFQ-0600::derives::TFQ-0613"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [],
+    "claim_type": "PROVED_LEAN",
+    "extra_lean_theorems": [
+      "one_site_rising",
+      "two_site_rising",
+      "one_site_factor",
+      "two_site_factor",
+      "sum_of_two_equal_bounds",
+      "factorial_normalization",
+      "integral_remainder_normalization",
+      "first_remainder",
+      "second_remainder",
+      "third_remainder",
+      "short_time_two_site_defect_lower_bound",
+      "short_time_two_site_defect_positive_window",
+      "connected_cumulant_steiner_onset_factor",
+      "second_order_commutator_factor_two_site_eq_remainder",
+      "leibniz_correlation_second_deriv_bound",
+      "hamiltonian_taylor_remainder_norm_bound",
+      "hamiltonian_model_discharges_remainder_envelope",
+      "hamiltonian_trace_defect_lower_bound",
+      "hamiltonian_trace_defect_positive_window",
+      "norm1_zero",
+      "norm1_neg",
+      "norm1_subadditive",
+      "norm1_smul",
+      "add_neg_cancel_right",
+      "norm1_reverse_triangle",
+      "concrete_commutators_non_zero",
+      "concrete_hamiltonian_defect_certified",
+      "intSmul_one",
+      "norm1_intSmul",
+      "trace_intSmul",
+      "natAbs_trace_le_norm1",
+      "add_neg_self",
+      "norm1_4x4_zero",
+      "norm1_4x4_neg",
+      "norm1_4x4_subadditive",
+      "norm1_4x4_smul",
+      "add_neg_4x4_cancel_right",
+      "norm1_4x4_reverse_triangle",
+      "norm1_kron",
+      "trace_partialTraceA",
+      "trace_partialTraceB",
+      "norm1_partialTraceA_le",
+      "norm1_partialTraceB_le",
+      "partialTraceB_kron",
+      "partialTraceA_kron",
+      "partialTrace_kron_unit_trace",
+      "correlationDefectOp_kron_unit_trace",
+      "kron_cross_velocity_norm_bound",
+      "kron_marginal_second_deriv_norm_bounds",
+      "concrete_4x4_kronecker_partial_trace_witness",
+      "concrete_4x4_hamiltonian_defect_certified",
+      "intSmul_4x4_one",
+      "intSmul_4x4_zero",
+      "norm1_4x4_intSmul",
+      "trace_4x4_intSmul",
+      "natAbs_trace_4x4_le_norm1",
+      "nSiteEnvTraceProd_unit_trace",
+      "nSitePartialTraceExceptPair_unit_trace",
+      "nSiteCorrelationDefect_unit_trace",
+      "norm1_8x8_zero",
+      "norm1_8x8_neg",
+      "norm1_8x8_subadditive",
+      "norm1_8x8_smul",
+      "add_neg_8x8_cancel_right",
+      "norm1_8x8_reverse_triangle",
+      "norm1_kron1_2",
+      "norm1_kron3",
+      "norm1_partialTraceExceptPair_le",
+      "partialTraceOut2_kron1_2",
+      "partialTraceOut1_kron1_2",
+      "partialTraceOut0_kron1_2",
+      "partialTraceExceptPair_kron3_unit_trace",
+      "bool_or_disjoint_indicator",
+      "single_edge_degree_partition",
+      "edge_degree_add_two_self_eq_vertex_degree_sum",
+      "edge_degree_eq_vertex_degree_sum_sub_two",
+      "graph_degree_factor_eq_two_mul_deg_sub_two",
+      "multi_edge_non_self_commutator_bound",
+      "multi_edge_adjacent_commutator_degree_factor_bound",
+      "concrete_8x8_multi_edge_partial_trace_and_degree_witness",
+      "concrete_8x8_multi_edge_defect_certified"
+    ],
+    "parents": [
+      "TFQ-0600"
+    ],
+    "primary_rust_module": "code/rust/src/po/core_types.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "12072112-5bb6-5903-81d2-abf785af6696"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0613::motivates_bridge::OWE-4790"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Full operator-valued Lie-Robinson / Duhamel norm derivation on arbitrary-dimension infinite/general lattice Hilbert spaces beyond the formalized 2x2, 4x4 two-qubit Kronecker tensor product / partial-trace (Tr_a, Tr_b), and N-site / 8x8 three-qubit site-indexed partial-trace (Tr_{\\setminus \\{i,j\\}}) and multi-edge graph-degree 2 deg_G(e) = 2(d_a + d_b - 2) models in ShortTimeJets.lean.",
+  "statement_sha256": "f6eed83056a0dbc845053bcfc842e1ae934b105a51a206f247550c63ac7011ae",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "finite-short-time-jet-defect-bounds-and-lattice-scope",
+      "role": "primary",
+      "statement_sha256": "f6eed83056a0dbc845053bcfc842e1ae934b105a51a206f247550c63ac7011ae",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "finite-short-time-jet-defect-bounds-and-lattice-scope",
+      "role": "secondary",
+      "statement_sha256": "f6eed83056a0dbc845053bcfc842e1ae934b105a51a206f247550c63ac7011ae",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "finite-short-time-jet-defect-bounds-and-lattice-scope",
+      "role": "secondary",
+      "statement_sha256": "f6eed83056a0dbc845053bcfc842e1ae934b105a51a206f247550c63ac7011ae",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered bounds and witnesses use the finite operator models and stated edge-degree terms. The archive identifies the broader lattice Duhamel problem beyond those carriers.",
+    "reviewed_statement_sha256": "f6eed83056a0dbc845053bcfc842e1ae934b105a51a206f247550c63ac7011ae",
+    "slug": "finite-short-time-jet-defect-bounds-and-lattice-scope",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Po000 Connected Cumulants Steiner Tree Onset"
+}

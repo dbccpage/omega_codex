@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14502::derives::DER-15040",
+  "edge_terms_docs": [],
+  "from_id": "DER-14502",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.LocalGlobalObstructionSchema for shared obstruction-schema alignment.",
+  "note_sha256": "5445f12dd7aeb5572b62884985d1b72c1a68cce1ad93323adb68331e2c79ae18",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15040"
+}

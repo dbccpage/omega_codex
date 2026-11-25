@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteAlgebra.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteAlgebra",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteAlgebra.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f51a3d4ad4cc949c50dd8df0e5d0cab52fcfe229cac39151043d848b4dc2dd04",
+      "theorems": [
+        "pinched_trace"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad72fa69cdde17e4a33a35231e3f9184397f4c0cff30e7dceaf5211c2deca5e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bb909342f94545cd0885124a9d17a2bafd90012495e62799cf982730debae8db",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/src/superselection_sector.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4707",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24707",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24707"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24707::extends_to::OWE-4707"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For any state rho and any element a of the algebra, tr(a sum_s P_s rho P_s)=tr(a rho) when P_s are central projections (superselection_rule_holds is identically true).",
+  "statement_sha256": "64b744a117074e9a91d5a21db9684eebb4f3ce8dd8db2adc202acc16830ea4c5",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "trace-invariance-under-central-projection-pinching",
+      "role": "primary",
+      "statement_sha256": "64b744a117074e9a91d5a21db9684eebb4f3ce8dd8db2adc202acc16830ea4c5",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "trace-invariance-under-central-projection-pinching",
+      "role": "secondary",
+      "statement_sha256": "64b744a117074e9a91d5a21db9684eebb4f3ce8dd8db2adc202acc16830ea4c5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The algebraic trace equality uses the declared trace laws, central idempotents and the completeness term for their sum. It concerns what the observables see after pinching.",
+    "reviewed_statement_sha256": "64b744a117074e9a91d5a21db9684eebb4f3ce8dd8db2adc202acc16830ea4c5",
+    "slug": "trace-invariance-under-central-projection-pinching",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For any state rho and any element a of the algebra, tr(a sum_s P_s rho P_s)=tr(a rho) when P_s are central projections"
+}

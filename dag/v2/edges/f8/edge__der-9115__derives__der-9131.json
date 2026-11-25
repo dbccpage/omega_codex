@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9115::derives::DER-9131",
+  "edge_terms_docs": [],
+  "from_id": "DER-9115",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "NGD is bounded by local-green exposure; used in full report validation.",
+  "note_sha256": "5829f7ba5f6f3a2bfae5eadd6887714de2b41d6cff852ae2bf736cea78e1f367",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9131"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4451",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4451",
+  "incoming_edge_ids": [
+    "EDGE::DER-201::motivates_bridge::OWE-4451",
+    "EDGE::OWE-3000::supplies_terms::OWE-4451"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): (2,2,2) no-signalling polytope: 16 local + 8 PR = 24 vertices (counts asserted, not enumerated); PR correlator S^2=16 > 8 (ds_qm090_093_qm_uniqueness_tier3_gpt_dimension_and_pr_box_exclusion) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1500. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5af683e1e5f952b87d8f27e8bb5c6350d753b0c8b291dcaba6060d7e3cacbc4a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "no-signalling-vertex-count-literals-and-pr-chsh-arithmetic",
+      "role": "primary",
+      "statement_sha256": "5af683e1e5f952b87d8f27e8bb5c6350d753b0c8b291dcaba6060d7e3cacbc4a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "no-signalling-vertex-count-literals-and-pr-chsh-arithmetic",
+      "role": "secondary",
+      "statement_sha256": "5af683e1e5f952b87d8f27e8bb5c6350d753b0c8b291dcaba6060d7e3cacbc4a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The vertex numbers are supplied and their sum is checked. The PR tuple separately gives squared CHSH sixteen.",
+    "reviewed_statement_sha256": "5af683e1e5f952b87d8f27e8bb5c6350d753b0c8b291dcaba6060d7e3cacbc4a",
+    "slug": "no-signalling-vertex-count-literals-and-pr-chsh-arithmetic",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "(2,2,2) no-signalling polytope: 16 local + 8 PR = 24 vertices (counts asserted, not enumerated); PR …"
+}

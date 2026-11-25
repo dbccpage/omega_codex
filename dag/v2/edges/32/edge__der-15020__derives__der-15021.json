@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15020::derives::DER-15021",
+  "edge_terms_docs": [],
+  "from_id": "DER-15020",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses residueCount and Q order lemmas from DER-15020 to contrast Regime B coverage decay with Regime C record-growth stalls.",
+  "note_sha256": "51882266fce81e3cf8b718fdc7d7f8f01aafef590b926d5e7233573c524a66b3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15021"
+}

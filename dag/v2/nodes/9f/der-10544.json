@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/PerceptionDivergence.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.PerceptionDivergence",
+      "receipt_path": "dag/derivations/cw_migration/evidence/perception_divergence_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "08ba9aebce942e3c885e30dfcfabae7026ad0e7396f0b01c54b8ccc9ace90e36",
+      "theorems": [
+        "kstep_mono",
+        "kstep_le",
+        "room_stalls",
+        "room_tips",
+        "falsification_gap",
+        "tipping_one",
+        "bhw_hides"
+      ]
+    },
+    {
+      "bound_sha256": "302950dafb987a28ec23651a9de37f2bb2db53604474d7c89f651852f45d28bf",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_divergence.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_divergence"
+    },
+    {
+      "content_sha256": "867f9b052d75568fd355deb683af67ff4ee1527d17878ce1780a1eb7886ea346",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10542_perception_divergence.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M10-CASCADE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10544",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::extends_to::DER-10544",
+    "EDGE::OWE-01::supplies_terms::DER-10544"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Raising the public count does not lower the number of actors whose threshold is met, and that count is at most the list length. The thresholds 0, 0, 3, 3, 4 reach public count 2 and stay there. Prefixing 2 reaches 6. The list length 5 minus that stalled count 2 is 3. The stalled count differs from 5, and prefixing 0 reaches 6 on a list of length 6. Two early positive signals followed by four negative signals leave the public index at 2, keep every action at 1, and leave pooled sum minus that index equal to -4. These are finite identities in CognitiveWarfare.PerceptionDivergence. The query budget stays at DER-152.",
+  "statement_sha256": "de3dca1dc39acb49148fb04eec6b17cd4eb972d8d20ffe24c97ba46212aa4994",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "monotone-threshold-count-and-stalling-fixtures",
+      "role": "primary",
+      "statement_sha256": "de3dca1dc39acb49148fb04eec6b17cd4eb972d8d20ffe24c97ba46212aa4994",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "monotone-threshold-count-and-stalling-fixtures",
+      "role": "secondary",
+      "statement_sha256": "de3dca1dc39acb49148fb04eec6b17cd4eb972d8d20ffe24c97ba46212aa4994",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "monotone-threshold-count-and-stalling-fixtures",
+      "role": "secondary",
+      "statement_sha256": "de3dca1dc39acb49148fb04eec6b17cd4eb972d8d20ffe24c97ba46212aa4994",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The public threshold count is monotone and bounded by the list length. The displayed additions and signal prefixes yield the stated stalled and unstalled counts.",
+    "reviewed_statement_sha256": "de3dca1dc39acb49148fb04eec6b17cd4eb972d8d20ffe24c97ba46212aa4994",
+    "slug": "monotone-threshold-count-and-stalling-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Threshold counts and hidden signals"
+}

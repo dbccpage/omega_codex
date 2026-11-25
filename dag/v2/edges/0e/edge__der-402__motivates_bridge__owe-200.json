@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-402::motivates_bridge::OWE-200",
+  "edge_terms_docs": [],
+  "from_id": "DER-402",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DER-402 leaves this open; see the statement of OWE-200.",
+  "note_sha256": "913bdf9d5d19dfe58c9a200cbdbcf16593e629f6ea2cdd0f4c8b612e34e2f98c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-200"
+}

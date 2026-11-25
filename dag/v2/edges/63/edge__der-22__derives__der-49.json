@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-22::derives::DER-49",
+  "edge_terms_docs": [],
+  "from_id": "DER-22",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Multi-step operator cycle lifts connect to Trotter word-order spectral invariants.",
+  "note_sha256": "a3c8559c830a2f24b76704868204f195a6bb9f9f116e74a7c8764d2f34b9a6f4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-49"
+}

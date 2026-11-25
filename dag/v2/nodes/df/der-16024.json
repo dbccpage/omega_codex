@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "LGGR-C24-CHSH-LOCAL-BOUND-AND-PR-BOX-VIOLATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16024",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16024"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every deterministic local strategy has |S| = 2, so every local behaviour has |S| <= 2; the PR box has S = 4.",
+  "statement_sha256": "9d9c9ab2709f75f5f37e58f73e184656cd8cc668a8d0e0e645e7b8ede6905109",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "chsh-local-bound-and-pr-box-separation",
+      "role": "primary",
+      "statement_sha256": "9d9c9ab2709f75f5f37e58f73e184656cd8cc668a8d0e0e645e7b8ede6905109",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "chsh-local-bound-and-pr-box-separation",
+      "role": "secondary",
+      "statement_sha256": "9d9c9ab2709f75f5f37e58f73e184656cd8cc668a8d0e0e645e7b8ede6905109",
+      "system": "PhySH"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "chsh-local-bound-and-pr-box-separation",
+      "role": "secondary",
+      "statement_sha256": "9d9c9ab2709f75f5f37e58f73e184656cd8cc668a8d0e0e645e7b8ede6905109",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Deterministic local strategies have absolute CHSH score two. Convex mixtures inherit the bound, while the supplied PR box has score four.",
+    "reviewed_statement_sha256": "9d9c9ab2709f75f5f37e58f73e184656cd8cc668a8d0e0e645e7b8ede6905109",
+    "slug": "chsh-local-bound-and-pr-box-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR CHSH local bound and PR-box violation"
+}

@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a99fe0e8a4c701fc8831f28c6b7b1a378eaa5a4f46114f132465189d410a38b9",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14500_cohomology_stage5.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "IMAGINED",
+  "claim_role": "planned-target",
+  "code": "WDP-HIGHER-SEMI-SIMPLICIAL-COHOMOLOGY",
+  "defines_terms": [
+    "higher_simplicial_carrier_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "higher_simplicial_carrier_terms"
+  ],
+  "id": "IMG-01",
+  "incoming_edge_ids": [
+    "EDGE::DER-13::extends_to::IMG-01",
+    "EDGE::DER-14503::motivates_bridge::IMG-01",
+    "EDGE::DER-15::extends_to::IMG-01",
+    "EDGE::DER-217::extends_to::IMG-01",
+    "EDGE::DER-30::extends_to::IMG-01",
+    "EDGE::DER-55::extends_to::IMG-01",
+    "EDGE::DER-67::extends_to::IMG-01",
+    "EDGE::DER-74::extends_to::IMG-01",
+    "EDGE::DER-91::extends_to::IMG-01",
+    "EDGE::OWE-3491::motivates_bridge::IMG-01"
+  ],
+  "layer": "7_IMAGINED_COSMOS_EXTENSION",
+  "outgoing_edge_ids": [
+    "EDGE::IMG-01::extends_to::IMG-07",
+    "EDGE::IMG-01::extends_to::IMG-08"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Building on the verified Delta^2, Delta^3, dDelta^3 ~= S^2, and 4-simplex pentachoron Delta^4 cochain exactness and primal-dual L1 minimum defect theorems in DER-30 and DER-55 (triangle_f2_exact_iff, triangle_int_exact_iff, tet_int_exact_iff, triangle_l1_strong_duality_attained, hollow_tet_exact_2cochain_iff_bianchi_zero, hollow_tet_l1_strong_duality, pentachoron_3cocycle_exact_iff), construct arbitrary k-simplex cochain complexes (k >= 5) and non-abelian presheaf cohomology for WDP compatibility tables. DER-14503 (WitnessedDifference.SimplicialCochainComplexSlice) delivers the first derived slice in Lean 4.33.0 core: degree-generic alternating simplicial cochain complexes SCochain V k and SCochainMod2 V k with sCoboundary_comp_zero (d_{k+1} o d_k = 0 for all k : Nat), rooted cone homotopy exactness (degree5_cochain_slice_exact_iff), adapters to DER-13003, DER-55, and DER-206, and exact integer Betti and torsion replay up to Delta^6 and RP^2; general subcomplexes past the finite fixtures and non-abelian presheaf cohomology for compatibility tables remain planned here.",
+  "statement_sha256": "562f5f27989b4a7c7416c4dcf3a2ebdcb0bca1561f59396c33460580068017d7",
+  "status_detail": "PLANNED_STAGE",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "presheaf-cochain-complexes",
+      "role": "primary",
+      "statement_sha256": "562f5f27989b4a7c7416c4dcf3a2ebdcb0bca1561f59396c33460580068017d7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "presheaf-cochain-complexes",
+      "role": "secondary",
+      "statement_sha256": "562f5f27989b4a7c7416c4dcf3a2ebdcb0bca1561f59396c33460580068017d7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Every-degree and nonabelian presheaf claims extend beyond the specified lower-degree and finite checks.",
+    "reviewed_statement_sha256": "562f5f27989b4a7c7416c4dcf3a2ebdcb0bca1561f59396c33460580068017d7",
+    "slug": "presheaf-cochain-complexes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Higher k-Simplex WDP Cochain Complexes and Non-Abelian Presheaf Cohomology"
+}

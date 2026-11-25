@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f682a691d018f74de41f5cf0c384da08077a239aa1ef840f6ce1ec079a4688f1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4791",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4791",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4791"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4791::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Extinction threshold M0=415 Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md (sha256 f682a691d018), extinction row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ef880b230531804b8cc45c4cfbf98841ef5bcdd1574206239b2456bcfe0660a9",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "finite-extinction-formula-threshold",
+      "role": "primary",
+      "statement_sha256": "ef880b230531804b8cc45c4cfbf98841ef5bcdd1574206239b2456bcfe0660a9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "82",
+      "key": "statistical-mechanics",
+      "label": "Statistical mechanics, structure of matter",
+      "review_slug": "finite-extinction-formula-threshold",
+      "role": "secondary",
+      "statement_sha256": "ef880b230531804b8cc45c4cfbf98841ef5bcdd1574206239b2456bcfe0660a9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "finite-extinction-formula-threshold",
+      "role": "secondary",
+      "statement_sha256": "ef880b230531804b8cc45c4cfbf98841ef5bcdd1574206239b2456bcfe0660a9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exact cross-multiplication checks fail at 414 and pass at 415 for the stated scalar formula.",
+    "reviewed_statement_sha256": "ef880b230531804b8cc45c4cfbf98841ef5bcdd1574206239b2456bcfe0660a9",
+    "slug": "finite-extinction-formula-threshold",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Extinction threshold M0=415"
+}

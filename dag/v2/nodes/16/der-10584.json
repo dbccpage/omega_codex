@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.ReplaySituatedPractice",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/replay_situated_practice_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50",
+      "theorems": [
+        "manifest_partition",
+        "manifest_iff",
+        "cadence_value_square",
+        "hidden_sign",
+        "proxy_exit_blind",
+        "disclosed_sign_control",
+        "rehearsal_frame",
+        "context_leak",
+        "shared_question",
+        "positional_transfer_control",
+        "account_table",
+        "singleton_role",
+        "joint_not_single",
+        "removal_iff_private",
+        "each_implies_joint",
+        "triangle_kernel_gap",
+        "nonredundant_pairs",
+        "normalized_overlaps",
+        "deterministic_corners",
+        "chsh_gap",
+        "support_test",
+        "forcing_control",
+        "citations_grounded",
+        "finite_receipt_not_higher",
+        "scope_separation"
+      ]
+    },
+    {
+      "bound_sha256": "1249e1e87cf9ca84ff0da98914233ca2e43876ebb5b6841c3f7c977eaa0b5867",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/m33_replay_situated_practice.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:m33_replay_situated_practice"
+    },
+    {
+      "content_sha256": "4909483f8eb8557df3f8b0136ff84063889a96efe6f7ac12abafc60b121fbbc6",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10584_replay_situated_practice.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2a290f7cfb0b251e26aed76e16d7cfaab67e81a2486d20eab432955d8988a1f9",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/astra_DER-10584_audit.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c852cbebcc55c005cf26b8ae2a105d469932df5dfb75fa65706cef5e534573fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-SIT-01/manuscript.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M33-REPLAY-SIT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10584",
+  "incoming_edge_ids": [
+    "EDGE::DER-10525::motivates_bridge::DER-10584",
+    "EDGE::OWE-01::supplies_terms::DER-10584"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplaySituatedPractice specifies N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15, each with manuscript.md, positive.json, and negative.json: 45 N paths and 45 U paths, across 25 theorems concerning the manifest and the stated cadence, transfer, role, CHSH, and receipt models. code/rust/src/cognitive_warfare/tests/m33_replay_situated_practice.rs reads the 90 copied files, checks the exact names, lengths, SHA-256 digests and record formats, and tests five selected positive/negative data contrasts. This is not a run of the original attempt scripts or of replay_observer_context.rs, which reads edition fixtures. The paper 009 to 014 warrant numerals stay at DER-10525.",
+  "statement_sha256": "77b182b42bb378bf46bd58cffedc5815729d6ae004dbfbd2df6a898ca4640f9a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "situated-practice-replay-manifest-and-finite-control-checks",
+      "role": "primary",
+      "statement_sha256": "77b182b42bb378bf46bd58cffedc5815729d6ae004dbfbd2df6a898ca4640f9a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "situated-practice-replay-manifest-and-finite-control-checks",
+      "role": "secondary",
+      "statement_sha256": "77b182b42bb378bf46bd58cffedc5815729d6ae004dbfbd2df6a898ca4640f9a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "situated-practice-replay-manifest-and-finite-control-checks",
+      "role": "secondary",
+      "statement_sha256": "77b182b42bb378bf46bd58cffedc5815729d6ae004dbfbd2df6a898ca4640f9a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The copied ninety files have checked identities and record formats. The five semantic contrasts cover selected cadence, transfer, role and context examples.",
+    "reviewed_statement_sha256": "77b182b42bb378bf46bd58cffedc5815729d6ae004dbfbd2df6a898ca4640f9a",
+    "slug": "situated-practice-replay-manifest-and-finite-control-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Situated-practice replay: manifest and byte check for 30 copied triplets"
+}

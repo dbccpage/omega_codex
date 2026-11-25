@@ -1,0 +1,165 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/PhaseKernels/CayleyStep.lean",
+      "kind": "lean_decl",
+      "module": "PhaseKernels.CayleyStep",
+      "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/cayley_step/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "78db1778e63b492124ccc31a5483eea6b62d167e7c95e939043ac69976e97887",
+      "theorems": [
+        "zero_add",
+        "add_left_cancel",
+        "neg_unique",
+        "mul_zero",
+        "zero_mul",
+        "mul_neg",
+        "neg_mul",
+        "neg_neg",
+        "neg_add",
+        "star_zero",
+        "star_neg",
+        "star_ih",
+        "ih_sq",
+        "one_add_mul_one_sub",
+        "one_sub_mul_one_add",
+        "euler_defect",
+        "euler_not_unitary",
+        "inv_comm",
+        "pair_unitary",
+        "sub_add_comm",
+        "cayley_unitary",
+        "comm_add",
+        "ih_comm",
+        "cayley_conserves",
+        "smatrix_unitary",
+        "smatrix_defect",
+        "j_central",
+        "star_j",
+        "smatrix_identity",
+        "smatrix_from_K",
+        "euler_at_one",
+        "cayley_at_one",
+        "two_cancels",
+        "H2_self_adjoint",
+        "H2_sq",
+        "cayley_solves",
+        "cayley_mass",
+        "flip_weight",
+        "cayley_energy",
+        "quarter_turn",
+        "euler_defect_fixture"
+      ]
+    },
+    {
+      "bound_sha256": "f6033cca0cddde5294cd0ac8a4d5a96f9ffc65ab392e3b4e2caf8bdd4c80b3de",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_cayley_step.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cayley_step"
+    },
+    {
+      "bound_sha256": "60340d741a9c4f821bb43f8c19072fca5204315c629fb84a32bf3db2ac3668b6",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cayley_step_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cayley_step_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_cayley_step_mutations"
+    },
+    {
+      "content_sha256": "507247c82125986a7dbc0a543c70c1330da45758f89b75907aba275ac36ed982",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phase_kernels/cayley_step.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d2ab66dd2e9fd0cf5c38a84df16aaa9a2aefb8c2c3d1925f9c9b2ab72cded5e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/schrodinger_from_terms.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PHASE-KERNELS-CAYLEY-STEP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11507",
+  "incoming_edge_ids": [
+    "EDGE::DER-11500::extends_to::DER-11507",
+    "EDGE::DER-262::extends_to::DER-11507",
+    "EDGE::OWE-01::supplies_terms::DER-11507"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module works in exact 2 x 2 matrices over Z[i] with h = H/d: the Euler step is W = d I - i H, the Cayley step is adj(b) a / det(b) with a = d I - i H and b = d I + i H, the S-matrix is (d I + i K) adj(c) / det(c); unitarity, conservation and T - T* = 2i T* T are checked with the denominators carried by hand, against the Lean statements and the GI2 fixture."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-11507::derives::DER-11513",
+    "EDGE::DER-11507::extends_to::OWE-4699",
+    "EDGE::DER-11507::extends_to::OWE-4705",
+    "EDGE::DER-11507::extends_to::OWE-4809",
+    "EDGE::DER-11507::motivates_bridge::OWE-9504"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/PhaseKernels/CayleyStep.lean (new, milestone 5.6; standalone, core only, axioms within propext and Quot.sound). The coefficient host is a StarAlg: a ring with one, not assumed commutative, with an involution star that adds, reverses products and fixes one, and an element i that commutes with everything, with i i = -1 and star i = -i (all twenty-two laws are stated as terms). For self-adjoint h (star h = h): the Euler step U = 1 - i h has U* U = 1 + h h (euler_defect), so with h = tau H for a self-adjoint scalar tau commuting with H, U* U - 1 = tau^2 H^2, and U* U = 1 forces h h = 0 (euler_not_unitary). Given a stated two-sided inverse b^-1 of b = 1 + i h (a further term), the Cayley (implicit midpoint) step U = b^-1 (1 - i h) is unitary on both sides (cayley_unitary, from pair_unitary: star a = b, a b = b a and a two-sided inverse of b) and keeps h, U* h U = h (cayley_conserves), so with h = (tau/2) H every expectation of H is kept exactly. Given a stated inverse of 1 - i K for self-adjoint K, S = (1 + i K)(1 - i K)^-1 is unitary (smatrix_unitary); with S = 1 + D, D* D + D + D* = 0 (smatrix_defect); with S = 1 + 2i T and two cancelling (u + u = v + v gives u = v), T - T* = 2i T* T (smatrix_identity, smatrix_from_K). The terms can be met: every StarAlg law holds in F9 = (Z/3)[i] by decide (F9Model), where the Euler step at h = 1 has U* U = 2 and the Cayley step with (1 + i)^-1 = 2 + i keeps mass. Fixture GI2 (2 x 2 matrices over the Gaussian integers, by decide): for H = (3/2) Z + 2 X (H2 = 2H, H2 H2 = 25 I), the Cayley step at tau = 4/5 solves (5 I + i H2) V = 5 (5 I - i H2) with V = 5 U = -i H2, so U = -i(3Z + 4X)/5; V* V = V V* = 25 I, the flip weight is |V10|^2/25 = 16/25, V* H2 V = 25 H2; the spectral form sum_l (-i)^(2 l s) P_l at s = 1/5 (eigenvalues l = +-5/2, 2 l s = +-1) is the same U; the Euler step at the same tau has U* U = 5 I. The existence of the inverse for self-adjoint matrices over Q(i), and the matrix model itself in Lean, are owed (OWE-9504). Rust: on every self-adjoint 2 x 2 matrix over Z[i] with entries in -2..2 (625 matrices) and d = 1..4, exactly: W* W = d^2 I + H^2 for W = d I - i H; the Cayley numerator adj(b) a is unitary up to |det b|^2, keeps H and is undone by the step at -tau; the S-matrix is unitary and satisfies the identity; det(d I + i H) is never zero there; the fixture, the projectors and the refusal of s = 1/3. Seven statement mutations fail to compile.",
+  "statement_sha256": "5f3730296ce4c92c511c3f7fed55f8c4365e27dedd30d1a1a99741755bd33957",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "star-algebra-euler-defect-and-cayley-laws-under-inverse-terms",
+      "role": "primary",
+      "statement_sha256": "5f3730296ce4c92c511c3f7fed55f8c4365e27dedd30d1a1a99741755bd33957",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "star-algebra-euler-defect-and-cayley-laws-under-inverse-terms",
+      "role": "secondary",
+      "statement_sha256": "5f3730296ce4c92c511c3f7fed55f8c4365e27dedd30d1a1a99741755bd33957",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "star-algebra-euler-defect-and-cayley-laws-under-inverse-terms",
+      "role": "secondary",
+      "statement_sha256": "5f3730296ce4c92c511c3f7fed55f8c4365e27dedd30d1a1a99741755bd33957",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Euler norm defect is the square of the self-adjoint generator. The Cayley and optical identities use the specified resolvent inverse.",
+    "reviewed_statement_sha256": "5f3730296ce4c92c511c3f7fed55f8c4365e27dedd30d1a1a99741755bd33957",
+    "slug": "star-algebra-euler-defect-and-cayley-laws-under-inverse-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Euler step against Cayley step: the Euler defect is h h, the Cayley step is unitary and keeps h, and the S-matrix satisfies T - T* = 2i T* T"
+}

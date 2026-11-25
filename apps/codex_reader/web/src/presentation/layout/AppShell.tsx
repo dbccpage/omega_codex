@@ -2,9 +2,13 @@ import { useState } from "react";
 import { Link, NavLink, Outlet, useNavigate } from "react-router-dom";
 import { format } from "date-fns";
 import {
+  AlertTriangle,
   BookOpen,
   FileCode2,
+  FilePlus2,
+  FileText,
   GitCommitHorizontal,
+  Globe2,
   History,
   Layers,
   ListChecks,
@@ -23,6 +27,10 @@ import { ChatPanel } from "../components/ChatPanel";
 
 const NAV_ITEMS = [
   { to: "/", label: "Open Queue", icon: ListChecks, end: true },
+  { to: "/explore", label: "Explore DAG", icon: Globe2 },
+  { to: "/gaps", label: "Gap Finder", icon: AlertTriangle },
+  { to: "/studio/paper", label: "Paper Studio", icon: FileText },
+  { to: "/studio/ingest", label: "Ingest Studio", icon: FilePlus2 },
   { to: "/read", label: "Spine Rungs", icon: Layers },
   { to: "/wall", label: "Wall Posters", icon: MapIcon },
   { to: "/search", label: "Search", icon: Search },

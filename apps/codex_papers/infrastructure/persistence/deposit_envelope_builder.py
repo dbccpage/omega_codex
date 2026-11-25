@@ -7,13 +7,14 @@ internal test artifacts, legacy migration folders, and cache directories.
 from __future__ import annotations
 
 import hashlib
+import json
 import os
 import shutil
 import subprocess
 import tempfile
 import zipfile
 from pathlib import Path
-from typing import Dict, List
+from typing import Any, Dict, List
 
 from ...domain.models.paper_spec import MonographEnvelope
 from ...domain.ports.render_export_port import PdfCompileOutcome, RenderExportPort
@@ -163,3 +164,58 @@ class DepositEnvelopeBuilder(RenderExportPort):
                 data = full_path.read_bytes()
                 manifest[rel_path] = hashlib.sha256(data).hexdigest()
         return manifest
+
+    def materialize_dag_deposit(
+        self,
+        *,
+        out_dir: str,
+        slug: str,
+        zip_name: str,
+        payload_files: Dict[str, bytes],
+        compile_output_dict: Dict[str, Any],
+    ) -> str:
+        out_path = Path(out_dir).resolve()
+        out_path.mkdir(parents=True, exist_ok=True)
+        for stale_zip in out_path.glob("*.zip"):
+            stale_zip.unlink()
+
+        files_map: Dict[str, bytes] = dict(payload_files)
+        for rel, data in sorted(files_map.items()):
+            target = out_path / rel
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(data)
+
+        compile_json_bytes = (
+            json.dumps(compile_output_dict, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
+        ).encode("utf-8")
+        (out_path / "compile_output.json").write_bytes(compile_json_bytes)
+        files_map["compile_output.json"] = compile_json_bytes
+
+        manifest_lines = [
+            f"{hashlib.sha256(files_map[rel]).hexdigest()}  {rel}"
+            for rel in sorted(files_map, key=lambda s: s.encode("utf-8"))
+        ]
+        manifest_bytes = ("\n".join(manifest_lines) + "\n").encode("utf-8")
+        (out_path / "MANIFEST.sha256").write_bytes(manifest_bytes)
+
+        sums_map = dict(files_map)
+        sums_map["MANIFEST.sha256"] = manifest_bytes
+        sums_lines = [
+            f"{hashlib.sha256(sums_map[rel]).hexdigest()}  {rel}"
+            for rel in sorted(sums_map, key=lambda s: s.encode("utf-8"))
+        ]
+        sums_bytes = ("\n".join(sums_lines) + "\n").encode("utf-8")
+        (out_path / "SHA256SUMS").write_bytes(sums_bytes)
+
+        zip_files = dict(sums_map)
+        zip_files["SHA256SUMS"] = sums_bytes
+        zip_path = out_path / zip_name
+        with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+            for rel in sorted(zip_files, key=lambda s: s.encode("utf-8")):
+                info = zipfile.ZipInfo(f"{slug}/{rel}", date_time=CANONICAL_ZIP_DATE)
+                info.compress_type = zipfile.ZIP_DEFLATED
+                info.create_system = 3
+                info.external_attr = 0o100644 << 16
+                zf.writestr(info, zip_files[rel])
+
+        return hashlib.sha256(zip_path.read_bytes()).hexdigest()

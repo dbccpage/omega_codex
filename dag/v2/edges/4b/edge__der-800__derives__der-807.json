@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-800::derives::DER-807",
+  "edge_terms_docs": [],
+  "from_id": "DER-800",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The half-exchange task starts with the two ends of the supplied orbit.",
+  "note_sha256": "cdbec0b150f66839f368569a4fb9844d46b9fa6b3c031c6dd5ec972cec0b817c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-807"
+}

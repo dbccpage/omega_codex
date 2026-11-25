@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-30::derives::DER-56",
+  "edge_terms_docs": [],
+  "from_id": "DER-30",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Simplicial triangle and tetrahedron cochain exactness grounds triangle_cochain_window_sign_characterization_vs_unsigned_obstruction and simplicial_dimension_carrier_threshold_vs_two_point_obstruction.",
+  "note_sha256": "e45515d4167f8738061fd795cd6b3d918846ed359116e429d9491539902dc039",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-56"
+}

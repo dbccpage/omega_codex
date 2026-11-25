@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3714",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3714",
+  "incoming_edge_ids": [
+    "EDGE::DER-16615::extends_to::OWE-3714",
+    "EDGE::DER-90::motivates_bridge::OWE-3714",
+    "EDGE::OWE-3000::supplies_terms::OWE-3714"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16615. Recovered claim (medium value): HasEmpiricalReferenceAt adm M s phi := exists I in adm, eval(applySeq I M) != eval M; witnesses introduce it; empty intervention never discriminates. Legacy source: research/x301_formal_semantics/lean/FormalSemantics.lean:empty_intervention_cannot_discriminate. Listed in the legacy claim map legacy_2026-11-09/L57-research-25.map.json as L57-research-25/intervention-reference; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1292bf28b3852686c408c4d056dbb8a18726899813c33ff805503e8ba2b89b06",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "intervention-witness-for-a-three-valued-model-reading",
+      "role": "primary",
+      "statement_sha256": "1292bf28b3852686c408c4d056dbb8a18726899813c33ff805503e8ba2b89b06",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "intervention-witness-for-a-three-valued-model-reading",
+      "role": "secondary",
+      "statement_sha256": "1292bf28b3852686c408c4d056dbb8a18726899813c33ff805503e8ba2b89b06",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16615",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "f7c32220f82a0b5cd371baa4648cb0d36a36d7cd05afa19537b0e24523884d31"
+    },
+    "rationale": "A listed intervention with a changed evaluation witnesses the defined reference property. The empty intervention preserves the evaluation.",
+    "reviewed_statement_sha256": "1292bf28b3852686c408c4d056dbb8a18726899813c33ff805503e8ba2b89b06",
+    "slug": "intervention-witness-for-a-three-valued-model-reading",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "HasEmpiricalReferenceAt adm M s phi := exists I in adm, eval(applySeq I M) != eval M; witnesses introduce …"
+}

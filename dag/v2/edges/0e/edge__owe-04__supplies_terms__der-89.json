@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-89",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses M3 step/history dynamics: a declared step relation and its multi-step closure.",
+  "note_sha256": "93650922437b6989b630f8890065a9dece699555d31ab31082e3b6563e06cb6c",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-89"
+}

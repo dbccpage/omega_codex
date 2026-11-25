@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOneQuantum.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOneQuantum",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1",
+      "theorems": [
+        "bad_matrix_readouts",
+        "all_cabello_checks_do_not_certify_psd"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "A1-OWE-3509-PAIRED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16829",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16829"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16829::extends_to::OWE-3509"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For w=(0,0,1,1), wᵀ(M_bad/2)w=−1. The unit-ray expectation divides by wᵀw=2 and equals −1/2. The original wording is corrected on these normalization terms.",
+  "statement_sha256": "a34aaba4980d1ae9b7aa58e5b1c99db72253f1a2633dd09587dad2cac7388a8f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "raw-and-unit-ray-quadratic-readings",
+      "role": "primary",
+      "statement_sha256": "a34aaba4980d1ae9b7aa58e5b1c99db72253f1a2633dd09587dad2cac7388a8f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "raw-and-unit-ray-quadratic-readings",
+      "role": "secondary",
+      "statement_sha256": "a34aaba4980d1ae9b7aa58e5b1c99db72253f1a2633dd09587dad2cac7388a8f",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For the specified nonunit vector the raw quadratic value is minus one. Division by its squared norm two gives the unit-ray value minus one half.",
+    "reviewed_statement_sha256": "a34aaba4980d1ae9b7aa58e5b1c99db72253f1a2633dd09587dad2cac7388a8f",
+    "slug": "raw-and-unit-ray-quadratic-readings",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Raw and unit-ray readings on the Gleason witness"
+}

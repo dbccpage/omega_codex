@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ad72fa69cdde17e4a33a35231e3f9184397f4c0cff30e7dceaf5211c2deca5e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4709",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4709",
+  "incoming_edge_ids": [
+    "EDGE::DER-24709::extends_to::OWE-4709",
+    "EDGE::OWE-3000::supplies_terms::OWE-4709",
+    "EDGE::TFQ-0605::motivates_bridge::OWE-4709"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24709. Recovered claim (low value): 2x2 Hermitian half trace norm over Q(i): sqrt(D)/2 when D>=t^2 else |t|/2 (t trace, D discriminant). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md (sha256 ad72fa69cdde), tower_walk_validator.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b6cea35e46739463672b94d63a47fc454e1bc119fb4baa918b9d307db4d8b9da",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-by-two-hermitian-half-trace-norm-by-surd-branch",
+      "role": "primary",
+      "statement_sha256": "b6cea35e46739463672b94d63a47fc454e1bc119fb4baa918b9d307db4d8b9da",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "two-by-two-hermitian-half-trace-norm-by-surd-branch",
+      "role": "secondary",
+      "statement_sha256": "b6cea35e46739463672b94d63a47fc454e1bc119fb4baa918b9d307db4d8b9da",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24709",
+      "edge_note_sha256": "d286a2cc53e726a57aced8168fcddf5566adefd0a547f77b6243d718877bfa9d",
+      "statement_sha256": "68a825b38d80047c98ad3ad0b388da8d2aa73f6e2db93e29d65e5d79c857ff2d"
+    },
+    "rationale": "After clearing a common positive denominator, the discriminant comparison selects the surd or absolute trace formula. Lean computes the signed eigenvalue numerator coefficients.",
+    "reviewed_statement_sha256": "b6cea35e46739463672b94d63a47fc454e1bc119fb4baa918b9d307db4d8b9da",
+    "slug": "two-by-two-hermitian-half-trace-norm-by-surd-branch",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "2x2 Hermitian half trace norm over Q(i): sqrt(D)/2 when D>=t^2 else |t|/2 (t trace, D discriminant)."
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-189::motivates_bridge::DER-17040",
+  "edge_terms_docs": [],
+  "from_id": "DER-189",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The intake for OWE-4861, OWE-4862, OWE-4863, OWE-4865 cites DER-189. The proof checks the stated source claim on the Lean core host.",
+  "note_sha256": "f8e985660cb3ba746c5d525e3aec6d176bdb5a0adce1eb7b646a130ea60413f5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-17040"
+}

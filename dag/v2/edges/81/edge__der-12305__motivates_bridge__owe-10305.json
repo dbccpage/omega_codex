@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12305::motivates_bridge::OWE-10305",
+  "edge_terms_docs": [],
+  "from_id": "DER-12305",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "A probability reading needs a stated total; DER-12305 shows a total fixes at most one w.",
+  "note_sha256": "8602748ba320e0e9d94188a51450bc11ca2cafff41eb9a652bddec5d360194f8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10305"
+}

@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6379",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6379",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-6379"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Equivalence is exhaustive only at w=8 (2^16 pairs). At w=16/32/64 it uses a fixed public sample (25 corner values + 256 LCG values, seed 1790650000). The CHALLENGE's DRAT miter is not implemented. Legacy source: workflows/tasks/certified_challenges/c058_straight_line_superoptimization/judge_packet/evaluator.py:generate_test_inputs, verify_equivalence. Listed in the legacy claim map legacy_2026-11-10/PFP-50.map.json as PFP-50/so-sampled-equivalence; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "44c8e5416e8f0e4639abcf9af17ddb03fef206fde29ddc0f03b4e86ce936fd05",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "bounded-word-equivalence-exhaustive-and-sampled-domains",
+      "role": "primary",
+      "statement_sha256": "44c8e5416e8f0e4639abcf9af17ddb03fef206fde29ddc0f03b4e86ce936fd05",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "bounded-word-equivalence-exhaustive-and-sampled-domains",
+      "role": "secondary",
+      "statement_sha256": "44c8e5416e8f0e4639abcf9af17ddb03fef206fde29ddc0f03b4e86ce936fd05",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The width-eight comparison exhausts its operand pairs. Larger widths have fixed samples, with the specified proof miter unavailable.",
+    "reviewed_statement_sha256": "44c8e5416e8f0e4639abcf9af17ddb03fef206fde29ddc0f03b4e86ce936fd05",
+    "slug": "bounded-word-equivalence-exhaustive-and-sampled-domains",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Equivalence is exhaustive only at w=8 (2^16 pairs)"
+}

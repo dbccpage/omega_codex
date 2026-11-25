@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/ShadowReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.ShadowReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "aafbb3f13e8e1b0f14d27f529b7fc8f194010150d1a3b063c06ed8f6522f366e",
+      "theorems": [
+        "injective_encoding_implies_target_image_injective_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ac6584549fd5c018f7c78f4511c43994e18bfe37febe3d7510e1efa6d026c079",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ShadowBoundary.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
+      "kind": "local_disk",
+      "path": "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4386",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24386",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24386"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24386::extends_to::OWE-4386"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "TargetImageInjective encodings: equivalent to encoded-target fibre equivalence, preserve distinctions, preserve downstream invariance/descent; composition is safe iff both stages are (target_image_injective_composition_iff and unsafe-stage corollaries).",
+  "statement_sha256": "7776f84fbc4970e1c3dc4537d9119ee43c63ab1aae47f337e97d69464c1215c0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "target-image-injectivity-under-composition",
+      "role": "primary",
+      "statement_sha256": "7776f84fbc4970e1c3dc4537d9119ee43c63ab1aae47f337e97d69464c1215c0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "target-image-injectivity-under-composition",
+      "role": "secondary",
+      "statement_sha256": "7776f84fbc4970e1c3dc4537d9119ee43c63ab1aae47f337e97d69464c1215c0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The encoding criteria preserve distinctions and compare injectivity on the relevant image with agreement of induced fibers.",
+    "reviewed_statement_sha256": "7776f84fbc4970e1c3dc4537d9119ee43c63ab1aae47f337e97d69464c1215c0",
+    "slug": "target-image-injectivity-under-composition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "TargetImageInjective encodings: equivalent to encoded-target fibre equivalence, preserve distinctions, preserve downstream invariance/descent; composition is safe iff both stages are"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-17109::extends_to::OWE-4931",
+  "edge_terms_docs": [],
+  "from_id": "DER-17109",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Reasoning.SourceReadouts.boundary_table establishes the source result for OWE-4931.",
+  "note_sha256": "ea78499276323a044885e729eb879136b9ca5c7a69d986713ceffcd413a899fb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4931"
+}

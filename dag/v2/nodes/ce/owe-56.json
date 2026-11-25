@@ -1,0 +1,63 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "82bab9bca64cbc41f8d7edb8b95b5af6e8f95a7ea4ea0c0cc4f0998bebd850fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "supplied-terms",
+  "code": "COMP-C4-UNBOUNDED-SUPPLY-IMPORT",
+  "defines_terms": [
+    "unbounded_fresh_mark_supply"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "unbounded_fresh_mark_supply"
+  ],
+  "id": "OWE-56",
+  "incoming_edge_ids": [
+    "EDGE::DER-186::motivates_bridge::OWE-56",
+    "EDGE::DER-187::motivates_bridge::OWE-56"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED host admission: an inexhaustible supply of fresh blank marks, one per tape extension, for realised machines. The carried theorems need no such supply: Lean's inductive List already contains words of every finite length, so the statements of Computation.WordRewriting (DER-186) and Computation.TuringRewriting (DER-187) are about that abstract word model and do not name this admission. What they show is where a realisation would need it: the right-runner needs a new blank at every step, a regime reaching every length is closed at no bound, and the supply recurrence takes the births as an input. The admission attaches to claims about realised machines or resource provision (a physical or Genesis-internal supply of marks), not to the abstract list theorems; the closed Genesis system saturates (PGW-ENDOGENOUS-DEMANDS-EXOGENOUS-PAYMENTS in the legacy), and permissive event semantics do not generate the supply. No DERIVED node of this wave makes such a realisation claim. Source: atlas computation_proofs.md sections 1.5, 1.10; from_first_mark_to_quantum_computing.md section 1. Discharge: none planned; the node prices the admission for future realisation claims.",
+  "statement_sha256": "3839307a435bbd6ffd4bbef6702e870a3080ed619677a745fa04b4f5f680ad29",
+  "status_detail": "SUPPLIED_HOST_TERMS",
+  "subjects": [
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "fresh-mark-supply-for-realized-unbounded-tape",
+      "role": "primary",
+      "statement_sha256": "3839307a435bbd6ffd4bbef6702e870a3080ed619677a745fa04b4f5f680ad29",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "fresh-mark-supply-for-realized-unbounded-tape",
+      "role": "secondary",
+      "statement_sha256": "3839307a435bbd6ffd4bbef6702e870a3080ed619677a745fa04b4f5f680ad29",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied term concerns physical or Genesis-internal realization. The abstract rewriting statements use finite Lean lists of arbitrary lengths and make no claim about providing fresh marks.",
+    "reviewed_statement_sha256": "3839307a435bbd6ffd4bbef6702e870a3080ed619677a745fa04b4f5f680ad29",
+    "slug": "fresh-mark-supply-for-realized-unbounded-tape",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unbounded fresh-mark supply for unbounded computation (host admission)"
+}

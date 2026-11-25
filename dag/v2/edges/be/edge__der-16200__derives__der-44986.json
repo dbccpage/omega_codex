@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16200::derives::DER-44986",
+  "edge_terms_docs": [],
+  "from_id": "DER-16200",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports LocalTableau.Machine and gate specs from DER-16200 for finite-carrier tableau compilation.",
+  "note_sha256": "64435e90b19bd93891c6a1cac7b0e71617f8a221a04352299f7554d026fc75fb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44986"
+}

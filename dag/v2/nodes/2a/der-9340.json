@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3AccountTwelfth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3AccountTwelfth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_twelfth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8dda91a6c624f24155673aed75f39d7c6b816c0fd586a9cb1794f985ba4784af",
+      "theorems": [
+        "recorded_extra",
+        "recorded_cost_is_size",
+        "records_can_differ",
+        "tag_sticks",
+        "run_keeps_tag",
+        "recorded_not_restored",
+        "empty_record_survives_addition",
+        "identify_then_add_stays_recorded"
+      ]
+    },
+    {
+      "content_sha256": "5d691b1ac4abd116fae505250734346f4f9241b68d84290b91b2c2c5daec4f8e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9314_twelfth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "H3-ACCOUNT-TWELFTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9340",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9340"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9340::motivates_bridge::OWE-5011"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task: return from a recorded one-term result to the same terms with an empty record. Comparison class: the four twelfth changes. Identification sets the record; the other three keep it. Cost measure: the number of changes. No length attains the return. The record is not an assertion, so the counted size stays the number of terms. The r record and the s record may differ. Lean module WitnessedDifference.H3AccountTwelfth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twelfth seed (DER-9314; row full). It does not change any seed row.",
+  "statement_sha256": "46d47ab9a756523d1469ea76ba4f43c8e5dd5ac06d6cca91aecde6aac1a2534b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "recorded-identification-tag-cannot-be-erased-by-later-changes",
+      "role": "primary",
+      "statement_sha256": "46d47ab9a756523d1469ea76ba4f43c8e5dd5ac06d6cca91aecde6aac1a2534b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "recorded-identification-tag-cannot-be-erased-by-later-changes",
+      "role": "secondary",
+      "statement_sha256": "46d47ab9a756523d1469ea76ba4f43c8e5dd5ac06d6cca91aecde6aac1a2534b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Identification sets the tag and the other changes keep it. A recorded one-term state cannot return to its unrecorded counterpart under those moves.",
+    "reviewed_statement_sha256": "46d47ab9a756523d1469ea76ba4f43c8e5dd5ac06d6cca91aecde6aac1a2534b",
+    "slug": "recorded-identification-tag-cannot-be-erased-by-later-changes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Twelfth seed: under C-M2 a record is part of the result"
+}

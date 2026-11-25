@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0293::derives::TFQ-0543",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0293",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Wave 1 WDP progression derives TFQ-0543 from TFQ-0293.",
+  "note_sha256": "89b44c1dc64dfab75217e1e39bcec2de97e84566e4dbb5ede97152b106cdc009",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "TFQ-0543"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9113::derives::DER-9114",
+  "edge_terms_docs": [],
+  "from_id": "DER-9113",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Preserves the original source import context and counterexample motivating reconstruction.",
+  "note_sha256": "6df9ca77d34db79ee1be9778ee4cea5251bf0caeed4fc39988a676410ac41b4a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9114"
+}

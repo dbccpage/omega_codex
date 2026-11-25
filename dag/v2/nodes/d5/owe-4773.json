@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "da3018651c5fa46723651009f3c41fcf7167e1f7554682599db7cb1f7a4f4060",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_16.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4773",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4773",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4773"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4773::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Q(zeta6)=Q(zeta3): divisibility of conductors not necessary for subfield inclusion Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_16.md (sha256 da3018651c5f), field row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "95f2949ec5b12868f98e17bff7ac771f8373cd0ae35d5c5d41bf508d59ea9c91",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "conductor-six-and-three-cyclotomic-field-coincidence",
+      "role": "primary",
+      "statement_sha256": "95f2949ec5b12868f98e17bff7ac771f8373cd0ae35d5c5d41bf508d59ea9c91",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "conductor-six-and-three-cyclotomic-field-coincidence",
+      "role": "secondary",
+      "statement_sha256": "95f2949ec5b12868f98e17bff7ac771f8373cd0ae35d5c5d41bf508d59ea9c91",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The roots generate the same field since the primitive sixth root is one plus the primitive third root in the standard embedding. Divisibility alone misses this inclusion.",
+    "reviewed_statement_sha256": "95f2949ec5b12868f98e17bff7ac771f8373cd0ae35d5c5d41bf508d59ea9c91",
+    "slug": "conductor-six-and-three-cyclotomic-field-coincidence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Q(zeta6)=Q(zeta3): divisibility of conductors not necessary for subfield inclusion"
+}

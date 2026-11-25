@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f5ab181e19331fcfa21e5d021e92449a4c414788a36540c45056a1526eeb37c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4851",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4851",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4851",
+    "EDGE::TFQ-0620::motivates_bridge::OWE-4851"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Sorkin I3 of the readout alpha t^2 + beta t^4 equals 12 beta abc(a+b+c); K_2,3 transport primal = dual = 6 and 9/2; Tsirelson SOS identity in Q(sqrt2) for fixed Z, X settings Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md (sha256 f5ab181e1933), row tfqm:finite_probability/structure_exact.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f929b9ce0401343be7a6c192996a1d2ad6b3d03a3dd1c2a1aa504224ef6399c0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "sorkin-quartic-k23-transport-and-fixed-chsh-sos",
+      "role": "primary",
+      "statement_sha256": "f929b9ce0401343be7a6c192996a1d2ad6b3d03a3dd1c2a1aa504224ef6399c0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "sorkin-quartic-k23-transport-and-fixed-chsh-sos",
+      "role": "secondary",
+      "statement_sha256": "f929b9ce0401343be7a6c192996a1d2ad6b3d03a3dd1c2a1aa504224ef6399c0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "sorkin-quartic-k23-transport-and-fixed-chsh-sos",
+      "role": "secondary",
+      "statement_sha256": "f929b9ce0401343be7a6c192996a1d2ad6b3d03a3dd1c2a1aa504224ef6399c0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The bundle records the quartic interference identity, two exact transport pairs and the sum-of-squares comparison for the specified observables.",
+    "reviewed_statement_sha256": "f929b9ce0401343be7a6c192996a1d2ad6b3d03a3dd1c2a1aa504224ef6399c0",
+    "slug": "sorkin-quartic-k23-transport-and-fixed-chsh-sos",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sorkin I3 of the readout alpha t^2 + beta t^4 equals 12 beta abc(a+b+c); K_2,3 transport primal = dual = 6 …"
+}

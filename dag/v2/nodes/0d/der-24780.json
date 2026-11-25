@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "da5383c48c8b8ab95f0c3c11dea5ccddc9ecda67a561cd87819395d488f7cc32",
+      "theorems": [
+        "conjugate_product"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6f8e1a015fe993537a670edd795a790129252c418bb9515ade69db76b357fbf4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_19.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "79d9cddeaf379305a948c3e78eb153664eabd479a28150235450e64b39f0a613",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/src/u1_phase_completion.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4780",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24780",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24780"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24780::extends_to::OWE-4780"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Half-angle tower level 2 has norm 1/20.",
+  "statement_sha256": "3a8c56ac0bb6cbf621afda13671448f824ece897412f6e2f5a91f3600a8ae357",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "half-angle-level-two-norm",
+      "role": "primary",
+      "statement_sha256": "3a8c56ac0bb6cbf621afda13671448f824ece897412f6e2f5a91f3600a8ae357",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "half-angle-level-two-norm",
+      "role": "secondary",
+      "statement_sha256": "3a8c56ac0bb6cbf621afda13671448f824ece897412f6e2f5a91f3600a8ae357",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exact conjugate-product calculation gives norm one twentieth for the supplied level-two entry.",
+    "reviewed_statement_sha256": "3a8c56ac0bb6cbf621afda13671448f824ece897412f6e2f5a91f3600a8ae357",
+    "slug": "half-angle-level-two-norm",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Half-angle tower level 2 has norm 1/20"
+}

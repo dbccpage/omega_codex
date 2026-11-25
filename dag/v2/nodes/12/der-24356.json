@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Grammar.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Grammar",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/Grammar.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5",
+      "theorems": [
+        "expressivityNorm_le_length_mul_cap"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "74f9c49439b847603714a678f498d76494d7438e5fa6f47fdc23021a5e59a3f3",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Family.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "INTAKE-RESULT-4356",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24356",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24356"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24356::extends_to::OWE-4356"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "expressivityNorm h <= h.length * cap when every |x| <= cap (expressivityNorm_le_length_mul_cap).",
+  "statement_sha256": "c8f87de82a888e8faee5e3322cf7d187061eef7b8463547515bc8ad15075ecba",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "absolute-sum-by-length-and-entry-cap",
+      "role": "primary",
+      "statement_sha256": "c8f87de82a888e8faee5e3322cf7d187061eef7b8463547515bc8ad15075ecba",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "absolute-sum-by-length-and-entry-cap",
+      "role": "secondary",
+      "statement_sha256": "c8f87de82a888e8faee5e3322cf7d187061eef7b8463547515bc8ad15075ecba",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each term contributes at most the entry cap, so their absolute sum is at most length times cap.",
+    "reviewed_statement_sha256": "c8f87de82a888e8faee5e3322cf7d187061eef7b8463547515bc8ad15075ecba",
+    "slug": "absolute-sum-by-length-and-entry-cap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "expressivityNorm h <= h.length * cap when every |x| <= cap (expressivityNorm_le_length_mul_cap)"
+}

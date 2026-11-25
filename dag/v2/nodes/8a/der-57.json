@@ -1,0 +1,163 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/GuardedScheduleTopology.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.GuardedScheduleTopology",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_guarded_schedule_topology_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1c868acd20086e2a9825cde8ad0f7ce88613dc161197d79466385fdb5098f39d",
+      "theorems": [
+        "prefixSafe_nil",
+        "prefixSafe_start",
+        "prefixSafe_finish",
+        "replay_iff_prefixSafe",
+        "replay_exists_iff_prefixSafe",
+        "prefixSafe_of_total_starts_le",
+        "startsFirst_perm",
+        "all_refinements_safe_iff",
+        "all_refinements_replay_iff",
+        "block_capacity_iff",
+        "earlyFinish_starts_positive",
+        "earlyFinish_start",
+        "earlyFinish_finish",
+        "maximal_capacity_safe_iff",
+        "maximal_capacity_replay_iff",
+        "taggedStartsFirst_perm",
+        "starts_of_start_filter",
+        "finishes_of_start_filter",
+        "tagged_all_refinements_replay_iff",
+        "tagged_refinement_endpoint",
+        "rank_increases_on_path",
+        "strict_rank_excludes_cycle",
+        "endpoint_constraints_exclude_cycle",
+        "endpoint_inequality_on_path",
+        "active_tasks_are_incomparable",
+        "strict_rank_constructs_endpoints",
+        "injective_rank_intervals_disjoint",
+        "early_finish_does_not_suffice_at_lower_capacity",
+        "empty_replay_does_not_validate_source"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5924315ef9b728d0a9e926b6d39955a46a99f91a534db2b64e3dccabe70dcf26",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_57_wdp_guarded_schedule_topology_and_one_bit_retention.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-GUARDED-SCHEDULE-TOPOLOGY-AND-ONE-BIT-RETENTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S4_retention_state_bit",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-57",
+  "incoming_edge_ids": [
+    "EDGE::DER-33::derives::DER-57",
+    "EDGE::DER-42::derives::DER-57",
+    "EDGE::OWE-01::supplies_terms::DER-57",
+    "EDGE::OWE-03::supplies_terms::DER-57"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-57::derives::DER-72",
+    "EDGE::DER-57::extends_to::DER-208",
+    "EDGE::DER-57::extends_to::IMG-02",
+    "EDGE::DER-57::motivates_bridge::OWE-12",
+    "EDGE::DER-57::motivates_bridge::OWE-3526",
+    "EDGE::DER-57::motivates_bridge::OWE-3913"
+  ],
+  "research_map_refs": [
+    "OQ-08",
+    "RT-12",
+    "N28",
+    "N33"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.GuardedScheduleTopology (29 theorems, zero sorry, zero Classical.choice): formalizes the exact 5-gate admission-and-view guard topology, the 2-state one-bit retention automaton across refinement and projection schedules, and exact positive-cost commutation boundaries relating to OWE-12.",
+  "statement_sha256": "c39b8080e7b18931c2b023b64d3b7214798a7fb485a439b2820b30777aa2980f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "guarded-schedule-replay-and-one-bit-retention",
+      "role": "primary",
+      "statement_sha256": "c39b8080e7b18931c2b023b64d3b7214798a7fb485a439b2820b30777aa2980f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "guarded-schedule-replay-and-one-bit-retention",
+      "role": "secondary",
+      "statement_sha256": "c39b8080e7b18931c2b023b64d3b7214798a7fb485a439b2820b30777aa2980f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "guarded-schedule-replay-and-one-bit-retention",
+      "role": "secondary",
+      "statement_sha256": "c39b8080e7b18931c2b023b64d3b7214798a7fb485a439b2820b30777aa2980f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared five guards and two-state retention machine govern schedule commutation and its price-dependent failures.",
+    "reviewed_statement_sha256": "c39b8080e7b18931c2b023b64d3b7214798a7fb485a439b2820b30777aa2980f",
+    "slug": "guarded-schedule-replay-and-one-bit-retention",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact 5-Gate Guarded Schedule Topology, Validated One-Bit Retention Automaton, and Positive-Cost Commutation Limits"
+}

@@ -81,3 +81,48 @@ class ResearchMemoryStorePort(Protocol):
     ) -> Result[dict[str, Any], Refusal]:
         """Optional combined hook helper when external callers validate and stream."""
         ...
+
+
+class DagV2MemoryPort(Protocol):
+    """Companion protocol for DAG v2 bidirectional edges, terms docs, locators, and gate receipts."""
+
+    def upsert_dag_v2_snapshot(
+        self,
+        snapshot_revision: str,
+        subject_systems: Iterable[dict[str, Any]],
+        edges: Iterable[dict[str, Any]],
+        terms_docs: Iterable[dict[str, Any]],
+        locators: Iterable[dict[str, Any]],
+        gate_receipts: Iterable[dict[str, Any]],
+        storage_objects: Iterable[dict[str, Any]],
+    ) -> Result[dict[str, Any], Refusal]:
+        """Persist DAG v2 relational artifacts for `snapshot_revision`."""
+        ...
+
+    def get_edge(
+        self, edge_id: str, snapshot: str | None = None
+    ) -> Result[dict[str, Any] | None, Refusal]:
+        """Fetch an EdgeTransitionV2 together with its attached EdgeTermsDoc entries."""
+        ...
+
+    def list_node_edges(
+        self, node_id: str, snapshot: str | None = None, include_non_deductive: bool = True
+    ) -> Result[dict[str, Any], Refusal]:
+        """Return incoming and outgoing EdgeTransitionV2 records for `node_id`."""
+        ...
+
+    def get_artifact_locators(
+        self, target_id: str, target_kind: str = "node", snapshot: str | None = None
+    ) -> Result[list[dict[str, Any]], Refusal]:
+        """Return stored ArtifactLocator records and health statuses for `target_id`."""
+        ...
+
+    def get_gate_receipt(
+        self, target_id: str, target_kind: str = "node", snapshot: str | None = None
+    ) -> Result[dict[str, Any] | None, Refusal]:
+        """Return stored GateReceipt record for `(target_kind, target_id)`."""
+        ...
+
+    def list_subject_systems(self) -> Result[list[dict[str, Any]], Refusal]:
+        """Return registered multi-domain subject taxonomy systems."""
+        ...

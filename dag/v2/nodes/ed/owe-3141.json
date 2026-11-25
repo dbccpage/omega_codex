@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3141",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3141",
+  "incoming_edge_ids": [
+    "EDGE::DER-260::motivates_bridge::OWE-3141",
+    "EDGE::OWE-3000::supplies_terms::OWE-3141"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): For stabilizer codes given by Pauli generators on n qubits, the distance is the least weight of a Pauli string that commutes with every generator and is not in the stabilizer group (exhaustive search). Census: Shor [[9,1,3]], [[4,2,2]], Steane [[7,1,3]], the 5-qubit code [[5,1,3]], the 3-qubit bit-flip code distance 1; k uses the F2 rank of the generators (dependent generators allowed); a correction radius needs an alphabet closed under products (ZZI, IZZ over {X,Y} fails). Listed in the legacy claim map tfqm_pfprust_2026-11-11/pfp_quantum-1.map.json as pfp_quantum-1/stabilizer-code-distance-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c49cca1db99ec4f43a4531572049bb307036e8e544cc4eb2d53b8dbd6ee8f655",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "stabilizer-distance-logical-pauli-search-and-alphabet-scope",
+      "role": "primary",
+      "statement_sha256": "c49cca1db99ec4f43a4531572049bb307036e8e544cc4eb2d53b8dbd6ee8f655",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "stabilizer-distance-logical-pauli-search-and-alphabet-scope",
+      "role": "secondary",
+      "statement_sha256": "c49cca1db99ec4f43a4531572049bb307036e8e544cc4eb2d53b8dbd6ee8f655",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "stabilizer-distance-logical-pauli-search-and-alphabet-scope",
+      "role": "secondary",
+      "statement_sha256": "c49cca1db99ec4f43a4531572049bb307036e8e544cc4eb2d53b8dbd6ee8f655",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Distance counts the weight of a centralizing Pauli outside the stabilizer. Five code examples and dependent generators exercise the search, with product closure for the correction alphabet.",
+    "reviewed_statement_sha256": "c49cca1db99ec4f43a4531572049bb307036e8e544cc4eb2d53b8dbd6ee8f655",
+    "slug": "stabilizer-distance-logical-pauli-search-and-alphabet-scope",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For stabilizer codes given by Pauli generators on n qubits, the distance is the least weight of a Pauli …"
+}

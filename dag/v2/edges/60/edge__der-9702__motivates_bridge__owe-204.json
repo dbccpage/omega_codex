@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9702::motivates_bridge::OWE-204",
+  "edge_terms_docs": [],
+  "from_id": "DER-9702",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Completion and fine schedules are supplied data; a real host stays owed.",
+  "note_sha256": "e25d51d9c7c473687b8f2b300433dc2148e753e7f9918ea6f77256e0e573e454",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-204"
+}

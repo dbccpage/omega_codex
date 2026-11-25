@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "file": "lean4/Research/UnnamedStructure/C3/ApartnessFibres.lean",
+      "kind": "lean_decl",
+      "module": "Research.UnnamedStructure.C3.ApartnessFibres",
+      "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartnessFibres.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2674cf9517f9bff2a39c0c174b7a75f3e9b47971ad0fac6ec0a918a4c089e77b",
+      "theorems": [
+        "cotransitive_pair_can_fail_tightness"
+      ]
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "abf3b17234d07989911375aa8406be98a31df813fe71260c5bdd5cfbc536dc99",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C3/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "U0-APARTNESS-FIBRES",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-806",
+  "incoming_edge_ids": [
+    "EDGE::DER-805::extends_to::DER-806",
+    "EDGE::OWE-01::supplies_terms::DER-806"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-806::extends_to::DER-14100"
+  ],
+  "research_map_refs": [
+    "N05",
+    "N06"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A cotransitive apartness presentation of a single pair can have two host-distinct elements that are not apart, so the complement of apartness can identify more than host equality.",
+  "statement_sha256": "86cc2217cbb9537aac0c348913c951cf23d7a3902b580f58410e84fc438f6ed9",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "cotransitive-apartness-with-a-nontight-fibre",
+      "role": "primary",
+      "statement_sha256": "86cc2217cbb9537aac0c348913c951cf23d7a3902b580f58410e84fc438f6ed9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "cotransitive-apartness-with-a-nontight-fibre",
+      "role": "secondary",
+      "statement_sha256": "86cc2217cbb9537aac0c348913c951cf23d7a3902b580f58410e84fc438f6ed9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The single-pair presentation admits distinct carrier values in one nonapartness fibre.",
+    "reviewed_statement_sha256": "86cc2217cbb9537aac0c348913c951cf23d7a3902b580f58410e84fc438f6ed9",
+    "slug": "cotransitive-apartness-with-a-nontight-fibre",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A Cotransitive Apartness Pair Can Fail Tightness"
+}

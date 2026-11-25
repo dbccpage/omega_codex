@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-800::derives::DER-811",
+  "edge_terms_docs": [],
+  "from_id": "DER-800",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The supplied host distinctions are presented using the U0 signature.",
+  "note_sha256": "2339d38c40fe6ea09552cb8916d41d1ba823b075a6259d20364706f7d371f28a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-811"
+}

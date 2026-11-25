@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-08::derives::DER-33",
+  "edge_terms_docs": [],
+  "from_id": "DER-08",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Multi-round Regime4 closure and fresh-unary response sequences underpin the 365-case bounded replay corpus and occurrence pricing.",
+  "note_sha256": "7a8f2cbcbcd39424f7180d3932c9753eac4ce1afd17ca4f94afe3d9f5f550c66",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-33"
+}

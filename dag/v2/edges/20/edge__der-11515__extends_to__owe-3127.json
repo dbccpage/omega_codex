@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11515::extends_to::OWE-3127",
+  "edge_terms_docs": [],
+  "from_id": "DER-11515",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Discharges OWE-3127 with exact GF(q) irreducible-polynomial Rust checks for q in {3,5,7,9,11,13,25,27,49} and native Lean theorems.",
+  "note_sha256": "ebb4e1801a14f28a751c541e06d3856e07957227443769776334d9978acb251d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3127"
+}

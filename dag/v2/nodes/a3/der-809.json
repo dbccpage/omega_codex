@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Research/UnnamedStructure/C4/LocalDifference.lean",
+      "kind": "lean_decl",
+      "module": "Research.UnnamedStructure.C4.LocalDifference",
+      "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_LocalDifference.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "08ce6ca0780c77077d4de2d38a1461c61d00dd9cba52320ed2d566c8428426ea",
+      "theorems": [
+        "classical_iff_glues",
+        "one_context_recovers",
+        "two_contexts_glue",
+        "two_pair_presheaf_glues",
+        "specker_no_section",
+        "specker_no_nonnegative_extension",
+        "two_binary_tables_glue"
+      ]
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2170672d61fc518b53d63f89845d391a504a3b012b3b9a0941eeaff22ab2e966",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "U0-LOCAL-DIFFERENCE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-809",
+  "incoming_edge_ids": [
+    "EDGE::DER-800::extends_to::DER-809",
+    "EDGE::OWE-01::supplies_terms::DER-809"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-809::derives::DER-810",
+    "EDGE::DER-809::motivates_bridge::OWE-3086"
+  ],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The presentation supplies a cover, restrictions to overlaps and compatible local supports. The declared Specker support model has no global section and its uniform tables lack a nonnegative global extension. Two nonnegative integer binary tables agreeing on their common singleton marginal admit an integer gluing.",
+  "statement_sha256": "23671d3a0190794f9174efdca55aa153d18fe0bd457221f09b5f45cce172ebc4",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "specker-local-support-obstruction-and-two-table-binary-gluing",
+      "role": "primary",
+      "statement_sha256": "23671d3a0190794f9174efdca55aa153d18fe0bd457221f09b5f45cce172ebc4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "specker-local-support-obstruction-and-two-table-binary-gluing",
+      "role": "secondary",
+      "statement_sha256": "23671d3a0190794f9174efdca55aa153d18fe0bd457221f09b5f45cce172ebc4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "specker-local-support-obstruction-and-two-table-binary-gluing",
+      "role": "secondary",
+      "statement_sha256": "23671d3a0190794f9174efdca55aa153d18fe0bd457221f09b5f45cce172ebc4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Compatible local supports need not extend globally in the declared Specker model. The two-table integer construction uses equal overlap marginals.",
+    "reviewed_statement_sha256": "23671d3a0190794f9174efdca55aa153d18fe0bd457221f09b5f45cce172ebc4",
+    "slug": "specker-local-support-obstruction-and-two-table-binary-gluing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Local Difference, Specker Obstruction and Two-Table Gluing"
+}

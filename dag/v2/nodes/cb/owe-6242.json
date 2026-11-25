@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6242",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6242",
+  "incoming_edge_ids": [
+    "EDGE::DER-132::motivates_bridge::OWE-6242",
+    "EDGE::OWE-3000::supplies_terms::OWE-6242"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): A natural section gives twisted ws (s r) = total ws (no ring law); unit Nat weights: equality iff every walk fixes p; integer weights hide the obstruction (any value on square and chain). Legacy source: research/natural_sections/lean/NaturalSections/WeightedLayer.lean:twisted_of_natural, count_eq_length_iff, Sq.sum_blind_to_obstruction, value_silent_about_class. Listed in the legacy claim map legacy_2026-11-09/L57-research-13.map.json as L57-research-13/weighted-layer; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bf03b5cac65e03776fd3a330bde35e9baab4be7f89897dfea629f61c877f9a1d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "natural-section-weighted-walk-sum-and-signed-cancellation",
+      "role": "primary",
+      "statement_sha256": "bf03b5cac65e03776fd3a330bde35e9baab4be7f89897dfea629f61c877f9a1d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "natural-section-weighted-walk-sum-and-signed-cancellation",
+      "role": "secondary",
+      "statement_sha256": "bf03b5cac65e03776fd3a330bde35e9baab4be7f89897dfea629f61c877f9a1d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "natural-section-weighted-walk-sum-and-signed-cancellation",
+      "role": "secondary",
+      "statement_sha256": "bf03b5cac65e03776fd3a330bde35e9baab4be7f89897dfea629f61c877f9a1d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A section identifies the two weighted sums on the stated list. Unit weights characterize fixed walks, while signed weights can conceal the obstruction.",
+    "reviewed_statement_sha256": "bf03b5cac65e03776fd3a330bde35e9baab4be7f89897dfea629f61c877f9a1d",
+    "slug": "natural-section-weighted-walk-sum-and-signed-cancellation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A natural section gives twisted ws (s r) = total ws (no ring law); unit Nat weights: equality iff every …"
+}

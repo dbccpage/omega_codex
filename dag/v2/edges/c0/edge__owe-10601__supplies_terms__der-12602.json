@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10601::supplies_terms::DER-12602",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10601",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The carrier, update, norm and distance are declared terms (declared_scalar_walk_terms).",
+  "note_sha256": "b39546c89102c573cc29ab5bcd8b54c032f4bc311aa0a3d593de4d5d8ec40918",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "declared_scalar_walk_terms"
+  ],
+  "to_id": "DER-12602"
+}

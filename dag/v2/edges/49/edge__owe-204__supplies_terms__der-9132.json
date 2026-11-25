@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-204::supplies_terms::DER-9132",
+  "edge_terms_docs": [],
+  "from_id": "OWE-204",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The generic reversal requires MeanValueOn; rational quadratic witnesses are constructed but the source real-analysis existence theorem remains open.",
+  "note_sha256": "53f4a1902ef33921159c305a5cacd91e9defae3bb4413d7e6c17220fdbc37cba",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "f3_mean_value_witness_terms"
+  ],
+  "to_id": "DER-9132"
+}

@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/WeightedKernels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.WeightedKernels",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/WeightedKernels.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3c5c476d3680e715daa5629345bfc520c9a5afa3f87779bf40b57f8f369d6cb3",
+      "theorems": [
+        "recover_H2c"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SHORTLIST-3276",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16388",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16388"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16388::extends_to::OWE-3276"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If every evaluation triple in the finite sample is locally green, LRGR and PGD have count zero. NGD equals EGD, which is the sample length minus the number of global passes.",
+  "statement_sha256": "116196e20e42ee3067bbd6446501e826b57bc7dc0a03f804f2c58f96528f1ccc",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "defect-counts-on-all-locally-green-samples",
+      "role": "primary",
+      "statement_sha256": "116196e20e42ee3067bbd6446501e826b57bc7dc0a03f804f2c58f96528f1ccc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "defect-counts-on-all-locally-green-samples",
+      "role": "secondary",
+      "statement_sha256": "116196e20e42ee3067bbd6446501e826b57bc7dc0a03f804f2c58f96528f1ccc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite sample count identities follow when every listed evaluation is locally green. The global failures count is the list length minus the number of passes.",
+    "reviewed_statement_sha256": "116196e20e42ee3067bbd6446501e826b57bc7dc0a03f804f2c58f96528f1ccc",
+    "slug": "defect-counts-on-all-locally-green-samples",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Defect counts on locally green samples"
+}

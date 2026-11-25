@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::TFQ-0454",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node TFQ-0454 requires explicit admission(s) provided by OWE-01.",
+  "note_sha256": "729746699b6309291e94af928f9d4814891088a5c6ad740fa28747f27aa9b84a",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "TFQ-0454"
+}

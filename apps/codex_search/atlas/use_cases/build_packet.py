@@ -24,6 +24,7 @@ class BuildPacketUseCase:
         snapshot: str | None = None,
         include_historical: bool = False,
         max_budget: int | None = None,
+        subject: str | None = None,
     ) -> Result[EvidencePacket, Refusal]:
         budget_res = TokenBudget.create(token_budget, max_budget=max_budget)
         if budget_res.is_err:
@@ -36,7 +37,11 @@ class BuildPacketUseCase:
         snap = snap_res.unwrap()
 
         search_res_wrapped = self._store.search(
-            question, limit=8, snapshot=snap, include_historical=include_historical
+            question,
+            limit=8,
+            snapshot=snap,
+            include_historical=include_historical,
+            subject=subject,
         )
         if search_res_wrapped.is_err:
             return Err(search_res_wrapped.unwrap_err())

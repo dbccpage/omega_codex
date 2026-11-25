@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3633",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3633",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::motivates_bridge::OWE-3633",
+    "EDGE::OWE-3000::supplies_terms::OWE-3633"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Boolean block projections, N=2,3, of 8 elementary CA: a coarse rule exists iff P(F(x)) is constant on coarse fibers; e.g. 146->128,254 at N=3; collision certificates for 30,110,90 under block-OR. Legacy source: papers/006_uncertainty_abstraction_and_observer_limits/coarse_grain_check.py. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/coarse-grain-ca-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3a18daffe8797e806ff6356b8ba618ab0c882061bda9244f84a39e9418787f71",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "cellular-automaton-block-coarse-rule-and-fibre-collision-census",
+      "role": "primary",
+      "statement_sha256": "3a18daffe8797e806ff6356b8ba618ab0c882061bda9244f84a39e9418787f71",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "cellular-automaton-block-coarse-rule-and-fibre-collision-census",
+      "role": "secondary",
+      "statement_sha256": "3a18daffe8797e806ff6356b8ba618ab0c882061bda9244f84a39e9418787f71",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "cellular-automaton-block-coarse-rule-and-fibre-collision-census",
+      "role": "secondary",
+      "statement_sha256": "3a18daffe8797e806ff6356b8ba618ab0c882061bda9244f84a39e9418787f71",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A coarse rule needs constancy of the transformed output along report fibres. The two and three block comparisons test a finite list of binary cellular automata.",
+    "reviewed_statement_sha256": "3a18daffe8797e806ff6356b8ba618ab0c882061bda9244f84a39e9418787f71",
+    "slug": "cellular-automaton-block-coarse-rule-and-fibre-collision-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Boolean block projections, N=2,3, of 8 elementary CA: a coarse rule exists iff P(F(x)) is constant on …"
+}

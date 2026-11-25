@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ef42c332bb986917d2c502c15121a0944b695923513db4d2b163a01615c7e887",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_05.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4745",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4745",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4745"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4745::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): spectral_sequence.rs degree witness is vacuous: total-degree drop is 1 and p-drop is r for every input, so its refusals are unreachable. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_05.md (sha256 ef42c332bb98), spectral_sequence.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4e95268f134105e0fabe8ca089beb1e3339618f9bc6051c1d2b33337e426caa1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "computed-spectral-bidegree-check-tautology",
+      "role": "primary",
+      "statement_sha256": "4e95268f134105e0fabe8ca089beb1e3339618f9bc6051c1d2b33337e426caa1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "computed-spectral-bidegree-check-tautology",
+      "role": "secondary",
+      "statement_sha256": "4e95268f134105e0fabe8ca089beb1e3339618f9bc6051c1d2b33337e426caa1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The routine constructs the target bidegree by definition. Both degree differences are then identities whenever the checked integer operations succeed.",
+    "reviewed_statement_sha256": "4e95268f134105e0fabe8ca089beb1e3339618f9bc6051c1d2b33337e426caa1",
+    "slug": "computed-spectral-bidegree-check-tautology",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "spectral_sequence.rs degree witness is vacuous: total-degree drop is 1 and p-drop is r for every input, so …"
+}

@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-15033",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies Lean 4.33.0 core host types, finite permutation counts, propext, and Quot.sound for exact S_N x S_N random 2D order moments.",
+  "note_sha256": "f755ca6b58abe387ce74dab1819f5cd98a22cb24a9ae5a5e8e6f1aae01567331",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-15033"
+}

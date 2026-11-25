@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-31660::extends_to::OWE-3660",
+  "edge_terms_docs": [],
+  "from_id": "DER-31660",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Resolved by DER-31660 (exists_populated_zero_budget_trigger_without_license).",
+  "note_sha256": "1fe52de3ac7b2837b4cde6f495487561078ca6266d870acb2ece7ff1b9198ee7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3660"
+}

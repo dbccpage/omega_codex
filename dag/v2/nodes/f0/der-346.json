@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/IncidenceBudgets.lean",
+      "kind": "lean_decl",
+      "module": "IncidenceBudgets",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/incidence_budgets_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "15c9313b98f389aee3a7a4d3e5740e06a1adbd0356c557f7f8bcf5b8216d47fc",
+      "theorems": [
+        "occupant_budget_iff_coloring",
+        "two_occupants_iff_no_odd_closed_walk",
+        "unlinked_realizes_every_budget",
+        "link_parity",
+        "oriented",
+        "walk_parity"
+      ]
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "61fadb10c20e6d7895c2ffe2cab20b3f2641143b9948fc01f694f1b0ed1fea1f",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/incidence_budgets.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7ae14f9b4fe6020c3fe65661d803ac66c974ae9203f62552505056f864c110af",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/incidence_identity.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INCIDENCE-OCCUPANT-BUDGETS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-346",
+  "incoming_edge_ids": [
+    "EDGE::DER-9140::derives::DER-346",
+    "EDGE::OWE-01::supplies_terms::DER-346"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-346::extends_to::DER-362"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Three Lean results extend the supplied model of two poles per incidence, a link relation and locally distinct fillings in IncidenceIdentity. A filling by at most k occupants exists exactly when the quotient incompatibility graph admits a proper k-colouring. For a rooted connected parity graph with decidable odd reachability, two occupants suffice exactly when there are no odd closed walks. With n unlinked incidences every occupant count between 2 and 2n is realized by a surjective locally distinct filling. No observation procedure is assigned to witness.",
+  "statement_sha256": "2a55dac2c5cb8b521271e11edf1576ec124fda705c007e7f0ffbb770155e957e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "locally-distinct-incidence-fillings-iff-quotient-colourability",
+      "role": "primary",
+      "statement_sha256": "2a55dac2c5cb8b521271e11edf1576ec124fda705c007e7f0ffbb770155e957e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "locally-distinct-incidence-fillings-iff-quotient-colourability",
+      "role": "secondary",
+      "statement_sha256": "2a55dac2c5cb8b521271e11edf1576ec124fda705c007e7f0ffbb770155e957e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "locally-distinct-incidence-fillings-iff-quotient-colourability",
+      "role": "secondary",
+      "statement_sha256": "2a55dac2c5cb8b521271e11edf1576ec124fda705c007e7f0ffbb770155e957e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The quotient incompatibility graph represents the palette constraint. The two-occupant parity and unlinked counts use their stated terms.",
+    "reviewed_statement_sha256": "2a55dac2c5cb8b521271e11edf1576ec124fda705c007e7f0ffbb770155e957e",
+    "slug": "locally-distinct-incidence-fillings-iff-quotient-colourability",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Occupant budgets, quotient colouring, and parity for locally distinct incidences"
+}

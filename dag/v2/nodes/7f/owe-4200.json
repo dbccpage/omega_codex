@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "97e49d196a295e29d232c2dc658e1392a1ea39a7d7b063d225caa609a9c53746",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/benchmarks/2026-11-14_hyp_b2_p1/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4200",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4200",
+  "incoming_edge_ids": [
+    "EDGE::DER-349::motivates_bridge::OWE-4200",
+    "EDGE::OWE-3000::supplies_terms::OWE-4200"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rust: coupled (D0,D1) parity with zero failures; incremental cost ratio 0.32% at N=512 Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b2_p1/README.md (sha256 97e49d196a29), results. A check exists (code/rust/src/checks/checks_g04/src/bin/bench_incremental_repair.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e41c3b578dd132b357e8337c0855db817e66dca0cdac82dfe6b5620991b1f2ee",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "coupled-repair-incremental-operation-ratio-benchmark",
+      "role": "primary",
+      "statement_sha256": "e41c3b578dd132b357e8337c0855db817e66dca0cdac82dfe6b5620991b1f2ee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "coupled-repair-incremental-operation-ratio-benchmark",
+      "role": "secondary",
+      "statement_sha256": "e41c3b578dd132b357e8337c0855db817e66dca0cdac82dfe6b5620991b1f2ee",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "coupled-repair-incremental-operation-ratio-benchmark",
+      "role": "secondary",
+      "statement_sha256": "e41c3b578dd132b357e8337c0855db817e66dca0cdac82dfe6b5620991b1f2ee",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reported parity and size-512 cost ratio concern the configured coupled update benchmark.",
+    "reviewed_statement_sha256": "e41c3b578dd132b357e8337c0855db817e66dca0cdac82dfe6b5620991b1f2ee",
+    "slug": "coupled-repair-incremental-operation-ratio-benchmark",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust: coupled (D0,D1) parity with zero failures; incremental cost ratio 0.32% at N=512"
+}

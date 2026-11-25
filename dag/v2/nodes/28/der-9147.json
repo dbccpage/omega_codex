@@ -1,0 +1,101 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ReturnOrbit.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ReturnOrbit",
+      "receipt_path": "dag/derivations/06_wdp/return_orbit/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d904b197716a21ee6ef10aaedc28cd65da598f680d61593436d3475ae2038607",
+      "theorems": [
+        "WitnessedDifference.ReturnOrbit.advance_add",
+        "WitnessedDifference.ReturnOrbit.inverse_pair_cancels_in_any_continuation",
+        "WitnessedDifference.ReturnOrbit.own_undo_forces_half_turn_collapse",
+        "WitnessedDifference.ReturnOrbit.two_even_arrivals_force_four_step_closure",
+        "WitnessedDifference.ReturnOrbit.recovered_orbit_intertwines_step",
+        "WitnessedDifference.ReturnOrbit.recovered_orbit_intertwines_product",
+        "WitnessedDifference.ReturnOrbit.orbit_has_exactly_four_distinct_labels",
+        "WitnessedDifference.ReturnOrbit.closing_orbit_factors_all_forward_histories",
+        "WitnessedDifference.ReturnOrbit.two_even_arrival_criterion_is_exact",
+        "WitnessedDifference.ReturnOrbit.arrival_equality_is_exactly_mod_four",
+        "WitnessedDifference.ReturnOrbit.reversible_histories_follow_the_recovered_lift",
+        "WitnessedDifference.ReturnOrbit.reversible_arrivals_equal_iff_lifted_labels_equal",
+        "WitnessedDifference.ReturnOrbit.inverse_cancellation_and_parity_allow_six_steps"
+      ]
+    },
+    {
+      "bound_sha256": "6a871e5df50f2991b562dc182b20b35ac23fd13b51178decba8319ca3839b93c",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_return_orbit.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_return_orbit"
+    },
+    {
+      "content_sha256": "a5351e650e2864def056891057eade392193f3699e4cdd6714b7d5be7b0ff77d",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/return_orbit/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "FOUR-STEP-RETURN-FROM-TWO-EVEN-ARRIVALS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9147",
+  "incoming_edge_ids": [
+    "EDGE::DER-9146::derives::DER-9147",
+    "EDGE::OWE-01::supplies_terms::DER-9147"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9147::derives::DER-9151",
+    "EDGE::DER-9147::extends_to::DER-31662",
+    "EDGE::DER-9147::motivates_bridge::IMG-03",
+    "EDGE::DER-9147::motivates_bridge::OWE-4058"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Cancellation with a supplied undo removes adjacent inverse pairs. If the step is its own undo, the double step acts as identity. For an injective step at a supplied seed with distinct double-step arrival, bounding every even arrival by the seed and double-step arrival is equivalent to fourth-step closure. The orbit has four distinct arrivals, realizes the cyclic return product, and decides equality of forward histories by residues modulo four. With the undo, lifted labels decide all mixed word arrivals. A six-step example has inverse cancellation, alternating parity and a distinct double-step arrival, and fails fourth-step closure. Earlier reciprocity still has to supply the surviving double step and the even-arrival bound.",
+  "statement_sha256": "3109fc83a2842bf92f115ec6aa9953e1fc650a088470988fdd42945b9ba84625",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "four-step-return-iff-the-two-even-arrival-bound",
+      "role": "primary",
+      "statement_sha256": "3109fc83a2842bf92f115ec6aa9953e1fc650a088470988fdd42945b9ba84625",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "four-step-return-iff-the-two-even-arrival-bound",
+      "role": "secondary",
+      "statement_sha256": "3109fc83a2842bf92f115ec6aa9953e1fc650a088470988fdd42945b9ba84625",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "With an injective step and a distinct double arrival, the even-arrival condition gives exact period four. The six-cycle witness separates the preceding terms.",
+    "reviewed_statement_sha256": "3109fc83a2842bf92f115ec6aa9953e1fc650a088470988fdd42945b9ba84625",
+    "slug": "four-step-return-iff-the-two-even-arrival-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact four-step orbit from a surviving half turn and two even arrivals"
+}

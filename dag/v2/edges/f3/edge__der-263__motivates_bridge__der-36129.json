@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-263::motivates_bridge::DER-36129",
+  "edge_terms_docs": [],
+  "from_id": "DER-263",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6129 cites DER-263.",
+  "note_sha256": "0318c0f620771d955ab4b30006db8264c3c6d1279fb23a21c3fb86e29d09e8d0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36129"
+}

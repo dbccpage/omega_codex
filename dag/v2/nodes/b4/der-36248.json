@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/MatrixSteps.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.MatrixSteps",
+      "receipt_path": "dag/derivations/integration/grade_two_native_follow_up/MatrixSteps.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7326701c8d2d85a2e50c78717cd75c15fca021912da4a2150db8ea4457590adc",
+      "theorems": [
+        "left_action_pairing",
+        "left_null_refutes",
+        "row_add_inverse",
+        "row_add_commutes_with_apply"
+      ]
+    },
+    {
+      "content_sha256": "b9cab1aab567b242e43a37fe8bc6f665cbf561d1fc76fc435450a3de31477225",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "GRADE-TWO-NATIVE-FOLLOWUP-4748",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36248",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-36248"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36248::derives::DER-36348",
+    "EDGE::DER-36248::extends_to::OWE-4748"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A rational left-null certificate refutes the supplied system, and a reversible elementary row addition commutes with applying the matrix. The full pivot induction and arbitrary determinant law remain separate.",
+  "statement_sha256": "a1ab042e65b34e25fcdf347707ec73bdd1cebe005e32671926d406e66dd41d0d",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "left-null-infeasibility-and-reversible-row-addition-laws",
+      "role": "primary",
+      "statement_sha256": "a1ab042e65b34e25fcdf347707ec73bdd1cebe005e32671926d406e66dd41d0d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "left-null-infeasibility-and-reversible-row-addition-laws",
+      "role": "secondary",
+      "statement_sha256": "a1ab042e65b34e25fcdf347707ec73bdd1cebe005e32671926d406e66dd41d0d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The left-null identity and nonzero pairing refute consistency. The reversible row addition commutes with the stated matrix action.",
+    "reviewed_statement_sha256": "a1ab042e65b34e25fcdf347707ec73bdd1cebe005e32671926d406e66dd41d0d",
+    "slug": "left-null-infeasibility-and-reversible-row-addition-laws",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational left-null refutation and reversible row addition"
+}

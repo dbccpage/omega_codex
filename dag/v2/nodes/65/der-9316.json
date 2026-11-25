@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeFourteenth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeFourteenth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_fourteenth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1899e38eaae1236b493defa000a7cd2a7f619c53072cfbf2a79378153cf99f76",
+      "theorems": [
+        "route_three",
+        "size_one",
+        "not_in_zero",
+        "not_in_one",
+        "not_in_two",
+        "remove_length_three_size_one"
+      ]
+    },
+    {
+      "bound_sha256": "4b1d25a8010603d97726ed55c61adb908c35443740e2391b81f15ea49b4d2233",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_fourteenth.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_fourteenth"
+    },
+    {
+      "content_sha256": "8146bf8968110b36719a085cd95ede334bdf235db77e39f008ab8372e4b3f2c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9316_fourteenth.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "H3-FOURTEENTH-LEFTOVER-MINIMUM",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9316",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9316"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_fourteenth."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9316::extends_to::OWE-5013"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the fourteenth pin carrier, a route of three changes reaches the leftover and no shorter route does, and the leftover size is 1. Task: reach the one-term leftover from the origin. Comparison class: sequences of the fourteenth acts, and the shipped tagged census at bound 2 and 5 rounds. Cost: the number of changes, which is 3, against the leftover size 1.",
+  "statement_sha256": "4bc46b8d9e4f89c88a6b79f0c2497689a0049d00e59af80c172ca576252d5fbd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "three-change-minimum-for-the-one-term-removal-leftover",
+      "role": "primary",
+      "statement_sha256": "4bc46b8d9e4f89c88a6b79f0c2497689a0049d00e59af80c172ca576252d5fbd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "three-change-minimum-for-the-one-term-removal-leftover",
+      "role": "secondary",
+      "statement_sha256": "4bc46b8d9e4f89c88a6b79f0c2497689a0049d00e59af80c172ca576252d5fbd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The tagged removal target is reached in three acts, and the zero-, one- and two-act alternatives fail. Its size is one.",
+    "reviewed_statement_sha256": "4bc46b8d9e4f89c88a6b79f0c2497689a0049d00e59af80c172ca576252d5fbd",
+    "slug": "three-change-minimum-for-the-one-term-removal-leftover",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Three changes reach the one-term leftover"
+}

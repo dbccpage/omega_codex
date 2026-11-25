@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-261::extends_to::IMG-07",
+  "edge_terms_docs": [],
+  "from_id": "DER-261",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "finite CAR and Jordan-Wigner parity on Pauli strings are a partial step toward the fermion sectors of finite lattice gauge models of the imagined stage.",
+  "note_sha256": "28563c82dc5e307b9b71944003114ff74e507817dc76ef525902c0541597bebc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-07"
+}

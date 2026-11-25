@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-33703::extends_to::OWE-3703",
+  "edge_terms_docs": [],
+  "from_id": "DER-33703",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "An asserted pair is required to belong to its relation. Difference implies datum and thing, and thing implies datum. The asserted loop with no law and asymmetric tie separate the two reverse directions. A two-cycle separates irreflexivity from asymmetry.",
+  "note_sha256": "0df381e6545015a0c99dfbf0c9b132ac95df87a613bc90ae6ea885d3426ed47e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3703"
+}

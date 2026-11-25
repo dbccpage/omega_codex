@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-87::derives::DER-147",
+  "edge_terms_docs": [],
+  "from_id": "DER-87",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports IdentificationObstruction: Legal, Image, merge, identification_obstructed_iff, identification_legal_iff.",
+  "note_sha256": "5374b32a208e59cdfec3e859ef53ae6667fb7e98ec9fec9507ed040dadbaf20c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-147"
+}

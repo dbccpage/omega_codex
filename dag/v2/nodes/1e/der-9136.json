@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RationalWeightBlocks.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RationalWeightBlocks",
+      "receipt_path": "dag/derivations/06_wdp/rational_weight_blocks/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "aeea18ecf9a79a3f6411430992e76ef72f2b7c153cccae5d070307d23f3f2ae3",
+      "theorems": [
+        "RationalWeightBlocks.block_mass",
+        "RationalWeightBlocks.coordinate_count",
+        "RationalWeightBlocks.normalized"
+      ]
+    },
+    {
+      "bound_sha256": "ad6369bebbb6c5cefc81ed9bdf53b7d7777b2419ac6f560ebe4e0bbf59c37754",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_rational_weight_blocks.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_rational_weight_blocks"
+    },
+    {
+      "content_sha256": "521566029af240afb0c3460cd4e3db1c12b6a0776c598313147579a75f993ccd",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/rational_weight_blocks/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "FINITE-RATIONAL-BLOCKS-FOR-SUPPLIED-WEIGHTS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9136",
+  "incoming_edge_ids": [
+    "EDGE::DER-9124::derives::DER-9136",
+    "EDGE::OWE-01::supplies_terms::DER-9136"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9136::derives::DER-9137",
+    "EDGE::DER-9136::derives::DER-9139",
+    "EDGE::DER-9136::derives::DER-9154",
+    "EDGE::DER-9136::derives::DER-9200",
+    "EDGE::DER-9136::motivates_bridge::IMG-03"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a finite ordered list of natural weights with positive sum N, put m*N copies of the exact rational 1/N in the block of weight m. Its squared mass is m/N, the flattened list has N*N coordinates and its total squared mass is one. The constructive rational host is DER-9124. This is an arithmetic realization of supplied weights on a refined carrier, with sector-weight selection (OWE-09), coherent phase and the IMG-03 scalar and pairing requirements still open.",
+  "statement_sha256": "e51130ea964be3c71ea94c3b98ebe9db3b92f0dd28cbbe438353c27c54859ed4",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "exact-rational-square-mass-blocks-for-supplied-natural-weights",
+      "role": "primary",
+      "statement_sha256": "e51130ea964be3c71ea94c3b98ebe9db3b92f0dd28cbbe438353c27c54859ed4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "exact-rational-square-mass-blocks-for-supplied-natural-weights",
+      "role": "secondary",
+      "statement_sha256": "e51130ea964be3c71ea94c3b98ebe9db3b92f0dd28cbbe438353c27c54859ed4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A positive total N gives N squared rational coordinates with the stated sector masses and total one.",
+    "reviewed_statement_sha256": "e51130ea964be3c71ea94c3b98ebe9db3b92f0dd28cbbe438353c27c54859ed4",
+    "slug": "exact-rational-square-mass-blocks-for-supplied-natural-weights",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact square-mass blocks for supplied finite weights"
+}

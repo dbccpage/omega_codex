@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d5db5dfdb6b00a2279ab97d03e67a9bdf9e16dd4a476edbc05b202148513ce62",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4228",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4228",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-4228",
+    "EDGE::OWE-3000::supplies_terms::OWE-4228"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): l1 projection idempotence Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f862ca7b1e9d29c1861cd0eafe3dec3171848da5c6d03f10646e63db9a2ff932",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "class-relative-tie-selection-for-l1-projection-idempotence",
+      "role": "primary",
+      "statement_sha256": "f862ca7b1e9d29c1861cd0eafe3dec3171848da5c6d03f10646e63db9a2ff932",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "class-relative-tie-selection-for-l1-projection-idempotence",
+      "role": "secondary",
+      "statement_sha256": "f862ca7b1e9d29c1861cd0eafe3dec3171848da5c6d03f10646e63db9a2ff932",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recovered statement assumes a residual selector depending only on its coboundary class. Reapplication keeps the class and so gives the same residual.",
+    "reviewed_statement_sha256": "f862ca7b1e9d29c1861cd0eafe3dec3171848da5c6d03f10646e63db9a2ff932",
+    "slug": "class-relative-tie-selection-for-l1-projection-idempotence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "l1 projection idempotence"
+}

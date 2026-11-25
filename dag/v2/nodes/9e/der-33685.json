@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/Agent2FiniteModels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.Agent2FiniteModels",
+      "receipt_path": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2FiniteModels.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b33a61272c6ccdf7923eb8dde3e4da61a9f9bbafc9ed2ded4096d49945b6ea5e",
+      "theorems": [
+        "square_exchange_hops",
+        "square_exchange_has_no_section",
+        "signed_exchange_totals"
+      ]
+    },
+    {
+      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "SIGNED-SQUARE-SUM-BLINDNESS",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-33685",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-33685"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33685::extends_to::OWE-3685"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The checked closed path of two occupied sites of the square transports the two labels by exchange and forbids any natural section. Two copies with weights +1 and -1 have equal plain and twisted totals for any multiplier on that exchange.",
+  "statement_sha256": "51724f12d12343a371ae8e72f817122cb440f4d1c9b1b9c9f2be5747efb4da8e",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "signed-walk-total-equality-does-not-supply-natural-section",
+      "role": "primary",
+      "statement_sha256": "51724f12d12343a371ae8e72f817122cb440f4d1c9b1b9c9f2be5747efb4da8e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "signed-walk-total-equality-does-not-supply-natural-section",
+      "role": "secondary",
+      "statement_sha256": "51724f12d12343a371ae8e72f817122cb440f4d1c9b1b9c9f2be5747efb4da8e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "signed-walk-total-equality-does-not-supply-natural-section",
+      "role": "secondary",
+      "statement_sha256": "51724f12d12343a371ae8e72f817122cb440f4d1c9b1b9c9f2be5747efb4da8e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The closed path exchanges the occupied labels and obstructs a natural section. Oppositely weighted copies cancel in both totals.",
+    "reviewed_statement_sha256": "51724f12d12343a371ae8e72f817122cb440f4d1c9b1b9c9f2be5747efb4da8e",
+    "slug": "signed-walk-total-equality-does-not-supply-natural-section",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Opposite weights mask the obstructed square exchange"
+}

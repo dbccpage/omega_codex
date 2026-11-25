@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "cc33a4c9451ddc0c7faec9c533034c4555b5cf65a4f4f4cb842557fcdbd13873",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3229",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3229",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::motivates_bridge::OWE-3229",
+    "EDGE::OWE-3000::supplies_terms::OWE-3229"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Junction-tree gluing: tree of bags with running intersection and agreeing overlaps has a global joint. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md (sha256 cc33a4c9451d), Proposal 4, Thm 4B. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "10edb9b4b706235724ad117f2572a25c5fa60d730932aabc5da9d2acebecd848",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "junction-tree-realization-of-compatible-bag-marginals",
+      "role": "primary",
+      "statement_sha256": "10edb9b4b706235724ad117f2572a25c5fa60d730932aabc5da9d2acebecd848",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "junction-tree-realization-of-compatible-bag-marginals",
+      "role": "secondary",
+      "statement_sha256": "10edb9b4b706235724ad117f2572a25c5fa60d730932aabc5da9d2acebecd848",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "junction-tree-realization-of-compatible-bag-marginals",
+      "role": "secondary",
+      "statement_sha256": "10edb9b4b706235724ad117f2572a25c5fa60d730932aabc5da9d2acebecd848",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Running intersection and agreeing overlap marginals allow successive conditional-product extensions around the tree.",
+    "reviewed_statement_sha256": "10edb9b4b706235724ad117f2572a25c5fa60d730932aabc5da9d2acebecd848",
+    "slug": "junction-tree-realization-of-compatible-bag-marginals",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Junction-tree gluing: tree of bags with running intersection and agreeing overlaps has a global joint."
+}

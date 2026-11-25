@@ -1,0 +1,145 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeFifth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeFifth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_fifth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d050fe8d9592df5dbaebea560435ce288c1fc5d0e40f375cb0241cdd7598e07f",
+      "theorems": [
+        "names_apart_given",
+        "names_apart_if_arb",
+        "cost_given",
+        "cost_cleared",
+        "cost_gap",
+        "remove_arb",
+        "perform_remove",
+        "identify_bare",
+        "perform_identify",
+        "identify_given_blocked",
+        "add_term_given",
+        "add_loop_refused",
+        "add_loop_refused_on_given",
+        "reach_bare",
+        "reach_cleared",
+        "not_in_one",
+        "cleared_minimum",
+        "rename_given",
+        "rename_preserves_cost",
+        "add_bra_step",
+        "perform_add_bra",
+        "remove_bra_step",
+        "perform_remove_bra",
+        "removing_bra_is_a_step",
+        "reach_bra",
+        "reach_back",
+        "no_return_fails",
+        "cycle2_given",
+        "length_not_unique",
+        "size_can_fall",
+        "step_names_stay_merged",
+        "reach_names_stay_merged",
+        "merged_never_given",
+        "passes_on_given",
+        "passes_on_fails_on_bra",
+        "begun_bra_both_directions",
+        "reach_two_plus",
+        "step_bra_on_two_plus",
+        "perform_bra_on_two_plus",
+        "reach_three_from_term",
+        "reach_three_from_bra",
+        "two_plus_ne_bra",
+        "three_bra_cost_gap",
+        "not_three_bra_one",
+        "three_bra_minimum",
+        "routes_to_three_bra",
+        "remove_on_two_plus",
+        "perform_remove_on_two_plus",
+        "reach_three_bare_from_term",
+        "reach_three_bare_from_bare",
+        "three_bare_cost_gap",
+        "bare_ne_two_plus",
+        "not_three_bare_one",
+        "three_bare_minimum",
+        "routes_to_three_bare",
+        "readings_differ_on_one_bra",
+        "same_cost_fails_on_one_bra",
+        "bare_readings_agree"
+      ]
+    },
+    {
+      "bound_sha256": "b61229d677b176eabef055deff548799d97fdfed50914d58c7f8524729ed478a",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_fifth.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_fifth"
+    },
+    {
+      "content_sha256": "4d560227448db4105d0663fac300697cd016caaff1e20dbf6abc3dda0c54e270",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9307_fifth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "H3-FIFTH-CLEARED-MINIMUM",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9307",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9307"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_fifth."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9307::motivates_bridge::OWE-5004"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the fifth pin carrier, the cleared state is reached in two changes and is not reached in one, and that gap equals the cost difference. On one identification with both off-diagonal multiplicities equal to 1, the sum reading and the larger-of-the-two reading assign different costs. Without that second multiplicity the two readings agree. Task: compare the two readings on this one state. Comparison class: one bra-given identification and the same state with the second multiplicity absent. Cost: one remaining term plus the loop multiplicity. This comparison does not assign row D19 to another seed. The fifth potential is recorded here and is not the sixth one-change bound.",
+  "statement_sha256": "82ebcab19e5dd71abaab942ce180e6eb9a9c5c7e17742cf48c1e7e36204973fb",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "fifth-cleared-state-attains-the-two-change-cost-gap",
+      "role": "primary",
+      "statement_sha256": "82ebcab19e5dd71abaab942ce180e6eb9a9c5c7e17742cf48c1e7e36204973fb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "fifth-cleared-state-attains-the-two-change-cost-gap",
+      "role": "secondary",
+      "statement_sha256": "82ebcab19e5dd71abaab942ce180e6eb9a9c5c7e17742cf48c1e7e36204973fb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two legal acts clear the given assertion and identify the terms. The one-change obstruction gives the minimum. The two loop-count readings are compared on the same fixed examples.",
+    "reviewed_statement_sha256": "82ebcab19e5dd71abaab942ce180e6eb9a9c5c7e17742cf48c1e7e36204973fb",
+    "slug": "fifth-cleared-state-attains-the-two-change-cost-gap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cleared minimum on the fifth carrier"
+}

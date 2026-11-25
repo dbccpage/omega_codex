@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeThree/Identification.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeThree.Identification",
+      "receipt_path": "dag/derivations/integration/grade_three_identification/Identification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550",
+      "theorems": [
+        "bounded_branches"
+      ]
+    },
+    {
+      "content_sha256": "6c8583d363b173fd6e3d390d9623723dc7d9627fd81b0a1fbd8f1eb34b66a07f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2ccec99e85d7fe5e826bb7194d3b594179eac6d55e4992da67f0764b846f064a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/replay.py",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "INTAKE-RESULT-6211",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26211",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26211"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26211::extends_to::OWE-6211"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every maximal path in the 38 plain-R graphs ends at an all-collapsed fixpoint within the initial datum count minus one rounds. The graph enumeration has 210 terminal nodes.",
+  "statement_sha256": "83f3a6d609221a0f6c3a8b5255c29f714442777a6a5addac9ef2ee8be069b27f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "plain-reading-r-branch-length-bound-on-the-pinned-runs",
+      "role": "primary",
+      "statement_sha256": "83f3a6d609221a0f6c3a8b5255c29f714442777a6a5addac9ef2ee8be069b27f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "plain-reading-r-branch-length-bound-on-the-pinned-runs",
+      "role": "secondary",
+      "statement_sha256": "83f3a6d609221a0f6c3a8b5255c29f714442777a6a5addac9ef2ee8be069b27f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The 38 recorded rows have 210 leaves and longest branch lengths less than initial data size. The checked statement reads the recorded branch statistics.",
+    "reviewed_statement_sha256": "83f3a6d609221a0f6c3a8b5255c29f714442777a6a5addac9ef2ee8be069b27f",
+    "slug": "plain-reading-r-branch-length-bound-on-the-pinned-runs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bound on plain identification branches"
+}

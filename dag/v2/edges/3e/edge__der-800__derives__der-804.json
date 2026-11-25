@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-800::derives::DER-804",
+  "edge_terms_docs": [],
+  "from_id": "DER-800",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The grammar audit uses U0 for the unpointed bill signature.",
+  "note_sha256": "6baec1491fb14dcb052bb2202aa1ba9f6ce0936e86cefdaf799e1ebf4bbeb25d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-804"
+}

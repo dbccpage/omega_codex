@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::OWE-5005",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node OWE-5005 requires the constructive host admitted by OWE-01.",
+  "note_sha256": "9d22d734aeed7cad5ccb0b168ef2b3e39eefb477924bc87266657fab0cffd6ff",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "OWE-5005"
+}

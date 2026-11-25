@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+      "kind": "lean_decl",
+      "module": "FiniteToContinuum.EnclosureAlgebra",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/ftc_enclosure_algebra_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88",
+      "theorems": [
+        "add_encloses",
+        "neg_encloses",
+        "sub_encloses",
+        "mul_encloses_nonneg",
+        "round_down_le",
+        "round_up_ge"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "e13c6ec55a600d5a447ad96a2b46276ad62e61efb97f5406ab703f02bb71fb03",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_ftc_interval_calculus.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_ftc_interval_calculus"
+    },
+    {
+      "bound_sha256": "a90586f67fcecd8d97951fc3250e01d4dd1647a5254cbd1659689c4fc5713274",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_check_ftc_python_slices.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_ftc_python_slices"
+    },
+    {
+      "bound_sha256": "8becea44f9e5b48fc71a0cf591fe4a12aa04b26b0704d6352941059a2f9c87d1",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_ftc_lean_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_ftc_lean_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dc9a7d1855a2548256b5fa3ed2da162f181d460a39b874d6142d5366d5ece56b",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "FTC-CERTIFIED-RATIONAL-INTERVAL-ENCLOSURES",
+  "defines_terms": [],
+  "evidence_class": "LEAN_ANCHORED_COMPUTATIONAL_CHECK",
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-179",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-179"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-179::derives::DER-16203",
+    "EDGE::DER-179::derives::DER-180",
+    "EDGE::DER-179::derives::DER-181",
+    "EDGE::DER-179::extends_to::DER-207",
+    "EDGE::DER-179::motivates_bridge::OWE-3090",
+    "EDGE::DER-179::motivates_bridge::OWE-3091",
+    "EDGE::DER-179::motivates_bridge::OWE-3783",
+    "EDGE::DER-179::motivates_bridge::OWE-3838",
+    "EDGE::DER-179::motivates_bridge::OWE-3848",
+    "EDGE::DER-179::motivates_bridge::OWE-4722"
+  ],
+  "research_map_refs": [
+    "N23",
+    "N24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Finite computation with exact rationals in code/rust/src/checks/checks_g08/src/ftc_rational_intervals.rs (port of atlas/finite_to_continuum/code/interval_calculus.py) and code/rust/src/checks/checks_g08/src/bin/check_ftc_interval_calculus.rs, anchored by Lean statements over Int with cleared denominators in lean4/FiniteToContinuum/EnclosureAlgebra.lean: sums, negatives and differences of enclosures enclose, products of nonnegative enclosures enclose, and outward rounding to a grid (floor of the lower end, ceiling of the upper end) only widens (add_encloses, neg_encloses, sub_encloses, mul_encloses_nonneg, round_down_le, round_up_ge). The port fixes two defects of the source: the order-1 alternating enclosure of ln(1+u) was [0, 0] (orders below 2 are now refused), and for -1 < u < 0 the atanh branch used an upper bound as its lower end, raising on points and returning a false enclosure on intervals such as [-1/2, 1/2] (the tail is now ordered by the sign of z). The check, at the stated points and orders: the Machin enclosures of pi for 2..12 terms lie inside the Archimedes bracket 223/71 < pi < 22/7, meet a reference bracket of width 10^-30 from the published digits of pi, and meet pairwise (11, 11 and 55); ln(exp x) contains x for 17 rationals in [-4, 4]; exp(ln y) and sqrt(y)^2 contain y for 15 positive rationals; exp(ln1p u) contains 1 + u and the two ln1p routes meet for 9 values in (-1, 1); the enclosure of ln1p on [-1/2, 1/2] has its lower end below ln(1/2); four broken variants are refused. The stage-5 amplitudes 3/pi and 9/pi^2 of the source are checked against the reference digits and reported as HOST_VALUE enclosures, numbers of the continuum host and not outputs of a finite cochain. Admissions: S0_lean_core_host. OPEN, not carried: soundness at other points or orders (each function's written certificate covers it, not a Lean statement); products of enclosures of mixed sign in Lean; any physical reading of 3/pi.",
+  "statement_sha256": "bf05a01117c89223901b49f2b1f1c4c48dde0ab3986233967996dc021beccf57",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "rational-interval-enclosures",
+      "role": "primary",
+      "statement_sha256": "bf05a01117c89223901b49f2b1f1c4c48dde0ab3986233967996dc021beccf57",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "rational-interval-enclosures",
+      "role": "secondary",
+      "statement_sha256": "bf05a01117c89223901b49f2b1f1c4c48dde0ab3986233967996dc021beccf57",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The executable checks concern named exact rational enclosures. General enclosure calculus and physical interpretation have separate scope.",
+    "reviewed_statement_sha256": "bf05a01117c89223901b49f2b1f1c4c48dde0ab3986233967996dc021beccf57",
+    "slug": "rational-interval-enclosures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Certified Rational Interval Enclosures of pi, exp, ln and sqrt, with Two Legacy Logarithm Defects Fixed"
+}

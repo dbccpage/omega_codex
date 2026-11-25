@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-51",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses Lean 4 core Quot, Int, List, and Quot.sound/propext (zero Classical.choice) for H1 cohomology and L1-Linfinity duality.",
+  "note_sha256": "1cb2c6cfdee4b0b7616b5f9b26bb1894f032444b59ad547c10a624e8261e8221",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-51"
+}

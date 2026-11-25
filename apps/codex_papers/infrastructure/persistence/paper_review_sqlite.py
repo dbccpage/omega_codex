@@ -12,13 +12,13 @@ from contextlib import closing
 from pathlib import Path
 from typing import Any
 
-import omega_engine_research_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
-from omega_engine_research_papers.domain.models.paper_review import (
+import apps.codex_papers.infrastructure.rules  # noqa: F401  (registers the native paper-rules adapter)
+from apps.codex_papers.domain.models.paper_review import (
     ReviewBundle,
     canonical_json,
     digest,
 )
-from omega_engine_research_papers.domain.rules.paper_review_rules import adjudicate
+from apps.codex_papers.domain.rules.paper_review_rules import adjudicate
 
 _DDL = """
 CREATE TABLE IF NOT EXISTS review_run (

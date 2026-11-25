@@ -1,0 +1,136 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/InternalMetatheory.lean",
+      "kind": "lean_decl",
+      "module": "InternalMetatheory",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
+      "theorems": [
+        "effectual_outside_dichotomy",
+        "panel_equiv",
+        "unapplied_outside_leaves_separable_unchanged",
+        "panel_reentry_preserves_counts",
+        "diagNeg_differs_at_self",
+        "diagonal_non_exhaustion",
+        "tower_persists_at_every_stage",
+        "lt_maxNote_of_mem",
+        "tower_persists",
+        "evalOpt_typed_refusal_and_embedding"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "05ca6b4bbca764e45789cf15bcc6fd3c94f23c2bb673db8276b8f19cde20357d",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0313bc57a09edcd901c3370f1be6a2ed43de691aefd461f30151ffbd21b9f621",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "WDP-CH04-NO-OUTSIDE-AND-DIAGONAL-TOWER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-17",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::derives::DER-17",
+    "EDGE::DER-09::derives::DER-17",
+    "EDGE::OWE-01::supplies_terms::DER-17"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-17::derives::DER-108",
+    "EDGE::DER-17::derives::DER-142",
+    "EDGE::DER-17::derives::DER-143",
+    "EDGE::DER-17::derives::DER-14900",
+    "EDGE::DER-17::derives::DER-19",
+    "EDGE::DER-17::extends_to::DER-188",
+    "EDGE::DER-17::extends_to::IMG-10",
+    "EDGE::DER-17::motivates_bridge::DER-17106",
+    "EDGE::DER-17::motivates_bridge::OWE-3609",
+    "EDGE::DER-17::motivates_bridge::OWE-4921",
+    "EDGE::DER-17::motivates_bridge::OWE-4923",
+    "EDGE::DER-17::motivates_bridge::OWE-4924"
+  ],
+  "research_map_refs": [
+    "N11",
+    "N12",
+    "N24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Worlds agreeing on operational support replay to identical support and identical violation/quiescence verdicts, whereas panel re-entry grows the represented view store by the re-entered panel size (effectual_outside_dichotomy); panel signature agreement is an equivalence relation; no internal evaluator eval : Code -> Code -> Bool represents its own diagonal negation diagNeg, and for any finite code list cs : List C and evaluator ev : C -> World -> Event -> World, diagEvent cs ev differs from every c in cs at (genesis, note 0), while Option ConstitutionDesc provides a typed refusal extension evalOpt. The diagonal world diagEvent cs ev w e changes only the notes field of w, which lies outside supp; tower_persists therefore exhibits a support-invisible difference (in notes length) from every listed code, not a semantic incompleteness of the operational support.",
+  "statement_sha256": "044937d6628657f4684841f35768d27963dec9b487e779270eab23b5c6d17992",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "interpreter-diagonal-and-replay-support",
+      "role": "primary",
+      "statement_sha256": "044937d6628657f4684841f35768d27963dec9b487e779270eab23b5c6d17992",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "interpreter-diagonal-and-replay-support",
+      "role": "secondary",
+      "statement_sha256": "044937d6628657f4684841f35768d27963dec9b487e779270eab23b5c6d17992",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "interpreter-diagonal-and-replay-support",
+      "role": "secondary",
+      "statement_sha256": "044937d6628657f4684841f35768d27963dec9b487e779270eab23b5c6d17992",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The interpreter cannot express its own diagonal negation in the specified evaluator type. Replay support equivalence and finite-list diagonal constructions have their own terms.",
+    "reviewed_statement_sha256": "044937d6628657f4684841f35768d27963dec9b487e779270eab23b5c6d17992",
+    "slug": "interpreter-diagonal-and-replay-support",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Effectual-Outside Dichotomy, Panel Equivalence, and Interpreter Diagonal Non-Exhaustion"
+}

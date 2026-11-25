@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "7f0e886892e3f65bc813922eb50da238384ea78ea7f279a436bc6045078b7847",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/source/rust/transport.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4045",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4045",
+  "incoming_edge_ids": [
+    "EDGE::DER-38::motivates_bridge::OWE-4045",
+    "EDGE::OWE-3000::supplies_terms::OWE-4045"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): A rational left inverse of F exists iff rank F = number of columns (admits_left_inverse); executable only, not formalized Read in dag/derivations/06_wdp/lggr_transport_recovery/source/rust/transport.rs (sha256 7f0e886892e3), admits_left_inverse. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8ad736d0217f44e2c0dc52f0495be1afa64d65b7c490a614bdc768aea321655f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-matrix-left-inverse-full-column-rank",
+      "role": "primary",
+      "statement_sha256": "8ad736d0217f44e2c0dc52f0495be1afa64d65b7c490a614bdc768aea321655f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "rational-matrix-left-inverse-full-column-rank",
+      "role": "secondary",
+      "statement_sha256": "8ad736d0217f44e2c0dc52f0495be1afa64d65b7c490a614bdc768aea321655f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Over the rational host a left inverse exists exactly at full column rank. The cited executable computes the rank criterion.",
+    "reviewed_statement_sha256": "8ad736d0217f44e2c0dc52f0495be1afa64d65b7c490a614bdc768aea321655f",
+    "slug": "rational-matrix-left-inverse-full-column-rank",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A rational left inverse of F exists iff rank F = number of columns (admits_left_inverse); executable only, …"
+}

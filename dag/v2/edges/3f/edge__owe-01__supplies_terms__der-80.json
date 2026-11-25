@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-80",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "ReadoutPlurality Slice S5 requires the Lean 4.33.0 core host substrate (S0).",
+  "note_sha256": "6e04655aee2e95bf9731aa8f6c3d97dcf6ebbe816fba9d8cd3ab03273e054bfc",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-80"
+}

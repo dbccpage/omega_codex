@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-30::derives::DER-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-30",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Simplicial cochain exactness and triangle L1 strong duality generalize to abstract repair quotients and weighted dual certificates.",
+  "note_sha256": "11f58fdf79a99a0e200c2d5b01782da6163c1042b87c3c0a4d70fe8d90554614",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-51"
+}

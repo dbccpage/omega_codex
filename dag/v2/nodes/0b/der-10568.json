@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/UnitCatalogue.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.UnitCatalogue",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/unit_catalogue_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4a7b0e0e529d21eec412bebce80424ddd6dab14bef914de9056924ac6b0a751c",
+      "theorems": [
+        "class_total",
+        "kind_total",
+        "prefix_total",
+        "snapshot_gap",
+        "split_lengths",
+        "split_membership",
+        "kind_partition",
+        "standalone_shape",
+        "singleton_source_ok",
+        "singleton_counterexample",
+        "split_all_left",
+        "graph_partition_iff",
+        "graph_partition_nonempty",
+        "graph_counts_at_pin",
+        "triage_ignores_flags",
+        "triage_not_evidence"
+      ]
+    },
+    {
+      "bound_sha256": "dd421b7086270e8f7e5c6d4b88b4b5633d82dede1a08a2ab5f490955014dc7ab",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/unit_catalogue.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:unit_catalogue"
+    },
+    {
+      "content_sha256": "d383e851190f0904dab69d6685054f0191804286e0efb25adec09cb94d646fdb",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/source/derivation_unit_catalogue.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "53b5d59590c2d7d9914bdc0c07086e250408925cf06d27ca2cecd6d3ebff60a6",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_unit_catalogue.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "catalogue-record",
+  "code": "CW-M17-CATALOGUE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10568",
+  "incoming_edge_ids": [
+    "EDGE::DER-10535::motivates_bridge::DER-10568",
+    "EDGE::OWE-01::supplies_terms::DER-10568"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "code/rust/src/cognitive_warfare/tests/unit_catalogue.rs reads the pinned dag/derivations/cw_migration/source/derivation_unit_catalogue.json and checks its bytes, header marginals, 8526 nonempty groups, 27073 distinct member IDs, prefix counts, standalone ID rule, 259 one-member source groups, and zero graph_links on every row. CognitiveWarfare.Source.UnitCatalogue checks the corresponding numeral identities and conditional row-partition statements; a triage label supplies neither proof nor endorsement. The member count is 36 below the 27109 review numeral in the DER-10535 atlas-spine series (ledger arithmetic at DER-10538). This is a count comparison, not an ID match, and no spine numeral changes.",
+  "statement_sha256": "4e04f1c9c7112f2c06c4c3b02aaa56e278ed507d4f9ac67df0978bdf31b8fc90",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The registered checks bind the catalogue bytes and member counts. The two historical totals are separate counts with different source records.",
+    "reviewed_statement_sha256": "4e04f1c9c7112f2c06c4c3b02aaa56e278ed507d4f9ac67df0978bdf31b8fc90",
+    "slug": "pinned-derivation-unit-catalogue-membership-and-counts",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Pinned unit catalogue: 8526 groups partition 27073 listed member IDs"
+}

@@ -1,0 +1,136 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/AdmissionCount.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.AdmissionCount",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_admission_count_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b4f03a959dcaa54967b5c2836b6a312208005352a572ab8098ad8775524082bd",
+      "theorems": [
+        "every_step_potential_upper",
+        "every_step_mass_monotone",
+        "runs_compose",
+        "every_run_potential_upper",
+        "every_run_mass_monotone",
+        "from_empty_lower_bound",
+        "build_terms",
+        "build_r",
+        "build_s",
+        "remove_r_block",
+        "build_target",
+        "potential_is_exact_aggregate_minimum"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b80b8d09ee0f56798b8e0fbf122a41edcb15137391bc9da2c88eafc35a95f5d6",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0629_wdp_gb04_admission_count_aggregate_monotonicity.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d41023227c7cf783d8304b7503a74245741639fe916364740fb9b99df787e922",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/admission_count.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "PGW-WDP-GB04-ADMISSION-COUNT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0629",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0629",
+    "EDGE::TFQ-0628::derives::TFQ-0629"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0630"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0628"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/admission_count.rs",
+    "stage": "06_wdp",
+    "uuid": "9413f20b-8e22-5406-9677-612c445cd709"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0629::derives::DER-9350",
+    "EDGE::TFQ-0629::derives::TFQ-0630"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb04 admission count aggregate monotonicity formalizes exact relations verified by Lean theorems every_step_potential_upper, every_step_mass_monotone over declared finite carriers.",
+  "statement_sha256": "4e3a6b2de63dad952825a4169fa6e79c835d91d5203e4458ed496da780895865",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "aggregate-step-potential-and-mass-bounds",
+      "role": "primary",
+      "statement_sha256": "4e3a6b2de63dad952825a4169fa6e79c835d91d5203e4458ed496da780895865",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "aggregate-step-potential-and-mass-bounds",
+      "role": "secondary",
+      "statement_sha256": "4e3a6b2de63dad952825a4169fa6e79c835d91d5203e4458ed496da780895865",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-70",
+      "statement_sha256": "cb55430b9bb8c9005371c0cc4d74d464ec703366f79c36246ff040a7b73991bb"
+    },
+    "rationale": "One step of the aggregate transition rules raises a natural-number potential by at most one and never lowers the mass.",
+    "reviewed_statement_sha256": "4e3a6b2de63dad952825a4169fa6e79c835d91d5203e4458ed496da780895865",
+    "slug": "aggregate-step-potential-and-mass-bounds",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb04 Admission Count Aggregate Monotonicity"
+}

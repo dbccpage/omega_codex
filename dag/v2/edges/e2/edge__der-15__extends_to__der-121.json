@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15::extends_to::DER-121",
+  "edge_terms_docs": [],
+  "from_id": "DER-15",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the loop holonomy obstruction without importing it; adds an edgewise tolerance bound and a green-everywhere nonzero holonomy witness",
+  "note_sha256": "bb297fdf85e462f3bff37ba11dd2d6f0db6b6e00322b005265afa6d531e6537f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-121"
+}

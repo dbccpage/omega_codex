@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "66ac1572ebfe1bcc59dd52953bf0016a2bb399e4520496afbf1742e27d29813a",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12305_unit_calibration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b80b0b9ea48e89b60678128c2a9ae00d4088294e0d5555bf5793282c50e59921",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/readout.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "supplied-terms",
+  "code": "PHYSICAL-UNIT-IDENTIFICATION-TERMS",
+  "defines_terms": [
+    "physical_unit_identification_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "physical_unit_identification_terms"
+  ],
+  "id": "OWE-10309",
+  "incoming_edge_ids": [
+    "EDGE::DER-12305::motivates_bridge::OWE-10309"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10309::supplies_terms::IMG-03"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED term: DER-12305 fixes w only relative to a chosen count. Calling the count physical, the normalised readout a probability (with OWE-10305), or tying w to a physical constant such as hbar is a further term, not checked here. Reconstruction: The physical reading supplies a reference quantity U and a positive conversion lambda U per counted mark. Its displayed quantity is lambda times the count in units U. The numerical conversion is a parameter of the host.",
+  "statement_sha256": "99180ae299df802932ab7d468fd7061ce9601737d52c3d58ab10727526a4cd5f",
+  "status_detail": "SUPPLIED_HOST_TERMS",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "physical-unit-conversion-for-counted-readout",
+      "role": "primary",
+      "statement_sha256": "99180ae299df802932ab7d468fd7061ce9601737d52c3d58ab10727526a4cd5f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "general-philosophy-of-science",
+      "key": "philosophy-of-science",
+      "label": "General Philosophy of Science",
+      "review_slug": "physical-unit-conversion-for-counted-readout",
+      "role": "secondary",
+      "statement_sha256": "99180ae299df802932ab7d468fd7061ce9601737d52c3d58ab10727526a4cd5f",
+      "system": "PhilPapers"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An external reference quantity and a positive conversion factor attach a physical unit to the counted readout.",
+    "reviewed_statement_sha256": "99180ae299df802932ab7d468fd7061ce9601737d52c3d58ab10727526a4cd5f",
+    "slug": "physical-unit-conversion-for-counted-readout",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Identifying the readout unit with a physical unit, a probability scale or hbar"
+}

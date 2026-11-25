@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TypedSyntax.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TypedSyntax",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TypedSyntax.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a7c72351bbbbb3d9f7bf6b3964c30f3531cd8b3af0aa34d7eebf2e1f5367f462",
+      "theorems": [
+        "canonical_receipt_deterministic"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "01a7caa0a7d623deebeb93aae79af13e863b642b6a73b4a7702329a7db752b77",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP/Kernel.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4571",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24571",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24571"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24571::extends_to::OWE-4571"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Equal certificates have equal receipt strings (canonical_receipt_deterministic).",
+  "statement_sha256": "b7277cd6036b59e9343a1c9536cb15514ad3b02213a1e444772d0d1d9806d71c",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "canonical-receipt-determinism",
+      "role": "primary",
+      "statement_sha256": "b7277cd6036b59e9343a1c9536cb15514ad3b02213a1e444772d0d1d9806d71c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "canonical-receipt-determinism",
+      "role": "secondary",
+      "statement_sha256": "b7277cd6036b59e9343a1c9536cb15514ad3b02213a1e444772d0d1d9806d71c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Equal certificates give equal canonical receipt strings.",
+    "reviewed_statement_sha256": "b7277cd6036b59e9343a1c9536cb15514ad3b02213a1e444772d0d1d9806d71c",
+    "slug": "canonical-receipt-determinism",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Equal certificates have equal receipt strings (canonical_receipt_deterministic)."
+}

@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/SheafStatus.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.SheafStatus",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/SheafStatus.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "28191b7d6a5a4b379ba82dcc64025a6285ab9a029fc3520c870037de79111a7e",
+      "theorems": [
+        "local_sheaf_consistency_does_not_prove_epk_equivalence"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b59b85a95d21fd12f1ad17594e6317d8c8ff4c5a556f5ef0e1e493e3a25b6e2a",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/LGGR.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8",
+      "kind": "local_disk",
+      "path": "lean4/Tfqm/Imported/LegacyTopLevel/LGGR.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4361",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24361",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24361"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24361::derives::DER-24358",
+    "EDGE::DER-24361::extends_to::OWE-4361"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Sheaf-EPK comparison status with all bridge maps undeclared and local consistency observed is not epkComparisonReady (local_sheaf_consistency_does_not_prove_epk_equivalence).",
+  "statement_sha256": "45f3b82cf3306b65a0b3d4bd8187e8cc77243f3293f821d4b288d57f38d3e9eb",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "local-consistency-without-sheaf-bridge",
+      "role": "primary",
+      "statement_sha256": "45f3b82cf3306b65a0b3d4bd8187e8cc77243f3293f821d4b288d57f38d3e9eb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "local-consistency-without-sheaf-bridge",
+      "role": "secondary",
+      "statement_sha256": "45f3b82cf3306b65a0b3d4bd8187e8cc77243f3293f821d4b288d57f38d3e9eb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite comparison gate stays unready when bridge maps are absent despite local consistency.",
+    "reviewed_statement_sha256": "45f3b82cf3306b65a0b3d4bd8187e8cc77243f3293f821d4b288d57f38d3e9eb",
+    "slug": "local-consistency-without-sheaf-bridge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sheaf-EPK comparison status with all bridge maps undeclared and local consistency observed is not epkComparisonReady"
+}

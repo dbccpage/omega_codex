@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "7e301af9cfbcd197dc5a4a09663688ddaee1539100ca3286345d9e89dc9f5f9b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3311",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3311",
+  "incoming_edge_ids": [
+    "EDGE::DER-16396::extends_to::OWE-3311",
+    "EDGE::DER-342::motivates_bridge::OWE-3311",
+    "EDGE::OWE-3000::supplies_terms::OWE-3311"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16396. Recovered claim (medium value): AtpuC5Circuit.faces_eq: the network's two face outputs equal EditableChordSquare.faceDefect h for every edge word h and label word u (no axioms) Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), faces_eq. A check exists (lean4/Atpu/AtpuC5Circuit.lean:faces_eq) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e8d55830019fe06cceeed953aa3075c4692f8fea1c907cc41233ae982e7c1783",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "chord-square-circuit-face-defect",
+      "role": "primary",
+      "statement_sha256": "e8d55830019fe06cceeed953aa3075c4692f8fea1c907cc41233ae982e7c1783",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "chord-square-circuit-face-defect",
+      "role": "secondary",
+      "statement_sha256": "e8d55830019fe06cceeed953aa3075c4692f8fea1c907cc41233ae982e7c1783",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16396",
+      "edge_note_sha256": "6c728d7701379c9f6831c9793297460ea45544bb87fe6418f2a223530ceb63ef",
+      "statement_sha256": "4157890cdd0e187024c26abbe46fd0d7f1f9c84ac68204afeaf0bf65fa852cc2"
+    },
+    "rationale": "The original obligation and its recorded result both concern chord square circuit face defect.",
+    "reviewed_statement_sha256": "e8d55830019fe06cceeed953aa3075c4692f8fea1c907cc41233ae982e7c1783",
+    "slug": "chord-square-circuit-face-defect",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "AtpuC5Circuit.faces_eq: the network's two face outputs equal EditableChordSquare.faceDefect h for every …"
+}

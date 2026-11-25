@@ -1,0 +1,128 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Observer.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Observer",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de",
+      "theorems": [
+        "encode_retain",
+        "retain_idempotent",
+        "WitnessedDifference.ObserverPacket.report_reaccessible",
+        "WitnessedDifference.ObservationReceipt.report_reaccessible",
+        "status_ne_refuse",
+        "status_ne_reject",
+        "acceptance_does_not_entail_authority",
+        "presentation_blind_spot"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a0e40a449e996172aa64855f555030118e4fa6853a691155974229d674ea103d",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0589_wdp_ch12_observation_ladder_and_evaluator_receipts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "201cde8343426b15f45138420ca6730992b61b9b91712a8ece4b1956f6a2fbbd",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch12_observation_ladder.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-OBSERVATION-LADDER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0589",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0589",
+    "EDGE::TFQ-0588::derives::TFQ-0589"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0590"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0588"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch12_observation_ladder.rs",
+    "stage": "06_wdp",
+    "uuid": "025f6453-efc0-5322-b953-e20d0d6e52b8"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0589::derives::DER-384",
+    "EDGE::TFQ-0589::derives::TFQ-0590",
+    "EDGE::TFQ-0589::extends_to::DER-119"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Observation receipts record evaluator status without conferring authority, ensuring acceptance does not entail authorization.",
+  "statement_sha256": "e7f2c993834e1332da2d3e27fe8cceaff26e76b7eac41b994b3d8a078f477d4d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "observation-receipt-does-not-confer-authority",
+      "role": "primary",
+      "statement_sha256": "e7f2c993834e1332da2d3e27fe8cceaff26e76b7eac41b994b3d8a078f477d4d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "observation-receipt-does-not-confer-authority",
+      "role": "secondary",
+      "statement_sha256": "e7f2c993834e1332da2d3e27fe8cceaff26e76b7eac41b994b3d8a078f477d4d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An observation receipt represents evaluator results. Its acceptance flag does not determine authorization in the encoded observer model.",
+    "reviewed_statement_sha256": "e7f2c993834e1332da2d3e27fe8cceaff26e76b7eac41b994b3d8a078f477d4d",
+    "slug": "observation-receipt-does-not-confer-authority",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Observation Ladder Receipts and Non-Authority Evaluator"
+}

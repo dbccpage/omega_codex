@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12304::motivates_bridge::OWE-10301",
+  "edge_terms_docs": [],
+  "from_id": "DER-12304",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Inside the quadratic family the M' law is the quarter-turn term, not a cheaper one; inner separability with inner mixing (inside each sector) is a second route to the square.",
+  "note_sha256": "f51844aba143ab688656ef7f16b5b56a63be6f1fcf7dfbe715073913f872efbf",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10301"
+}

@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/IncidenceCountermodels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.IncidenceCountermodels",
+      "receipt_path": "dag/derivations/integration/grade_one_receipts/IncidenceCountermodels.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5eac48e064f20db67dd7f8a79ef584b51e139231dfafdb82643af485e67d1b70",
+      "theorems": [
+        "three_point_section",
+        "failed_involution_needs_three"
+      ]
+    },
+    {
+      "content_sha256": "4ae941492256d3a389702d7e033987c7d1e4d2fdb5749a4d1e7ddfe47d717119",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_receipts/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "GRADE-ONE-3983",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16786",
+  "incoming_edge_ids": [
+    "EDGE::DER-9150::extends_to::DER-16786",
+    "EDGE::OWE-01::supplies_terms::DER-16786"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16786::extends_to::OWE-3983",
+    "EDGE::DER-16786::extends_to::OWE-3986"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On three points with reports false, true, true and representatives 0 and 1, the double mate of 2 is 1. For any Boolean readout with a section, each failure supplies three pairwise distinct carrier points.",
+  "statement_sha256": "20cb0c80dc0522e5b08f623a1e0fb93983deef90dab15b2c5b7ae5f51688b848",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "three-point-minimum-for-section-mate-involution-failure",
+      "role": "primary",
+      "statement_sha256": "20cb0c80dc0522e5b08f623a1e0fb93983deef90dab15b2c5b7ae5f51688b848",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "three-point-minimum-for-section-mate-involution-failure",
+      "role": "secondary",
+      "statement_sha256": "20cb0c80dc0522e5b08f623a1e0fb93983deef90dab15b2c5b7ae5f51688b848",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The three-point table gives a failed double mate. For every Boolean readout with a section, a failed double mate forces three distinct carrier points. The size measure counts carrier points.",
+    "reviewed_statement_sha256": "20cb0c80dc0522e5b08f623a1e0fb93983deef90dab15b2c5b7ae5f51688b848",
+    "slug": "three-point-minimum-for-section-mate-involution-failure",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Smallest failure of the section-defined involution"
+}

@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TowerCoordinates.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TowerCoordinates",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TowerCoordinates.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f6cc2f509432b6c2b42bf176640b0230e5bf7b92260e72658c2afc9e9ee2b54a",
+      "theorems": [
+        "tower_step_law_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8cc5d145752d3acc7a190f32433eed6a0262c58889df206c877ce8f63edeb8b5",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106TowerZeta/Er007TowerZeta.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4274",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24274",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24274"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24274::extends_to::OWE-4274"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "TowerProfile.coord (k+1) = coord k + delta; positive delta gives strictly increasing coordinates with no terminal coordinate.",
+  "statement_sha256": "a4508675a9f10966c3b89309eea7ff53d4764f10b374cfcdbce61b3c828d63e8",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "positive-increment-tower-has-no-terminal-coordinate",
+      "role": "primary",
+      "statement_sha256": "a4508675a9f10966c3b89309eea7ff53d4764f10b374cfcdbce61b3c828d63e8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "positive-increment-tower-has-no-terminal-coordinate",
+      "role": "secondary",
+      "statement_sha256": "a4508675a9f10966c3b89309eea7ff53d4764f10b374cfcdbce61b3c828d63e8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recurrence increases at each step for a positive supplied increment and supplies a larger coordinate after each one.",
+    "reviewed_statement_sha256": "a4508675a9f10966c3b89309eea7ff53d4764f10b374cfcdbce61b3c828d63e8",
+    "slug": "positive-increment-tower-has-no-terminal-coordinate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "TowerProfile.coord"
+}

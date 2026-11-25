@@ -1,0 +1,156 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ObserverAdapterCompleteness",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_adapter_completeness_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e",
+      "theorems": [
+        "unique_factorization_iff",
+        "tuple_map_onto",
+        "mapped_partial_eq_iff",
+        "adapted_undefined_iff",
+        "unique_partial_operation_adapter_iff",
+        "partial_adapter_reflects_definedness",
+        "partial_operation_family_adapter_iff",
+        "partial_operation_family_adapter_unique",
+        "unique_predicate_adapter_iff",
+        "total_semantic_family_adapter_iff",
+        "total_semantic_family_adapter_unique",
+        "complete_recovery_iff_injective",
+        "joint_report_kernel_iff",
+        "faithful_completion_retains_joint_report",
+        "faithful_completion_iff_joint_fiber_constancy",
+        "joint_completion_onto",
+        "joint_completion_recovers_both_fields",
+        "unique_joint_completion_comparison_iff",
+        "indistinguishable_admitted_completions_refute_recovery",
+        "missing_product_field_cannot_be_recovered",
+        "partial_definedness_countermodel",
+        "partial_output_fiber_countermodel",
+        "predicate_truth_countermodel",
+        "missing_surjectivity_refutes_uniqueness",
+        "missing_memory_update_countermodel",
+        "missing_terminalizer_countermodel",
+        "missing_policy_countermodel"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "3b0424e9a409c885db10a3487c5a7a5710c47462704ca69dd40ca4cd5acad2f1",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/adapters.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2986e6c3f2146d05548a1d93e206d8fdd44f11d4694e8c70758bf73b9cac5481",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0638_wdp_gb13_observer_adapter_completeness_unique_factorization.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3e013a105c7e8fba4321f4db0b413bb30536b31e7af8fcd845b40cc4428f24f1",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/adapter_completeness.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-GB13-ADAPTER-COMPLETE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0638",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0638",
+    "EDGE::TFQ-0637::derives::TFQ-0638"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0639"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0637"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/adapter_completeness.rs",
+    "stage": "06_wdp",
+    "uuid": "96c8524e-2736-5116-b3f8-84c380104181"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0638::derives::TFQ-0639"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb13 observer adapter completeness unique factorization formalizes exact relations verified by Lean theorems unique_factorization_iff, tuple_map_onto over declared finite carriers.",
+  "statement_sha256": "0c38b3c7920007e35822c5dbaa11d17c67a13aa6dec678d51a72aa29a7dc346b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "section-backed-unique-factorization-and-product-surjectivity",
+      "role": "primary",
+      "statement_sha256": "0c38b3c7920007e35822c5dbaa11d17c67a13aa6dec678d51a72aa29a7dc346b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "section-backed-unique-factorization-and-product-surjectivity",
+      "role": "secondary",
+      "statement_sha256": "0c38b3c7920007e35822c5dbaa11d17c67a13aa6dec678d51a72aa29a7dc346b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-59",
+      "statement_sha256": "8a2ef985bca15eea20568c3ac3a5c22e7771e3c98456022c21602eedd6535b2c"
+    },
+    "rationale": "A supplied section gives unique factorization precisely under the fiber criterion. Sections of coordinate maps also yield surjectivity of their product map.",
+    "reviewed_statement_sha256": "0c38b3c7920007e35822c5dbaa11d17c67a13aa6dec678d51a72aa29a7dc346b",
+    "slug": "section-backed-unique-factorization-and-product-surjectivity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb13 Observer Adapter Completeness Unique Factorization"
+}

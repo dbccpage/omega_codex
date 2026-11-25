@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14801::extends_to::OWE-18",
+  "edge_terms_docs": [],
+  "from_id": "DER-14801",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Constructively discharges OWE-18 across all n and T via structural-recursion closureEval, retiring transcript_evaluator_converse_terms on R4.",
+  "note_sha256": "bf384aeb483f2a08e5c7a2b1ac924bb6e0b59e221aa246f7fe990e891a8a8720",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-18"
+}

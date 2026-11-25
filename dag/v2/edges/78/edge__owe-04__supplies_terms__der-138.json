@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-138",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "separable and collapsed quantify over the well-formed contexts of a regime. stepRung and replayRung index regimes by event histories.",
+  "note_sha256": "a14bd9032c02e963aed1fd7218985e3cd52f29a184489c0850c1854ea5390de8",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-138"
+}

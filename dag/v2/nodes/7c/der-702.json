@@ -1,0 +1,130 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/ReachCertificate.lean",
+      "kind": "lean_decl",
+      "module": "Computation.ReachCertificate",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/computation_reach_certificate_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+      "theorems": [
+        "stripPrefix_eq_some_iff",
+        "applyMove_sound",
+        "applyMove_complete",
+        "run_append",
+        "run_sound",
+        "check_true_iff",
+        "check_sound",
+        "check_complete",
+        "swap_certificate_accepted",
+        "swap_reach",
+        "move_past_rules_refused",
+        "move_wrong_offset_refused",
+        "wrong_target_refused"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "bd688ae1987b2a2545302823a7073bfbf934fd87c3c4e18ed5d68c36bbd1ff44",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_check_reach_certificate.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_reach_certificate"
+    },
+    {
+      "content_sha256": "a6acccf0990d0c5fcfba1e44a31f581f85f1c08e8810d33a5df667ba14442c79",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/own_language.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "3104dfd9b07b128520d9be37ecb8d510fb8b8124d3b76f0274c8e93686ed6e12",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_702_reach_certificate_checker.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SPINE-R7-REACH-CERTIFICATE-CHECKER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-702",
+  "incoming_edge_ids": [
+    "EDGE::DER-182::extends_to::DER-702",
+    "EDGE::OWE-01::supplies_terms::DER-702"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-702::derives::DER-14901",
+    "EDGE::DER-702::derives::DER-703",
+    "EDGE::DER-702::derives::DER-811",
+    "EDGE::DER-702::derives::DER-9710",
+    "EDGE::DER-702::extends_to::DER-12900",
+    "EDGE::DER-702::motivates_bridge::OWE-3830",
+    "EDGE::DER-702::motivates_bridge::OWE-3839",
+    "EDGE::DER-702::motivates_bridge::OWE-6039",
+    "EDGE::DER-702::motivates_bridge::OWE-6050"
+  ],
+  "research_map_refs": [
+    "N02",
+    "N12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/ReachCertificate.lean (new statements for spine rung 7, Own language; model Step, Reach, inRules of DER-182 over marks Nat; layer operational specification; nothing copied from a legacy repository): a certificate for 's reaches t under the rule list RL' is a list of moves (rule index, offset). stripPrefix l w = some v exactly when w = l ++ v (stripPrefix_eq_some_iff); applyMove looks up the rule, matches its left side at the offset and replaces it, and is sound and complete for one Step (applyMove_sound, applyMove_complete); run makes a list of moves, splits over concatenation (run_append) and its result is a Reach (run_sound); the Boolean checker check RL s t c (check_true_iff) is sound, an accepted certificate gives Reach (check_sound), and complete, every Reach has an accepted certificate (check_complete). Fixtures: under 1 2 -> 2 1 the certificate (0,0), (0,1) takes 1 2 2 to 2 2 1 (swap_certificate_accepted, swap_reach); refused: a rule index past the end (move_past_rules_refused), an offset where the left side does not occur (move_wrong_offset_refused), a certificate ending at another word (wrong_target_refused). The same checker runs outside Lean in code/rust/src/spine/own_language.rs; its bounded census (119 rule systems with one or two rules, sides of length at most 2 over marks {0, 1}; 15 start words of length at most 3; search depth 3) finds an accepted certificate for every word reached (10893 pairs) and no accepted one-move certificate outside the reached set, at those bounds only; the 49 one-rule systems are exhaustive at those bounds, the 70 two-rule systems are a sample (every fifth single rule paired with every seventh), not all two-rule systems. The checker is sound and complete for the supplied rule system and certificate language; it is not the Omega engine. Not here: a checker for any other judgement, a checker of the checker, the Omega engine's build.",
+  "statement_sha256": "f5337f0e6a3806c7eb9713f668ea229d512e989fc11f15888ec171a59af58cd3",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "move-list-reach-checker-soundness-and-completeness",
+      "role": "primary",
+      "statement_sha256": "f5337f0e6a3806c7eb9713f668ea229d512e989fc11f15888ec171a59af58cd3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "move-list-reach-checker-soundness-and-completeness",
+      "role": "secondary",
+      "statement_sha256": "f5337f0e6a3806c7eb9713f668ea229d512e989fc11f15888ec171a59af58cd3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "move-list-reach-checker-soundness-and-completeness",
+      "role": "secondary",
+      "statement_sha256": "f5337f0e6a3806c7eb9713f668ea229d512e989fc11f15888ec171a59af58cd3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A rule index and offset yield exactly the stated one-step replacements. Replay of a move list characterizes a checked reach certificate.",
+    "reviewed_statement_sha256": "f5337f0e6a3806c7eb9713f668ea229d512e989fc11f15888ec171a59af58cd3",
+    "slug": "move-list-reach-checker-soundness-and-completeness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A Checker of the Codex's Own for Reach: Certificates of Moves, a Boolean Checker, Sound and Complete for Word Rewriting over Admitted Marks"
+}

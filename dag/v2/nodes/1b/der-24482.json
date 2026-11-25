@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/HigherCategories.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.HigherCategories",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "03610f95c1947683ec574897c8e5acf845cbbe17a72f85a3a1d2564c1ebe58f1",
+      "theorems": [
+        "compact_factorization_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "91ebcff75bf0102531c2139de4f7d268ffb4de92aeecc10e7db5405455dfff35",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/CompactlyGenerated.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "INTAKE-RESULT-4482",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24482",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24482"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24482::extends_to::OWE-4482"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "compact_factorization and compact_id_factorization: theorem only re-exports a structure field (assumed axiom), not a proof (factorization through a stage, also for the one-stage identity system).",
+  "statement_sha256": "19fd92894ee778aad31dad70b68407fb5c111f0faf069d54c7c0c040e5152179",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M10",
+      "key": "compact-closed-categories",
+      "label": "Traced monoidal categories, compact closed categories, star-autonomous categories",
+      "review_slug": "compact-factorization-fields",
+      "role": "primary",
+      "statement_sha256": "19fd92894ee778aad31dad70b68407fb5c111f0faf069d54c7c0c040e5152179",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two compact factorization conclusions are supplied fields.",
+    "reviewed_statement_sha256": "19fd92894ee778aad31dad70b68407fb5c111f0faf069d54c7c0c040e5152179",
+    "slug": "compact-factorization-fields",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "compact_factorization and compact_id_factorization: theorem only re-exports a structure field"
+}

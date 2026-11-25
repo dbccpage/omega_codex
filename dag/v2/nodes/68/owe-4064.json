@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "27829c7fdacdf60674884597490063d3828910525f11f380b995edab38e78a70",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4064",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4064",
+  "incoming_edge_ids": [
+    "EDGE::DER-173::motivates_bridge::OWE-4064",
+    "EDGE::DER-31746::extends_to::OWE-4064",
+    "EDGE::OWE-3000::supplies_terms::OWE-4064"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31746 (mixed_weights). Recovered claim (low value): Sign-removal negative control: removing the sign difference removes the difference in mixed outputs Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), section 6. The reader could not decide whether a node carries it (upstream TFQM InterferenceNonDescent.lean; not located in this repo). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a28a84c7d47c0c9c169ff59b09d9f4f5c9826f71bd72adee649f6aa922056d06",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "relative-sign-removal-makes-mixed-weights-equal",
+      "role": "primary",
+      "statement_sha256": "a28a84c7d47c0c9c169ff59b09d9f4f5c9826f71bd72adee649f6aa922056d06",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "relative-sign-removal-makes-mixed-weights-equal",
+      "role": "secondary",
+      "statement_sha256": "a28a84c7d47c0c9c169ff59b09d9f4f5c9826f71bd72adee649f6aa922056d06",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered calculation compares the opposite-sign mixed outputs and the equality after removing the sign difference.",
+    "reviewed_statement_sha256": "a28a84c7d47c0c9c169ff59b09d9f4f5c9826f71bd72adee649f6aa922056d06",
+    "slug": "relative-sign-removal-makes-mixed-weights-equal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sign-removal negative control: removing the sign difference removes the difference in mixed outputs"
+}

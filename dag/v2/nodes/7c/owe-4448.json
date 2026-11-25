@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4448",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4448",
+  "incoming_edge_ids": [
+    "EDGE::DER-24448::extends_to::OWE-4448",
+    "EDGE::DER-263::motivates_bridge::OWE-4448",
+    "EDGE::OWE-3000::supplies_terms::OWE-4448"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24448. Recovered claim (low value): Finite carrier projector ranks sum to carrier size (2,3,6,9,27); d-1 < d^2-1 for d>=2 (fq_prim_to_qm_selection_finite_quotient_vs_continuum_gap) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1360. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "398669074425bbec095bf2308268c94835c1e32711c6094625c7135b7fdf1772",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-projector-rank-decompositions-and-dimension-gap",
+      "role": "primary",
+      "statement_sha256": "398669074425bbec095bf2308268c94835c1e32711c6094625c7135b7fdf1772",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "finite-projector-rank-decompositions-and-dimension-gap",
+      "role": "secondary",
+      "statement_sha256": "398669074425bbec095bf2308268c94835c1e32711c6094625c7135b7fdf1772",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24448",
+      "edge_note_sha256": "884442c936cd4c4d5dbc8d4692610abc7ab773cf6870d34e070297b9c7b124a2",
+      "statement_sha256": "9225ee5a707cd272a370bf6dc9e2ddd041d6e9f87a6e23e45f262043167b93d7"
+    },
+    "rationale": "Five supplied projector decompositions realize the stated ranks. A separate inequality holds for every dimension at least two.",
+    "reviewed_statement_sha256": "398669074425bbec095bf2308268c94835c1e32711c6094625c7135b7fdf1772",
+    "slug": "finite-projector-rank-decompositions-and-dimension-gap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite carrier projector ranks sum to carrier size (2,3,6,9,27); d-1 < d^2-1 for d>=2 …"
+}

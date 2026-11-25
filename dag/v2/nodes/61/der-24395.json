@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TowerReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TowerReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TowerReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8ec504251fff0841e3938820f8afbdac4ac0c4d62a455b44d62fbf5cdeb90212",
+      "theorems": [
+        "support_partition_conservation"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fb1a9de7271ee6d134d2a0e42d6b39bf606ff33e045ff8fd0f189f84799fd0cb",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TokenFrontier.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4395",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24395",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24395"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24395::extends_to::OWE-4395"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For support width <= V, support width + (V - width) = V (support_partition_conservation).",
+  "statement_sha256": "24270cf732d4f097eccf6411286d2f1af2cd0ef67f108aec21cdeb075b1cb5a5",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "support-width-and-complement-identity",
+      "role": "primary",
+      "statement_sha256": "24270cf732d4f097eccf6411286d2f1af2cd0ef67f108aec21cdeb075b1cb5a5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "support-width-and-complement-identity",
+      "role": "secondary",
+      "statement_sha256": "24270cf732d4f097eccf6411286d2f1af2cd0ef67f108aec21cdeb075b1cb5a5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Subtracting a width bounded by total capacity gives a complement whose sum with the width returns that total.",
+    "reviewed_statement_sha256": "24270cf732d4f097eccf6411286d2f1af2cd0ef67f108aec21cdeb075b1cb5a5",
+    "slug": "support-width-and-complement-identity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For support width <= V, support width + (V - width) = V (support_partition_conservation)"
+}

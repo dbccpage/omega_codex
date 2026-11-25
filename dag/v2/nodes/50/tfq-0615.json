@@ -1,0 +1,178 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/AmplitudeBridge.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.AmplitudeBridge",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_amplitude_bridge_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+      "theorems": [
+        "int_mul_pos",
+        "int_eq_of_pos_mul_eq",
+        "ext",
+        "eqRat_refl",
+        "eqRat_symm",
+        "eqRat_trans",
+        "eqRat_mul",
+        "eqRat_star",
+        "normSq_mul",
+        "denSq_mul",
+        "star_mul_self",
+        "mul_one",
+        "one_mul",
+        "mul_assoc",
+        "mul_comm",
+        "star_mul",
+        "isPhase_one",
+        "isPhase_star",
+        "isPhase_mul",
+        "isPhase_iff",
+        "mul_star_self_eqRat_one",
+        "npow_isPhase",
+        "zpow_isPhase",
+        "zpow_step",
+        "zpow_pred",
+        "zpow_add_ofNat",
+        "zpow_add_negSucc",
+        "zpow_add",
+        "quadReadout_phaseBlind",
+        "quarticReadout_phaseBlind",
+        "gauge_invariance_does_not_select_the_readout",
+        "phaseU_unit_norm",
+        "zpow_phaseU_isPhase",
+        "zpow_phaseU_add",
+        "holonomy_gauge_invariant",
+        "mul_four_rearrange",
+        "amp_gauge",
+        "walk_holonomy_gauge_invariant",
+        "npow_phaseU_mod5_witness",
+        "npow_star_phaseU_mod5_witness",
+        "phaseU_zpow_ne_one",
+        "nat_mul_five_sq",
+        "nat_sq_mod_five_decomp",
+        "nat_sq_ne_five_mul_sq",
+        "int_sq_ne_five_mul_sq",
+        "phaseU_no_square_root",
+        "half_add_half",
+        "no_rational_exponentiation",
+        "exponentiation_obstruction"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a3048defc936cc79efc2c73e3fb32623ec485b810d72b2d83285364c119bf841",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0615_wdp_qs01_amplitude_bridge_and_phase_holonomy.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c61bb30885498e7e7d3dd57ba59b39c4486fa40d1bb0ce7421d11918ef22296a",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_quantum_supplements/amplitude_bridge.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "PGW-WDP-QS01-AMP-BRIDGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0615",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0615",
+    "EDGE::TFQ-0614::derives::TFQ-0615"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0616"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0614"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_quantum_supplements/amplitude_bridge.rs",
+    "stage": "06_wdp",
+    "uuid": "8a64920f-630b-5e6f-9fdd-aff9e89895af"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0615::derives::TFQ-0616",
+    "EDGE::TFQ-0615::extends_to::DER-262",
+    "EDGE::TFQ-0615::motivates_bridge::OWE-4813"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp qs01 amplitude bridge and phase holonomy formalizes exact relations verified by Lean theorems holonomy_gauge_invariant, phaseU_no_square_root, no_rational_exponentiation, exponentiation_obstruction over declared finite carriers.",
+  "statement_sha256": "7ee7362d5bfea427fa670270224a0cf5c53d683cd718f93fc2d06abae368e9cd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "rational-phase-holonomy-and-missing-phase-roots",
+      "role": "primary",
+      "statement_sha256": "7ee7362d5bfea427fa670270224a0cf5c53d683cd718f93fc2d06abae368e9cd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "rational-phase-holonomy-and-missing-phase-roots",
+      "role": "secondary",
+      "statement_sha256": "7ee7362d5bfea427fa670270224a0cf5c53d683cd718f93fc2d06abae368e9cd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "rational-phase-holonomy-and-missing-phase-roots",
+      "role": "secondary",
+      "statement_sha256": "7ee7362d5bfea427fa670270224a0cf5c53d683cd718f93fc2d06abae368e9cd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Gauge changes preserve the supplied holonomy. The phase example obstructs a square root and the declared rational exponentiation interface.",
+    "reviewed_statement_sha256": "7ee7362d5bfea427fa670270224a0cf5c53d683cd718f93fc2d06abae368e9cd",
+    "slug": "rational-phase-holonomy-and-missing-phase-roots",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Qs01 Amplitude Bridge And Phase Holonomy"
+}

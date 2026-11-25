@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ClosedTriangleEvidence.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ClosedTriangleEvidence",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/ClosedTriangleEvidence.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a354ab03c1e9c6ec435b850ab2781223f7a0ebe8b204f3795c211ad87ee250b4",
+      "theorems": [
+        "iabs_neg",
+        "iabs_add",
+        "iabs_three",
+        "l1_ge_face",
+        "distance_at_least",
+        "meet_neg",
+        "meet_nonneg",
+        "filled_triangle_closure_vs_budget_exactness"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "GRADE1-AGENT2-4062",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-32062",
+  "incoming_edge_ids": [
+    "EDGE::DER-30::extends_to::DER-32062",
+    "EDGE::OWE-01::supplies_terms::DER-32062",
+    "EDGE::TFQ-0558::extends_to::DER-32062"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-32062::extends_to::OWE-4062",
+    "EDGE::DER-32062::extends_to::OWE-4097"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Sharp triangle residual and exact budget drift. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "8f7ed4fec193f11b4df0fb62a6148fedcc917c0603fc0dee5b4766d1f1886300",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "sharp-integer-triangle-residual-and-exact-budget-drift",
+      "role": "primary",
+      "statement_sha256": "8f7ed4fec193f11b4df0fb62a6148fedcc917c0603fc0dee5b4766d1f1886300",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "sharp-integer-triangle-residual-and-exact-budget-drift",
+      "role": "secondary",
+      "statement_sha256": "8f7ed4fec193f11b4df0fb62a6148fedcc917c0603fc0dee5b4766d1f1886300",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "sharp-integer-triangle-residual-and-exact-budget-drift",
+      "role": "secondary",
+      "statement_sha256": "8f7ed4fec193f11b4df0fb62a6148fedcc917c0603fc0dee5b4766d1f1886300",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The absolute face value bounds unit-weight integer residuals. A one-edge repair attains it. The separate budget drift is an exact coboundary.",
+    "reviewed_statement_sha256": "8f7ed4fec193f11b4df0fb62a6148fedcc917c0603fc0dee5b4766d1f1886300",
+    "slug": "sharp-integer-triangle-residual-and-exact-budget-drift",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sharp triangle residual and exact budget drift"
+}

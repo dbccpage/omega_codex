@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/EncounterTestimony.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.EncounterTestimony",
+      "receipt_path": "dag/derivations/integration/encounter_and_replay/evidence/EncounterTestimony.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f7a4c0ae8a5874b53efe3659c1bc3b0df2626ea428b99b008dd6be50c92c45f3",
+      "theorems": [
+        "account_controls",
+        "adding_pulse_identifies_delivery",
+        "flag_changes_on_same_trial",
+        "proxy_disagrees",
+        "sharing_answer_recovers"
+      ]
+    },
+    {
+      "content_sha256": "746eeac93344ab1119b93833b74d3969dc7aa3fc72b0a67515955568caa43d5f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/encounter_and_replay/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2751d0ff5b61a6e83a2dc39d2ed6d96977aac0140fced1dd2bb55518413fa864",
+      "kind": "local_disk",
+      "path": "experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "ENCOUNTER-11004",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16571",
+  "incoming_edge_ids": [
+    "EDGE::DER-13004::derives::DER-16571",
+    "EDGE::DER-15022::derives::DER-16571",
+    "EDGE::OWE-01::supplies_terms::DER-16571"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16571::derives::DER-16577",
+    "EDGE::DER-16571::extends_to::OWE-11004"
+  ],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the agreed self-report terms, matching the participant and original event, sealing before review, and confirmed readback make a definite answer usable as testimony. In four stipulated histories one shared pulse removes delivery ambiguity. Every prediction from the refined packet disagrees with at least one sealed answer. Appending the answer separates all four records. The test concerns an attribution under these terms and contains no participant observation.",
+  "statement_sha256": "3ccd765c7c40cd0cd9928babec4847ba77273fc48db6a7fb6863c90533616e30",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "sealed-testimony-and-report-refinement",
+      "role": "primary",
+      "statement_sha256": "3ccd765c7c40cd0cd9928babec4847ba77273fc48db6a7fb6863c90533616e30",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "philosophy-of-consciousness",
+      "key": "philosophy-of-mind",
+      "label": "Philosophy of Consciousness",
+      "review_slug": "sealed-testimony-and-report-refinement",
+      "role": "secondary",
+      "statement_sha256": "3ccd765c7c40cd0cd9928babec4847ba77273fc48db6a7fb6863c90533616e30",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "sealed-testimony-and-report-refinement",
+      "role": "secondary",
+      "statement_sha256": "3ccd765c7c40cd0cd9928babec4847ba77273fc48db6a7fb6863c90533616e30",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Identity, event, seal, and confirmation govern whether testimony can be used. The four histories are stipulated and the Lean theorem reports no participant observations.",
+    "reviewed_statement_sha256": "3ccd765c7c40cd0cd9928babec4847ba77273fc48db6a7fb6863c90533616e30",
+    "slug": "sealed-testimony-and-report-refinement",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Authenticated testimony and a four-trial report refinement"
+}

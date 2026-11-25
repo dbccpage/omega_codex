@@ -1,0 +1,140 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SelfUpdateAdoptionGate.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SelfUpdateAdoptionGate",
+      "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_self_update_adoption_gate_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "50bdb27a645663bcda5c0b50a7f72114ed30535dd3f7abba9dcf0526fbabc883",
+      "theorems": [
+        "unverifiedElevationCount_eq_zero_of_ledgerValid",
+        "validSnapshotBool_iff",
+        "adoptUpdateBool_iff",
+        "adoptUpdate_refl",
+        "adoptUpdate_trans",
+        "record_toEvalSnapshot_valid_of_contracts",
+        "evaluateSelfUpdateGate_accepted_iff",
+        "adoptUpdate_refuses_heldOutHash_mismatch",
+        "adoptUpdate_refuses_adaptive_leakage",
+        "adoptUpdate_refuses_closed_regression",
+        "adoptUpdate_refuses_nonzero_false_claims",
+        "adoptUpdate_refuses_unverified_elevation",
+        "adoptChainBool_iff",
+        "adoptChain_all_valid",
+        "adoptChain_head_le_all",
+        "adoptChain_monotone_closed",
+        "adoptChain_zero_false_claims",
+        "diagonal_unanchored_self_cert_obstruction",
+        "unanchored_partial_certifier_unsound_or_refuses",
+        "unanchored_self_cert_rejected_by_gate",
+        "fin2_no_self_cert_row",
+        "stage10_diagonal_16_census",
+        "stage10_adoption_gate_fixtures",
+        "stage10_adoption_gate_and_diagonal_censuses"
+      ]
+    },
+    {
+      "bound_sha256": "083d4d6470ce8fa5b96ad06167140ea96029bf1411940fe90cfe60070d7aa846",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_self_improvement_stage10.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_self_improvement_stage10"
+    },
+    {
+      "bound_sha256": "e20836f12b1c1709b47f52e1aabdd12a37666172bb0591847d210191e60d1a7d",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_self_improvement_stage10_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_self_improvement_stage10_mutations"
+    },
+    {
+      "content_sha256": "a0321b0412c8dd9f727facaf8aa21e78d4d23b0e249ae2c59397e678aabe4378",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/own_language_stage10.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "d84b092f09d37e7c82e9b225fc3773c0d964338a79cf31a16ed04f1b1738a270",
+      "kind": "local_disk",
+      "path": "dag/derivations/witnessed_difference/der_14900_self_improvement_stage10.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SELF-IMPROVEMENT-STAGE10-ADOPTION-GATE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-14900",
+  "incoming_edge_ids": [
+    "EDGE::DER-108::derives::DER-14900",
+    "EDGE::DER-13000::derives::DER-14900",
+    "EDGE::DER-14852::derives::DER-14900",
+    "EDGE::DER-17::derives::DER-14900",
+    "EDGE::DER-188::derives::DER-14900",
+    "EDGE::OWE-01::supplies_terms::DER-14900"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays held-out adoption gate chains, contract bridge, all five single-fault SHA-256 refusal receipts, 16-table Fin 2 diagonal census (0/16 self-certifying), and 256-pair update grid (3 accepted, 253 refused) with checked integer arithmetic and zero floats."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N12",
+    "N24",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/SelfUpdateAdoptionGate.lean (operational specification and structural obstruction on R7; imports InternalMetatheory, Reasoning.ClaimTerms, and WitnessedDifference.SwarmClaimLedgerContract; dependencies within propext and Quot.sound): defines EvalSnapshot, HeldOutEvalRecord, ValidSnapshot, AdoptUpdate, evaluateSelfUpdateGate, and AdoptChain anchored to a fixed external digest heldOutHash, establishing adoptUpdateBool_iff, evaluateSelfUpdateGate_accepted_iff, adoptUpdate_refl, adoptUpdate_trans, adoptChain_monotone_closed, adoptChain_zero_false_claims, record_toEvalSnapshot_valid_of_contracts, and five single-fault refusal theorems (hash mismatch, adaptive leakage, closed-count drop, nonzero false claims, nonzero unverified elevations), paired with unanchored diagonal self-certification negatives (diagonal_unanchored_self_cert_obstruction, unanchored_partial_certifier_unsound_or_refuses, unanchored_self_cert_rejected_by_gate) and executable finite censuses across all 16 Fin 2 -> Fin 2 -> Bool tables (0/16 self-certifying rows) and 256 snapshot pairs (3 accepted, 253 refused), replayed with checked integer arithmetic and SHA-256 refusal receipts in code/rust/src/spine/own_language_stage10.rs. Scope note: OWE-63, OWE-24, and OWE-25 stay open.",
+  "statement_sha256": "073997190b48c43964710fc9ed5a3962fe21ea5b647456bd87e6b8616dc02abb",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "held-out-digest-bound-self-update-adoption-and-unanchored-diagonal-control",
+      "role": "primary",
+      "statement_sha256": "073997190b48c43964710fc9ed5a3962fe21ea5b647456bd87e6b8616dc02abb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "held-out-digest-bound-self-update-adoption-and-unanchored-diagonal-control",
+      "role": "secondary",
+      "statement_sha256": "073997190b48c43964710fc9ed5a3962fe21ea5b647456bd87e6b8616dc02abb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "held-out-digest-bound-self-update-adoption-and-unanchored-diagonal-control",
+      "role": "secondary",
+      "statement_sha256": "073997190b48c43964710fc9ed5a3962fe21ea5b647456bd87e6b8616dc02abb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied validation predicates characterize the adoption gate and chain monotonicity. The unanchored comparison has a separate diagonal failure.",
+    "reviewed_statement_sha256": "073997190b48c43964710fc9ed5a3962fe21ea5b647456bd87e6b8616dc02abb",
+    "slug": "held-out-digest-bound-self-update-adoption-and-unanchored-diagonal-control",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Held-out-hash-bound self-update adoption gate, multi-step chain monotonicity, and unanchored diagonal self-certification obstruction on R7"
+}

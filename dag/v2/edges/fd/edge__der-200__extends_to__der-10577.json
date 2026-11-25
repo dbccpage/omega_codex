@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-200::extends_to::DER-10577",
+  "edge_terms_docs": [],
+  "from_id": "DER-200",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the pairwise obstruction beside the CHSH repair floor at DER-200.",
+  "note_sha256": "cb7b30a1b5c19db160b448f47932ae5b3d261e22ecbad70c0d98365d4701442a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10577"
+}

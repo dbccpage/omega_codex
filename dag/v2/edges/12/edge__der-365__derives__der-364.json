@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-365::derives::DER-364",
+  "edge_terms_docs": [],
+  "from_id": "DER-365",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "B2 adapters explicitly apply the five existing source count proofs after checked equality of the scalar and list representations.",
+  "note_sha256": "85afe1c6e71b408053e07773273831a0c491bedf8277e74e6875a39c290e9dca",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-364"
+}

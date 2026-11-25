@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-154::extends_to::DER-10538",
+  "edge_terms_docs": [],
+  "from_id": "DER-154",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the ledger status numerals beside the relational checks at DER-154.",
+  "note_sha256": "2d4b9ffd9e25bd102f1cf0ee3d8def414de9955a7c4c48ae68021bd524070995",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10538"
+}

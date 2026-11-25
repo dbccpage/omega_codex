@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "990b7a822be8d7503590434e2a5560d8a1da5eeb5d6119e1e548505327257396",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4001",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4001",
+  "incoming_edge_ids": [
+    "EDGE::DER-16601::extends_to::OWE-4001",
+    "EDGE::OWE-3000::supplies_terms::OWE-4001",
+    "EDGE::TFQ-0660::motivates_bridge::OWE-4001"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16601. Recovered claim (low value): Exhaustive 3->2 census: 324 (surjection, section, update) cases, 180 closed and 144 not; all criteria agree; 12x15=180 count argument. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md (sha256 1115f0d818ad), A1. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a7a1f098299d9b81232b0021b9e6b332884b299990a3a978bae950918f1a5138",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "census-of-three-to-two-report-closure",
+      "role": "primary",
+      "statement_sha256": "a7a1f098299d9b81232b0021b9e6b332884b299990a3a978bae950918f1a5138",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "census-of-three-to-two-report-closure",
+      "role": "secondary",
+      "statement_sha256": "a7a1f098299d9b81232b0021b9e6b332884b299990a3a978bae950918f1a5138",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16601",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "360ed74850fae431d05db279bf3fdcdb62d74c407a9ef1c291067355217de994"
+    },
+    "rationale": "There are twelve surjection-section choices, 27 updates, 180 closed cases and 144 nonclosed cases.",
+    "reviewed_statement_sha256": "a7a1f098299d9b81232b0021b9e6b332884b299990a3a978bae950918f1a5138",
+    "slug": "census-of-three-to-two-report-closure",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exhaustive 3->2 census: 324 (surjection, section, update) cases, 180 closed and 144 not; all criteria …"
+}

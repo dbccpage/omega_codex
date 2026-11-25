@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-800::derives::DER-802",
+  "edge_terms_docs": [],
+  "from_id": "DER-800",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Selecting one end recovers the oriented relation from the orbit.",
+  "note_sha256": "dbce6aae32714390dbd98f6564facd25c69946b928f042849fdf03dfb48cd093",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-802"
+}

@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-74",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-74 requires host/mechanism admissions supplied by OWE-04.",
+  "note_sha256": "78e223f5223ea23ec12c804aa12ed6dac4f44948b0a39851c8edb66a7ef56157",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M1_carrier_multiplicity"
+  ],
+  "to_id": "DER-74"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5f999dc735fb2541e9045e385963f8e8da5c009f61c54586b103ae50af8f7feb",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-a.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3238",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3238",
+  "incoming_edge_ids": [
+    "EDGE::DER-384::motivates_bridge::OWE-3238",
+    "EDGE::OWE-3000::supplies_terms::OWE-3238"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Chord defects give a group isomorphism G^E / im d -> G^(E minus T), [b] -> D_T b restricted to chords. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-a.answer.md (sha256 5f999dc735fb), A3 final proposition. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9df5031d541c6c869666f6783e5ec594e56516e17da5d42ac40bf4df767bae5c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "edge-coboundary-quotient-in-chord-coordinates",
+      "role": "primary",
+      "statement_sha256": "9df5031d541c6c869666f6783e5ec594e56516e17da5d42ac40bf4df767bae5c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "edge-coboundary-quotient-in-chord-coordinates",
+      "role": "secondary",
+      "statement_sha256": "9df5031d541c6c869666f6783e5ec594e56516e17da5d42ac40bf4df767bae5c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "edge-coboundary-quotient-in-chord-coordinates",
+      "role": "secondary",
+      "statement_sha256": "9df5031d541c6c869666f6783e5ec594e56516e17da5d42ac40bf4df767bae5c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fundamental chord defects vanish precisely on coboundaries. Arbitrary chord data with zero tree labels show surjectivity on the declared abelian coefficients.",
+    "reviewed_statement_sha256": "9df5031d541c6c869666f6783e5ec594e56516e17da5d42ac40bf4df767bae5c",
+    "slug": "edge-coboundary-quotient-in-chord-coordinates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Chord defects give a group isomorphism G^E / im d -> G^(E minus T), [b] -> D_T b restricted to chords."
+}

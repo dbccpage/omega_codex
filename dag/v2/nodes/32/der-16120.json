@@ -1,0 +1,124 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FiniteHostPrinciples.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FiniteHostPrinciples",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16120.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c61551b4c70742dc11cb622f13a7e5dd055776c0a76e3f5654dcd1dc54c58c9f",
+      "theorems": [
+        "finite_selection",
+        "finite_comprehension_iff_em",
+        "access_refl",
+        "access_trans",
+        "atom_monotone",
+        "fork_root_em_fails",
+        "fork_root_wlem_fails",
+        "fork_no_characteristic_bool",
+        "diagonal_untracked",
+        "diagonal_total_unique"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "868be2b4b6d5f3b4f140ce9fb1f4da093ec7b58257cf33833344d9d45b584fa0",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/finite_host_principles.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2e61af3f7cb9ab5355e2c04629a6d12d1c539c2a2cd582919a6338249465e6d7",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16120_finite_host_principles.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1522eee98a4e85750b5610d41d5b458036f93d63c9ccd4cae401d15f5ecd39b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16120_finite_host_principles.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "FINITE-HOST-PRINCIPLES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16120",
+  "incoming_edge_ids": [
+    "EDGE::DER-400::derives::DER-16120",
+    "EDGE::DER-402::derives::DER-16120",
+    "EDGE::OWE-01::supplies_terms::DER-16120"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16120::extends_to::OWE-200"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Finite-domain total relations admit sections without choice and finite Boolean comprehension is equivalent to EM. A propositional fork refutes EM and WLEM and has no persistent Boolean reading of its atom. With all classical predicates and computably tracked data functions, a diagonal total single-valued relation has no tracked Boolean section. The intended choice-free Lean 4 calculus still needs a sound interpretation in the relevant separating models. The Rust census builds one least-index section for every total relation on Fin n with n from 0 through 4, exhausts the three-world fork on access, atom monotonicity, root EM failure, root WLEM failure, and the absence of a persistent Boolean reading of the atom, and checks program indices 0 through 7, where no row is a tracked Boolean graph of the diagonal; that census does not show finite Boolean comprehension equivalent to excluded middle for every proposition and does not show the diagonal theorem for every program.",
+  "statement_sha256": "0c8418e1baa696171f857e91e632fbffebb1a96ec8123df6b7ba56119e114dec",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "finite-selection-boolean-comprehension-and-model-obstructions",
+      "role": "primary",
+      "statement_sha256": "0c8418e1baa696171f857e91e632fbffebb1a96ec8123df6b7ba56119e114dec",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "finite-selection-boolean-comprehension-and-model-obstructions",
+      "role": "secondary",
+      "statement_sha256": "0c8418e1baa696171f857e91e632fbffebb1a96ec8123df6b7ba56119e114dec",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "finite-selection-boolean-comprehension-and-model-obstructions",
+      "role": "secondary",
+      "statement_sha256": "0c8418e1baa696171f857e91e632fbffebb1a96ec8123df6b7ba56119e114dec",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Finite sections and comprehension have their stated constructive terms. A propositional fork and a tracked-function diagonal give different model controls.",
+    "reviewed_statement_sha256": "0c8418e1baa696171f857e91e632fbffebb1a96ec8123df6b7ba56119e114dec",
+    "slug": "finite-selection-boolean-comprehension-and-model-obstructions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite selection, finite Boolean comprehension and a propositional fork model"
+}

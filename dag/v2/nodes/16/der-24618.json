@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/Transport.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.Transport",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_5/Transport.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "328549b86da54e8adbe409b9f79b2865a15f27d4ed54644eaa8990fab9b42798",
+      "theorems": [
+        "odd_to_even"
+      ]
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7325faa7e55d87fd5d3391fbab8af8aa3fdf2960436f909a4c07d728e8181a04",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/AllDegreeCurvature.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4618",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24618",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24618"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24618::extends_to::OWE-4618"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If d preserves negatives and anticommutes with parity p, then p(a) = −a implies p(d(a)) = d(a). Applying negation twice cancels the sign.",
+  "statement_sha256": "097518826e19864bb22125b3e8eebd0dafc5ad61234f5aa454731208afaf4ddf",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "parity-anticommuting-differential-maps-odd-to-even",
+      "role": "primary",
+      "statement_sha256": "097518826e19864bb22125b3e8eebd0dafc5ad61234f5aa454731208afaf4ddf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "parity-anticommuting-differential-maps-odd-to-even",
+      "role": "secondary",
+      "statement_sha256": "097518826e19864bb22125b3e8eebd0dafc5ad61234f5aa454731208afaf4ddf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "When the differential preserves negatives and anticommutes with parity, the two signs cancel on the derivative of an odd input.",
+    "reviewed_statement_sha256": "097518826e19864bb22125b3e8eebd0dafc5ad61234f5aa454731208afaf4ddf",
+    "slug": "parity-anticommuting-differential-maps-odd-to-even",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If d preserves negatives and anticommutes with parity p, then p(a) = −a implies p(d(a)) = d(a)"
+}

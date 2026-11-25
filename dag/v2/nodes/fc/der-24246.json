@@ -1,0 +1,118 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/ProductRelations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.ProductRelations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/ProductRelations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "03d9093be412e993a40ea7f3eba880df8c7f82a02cb9e980399c9254f23da426",
+      "theorems": [
+        "relation_oracle"
+      ]
+    },
+    {
+      "bound_sha256": "b3a70ab41a115603fa881f74d1ffec748b457b5e75bfd3687a143c1f443dacff",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/src/bin/check_finite_product_fixtures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_finite_product_fixtures"
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "85f8fcc9965a87a96671bcc0a24744bd790c55b9c0a93284ec22948d03de8485",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s2/REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b69e9e6ebefd0e39d1536b708c5a9358b7e1ea1762b8e1cc5604be6e4ca39856",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fde85015f5a1a57ee3316a2268361627b57acf2ed3c71f9b816188954b684e37",
+      "kind": "local_disk",
+      "path": "code/rust/src/autop/autop_s2/tests/semantics.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4246",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24246",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24246"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24246::extends_to::OWE-4246"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On subsets of the four binary rows, selection, projection, count, sum and keyed minimum agree with an independent enumeration on all 16 inputs. Union and equijoin agree on all 256 ordered pairs.",
+  "statement_sha256": "54197c0a38e9306332dcc8dbc19cfbacc0dc711c2df10e60b4df71b44d6da0e2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "exhaustive-relational-query-and-aggregate-oracle",
+      "role": "primary",
+      "statement_sha256": "54197c0a38e9306332dcc8dbc19cfbacc0dc711c2df10e60b4df71b44d6da0e2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "exhaustive-relational-query-and-aggregate-oracle",
+      "role": "secondary",
+      "statement_sha256": "54197c0a38e9306332dcc8dbc19cfbacc0dc711c2df10e60b4df71b44d6da0e2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "exhaustive-relational-query-and-aggregate-oracle",
+      "role": "secondary",
+      "statement_sha256": "54197c0a38e9306332dcc8dbc19cfbacc0dc711c2df10e60b4df71b44d6da0e2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reference enumeration checks individual operations on all 16 finite relations and binary operations on all 256 ordered pairs.",
+    "reviewed_statement_sha256": "54197c0a38e9306332dcc8dbc19cfbacc0dc711c2df10e60b4df71b44d6da0e2",
+    "slug": "exhaustive-relational-query-and-aggregate-oracle",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exhaustive finite-relation oracle"
+}

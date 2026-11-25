@@ -1,0 +1,106 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/PairedCycleRepair.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.PairedCycleRepair",
+      "receipt_path": "dag/derivations/06_wdp/paired_cycle_repair/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "039b3584bb721e9301c5eea2ab44fdff171a0923b426e73fe27e61e02c5b29e7",
+      "theorems": [
+        "WitnessedDifference.PairedCycleRepair.paired_circulation_is_product",
+        "WitnessedDifference.PairedCycleRepair.paired_charge_is_product",
+        "WitnessedDifference.PairedCycleRepair.paired_weight_is_product",
+        "WitnessedDifference.PairedCycleRepair.matched_minimum_is_sum_of_products",
+        "WitnessedDifference.PairedCycleRepair.self_matched_minimum_is_capacity",
+        "WitnessedDifference.PairedCycleRepair.polarized_capacity_is_difference_of_attained_minima",
+        "WitnessedDifference.PairedCycleRepair.matching_changes_the_minimum"
+      ]
+    },
+    {
+      "bound_sha256": "769c7298dfa67d2f459e3207ad2dc4ee12a7f608da623f569af4a1aed12c7aa8",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_paired_cycle_repair.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_paired_cycle_repair"
+    },
+    {
+      "content_sha256": "2e47c0b75e65a57e1cea0bc041508bbf643b971d9a2f7d234c6a1180ab138a33",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/paired_cycle_repair/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PAIRED-CYCLE-REPAIR-MINIMA-AND-POLARIZATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9144",
+  "incoming_edge_ids": [
+    "EDGE::DER-9137::derives::DER-9144",
+    "EDGE::DER-9139::derives::DER-9144",
+    "EDGE::DER-9203::derives::DER-9144",
+    "EDGE::OWE-01::supplies_terms::DER-9144"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9144::derives::DER-9145",
+    "EDGE::DER-9144::derives::DER-9153",
+    "EDGE::DER-9144::motivates_bridge::IMG-03",
+    "EDGE::DER-9144::motivates_bridge::OWE-4056"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Build a directed cycle from the ordered edge pairs of two supplied weighted cycles, using product claims and the product of their lightest prices. Its signed circulation and exact minimum repair cost are the respective products. For a supplied matching, the shared-root minimum over all integer potentials is the sum of the matched products of minima. Self-matching gives the DER-9203 quadratic capacity. The self-matched minima of two stages' sum and difference differ by four times the real dot product of the scaled signed circulations. The two matchings in the fixture yield minima 4 and 0. The product operation and matching are inputs, and the complex lift stays open.",
+  "statement_sha256": "dbf6c039e3755fc14961f71f3c226e658fdbbc2a74ed8fa0480088d6dd9ce4fb",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "paired-cycle-minimum-products-and-real-polarization",
+      "role": "primary",
+      "statement_sha256": "dbf6c039e3755fc14961f71f3c226e658fdbbc2a74ed8fa0480088d6dd9ce4fb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "paired-cycle-minimum-products-and-real-polarization",
+      "role": "secondary",
+      "statement_sha256": "dbf6c039e3755fc14961f71f3c226e658fdbbc2a74ed8fa0480088d6dd9ce4fb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "paired-cycle-minimum-products-and-real-polarization",
+      "role": "secondary",
+      "statement_sha256": "dbf6c039e3755fc14961f71f3c226e658fdbbc2a74ed8fa0480088d6dd9ce4fb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified cycle product and matching realize products and matched sums of attained minima. Polarizing the signed charges gives the real dot-product law.",
+    "reviewed_statement_sha256": "dbf6c039e3755fc14961f71f3c226e658fdbbc2a74ed8fa0480088d6dd9ce4fb",
+    "slug": "paired-cycle-minimum-products-and-real-polarization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Real polarization from paired-cycle repair minima"
+}

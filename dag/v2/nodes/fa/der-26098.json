@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ArchiveFacts.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "54a2ba5c5beb09b727140c79077ad7331183cf7fc69044dbc97a32e55d112eba",
+      "theorems": [
+        "registered_stages"
+      ]
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "73cb69dee0a7f506e01e66ffa56def2dc869477dab7f277c21d8ba547db365e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-39.map.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-6098",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26098",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26098"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26098::extends_to::OWE-6098"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The pinned registry covers levels 0–100. All 202 digests match and all 1,033 fixture verdicts and refusal codes agree with their independently executed stage checkers.",
+  "statement_sha256": "86153a6983b1d90d1102e5e65ca748e821fe5582d5791dd2d118408a04bde7e0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "stage-checker-registry-and-fixture-audit",
+      "role": "primary",
+      "statement_sha256": "86153a6983b1d90d1102e5e65ca748e821fe5582d5791dd2d118408a04bde7e0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "stage-checker-registry-and-fixture-audit",
+      "role": "secondary",
+      "statement_sha256": "86153a6983b1d90d1102e5e65ca748e821fe5582d5791dd2d118408a04bde7e0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered package reports matching digests and independently executed outcomes. Lean checks the stage range and the two totals from the retained data.",
+    "reviewed_statement_sha256": "86153a6983b1d90d1102e5e65ca748e821fe5582d5791dd2d118408a04bde7e0",
+    "slug": "stage-checker-registry-and-fixture-audit",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "registry.json pins 101 stage checkers (levels 0..100) with clause codes, fixtures and sha256; all 202 …"
+}

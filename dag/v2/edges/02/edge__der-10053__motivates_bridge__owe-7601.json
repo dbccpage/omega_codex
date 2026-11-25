@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10053::motivates_bridge::OWE-7601",
+  "edge_terms_docs": [],
+  "from_id": "DER-10053",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The tower parser port replays the refusal of trailing content after one outer packet against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "dbf370483fbb471ab1bafc46fadae2e6e365f09675bcae5cd6b9806d175e3a85",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7601"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-157::motivates_bridge::DER-36073",
+  "edge_terms_docs": [],
+  "from_id": "DER-157",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6073 cites DER-157.",
+  "note_sha256": "1a8fd3b6d7cb17b7100267c561cc7d18ed3328122525af88d1906189bca2cd8d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36073"
+}

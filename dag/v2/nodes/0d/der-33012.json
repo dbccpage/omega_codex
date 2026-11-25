@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.RouteBridges",
+      "receipt_path": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f",
+      "theorems": [
+        "l1_to_l2_and_cross_fragment_route_composition"
+      ]
+    },
+    {
+      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent3/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "G2-A3-4419",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-33012",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-33012"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33012::extends_to::OWE-4419"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The squared-intensity expansion adds the two weights exactly iff twice the real cross term vanishes, equivalently the integer cross term is zero. On (1,1) the two Gram choices yield 2 and 3. For each of seven import indices there is a mask omitting just that index. This is independence of input flags in the finite gate.",
+  "statement_sha256": "00f7d441eae9fbff0da8fc74f04741e24b4f3ae543f28d246ed9a3c70111f88f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "intensity-cross-term-criterion-and-gram-choice-controls",
+      "role": "primary",
+      "statement_sha256": "00f7d441eae9fbff0da8fc74f04741e24b4f3ae543f28d246ed9a3c70111f88f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "intensity-cross-term-criterion-and-gram-choice-controls",
+      "role": "secondary",
+      "statement_sha256": "00f7d441eae9fbff0da8fc74f04741e24b4f3ae543f28d246ed9a3c70111f88f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The expansion adds the input intensities exactly when the cross term vanishes. The two Gram choices differ and the finite flag controls omit one index each.",
+    "reviewed_statement_sha256": "00f7d441eae9fbff0da8fc74f04741e24b4f3ae543f28d246ed9a3c70111f88f",
+    "slug": "intensity-cross-term-criterion-and-gram-choice-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Additivity, Gram choice and seven import flags"
+}

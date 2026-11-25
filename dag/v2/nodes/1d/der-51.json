@@ -1,0 +1,315 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Obstruction.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Obstruction",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346",
+      "theorems": [
+        "mk_repair",
+        "kappa_well_defined",
+        "kappa_mk",
+        "kappa_exact_sequence",
+        "closure_ratio_le_opnorm",
+        "closure_ratio_nonneg",
+        "closure_charge_le_opnorm_mul_phi",
+        "closure_ratio_bound_of_infimum",
+        "closure_ratio_signature",
+        "sumOver_add",
+        "sumOver_le",
+        "mul_le_weight_mul_qabs",
+        "dual_certificate_lower_bound",
+        "matching_certificate_is_optimal",
+        "tri_d1_d0",
+        "tri_dual_annihilates",
+        "tri_dual_bounded",
+        "tri_dual_pairing",
+        "tri_residual_lower_bound",
+        "tri_residual_at_witness",
+        "tri_closure_charge",
+        "tri_dual_linf",
+        "tri_closure_ratio",
+        "tri_d1_row",
+        "tri_d1_row_bounded",
+        "tri_d1_opbound",
+        "tri_d1_opnorm_least",
+        "filled_triangle_signature",
+        "observer_passivity_of_infimum",
+        "induced_observer_norm_largest_passive",
+        "observer_exact_class_stays_exact"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "bound_sha256": "c6b24491588fc9351495b9a3f45fc954481f845aedeb2e0778cfc88715234167",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_spanning_forest_phi1.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_spanning_forest_phi1"
+    },
+    {
+      "bound_sha256": "a421cb6ad1f796d0acdba9182741d585c3ac583e23796c9b0727cfeec5012d90",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lggr_cochain_recovery"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "49ae4257f453f305769724d35e4d96b6f794da5e83362cd0cc7b49049d438c19",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_51_wdp_obstruction_cohomology_and_weak_strong_duality.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dabbcf2278ace19a3e40f13d8ec324b84593a5eac7fe30d74c8c655f63f8a0a2",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "31940d7e3733b2a62a966efbd5e4d686e9688c1d68b20e0d3b9aeedfaec04644",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a6799e665b2963dd218d0ad526227e736423a3a21ab5d686b87a339475d95d45",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/source_claims.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f2ec960af0b872302c0aa9b40ec72c7a59682d2e42175532c8b9299fe5ff6c6c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "12eda10b871a235bae913068e52657cec6811a60778ac9c21aa6eb91aeed3ccb",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/inputs.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "18b9652804f24e66b5ef02d48b7a5bb8ed0cf6ff31021c41cddf4657ed378994",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/CochainRecovery.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9626e1b365979e99974fad2fc3c4f2645b64cbe3fed059a007f9fec235a93917",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalCycle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalForest.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d9cc68424c1298f401a3e06c09bb997b4fc5f718b849bf65b188b148a1ee8077",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1c1bdd61e569c29637a9be9c50ace2b903efdba63e154b18eed699b5302d7a99",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/Oracle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1d436c80fd6f68e376a3dab26678da8e1e54936ab14c5369d6a72b5565def719",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/summary.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity"
+  ],
+  "id": "DER-51",
+  "incoming_edge_ids": [
+    "EDGE::DER-13::derives::DER-51",
+    "EDGE::DER-30::derives::DER-51",
+    "EDGE::DER-38::derives::DER-51",
+    "EDGE::DER-48::derives::DER-51",
+    "EDGE::DER-50::derives::DER-51",
+    "EDGE::OWE-01::supplies_terms::DER-51",
+    "EDGE::OWE-03::supplies_terms::DER-51",
+    "EDGE::OWE-04::supplies_terms::DER-51"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-51::derives::DER-110",
+    "EDGE::DER-51::derives::DER-114",
+    "EDGE::DER-51::derives::DER-159",
+    "EDGE::DER-51::derives::DER-173",
+    "EDGE::DER-51::derives::DER-195",
+    "EDGE::DER-51::derives::DER-215",
+    "EDGE::DER-51::derives::DER-216",
+    "EDGE::DER-51::derives::DER-218",
+    "EDGE::DER-51::derives::DER-52",
+    "EDGE::DER-51::derives::DER-53",
+    "EDGE::DER-51::derives::DER-54",
+    "EDGE::DER-51::derives::DER-55",
+    "EDGE::DER-51::derives::DER-60",
+    "EDGE::DER-51::derives::DER-82",
+    "EDGE::DER-51::derives::DER-83",
+    "EDGE::DER-51::derives::DER-85",
+    "EDGE::DER-51::extends_to::DER-133",
+    "EDGE::DER-51::extends_to::DER-150",
+    "EDGE::DER-51::extends_to::DER-199",
+    "EDGE::DER-51::extends_to::DER-202",
+    "EDGE::DER-51::extends_to::DER-205",
+    "EDGE::DER-51::extends_to::DER-255",
+    "EDGE::DER-51::motivates_bridge::DER-36003",
+    "EDGE::DER-51::motivates_bridge::DER-36007",
+    "EDGE::DER-51::motivates_bridge::DER-36026",
+    "EDGE::DER-51::motivates_bridge::OWE-3084",
+    "EDGE::DER-51::motivates_bridge::OWE-3482",
+    "EDGE::DER-51::motivates_bridge::OWE-3490",
+    "EDGE::DER-51::motivates_bridge::OWE-3538",
+    "EDGE::DER-51::motivates_bridge::OWE-3641",
+    "EDGE::DER-51::motivates_bridge::OWE-4265",
+    "EDGE::DER-51::motivates_bridge::OWE-4266",
+    "EDGE::DER-51::motivates_bridge::OWE-4268",
+    "EDGE::DER-51::motivates_bridge::OWE-4269",
+    "EDGE::DER-51::motivates_bridge::OWE-4270",
+    "EDGE::DER-51::motivates_bridge::OWE-4271",
+    "EDGE::DER-51::motivates_bridge::OWE-4274",
+    "EDGE::DER-51::motivates_bridge::OWE-4275",
+    "EDGE::DER-51::motivates_bridge::OWE-4276",
+    "EDGE::DER-51::motivates_bridge::OWE-4277",
+    "EDGE::DER-51::motivates_bridge::OWE-4278",
+    "EDGE::DER-51::motivates_bridge::OWE-4279",
+    "EDGE::DER-51::motivates_bridge::OWE-4280",
+    "EDGE::DER-51::motivates_bridge::OWE-4282",
+    "EDGE::DER-51::motivates_bridge::OWE-4283",
+    "EDGE::DER-51::motivates_bridge::OWE-4284",
+    "EDGE::DER-51::motivates_bridge::OWE-4285",
+    "EDGE::DER-51::motivates_bridge::OWE-4287",
+    "EDGE::DER-51::motivates_bridge::OWE-4605",
+    "EDGE::DER-51::motivates_bridge::OWE-4606",
+    "EDGE::DER-51::motivates_bridge::OWE-4607",
+    "EDGE::DER-51::motivates_bridge::OWE-4608",
+    "EDGE::DER-51::motivates_bridge::OWE-4609",
+    "EDGE::DER-51::motivates_bridge::OWE-4610",
+    "EDGE::DER-51::motivates_bridge::OWE-4611",
+    "EDGE::DER-51::motivates_bridge::OWE-4612",
+    "EDGE::DER-51::motivates_bridge::OWE-4617",
+    "EDGE::DER-51::motivates_bridge::OWE-4836",
+    "EDGE::DER-51::motivates_bridge::OWE-4841",
+    "EDGE::DER-51::motivates_bridge::OWE-4860",
+    "EDGE::DER-51::motivates_bridge::OWE-6003",
+    "EDGE::DER-51::motivates_bridge::OWE-6005",
+    "EDGE::DER-51::motivates_bridge::OWE-6007",
+    "EDGE::DER-51::motivates_bridge::OWE-6021",
+    "EDGE::DER-51::motivates_bridge::OWE-6022",
+    "EDGE::DER-51::motivates_bridge::OWE-6026",
+    "EDGE::DER-51::motivates_bridge::OWE-6089",
+    "EDGE::DER-51::motivates_bridge::OWE-8000"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N27",
+    "N28",
+    "N29",
+    "N30",
+    "OQ-02"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/Obstruction.lean, constructs the Classical.choice-free Lean-core port of the WDP cohomological obstruction calculus: defines the repair equivalence relation Repair d0 and the repair quotient Q1 d0 = Quot (Repair d0), that is C^1 / im(d0) (mk_repair), shows that the closure map d1 descends to kappa : Q1 -> C2 under d1 o d0 = 0 (kappa_well_defined, kappa_mk), defines the first cohomology H1 as the subtype of Q1 on which kappa vanishes, and establishes via Quot.ind the exactness of 0 -> H1 -> Q1 -> im(d1) -> 0: the inclusion of H1 into Q1 is injective, its image is ker(kappa), a class has zero closure charge exactly when every representative is closed, and kappa maps onto im(d1) (kappa_exact_sequence), establishes cleared-denominator closure-ratio bounds, weak L1-Linfinity duality <z, phi - d0 u> <= ||z||_infty ||phi - d0 u||_1, and strong duality optimality of matching dual certificates (closure_ratio_le_opnorm, closure_ratio_nonneg, closure_charge_le_opnorm_mul_phi, closure_ratio_bound_of_infimum, closure_ratio_signature, sumOver_nil, sumOver_cons, sumOver_add, sumOver_le, mul_le_weight_mul_qabs, dual_certificate_lower_bound, matching_certificate_is_optimal), verifies the filled-triangle exactness, optimal dual witness z = (1, 1, -1) for triDefect = (1, 1, 0), minimum gauge residual Phi_1 = 2, operator norm ||d1||_{1->1} = 1, and induced passive observer norm (tri_d1_d0, tri_dual_annihilates, tri_dual_bounded, tri_dual_pairing, tri_residual_lower_bound, tri_residual_at_witness, tri_closure_charge, tri_dual_linf, tri_closure_ratio, tri_d1_row, tri_d1_row_bounded, tri_d1_opbound, tri_d1_opnorm_least, filled_triangle_signature, observer_passivity_of_infimum, induced_observer_norm_largest_passive, observer_exact_class_stays_exact). Exact LGGR C15/C16 recovery at ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c is recorded in dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json. Source-typed Lean bridges recover all triangle optimality and filled-triangle/budget conjuncts using the existing certificate inequality and d1 d0 = 0. LGGR h = (1,1,1) has optimum 1, distinct from the canonical triDefect = (1,1,0) optimum 2. The four-vertex closed/nonexact source witness is also recovered using nilpotence on its unfilled loop. Actual Lean axiom audits, exact source Rust comparison and original JSON fixtures are linked; no new solver, DAG node or retirement claim is introduced.",
+  "statement_sha256": "24ed5ec98eb21f1bfc2ea3aa3861beb257f1022bfeb8f3b823eda3be277f2a3a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "coboundary-descent-and-first-cohomology-exact-sequence",
+      "role": "primary",
+      "statement_sha256": "24ed5ec98eb21f1bfc2ea3aa3861beb257f1022bfeb8f3b823eda3be277f2a3a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "coboundary-descent-and-first-cohomology-exact-sequence",
+      "role": "secondary",
+      "statement_sha256": "24ed5ec98eb21f1bfc2ea3aa3861beb257f1022bfeb8f3b823eda3be277f2a3a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "coboundary-descent-and-first-cohomology-exact-sequence",
+      "role": "secondary",
+      "statement_sha256": "24ed5ec98eb21f1bfc2ea3aa3861beb257f1022bfeb8f3b823eda3be277f2a3a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The next coboundary descends to the repair quotient under zero adjacent composite. The cohomology subtype is exactly the kernel of the descended map.",
+    "reviewed_statement_sha256": "24ed5ec98eb21f1bfc2ea3aa3861beb257f1022bfeb8f3b823eda3be277f2a3a",
+    "slug": "coboundary-descent-and-first-cohomology-exact-sequence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed-Difference Repair Quotient Q^1 = C^1 / im(d0), First Cohomology H^1 = ker(kappa), Exact Sequence 0 -> H^1 -> Q^1 -> im(d1) -> 0, Weak/Strong L1-Linfinity Duality, and Filled-Triangle Operator Norm"
+}

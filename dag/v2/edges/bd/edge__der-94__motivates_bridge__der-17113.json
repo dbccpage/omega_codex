@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-94::motivates_bridge::DER-17113",
+  "edge_terms_docs": [],
+  "from_id": "DER-94",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The source of OWE-4940 cites DER-94. The theorem checks the recovered statement on its stated terms.",
+  "note_sha256": "f045123c7229ea45aacc56d9b14575b6acd1c8b869828a14d49998a0c58d1fee",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-17113"
+}

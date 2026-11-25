@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/BinaryReceiptControls.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.BinaryReceiptControls",
+      "receipt_path": "dag/derivations/integration/grade_one_receipts/BinaryReceiptControls.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7c7dfc49aef15e9f316efb74633daf2cf7b1d09fca6dc6dc04adac0ee1b9cd96",
+      "theorems": [
+        "full_reset_merges",
+        "swap_and_reset"
+      ]
+    },
+    {
+      "content_sha256": "4ae941492256d3a389702d7e033987c7d1e4d2fdb5749a4d1e7ddfe47d717119",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_receipts/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "GRADE-ONE-3963",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16788",
+  "incoming_edge_ids": [
+    "EDGE::DER-20::extends_to::DER-16788",
+    "EDGE::OWE-01::supplies_terms::DER-16788"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16788::extends_to::OWE-3963",
+    "EDGE::DER-16788::extends_to::OWE-3965"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Swapping preserves the XOR of two bits. A constant reset merges two histories requiring different answers and rules out an XOR decoder. Retaining the result bit supplies a decoder.",
+  "statement_sha256": "a19cd17a0350b0f9ebcf8dbcc58b3f6a9772cfc31ef7e02b2b8b8c5852b212e3",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "xor-swap-and-constant-reset-decoding-obstruction",
+      "role": "primary",
+      "statement_sha256": "a19cd17a0350b0f9ebcf8dbcc58b3f6a9772cfc31ef7e02b2b8b8c5852b212e3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "xor-swap-and-constant-reset-decoding-obstruction",
+      "role": "secondary",
+      "statement_sha256": "a19cd17a0350b0f9ebcf8dbcc58b3f6a9772cfc31ef7e02b2b8b8c5852b212e3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two-bit XOR survives swap. A constant reset merges histories with different XOR values. Retaining the XOR value permits decoding.",
+    "reviewed_statement_sha256": "a19cd17a0350b0f9ebcf8dbcc58b3f6a9772cfc31ef7e02b2b8b8c5852b212e3",
+    "slug": "xor-swap-and-constant-reset-decoding-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Swap and full reset of binary histories"
+}

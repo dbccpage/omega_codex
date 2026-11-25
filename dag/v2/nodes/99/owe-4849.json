@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f5ab181e19331fcfa21e5d021e92449a4c414788a36540c45056a1526eeb37c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4849",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4849",
+  "incoming_edge_ids": [
+    "EDGE::DER-24849::extends_to::OWE-4849",
+    "EDGE::OWE-3000::supplies_terms::OWE-4849"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4849::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Independent result at DER-24849. Original-host Lean bounds every later rational truncation of the atanh series. Rust replays the rational entropy endpoints and zero-mass case. The written integral argument gives 2/3<ln 2≤25/36, and a native real-logarithm correspondence remains open. Recovered claim (low value): Rational enclosure of -sum p ln p from the atanh series with a geometric tail bound (ln 2 in (2/3, 1)) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md (sha256 f5ab181e1933), row tfqm:finite_probability/entropy_exact.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a1c3f21d739d270d77530cf050a45b464f5c5f1a830714f56311df7089772a97",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "native-shannon-entropy-rational-tail-and-real-log-bridge",
+      "role": "primary",
+      "statement_sha256": "a1c3f21d739d270d77530cf050a45b464f5c5f1a830714f56311df7089772a97",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "native-shannon-entropy-rational-tail-and-real-log-bridge",
+      "role": "secondary",
+      "statement_sha256": "a1c3f21d739d270d77530cf050a45b464f5c5f1a830714f56311df7089772a97",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "native-shannon-entropy-rational-tail-and-real-log-bridge",
+      "role": "secondary",
+      "statement_sha256": "a1c3f21d739d270d77530cf050a45b464f5c5f1a830714f56311df7089772a97",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The open step is a native correspondence between the rational approximation and the real logarithm.",
+    "reviewed_statement_sha256": "a1c3f21d739d270d77530cf050a45b464f5c5f1a830714f56311df7089772a97",
+    "slug": "native-shannon-entropy-rational-tail-and-real-log-bridge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational enclosure of -sum p ln p from the atanh series with a geometric tail bound (ln 2 in (2/3, 1))"
+}

@@ -164,6 +164,7 @@ def resolve_paper_paths(paper_path_input: Path | str) -> Tuple[Path, Path]:
                     "_claim_ledger.md",
                     "_math_spine.md",
                     "readme.md",
+                    "references.md",
                     "review_scope.md",
                     "_supplement.md",
                     "supplement.md",

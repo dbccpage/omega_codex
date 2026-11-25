@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c762227592ce8a822767806fb94a0f9db10bdf298ee8494d8ac4c1c12bdff885",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c91fb62613d210d88a3a9971c9f25982b1297f2fb9a134f5dbcc98f6cb3a5330",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "RECORD-STATE-TO-AGGREGATE-TOTALS-MAP",
+  "defines_terms": [
+    "record_totals_map_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "record_totals_map_terms"
+  ],
+  "id": "OWE-35",
+  "incoming_edge_ids": [
+    "EDGE::DER-14202::extends_to::OWE-35",
+    "EDGE::DER-144::motivates_bridge::OWE-35",
+    "EDGE::DER-145::motivates_bridge::OWE-35"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-14202. In WitnessedDifference.SuccessionTranslationTotals, totals : FeedbackRecordCost.RSt -> AdmissionCount.Totals counts terms, Rel.r atom multiplicity, Rel.s atom multiplicity, and recorded leftover pairs across all RSt states (with zero well-formedness precondition), establishing totals_empty16, totals_potential, totals_mass, step16_to_totals_step across all five Step16 constructors (including identify), reach16_to_totals_run, owe35_totals_homomorphism, and rst_lower_and_mass_via_totals, while totals_step_oneTerm_identify_gap and totals_step_pair_fibre_gap show that aggregate Step does not reflect back to Step16 on reachable well-formed states. Source: H3V7N5QF@e38945d:lean4/Sixteenth/Step.lean and Cost.lean; WAVE3_REPORT.md section 8 (FeedbackRecordCost, FeedbackRecordReach).",
+  "statement_sha256": "231cd5e16302b61a98c371e2b67a7573de68d88ae149dce8295189755b098376",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "four-aggregate-totals-carry-every-feedback-record-step",
+      "role": "primary",
+      "statement_sha256": "231cd5e16302b61a98c371e2b67a7573de68d88ae149dce8295189755b098376",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "four-aggregate-totals-carry-every-feedback-record-step",
+      "role": "secondary",
+      "statement_sha256": "231cd5e16302b61a98c371e2b67a7573de68d88ae149dce8295189755b098376",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-14202",
+      "edge_note_sha256": "b994eec0141dfe96ea81f819045d9a2e756e46b7c222dc9083df0948e1f971b6",
+      "statement_sha256": "b56b761d93306c60d83a374bfe2e20184bc1fe927f66cc0962e0f320c0a8a646"
+    },
+    "rationale": "The all-state map gives forward step and reach transport and preserves the named potential and mass. The separate gaps exhibit failed reflection.",
+    "reviewed_statement_sha256": "231cd5e16302b61a98c371e2b67a7573de68d88ae149dce8295189755b098376",
+    "slug": "four-aggregate-totals-carry-every-feedback-record-step",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Map From the Leftover-Record State to Aggregate Totals Compatible With the Change Steps and Potential"
+}

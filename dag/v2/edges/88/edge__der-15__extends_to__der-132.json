@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15::extends_to::DER-132",
+  "edge_terms_docs": [],
+  "from_id": "DER-15",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "parent: the one-object fixed-pair criterion, extended to many objects with walks, forests and holonomy, without importing LocalGlobalObstruction.",
+  "note_sha256": "b4346f6e4e9856427c9157882551f06c11fca139619d311b3cc2dbd9ef27653a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-132"
+}

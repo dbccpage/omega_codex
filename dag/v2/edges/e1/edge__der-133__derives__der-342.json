@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-133::derives::DER-342",
+  "edge_terms_docs": [],
+  "from_id": "DER-133",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Specialize the declared graph, face criterion and vertex-potential construction to binary labels and a supplied mask of editable edges.",
+  "note_sha256": "7296a4bd216020fef7673aea48afc047b3a66516b4d4c6c278182a7764754204",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-342"
+}

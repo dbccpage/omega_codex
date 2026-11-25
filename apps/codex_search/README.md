@@ -4,6 +4,7 @@
 - **Target Audience:** Autonomous Agents, Swarms, and Human Researchers
 - **Cluster Capacity:** `18,306` indexed documents | `2.36 GB` indexed data | `0` attachment failures
 - **Epistemic Rule (`AuthorityEffect: None`):** Vector search results, retrieved Markdown snapshots, and `gpt-6.2-astra` syntheses serve strictly as candidate pointers. Every result holds only on declared `Terms` (`holds_on` / `supplies_terms`) and requires a passing host `Receipt` from Lean `4.33.0` (`lake build`) or Rust (`cargo test --offline`).
+- **Unified Gemini + PostgreSQL + FTS + Vector Workflow:** See [GEMINI_RESEARCH_MEMORY_WORKFLOW.md](GEMINI_RESEARCH_MEMORY_WORKFLOW.md) for the end-to-end operating playbook across PostgreSQL (`omega_memory.*`), SQLite FTS5 (`omega_memory.sqlite3`), `pgvector` / hosted vector stores, `atlas/archive/`, Lean/Rust source chunks, and Anomalon's Omega Engine.
 
 ---
 
@@ -107,7 +108,7 @@ python apps/codex_search/vector_store_workflow.py search `
 # 4. Search Theory of Finite Quantum Mechanics (tfqm)
 python apps/codex_search/vector_store_workflow.py search `
   --corpus tfqm `
-  --query "CHSH norm admission projector" `
+  --query "CHSH norm terms projector" `
   --max-results 5
 
 # 5. Search specific newly added relational corpus

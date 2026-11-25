@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/QuotientCensus.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.QuotientCensus",
+      "receipt_path": "dag/derivations/integration/next_thousand/QuotientCensus.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868",
+      "theorems": [
+        "triples_complete",
+        "tables_represent_all_maps",
+        "points_complete",
+        "bits_complete",
+        "cases_complete",
+        "cases_without_duplicates",
+        "exhaustive_counts",
+        "all_closure_criteria",
+        "reconstruction_commutation_counts",
+        "permutation_can_fail_closure",
+        "idempotence_without_section"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "FINITE-RECOVERY-16601",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16601",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::derives::DER-16601",
+    "EDGE::OWE-01::supplies_terms::DER-16601",
+    "EDGE::TFQ-0660::derives::DER-16601"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16601::extends_to::OWE-3998",
+    "EDGE::DER-16601::extends_to::OWE-4001",
+    "EDGE::DER-16601::extends_to::OWE-4009",
+    "EDGE::DER-16601::extends_to::OWE-4011"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every update on three labelled points has a unique triple of values. Twelve surjection-section choices and 27 updates give 324 distinct cases. Every section choice has 15 closed updates. Exactly 180 cases are closed and 144 fail closure. Decoder existence, fiber constancy and the section test agree and 72 cases commute with reconstruction, and 108 are closed and fail commutation. Swapping two states can destroy closure. On two points an idempotent reconstruction can fail the section test.",
+  "statement_sha256": "360ed74850fae431d05db279bf3fdcdb62d74c407a9ef1c291067355217de994",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "complete-three-state-quotient-and-commutation-census",
+      "role": "primary",
+      "statement_sha256": "360ed74850fae431d05db279bf3fdcdb62d74c407a9ef1c291067355217de994",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "complete-three-state-quotient-and-commutation-census",
+      "role": "secondary",
+      "statement_sha256": "360ed74850fae431d05db279bf3fdcdb62d74c407a9ef1c291067355217de994",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "complete-three-state-quotient-and-commutation-census",
+      "role": "secondary",
+      "statement_sha256": "360ed74850fae431d05db279bf3fdcdb62d74c407a9ef1c291067355217de994",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The 324 eligible surjection-section-update choices include 180 closed updates and 72 reconstruction-commuting updates. Separate controls fix the limits of closure and of idempotence.",
+    "reviewed_statement_sha256": "360ed74850fae431d05db279bf3fdcdb62d74c407a9ef1c291067355217de994",
+    "slug": "complete-three-state-quotient-and-commutation-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Complete three-state quotient and reconstruction census"
+}

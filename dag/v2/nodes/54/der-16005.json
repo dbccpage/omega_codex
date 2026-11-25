@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-C05-BOOLEAN-EVALUATOR-DEFECT-PARTITION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16005",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16005"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16005::derives::DER-16029",
+    "EDGE::DER-16005::derives::DER-16030",
+    "EDGE::DER-16005::extends_to::OWE-8107"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Delta_E = E_g - E_1 E_2 takes values in {-1, 0, 1}, and Delta_E = -1 (NGD, local green / global red) exactly at (E_1, E_2, E_g) = (1, 1, 0).",
+  "statement_sha256": "fb0da76f6856304cc57dd57de88f3355a27d2e5c8d817d08bcb182a007787b85",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "boolean-local-global-defect-partition",
+      "role": "primary",
+      "statement_sha256": "fb0da76f6856304cc57dd57de88f3355a27d2e5c8d817d08bcb182a007787b85",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "boolean-local-global-defect-partition",
+      "role": "secondary",
+      "statement_sha256": "fb0da76f6856304cc57dd57de88f3355a27d2e5c8d817d08bcb182a007787b85",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The three Boolean inputs determine the integer defect. Defect negative one occurs exactly when both local stages pass and the global one fails.",
+    "reviewed_statement_sha256": "fb0da76f6856304cc57dd57de88f3355a27d2e5c8d817d08bcb182a007787b85",
+    "slug": "boolean-local-global-defect-partition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Boolean evaluator defect partition"
+}

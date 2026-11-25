@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0626::extends_to::DER-209",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0626",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "factorization_iff_fiber_constancy and joint_report_equality_iff already carry the legacy side_recovery_iff and profile_recoverable_iff; this node adds the cardinality bound; cited, not imported.",
+  "note_sha256": "cf6eabea7b732e92b145f0adcf617b792547795926541410355490c625c080f4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-209"
+}

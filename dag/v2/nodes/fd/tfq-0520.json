@@ -1,0 +1,129 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch8.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch8",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch8_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "89ad84fa8533034199c972967603c6f1e9c96f52162dd7abf1d74e5147aa8fa0",
+      "theorems": [
+        "postnikov_preserves_pi0_refutes_sn_tower",
+        "sn_stage_and_postnikov_depth_independent",
+        "first_separation_cost_two_floor",
+        "first_separation_six_mu1_ties_and_two_mu2_unary_minima",
+        "edgewise_weighted_l1_scaling_and_disjoint_additivity",
+        "orbit_constant_weights_collapse_to_unweighted_l1",
+        "gs000_counterexamples_ce1_to_ce5",
+        "realify2x2_mul_and_transpose_hom",
+        "realify2x2_trace_and_hermitian_balance",
+        "closed_baseline_reading_l_and_f_tree_census",
+        "all_branches_terminate_iff_zero_cut_or_open"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5caee309753a650ef3a17a24607d40f56e28eb70f980ea1ebcc045715b58ca97",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0520_sn_postnikov_refusal.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a873603f0b0c3ee749ac94020c59476f3d2e6e0aca6e429a65c55d938a50e16d",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/genesis_and_sn.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "PGW-SN-POSTNIKOV-REFUSAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0520",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0520",
+    "EDGE::TFQ-0516::derives::TFQ-0520"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0381"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0516"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/genesis_and_sn.rs",
+    "stage": "06_wdp",
+    "uuid": "e3ff16d7-f5d8-5b58-983b-34d9b2631e2b"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0520::derives::TFQ-0381"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The sequence S(n) cannot be interpreted as the Postnikov truncation tower of a single topological space. Postnikov towers preserve $\\pi_0$; differing $\\pi_0$ between $S(0)$ and $S(1)$ refutes the Postnikov tower hypothesis.",
+  "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "component-count-obstructs-postnikov-tower",
+      "role": "primary",
+      "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "component-count-obstructs-postnikov-tower",
+      "role": "secondary",
+      "statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The incompatible component counts rule out a tower preserving pi0. The Lean model compares the supplied counts with an abstract preservation term.",
+    "reviewed_statement_sha256": "7ab652a28d3196222d0c5f5b85b4b4bbee771f20722ddea5c837834531438b44",
+    "slug": "component-count-obstructs-postnikov-tower",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sn Postnikov Refusal"
+}

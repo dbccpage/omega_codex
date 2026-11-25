@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4212",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4212",
+  "incoming_edge_ids": [
+    "EDGE::DER-197::motivates_bridge::OWE-4212",
+    "EDGE::OWE-3000::supplies_terms::OWE-4212"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): K4 residual 8 with weights 1,2,3,1,2,1 (brute force) Read in dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md (sha256 6e5908373af8), C19. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7a0956c7b05853948661454d9a2f8791ea17369ff1ac28aab84a9432da7ce27b",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "weighted-k4-cochain-repair-bounded-minimum",
+      "role": "primary",
+      "statement_sha256": "7a0956c7b05853948661454d9a2f8791ea17369ff1ac28aab84a9432da7ce27b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-k4-cochain-repair-bounded-minimum",
+      "role": "secondary",
+      "statement_sha256": "7a0956c7b05853948661454d9a2f8791ea17369ff1ac28aab84a9432da7ce27b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "weighted-k4-cochain-repair-bounded-minimum",
+      "role": "secondary",
+      "statement_sha256": "7a0956c7b05853948661454d9a2f8791ea17369ff1ac28aab84a9432da7ce27b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reported residual of eight is from a finite potential search on three free vertex values and the ordered weight tuple. The unit-weight comparison has a different value.",
+    "reviewed_statement_sha256": "7a0956c7b05853948661454d9a2f8791ea17369ff1ac28aab84a9432da7ce27b",
+    "slug": "weighted-k4-cochain-repair-bounded-minimum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "K4 residual 8 with weights 1,2,3,1,2,1 (brute force)"
+}

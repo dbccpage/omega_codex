@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3203",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3203",
+  "incoming_edge_ids": [
+    "EDGE::DER-103::motivates_bridge::OWE-3203",
+    "EDGE::DER-705::extends_to::OWE-3203",
+    "EDGE::OWE-3000::supplies_terms::OWE-3203"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): nimp_o_bl: O does not imply BL (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
+  "statement_sha256": "bc733e3ab688f97cc41fff50f128734e97d89fd2b83c901558f3bf85f16a5f10",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "one-way-edge-does-not-force-located-irreflexivity",
+      "role": "primary",
+      "statement_sha256": "bc733e3ab688f97cc41fff50f128734e97d89fd2b83c901558f3bf85f16a5f10",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "one-way-edge-does-not-force-located-irreflexivity",
+      "role": "secondary",
+      "statement_sha256": "bc733e3ab688f97cc41fff50f128734e97d89fd2b83c901558f3bf85f16a5f10",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-705",
+      "edge_note_sha256": "89ba3082cd13f1b22e93a85bc1cb9b9d569f0645a8a24ec92fd1d0e124e79fdc",
+      "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60"
+    },
+    "rationale": "The one-way model with a loop fails the irreflexivity required by the located reading.",
+    "reviewed_statement_sha256": "bc733e3ab688f97cc41fff50f128734e97d89fd2b83c901558f3bf85f16a5f10",
+    "slug": "one-way-edge-does-not-force-located-irreflexivity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "nimp_o_bl: O does not imply BL (countermodel; part of 18-cell O-reading census)."
+}

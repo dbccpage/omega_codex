@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16040::motivates_bridge::OWE-08",
+  "edge_terms_docs": [],
+  "from_id": "DER-16040",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The trace counterexample and overlapping allocation isolate the endogenous forcing that remains to be supplied.",
+  "note_sha256": "732822cb207ecbae7f2205df1729c134c390d25543662aa7ebb56e340df36f86",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-08"
+}

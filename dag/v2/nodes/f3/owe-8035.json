@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b2d21d5b7dee36d9befd5ee71f50979ea8b9b35473d956004e575ac3ce8a2025",
+      "kind": "local_disk",
+      "path": "dag/derivations/test_civ/der_10603_witness_independence.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CIV-01-FUEL-BOUND",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8035",
+  "incoming_edge_ids": [
+    "EDGE::DER-10603::motivates_bridge::OWE-8035",
+    "EDGE::OWE-01::supplies_terms::OWE-8035"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a civ of size n in CognitiveWarfare.TestCiv.WitnessIndependence, every observer that reach finds at some budget is found at budget n: every reachable origin has a path within n steps of this evaluator. DER-10603 states each count at the budget it uses (2 or 3); no Lean theorem checks this bound. The Rust crate test code/rust/src/cognitive_warfare/tests/witness_independence.rs checks it on all civs of 4 actors only, which leaves larger civs open.",
+  "statement_sha256": "b3be2405040b55ba55d6ce89a5d2e07b181d4c493a1883ba1f6083feb35cab35",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "finite-witness-reachability-fuel-bound",
+      "role": "primary",
+      "statement_sha256": "b3be2405040b55ba55d6ce89a5d2e07b181d4c493a1883ba1f6083feb35cab35",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-witness-reachability-fuel-bound",
+      "role": "secondary",
+      "statement_sha256": "b3be2405040b55ba55d6ce89a5d2e07b181d4c493a1883ba1f6083feb35cab35",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-witness-reachability-fuel-bound",
+      "role": "secondary",
+      "statement_sha256": "b3be2405040b55ba55d6ce89a5d2e07b181d4c493a1883ba1f6083feb35cab35",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On a static finite observation graph a reachable observer has a simple path. One terminal test after at most size minus one edges suffices. The registered Rust coverage is exhaustive for four actors and the all-size Lean statement remains owed.",
+    "reviewed_statement_sha256": "b3be2405040b55ba55d6ce89a5d2e07b181d4c493a1883ba1f6083feb35cab35",
+    "slug": "finite-witness-reachability-fuel-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Test civ: a step budget of size always suffices"
+}

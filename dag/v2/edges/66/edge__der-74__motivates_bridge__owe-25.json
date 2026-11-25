@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-74::motivates_bridge::OWE-25",
+  "edge_terms_docs": [],
+  "from_id": "DER-74",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The engine declaration module counts observables per rule and so gives E3 and E4 equal counts.",
+  "note_sha256": "f39f2f858818630b5401bc5978c473ea29c08d0067339493ce691b8f1b4df561",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-25"
+}

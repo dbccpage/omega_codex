@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "82bab9bca64cbc41f8d7edb8b95b5af6e8f95a7ea4ea0c0cc4f0998bebd850fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "COMP-STANDARD-P-NP-CLASS-EQUIVALENCE",
+  "defines_terms": [
+    "standard_complexity_class_equivalence"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "tm_cost_model_laws",
+    "standard_complexity_class_equivalence"
+  ],
+  "id": "OWE-62",
+  "incoming_edge_ids": [
+    "EDGE::DER-16224::extends_to::OWE-62",
+    "EDGE::DER-16232::extends_to::OWE-62",
+    "EDGE::DER-16233::extends_to::OWE-62",
+    "EDGE::DER-191::motivates_bridge::OWE-62",
+    "EDGE::OWE-54::supplies_terms::OWE-62"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-62::supplies_terms::OWE-51"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: with the Turing instance of the cost-model laws (OWE-54) in hand, two equivalences for every language L of binary words: InP of the Turing model holds for L exactly when L is in P in the standard sense (a deterministic Turing machine deciding L in time polynomial in the input length), and NP of the Turing model with its pairing holds for L exactly when L is in NP in the standard sense (a polynomial-time verifier with certificates of polynomial length). The second direction needs the witness encoding, polynomial pairing and projection, realisation of the verifier as a machine program, and uniformity (one machine for all input lengths). Adversarial test for any discharge: the same structure instantiated by fnModel of Computation.PolyTimeClasses (DER-191) meets every law while every decidable language is in InP (fnModel_PEqualsNP), so a discharge has to use properties of the Turing instance beyond the laws. Instantiating the CostModel structure does not discharge this node. Source: review of PR #41 (2026-11-11), ASK-01. Discharge: both equivalences as core Lean theorems for the Turing instance. Reconstruction: DER-16212 supplies an actual machine clock and size law. DER-16224 checks both class correspondences for the clean-output convention. Reconstruction: DER-16224 checks the following result. For each language of binary words, the P and NP predicates of the clean tape model agree in both directions with polynomially clocked finite tape deciders and verifiers in the same terminal convention. A deterministic clock recovers the program and the number of transitions. Reconstruction: DER-16232 checks the following result. Two data stacks and two presence masks represent the finite halves of an arbitrary binary tape. Each tape transition takes at most four stack instructions and preserves all caller stacks. Finite halting runs transfer with that bound. Reconstruction: DER-16233 checks the following result. A deterministic one-head binary tape decides each language by its final control state with unrestricted head position and work tape. Its polynomial time class agrees in both directions with InP of the clean cost model. The same equivalence holds for polynomially bounded witnesses and one uniform state-accepting verifier on paired words. A normalization compiler and the reverse state-based output tester provide the two directions.",
+  "statement_sha256": "fd532a6d57c6dc975af42fd6942ba5246d3910876263ac8ff50706c251dca5bc",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "turing-cost-classes-equivalent-to-standard-p-and-np",
+      "role": "primary",
+      "statement_sha256": "fd532a6d57c6dc975af42fd6942ba5246d3910876263ac8ff50706c251dca5bc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "turing-cost-classes-equivalent-to-standard-p-and-np",
+      "role": "secondary",
+      "statement_sha256": "fd532a6d57c6dc975af42fd6942ba5246d3910876263ac8ff50706c251dca5bc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The obligation compares the concrete cost-model predicates with positive polynomial clocks and ordinary finite-tape decision and verifier conventions, including one uniform machine.",
+    "reviewed_statement_sha256": "fd532a6d57c6dc975af42fd6942ba5246d3910876263ac8ff50706c251dca5bc",
+    "slug": "turing-cost-classes-equivalent-to-standard-p-and-np",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "InP and NP over the Turing cost model coincide with the standard classes P and NP"
+}

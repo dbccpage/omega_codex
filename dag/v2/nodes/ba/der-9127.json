@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/F2/IntervalDomain.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.F2.IntervalDomain",
+      "receipt_path": "dag/derivations/09_information/f2_interval_registration/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f50e51c9b34fab49276f57cecc89e5b67ed6d8f78a962b8b583366d438d50f16",
+      "theorems": [
+        "F2IntervalDomain.extend_agrees",
+        "F2IntervalDomain.small_increment_in_unit",
+        "F2IntervalDomain.restrict_derivative",
+        "F2IntervalDomain.derivative_of_extension",
+        "F2IntervalDomain.derivative_iff_extension",
+        "F2IntervalDomain.extension_independent",
+        "F2IntervalDomain.max_iff_extension",
+        "F2IntervalDomain.score_extension",
+        "F2IntervalDomain.activation_derivative",
+        "F2IntervalDomain.activation_interior_condition",
+        "F2IntervalDomain.id_extends",
+        "F2IntervalDomain.mag_extends",
+        "F2IntervalDomain.id_unit_derivative",
+        "F2IntervalDomain.peak_unit_maximum",
+        "F2IntervalDomain.peak_unit_balance",
+        "F2IntervalDomain.peak_unit_derivative",
+        "F2IntervalDomain.bowl_unit_stationary",
+        "F2IntervalDomain.bowl_unit_not_maximum",
+        "F2IntervalDomain.cusp_unit_maximum",
+        "F2IntervalDomain.cusp_unit_no_derivative",
+        "F2IntervalDomain.boundary_maximum_nonstationary",
+        "F2IntervalDomain.mag_no_derivative_zero",
+        "F2IntervalDomain.boundary_extension_counterexample",
+        "F2IntervalDomain.extensions_differ_outside"
+      ]
+    },
+    {
+      "bound_sha256": "8da5775c4a8f9552dd1ceb207dcaf17220d4c1eb83358e61b637b05d9108d629",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_f2_interval_domain.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_interval_domain.json",
+      "role": "rust_check",
+      "target": "test:test_f2_interval_domain"
+    },
+    {
+      "bound_sha256": "db0b0bb88ae58d09b1655c6ec95d3f821ea1fa1f0160fa9160cba36876cd3649",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_f2_registration.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_registration.json",
+      "role": "rust_check",
+      "target": "test:test_f2_registration"
+    },
+    {
+      "content_sha256": "941da3536aeea670fdfaefc3000478a91f39da70149081c41b61de650d09e89e",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/f2_interval_registration/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-F2-INTERVAL-DOMAIN",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9127",
+  "incoming_edge_ids": [
+    "EDGE::DER-9124::derives::DER-9127",
+    "EDGE::DER-9126::derives::DER-9127",
+    "EDGE::OWE-01::supplies_terms::DER-9127"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9127::derives::DER-9133",
+    "EDGE::DER-9127::derives::DER-9702",
+    "EDGE::DER-9127::motivates_bridge::OWE-4090",
+    "EDGE::DER-9127::motivates_bridge::OWE-4091"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Over a supplied decidably linearly ordered field, curves on the subtype [0,1] have a punctured domain derivative. At 0 < a < 1 this derivative is equivalent to the two-sided derivative of every agreeing total extension. For domain-differentiable C and D, S=C*(1-D) has derivative c*(1-D(a))-C(a)*d at interior a; a relative local maximum implies c*(1-D(a))=C(a)*d. The 24 named theorems include explicit extension and relative-maximum transport, rational peak, stationary minimum, cusp and endpoint controls. At zero, x and absolute value agree on the interval but disagree in two-sided differentiability. This registers the reviewed scoped proof without changing it. A constructed real carrier and native derivative/topology compatibility remain open; complete_f2_import and LGGR deletion eligibility remain false.",
+  "statement_sha256": "904e014fc7f28c3429843a7adcb1a745c533ae11a3dd8674ca070b17b563c656",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "interior-domain-derivative-agrees-with-total-extensions",
+      "role": "primary",
+      "statement_sha256": "904e014fc7f28c3429843a7adcb1a745c533ae11a3dd8674ca070b17b563c656",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "interior-domain-derivative-agrees-with-total-extensions",
+      "role": "secondary",
+      "statement_sha256": "904e014fc7f28c3429843a7adcb1a745c533ae11a3dd8674ca070b17b563c656",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "interior-domain-derivative-agrees-with-total-extensions",
+      "role": "secondary",
+      "statement_sha256": "904e014fc7f28c3429843a7adcb1a745c533ae11a3dd8674ca070b17b563c656",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the closed unit interval, interiority turns agreement on the subtype into derivative equivalence with agreeing total extensions. The endpoint pair controls the restriction.",
+    "reviewed_statement_sha256": "904e014fc7f28c3429843a7adcb1a745c533ae11a3dd8674ca070b17b563c656",
+    "slug": "interior-domain-derivative-agrees-with-total-extensions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR F2: interval curves and extension-independent interior derivatives"
+}

@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "22ccd948d23dbe59afa05259b8e71863326764ff6a8f69408618ff0151bb5461",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4686",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4686",
+  "incoming_edge_ids": [
+    "EDGE::DER-24686::extends_to::OWE-4686",
+    "EDGE::OWE-3000::supplies_terms::OWE-4686",
+    "EDGE::TFQ-0594::motivates_bridge::OWE-4686"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24686. Recovered claim (low value): Census of 81 integer 2x2 matrices over {-1,0,1}: 100 admitted (matrix,partition) pairs, 62 refused; constant block sums need not imply equal rows with signed entries Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md (sha256 22ccd948d23d), row wdp_ch17_semiring_classification.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ac62363204e8e6ae26dade524578d0ac2c95e4bf526ed90b868f5501f5071456",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "signed-matrix-and-partition-census",
+      "role": "primary",
+      "statement_sha256": "ac62363204e8e6ae26dade524578d0ac2c95e4bf526ed90b868f5501f5071456",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "signed-matrix-and-partition-census",
+      "role": "secondary",
+      "statement_sha256": "ac62363204e8e6ae26dade524578d0ac2c95e4bf526ed90b868f5501f5071456",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24686",
+    "rationale": "Inherited subject classification from discharged source DER-24686.",
+    "reviewed_statement_sha256": "ac62363204e8e6ae26dade524578d0ac2c95e4bf526ed90b868f5501f5071456",
+    "slug": "signed-matrix-and-partition-census",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Census of 81 integer 2x2 matrices over {-1,0,1}: 100 admitted (matrix,partition) pairs, 62 refused; …"
+}

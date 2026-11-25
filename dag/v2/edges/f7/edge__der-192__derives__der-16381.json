@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-192::derives::DER-16381",
+  "edge_terms_docs": [],
+  "from_id": "DER-192",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuses the component root construction.",
+  "note_sha256": "1fcd175141d4b8e07ab19bd9ef009ea3c34c2262fdd7683ee3d66d551b1b3601",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16381"
+}

@@ -1,0 +1,116 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/BlackHoles/HappyMincut.lean",
+      "kind": "lean_decl",
+      "module": "BlackHoles.HappyMincut",
+      "receipt_path": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_mincut_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1749175ca39ae547bd8ce440a92d2cd159b0c99fa5570248e42a4b4d2384e0ad",
+      "theorems": [
+        "boundary_stabilizer_commutes_and_full_rank_20",
+        "happy_patch_380_intervals_entropy_vs_mincut"
+      ]
+    },
+    {
+      "bound_sha256": "02aa052eba31fabcc893e0908d55ff6933a3e277a83e6fbd811fed743d1118b1",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_happy_mincut.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_happy_mincut"
+    },
+    {
+      "bound_sha256": "af574f11f6c82aa10baff9ee716a81f40f9efb9c75b33863275ae6c21ea1a29a",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_happy_mincut_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_happy_mincut_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_happy_mincut_mutations"
+    },
+    {
+      "content_sha256": "d3ed34715e450ae6ec3b23944704cf15f42fc3eab5b8ea6d2642c8bfe8973a1b",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/happy_mincut.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "b6e25ad4669c8898b7f1533df4f848df3789a7ab633b713870c90deca219ea80",
+      "kind": "local_disk",
+      "path": "dag/derivations/12_black_holes/der_12801_happy_mincut.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "HAPPY-PATCH-ENTROPY-VS-MINCUT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12801",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-12801"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module writes Paulis as words over I, X, Z, Y instead of 40-bit masks, generates the pentagon group from the five-qubit code, computes entropy from both sides of each interval, and finds the min cut by exhaustive search over the 64 side assignments of the six tensors rather than by the closed formula of the Lean file."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12801::derives::DER-15009",
+    "EDGE::DER-12801::derives::DER-15040",
+    "EDGE::DER-12801::derives::DER-15041",
+    "EDGE::DER-12801::derives::DER-15042"
+  ],
+  "research_map_refs": [
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/BlackHoles/HappyMincut.lean (core only, no imports, axiom propext only; moved unchanged from TFQM lean4/FrontierHappyMincut.lean at theory_of_finite_quantum_mechanics@d289fd1, node ADS-HAPPY-ENTROPY-MINCUT-TARGET; Milestone 8 sub-derivation 8.3). Terms: one central pentagon joined along its 5 edges to five outer pentagons, each a copy of the five-qubit code with its bulk leg in |0_L>; entropy of a boundary interval A as rank(G restricted to A) - |A| over GF(2), a formula for stabilizer states taken from the literature and not derived here; min cut as the least number of bonds separating A from its complement in the six-node star graph. By decide: the 20 boundary generators commute and have rank 20; of the 380 contiguous intervals, 340 have entropy equal to min cut, 40 have entropy one below min cut, and none is above. Rust rebuilds the patch from Pauli words, checks every operator of the patch against the 32-element group of one pentagon, checks entropy against the entropy of the complement, finds the min cut by search over all 64 side assignments, and reproduces 340 and 40; the deficits have lengths 8 to 12 and fall 8 per outer block. Five statement mutations fail to compile. The deficits are kept as controls: this is not an equality for every interval. The continuum RT formula stays imported and the toy-to-duality bridge stays open; nothing is claimed for larger patches.",
+  "statement_sha256": "d6e2a5a474e776b29a0812985b0d643eec1fa82a86fa263dd44c016c9f0c987f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81T35",
+      "key": "holography",
+      "label": "Correspondence, duality, holography (AdS/CFT, gauge/gravity, etc.)",
+      "review_slug": "entropy-and-minimum-cut-census-on-one-20-qubit-happy-patch",
+      "role": "primary",
+      "statement_sha256": "d6e2a5a474e776b29a0812985b0d643eec1fa82a86fa263dd44c016c9f0c987f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "entropy-and-minimum-cut-census-on-one-20-qubit-happy-patch",
+      "role": "secondary",
+      "statement_sha256": "d6e2a5a474e776b29a0812985b0d643eec1fa82a86fa263dd44c016c9f0c987f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "entropy-and-minimum-cut-census-on-one-20-qubit-happy-patch",
+      "role": "secondary",
+      "statement_sha256": "d6e2a5a474e776b29a0812985b0d643eec1fa82a86fa263dd44c016c9f0c987f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Under the supplied stabilizer entropy formula and six-pentagon patch, 340 interval values agree with minimum cut and 40 have a unit deficit.",
+    "reviewed_statement_sha256": "d6e2a5a474e776b29a0812985b0d643eec1fa82a86fa263dd44c016c9f0c987f",
+    "slug": "entropy-and-minimum-cut-census-on-one-20-qubit-happy-patch",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Entropy versus minimal cut on one 20-qubit HaPPY patch: 340 equalities, 40 deficits of one, never above"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "adf382262d1a0c70c71b30f8f01a0d4d8b6621ecd82639feb25e460e3f9add48",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "02c28ffc15f6669aa5572c883c6c52647309b1feadb1c3619b32ebd92331c7de",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/marked_graph_obligations.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "TAW-LEIBNIZIAN-GRAPH-NOT-CONNECTED",
+  "defines_terms": [
+    "marked_neighbourhood_graph_not_connected"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "marked_neighbourhood_graph_not_connected"
+  ],
+  "id": "OWE-113",
+  "incoming_edge_ids": [
+    "EDGE::DER-16041::extends_to::OWE-113",
+    "EDGE::DER-332::motivates_bridge::OWE-113"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N30",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16041. Component isomorphisms at radius n−1 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph.",
+  "statement_sha256": "ae3a2717127a1c6f1fc803ab07a2aa556ff141556e115f9f4a327d0a67b8265e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "finite-graph-asymmetry-iff-marked-balls-disagree",
+      "role": "primary",
+      "statement_sha256": "ae3a2717127a1c6f1fc803ab07a2aa556ff141556e115f9f4a327d0a67b8265e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "finite-graph-asymmetry-iff-marked-balls-disagree",
+      "role": "secondary",
+      "statement_sha256": "ae3a2717127a1c6f1fc803ab07a2aa556ff141556e115f9f4a327d0a67b8265e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "At the large radius a component isomorphism extends to a graph automorphism by the declared patch. This gives equivalence of graph rigidity and the stated vertex separation.",
+    "reviewed_statement_sha256": "ae3a2717127a1c6f1fc803ab07a2aa556ff141556e115f9f4a327d0a67b8265e",
+    "slug": "finite-graph-asymmetry-iff-marked-balls-disagree",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Marked-neighbourhood graph model: told apart iff no symmetry, for graphs that are not connected"
+}

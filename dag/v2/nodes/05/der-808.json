@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/Research/UnnamedStructure/C4/HalfExchangeExtension.lean",
+      "kind": "lean_decl",
+      "module": "Research.UnnamedStructure.C4.HalfExchangeExtension",
+      "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_HalfExchangeExtension.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e94576e9b020c9f98569d87ff42372826b77c05bfafcf9f07a2db23b6e3df78f",
+      "theorems": [
+        "half_exchange_on_four",
+        "retraction_loses_imaginary_coherence"
+      ]
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2170672d61fc518b53d63f89845d391a504a3b012b3b9a0941eeaff22ab2e966",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "U0-HALF-EXCHANGE-EXTENSION",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "U0_free_single_orbit"
+  ],
+  "id": "DER-808",
+  "incoming_edge_ids": [
+    "EDGE::DER-807::derives::DER-808",
+    "EDGE::OWE-01::supplies_terms::DER-808",
+    "EDGE::OWE-203::supplies_terms::DER-808"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N05",
+    "N20",
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every supplied U0 admits a four-place set-map half-exchange extension, attaining the cardinality lower bound in DER-807. Every retraction onto the included diagonal in the declared finite state model loses some imaginary coherence distinction. The retraction target and inclusion are fixed.",
+  "statement_sha256": "9b33380443c61e4c3225d3e3a56a36a0fae6d30a4c8da399ffbd17ad9968a7d8",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "four-place-half-exchange-and-coherence-loss",
+      "role": "primary",
+      "statement_sha256": "9b33380443c61e4c3225d3e3a56a36a0fae6d30a4c8da399ffbd17ad9968a7d8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "four-place-half-exchange-and-coherence-loss",
+      "role": "secondary",
+      "statement_sha256": "9b33380443c61e4c3225d3e3a56a36a0fae6d30a4c8da399ffbd17ad9968a7d8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "four-place-half-exchange-and-coherence-loss",
+      "role": "secondary",
+      "statement_sha256": "9b33380443c61e4c3225d3e3a56a36a0fae6d30a4c8da399ffbd17ad9968a7d8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The extension attains the four-place set-map bound for a supplied orbit. The separate finite matrix retraction loses a distinction in imaginary coherence.",
+    "reviewed_statement_sha256": "9b33380443c61e4c3225d3e3a56a36a0fae6d30a4c8da399ffbd17ad9968a7d8",
+    "slug": "four-place-half-exchange-and-coherence-loss",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Four Places Attain Half-Exchange and Diagonal Retractions Lose Coherence"
+}

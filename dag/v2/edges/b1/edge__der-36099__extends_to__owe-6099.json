@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-36099::extends_to::OWE-6099",
+  "edge_terms_docs": [],
+  "from_id": "DER-36099",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Establishes the stronger caller-bound child proposal and refusal contract.",
+  "note_sha256": "0ca5ee61849361abed4368be27a5ea4e7f3d0399e2d553ef92f6a3241e0f6e62",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-6099"
+}

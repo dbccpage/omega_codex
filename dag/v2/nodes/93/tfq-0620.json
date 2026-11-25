@@ -1,0 +1,122 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Interference.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Interference",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_interference_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "98eb1f42ef6b2699fe57ef1b65025aba15b3033d7406db61a7933e905ff600fd",
+      "theorems": [
+        "sorkin_I2_cross",
+        "sorkin_I3_biadditive"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e269f6ac38a198d5f66fcdb1d7b566d5fe2f7c75dd217a55b99682f7124f6b23",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "75b48b3b5fdbed5f3d4ca2bc9fae6bce2cf5f7061371869078ad022bf6cc4007",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-QS06-INTERFERENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0620",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0620",
+    "EDGE::TFQ-0619::derives::TFQ-0620"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0621"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0619"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
+    "stage": "06_wdp",
+    "uuid": "e07825b0-673c-5407-9d3d-b0bc3a2ee05b"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0620::derives::TFQ-0621",
+    "EDGE::TFQ-0620::motivates_bridge::OWE-3513",
+    "EDGE::TFQ-0620::motivates_bridge::OWE-4851"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp qs06 higher order interference born rule difference formalizes exact relations verified by Lean theorems sorkin_I2_cross, sorkin_I3_biadditive over declared finite carriers.",
+  "statement_sha256": "45601c7f12c8771b8dda8819712e1d79210f7dbf992decba7dbf0267a0a2e5d4",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "second-and-third-order-interference-in-biadditive-model",
+      "role": "primary",
+      "statement_sha256": "45601c7f12c8771b8dda8819712e1d79210f7dbf992decba7dbf0267a0a2e5d4",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "second-and-third-order-interference-in-biadditive-model",
+      "role": "secondary",
+      "statement_sha256": "45601c7f12c8771b8dda8819712e1d79210f7dbf992decba7dbf0267a0a2e5d4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The second-order expression gives the cross term and the third-order expression cancels on the biadditive terms.",
+    "reviewed_statement_sha256": "45601c7f12c8771b8dda8819712e1d79210f7dbf992decba7dbf0267a0a2e5d4",
+    "slug": "second-and-third-order-interference-in-biadditive-model",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Qs06 Higher Order Interference Born Rule Difference"
+}

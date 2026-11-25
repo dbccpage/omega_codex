@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-24::extends_to::DER-209",
+  "edge_terms_docs": [],
+  "from_id": "DER-24",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "classCount4_le bounds the class count by the carrier size on a Nat prefix (Regime4 use via regimeClassCount4_le) and states no decodable-encoding floor; code_count_le_of_decoder states that floor on any finite list carrier; cited, not imported.",
+  "note_sha256": "4c46e386016c221a7c7aa56fd50d52f9f2dd985d2bdefd54bded42198f646cc1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-209"
+}

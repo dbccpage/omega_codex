@@ -1,0 +1,119 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CheapPhases/SymplecticPresentation.lean",
+      "kind": "lean_decl",
+      "module": "CheapPhases.SymplecticPresentation",
+      "receipt_path": "dag/derivations/10_finite_qm_core/cheap_phases/symplectic_presentation/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cff38ecccf8bc9c3928bd4bfef5dee234157fee6e4f720003bd27fb757a577d5",
+      "theorems": [
+        "one_conj_signed_pauli",
+        "sp2_card",
+        "one_image_symplectic",
+        "one_image_card",
+        "one_fibres_four",
+        "one_kernel_is_pauli",
+        "one_faithful_with_signs",
+        "two_gate_images",
+        "omega_alt_symm",
+        "sp4_card",
+        "two_generated_card",
+        "two_generated_symplectic",
+        "two_without_cz"
+      ]
+    },
+    {
+      "bound_sha256": "87cc2e324c63bcbb3c798b71f6c3602f066fd2d84c6391735d96bba288dabb16",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_cheap_phases.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cheap_phases"
+    },
+    {
+      "bound_sha256": "1c367459f93b16b67ae5d85e666f27718a53f2132c366e35e844c18c966a9f28",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cheap_phases_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_cheap_phases_mutations"
+    },
+    {
+      "content_sha256": "9160087a8cf9417740412c2fb074174a580952698ca614d8daa9a121468ec5e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/cheap_phases/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CHEAP-PHASES-SYMPLECTIC-PRESENTATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9821",
+  "incoming_edge_ids": [
+    "EDGE::DER-9820::derives::DER-9821",
+    "EDGE::OWE-01::supplies_terms::DER-9821"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "legacy_source_record": {
+    "rust_correspondence": "Counts Sp(2, F2) and Sp(4, F2) by brute force and regenerates the 720 and 36 closures from the five columns."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9821::derives::DER-9822"
+  ],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/CheapPhases/SymplecticPresentation.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Each of the 24 classes of DER-9820 conjugates X and Z to signed Paulis; the induced F2 map is one of the 6 symplectic 2x2 matrices, each hit by exactly 4 classes, the classes of I, X, Y, Z act trivially, and the map with signs is faithful (24 = 4 x 6). For two registers the dense 4x4 matrices of V and P on each register and the controlled sign conjugate the Pauli generators to the stated F2 columns; exactly 720 of the 65536 F2 4x4 matrices reproduce the form on every basis pair i < j, and the form is alternating and symmetric on the 16 vectors, so these 720 are exactly the symplectic matrices (the count cuts a branch at the first failing pair), and the five images generate all 720 (36 without the controlled sign). Known results (the Clifford group mod Paulis is Sp(2n, F2)); no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
+  "statement_sha256": "ee2e4fbfdc39e21646f424dd2af97df00216948ce0fc92554e2e85c4ee6a9ac6",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15A66",
+      "key": "clifford-algebra",
+      "label": "Clifford algebras, spinors",
+      "review_slug": "one-qubit-signed-pauli-action-and-six-symplectic-images",
+      "role": "primary",
+      "statement_sha256": "ee2e4fbfdc39e21646f424dd2af97df00216948ce0fc92554e2e85c4ee6a9ac6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "one-qubit-signed-pauli-action-and-six-symplectic-images",
+      "role": "secondary",
+      "statement_sha256": "ee2e4fbfdc39e21646f424dd2af97df00216948ce0fc92554e2e85c4ee6a9ac6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "one-qubit-signed-pauli-action-and-six-symplectic-images",
+      "role": "secondary",
+      "statement_sha256": "ee2e4fbfdc39e21646f424dd2af97df00216948ce0fc92554e2e85c4ee6a9ac6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The 24 classes act on the signed Pauli generators. The six indicated symplectic maps each have four preimages, and retaining signs gives faithfulness on the supplied terms.",
+    "reviewed_statement_sha256": "ee2e4fbfdc39e21646f424dd2af97df00216948ce0fc92554e2e85c4ee6a9ac6",
+    "slug": "one-qubit-signed-pauli-action-and-six-symplectic-images",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Conjugation by the cheap gates is a symplectic F2 map plus signs (24 = 4 x 6; all 720 of Sp(4, F2))"
+}

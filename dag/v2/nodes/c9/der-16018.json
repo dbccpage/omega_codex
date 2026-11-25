@@ -1,0 +1,75 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-C18-OPEN-CHAINS-ARE-EXACT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16018",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16018"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A streamed acyclic (tree) family of 1-cochains has zero circulation and is a coboundary.",
+  "statement_sha256": "d1c7e84f4c08e34ccdff34198c19d795f736177c014a69df3125d560406098e4",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "acyclic-cochain-potential-construction",
+      "role": "primary",
+      "statement_sha256": "d1c7e84f4c08e34ccdff34198c19d795f736177c014a69df3125d560406098e4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "acyclic-cochain-potential-construction",
+      "role": "secondary",
+      "statement_sha256": "d1c7e84f4c08e34ccdff34198c19d795f736177c014a69df3125d560406098e4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Rootwise propagation of signed edge increments constructs a potential on an acyclic graph, so its listed edge data are exact.",
+    "reviewed_statement_sha256": "d1c7e84f4c08e34ccdff34198c19d795f736177c014a69df3125d560406098e4",
+    "slug": "acyclic-cochain-potential-construction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Open chains are exact"
+}

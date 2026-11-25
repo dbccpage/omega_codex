@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6239",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6239",
+  "incoming_edge_ids": [
+    "EDGE::DER-125::motivates_bridge::OWE-6239",
+    "EDGE::OWE-3000::supplies_terms::OWE-6239"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Budget loop and license loop both return genesis to genesis, yet no cell relates them: cells are finer than parallelism. Legacy source: research/native_structure/lean/ResearchNativeStructure/Cells.lean:parallel_not_cell. Listed in the legacy claim map legacy_2026-11-09/L57-research-13.map.json as L57-research-13/ns-parallel-not-cell; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4c4f0340e775192d82cd6690ed6184c3ddc1461926f433f33d4fd26766e25770",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "parallel-genesis-loops-with-no-swap-cell",
+      "role": "primary",
+      "statement_sha256": "4c4f0340e775192d82cd6690ed6184c3ddc1461926f433f33d4fd26766e25770",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "parallel-genesis-loops-with-no-swap-cell",
+      "role": "secondary",
+      "statement_sha256": "4c4f0340e775192d82cd6690ed6184c3ddc1461926f433f33d4fd26766e25770",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The budget and license paths have the same endpoints on the stated carrier. The declared swap-cell relation distinguishes them.",
+    "reviewed_statement_sha256": "4c4f0340e775192d82cd6690ed6184c3ddc1461926f433f33d4fd26766e25770",
+    "slug": "parallel-genesis-loops-with-no-swap-cell",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Budget loop and license loop both return genesis to genesis, yet no cell relates them: cells are finer …"
+}

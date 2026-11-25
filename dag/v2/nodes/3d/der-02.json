@@ -1,0 +1,190 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/TorsorAndOperations.lean",
+      "kind": "lean_decl",
+      "module": "TorsorAndOperations",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+      "theorems": [
+        "offdiag_nonempty_iff",
+        "D2_initial_pointed",
+        "D2_preserve_iff_id",
+        "D2_automorphism_trivial",
+        "S2_automorphism_iff",
+        "c2Mul_assoc",
+        "c2Mul_id_left",
+        "c2Mul_id_right",
+        "c2Mul_self_inv",
+        "singleton_action_trivial",
+        "c2_collapse_homomorphism",
+        "c2_faithful_injective",
+        "c2Act_id",
+        "c2Act_mul",
+        "c2Act_faithful",
+        "c2Act_free",
+        "c2Act_transitive",
+        "c2Displacement_spec",
+        "c2Displacement_unique",
+        "c2Displacement_swap_invariant",
+        "c2Displacement_nonid_iff_S2",
+        "irred_empty_iff_ne",
+        "irred_antitone",
+        "merger_erases",
+        "indist_equivalence",
+        "s2_isApart",
+        "cotrans_not_forced_by_irrefl_symm"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/distinction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "7fb55c20bcba7c2ec39c87b5d2ef8ad90e17cd1c36c550b4dc0e2e8ed9603049",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "841fe22dd92c759a66ad1f9f36705d5d72024deaecc6b5ff81c38a0761caa588",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f73aafbb87993e3dd6feed130be16c27309d1e59d65a82e0f917b5fad1631a1a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/mark_i_mark_ii_witness/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f3ef18676c9dcf18f4138cef47398ecd9d1d8bf7727b7811d475384780e60861",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "N04-N08-TORSOR-AND-OPERATIONS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S1_off_diagonal_pair_witness",
+    "S2_symmetric_closure",
+    "S3_endomorphism_composition"
+  ],
+  "id": "DER-02",
+  "incoming_edge_ids": [
+    "EDGE::DER-01::derives::DER-02",
+    "EDGE::OWE-01::supplies_terms::DER-02",
+    "EDGE::OWE-02::supplies_terms::DER-02",
+    "EDGE::OWE-03::supplies_terms::DER-02"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-02::derives::DER-03",
+    "EDGE::DER-02::derives::DER-06",
+    "EDGE::DER-02::derives::DER-09",
+    "EDGE::DER-02::derives::DER-102",
+    "EDGE::DER-02::derives::DER-13",
+    "EDGE::DER-02::derives::DER-16",
+    "EDGE::DER-02::derives::DER-256",
+    "EDGE::DER-02::derives::DER-29",
+    "EDGE::DER-02::derives::DER-330",
+    "EDGE::DER-02::derives::DER-45",
+    "EDGE::DER-02::derives::DER-86",
+    "EDGE::DER-02::derives::DER-9146",
+    "EDGE::DER-02::extends_to::DER-146",
+    "EDGE::DER-02::extends_to::DER-147",
+    "EDGE::DER-02::extends_to::DER-31746",
+    "EDGE::DER-02::extends_to::DER-87",
+    "EDGE::DER-02::motivates_bridge::OWE-3196",
+    "EDGE::DER-02::motivates_bridge::OWE-3975",
+    "EDGE::DER-02::motivates_bridge::OWE-4914",
+    "EDGE::DER-02::motivates_bridge::OWE-4915",
+    "EDGE::DER-02::motivates_bridge::OWE-4918"
+  ],
+  "research_map_refs": [
+    "N04",
+    "N06",
+    "N07",
+    "N08",
+    "N13",
+    "N14",
+    "N15",
+    "N27"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Among the 16 binary relations on Bool, 4 are irreflexive (empty, D2, D2rev, S2Bool); D2 has trivial automorphism group while S2Bool has automorphism group C2 = {id, flip} acting freely and transitively as a C2-torsor; idempotent closure and diagonal merger collapse difference.",
+  "statement_sha256": "30904a7b2a969259b9cb507b53e980acbf12c673e998cd4022efec9ab143a481",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "two-position-torsor",
+      "role": "primary",
+      "statement_sha256": "30904a7b2a969259b9cb507b53e980acbf12c673e998cd4022efec9ab143a481",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "two-position-torsor",
+      "role": "secondary",
+      "statement_sha256": "30904a7b2a969259b9cb507b53e980acbf12c673e998cd4022efec9ab143a481",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-position-torsor",
+      "role": "secondary",
+      "statement_sha256": "30904a7b2a969259b9cb507b53e980acbf12c673e998cd4022efec9ab143a481",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The orientation of a binary relation changes its automorphism group. The nontrivial symmetric case gives a free transitive C2 action.",
+    "reviewed_statement_sha256": "30904a7b2a969259b9cb507b53e980acbf12c673e998cd4022efec9ab143a481",
+    "slug": "two-position-torsor",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two-Position Relation Census, C2 Torsor Displacement, and Closure/Merger Algebra"
+}

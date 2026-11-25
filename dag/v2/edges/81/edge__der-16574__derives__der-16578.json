@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16574::derives::DER-16578",
+  "edge_terms_docs": [],
+  "from_id": "DER-16574",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Pairs metric-induced star holonomy with UV refinement regulator bounds.",
+  "note_sha256": "c01ab4cd1972bc2d7fd7e80729846f1330371c36623e7d00d9f0020f7b55d612",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16578"
+}

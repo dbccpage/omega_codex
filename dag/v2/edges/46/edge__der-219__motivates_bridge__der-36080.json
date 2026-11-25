@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-219::motivates_bridge::DER-36080",
+  "edge_terms_docs": [],
+  "from_id": "DER-219",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6080 cites DER-219.",
+  "note_sha256": "8a555fe112f1b9419472a1a574fc045c6fe5eeb488f49502ba1ce763248641d5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36080"
+}

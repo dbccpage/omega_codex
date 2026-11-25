@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteGaugeIdentities",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/FiniteGaugeIdentities.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621",
+      "theorems": [
+        "trace_zero_pinching_contraction",
+        "int_mul_self_nonneg"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "QUEUE-PROOF-3362",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16447",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16447"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16447::extends_to::OWE-3362"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Pinching the trace-zero two-by-two example leaves a² ≤ a² + b², with equality exactly when b = 0.",
+  "statement_sha256": "153c44b381664b937561f8f2fb12cc2c280dd62c466dc7ce4fd1ef5a4d5a6858",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-by-two-pinching-defect",
+      "role": "primary",
+      "statement_sha256": "153c44b381664b937561f8f2fb12cc2c280dd62c466dc7ce4fd1ef5a4d5a6858",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "two-by-two-pinching-defect",
+      "role": "secondary",
+      "statement_sha256": "153c44b381664b937561f8f2fb12cc2c280dd62c466dc7ce4fd1ef5a4d5a6858",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The trace-zero fixture gives the squared inequality with equality when the off-diagonal coordinate is zero.",
+    "reviewed_statement_sha256": "153c44b381664b937561f8f2fb12cc2c280dd62c466dc7ce4fd1ef5a4d5a6858",
+    "slug": "two-by-two-pinching-defect",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The equality condition for trace-zero pinching"
+}

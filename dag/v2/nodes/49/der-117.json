@@ -1,0 +1,182 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ActionSufficiency.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ActionSufficiency",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_action_sufficiency_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e8e2775d30dc62805810c129b74e3d71fb59aa247f2f611fe46d547a51800a6e",
+      "theorems": [
+        "fiberOK_iff",
+        "policy_listed",
+        "policy_fiber_ok",
+        "policy_iff_fibers",
+        "policy_iff_fibers_complete",
+        "empty_fiber_condition_vacuous",
+        "empty_action_no_policy",
+        "query_policy_iff_fiberConstant",
+        "helly_pairwise_share",
+        "helly_no_common_action",
+        "helly_no_constant_policy",
+        "allTrees_length",
+        "nr_nil_tree_stop",
+        "nr_one_tree",
+        "allTrees_complete",
+        "allTrees_nonrepeating",
+        "act_min_cost",
+        "identify_min_cost",
+        "act_min_cost_class",
+        "identify_min_cost_class",
+        "stop_not_acting",
+        "t2_alone_acting",
+        "t1_alone_not_identifying",
+        "t2_alone_not_identifying",
+        "full_signature_policy"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "94d61dc70148c62e4539e8703e2b29edbd75f4a5209f3a2608093f0e433e7d26",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_action_sufficiency_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_action_sufficiency_mutations"
+    },
+    {
+      "bound_sha256": "d9435d771954c7540127791d27996517e71df0b55d10741f36ccdb8587dddee5",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/src/bin/check_acquisition_minimax.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_acquisition_minimax"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "d5138b439957e72f0d7b8ed1b9afbd11b3025ec90402d09237efcdc12d3b1a8d",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/action_and_path_cost.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "75db72b0c018888bfb25a2e4815014887166f88919b16333764598107f7a0424",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_117_action_sufficiency_helly2_act1_id11.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-ACTION-SUFFICIENCY-HELLY2-ACT1-ID11",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-117",
+  "incoming_edge_ids": [
+    "EDGE::DER-11::extends_to::DER-117",
+    "EDGE::DER-52::extends_to::DER-117",
+    "EDGE::OWE-01::supplies_terms::DER-117",
+    "EDGE::TFQ-0626::derives::DER-117"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-117::derives::DER-349",
+    "EDGE::DER-117::derives::DER-9135",
+    "EDGE::DER-117::extends_to::DER-10511",
+    "EDGE::DER-117::extends_to::DER-10522",
+    "EDGE::DER-117::extends_to::DER-10525",
+    "EDGE::DER-117::extends_to::DER-10531",
+    "EDGE::DER-117::extends_to::DER-10535",
+    "EDGE::DER-117::extends_to::DER-10539",
+    "EDGE::DER-117::extends_to::DER-10542",
+    "EDGE::DER-117::extends_to::DER-10545",
+    "EDGE::DER-117::extends_to::DER-10564",
+    "EDGE::DER-117::extends_to::DER-152",
+    "EDGE::DER-117::motivates_bridge::DER-10569",
+    "EDGE::DER-117::motivates_bridge::OWE-3722",
+    "EDGE::DER-117::motivates_bridge::OWE-3723",
+    "EDGE::DER-117::motivates_bridge::OWE-4710",
+    "EDGE::DER-117::motivates_bridge::OWE-6312",
+    "EDGE::DER-117::motivates_bridge::OWE-8005",
+    "EDGE::DER-117::motivates_bridge::OWE-8013",
+    "EDGE::DER-117::motivates_bridge::OWE-8016",
+    "EDGE::DER-117::motivates_bridge::OWE-8018",
+    "EDGE::DER-117::motivates_bridge::OWE-8019",
+    "EDGE::DER-117::motivates_bridge::OWE-8021",
+    "EDGE::DER-117::motivates_bridge::OWE-8025",
+    "EDGE::DER-117::motivates_bridge::OWE-8031"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ActionSufficiency.lean (core-only reconstruction of CW@15df75f:lean4/Finite.lean policy_iff_fibers, documentation/programme/research_core.md sections 3-5, claims.md ACT-04 to ACT-06, fixtures/institution.json; formal distinction for the iff, structural obstruction and exact finite comparison for the fixtures; no institutional or mandate reading): over arbitrary listed carriers (P, D, Act, DecidableEq D, Bool permissions, declared default action) a listed policy pi : D -> Act with allowed p (pi (Q p)) = true for every listed p exists iff every listed p0 has an action of dflt :: acts permitted for all listed p with Q p = Q p0 (policy_iff_fibers), the policy being built by List.find? over the fiber test with fallback to the default (policy, policy_listed, policy_fiber_ok, fiberOK_iff); if acts lists every action the restriction to listed actions is dropped (policy_iff_fibers_complete); with an empty action type the fiber condition holds vacuously yet no function Unit -> Empty exists, so the default is an admission (empty_fiber_condition_vacuous, empty_action_no_policy); deciding a query q from the report is the bridge's FiberConstant over a full listing (query_policy_iff_fiberConstant). Fixture three-way-v1: permitted actions {a,b}, {b,c}, {a,c} pairwise share an action and have no common action (helly_pairwise_share, helly_no_common_action), so no policy on a constant report exists (helly_no_constant_policy), while the full two-test signature admits one (full_signature_policy). Over the 9 non-repeating adaptive trees on {t1, t2} (allTrees, allTrees_length, allTrees_complete, allTrees_nonrepeating), with cost the worst case over the three models of the total price of tests on the path, the least cost of a tree solving the acting task is 1 and of a tree solving identification is 11 (act_min_cost, identify_min_cost, with class-level forms act_min_cost_class, identify_min_cost_class); the ratio 11 to 1 is specific to this fixture and these prices. Negative fixtures: stop_not_acting, t2_alone_acting (cost 10), t1_alone_not_identifying, t2_alone_not_identifying. Differences from the source: listed carriers and find? instead of the choice principle; policy restricted to listed actions (otherwise the iff is not true as stated); the ACT-06 no-solution certificate is not carried as a general theorem and the full-signature passage is carried as an instance. Admissions: DecidableEq on reports, listed carriers, Bool-valued permissions, declared default action, deterministic truthful test table, Nat prices. OPEN/OWED: the general no-solution certificate, other fixtures, budgets, unreliable or repeated tests.",
+  "statement_sha256": "b3e55f15bdb6162364f1ef848490a142bf7e0aa58bb3e686c44db31e6efd5b80",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "action-sufficiency-on-report-fibers",
+      "role": "primary",
+      "statement_sha256": "b3e55f15bdb6162364f1ef848490a142bf7e0aa58bb3e686c44db31e6efd5b80",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "action-sufficiency-on-report-fibers",
+      "role": "secondary",
+      "statement_sha256": "b3e55f15bdb6162364f1ef848490a142bf7e0aa58bb3e686c44db31e6efd5b80",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "action-sufficiency-on-report-fibers",
+      "role": "secondary",
+      "statement_sha256": "b3e55f15bdb6162364f1ef848490a142bf7e0aa58bb3e686c44db31e6efd5b80",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A common allowed action on every listed fiber is equivalent to a policy realizing the permissions. The fixtures separate pairwise compatibility from joint feasibility.",
+    "reviewed_statement_sha256": "b3e55f15bdb6162364f1ef848490a142bf7e0aa58bb3e686c44db31e6efd5b80",
+    "slug": "action-sufficiency-on-report-fibers",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Choice-Free Action Sufficiency on Listed Carriers, Helly-2 Failure, and Acting Cost 1 versus Identification Cost 11 on One Fixture"
+}

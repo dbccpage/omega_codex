@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/SideFreeExamples.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.SideFreeExamples",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/SideFreeExamples.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "369f5bc3d87eece146835e1890c20d2ce6659c09222ca49ebbec0e3547c72b87",
+      "theorems": [
+        "base_exchange_is_an_automorphism",
+        "exchange_moves_zero_to_one",
+        "keep_labels_exchange_is_an_automorphism",
+        "extra_mark_exchange_is_an_automorphism",
+        "withdrawal_moves_no_index",
+        "exchange_is_not_the_identity"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "GRADE1-AGENT2-3683",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-31683",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::extends_to::DER-31683",
+    "EDGE::OWE-01::supplies_terms::DER-31683"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-31683::extends_to::OWE-3683",
+    "EDGE::DER-31683::motivates_bridge::DER-33682"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Automorphisms of repeated marks under withdrawal. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "f03a5e2396eab2ab1ec2e6d4f2a4323d3ea6acd0f0c3c297bc97719a6e74ef69",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "transposition-automorphisms-of-repeated-marks",
+      "role": "primary",
+      "statement_sha256": "f03a5e2396eab2ab1ec2e6d4f2a4323d3ea6acd0f0c3c297bc97719a6e74ef69",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "transposition-automorphisms-of-repeated-marks",
+      "role": "secondary",
+      "statement_sha256": "f03a5e2396eab2ab1ec2e6d4f2a4323d3ea6acd0f0c3c297bc97719a6e74ef69",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named repeated-mark examples retain their keys under transposition. Withdrawal restricts the allowed action to the identity fixture.",
+    "reviewed_statement_sha256": "f03a5e2396eab2ab1ec2e6d4f2a4323d3ea6acd0f0c3c297bc97719a6e74ef69",
+    "slug": "transposition-automorphisms-of-repeated-marks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Automorphisms of repeated marks under withdrawal"
+}

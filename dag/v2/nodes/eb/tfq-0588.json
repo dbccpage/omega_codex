@@ -1,0 +1,139 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LocalCompatibility.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LocalCompatibility",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_compatibility_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0bb63f9a93dd4816ef127ccb017161adda0691f93b034f4affebd627a99ce782",
+      "theorems": [
+        "decoder_iff",
+        "quotient_decoder_iff",
+        "concrete_binary_decoder",
+        "blind_observer_collision",
+        "abs_le_iff",
+        "abs_triangle",
+        "local_readout_bound",
+        "conditioning_bound",
+        "common_report_error",
+        "triangle_circulation_invariant",
+        "corrected_triangle_gradient",
+        "actual_exchange_product",
+        "six_negative_hops_do_not_exchange",
+        "local_section_compatibility_necessary",
+        "three_window_frustrated_parity_obstruction"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "07290621c406906d342fa3da8b977119ec472eaedf03a07cceb9d056c85fa95b",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0588_wdp_ch11_intersubjective_presentation_descent.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "837862c66d74716dae21d897f77a817a86de451392b3272293682759e47d7541",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch11_intersubjective_descent.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "PGW-WDP-INTERSUBJECTIVE-DESCENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0588",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0588",
+    "EDGE::TFQ-0553::derives::TFQ-0588"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0589"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0553"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch11_intersubjective_descent.rs",
+    "stage": "06_wdp",
+    "uuid": "b0561dbe-9604-5315-9093-f5466bc7725a"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0588::derives::TFQ-0589",
+    "EDGE::TFQ-0588::extends_to::DER-155"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Intersubjective presentation descent on a 3-window cover exhibits a frustrated parity obstruction when overlap cycles sum to odd parity.",
+  "statement_sha256": "d60cc7079362592cb43f29cbe232f50574f8de1b9f9ff3c73010940ffa50f90a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "three-window-parity-gluing-obstruction",
+      "role": "primary",
+      "statement_sha256": "d60cc7079362592cb43f29cbe232f50574f8de1b9f9ff3c73010940ffa50f90a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "three-window-parity-gluing-obstruction",
+      "role": "secondary",
+      "statement_sha256": "d60cc7079362592cb43f29cbe232f50574f8de1b9f9ff3c73010940ffa50f90a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-52",
+      "statement_sha256": "fe2dadb84112da095470819143de4cd77ffa723a68deddf2d8ea6fc8b2652789"
+    },
+    "rationale": "Two Boolean equality constraints and a third inequality each have a local assignment, and all three have no common assignment. The Lean witness uses the three-window case.",
+    "reviewed_statement_sha256": "d60cc7079362592cb43f29cbe232f50574f8de1b9f9ff3c73010940ffa50f90a",
+    "slug": "three-window-parity-gluing-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Intersubjective Presentation Descent and Parity Frustration"
+}

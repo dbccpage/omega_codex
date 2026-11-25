@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::OWE-8125",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node OWE-8125 requires explicit admission(s) provided by OWE-01.",
+  "note_sha256": "5c3cf7b1f5cb6fc7d0fc3eee3951f81b9016ad7e180d5457b114898ba76be6a2",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "OWE-8125"
+}

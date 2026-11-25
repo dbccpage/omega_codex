@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-26::derives::DER-56",
+  "edge_terms_docs": [],
+  "from_id": "DER-26",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Radius-d endpoint separation threshold 2*d + 2 grounds fixed-distance horizon collision vs. shortcut-edge repair.",
+  "note_sha256": "10f7f492442949f418ed779cfde688d89400d6750c3b1d19511b23c4e97870c8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-56"
+}

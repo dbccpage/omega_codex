@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5db3a2eb96e6c6e373cad450ff9993496697bf23fcd8d17c534a40b8b7e3f2f2",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/review.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3991",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3991",
+  "incoming_edge_ids": [
+    "EDGE::DER-9140::motivates_bridge::OWE-3991",
+    "EDGE::OWE-3000::supplies_terms::OWE-3991"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Closure agreement over 4,096 cross-incidence link sets: 243 consistent, 2,916 forced and 49,152 possible comparisons; all 8 three-link subsets tested. Read in dag/derivations/01_pregenesis/owe_05/review.md (sha256 ce6497f075b7), First extension. The reader could not decide whether a node carries it (code/rust/tests/spine/distinction.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5bf8974469ff87200b86b9a98fa18f8cab5f18b51eb9f6f4d0f0a756272007ae",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "three-incidence-link-closure-partition-census",
+      "role": "primary",
+      "statement_sha256": "5bf8974469ff87200b86b9a98fa18f8cab5f18b51eb9f6f4d0f0a756272007ae",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "three-incidence-link-closure-partition-census",
+      "role": "secondary",
+      "statement_sha256": "5bf8974469ff87200b86b9a98fa18f8cab5f18b51eb9f6f4d0f0a756272007ae",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "three-incidence-link-closure-partition-census",
+      "role": "secondary",
+      "statement_sha256": "5bf8974469ff87200b86b9a98fa18f8cab5f18b51eb9f6f4d0f0a756272007ae",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The replay compares closure with equality partitions over 4096 link sets, 243 consistent cases and the reported counts of forced and possible equality queries. The counters count queries performed.",
+    "reviewed_statement_sha256": "5bf8974469ff87200b86b9a98fa18f8cab5f18b51eb9f6f4d0f0a756272007ae",
+    "slug": "three-incidence-link-closure-partition-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Closure agreement over 4,096 cross-incidence link sets: 243 consistent, 2,916 forced and 49,152 possible …"
+}

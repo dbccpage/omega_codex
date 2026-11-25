@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-132::derives::DER-361",
+  "edge_terms_docs": [],
+  "from_id": "DER-132",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses the existing forest, transport and closed-walk definitions.",
+  "note_sha256": "d32a13f47d5481b9666348007d807ee3b9e8c933811cd1f401c4b68cc068da10",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-361"
+}

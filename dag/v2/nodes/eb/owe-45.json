@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "HORN-ABOVE-POINT-CONVERSE-WITHOUT-DECIDABLE-EQUALITY",
+  "defines_terms": [
+    "decidable_carrier_equality_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "decidable_carrier_equality_terms"
+  ],
+  "id": "OWE-45",
+  "incoming_edge_ids": [
+    "EDGE::DER-112::motivates_bridge::OWE-45",
+    "EDGE::DER-403::extends_to::OWE-45"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-45::motivates_bridge::OWE-6280"
+  ],
+  "research_map_refs": [
+    "N03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-403. For every ClauseSet phi of HornSoundnessTransfer with TransfersAbovePoint phi, every carrier alpha : Type (no DecidableEq argument), and every relation r on alpha with Holds r phi, show ClauseHolds r forcesSingleton (the clause r x x -> x = y). Carried in HornSoundnessTransfer (DER-112): transfers_above_point_of_entails_forces_singleton (the forward direction, on every type), transfers_above_point_iff, forcesSingleton_holds_iff_of_decidableEq and transfers_above_point_imp_entails_forces_singleton (the converse, with an explicit DecidableEq alpha), and the Bool instance bool_converse_fixture. Source: 19L57G1@217130a research/s9_obligations/lean/S9Obligations/AxiomLattice.lean; the HornSoundnessTransfer docstring. Discharge recorded 2026-11-12 (DER-403, WitnessedDifference.HornAbovePointConverse): transfers_above_point_imp_entails_forces_singleton holds for every carrier alpha : Type with no DecidableEq argument, with dependencies propext and Quot.sound.",
+  "statement_sha256": "3f844cdb17929d75b77efa5c6d3dc7a81ed5cc0fb64fe7e1d05f9506d4fbfe22",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "above-point-transfer-implies-singleton-forcing-clause",
+      "role": "primary",
+      "statement_sha256": "3f844cdb17929d75b77efa5c6d3dc7a81ed5cc0fb64fe7e1d05f9506d4fbfe22",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "above-point-transfer-implies-singleton-forcing-clause",
+      "role": "secondary",
+      "statement_sha256": "3f844cdb17929d75b77efa5c6d3dc7a81ed5cc0fb64fe7e1d05f9506d4fbfe22",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-403",
+      "edge_note_sha256": "b5d6951012b47bea8881210f022e70f57653a686cdd4e05448af416186df693a",
+      "statement_sha256": "675c048c6f5bba3e8f9116dfff91e92e23f4aa0e40e6dac3789160c7cde15aa5"
+    },
+    "rationale": "Any clause set with the stated transfer property forces a loop to identify all points in each model. This obligation is the converse direction of the equivalence.",
+    "reviewed_statement_sha256": "3f844cdb17929d75b77efa5c6d3dc7a81ed5cc0fb64fe7e1d05f9506d4fbfe22",
+    "slug": "above-point-transfer-implies-singleton-forcing-clause",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Converse of the above-point identification for Horn clause sets without decidable equality"
+}

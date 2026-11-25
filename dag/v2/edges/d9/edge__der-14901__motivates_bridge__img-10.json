@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14901::motivates_bridge::IMG-10",
+  "edge_terms_docs": [],
+  "from_id": "DER-14901",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Delivers the fixed 57-mark, 278-rule finite Codex rewrite system checkerRules checking ReachCertificate.check as a Reach judgement toward IMG-10.",
+  "note_sha256": "5d6433800a0afb9196796d57a96d8b2ac844f0b3874f176cfabc5e1642ab4d81",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-10"
+}

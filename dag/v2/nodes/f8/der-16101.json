@@ -1,0 +1,93 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ExchangePortObservation.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ExchangePortObservation",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16101.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "55482bd5925a605da53540244889e14d5ba66777d9b5c74c468d33c65b99ce1a",
+      "theorems": [
+        "inferred_iff_unique",
+        "dark_sum_selects",
+        "dark_sum_nontrivial",
+        "other_port_selects_trivial",
+        "zero_arm_ambiguous",
+        "inconsistent_withheld"
+      ]
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "EXCHANGE-PORT-OBSERVATION",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16101",
+  "incoming_edge_ids": [
+    "EDGE::DER-330::derives::DER-16101",
+    "EDGE::OWE-01::supplies_terms::DER-16101"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16101::extends_to::OWE-110"
+  ],
+  "research_map_refs": [
+    "N04",
+    "N08"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the stated sum/difference port model a record returns a character exactly when its fit is unique. Equal nonzero arms with a dark sum port select the sign. A one-arm record fits both characters. The result uses the declared measurement model and asserts no performed experiment.",
+  "statement_sha256": "9002a8c4f906a72aef28527fa9bc1b2bcbfde270ff7302a92e3c520ba29156fa",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "exchange-character-identification-from-calibrated-two-port-records",
+      "role": "primary",
+      "statement_sha256": "9002a8c4f906a72aef28527fa9bc1b2bcbfde270ff7302a92e3c520ba29156fa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "exchange-character-identification-from-calibrated-two-port-records",
+      "role": "secondary",
+      "statement_sha256": "9002a8c4f906a72aef28527fa9bc1b2bcbfde270ff7302a92e3c520ba29156fa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "exchange-character-identification-from-calibrated-two-port-records",
+      "role": "secondary",
+      "statement_sha256": "9002a8c4f906a72aef28527fa9bc1b2bcbfde270ff7302a92e3c520ba29156fa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated fit model selects a character exactly at a unique fit. Equal nonzero arms with a dark sum select the sign and a one-arm record is ambiguous.",
+    "reviewed_statement_sha256": "9002a8c4f906a72aef28527fa9bc1b2bcbfde270ff7302a92e3c520ba29156fa",
+    "slug": "exchange-character-identification-from-calibrated-two-port-records",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exchange characters inferred from two calibrated port counts"
+}

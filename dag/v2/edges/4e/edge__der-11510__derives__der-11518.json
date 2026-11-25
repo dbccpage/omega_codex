@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11510::derives::DER-11518",
+  "edge_terms_docs": [],
+  "from_id": "DER-11510",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "PhaseKernels.CyclotomicQuadraticSqrt imports PhaseKernels.RootOrderAllModuli for sq_eq_one_dichotomy in fourth-root radical evaluation.",
+  "note_sha256": "7cde01e0f9a011dc2ef8bb22ae19f6e20e95383a22c041cfc4372bbef856db01",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11518"
+}

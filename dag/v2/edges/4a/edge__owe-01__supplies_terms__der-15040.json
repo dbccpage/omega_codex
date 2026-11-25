@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-15040",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies Lean 4.33.0 core host types, bit/phase arithmetic, propext, and Quot.sound for signed HaPPY reference, PartnerCert bounds, and Controls 1..3.",
+  "note_sha256": "f78dca2f25a482cb01966ad48c0c6bdb3858bfe6249b329bff763e530ee8cd7e",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-15040"
+}

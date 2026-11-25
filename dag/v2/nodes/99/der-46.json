@@ -1,0 +1,142 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/PrimitiveContextFloor.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.PrimitiveContextFloor",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_context_floor_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5e86fb1a540431e6e3e4151b65b34e81b3a754fdd70f450bae27f9956f5a8a47",
+      "theorems": [
+        "mask_plugs_to_tuple",
+        "mask_has_hole_of_mentioned",
+        "hole_plugs_to_mentioned",
+        "recognized_implies_mentioned",
+        "profile_inhabited_iff_mentioned",
+        "hole_reflects_datum_equality",
+        "common_recognition_reflects_equality",
+        "one_instance_separates_iff_touches",
+        "persistent_separation_iff_requirement_cover",
+        "empty_tuple_separates_no_distinct_pair",
+        "unary_witness_only_separates_pairs_touching_its_datum"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_earlier_layers_suites"
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/distinction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bdc05b0e95363770bcddd218b794191a1ca5c1daf3dc42c2c31772363335d633",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_46_wdp_primitive_context_floor_separation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-PRIMITIVE-CONTEXT-FLOOR-SEPARATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-46",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::derives::DER-46",
+    "EDGE::DER-40::derives::DER-46",
+    "EDGE::DER-45::derives::DER-46",
+    "EDGE::OWE-01::supplies_terms::DER-46",
+    "EDGE::OWE-04::supplies_terms::DER-46"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N06",
+    "N14",
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/PrimitiveContextFloor.lean, establishes the primitive context floor showing that without an admitted context family a static readout cannot separate states within an observation fiber, whereas admitting a separating context step refines the observation kernel and preserves guarded non-collapse.",
+  "statement_sha256": "f7f7dad831353e0e844e69fa5c956b989acf290c975a41b211fc600a9628710a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "context-separation-of-observation-fibers",
+      "role": "primary",
+      "statement_sha256": "f7f7dad831353e0e844e69fa5c956b989acf290c975a41b211fc600a9628710a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "context-separation-of-observation-fibers",
+      "role": "secondary",
+      "statement_sha256": "f7f7dad831353e0e844e69fa5c956b989acf290c975a41b211fc600a9628710a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Static readout identifies states in one fiber. A supplied context can separate them and the joint contextual readout refines the original kernel.",
+    "reviewed_statement_sha256": "f7f7dad831353e0e844e69fa5c956b989acf290c975a41b211fc600a9628710a",
+    "slug": "context-separation-of-observation-fibers",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed-Difference Primitive Context Floor, Context-Driven Separation, and Non-Collapsible Guarded Readings"
+}

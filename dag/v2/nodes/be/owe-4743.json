@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "010c0b20d85ab4bbf931c4c10b623821926c8f950347f24ff3a212a7dd4dd3b0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_04.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4743",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4743",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4743"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4743::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Self-certifying cycle filler on the linear-extension (permutohedral) complex of a finite strict order: returned filler f satisfies boundary(f) = input exactly. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_04.md (sha256 010c0b20d85a), permutohedral.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "759ec92e1a1e75f3b8626d2f322567662bd3669472402c15b35bc5f4c3904a9c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "linear-extension-complex-cycle-filler-boundary-check",
+      "role": "primary",
+      "statement_sha256": "759ec92e1a1e75f3b8626d2f322567662bd3669472402c15b35bc5f4c3904a9c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "linear-extension-complex-cycle-filler-boundary-check",
+      "role": "secondary",
+      "statement_sha256": "759ec92e1a1e75f3b8626d2f322567662bd3669472402c15b35bc5f4c3904a9c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "linear-extension-complex-cycle-filler-boundary-check",
+      "role": "secondary",
+      "statement_sha256": "759ec92e1a1e75f3b8626d2f322567662bd3669472402c15b35bc5f4c3904a9c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each returned filler passes the exact boundary comparison on the declared complex. The source audit treats a global contracting-homotopy identity as a separate claim.",
+    "reviewed_statement_sha256": "759ec92e1a1e75f3b8626d2f322567662bd3669472402c15b35bc5f4c3904a9c",
+    "slug": "linear-extension-complex-cycle-filler-boundary-check",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Self-certifying cycle filler on the linear-extension (permutohedral) complex of a finite strict order: …"
+}

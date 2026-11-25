@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-209::extends_to::DER-10514",
+  "edge_terms_docs": [],
+  "from_id": "DER-209",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records a Nat pair decoder beside the fixed-bit bound at DER-209, without restating that bound.",
+  "note_sha256": "d3ed89a8319f68905c8f34b7e63ad4012067f85ac40c6973d70dc71cf792b15d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10514"
+}

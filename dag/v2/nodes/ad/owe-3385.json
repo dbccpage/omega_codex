@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "189d51984c3d37086cda32be5bad7af928f647e0a678097634602033e60fa78e",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3385",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3385",
+  "incoming_edge_ids": [
+    "EDGE::DER-16466::extends_to::OWE-3385",
+    "EDGE::DER-206::motivates_bridge::OWE-3385",
+    "EDGE::OWE-3000::supplies_terms::OWE-3385"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16466. Recovered claim (medium value): For the unit state (3/5, 4i/5), the computational projectors form a complete PVM with Born weights 9/25 and 16/25. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean (sha256 189d51984c3d), pos_complete, pos_weights_exact. A check exists (level_engine/SplitWeights.lean:pos_weights_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5e72bf32ccde59354f57681045c15cc4293c83bca3ff83c8e12486216f5e016d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "computational-projector-probabilities",
+      "role": "primary",
+      "statement_sha256": "5e72bf32ccde59354f57681045c15cc4293c83bca3ff83c8e12486216f5e016d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "computational-projector-probabilities",
+      "role": "secondary",
+      "statement_sha256": "5e72bf32ccde59354f57681045c15cc4293c83bca3ff83c8e12486216f5e016d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16466",
+      "edge_note_sha256": "0ce2c69ceb8df92f71496e1cfc3a8f514c1cf9449c8dcd0fe99659e55366c839",
+      "statement_sha256": "b2baf74d266c6223d54a2d3c284acaa4129ff74161d6f4b098948a1e78ee5254"
+    },
+    "rationale": "The original obligation and its recorded result both concern computational projector probabilities.",
+    "reviewed_statement_sha256": "5e72bf32ccde59354f57681045c15cc4293c83bca3ff83c8e12486216f5e016d",
+    "slug": "computational-projector-probabilities",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For the unit state (3/5, 4i/5), the computational projectors form a complete PVM with Born weights 9/25 …"
+}

@@ -1,0 +1,229 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/ObserverEditionFixtures.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.ObserverEditionFixtures",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/observer_edition_fixtures_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6a3c82b1f062d839a48da267f7a8e577ca72cf4db4752ca2ae942070006d033f",
+      "theorems": [
+        "bell_partition",
+        "mismatch_append",
+        "omitted_mismatch",
+        "finalist_total",
+        "edition_boundary",
+        "tally_denominators",
+        "tally_scores",
+        "reserve_collision",
+        "reserve_nonempty",
+        "restoration_fields",
+        "custody_does_not_entail_rerun"
+      ]
+    },
+    {
+      "bound_sha256": "2bea8a07e7e350b6a5d1e697937ae3917b4d639d7834691037f963740f503515",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/observer_edition_fixtures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:observer_edition_fixtures"
+    },
+    {
+      "content_sha256": "31079e1da00b22dace33c2e8e2a550e0ab3c1fe5370b5665cd3717434ea510cc",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/archived_lean.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "203a3c9839eeb9c4faab9fa91f83910179d2b1f674b586727b7056daa54f1370",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "8b15bda99f21b023bc54ea4455cd7fa2dbf13a32890ade634bb2c5b620e9b10e",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/bin/replay_observer_context.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "ae8e722872d63bfb6e7d0c5a6f122909d8d6bba5d80ad2237b9185e055b1f4d8",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/bin/replay_papers_009_011.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "7b778ba195da2d8fa735dbc8d0834dbd0de8988623e4c3548287be499e7bc8ee",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/finite_decisions.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "176798c004edba905e716ba984f12efea42662d4aead1150eca827bf77108e11",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/finite_decisions/canonical_json.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "0138ec752c35437f682d9912c43b54780f826495943171dc0a8674e3f7bf9c81",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/finite_decisions/oracle.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "2c63989c8fd5b52cef2e18d15143283c1e7ee1f30fa545a14a0d04c707e9d0b5",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/finite_decisions/replay.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "95f8680281ec93f2940e2083f1fc86197857c9f63201306d729291cc2859a0ee",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/papers_009_011.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "35b9184321c81700131a1c2a65c0d36e39b40e408bf9a82e4f19fccc28f3e337",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/assertion_audit.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c2398ecc59c565731ccaaf9b650da2e1bc8e36779768e0c686bea455d962905c",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/blind_source.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "821f2b5628991b86ee7dc86b8268416db035aae9821438001d897aae324a84fc",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "017f59b9619ff0f204ddab8b1659fc626018d6121fd38415dd9916c8e8922b47",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/institution.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "45243b12bfe4c03e6c0e5d79c146dede47cd5603e4d9481a4f90aa22e8a935ad",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/institutional_correction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "8d6f0a16858a2ae43e3a18920fbea2f53f3f61f88265aa692b4ce1d0ab460c88",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/py.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "f193753f220219e91423abcc6059660f63a0e89561e760a4e282bd6a8ef8b64c",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/situated_inquiry.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "7c26428d32031f9ab2a6352744a95129cf0cc6b53d284890a00b165120519256",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10569_observer_edition_fixtures.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bcefbcd7ed870b51710b7428d81c1ac19030804cded0bd10daead3ba330d99e2",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/source/institutional_decisions/fixtures/institution.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "304fc2a35362a0b391e65bbd204872a18e58cbf241a675d35bfcdc07b04c23cc",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/source/presentation_evaluation/fixtures/presentations.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7b9e16d0703efb8b5e691bb243bc0ec126f5a36f93552e57fd63b2c0701499a6",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/source/proof_knowledge_obligations/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M18-FIXTURES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10569",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::motivates_bridge::DER-10569",
+    "EDGE::OWE-01::supplies_terms::DER-10569"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "CognitiveWarfare.Source.ObserverEditionFixtures checks the Bell receipt partition (18 choice-free rows and 2 choice-bearing rows), live/omitted mismatch additivity and a counterexample to live-only coverage, the four-finalist total of 53, the 11-case comparison tallies, a mixed total-100 reserve fibre, and the separation of restoration custody from rerun evidence. code/rust/src/cognitive_warfare/tests/observer_edition_fixtures.rs pins all 17 listed M18 files by byte length and SHA-256 and checks selected fields, case and ticket relations, recounted verdict/action metrics, the request-to-receipt digest, and the PR51 custody fields. The test does not execute the archived replays or inspect the 208 referenced Git objects. The Python-to-Rust replay ports for Bell next-20 and papers 009-011 remain at OWE-8033. The fibre criterion remains at DER-117.",
+  "statement_sha256": "afe9f746fc4315f0e92312e07cbef42c4f45d8b7abcad22481be29b455c19e85",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "observer-edition-fixture-custody-and-selected-field-checks",
+      "role": "primary",
+      "statement_sha256": "afe9f746fc4315f0e92312e07cbef42c4f45d8b7abcad22481be29b455c19e85",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "observer-edition-fixture-custody-and-selected-field-checks",
+      "role": "secondary",
+      "statement_sha256": "afe9f746fc4315f0e92312e07cbef42c4f45d8b7abcad22481be29b455c19e85",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "observer-edition-fixture-custody-and-selected-field-checks",
+      "role": "secondary",
+      "statement_sha256": "afe9f746fc4315f0e92312e07cbef42c4f45d8b7abcad22481be29b455c19e85",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded checks pin seventeen files and verify selected counts, record relations and receipt fields. The live-versus-omitted control has its stated finite scope.",
+    "reviewed_statement_sha256": "afe9f746fc4315f0e92312e07cbef42c4f45d8b7abcad22481be29b455c19e85",
+    "slug": "observer-edition-fixture-custody-and-selected-field-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "M18 fixture custody, count identities, and replay boundaries"
+}

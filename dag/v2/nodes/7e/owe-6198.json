@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6198",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6198",
+  "incoming_edge_ids": [
+    "EDGE::DER-195::motivates_bridge::OWE-6198",
+    "EDGE::OWE-3000::supplies_terms::OWE-6198"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Any g:Nat->Int with g 1 = 1 and vanishing divisor sums at every n>=2 equals balance on n>=1 (balance_unique): divisor-sum characterisation of the balance. Legacy source: research/fresh_characters/lean/FreshCharacters/Balance.lean:balance_unique. Listed in the legacy claim map legacy_2026-11-09/L57-research-07.map.json as L57-research-07/fc-balance-unique; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "af7c6758a7086daa381b7d8f92eaaee7ad7aa1372bf6d1e5f919597a3297598a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "uniqueness-of-balance-from-divisor-sums",
+      "role": "primary",
+      "statement_sha256": "af7c6758a7086daa381b7d8f92eaaee7ad7aa1372bf6d1e5f919597a3297598a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "uniqueness-of-balance-from-divisor-sums",
+      "role": "secondary",
+      "statement_sha256": "af7c6758a7086daa381b7d8f92eaaee7ad7aa1372bf6d1e5f919597a3297598a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The value at one and the zero divisor sums above one determine each next value by the proper-divisor recurrence.",
+    "reviewed_statement_sha256": "af7c6758a7086daa381b7d8f92eaaee7ad7aa1372bf6d1e5f919597a3297598a",
+    "slug": "uniqueness-of-balance-from-divisor-sums",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Any g:Nat->Int with g 1 = 1 and vanishing divisor sums at every n>=2 equals balance on n>=1 …"
+}

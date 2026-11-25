@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-181::motivates_bridge::OWE-50",
+  "edge_terms_docs": [],
+  "from_id": "DER-181",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the extrapolant is a limit only under a polynomial expansion with bounded remainder",
+  "note_sha256": "e406527207a6807fe59d4ce61ca07a4473159da8ee4503384e1e02beea56e61f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-50"
+}

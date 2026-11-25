@@ -1,0 +1,151 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ClassicalPackage.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ClassicalPackage",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_classical_package_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8753f4f6cee44cec4e82821a13133e8fadcfa914cb0b5283d6dcc2535aebb8c0",
+      "theorems": [
+        "isKernel_iff_isStochastic",
+        "isKernel_one",
+        "isKernel_mul",
+        "funMatrix_isKernel",
+        "funMatrix_mul",
+        "funMatrix_id",
+        "funMatrix_mulVec",
+        "funMatrix_preserves_mass",
+        "deterministic_iff",
+        "funWeight_nonneg",
+        "sum_funWeight",
+        "mixture_of_functions",
+        "stochastic_updates_are_mixtures_of_functions",
+        "Instrument_step_nonneg",
+        "mulVec_nonneg",
+        "Instrument_run_nonneg",
+        "Instrument_law_nonneg",
+        "Instrument_sum_step",
+        "Instrument_run_append",
+        "signed_cancellation_fixture_rejected",
+        "classical_package_and_sharpness"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "40b872554b8127af41e8eb4d60a73d6456fa4f52016fe0e46d22ea0fb6b788f8",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0687_classical_package_markov_composition_and_lumpability.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "05878c6abccf8846f597d5a8eb4182f0342cfb6bdd2cbcaa2aaf4f3c9ea9507c",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-CH18-CLASSICAL-PACKAGE-CLOSURE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0687",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0687",
+    "EDGE::TFQ-0686::derives::TFQ-0687"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0688"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0686"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
+    "stage": "06_wdp",
+    "uuid": "074bd578-7ea1-5331-9e6a-2286eefff2a1"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0687::derives::TFQ-0688",
+    "EDGE::TFQ-0687::extends_to::DER-263",
+    "EDGE::TFQ-0687::motivates_bridge::OWE-3511",
+    "EDGE::TFQ-0687::motivates_bridge::OWE-4685"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Closure of classical Markov transition kernels under identity, composition, and intertwined coarse-graining. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ClassicalPackage across 21 checked declaration(s).",
+  "statement_sha256": "83a3255102b6d18e166e32737d1a7af9a9d428b5b217cbea547bc370eeb00cdc",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "finite-markov-kernel-composition-mixtures-and-coarse-graining",
+      "role": "primary",
+      "statement_sha256": "83a3255102b6d18e166e32737d1a7af9a9d428b5b217cbea547bc370eeb00cdc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-markov-kernel-composition-mixtures-and-coarse-graining",
+      "role": "secondary",
+      "statement_sha256": "83a3255102b6d18e166e32737d1a7af9a9d428b5b217cbea547bc370eeb00cdc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-markov-kernel-composition-mixtures-and-coarse-graining",
+      "role": "secondary",
+      "statement_sha256": "83a3255102b6d18e166e32737d1a7af9a9d428b5b217cbea547bc370eeb00cdc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered kernels compose, preserve mass and intertwine on the stated coarse-graining terms. The finite mixture formulas represent stochastic updates by functions.",
+    "reviewed_statement_sha256": "83a3255102b6d18e166e32737d1a7af9a9d428b5b217cbea547bc370eeb00cdc",
+    "slug": "finite-markov-kernel-composition-mixtures-and-coarse-graining",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Classical Package Markov Composition And Lumpability"
+}

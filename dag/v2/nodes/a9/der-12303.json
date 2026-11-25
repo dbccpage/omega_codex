@@ -1,0 +1,114 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SignMatrixMixing.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SignMatrixMixing",
+      "receipt_path": "dag/derivations/08_l1_to_l2/evidence/lean_receipts/wdp_sign_matrix_mixing_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c32ca6436b2f21d33db07c1a71cb1e9a31a1e95998c73f2a65df097d3e758b35",
+      "theorems": [
+        "pneg_zero",
+        "padd_pneg",
+        "padd_pneg_left",
+        "h4_keeps",
+        "h4_anisotropic_keeps",
+        "h4_scale_four",
+        "h4_perturbation_witness",
+        "cyclic3_only_zero",
+        "cyclic4_only_zero",
+        "weighted_keeps"
+      ]
+    },
+    {
+      "bound_sha256": "7916d6b11ba2d2a5d0d8732b6c02c12999cc981201d10a39df974020b869f4f1",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_mixing_classification.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_mixing_classification"
+    },
+    {
+      "bound_sha256": "2c71448f2329dad1c45977507efda43fdd409c8d178cacf5fb84da0947589c03",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_sign_matrix_mixing_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_sign_matrix_mixing_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_sign_matrix_mixing_mutations"
+    },
+    {
+      "content_sha256": "e7a16178cf42be8347d0802e40f9e586043292266e4ad6f924d5a83dcf572b9c",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/mixing_classification.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "f38372de7099cfdd8d35b96257767e56609e99d9b4f5fc2cf82673d79547a92c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12303_sign_matrix_mixing.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "HADAMARD-MIXING-KEEPS-PSD-FORMS-CYCLIC-MIXING-KEEPS-NOTHING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12303",
+  "incoming_edge_ids": [
+    "EDGE::DER-12301::derives::DER-12303",
+    "EDGE::OWE-01::supplies_terms::DER-12303"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module replays the N-sector statements with exact integers: H4^T H4 = H4^2 = 4I and H8^T H8 = H8^2 = 8I; the six forms keep weight at scale N on all 81 states of {0,1,i}^4 (486 checks) and all 6,561 states of {0,1,i}^8 (39,366 checks); of all 65,536 sign matrices of order 4 exactly 768 have T^T T = 4I and the common |z|^2 keeps weight on the six states e_j + e_l for exactly those; for cyclic N = 3 and 4 only the zero assignment of the sampled values passes at each of six scales; T^T D T = 3D for the weighted example; the H4 perturbation at z* = 5 passes all 81 states and reads 26 to 101; and the source's four-row table."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12303::motivates_bridge::OWE-10303"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/SignMatrixMixing.lean (new core-only derivation, imports WitnessedDifference.MixingClassification, axioms within propext and Quot.sound; the N-sector follow-up to DER-12301, from a further external model run (ChatGPT GPT-6 Astra Pro), rewritten here). Under the 4 x 4 Sylvester matrix H4 every common quadratic form keeps weight at scale 4 (h4_keeps), including the anisotropic m^2 + 2n^2 (h4_anisotropic_keeps): more sectors do not force the square of the modulus. A nonnegative, zero-normalised readout kept by H4 and nonzero somewhere has scale 4, from the eight signed singleton states (h4_scale_four). Under the cyclic sum map I + S, a_j to a_j + a_{j+1} (S the cyclic shift, a permutation, which itself keeps a common sector sum at scale 1), the only nonnegative, zero-normalised, separable keeping readout is zero for N = 3 (cyclic3_only_zero) and, for a positive scale, for N = 4 via the alternating kernel state (cyclic4_only_zero). Outside sign matrices unequal weights occur: T = [[1, 2], [1, -1]] keeps q(a) + 2q(b) at scale 3 for every quadratic form (weighted_keeps). The perturbation witness of the source reads 26 at (5, 0, 0, 0) and 101 after H4 (h4_perturbation_witness). Not mechanised here and owed as OWE-10303: the general sign-matrix theorem (a nonzero readout exists iff T^T T = N I, then c = N and all sectors equal one PSD form), the odd-part elimination for H4, and H8.",
+  "statement_sha256": "be7634c24e628731aecc0456c34b36e18205c833de92a4d3902fc96e93eba66c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "four-sector-hadamard-weight-keeping-and-cyclic-sum-zero-controls",
+      "role": "primary",
+      "statement_sha256": "be7634c24e628731aecc0456c34b36e18205c833de92a4d3902fc96e93eba66c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "four-sector-hadamard-weight-keeping-and-cyclic-sum-zero-controls",
+      "role": "secondary",
+      "statement_sha256": "be7634c24e628731aecc0456c34b36e18205c833de92a4d3902fc96e93eba66c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared Hadamard examples retain anisotropy and fix scale four. The cyclic sum maps have separate zero-readout results in sizes three and four.",
+    "reviewed_statement_sha256": "be7634c24e628731aecc0456c34b36e18205c833de92a4d3902fc96e93eba66c",
+    "slug": "four-sector-hadamard-weight-keeping-and-cyclic-sum-zero-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "With more sectors, Hadamard mixing keeps the same quadratic family at scale N and the cyclic sum map I + S keeps no nonzero nonnegative, zero-normalised, separable readout"
+}

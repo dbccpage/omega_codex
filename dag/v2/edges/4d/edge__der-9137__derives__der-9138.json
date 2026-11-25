@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9137::derives::DER-9138",
+  "edge_terms_docs": [],
+  "from_id": "DER-9137",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses the cycle costs and weights already linked to normalized rational blocks.",
+  "note_sha256": "52795edf313cc4332acce0d4c2dfa80fb57ddb4a1fbffc7801acf1e1c1eb5254",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9138"
+}

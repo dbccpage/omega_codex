@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-39::derives::DER-600",
+  "edge_terms_docs": [],
+  "from_id": "DER-39",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Sameness on one carrier is DER-39's behavioural equivalence; the coarsest compression is DER-39's behavioural quotient.",
+  "note_sha256": "33053bc9b6f92e63517b3a680cfb5f635c98b7bca6935885fca26b484b864c43",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-600"
+}

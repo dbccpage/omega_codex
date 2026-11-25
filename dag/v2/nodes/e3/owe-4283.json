@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "e3ac0b313039bb4f6112939a7798774c3d1ba5da3cd44b7f7fc4a240248f4c36",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/infinite_symsys_mssn_towers_riemann_shadow.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4283",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4283",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4283",
+    "EDGE::OWE-3000::supplies_terms::OWE-4283"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Same claims as mssn_infinity_and_riemann_shadow.md (survivor Euler product abscissa, 2x2/kxk transfer determinant roots, primitive decomposition) Read in dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/infinite_symsys_mssn_towers_riemann_shadow.md (sha256 e3ac0b313039), whole file. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9cedc0402def4a5fe7a3a319d55c38d469cfd08715c995b8faed31fbca6a6fdd",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "infinite-symbol-tower-primitive-and-transfer-source-comparison",
+      "role": "primary",
+      "statement_sha256": "9cedc0402def4a5fe7a3a319d55c38d469cfd08715c995b8faed31fbca6a6fdd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "infinite-symbol-tower-primitive-and-transfer-source-comparison",
+      "role": "secondary",
+      "statement_sha256": "9cedc0402def4a5fe7a3a319d55c38d469cfd08715c995b8faed31fbca6a6fdd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "37",
+      "key": "dynamical-systems",
+      "label": "Dynamical systems and ergodic theory",
+      "review_slug": "infinite-symbol-tower-primitive-and-transfer-source-comparison",
+      "role": "secondary",
+      "statement_sha256": "9cedc0402def4a5fe7a3a319d55c38d469cfd08715c995b8faed31fbca6a6fdd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source provides a further version of primitive decomposition, the survivor product and finite determinant calculations. The row groups those distinct proposed statements.",
+    "reviewed_statement_sha256": "9cedc0402def4a5fe7a3a319d55c38d469cfd08715c995b8faed31fbca6a6fdd",
+    "slug": "infinite-symbol-tower-primitive-and-transfer-source-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Same claims as mssn_infinity_and_riemann_shadow.md (survivor Euler product abscissa, 2x2/kxk transfer …"
+}

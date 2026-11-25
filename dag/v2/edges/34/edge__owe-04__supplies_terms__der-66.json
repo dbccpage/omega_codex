@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-66",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-66 requires host/mechanism admissions supplied by OWE-04.",
+  "note_sha256": "4c149edd0d355dd5b30452639ebc7248f6a02adf825ccc6a86b2bc0f2459a45b",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M1_carrier_multiplicity",
+    "M2_indexed_context_family"
+  ],
+  "to_id": "DER-66"
+}

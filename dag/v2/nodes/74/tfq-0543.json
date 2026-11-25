@@ -1,0 +1,145 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch5.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch5",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch5_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2b0640b4e30fa7f6295f20915ec37e92e2e11ec6978f16286a7080f2ae380d91",
+      "theorems": [
+        "gaussian_int_one_plus_i_not_invertible",
+        "gaussian_rat_one_plus_i_inverse",
+        "skew_complex_structure_two_orientations",
+        "perm_intertwines_d0",
+        "perm_intertwines_d1",
+        "edge_sign_transport_preserves_d1_d0_zero",
+        "edge_sign_transport_preserves_l1_residual",
+        "antisym_excess_loop_zero",
+        "antisym_excess_skew",
+        "antisym_excess_raising_is_coboundary",
+        "symmetric_excess_invisible_to_antisym",
+        "partial_filled_kernel_strictly_larger",
+        "carrier_identification_breaks_same23_loop",
+        "boundary_leakage_ne_quotient_on_harmonic_cycle",
+        "l1_and_l2sq_disjoint_replica_additive",
+        "ratAbs_nonneg_mul",
+        "l1_degree_one_homogeneous",
+        "l2sq_fails_degree_one_homogeneity",
+        "unsquared_l2_fails_disjoint_additivity"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "255d0662360f62bdd182e3b6dac2e2ed5003c114a0e405f595a46c67d5415b45",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0543_wdp_incidence_orientation_transport.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bac82e01e5697c0e23f168e1e3287e4540780be3e452609461998112b19a4e70",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/discrete_gauge_and_topology.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-INCIDENCE-ORIENTATION-TRANSPORT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0543",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0543",
+    "EDGE::TFQ-0293::derives::TFQ-0543"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0555"
+    ],
+    "claim_type": "OPEN_OBLIGATION",
+    "parents": [
+      "TFQ-0293"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/discrete_gauge_and_topology.rs",
+    "stage": "06_wdp",
+    "uuid": "f37c8c13-16b2-5692-94eb-e7cc41619357"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0543::derives::TFQ-0555",
+    "EDGE::TFQ-0543::motivates_bridge::DER-17103",
+    "EDGE::TFQ-0543::motivates_bridge::OWE-3564",
+    "EDGE::TFQ-0543::motivates_bridge::OWE-4912"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete gauge transport reorients edges via sign transformations while preserving coboundary nilpotence and L1 quotient costs. Edge-sign gauge transformations intertwine with coboundaries and preserve quotient L1 residuals identically.",
+  "statement_sha256": "20167d6b54c6654f8d5c1cf72857cfe01926e577b43f4ee6145cebcb7c28af0e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "edge-orientation-transport-for-coboundaries",
+      "role": "primary",
+      "statement_sha256": "20167d6b54c6654f8d5c1cf72857cfe01926e577b43f4ee6145cebcb7c28af0e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "edge-orientation-transport-for-coboundaries",
+      "role": "secondary",
+      "statement_sha256": "20167d6b54c6654f8d5c1cf72857cfe01926e577b43f4ee6145cebcb7c28af0e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0293",
+      "statement_sha256": "7f38993df7ca545edd844b95c3c24162c107c4d1e87d81165099b750e0ed71bc"
+    },
+    "rationale": "Reversing selected edge orientations changes the cochain signs and transports coboundaries. Absolute-coordinate repair costs are invariant under those sign changes.",
+    "reviewed_statement_sha256": "20167d6b54c6654f8d5c1cf72857cfe01926e577b43f4ee6145cebcb7c28af0e",
+    "slug": "edge-orientation-transport-for-coboundaries",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Incidence Orientation Transport"
+}

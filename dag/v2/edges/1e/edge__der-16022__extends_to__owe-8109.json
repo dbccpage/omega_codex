@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16022::extends_to::OWE-8109",
+  "edge_terms_docs": [],
+  "from_id": "DER-16022",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-16022 extends to open obligation OWE-8109.",
+  "note_sha256": "1b815c9e2f3ce47fdc9d66c2a1ed35555ea2c16465b58427d47cd6fd15b4b9f8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8109"
+}

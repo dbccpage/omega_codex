@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-15012",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies Lean 4.33.0 core host types, rational geometry, propext, and Quot.sound for Gauss-Bonnet, hemisphere, torus-cap, and Schwarz lantern bounds.",
+  "note_sha256": "fa1eabaab9d8df67a9230bf212c607a35afb27e352dd7183c1ab437133f494fa",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-15012"
+}

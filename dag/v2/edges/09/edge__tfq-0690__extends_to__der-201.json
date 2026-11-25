@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0690::extends_to::DER-201",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0690",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the CHSH marginal-compatibility and PR-box separation without importing it; adds exact L1 defect optima (0, 2, 4/5, 1/25000000) on the CHSH incidence.",
+  "note_sha256": "9bd70151df99da64a8d879a777007e4310e9b5ad4130b6d532eae5cec1ab0b30",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-201"
+}

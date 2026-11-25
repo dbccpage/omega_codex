@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-111::motivates_bridge::DER-36252",
+  "edge_terms_docs": [],
+  "from_id": "DER-111",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6252 cites DER-111.",
+  "note_sha256": "31ecf673279d09db0be2f23d945d585d166658a9c623e87ad3cd2e0f892b5266",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36252"
+}

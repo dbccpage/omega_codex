@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "97bc141fc485a6cc256b812c76d4f8a3ea7bbaf2c6b80db3bfd5439801eaf966",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m5"
+    },
+    {
+      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M5-ASCNF-GLUING",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7311",
+  "incoming_edge_ids": [
+    "EDGE::OWE-7999::supplies_terms::OWE-7311"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.ai.ascnf declares this proof obligation, whitespace collapsed: id ascnf.sheaf_gluing_exactness, status theorem_shaped. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "9621fc7c07837816039c2d4d3f850bac2719b2b18dcf10130f6e8da796dc8e29",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "sheaf-gluing-exactness-for-compatible-assignments",
+      "role": "primary",
+      "statement_sha256": "9621fc7c07837816039c2d4d3f850bac2719b2b18dcf10130f6e8da796dc8e29",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "sheaf-gluing-exactness-for-compatible-assignments",
+      "role": "secondary",
+      "statement_sha256": "9621fc7c07837816039c2d4d3f850bac2719b2b18dcf10130f6e8da796dc8e29",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The contract requests an exactness criterion for gluing local assignments. Its intake label leaves the precise formal statement to be supplied.",
+    "reviewed_statement_sha256": "9621fc7c07837816039c2d4d3f850bac2719b2b18dcf10130f6e8da796dc8e29",
+    "slug": "sheaf-gluing-exactness-for-compatible-assignments",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open ASCNF obligation on sheaf-gluing exactness"
+}

@@ -1,0 +1,184 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ForcedSignSlackness.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ForcedSignSlackness",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_forced_sign_slackness_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e40a5c376ca3e2d764dfdb140408817418caf6abcefb8a1501ab670c4d27ee39",
+      "theorems": [
+        "qabs_nonneg",
+        "le_qabs",
+        "qabs_eq_natAbs",
+        "qabs_mul",
+        "qabs_neg",
+        "sq_nonneg",
+        "sumOver_mul_left",
+        "sumOver_nonneg",
+        "le_sumOver_of_mem",
+        "eq_zero_of_sumOver_eq_zero",
+        "slack_eq",
+        "term_nonneg",
+        "bound_split",
+        "slack_nonneg",
+        "term_zero_of_slack_zero",
+        "forced_sign_term",
+        "forced_sign",
+        "qabs_mul_sgn",
+        "support_le_l1",
+        "dual_mass_at_least_one",
+        "gap_step",
+        "gap_cross",
+        "cross_nonneg",
+        "sumSq_nonneg",
+        "cauchy_gap_nonneg",
+        "sumSq_sub",
+        "sumSq_add",
+        "equal_norm_product",
+        "trace_gap_identity",
+        "l1_neg",
+        "l1_scale",
+        "weight_sign_cross",
+        "weight_scale_cross",
+        "scale_increases_mass",
+        "unbounded_term_negative",
+        "unbounded_sign_not_forced",
+        "unbounded_support_exceeds_l1",
+        "zero_entry_sign_free",
+        "positive_slack_sign_free",
+        "positive_slack_mass_zero",
+        "zero_residual_mass_zero",
+        "unequal_norm_trace_gap_fails",
+        "rational_witness_fixture",
+        "mass_bound_attained",
+        "support_bound_attained"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "946eb0bc4dae69738647fe7df6da2d5449731dfce03931cde06254c440a37c2a",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_forced_sign_slackness_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_forced_sign_slackness_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_forced_sign_slackness_mutations"
+    },
+    {
+      "bound_sha256": "1447153d46602916399a511dc78b4baa1e810f6a20afe8aa97458232d5ee7773",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cross_nonneg.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cross_nonneg"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "25b944e667eb7119497125218975004227907b6b204109525f44f6def87bc217",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_216_forced_sign_slackness.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "WDP-L1-DUAL-WITNESS-FORCED-SIGN-SLACKNESS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-216",
+  "incoming_edge_ids": [
+    "EDGE::DER-50::extends_to::DER-216",
+    "EDGE::DER-51::derives::DER-216",
+    "EDGE::OWE-01::supplies_terms::DER-216",
+    "EDGE::TFQ-0548::extends_to::DER-216",
+    "EDGE::TFQ-0651::extends_to::DER-216"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-216::motivates_bridge::OWE-3635",
+    "EDGE::DER-216::motivates_bridge::OWE-3636",
+    "EDGE::DER-216::motivates_bridge::OWE-3865",
+    "EDGE::DER-216::motivates_bridge::OWE-4639",
+    "EDGE::DER-216::motivates_bridge::OWE-4640",
+    "EDGE::DER-216::motivates_bridge::OWE-4641",
+    "EDGE::DER-216::motivates_bridge::OWE-4642",
+    "EDGE::DER-216::motivates_bridge::OWE-4643",
+    "EDGE::DER-216::motivates_bridge::OWE-4644",
+    "EDGE::DER-216::motivates_bridge::OWE-4645",
+    "EDGE::DER-216::motivates_bridge::OWE-4952",
+    "EDGE::DER-216::motivates_bridge::OWE-4995",
+    "EDGE::DER-216::motivates_bridge::OWE-6012"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ForcedSignSlackness.lean (core-only reconstruction of LGGR@0b026fa:papers/110_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean (term_nonneg, slack_nonneg, forced_sign, dual_mass_at_least_one, cauchy_gap_nonneg, weight_sign_cross, weight_scale_cross) and papers/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean (trace_gap_identity); the main legacy proofs (term_nonneg, slack_nonneg, forced_sign, dual_mass_at_least_one, cauchy_gap_nonneg, trace_gap_identity) depend on Classical.choice, several through grind, others through simp or omega; here only propext and Quot.sound; layer formal distinction for the slack decomposition and forced sign, structural obstruction for the mass bound, no physical reading): over an edge list es and integer cochains, with Obstruction.sumOver and Obstruction.qabs, a dual witness is written in cleared-denominator form phi = P / q, the sup-norm bound |phi e| <= 1 reading qabs (P e) <= q (the legacy integer case is q = 1). The slack sum_e (q |h e| - P e h e) equals q ||h||_1 - <P, h> (slack_eq); under the bound every term is nonnegative (term_nonneg) and the slack is nonnegative, obtained from Obstruction.dual_certificate_lower_bound with weight q and the zero coboundary (slack_nonneg). Zero slack forces P e h e = q |h e| for every listed e (term_zero_of_slack_zero) and P e = q sgn (h e) on the support of h, that is phi e = sgn (h e) (forced_sign_term for one term, which needs no bound; forced_sign); under the bound and zero slack, q times the support count of h along es is at most ||P||_1 (support_le_l1); zero slack and one listed nonzero entry of h give q <= ||P||_1, that is ||phi||_1 >= 1 when q > 0, without the sup-norm bound and so also for zero-slack witnesses outside the unit ball, from q ||h||_1 = <P, h> <= ||P||_1 ||h||_1 (dual_mass_at_least_one). For integer cochains the Cauchy gap ||a||^2 ||b||^2 - <a, b>^2 is nonnegative (cauchy_gap_nonneg, by induction with cross_nonneg), and if ||a||^2 = ||b||^2 then ||a - b||^2 ||a + b||^2 = 4 (||a||^2 ||b||^2 - <a, b>^2) (trace_gap_identity). The L1 mass is invariant under negation and scales by |c| (l1_neg, l1_scale), so the normalised weights |v e| / ||v||_1 are invariant under negation and nonzero integer scaling, cross-multiplied (weight_sign_cross, weight_scale_cross), and scaling by |c| > 1 strictly increases a nonzero mass (scale_increases_mass). Negative fixtures, decided: without the bound a slack term is negative, zero slack does not force the sign, and the support count 3 exceeds the mass 2 (unbounded_term_negative, unbounded_sign_not_forced, unbounded_support_exceeds_l1); off the support the sign is free (zero_entry_sign_free); with positive slack the sign is free and the mass can be zero (positive_slack_sign_free, positive_slack_mass_zero); with a zero residual the mass can be zero (zero_residual_mass_zero); with unequal norms the trace gap identity fails (unequal_norm_trace_gap_fails). Positive fixtures, decided: a rational witness (1, 1/2) within the bound with zero slack against (3, 0) has mass 3/2 (rational_witness_fixture); both lower bounds are attained, q = ||P||_1 for P = h = (1) (mass_bound_attained) and q |supp h| = ||P||_1 for P = q sgn h on the support (support_bound_attained). Lower bounds: support_le_l1 has task certifying ||h||_1 by a dual witness with |phi e| <= 1 and <phi, h> = ||h||_1, comparison class witnesses P / q with integer P and positive integer q on the fixed list es, cost measure the L1 mass ||P||_1 / q; dual_mass_at_least_one has task meeting <phi, h> = ||h||_1 with h nonzero, comparison class the same witnesses including those outside the unit ball (which then do not certify ||h||_1), cost measure the same mass; both bounds are attained by decided fixtures, no minimum over a wider class is claimed. The integer cross_nonneg statement agrees with the archived Xi.lean lemma up to binder names. The direct Rust check evaluates the same inequality on 7,209 admitted tuples, including equality in the determinant premise and the t = 0 case, and checks a negative control outside the determinant premise. Differences from the source: cochains are functions on one edge list instead of two equal-length Int lists, so the length hypothesis disappears; the common denominator q is carried, which covers rational witnesses; rational residuals and rational Cauchy and trace gap data are covered by clearing denominators, which is not a theorem; the legacy hypothesis linfOk phi of dual_mass_at_least_one is dropped because the statement does not need it, and the bound is used instead in support_le_l1, which the legacy does not state; mass is an Int sum of qabs, not a Nat sum of natAbs. Not carried: weightSum over Rat and weights_sum_to_one (over integers a restatement of the mass), xiIfZero, the lexicographic admissible / admits / compareGates gates with their lemmas, the square-root trace metric. CertifiedPreservers.cauchy_schwarz (rational positive definite compatible form) is cited, not imported. Admissions: Lean core host, chosen carriers (edge type E with list es; Nat fixtures), integer data with cleared denominators (rational data only, no real-valued version), the encoding phi = P / q with one common denominator, the sign convention sgn x = -1 for x < 0 and 1 otherwise, read only on the support, DecidableEq Int for the support indicator and fixtures. OPEN/OWED: rational witnesses with distinct denominators as a theorem, equality cases of the Cauchy gap, the real-valued trace metric.",
+  "statement_sha256": "2dbb52e367335bbb8017a2027181da6e565812a35beea44ad4763190b47d94e4",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "termwise-zero-slack-forces-signs-in-l1-dual-certificates",
+      "role": "primary",
+      "statement_sha256": "2dbb52e367335bbb8017a2027181da6e565812a35beea44ad4763190b47d94e4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "termwise-zero-slack-forces-signs-in-l1-dual-certificates",
+      "role": "secondary",
+      "statement_sha256": "2dbb52e367335bbb8017a2027181da6e565812a35beea44ad4763190b47d94e4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "termwise-zero-slack-forces-signs-in-l1-dual-certificates",
+      "role": "secondary",
+      "statement_sha256": "2dbb52e367335bbb8017a2027181da6e565812a35beea44ad4763190b47d94e4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The weighted L1 slack is a sum of nonnegative terms. Equality forces each to vanish and fixes the signs of nonzero residual coordinates on the declared terms.",
+    "reviewed_statement_sha256": "2dbb52e367335bbb8017a2027181da6e565812a35beea44ad4763190b47d94e4",
+    "slug": "termwise-zero-slack-forces-signs-in-l1-dual-certificates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Complementary Slackness for L1 Dual Witnesses: Termwise Zero Slack, Forced Sign phi = sgn h on the Support, Mass at Least One, Integer Cauchy Gap and Equal-Norm Trace Gap Identity"
+}

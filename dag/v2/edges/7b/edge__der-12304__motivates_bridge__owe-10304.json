@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12304::motivates_bridge::OWE-10304",
+  "edge_terms_docs": [],
+  "from_id": "DER-12304",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Split with weight keeping forces w(m^2 + n^2); inner separability itself is owed.",
+  "note_sha256": "2576086b08a7012f05c909a1fb32ec84d90f1f54f8fb1c01ffb505cad1c3005b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10304"
+}

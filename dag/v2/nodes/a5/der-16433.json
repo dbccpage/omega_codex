@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ProjectorSectors.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ProjectorSectors",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ProjectorSectors.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ee9a4dd9cf6be9b67cf2f437af166bbf9070da5d763f0e3a8344b3f31a09120f",
+      "theorems": [
+        "sum_weighted_exps_of_pure",
+        "gamma_num_of_pure",
+        "gamma_vanishing_of_pure",
+        "purity_dichotomy_vanishing"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-PROOF-3339",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16433",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16433"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16433::extends_to::OWE-3339"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "With one weight D and all others zero, the weighted exponent sum is Db. For positive D the pure system’s log-prime form vanishes.",
+  "statement_sha256": "2b45b30dd97846bac044e587830bf6ee8dfb11c46c29c0e3a01625e886d56f92",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "pure-weight-exponent-sum",
+      "role": "primary",
+      "statement_sha256": "2b45b30dd97846bac044e587830bf6ee8dfb11c46c29c0e3a01625e886d56f92",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "pure-weight-exponent-sum",
+      "role": "secondary",
+      "statement_sha256": "2b45b30dd97846bac044e587830bf6ee8dfb11c46c29c0e3a01625e886d56f92",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The single nonzero weight gives the stated exponent sum and the pure log-prime expression vanishes.",
+    "reviewed_statement_sha256": "2b45b30dd97846bac044e587830bf6ee8dfb11c46c29c0e3a01625e886d56f92",
+    "slug": "pure-weight-exponent-sum",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Pure weighted exponents have vanishing log-prime form"
+}

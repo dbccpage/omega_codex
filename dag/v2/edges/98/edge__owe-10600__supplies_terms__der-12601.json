@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10600::supplies_terms::DER-12601",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10600",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The interval and its cone are supplied terms (lorentzian_interval_terms).",
+  "note_sha256": "f236b1a4e8943a5b83126337b06ab926403e14f6d7e87cebf2d699ca5dacd554",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "lorentzian_interval_terms"
+  ],
+  "to_id": "DER-12601"
+}

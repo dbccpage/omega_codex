@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOneRetained.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOneRetained",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneRetained.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "14b3a81f5330008cfc5cd054cd995308466befdbcd24710e623ebdd040c2943b",
+      "theorems": [
+        "authorization_requires_both",
+        "transmission_no_promotion",
+        "revision_no_promotion"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "A1-OWE-3295-PAIRED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16823",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16823"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16823::extends_to::OWE-3295"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Authorization requires evaluation and mandate. Transmission clears both bits and revision clears evaluation.",
+  "statement_sha256": "80354a038ca75fd58c81b26fb6fa148750465d8f02c0a495618d7d42ade72144",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "evaluation-and-mandate-required-for-authorization",
+      "role": "primary",
+      "statement_sha256": "80354a038ca75fd58c81b26fb6fa148750465d8f02c0a495618d7d42ade72144",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "evaluation-and-mandate-required-for-authorization",
+      "role": "secondary",
+      "statement_sha256": "80354a038ca75fd58c81b26fb6fa148750465d8f02c0a495618d7d42ade72144",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The authorization rule requires both flags. Transmission clears them and revision clears evaluation.",
+    "reviewed_statement_sha256": "80354a038ca75fd58c81b26fb6fa148750465d8f02c0a495618d7d42ade72144",
+    "slug": "evaluation-and-mandate-required-for-authorization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Transmission and revision cannot authorize"
+}

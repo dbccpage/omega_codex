@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-02::derives::DER-29",
+  "edge_terms_docs": [],
+  "from_id": "DER-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "S2Bool and C2 torsor action induce the 4-element pair space Bool x Bool with diagSwap and transposePair",
+  "note_sha256": "72ad4bc78b413bf334f86115c1d19a771b90fd3be124da6848a3a2a0b0864644",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-29"
+}

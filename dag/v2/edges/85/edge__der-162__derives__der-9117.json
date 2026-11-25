@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-162::derives::DER-9117",
+  "edge_terms_docs": [],
+  "from_id": "DER-162",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Current Omega delta non-sufficiency and kind/delta equivalence, connected to the complete packet.",
+  "note_sha256": "9363ec54840ef1513a01e0989cf0bb11a540272f22772ac519fbd4682308c29a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9117"
+}

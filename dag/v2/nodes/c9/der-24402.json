@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TowerReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TowerReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TowerReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8ec504251fff0841e3938820f8afbdac4ac0c4d62a455b44d62fbf5cdeb90212",
+      "theorems": [
+        "finite_typed_packet_collision_blocks_total_decoder_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8f2ecdcdb696fd711d6dfe9d159b0e0c1d342acf29055228324ecf9f26bcbdab",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TypedPacketShadow.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4402",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24402",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24402"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24402::extends_to::OWE-4402"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Concrete instance: finiteCollisionPacket sends both FinitePacketSource values to the same packet with targets false/true, so no total decoder exists (finite_typed_packet_collision_blocks_total_decoder).",
+  "statement_sha256": "f777c2cad4c19864e22bafef564a01d0f12897ccce63825a56f32d8c6eab19a1",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-packet-collision-prevents-decoder",
+      "role": "primary",
+      "statement_sha256": "f777c2cad4c19864e22bafef564a01d0f12897ccce63825a56f32d8c6eab19a1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-packet-collision-prevents-decoder",
+      "role": "secondary",
+      "statement_sha256": "f777c2cad4c19864e22bafef564a01d0f12897ccce63825a56f32d8c6eab19a1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The concrete two-source fixture maps both states to one packet and assigns opposite Boolean targets.",
+    "reviewed_statement_sha256": "f777c2cad4c19864e22bafef564a01d0f12897ccce63825a56f32d8c6eab19a1",
+    "slug": "finite-packet-collision-prevents-decoder",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Concrete instance: finiteCollisionPacket sends both FinitePacketSource values to the same packet with targets false/true, so no total decoder exists"
+}

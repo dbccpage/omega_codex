@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0690::derives::DER-200",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0690",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports EmpiricalModel and uses GlobalAssignment, chshInt, IsBinaryPM1 and chsh_deterministic_le for the value of each of the sixteen assignments; adds list mixtures, the total-variation floor and the isotropic optimum to the algebraic CHSH separation.",
+  "note_sha256": "b3a6c2c1909089a8108d9d7fcd6892c173a8432df704f8902e7879ff7ce59299",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-200"
+}

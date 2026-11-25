@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10707::supplies_terms::DER-14701",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10707",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies ruler_presentation_terms (shared site relabelling on both ends of a step) separated from independent end relabelling on z5Witness.",
+  "note_sha256": "bda442c40127fd5a88e55791792786757173f52841e29afcbbd39f27804d2053",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "ruler_presentation_terms"
+  ],
+  "to_id": "DER-14701"
+}

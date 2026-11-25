@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14852::derives::DER-14900",
+  "edge_terms_docs": [],
+  "from_id": "DER-14852",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.SwarmClaimLedgerContract for HeldOutPartition, HeldOutDisjoint, ledgerValidBool, and BatchOutcome.",
+  "note_sha256": "4c93162689309fb3c5ca0065f5025e8afde6a590845e53a2444c07f241e35a5b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14900"
+}

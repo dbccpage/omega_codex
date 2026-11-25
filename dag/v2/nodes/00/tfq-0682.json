@@ -1,0 +1,121 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Curvature.ReggeBianchi",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_regge_bianchi_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "36e3d49bf73c14792c33530a4a7562c4b02a2706f562fe76bf677cf33ee3db1c",
+      "theorems": [
+        "regge_bianchi_identity_unconditional",
+        "regge_bianchi_flat_system"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6f4aa9147efcbc93e9636087375130cde377bf6407df7675a400e1a54fd3f7f0",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0682_discrete_regge_bianchi_identity_and_flat_system.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7e0f1869d536afdd2588f906256093b1104a1e09b1cc7bc5c0ef600ad71156c2",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/relational_spacetime.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PO-CURVATURE-REGGE-BIANCHI",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0682",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0682",
+    "EDGE::TFQ-0681::derives::TFQ-0682"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0683"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0681"
+    ],
+    "primary_rust_module": "code/rust/src/po/relational_spacetime.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "0e52d84b-c1e6-5922-aebd-f80b0122ee75"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0682::derives::DER-120",
+    "EDGE::TFQ-0682::derives::TFQ-0683"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Unconditional discrete Regge-Bianchi conservation identity and flat hinge system characterization on finite simplicial complexes. Constructively formalized in Lean 4.33.0 module ProjectionObstruction.Curvature.ReggeBianchi across 2 checked declaration(s).",
+  "statement_sha256": "03bdc7aa9188c9f01f2ef3f39b601e5b98932c82262fb5c1e59c2451ef1d8921",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "integer-composition-curvature-has-zero-coboundary",
+      "role": "primary",
+      "statement_sha256": "03bdc7aa9188c9f01f2ef3f39b601e5b98932c82262fb5c1e59c2451ef1d8921",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "integer-composition-curvature-has-zero-coboundary",
+      "role": "secondary",
+      "statement_sha256": "03bdc7aa9188c9f01f2ef3f39b601e5b98932c82262fb5c1e59c2451ef1d8921",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four-level integer restriction formula cancels using subtraction preservation by the lowest map. The flat-system result uses the separately declared composition identities.",
+    "reviewed_statement_sha256": "03bdc7aa9188c9f01f2ef3f39b601e5b98932c82262fb5c1e59c2451ef1d8921",
+    "slug": "integer-composition-curvature-has-zero-coboundary",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Discrete Regge Bianchi Identity And Flat System"
+}

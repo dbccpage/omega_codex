@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-176::motivates_bridge::OWE-48",
+  "edge_terms_docs": [],
+  "from_id": "DER-176",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the normalized dyadic sums take the value [k = 0] owed as the Haar integral",
+  "note_sha256": "44ea45792edae1a1da8015c1f1f4041c5c0a5af5e53a6b276e6217ac3f418fbd",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-48"
+}

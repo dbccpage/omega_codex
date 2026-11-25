@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-34",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses Lean 4 core Nat, List, Bool, Setoid, and Quotient for finite-horizon distinction and minimal deterministic quotient.",
+  "note_sha256": "b428b31c44f9452e1ddc4722df63e4c28a7021b19325b02b281c35acdd80532e",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-34"
+}

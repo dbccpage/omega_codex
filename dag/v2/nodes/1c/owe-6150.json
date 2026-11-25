@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6150",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6150",
+  "incoming_edge_ids": [
+    "EDGE::DER-100::motivates_bridge::OWE-6150",
+    "EDGE::OWE-3000::supplies_terms::OWE-6150"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Persistence pairs of a filtered complex are recomputed by column reduction; each claimed birth/death page must match. Legacy source: pfp/infrastructure/tower_research/level_engine/payload/filtered_pages/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-35.map.json as PFP-35/filtered-pages-persistence; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4612c70da4042e75b73537e5d2c71753130725edddaf16bc47063ea8002f1b5f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "filtered-complex-persistence-pair-birth-death-page-replay",
+      "role": "primary",
+      "statement_sha256": "4612c70da4042e75b73537e5d2c71753130725edddaf16bc47063ea8002f1b5f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "filtered-complex-persistence-pair-birth-death-page-replay",
+      "role": "secondary",
+      "statement_sha256": "4612c70da4042e75b73537e5d2c71753130725edddaf16bc47063ea8002f1b5f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "filtered-complex-persistence-pair-birth-death-page-replay",
+      "role": "secondary",
+      "statement_sha256": "4612c70da4042e75b73537e5d2c71753130725edddaf16bc47063ea8002f1b5f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The independent column reduction supplies the comparison pairs. Claimed birth and death pages are checked against those pairs.",
+    "reviewed_statement_sha256": "4612c70da4042e75b73537e5d2c71753130725edddaf16bc47063ea8002f1b5f",
+    "slug": "filtered-complex-persistence-pair-birth-death-page-replay",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Persistence pairs of a filtered complex are recomputed by column reduction; each claimed birth/death page …"
+}

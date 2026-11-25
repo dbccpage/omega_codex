@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "124e78b19bd044c543e4eec99f5f866823a73a2a62156eeea4411f874cac75bb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_11.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4760",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4760",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4760"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4760::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Trager factorisation over Q(sqrt d) and exact square test in Q(sqrt d) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_11.md (sha256 124e78b19bd0), trager row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bda91c31b773aafb2741572a06db533388370bab84fa4941174eeb4f48694104",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "quadratic-field-trager-factorization-and-square-test",
+      "role": "primary",
+      "statement_sha256": "bda91c31b773aafb2741572a06db533388370bab84fa4941174eeb4f48694104",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "quadratic-field-trager-factorization-and-square-test",
+      "role": "secondary",
+      "statement_sha256": "bda91c31b773aafb2741572a06db533388370bab84fa4941174eeb4f48694104",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "quadratic-field-trager-factorization-and-square-test",
+      "role": "secondary",
+      "statement_sha256": "bda91c31b773aafb2741572a06db533388370bab84fa4941174eeb4f48694104",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The cited tools use norm-based factorization and a separate exact square criterion over the named rational and quadratic fields.",
+    "reviewed_statement_sha256": "bda91c31b773aafb2741572a06db533388370bab84fa4941174eeb4f48694104",
+    "slug": "quadratic-field-trager-factorization-and-square-test",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Trager factorisation over Q(sqrt d) and exact square test in Q(sqrt d)"
+}

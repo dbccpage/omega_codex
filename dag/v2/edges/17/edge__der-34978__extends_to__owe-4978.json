@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-34978::extends_to::OWE-4978",
+  "edge_terms_docs": [],
+  "from_id": "DER-34978",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-34978 checks the recovered assertion on the terms in its linked receipt.",
+  "note_sha256": "cf2fd0c66cfef17e1d70f292a4f5871885eb65a0d97fd36c2015bb23b74f8636",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4978"
+}

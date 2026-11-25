@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-164::derives::DER-201",
+  "edge_terms_docs": [],
+  "from_id": "DER-164",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports CfNegativeMassFixtures and uses sumL, negPart, packing_weak_duality, nmin_weak_duality, packing_optimum_of_certificate, PackingOptimum, NminOptimum, the 64-cell incidence and the p* and Q_5/8 tables; adds the general (m-1) N packing bound and CF <= 7 N_min on that scenario.",
+  "note_sha256": "8a459ac12668fb53e07734160e3e35bbdead1cbefb87df4d0ddfbbc7ed9ed1ec",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-201"
+}

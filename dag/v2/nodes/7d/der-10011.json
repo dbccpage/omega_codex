@@ -1,0 +1,101 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/SnfRetirement/ExternalBqnf.lean",
+      "kind": "lean_decl",
+      "module": "SnfRetirement.ExternalBqnf",
+      "receipt_path": "dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca",
+      "theorems": [
+        "exact_zero_circulation_is_not_the_zero_potential",
+        "balanced_defect_has_zero_circulation",
+        "zero_potential_does_not_cancel_balanced_defect",
+        "balanced_defect_is_exact"
+      ]
+    },
+    {
+      "bound_sha256": "dc60a717c1da3c7d8c5b6d93b1aaf45fa0c2e68cd6ea5d9ba48f2fa20e8ad349",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m9"
+    },
+    {
+      "content_sha256": "c2e992919fd5a208be8e2c35072c3906dce096afe82c375fc96f66f83ee037d0",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g03/src/bqnf_slice.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c4a53f43add9ed1764b88842e55a6ac39e25314671ee2f23162d3d13b9ea3113",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "SNF-M9-BALANCED-DEFECT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10011",
+  "incoming_edge_ids": [
+    "EDGE::DER-10001::derives::DER-10011",
+    "EDGE::OWE-01::supplies_terms::DER-10011"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10011::extends_to::OWE-4547"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A defect with zero circulation is routed to the unresolved residual, whatever the extension flag. The balanced defect (1 on a to b, -1 on b to c, 0 elsewhere) has zero circulation, the zero potential leaves residual 1 on a to b, and the potential 0, 1, 0 on a, b, c makes the residual zero on the three cycle arrows. These are exact_zero_circulation_is_not_the_zero_potential, balanced_defect_has_zero_circulation, zero_potential_does_not_cancel_balanced_defect and balanced_defect_is_exact in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-4547.",
+  "statement_sha256": "f510f8e430040f4877c5b068dbb6c33ed180ed34cc92bbdac66c63725e836b6b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "balanced-exact-defect-needs-nonzero-repair-potential",
+      "role": "primary",
+      "statement_sha256": "f510f8e430040f4877c5b068dbb6c33ed180ed34cc92bbdac66c63725e836b6b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "balanced-exact-defect-needs-nonzero-repair-potential",
+      "role": "secondary",
+      "statement_sha256": "f510f8e430040f4877c5b068dbb6c33ed180ed34cc92bbdac66c63725e836b6b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named balanced defect has zero circulation and an explicit nonzero repair potential. The zero potential leaves a nonzero residual.",
+    "reviewed_statement_sha256": "f510f8e430040f4877c5b068dbb6c33ed180ed34cc92bbdac66c63725e836b6b",
+    "slug": "balanced-exact-defect-needs-nonzero-repair-potential",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Zero circulation does not mean the zero potential repairs"
+}

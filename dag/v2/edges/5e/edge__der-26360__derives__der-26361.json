@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-26360::derives::DER-26361",
+  "edge_terms_docs": [],
+  "from_id": "DER-26360",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Excludes smaller charge lists in the five-charge minimality result.",
+  "note_sha256": "aff10385d5d39066649a92ee7431ab45c5bd60177bd4d096f72bb0ca8ed7e858",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-26361"
+}

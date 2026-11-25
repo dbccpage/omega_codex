@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16344::extends_to::OWE-3059",
+  "edge_terms_docs": [],
+  "from_id": "DER-16344",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Exact Rust result registered at DER-16344. Native Lean discharge remains open.",
+  "note_sha256": "02f76cdab9fa5049bde35cbfdf56476cacd6e1f9b97e5ddc53799ad240edc905",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3059"
+}

@@ -1,0 +1,101 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Research/UnnamedStructure/C5/ReflectionBridges.lean",
+      "kind": "lean_decl",
+      "module": "Research.UnnamedStructure.C5.ReflectionBridges",
+      "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9b6e5c810702abe4adf99c17646c11fa8e0b2399c40426e8fb832977a3db11b5",
+      "theorems": [
+        "prop_readout_iff_unique_choice",
+        "checker_image_iso",
+        "checker_image_receives",
+        "checker_encoded_verdicts"
+      ]
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b513df0284719fbfac05a86e528d6866e776e6e145cf3721d3e89500cbd14bca",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C5/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "U0-REFLECTION-BRIDGES",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "U0_free_single_orbit"
+  ],
+  "id": "DER-812",
+  "incoming_edge_ids": [
+    "EDGE::DER-400::derives::DER-812",
+    "EDGE::DER-703::derives::DER-812",
+    "EDGE::DER-811::derives::DER-812",
+    "EDGE::OWE-01::supplies_terms::DER-812",
+    "EDGE::OWE-203::supplies_terms::DER-812"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-812::derives::DER-803"
+  ],
+  "research_map_refs": [
+    "N06",
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The Boolean readout of the two-proposition presentation is equivalent to UniqueChoiceBool. The actual verdict image of the Reach checker is equivariantly isomorphic to Bool, with explicit accepted and refused encoded inputs. Encoding and verifying the checker in its own rules and a host-general reflection theorem remain open.",
+  "statement_sha256": "5f18a58c4b46d5ddf8496b276b60cf290e0d10df7dea65a887617ce27bfcf274",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "boolean-proposition-readout-price-and-reach-image",
+      "role": "primary",
+      "statement_sha256": "5f18a58c4b46d5ddf8496b276b60cf290e0d10df7dea65a887617ce27bfcf274",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "boolean-proposition-readout-price-and-reach-image",
+      "role": "secondary",
+      "statement_sha256": "5f18a58c4b46d5ddf8496b276b60cf290e0d10df7dea65a887617ce27bfcf274",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "boolean-proposition-readout-price-and-reach-image",
+      "role": "secondary",
+      "statement_sha256": "5f18a58c4b46d5ddf8496b276b60cf290e0d10df7dea65a887617ce27bfcf274",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Reading the declared proposition orbit into Bool requires the Boolean unique-choice principle. The Reach verdict image has separate accepted and refused witnesses.",
+    "reviewed_statement_sha256": "5f18a58c4b46d5ddf8496b276b60cf290e0d10df7dea65a887617ce27bfcf274",
+    "slug": "boolean-proposition-readout-price-and-reach-image",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The Proposition Readout Price and the Actual Reach Image"
+}

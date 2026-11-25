@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.GenesisResults",
+      "receipt_path": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a",
+      "theorems": [
+        "up_iff_legal",
+        "act_up_comm",
+        "path4_star4_not_isomorphic",
+        "equal_cost_non_isomorphic_extensions",
+        "equal_cost_supplies_no_law"
+      ]
+    },
+    {
+      "content_sha256": "c37f2bd651d57c87ec0d2150c16a5302de371d26f1762790b510c67c18bcdfc1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f19521f7f721abe395a13de2d0d2e0de0c1ea5684b742e209e60a7d0ee476712",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3a288f5ee8e69b836addbc8081d5daa2c8017c1c0b856f8d15d6d3c9984a37aa",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Attachment.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "562f82c34e62c01d42ef677cad9329ccb210f121f6123a685603a0cdb8b67d3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/RenamingStructure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "A4-GENESIS-4970",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-44970",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-44970"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-44970::extends_to::OWE-4970"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The up family consists exactly of the specified legal one-edge extensions and attachment commutes with renaming on its stated terms. Extending the same three-vertex tree at two different positions yields nonisomorphic four-vertex path and star trees using equal-length event blocks.",
+  "statement_sha256": "c4063b4a144d2c852253b7d1242e74b6419b699da8da7fb96692f756fefc831f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C05",
+      "key": "graph-trees",
+      "label": "Trees",
+      "review_slug": "legal-tree-extensions-and-equal-cost-nonisomorphism",
+      "role": "primary",
+      "statement_sha256": "c4063b4a144d2c852253b7d1242e74b6419b699da8da7fb96692f756fefc831f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "legal-tree-extensions-and-equal-cost-nonisomorphism",
+      "role": "secondary",
+      "statement_sha256": "c4063b4a144d2c852253b7d1242e74b6419b699da8da7fb96692f756fefc831f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The legal one-edge extension characterization and renaming law hold on their declared terms. Equal-length extensions of the same tree exhibit two nonisomorphic shapes.",
+    "reviewed_statement_sha256": "c4063b4a144d2c852253b7d1242e74b6419b699da8da7fb96692f756fefc831f",
+    "slug": "legal-tree-extensions-and-equal-cost-nonisomorphism",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Legal tree extensions of equal cost"
+}

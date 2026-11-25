@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10556::extends_to::DER-10594",
+  "edge_terms_docs": [],
+  "from_id": "DER-10556",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the latency theorems beside the prefix-budget numerals at DER-10556.",
+  "note_sha256": "0c784d88886810e2005bc4cffc61234a69345fdee9cc2cb243449567d90d7539",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10594"
+}

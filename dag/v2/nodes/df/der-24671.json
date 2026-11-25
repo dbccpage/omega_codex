@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteAuthorityObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteAuthorityObligations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteAuthorityObligations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "00062d2bd94b741046eaf7985edcaa4f4c82fe47dd7d220d6a984891a92bfa0e",
+      "theorems": [
+        "residual_not_auth"
+      ]
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4671",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24671",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24671"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24671::extends_to::OWE-4671"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every residual outcome, its residual terminal fails IsAuth.",
+  "statement_sha256": "10129c92f38780bf2c61ddc807706019037cebba8d961061ddfe23d729fa217b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "residual-terminals-exclude-authority",
+      "role": "primary",
+      "statement_sha256": "10129c92f38780bf2c61ddc807706019037cebba8d961061ddfe23d729fa217b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "residual-terminals-exclude-authority",
+      "role": "secondary",
+      "statement_sha256": "10129c92f38780bf2c61ddc807706019037cebba8d961061ddfe23d729fa217b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The authority predicate is false in the supplied residual constructor case.",
+    "reviewed_statement_sha256": "10129c92f38780bf2c61ddc807706019037cebba8d961061ddfe23d729fa217b",
+    "slug": "residual-terminals-exclude-authority",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A residual is never an authority"
+}

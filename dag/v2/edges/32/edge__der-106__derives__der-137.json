@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-106::derives::DER-137",
+  "edge_terms_docs": [],
+  "from_id": "DER-106",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports RungIso: HoldsTwo, Iso, separable_iso, collapsed_iso, step_cases, exhausted_of_no_inst.",
+  "note_sha256": "098d92a22e0406fbf82bc759734e6d0e34f7c840092d82ecb34d8bb0f1fb68fe",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-137"
+}

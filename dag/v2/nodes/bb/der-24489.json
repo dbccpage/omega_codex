@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/HigherCategories.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.HigherCategories",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "03610f95c1947683ec574897c8e5acf845cbbe17a72f85a3a1d2564c1ebe58f1",
+      "theorems": [
+        "dendroidal_simplicial_nerve_agreement"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f64ff0ca87c216ee8c1f3d43470c827fae69688b1feeba37ced8fff3cd9ec945",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DendroidalSet.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4489",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24489",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24489"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24489::extends_to::OWE-4489"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the arity-1 tree the dendroidal filler composite equals the simplicial inner 2-horn filler face (dendroidal_simplicial_nerve_agreement).",
+  "statement_sha256": "d3f1c85ce8d1980a0a026db6e45e3cd2adc703931283bf9dbfcc91612e190915",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "arity-one-dendroidal-horn",
+      "role": "primary",
+      "statement_sha256": "d3f1c85ce8d1980a0a026db6e45e3cd2adc703931283bf9dbfcc91612e190915",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "arity-one-dendroidal-horn",
+      "role": "secondary",
+      "statement_sha256": "d3f1c85ce8d1980a0a026db6e45e3cd2adc703931283bf9dbfcc91612e190915",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The comparison computes the face on the specified arity-one tree.",
+    "reviewed_statement_sha256": "d3f1c85ce8d1980a0a026db6e45e3cd2adc703931283bf9dbfcc91612e190915",
+    "slug": "arity-one-dendroidal-horn",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On the arity-1 tree the dendroidal filler composite equals the simplicial inner 2-horn filler face"
+}

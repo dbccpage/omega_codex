@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3724",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3724",
+  "incoming_edge_ids": [
+    "EDGE::DER-119::motivates_bridge::OWE-3724",
+    "EDGE::OWE-3000::supplies_terms::OWE-3724"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Two-step binary tree with drift cancelling across branches: stopped and full-horizon expectations equal x0, yet the martingale equations fail; conservation does not establish optional-stopping applicability. Legacy source: tests/test_martingale_receipts.py:test_accidental_conservation_does_not_establish_applicability, test_2000_exact_cases_against_path_enumeration. Listed in the legacy claim map legacy_2026-11-10/LGGR-04.map.json as LGGR-04/optional-stopping-applicability-vs-conservation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5f7fb3d424658e9f41aa95e412157d66dfd8971a984bedd1180c1bc1ded56c68",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "stopped-expectation-conservation-without-martingale-terms",
+      "role": "primary",
+      "statement_sha256": "5f7fb3d424658e9f41aa95e412157d66dfd8971a984bedd1180c1bc1ded56c68",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "stopped-expectation-conservation-without-martingale-terms",
+      "role": "secondary",
+      "statement_sha256": "5f7fb3d424658e9f41aa95e412157d66dfd8971a984bedd1180c1bc1ded56c68",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Opposite drifts on the two branches cancel in the reported expectation. The individual martingale equations fail on that tree.",
+    "reviewed_statement_sha256": "5f7fb3d424658e9f41aa95e412157d66dfd8971a984bedd1180c1bc1ded56c68",
+    "slug": "stopped-expectation-conservation-without-martingale-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two-step binary tree with drift cancelling across branches: stopped and full-horizon expectations equal …"
+}

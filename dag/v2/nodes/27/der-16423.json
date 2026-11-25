@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/PacketQuotients.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.PacketQuotients",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/PacketQuotients.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bd148156932d8ad4e0bf9aed9e7d4bad0144f81db393bf346258ac73eb176dde",
+      "theorems": [
+        "local_product_invariant"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-PROOF-3267",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16423",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16423"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16423::extends_to::OWE-3267"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a joint carrier fibre both component readings agree, so their local product is invariant.",
+  "statement_sha256": "031c3d8283f0b16e9f97b4246940fbd5ba8ccca3b8f9ef484f553f6ba4b0d620",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "local-product-constant-on-joint-carrier-fibres",
+      "role": "primary",
+      "statement_sha256": "031c3d8283f0b16e9f97b4246940fbd5ba8ccca3b8f9ef484f553f6ba4b0d620",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "local-product-constant-on-joint-carrier-fibres",
+      "role": "secondary",
+      "statement_sha256": "031c3d8283f0b16e9f97b4246940fbd5ba8ccca3b8f9ef484f553f6ba4b0d620",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Boolean local product is defined by the two carrier values and therefore has fibre constancy.",
+    "reviewed_statement_sha256": "031c3d8283f0b16e9f97b4246940fbd5ba8ccca3b8f9ef484f553f6ba4b0d620",
+    "slug": "local-product-constant-on-joint-carrier-fibres",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Local product invariance on joint carrier fibres"
+}

@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/IncidenceCountermodels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.IncidenceCountermodels",
+      "receipt_path": "dag/derivations/integration/grade_one_receipts/IncidenceCountermodels.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5eac48e064f20db67dd7f8a79ef584b51e139231dfafdb82643af485e67d1b70",
+      "theorems": [
+        "incompatible_possibilities"
+      ]
+    },
+    {
+      "content_sha256": "4ae941492256d3a389702d7e033987c7d1e4d2fdb5749a4d1e7ddfe47d717119",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_receipts/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "GRADE-ONE-3988",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16787",
+  "incoming_edge_ids": [
+    "EDGE::DER-9140::extends_to::DER-16787",
+    "EDGE::OWE-01::supplies_terms::DER-16787"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16787::extends_to::OWE-3988"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "With no links the equalities A0 = B0 and A0 = B1 each have a locally distinct filling. Their conjunction contradicts local distinctness at B for every occupant type.",
+  "statement_sha256": "d8e552d66a46a8462410711ffacbb86899eb1fc78bfca61a5e9606c8f84511f1",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "individually-realizable-incidence-equalities-with-impossible-conjunction",
+      "role": "primary",
+      "statement_sha256": "d8e552d66a46a8462410711ffacbb86899eb1fc78bfca61a5e9606c8f84511f1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "individually-realizable-incidence-equalities-with-impossible-conjunction",
+      "role": "secondary",
+      "statement_sha256": "d8e552d66a46a8462410711ffacbb86899eb1fc78bfca61a5e9606c8f84511f1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each equation holds in some locally distinct filling. Their conjunction identifies the two ends of the second incidence for any occupant type.",
+    "reviewed_statement_sha256": "d8e552d66a46a8462410711ffacbb86899eb1fc78bfca61a5e9606c8f84511f1",
+    "slug": "individually-realizable-incidence-equalities-with-impossible-conjunction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Individually realizable equalities in two incidences"
+}

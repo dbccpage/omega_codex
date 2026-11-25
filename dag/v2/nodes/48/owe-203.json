@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "supplied-terms",
+  "code": "R1-SUPPLIED-FREE-SINGLE-ORBIT",
+  "defines_terms": [
+    "U0_free_single_orbit"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "U0_free_single_orbit"
+  ],
+  "id": "OWE-203",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::OWE-203"
+  ],
+  "layer": "0_HOST_AND_ADMISSIONS",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-203::supplies_terms::DER-800",
+    "EDGE::OWE-203::supplies_terms::DER-801",
+    "EDGE::OWE-203::supplies_terms::DER-802",
+    "EDGE::OWE-203::supplies_terms::DER-803",
+    "EDGE::OWE-203::supplies_terms::DER-804",
+    "EDGE::OWE-203::supplies_terms::DER-805",
+    "EDGE::OWE-203::supplies_terms::DER-807",
+    "EDGE::OWE-203::supplies_terms::DER-808",
+    "EDGE::OWE-203::supplies_terms::DER-811",
+    "EDGE::OWE-203::supplies_terms::DER-812",
+    "EDGE::OWE-203::supplies_terms::DER-9143"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05",
+    "N06"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record U0 includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.",
+  "statement_sha256": "93bf4e933c4fb33c6e2a05e58368d3cf0a47c5e7fc3b6a02ecc956d5f41188ff",
+  "status_detail": "SUPPLIED_HOST_TERMS",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "free-single-orbit-carrier",
+      "role": "primary",
+      "statement_sha256": "93bf4e933c4fb33c6e2a05e58368d3cf0a47c5e7fc3b6a02ecc956d5f41188ff",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "free-single-orbit-carrier",
+      "role": "secondary",
+      "statement_sha256": "93bf4e933c4fb33c6e2a05e58368d3cf0a47c5e7fc3b6a02ecc956d5f41188ff",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The terms supply a carrier with a free partner map and coverage by one orbit. The record includes involutivity and points to its separate recovery from freeness and coverage.",
+    "reviewed_statement_sha256": "93bf4e933c4fb33c6e2a05e58368d3cf0a47c5e7fc3b6a02ecc956d5f41188ff",
+    "slug": "free-single-orbit-carrier",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Supplied U0 Carrier and Free Single Orbit"
+}

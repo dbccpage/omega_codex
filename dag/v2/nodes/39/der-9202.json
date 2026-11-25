@@ -1,0 +1,104 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SectorCapacity.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SectorCapacity",
+      "receipt_path": "dag/derivations/06_wdp/sector_capacity/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "14ad581876f1203a60b3a775557951842ffc000030a01bf35a783f88bd961934",
+      "theorems": [
+        "WitnessedDifference.SectorCapacity.sector_calibration_determines_capacity",
+        "WitnessedDifference.SectorCapacity.diagonal_respects_signs",
+        "WitnessedDifference.SectorCapacity.diagonal_conserves_capacity",
+        "WitnessedDifference.SectorCapacity.finite_sign_invariant_capacity_iff_diagonal",
+        "WitnessedDifference.SectorCapacity.polarized_capacity_is_weighted_dot",
+        "WitnessedDifference.SectorCapacity.repair_cost_is_minimum",
+        "WitnessedDifference.SectorCapacity.repair_cost_squared_fails_capacity_conservation"
+      ]
+    },
+    {
+      "bound_sha256": "ab7a9eaad5fec31b1da751138f9f013954a315320ea395b8d78ffc2af20f905c",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_sector_capacity.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_sector_capacity"
+    },
+    {
+      "content_sha256": "4b98eac925bf4888ac4580d547c772e1220d884f9905ae775a41c850862c01d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/sector_capacity/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "FINITE-SECTOR-CAPACITY-CALIBRATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9202",
+  "incoming_edge_ids": [
+    "EDGE::DER-84::derives::DER-9202",
+    "EDGE::DER-9137::derives::DER-9202",
+    "EDGE::OWE-01::supplies_terms::DER-9202"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9202::derives::DER-9203",
+    "EDGE::DER-9202::motivates_bridge::IMG-03",
+    "EDGE::DER-9202::motivates_bridge::OWE-15"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For any integer-valued capacity C on a finite list of integer staging coordinates, the parallelogram law and invariance under a sign flip in any one coordinate are equivalent to C(u) being the sum of C(e_i) times u_i squared. Its polarized difference is four times the corresponding weighted dot product. On two supplied unit-price two-edge cycles sharing one root, the jointly attained minimum is 1, 1, 2, 2 at the two axis stagings, their sum, and their difference. The squared minima give 8 versus 4 in the parallelogram law. Sector choices, capacity laws and calibrations are inputs to the recovery, and this repair cost cannot supply the law by squaring.",
+  "statement_sha256": "990824ef41fd241a00abe33b107308811bfe8d48cc7d4c1f7465010e88831df5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "diagonal-integer-capacities-from-parallelogram-and-coordinate-sign-laws",
+      "role": "primary",
+      "statement_sha256": "990824ef41fd241a00abe33b107308811bfe8d48cc7d4c1f7465010e88831df5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "diagonal-integer-capacities-from-parallelogram-and-coordinate-sign-laws",
+      "role": "secondary",
+      "statement_sha256": "990824ef41fd241a00abe33b107308811bfe8d48cc7d4c1f7465010e88831df5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "diagonal-integer-capacities-from-parallelogram-and-coordinate-sign-laws",
+      "role": "secondary",
+      "statement_sha256": "990824ef41fd241a00abe33b107308811bfe8d48cc7d4c1f7465010e88831df5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Independent sign invariance and the parallelogram law determine the weighted square sum. Squared repair minima fail the law on the named two-cycle carrier.",
+    "reviewed_statement_sha256": "990824ef41fd241a00abe33b107308811bfe8d48cc7d4c1f7465010e88831df5",
+    "slug": "diagonal-integer-capacities-from-parallelogram-and-coordinate-sign-laws",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite sector calibration and the squared repair-cost obstruction"
+}

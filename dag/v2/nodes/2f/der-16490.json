@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.TreeSubstitutionLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976",
+      "theorems": [
+        "comp_assoc",
+        "comp_identity",
+        "identity_comp",
+        "comp_inverse",
+        "inverse_comp",
+        "external_act_identity",
+        "external_act_comp",
+        "external_act_inverse",
+        "external_act_rejected_iff"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "QUEUE-PROOF-3414",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16490",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16490"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16490::extends_to::OWE-3414"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Profile reindexings have associative composition, identities and inverses. Their action on typed external trees respects these operations and preserves and reflects occurrence rejection.",
+  "statement_sha256": "763f2ae1000f779eb69fb4d9e759b45abcda023c6cab8b776f1e1787a1deb7ea",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "profile-groupoid-tree-action",
+      "role": "primary",
+      "statement_sha256": "763f2ae1000f779eb69fb4d9e759b45abcda023c6cab8b776f1e1787a1deb7ea",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "profile-groupoid-tree-action",
+      "role": "secondary",
+      "statement_sha256": "763f2ae1000f779eb69fb4d9e759b45abcda023c6cab8b776f1e1787a1deb7ea",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "profile-groupoid-tree-action",
+      "role": "secondary",
+      "statement_sha256": "763f2ae1000f779eb69fb4d9e759b45abcda023c6cab8b776f1e1787a1deb7ea",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Profile reindexings form the declared groupoid and act compatibly on typed external trees.",
+    "reviewed_statement_sha256": "763f2ae1000f779eb69fb4d9e759b45abcda023c6cab8b776f1e1787a1deb7ea",
+    "slug": "profile-groupoid-tree-action",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Profile groupoid acting on typed external trees"
+}

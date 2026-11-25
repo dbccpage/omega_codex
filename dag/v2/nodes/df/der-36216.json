@@ -1,0 +1,126 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/RationalRepair.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.RationalRepair",
+      "receipt_path": "dag/derivations/integration/grade_two_native_follow_up/RationalRepair.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "000829ac046ab691398177e7b7234a82e35b6df7b4a8f1c871138f10f01fa56b",
+      "theorems": [
+        "vector_cycle_minimum",
+        "weighted_operator_norm",
+        "vector_triangle_minimum",
+        "two_by_three_operator_norm",
+        "rat_le_refl",
+        "neg_le_neg",
+        "sub_add_cancel_q",
+        "magnitude_zero",
+        "magnitude_nonneg",
+        "le_magnitude",
+        "neg_le_magnitude",
+        "add_le_add",
+        "mul_le_mul_of_nonneg_left",
+        "mul_le_mul_of_nonneg_right",
+        "magnitude_add",
+        "sum_nil",
+        "sum_cons",
+        "sum_add",
+        "sum_congr",
+        "sum_le_sum",
+        "sum_mul_left",
+        "apply_add",
+        "packet_cost_lower",
+        "sum_zero",
+        "sum_swap",
+        "sum_sub",
+        "magnitude_sum",
+        "sum_append",
+        "prefix_step",
+        "prefix_indicator",
+        "prefix_telescope",
+        "circulation_unchanged",
+        "scalar_cycle_lower",
+        "concentrated_residual",
+        "scalar_cycle_attains",
+        "vector_cost_by_coordinate",
+        "magnitude_of_nonpos",
+        "magnitude_mul",
+        "weighted_matrix_column_bound",
+        "apply_basis",
+        "basis_mass"
+      ]
+    },
+    {
+      "content_sha256": "b9cab1aab567b242e43a37fe8bc6f665cbf561d1fc76fc435450a3de31477225",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "GRADE-TWO-NATIVE-FOLLOWUP-4816",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36216",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-36216"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36216::extends_to::OWE-4816"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the supplied oriented cycle, a least-weight edge times the absolute coordinate circulation gives the exact minimum over all rational vertex potentials. Weighted matrix norm bounds are equivalent to the column bounds and the two named inputs attain 4 and 2.",
+  "statement_sha256": "b216ddacb2a59aa7d2a37dfd24caea4a71854408c17ba6c9a8c9bef03ae41dd6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cycle-residual-minimum-and-weighted-matrix-column-bounds",
+      "role": "primary",
+      "statement_sha256": "b216ddacb2a59aa7d2a37dfd24caea4a71854408c17ba6c9a8c9bef03ae41dd6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "cycle-residual-minimum-and-weighted-matrix-column-bounds",
+      "role": "secondary",
+      "statement_sha256": "b216ddacb2a59aa7d2a37dfd24caea4a71854408c17ba6c9a8c9bef03ae41dd6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "cycle-residual-minimum-and-weighted-matrix-column-bounds",
+      "role": "secondary",
+      "statement_sha256": "b216ddacb2a59aa7d2a37dfd24caea4a71854408c17ba6c9a8c9bef03ae41dd6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The least edge weight scales the absolute circulation minimum. The separate matrix norm statement reduces to column bounds and checks the two named values.",
+    "reviewed_statement_sha256": "b216ddacb2a59aa7d2a37dfd24caea4a71854408c17ba6c9a8c9bef03ae41dd6",
+    "slug": "cycle-residual-minimum-and-weighted-matrix-column-bounds",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational vector cycle minimum and weighted column norm"
+}

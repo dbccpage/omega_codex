@@ -1,0 +1,156 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/HollowSphereDualities.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.HollowSphereDualities",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_hollow_sphere_dualities_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c2ab7012e63fa6c0a30d5f33aba16054bc5858c193062b930953355516c66c08",
+      "theorems": [
+        "le_iabs",
+        "neg_le_iabs",
+        "iabs_cases",
+        "mul_le_iabs_of_box",
+        "pent_pair_d2_transpose",
+        "pent_d3_eq_pair_W",
+        "hollow_pent_closed_iff_multiple_W",
+        "hollow_pent_l1_weak_duality",
+        "hollow_pent_l1_strong_duality",
+        "hollow_pent_lp_weak_duality",
+        "hollow_pent_dual_attained",
+        "hollow_pent_phi3_duality",
+        "hollow_pent_W_fixture",
+        "hollow_pent_lp_needs_closed",
+        "hollow_pent_lp_needs_box",
+        "s4_cochain4_ext",
+        "s4Flux_eq_pair_vstar",
+        "s4_d3_comp_d2_zero",
+        "s4_d3T_vstar",
+        "s4_closed_iff_multiple_vstar",
+        "s4_pair_d3_transpose",
+        "s4_flux_d3_zero",
+        "s4_prim_residual",
+        "s4_exact_iff_flux_zero",
+        "s4_l1_weak_duality",
+        "s4_l1_strong_duality",
+        "s4_lp_weak_duality",
+        "s4_dual_attained",
+        "s4_phi4_duality",
+        "s4_vstar_fixture",
+        "s4_unit_cell_fixture",
+        "s4_near_miss_suboptimal_gauge",
+        "s4_near_miss_not_closed",
+        "s4_near_miss_box",
+        "two_cavity_exact_iff",
+        "two_cavity_l1_weak_duality",
+        "two_cavity_l1_strong_duality",
+        "two_cavity_total_flux_of_exact",
+        "two_cavity_total_flux_le_phi2",
+        "poison_cancelling_flux_fixture",
+        "total_flux_test_unsound"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "55d8edce48dcff7ade72fc2edae95c49275cc02e51457da830b81aa6a86e6f42",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_hollow_sphere_dualities_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_hollow_sphere_dualities_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "WDP-HOLLOW-SPHERE-L1-DUALITIES-S3-S4-TWO-CAVITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-217",
+  "incoming_edge_ids": [
+    "EDGE::DER-55::derives::DER-217",
+    "EDGE::OWE-01::supplies_terms::DER-217"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-217::extends_to::IMG-01",
+    "EDGE::DER-217::motivates_bridge::OWE-6015",
+    "EDGE::DER-217::motivates_bridge::OWE-6244",
+    "EDGE::DER-217::motivates_bridge::OWE-6391",
+    "EDGE::DER-217::motivates_bridge::OWE-6392"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28",
+    "N29",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/HollowSphereDualities.lean (core-only reconstruction of PFP@8050c66: education/004_oepfp/math/math_higher_cochains_and_bianchi_obstructions.md sections 3 and 4.2 to 4.3, the Demo 9 dossier workflows/wf18_dossier_replay_campaign/pilots/pilot_0000190/misc/source (claim.md, input.yaml, checker.py, witness_valid.json, witness_near_miss.json, checker_output.json), papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/recreated_run/native_phi3_phi4_composition_scope.md, and workflows/tasks/certified_challenges/c019_h2_obstruction_extension (CHALLENGE.md section 3 and 6, judge_packet/cases/poison_cancelling_flux_01.json, judge_packet/checkers/h2_obstruction_checker.py); the legacy checks one exact-fraction certificate per dossier; layer structural obstruction with formal distinction, no physical reading of flux or cavity). Degree 3 on the boundary of the 4-simplex, reusing PentCochain2, PentCochain3, pent_d2, pent_d3 and primPentachoron3 of the imported HigherSimplicialCohomology (every 2- and 3-face of Delta^4 lies on its boundary, and pent_d3 H is the pairing with W = (1, -1, 1, -1, 1)): for every 3-cochain H and every 2-cochain F, |pent_d3 H| <= ||H - d2 F||_1 (hollow_pent_l1_weak_duality) with equality at the cone primitive (hollow_pent_l1_strong_duality); the transpose pent_d2T satisfies <d2 F, u> = <F, d2T u> (pent_pair_d2_transpose); closed 3-chains are exactly the integer multiples of W (hollow_pent_closed_iff_multiple_W); every closed 3-chain in the unit box pairs with H to at most ||H - d2 F||_1 (hollow_pent_lp_weak_duality) and sgn(pent_d3 H) W is closed, in the unit box and attains |pent_d3 H| (hollow_pent_dual_attained; the summary hollow_pent_phi3_duality states min = max with this feasible witness). Fixture: the legacy H = W/5 scaled by 5 has Phi3 = 5, attained by the zero potential and the dual W, and is not exact (hollow_pent_W_fixture). Degree 4 on the boundary of the 5-simplex: explicit integer carriers on 20 triangles, 15 tetrahedra and 6 pentachora with coboundaries s4_d2, s4_d3 (the 6 x 15 table of s4_d3 equals the legacy d3 row for row) and transpose s4_d3T; d3 o d2 = 0 for every 2-cochain (s4_d3_comp_d2_zero); d3^T v* = 0 for v* = (-1, 1, -1, 1, -1, 1) (s4_d3T_vstar); closed 4-chains are exactly the integer multiples of v* (s4_closed_iff_multiple_vstar); G is exact iff <G, v*> = 0 (s4_exact_iff_flux_zero); for every G and every 3-cochain C, |<G, v*>| <= ||G - d3 C||_1 (s4_l1_weak_duality) with equality at the cone primitive primS4 G (s4_l1_strong_duality); LP weak duality over closed boxed 4-chains and attainment by the closed boxed witness sgn<G, v*> v* (s4_lp_weak_duality, s4_dual_attained; summary s4_phi4_duality). Fixtures: target v* (legacy G = v*/6 scaled by 6) has Phi4 = 6 = 6 * 1 with C* = 0 attaining and is not exact (s4_vstar_fixture); a unit cell has Phi4 = 1 (s4_unit_cell_fixture); the legacy near misses: the gauge 6 e_0123 leaves primal value 16 (s4_near_miss_suboptimal_gauge), the all-ones 4-chain is not closed and would exceed the minimum (s4_near_miss_not_closed), 2 v* is closed, outside the box and pairs to 12 against Phi4 = 6 (s4_near_miss_box). Two disjoint hollow tetrahedra with the face order of the imported module: B is exact iff both shell charges vanish (two_cavity_exact_iff); for every B and every potential, |q0| + |q1| <= ||B - d1 omega||_1 with equality at the per-shell rooted primitives (two_cavity_l1_weak_duality, two_cavity_l1_strong_duality), so Phi2 is the sum of the per-shell charge magnitudes; the total flux q0 + q1 vanishes on exact targets and only bounds Phi2 from below (two_cavity_total_flux_of_exact, two_cavity_total_flux_le_phi2); the legacy poison_cancelling_flux_01 target has charges +4 and -4, total flux 0, is not exact and has Phi2 = 8 attained by the zero potential (poison_cancelling_flux_fixture), so a total-flux test calls an obstructed target extendable (total_flux_test_unsound). Countermodels: without closedness the all-ones chain beats the minimum on both spheres (hollow_pent_lp_needs_closed, s4_near_miss_not_closed); without the unit box 2 W and 2 v* do (hollow_pent_lp_needs_box, s4_near_miss_box). Minima: Phi3, Phi4, Phi2 with task make the target exact by subtracting a coboundary, comparison class every integer cochain one degree down, cost measure the unit-weight l1 norm of the residual on the top cells. Differences from the source: statements hold for every integer target, not one certificate; the dual side is carried on the two spheres only, on the two shells only the primal side; integer data only, so rational data is covered only after clearing denominators (fixtures scaled by 5 and 6); unit weights only, the weighted rational LP and the general mode Q dichotomy of c019 are not carried; ranks, Betti numbers, Euler characteristic, d1 d0 = 0 and d2 d1 = 0 on the boundary of the 5-simplex, the Rust verify_phi4 replay, the float near miss and the declared Pontryagin/Chern carrier are not carried. The legacy checker_output.json records the 2 v* near miss as refused for a non-closed witness; the matrices make 2 v* closed, so that recorded refusal code is inconsistent with the input (the case is still refused, for the box). Admissions: Lean core host, chosen carriers and cell orders, unit weights, Int coefficients, DecidableEq on the cochain structures for decided fixtures. OPEN/OWED: weighted rational Phi_k, general complexes, the Betti and rank census in Lean, cup-product and characteristic-class readings.",
+  "statement_sha256": "7c63cb028136c069c54ed5dd000a9d50504f84e36c703524bed8545d052ad74f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "unit-weight-l1-duality-on-two-simplex-boundaries",
+      "role": "primary",
+      "statement_sha256": "7c63cb028136c069c54ed5dd000a9d50504f84e36c703524bed8545d052ad74f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "unit-weight-l1-duality-on-two-simplex-boundaries",
+      "role": "secondary",
+      "statement_sha256": "7c63cb028136c069c54ed5dd000a9d50504f84e36c703524bed8545d052ad74f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "unit-weight-l1-duality-on-two-simplex-boundaries",
+      "role": "secondary",
+      "statement_sha256": "7c63cb028136c069c54ed5dd000a9d50504f84e36c703524bed8545d052ad74f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared hollow simplex spheres give top-degree pairings, dual lower bounds and attained costs. The corresponding shells have the stated primal constructions.",
+    "reviewed_statement_sha256": "7c63cb028136c069c54ed5dd000a9d50504f84e36c703524bed8545d052ad74f",
+    "slug": "unit-weight-l1-duality-on-two-simplex-boundaries",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Hollow-Sphere L1 Dualities One and Two Degrees Up: Phi3 = |<H, W>| on the Boundary of Delta^4, the Degree-4 Chain Law and Phi4 = |<G, v*>| on the Boundary of Delta^5, and the Two-Cavity Cancelling-Flux Obstruction"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9160::derives::DER-9166",
+  "edge_terms_docs": [],
+  "from_id": "DER-9160",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Extends the positive-joint criterion to the exact minimum negative mass; zero exactly on that criterion.",
+  "note_sha256": "c2d81a31bf8adddce1292debdc9258f14c9ac3bf2d6c71e3caffebad8ca2de5b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9166"
+}

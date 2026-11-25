@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "8667f484857e4394a5e1bceff2afc9bb9cb3adaf8f253a00d7e0935c8fc0767c",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_ready_intake_receipts.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_ready_intake_receipts"
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "69eac2ae316cc6aefb8bef5707450c7a67804f2b4cdd8a7828224ae673c703f3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c6ffea0c7c63b8026e7862b5b74364f234970dce759dde850517ba6cbfa35641",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "READY-INTAKE-3003",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16303",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16303"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16303::extends_to::OWE-3003"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The original Lean host records the following theorem. Over an odd finite field of size q, a nontrivial star-compatible additive character into an involutive commutative domain gives the character orthogonality sum and Gauss squared norm q, hence the q+1-family Gram identities. The complex realization gives q+1 mutually unbiased bases. The Rust check binds the declaration and its recorded dependencies to the archived source and successful elaboration.",
+  "statement_sha256": "75138414578f3b5a0233858861fc08e7dbb96031c47dcc9ae6c0430ec1964f19",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "odd-field-character-gauss-gram-identities",
+      "role": "primary",
+      "statement_sha256": "75138414578f3b5a0233858861fc08e7dbb96031c47dcc9ae6c0430ec1964f19",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "odd-field-character-gauss-gram-identities",
+      "role": "secondary",
+      "statement_sha256": "75138414578f3b5a0233858861fc08e7dbb96031c47dcc9ae6c0430ec1964f19",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "odd-field-character-gauss-gram-identities",
+      "role": "secondary",
+      "statement_sha256": "75138414578f3b5a0233858861fc08e7dbb96031c47dcc9ae6c0430ec1964f19",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The archived proof gives orthogonality and squared Gauss norms on the stated character and coefficient terms, with mutually unbiased bases in the complex realization. The general coefficient-ring spanning obstruction lies in the current OWE-3003 comparison.",
+    "reviewed_statement_sha256": "75138414578f3b5a0233858861fc08e7dbb96031c47dcc9ae6c0430ec1964f19",
+    "slug": "odd-field-character-gauss-gram-identities",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Recorded Lean proof for OWE-3003 on its declared host"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14300::derives::DER-14401",
+  "edge_terms_docs": [],
+  "from_id": "DER-14300",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.WitnessedIdentityGroupoid to embed family walks into WPath and characterize equation soundness via WPath2.",
+  "note_sha256": "a91258987a386436e8807c9f0a28ce67388ee03f93cf83c8fc6b38e66e884fe7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14401"
+}

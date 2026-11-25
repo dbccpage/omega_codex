@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "52d9421d3cb40e024d1c930f054c4c71903b1499b3325042d8a7ef04e508e26d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-growth-demand.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4929",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4929",
+  "incoming_edge_ids": [
+    "EDGE::DER-17107::extends_to::OWE-4929",
+    "EDGE::DER-189::motivates_bridge::OWE-4929",
+    "EDGE::OWE-3000::supplies_terms::OWE-4929"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17107. Recovered claim (low value): List-relative exhaustion is vacuous: with state 1, score = state and a move sending every state to 0, the empty move list is Exhausted although that unlisted move improves the score. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-growth-demand.md (sha256 52d9421d3cb4), Scope gap section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "52e09179735243837d0eb20b85f5d25c30e4bd5b069be763ecd0c75dc43dbbf2",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "empty-move-list-exhaustion-with-unlisted-improving-transition",
+      "role": "primary",
+      "statement_sha256": "52e09179735243837d0eb20b85f5d25c30e4bd5b069be763ecd0c75dc43dbbf2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "empty-move-list-exhaustion-with-unlisted-improving-transition",
+      "role": "secondary",
+      "statement_sha256": "52e09179735243837d0eb20b85f5d25c30e4bd5b069be763ecd0c75dc43dbbf2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The empty list satisfies the relative predicate. A move outside that list lowers the stated score from one to zero.",
+    "reviewed_statement_sha256": "52e09179735243837d0eb20b85f5d25c30e4bd5b069be763ecd0c75dc43dbbf2",
+    "slug": "empty-move-list-exhaustion-with-unlisted-improving-transition",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "List-relative exhaustion is vacuous: with state 1, score = state and a move sending every state to 0, the …"
+}

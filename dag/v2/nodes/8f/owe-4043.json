@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f30aa1ab23c3661919aac148cb97600c6a17fb985f049df852564023932d3f73",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/gaussian_weight_width/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4043",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4043",
+  "incoming_edge_ids": [
+    "EDGE::DER-9200::motivates_bridge::OWE-4043",
+    "EDGE::OWE-3000::supplies_terms::OWE-4043"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rust census: 167,445 integer triples checked against 3(a^2+b^2)=k d^2 for k=1,2 with no solution; packing lengths 0..15 Read in dag/derivations/06_wdp/gaussian_weight_width/README.md (sha256 f30aa1ab23c3), Checks. A check exists (code/rust/src/checks/checks_g09 test_gaussian_weight_width) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a8c1ea303577b9fdc106a910ce643a1b0b0a96dd3cb2440a1228a8ce6edfd7e1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-gaussian-weight-equation-and-packing-checks",
+      "role": "primary",
+      "statement_sha256": "a8c1ea303577b9fdc106a910ce643a1b0b0a96dd3cb2440a1228a8ce6edfd7e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "bounded-gaussian-weight-equation-and-packing-checks",
+      "role": "secondary",
+      "statement_sha256": "a8c1ea303577b9fdc106a910ce643a1b0b0a96dd3cb2440a1228a8ce6edfd7e1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "bounded-gaussian-weight-equation-and-packing-checks",
+      "role": "secondary",
+      "statement_sha256": "a8c1ea303577b9fdc106a910ce643a1b0b0a96dd3cb2440a1228a8ce6edfd7e1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The cited Rust census checks both equation targets on the specified integer triples and packing lengths through fifteen. The historical witness describes a bounded count.",
+    "reviewed_statement_sha256": "a8c1ea303577b9fdc106a910ce643a1b0b0a96dd3cb2440a1228a8ce6edfd7e1",
+    "slug": "bounded-gaussian-weight-equation-and-packing-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust census: 167,445 integer triples checked against 3(a^2+b^2)=k d^2 for k=1,2 with no solution; packing …"
+}

@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6372",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6372",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-6372"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Spec promises a Rust big-integer checker and PARI/GP labels pinned at build time; packet has Python only, no PARI output, and the exact checker imports reference_solver.hilbert_symbol. Legacy source: workflows/tasks/certified_challenges/c048_ternary_quadratic_forms/CHALLENGE.md:78-79; judge_packet/exact_checker.py imports. Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/c048-pari-labels-missing; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5cf6049d3d325726db7302e97a728997eec882b078fbfc7272e552b886f977f5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "hilbert-symbol-checker-backend-and-label-provenance-gap",
+      "role": "primary",
+      "statement_sha256": "5cf6049d3d325726db7302e97a728997eec882b078fbfc7272e552b886f977f5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "hilbert-symbol-checker-backend-and-label-provenance-gap",
+      "role": "secondary",
+      "statement_sha256": "5cf6049d3d325726db7302e97a728997eec882b078fbfc7272e552b886f977f5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The packet supplies Python calling the reference Hilbert-symbol code. The promised Rust and PARI-derived label evidence is missing.",
+    "reviewed_statement_sha256": "5cf6049d3d325726db7302e97a728997eec882b078fbfc7272e552b886f977f5",
+    "slug": "hilbert-symbol-checker-backend-and-label-provenance-gap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Spec promises a Rust big-integer checker and PARI/GP labels pinned at build time; packet has Python only, …"
+}

@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteFixturesA.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteFixturesA",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesA.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d27df32f7636d2acb173047c7033711a592b194ac1ad1cc5155c921647159428",
+      "theorems": [
+        "FaceProductsVerdicts"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2fec7c3bfe80eb3976537ec0215927e6a9569b8437c145286755a6c0d77d7aa4",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FaceProducts.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4519",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24519",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24519"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24519::extends_to::OWE-4519"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "S3 links [1,2,0],[1,0,2],[2,1,0] around 0->1->2->0 compose to [2,0,1]; the reversed walk yields a different product, so order matters.",
+  "statement_sha256": "019141b8bc584dda3f4460ac4fa12b44728eb37aac8480a12ad0b660f766d324",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "ordered-permutation-product-on-three-edge-walk",
+      "role": "primary",
+      "statement_sha256": "019141b8bc584dda3f4460ac4fa12b44728eb37aac8480a12ad0b660f766d324",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "ordered-permutation-product-on-three-edge-walk",
+      "role": "secondary",
+      "statement_sha256": "019141b8bc584dda3f4460ac4fa12b44728eb37aac8480a12ad0b660f766d324",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The S3 link permutations compose in the stated order along the triangle. The reversed walk has a different product.",
+    "reviewed_statement_sha256": "019141b8bc584dda3f4460ac4fa12b44728eb37aac8480a12ad0b660f766d324",
+    "slug": "ordered-permutation-product-on-three-edge-walk",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "S3 links [1,2,0],[1,0,2],[2,1,0] around 0->1->2->0 compose to [2,0,1]; the reversed walk yields a different product, so order matters"
+}

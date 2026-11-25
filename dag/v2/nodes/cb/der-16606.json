@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/SmallObstructions.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.SmallObstructions",
+      "receipt_path": "dag/derivations/integration/next_thousand/SmallObstructions.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9008c152178190c1069f345e7c7acb9ad19506214eff506db285642ea4ee8ae6",
+      "theorems": [
+        "xor_invariant_under_swap"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FINITE-RECOVERY-16606",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16606",
+  "incoming_edge_ids": [
+    "EDGE::DER-20::derives::DER-16606",
+    "EDGE::OWE-01::supplies_terms::DER-16606"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16606::extends_to::OWE-3962"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Exchanging the bits or complementing both bits preserves XOR for every Boolean pair.",
+  "statement_sha256": "a825f168c7dc739df9e42a84163436d7577f26ab45835ea8ee18cc3d781e66c0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "xor-invariance-under-swap-and-simultaneous-negation",
+      "role": "primary",
+      "statement_sha256": "a825f168c7dc739df9e42a84163436d7577f26ab45835ea8ee18cc3d781e66c0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "xor-invariance-under-swap-and-simultaneous-negation",
+      "role": "secondary",
+      "statement_sha256": "a825f168c7dc739df9e42a84163436d7577f26ab45835ea8ee18cc3d781e66c0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Exchanging both arguments or negating both arguments preserves their XOR for every Boolean pair.",
+    "reviewed_statement_sha256": "a825f168c7dc739df9e42a84163436d7577f26ab45835ea8ee18cc3d781e66c0",
+    "slug": "xor-invariance-under-swap-and-simultaneous-negation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Boolean XOR symmetries"
+}

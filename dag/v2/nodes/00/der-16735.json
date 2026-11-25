@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/StreamingRecovery.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.StreamingRecovery",
+      "receipt_path": "dag/derivations/integration/next_thousand/StreamingRecovery.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "79c648d9b5ddc90acdd1d435ca5dd62b34c7bf9f9319ab2c9519095877ef39f3",
+      "theorems": [
+        "concurrent_code_swarm_symmetry_broken_directive_vs_bilateral_oscillation"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FINITE-RECOVERY-16735",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16735",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::derives::DER-16735",
+    "EDGE::OWE-01::supplies_terms::DER-16735"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16735::extends_to::OWE-4134"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The registered theorem concurrent_code_swarm_symmetry_broken_directive_vs_bilateral_oscillation has the complete type of LGGR.LggrVIII, declaration LggrVIII.concurrent_code_swarm_symmetry_broken_directive_vs_bilateral_oscillation at lean4/LGGR/LggrVIII.lean line 3563. One conjunct is (∀ sU sD : Int, (sU ≠ sD → sD ≠ sU) ∧ (let sU_dir := sU and let sD_dir := sU and sU_dir = sD_dir)). Quantifiers, fixed examples and numerical conventions are those in that declaration.",
+  "statement_sha256": "07a8dfd027da0f3e0e52ab631631a70363ac0549ac312c7645afb98cd9956ba9",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "two-register-swap-and-common-value-fixture",
+      "role": "primary",
+      "statement_sha256": "07a8dfd027da0f3e0e52ab631631a70363ac0549ac312c7645afb98cd9956ba9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "two-register-swap-and-common-value-fixture",
+      "role": "secondary",
+      "statement_sha256": "07a8dfd027da0f3e0e52ab631631a70363ac0549ac312c7645afb98cd9956ba9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Exchanging two different register values preserves their disagreement. Setting both to the same source value gives the supplied agreement control.",
+    "reviewed_statement_sha256": "07a8dfd027da0f3e0e52ab631631a70363ac0549ac312c7645afb98cd9956ba9",
+    "slug": "two-register-swap-and-common-value-fixture",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Concurrent code swarm symmetry broken directive vs bilateral oscillation"
+}

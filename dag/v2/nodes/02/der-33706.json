@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/Agent2ArchivedTables.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.Agent2ArchivedTables",
+      "receipt_path": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2ArchivedTables.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "58877d7d25ac0d094d4847a471d98483d4160e4db3fe3ec51cafafb8d25d2465",
+      "theorems": [
+        "total_apart_growth_census"
+      ]
+    },
+    {
+      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "TOTAL-APART-GROWTH-CENSUS",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-33706",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-33706"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33706::extends_to::OWE-3706"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "All 156 growth parents in the four pinned total_apart trees are demand-free and their children have at most one demand. There are 134 one-demand children and 22 zero-demand children. A parent with two data and a recorded instance has a one-demand child, refuting the off-viewless per-growth count n.",
+  "statement_sha256": "840795e9e061c43b9071453de9484ffa86c1fdfaffa17117e7b8d68fd4747d94",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "growth-demand-census-refutes-off-viewless-count",
+      "role": "primary",
+      "statement_sha256": "840795e9e061c43b9071453de9484ffa86c1fdfaffa17117e7b8d68fd4747d94",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "growth-demand-census-refutes-off-viewless-count",
+      "role": "secondary",
+      "statement_sha256": "840795e9e061c43b9071453de9484ffa86c1fdfaffa17117e7b8d68fd4747d94",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The 156 records show at most one demand after growth. The two-data parent with one child demand defeats the proposed off-viewless count.",
+    "reviewed_statement_sha256": "840795e9e061c43b9071453de9484ffa86c1fdfaffa17117e7b8d68fd4747d94",
+    "slug": "growth-demand-census-refutes-off-viewless-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Demand count along the pinned total-apart growth edges"
+}

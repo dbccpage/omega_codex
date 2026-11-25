@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "LGGR-C29-BOUNDARY-SUFFICIENT-GLUING-GIVES-ZERO-DE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16029",
+  "incoming_edge_ids": [
+    "EDGE::DER-16005::derives::DER-16029",
+    "EDGE::OWE-01::supplies_terms::DER-16029"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If the boundary summaries are sufficient (E_g = E_1 and E_2) and every local stage passes, the global check passes and Delta_E = 0.",
+  "statement_sha256": "2850ab43c025ce4ac32b401c292a8c85756690eebe18afad22c2ec19490301fa",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "conjunctive-boundary-rule-zero-defect",
+      "role": "primary",
+      "statement_sha256": "2850ab43c025ce4ac32b401c292a8c85756690eebe18afad22c2ec19490301fa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "conjunctive-boundary-rule-zero-defect",
+      "role": "secondary",
+      "statement_sha256": "2850ab43c025ce4ac32b401c292a8c85756690eebe18afad22c2ec19490301fa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared equality of the global evaluator with the conjunction of local evaluators supplies the zero defect directly.",
+    "reviewed_statement_sha256": "2850ab43c025ce4ac32b401c292a8c85756690eebe18afad22c2ec19490301fa",
+    "slug": "conjunctive-boundary-rule-zero-defect",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Boundary-sufficient gluing gives zero defect (composable LGGG)"
+}

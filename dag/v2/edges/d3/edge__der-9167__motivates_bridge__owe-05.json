@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9167::motivates_bridge::OWE-05",
+  "edge_terms_docs": [],
+  "from_id": "DER-9167",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The same local answers permit either disjoint or touching edges. A received mark still requires its binding to the participants and coverage.",
+  "note_sha256": "36ad0d5c5fc2a5ebed17d22f533341d82e5884c4375dcdd0bf3e8a1b1f15c5f7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-05"
+}

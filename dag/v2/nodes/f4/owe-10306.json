@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "66ac1572ebfe1bcc59dd52953bf0016a2bb399e4520496afbf1742e27d29813a",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12305_unit_calibration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "628158985ed90f017f74a08782fc41c90649c5c24483a3fed0683ee9e6a9ebc0",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14600_quantum_stage6.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b80b0b9ea48e89b60678128c2a9ae00d4088294e0d5555bf5793282c50e59921",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/readout.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "supplied-terms",
+  "code": "COPRIME-COUNTING-TERMS",
+  "defines_terms": [
+    "coprime_counting_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "coprime_counting_terms"
+  ],
+  "id": "OWE-10306",
+  "incoming_edge_ids": [
+    "EDGE::DER-12305::motivates_bridge::OWE-10306"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10306::motivates_bridge::IMG-03",
+    "EDGE::OWE-10306::supplies_terms::DER-14601"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "CHOSEN term, recorded as owed and priced as NEEDED by DER-14601: DER-12305 checks that coprime counting fixes w = 1, and DER-14601 (WitnessedDifference.BornReadoutCharacterization) shows qw 2 = 2 * E descends through dephase and satisfies Split and MixLaw _ 2 1 while failing CoprimeCount (coprime_counting_pillar_needed), retiring coprime_counting_terms as NEEDED DER-14601. Reconstruction: Coprime counting is a selectable absolute calibration, priced by the w=2 countermodel in DER-14601.",
+  "statement_sha256": "54b456fdd945511167c61e296ebcd3eb42b2de2a77539460b43337e182bbc341",
+  "status_detail": "SUPPLIED_HOST_TERMS",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "coprime-count-calibration-of-sector-weight",
+      "role": "primary",
+      "statement_sha256": "54b456fdd945511167c61e296ebcd3eb42b2de2a77539460b43337e182bbc341",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "coprime-count-calibration-of-sector-weight",
+      "role": "secondary",
+      "statement_sha256": "54b456fdd945511167c61e296ebcd3eb42b2de2a77539460b43337e182bbc341",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The chosen count on coprime integer pairs fixes the scale. Doubling the energy gives the recorded alternative without that count term.",
+    "reviewed_statement_sha256": "54b456fdd945511167c61e296ebcd3eb42b2de2a77539460b43337e182bbc341",
+    "slug": "coprime-count-calibration-of-sector-weight",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Coprime counting: the square readout is a natural-valued count on all integer pairs with no common divisor but units"
+}

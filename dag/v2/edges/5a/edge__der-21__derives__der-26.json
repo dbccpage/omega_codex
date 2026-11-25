@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-21::derives::DER-26",
+  "edge_terms_docs": [],
+  "from_id": "DER-21",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Profile quotient separation specializes to graphProfileD endpoint-distance profiles and adaptiveRadius.",
+  "note_sha256": "d7e9cdbcc68bcc98fc581fa7fa81c5f2e989c681ff4780b065ae6757f4bc82fe",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-26"
+}

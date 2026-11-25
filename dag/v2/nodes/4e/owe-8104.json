@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "empirical-workflow",
+  "code": "LGGR-E04-RSI-MEMORY-NO-SIGNIFICANT-EFFECT",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8104",
+  "incoming_edge_ids": [
+    "EDGE::DER-16023::extends_to::OWE-8104",
+    "EDGE::OWE-01::supplies_terms::OWE-8104"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-E04"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "v2 system passes: source-bound memory 40/90 (44.4%) vs plain 36/90 (40.0%); paired sign test p = 0.29.",
+  "statement_sha256": "e55b416244a9ea52d0493ba73031af7f18fd64b7c8c731806e406ed9fd28fec1",
+  "status_detail": "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "paired-source-bound-memory-and-plain-memory-comparison",
+      "role": "primary",
+      "statement_sha256": "e55b416244a9ea52d0493ba73031af7f18fd64b7c8c731806e406ed9fd28fec1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "paired-source-bound-memory-and-plain-memory-comparison",
+      "role": "secondary",
+      "statement_sha256": "e55b416244a9ea52d0493ba73031af7f18fd64b7c8c731806e406ed9fd28fec1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The retained 90-trial comparison reports 40 and 36 passes and the paired sign-test result.",
+    "reviewed_statement_sha256": "e55b416244a9ea52d0493ba73031af7f18fd64b7c8c731806e406ed9fd28fec1",
+    "slug": "paired-source-bound-memory-and-plain-memory-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR RSI memory: no significant effect"
+}

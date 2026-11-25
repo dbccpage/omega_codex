@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ced2e349c5d157532d71265d3473d508ddd5abc760475a6f2dd7649d6dcd343b",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/der_12700_box_regge_action.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "BOX-ANGLE-TERMS",
+  "defines_terms": [
+    "box_angle_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10700",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::OWE-10700"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10700::supplies_terms::DER-12700",
+    "EDGE::OWE-10700::supplies_terms::DER-12710"
+  ],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: DER-12700 takes as a term that the angle around an edge of a complex of box cells is counted in quarter turns, one per cell, so that the deficit is 4 minus the number of cells and does not depend on the lengths. Checked in DER-12700: the two face normals at each edge direction of a box are coordinate axes that do not read the side lengths and have integer dot product zero (box_normals_orthogonal). Owed: compute the quarter turn rather than read it from orthogonality, for example by carrying a frame around the edge through the cells with the fold rule of DER-11301 (itself booked against OWE-9300) one dimension up, and show that four cells bring it back unturned.",
+  "statement_sha256": "e322dbce42f3b4a1aedbe7f17a41ce7c80521180cca858750c50b33a47bb65a9",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "52",
+      "key": "combinatorial-geometry",
+      "label": "Convex and discrete geometry",
+      "review_slug": "box-edge-quarter-turn",
+      "role": "primary",
+      "statement_sha256": "e322dbce42f3b4a1aedbe7f17a41ce7c80521180cca858750c50b33a47bb65a9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "6287ac05-d956-4c3c-9882-8ea7a798f964",
+      "key": "general-relativity",
+      "label": "General relativity",
+      "review_slug": "box-edge-quarter-turn",
+      "role": "secondary",
+      "statement_sha256": "e322dbce42f3b4a1aedbe7f17a41ce7c80521180cca858750c50b33a47bb65a9",
+      "system": "PhySH"
+    },
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "box-edge-quarter-turn",
+      "role": "secondary",
+      "statement_sha256": "e322dbce42f3b4a1aedbe7f17a41ce7c80521180cca858750c50b33a47bb65a9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Orthogonality of integer-coordinate normals is available. The angle transported around an edge still requires an explicit rule.",
+    "reviewed_statement_sha256": "e322dbce42f3b4a1aedbe7f17a41ce7c80521180cca858750c50b33a47bb65a9",
+    "slug": "box-edge-quarter-turn",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Box-angle term: each box cell contributes one quarter turn at each of its edges, whatever its side lengths"
+}

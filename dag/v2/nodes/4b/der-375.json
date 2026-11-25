@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/EngineEvidence.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.EngineEvidence",
+      "receipt_path": "dag/derivations/06_wdp/engine_evidence/evidence/lean_receipts/engine_evidence.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3d0cb9b4aeec8e2da952fafb509050347081a8b48b6a6e7cb1b7058e306a14d1",
+      "theorems": [
+        "reservations_preserve_limits"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "be1ef8fc0e05da717cb54f66e494ae6290f4786519a8ba936a49111274d30dad",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_engine_evidence.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_engine_evidence"
+    },
+    {
+      "content_sha256": "2fac9bc1d68b460c33225d7329c9a5a6c9053b5f0527f0abed8de40abec86029",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/engine_evidence/evidence/rust_verification.json",
+      "role": "rust_verification_receipt"
+    },
+    {
+      "content_sha256": "51427904d1fbbb702cdc709c12ff3844009641438825fc4f127d58fa4d7c546c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/engine_evidence/der_375/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0b2c497681af76602ecd53fd40207137f744fea76b92ce0999c929575c33fc40",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/engine_evidence/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "ENGINE-RESERVATION-LIMITS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-375",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-375"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "From a spend vector within its call, token and cost limits, every successful finite run of fresh reservations returns a vector within all three limits.",
+  "statement_sha256": "89df83f565a3c726003c86c9f447461b8c66bcf0dfe7acc6b7e77e3874467cdb",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "fresh-reservation-runs-preserve-three-resource-limits",
+      "role": "primary",
+      "statement_sha256": "89df83f565a3c726003c86c9f447461b8c66bcf0dfe7acc6b7e77e3874467cdb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "fresh-reservation-runs-preserve-three-resource-limits",
+      "role": "secondary",
+      "statement_sha256": "89df83f565a3c726003c86c9f447461b8c66bcf0dfe7acc6b7e77e3874467cdb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Under successful fresh reservations, the bounded call, token and cost vector stays within the given limits.",
+    "reviewed_statement_sha256": "89df83f565a3c726003c86c9f447461b8c66bcf0dfe7acc6b7e77e3874467cdb",
+    "slug": "fresh-reservation-runs-preserve-three-resource-limits",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Accepted dispatch reservations preserve three resource limits"
+}

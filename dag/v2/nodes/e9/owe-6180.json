@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6180",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6180",
+  "incoming_edge_ids": [
+    "EDGE::DER-125::motivates_bridge::OWE-6180",
+    "EDGE::DER-36180::extends_to::OWE-6180",
+    "EDGE::OWE-3000::supplies_terms::OWE-6180"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36180. Recovered claim (low value): If y(dst) <= y(src)+mu1 on every edge of path p:u->w then y w <= y u + pathCost p; y w > y u + budget refuses every admissible path within budget; tight path is minimal. Legacy source: research/endogenous_continuum/lean/DualCertificate.lean:dual_path_bound,dual_refusal_soundness,optimal_path_zero_gap. Listed in the legacy claim map legacy_2026-11-09/L57-research-05.map.json as L57-research-05/dual-potential-path-bound; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ac6cc55821051a951bf02e91aa7e63b0aab058b635b39d2ffe53a11e35f40656",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "edge-potential-path-budget-and-tight-optimality-certificate",
+      "role": "primary",
+      "statement_sha256": "ac6cc55821051a951bf02e91aa7e63b0aab058b635b39d2ffe53a11e35f40656",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "edge-potential-path-budget-and-tight-optimality-certificate",
+      "role": "secondary",
+      "statement_sha256": "ac6cc55821051a951bf02e91aa7e63b0aab058b635b39d2ffe53a11e35f40656",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36180",
+      "edge_note_sha256": "e6d3ab1c6dd0879035c85b329e992436b554d1721bcd251dfee826d8222c2e9f",
+      "statement_sha256": "cc06e8e4895249a2eaddc6bf3dbacf843ba82d614b83be84eb15571643f08d08"
+    },
+    "rationale": "Summing the edge inequalities bounds the endpoint potential gap by path cost. A sufficiently large gap rules out paths within budget, and a tight admissible path minimizes cost.",
+    "reviewed_statement_sha256": "ac6cc55821051a951bf02e91aa7e63b0aab058b635b39d2ffe53a11e35f40656",
+    "slug": "edge-potential-path-budget-and-tight-optimality-certificate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If y(dst) <= y(src)+mu1 on every edge of path p:u->w then y w <= y u + pathCost p; y w > y u + budget …"
+}

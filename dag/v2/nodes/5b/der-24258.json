@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteProductObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteProductObligations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteProductObligations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9591dfb44a67cc05b432f088c54841aa76f2aba106455576591bded725898fd3",
+      "theorems": [
+        "residuals_eq"
+      ]
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7e301af9cfbcd197dc5a4a09663688ddaee1539100ca3286345d9e89dc9f5f9b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4258",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24258",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24258"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24258::extends_to::OWE-4258"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every assignment and labelling, the network residual vector equals residualSpec, whose edge entries XOR the edge bit and its two endpoint labels.",
+  "statement_sha256": "3e7e8784fa4d61231d9fe14f83864c3bd661d2ef34056db6ec9f429a2d12fbcd",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q06",
+      "key": "circuit-complexity",
+      "label": "Networks and circuits as models of computation; circuit complexity",
+      "review_slug": "edge-residual-bits-match-endpoint-xor",
+      "role": "primary",
+      "statement_sha256": "3e7e8784fa4d61231d9fe14f83864c3bd661d2ef34056db6ec9f429a2d12fbcd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "edge-residual-bits-match-endpoint-xor",
+      "role": "secondary",
+      "statement_sha256": "3e7e8784fa4d61231d9fe14f83864c3bd661d2ef34056db6ec9f429a2d12fbcd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Every network edge residual equals the input edge bit XOR the two endpoint labels.",
+    "reviewed_statement_sha256": "3e7e8784fa4d61231d9fe14f83864c3bd661d2ef34056db6ec9f429a2d12fbcd",
+    "slug": "edge-residual-bits-match-endpoint-xor",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Edge-residual specification"
+}

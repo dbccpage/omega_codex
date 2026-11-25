@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-75",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-75 requires host/mechanism admissions supplied by OWE-03.",
+  "note_sha256": "e93d69ad3b1bdd70cc862ea7bc665e47a4857756d9d9ccff685e80090efdfac7",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S4_retention_state_bit",
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-75"
+}

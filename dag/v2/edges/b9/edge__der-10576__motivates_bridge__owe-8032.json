@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10576::motivates_bridge::OWE-8032",
+  "edge_terms_docs": [],
+  "from_id": "DER-10576",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The core-Rat files stay owed beside the bounded-loss theorems at DER-10576.",
+  "note_sha256": "55b134c73597fea5041012e13e7568af7920ab93fde80b52ef473c28c5ad1e21",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8032"
+}

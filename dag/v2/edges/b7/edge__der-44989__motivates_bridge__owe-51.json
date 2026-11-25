@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44989::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44989",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Constructs an explicit infinite constant-degree expander family lifting reversal defect to Omega(N_t) and read-once contraction entries to 2^Omega(N_t) without settling OWE-51.",
+  "note_sha256": "f2fe9d209821c49ddc7067a435f6c1c0db20e9f29cbb182f069ddbef8883a4a7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

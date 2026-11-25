@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10052::derives::DER-10054",
+  "edge_terms_docs": [],
+  "from_id": "DER-10052",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The composition hops use the Python value helpers of the cochain port DER-10052, and the paid revenue example calls its BQNF validator.",
+  "note_sha256": "1b2c72d107702943c5cc6759188e3bd517f50c50a266c35fcbc63ea132e0d666",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10054"
+}

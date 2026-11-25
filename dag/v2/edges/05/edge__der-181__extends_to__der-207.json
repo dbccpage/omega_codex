@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-181::extends_to::DER-207",
+  "edge_terms_docs": [],
+  "from_id": "DER-181",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside Neville extrapolation exactness on polynomial data; here rate certificates |a_n - L| <= C/n for every n >= n0 on rational-function data; cited, not imported.",
+  "note_sha256": "d1f3c28f8934f3d9df5d6b57777106d28918adb9ceccc7d19f87689dc16f8993",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-207"
+}

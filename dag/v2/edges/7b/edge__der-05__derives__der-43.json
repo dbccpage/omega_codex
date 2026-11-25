@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-05::derives::DER-43",
+  "edge_terms_docs": [],
+  "from_id": "DER-05",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Zero-equivalence kernel factorization grounds observer descent uniqueness.",
+  "note_sha256": "34fde66857807bb3f56efc04fb9c1ac222c73a47ea001a0b2b9158eae7e00d3f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-43"
+}

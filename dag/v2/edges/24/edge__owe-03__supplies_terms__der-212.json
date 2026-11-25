@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-212",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The l1 cost is the additive sum of absolute residuals (S5_additive_cost_target), inherited through CycleL1Minimum.",
+  "note_sha256": "c0f1d6d8be0e90f485bdd4acf09e7e2802a9618959b82fe314a5ec3a7a38f4b7",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-212"
+}

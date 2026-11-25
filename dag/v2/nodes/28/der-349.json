@@ -1,0 +1,215 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/AccountabilityInstances.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.AccountabilityInstances",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_accountability_instances_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b730ee6939f19e8e58642766c58c316e847802e911a26e17e225fa647260b635",
+      "theorems": [
+        "all_green_same_report",
+        "lggr_mixed_green_no_decoder",
+        "lggr_all_green_red",
+        "lggr_two_evaluators_defect",
+        "kind_a_fixture",
+        "kind_b_fixture",
+        "responder_iff_fiberConstant",
+        "correct_asks_on_mixed",
+        "correct_answers_on_constant",
+        "correct_unique",
+        "silent_answer_refuted",
+        "reflexive_ask_refuted",
+        "unsafe_of_fibre_veto",
+        "spt_fixture_lamp_off_constant",
+        "spt_fixture_keep_on_off_refuted",
+        "spt_fixture_ask_on_off_refuted",
+        "spt_fixture_lamp_on_must_ask",
+        "spt_fixture_correct_responder_exists",
+        "fiberConstant_restrict",
+        "fiberConstant_refine",
+        "enlarge_breaks",
+        "coarsen_breaks",
+        "establishes_closed",
+        "closed_not_establishes",
+        "no_promotion",
+        "waiver_blocks_certification",
+        "handoff_no_decoder"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "26800c89974bfb031dd6fd53ef83766b1efd43512d29c19101bd392d69ff32bb",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_accountability_instances_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_accountability_instances_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_accountability_instances_mutations"
+    },
+    {
+      "bound_sha256": "ea9393ec3f8d070688a5a837efd76ffb6baffcd5e41d244e373da8106345940e",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_accountability_fixtures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_accountability_fixtures"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "decf0252e59a00e11985fc722cda87be3c3c59623ecbdd9c474de571e540f764",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/accountability.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "303c14d819e1d5ec1729d130105696698681fdca9e321e6713844fedfd421e73",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/der_349_accountability_instances.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f0923dd2851be5ecbd749da72ac7c74d1cdc5cdfeaaa5ec84d101207a3816b2",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/accountability_fixtures.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "ACCOUNTABILITY-FIBRE-INSTANCES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-349",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::derives::DER-349",
+    "EDGE::DER-162::derives::DER-349",
+    "EDGE::OWE-01::supplies_terms::DER-349",
+    "EDGE::TFQ-0626::derives::DER-349"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-349::derives::DER-9134",
+    "EDGE::DER-349::extends_to::DER-10515",
+    "EDGE::DER-349::extends_to::DER-32201",
+    "EDGE::DER-349::motivates_bridge::OWE-121",
+    "EDGE::DER-349::motivates_bridge::OWE-3025",
+    "EDGE::DER-349::motivates_bridge::OWE-3289",
+    "EDGE::DER-349::motivates_bridge::OWE-3352",
+    "EDGE::DER-349::motivates_bridge::OWE-3416",
+    "EDGE::DER-349::motivates_bridge::OWE-4196",
+    "EDGE::DER-349::motivates_bridge::OWE-4197",
+    "EDGE::DER-349::motivates_bridge::OWE-4199",
+    "EDGE::DER-349::motivates_bridge::OWE-4200",
+    "EDGE::DER-349::motivates_bridge::OWE-4201",
+    "EDGE::DER-349::motivates_bridge::OWE-4587",
+    "EDGE::DER-349::motivates_bridge::OWE-4589",
+    "EDGE::DER-349::motivates_bridge::OWE-4590",
+    "EDGE::DER-349::motivates_bridge::OWE-4591",
+    "EDGE::DER-349::motivates_bridge::OWE-4592",
+    "EDGE::DER-349::motivates_bridge::OWE-4593",
+    "EDGE::DER-349::motivates_bridge::OWE-4594",
+    "EDGE::DER-349::motivates_bridge::OWE-4595",
+    "EDGE::DER-349::motivates_bridge::OWE-4596",
+    "EDGE::DER-349::motivates_bridge::OWE-4597",
+    "EDGE::DER-349::motivates_bridge::OWE-4598",
+    "EDGE::DER-349::motivates_bridge::OWE-4599",
+    "EDGE::DER-349::motivates_bridge::OWE-4600",
+    "EDGE::DER-349::motivates_bridge::OWE-4601",
+    "EDGE::DER-349::motivates_bridge::OWE-4602",
+    "EDGE::DER-349::motivates_bridge::OWE-4646",
+    "EDGE::DER-349::motivates_bridge::OWE-4647",
+    "EDGE::DER-349::motivates_bridge::OWE-4648",
+    "EDGE::DER-349::motivates_bridge::OWE-4649",
+    "EDGE::DER-349::motivates_bridge::OWE-4650",
+    "EDGE::DER-349::motivates_bridge::OWE-4651",
+    "EDGE::DER-349::motivates_bridge::OWE-4652",
+    "EDGE::DER-349::motivates_bridge::OWE-4653",
+    "EDGE::DER-349::motivates_bridge::OWE-4654",
+    "EDGE::DER-349::motivates_bridge::OWE-4655",
+    "EDGE::DER-349::motivates_bridge::OWE-4656",
+    "EDGE::DER-349::motivates_bridge::OWE-4657",
+    "EDGE::DER-349::motivates_bridge::OWE-4658",
+    "EDGE::DER-349::motivates_bridge::OWE-4659",
+    "EDGE::DER-349::motivates_bridge::OWE-4660",
+    "EDGE::DER-349::motivates_bridge::OWE-4661",
+    "EDGE::DER-349::motivates_bridge::OWE-4662",
+    "EDGE::DER-349::motivates_bridge::OWE-4663",
+    "EDGE::DER-349::motivates_bridge::OWE-4664"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/AccountabilityInstances.lean (new statements from an audit of 2026-11-14 over this repository and the LGGR, CW, PFP, Anomalon, finite quantum mechanics and Genesis repositories at the commits named in the module docstring; nothing copied from a legacy file; imports WitnessedDifference.ProposalAdmissionBridge (TFQ-0626: FiberConstant, FactorsOnImage, equal_report_opposite_decision_no_decoder) and WitnessedDifference.EvaluatorGluingDefect (DER-162: dl); formal distinctions over declared abstract or finite models; none is an operational specification or a performed witnessing, and none is a statement about the code of any engine, about any institution, or about whether a real plant, agent or record lies inside the model). Off the spine, in the band Authority and receipts. The node adds no new criterion: every statement is an instance of the fibre criterion the DAG already holds (a query factors through a report exactly when it is constant on report classes), written for four situations that the source repositories name separately. Supplied and not derived: presentations P, a family of local evaluators E : I -> P -> Bool over an arbitrary index type, a global verdict Eg : P -> Bool, a report Q : P -> D, a correct action f : P -> Act, ledgers N -> Resolution, a dependency relation and a certification predicate. (1) Local green and global red is three situations, separated by the class of the all-green report (report E p is everything the local evaluators say about p). Any two all-green presentations have the same report (all_green_same_report). Wrong rule, nothing lost: if Eg is constant on report classes, one red all-green presentation makes every all-green presentation red (lggr_all_green_red); fixture: two units each pass and the rule forbids both at once, with Eg constant on report classes (kind_a_fixture). Information lost: one red and one green all-green presentation refute every decoder of Eg from the reports (lggr_mixed_green_no_decoder); fixture: a coordinate no local evaluator reads (kind_b_fixture). No presentation at all for the report: not restated; DER-15 and empty_fiber_condition_vacuous of DER-117 hold it. For two evaluators a witness has evaluator defect -1 in the sense of DER-162 (lggr_two_evaluators_defect). (2) The justified no-change. A response is an action or a request for more observation (Resp). Correct Q f rho says: every answered action is the correct one at each presentation with that report, and a request is made only where two presentations with that report need different actions. No action is singled out; 'no change' is one value of f. One action serves a whole report class exactly when f is constant on report classes (responder_iff_fiberConstant). A correct responder requests on every class where f is not constant (correct_asks_on_mixed) and answers f on every class where it is (correct_answers_on_constant), so two correct responders agree on every occupied report (correct_unique). A responder that answers a fixed action on a report shared with a presentation needing another is not correct (silent_answer_refuted); a responder that requests on a class with one correct action is not correct (reflexive_ask_refuted). A policy reading only the report that is vetoed at one presentation of a class is not safe everywhere (unsafe_of_fibre_veto). Fixture on (lamp, hidden) with the lamp read and hidden not: with the lamp off the correct action is constant (spt_fixture_lamp_off_constant), so answering 'keep' there is refuted (spt_fixture_keep_on_off_refuted) and requesting there is refuted (spt_fixture_ask_on_off_refuted); with the lamp on a correct responder must request (spt_fixture_lamp_on_must_ask); the responder that requests with the lamp on and answers 'change' with it off is correct (spt_fixture_correct_responder_exists). (3) Context change. Constancy on report classes survives admitting fewer presentations (fiberConstant_restrict) and a finer report (fiberConstant_refine); it fails on a Boolean fixture under more presentations (enlarge_breaks) and under a coarser report (coarsen_breaks). (4) Obligations. Resolution has five states: outstanding, discharged, waived, superseded, refused. Only discharged establishes (establishes); every state but outstanding is closed (closed); establishing implies closed (establishes_closed); waived, superseded and refused are exactly the states that are closed and establish nothing (closed_not_establishes). Under a supplied certification rule CertRule (a certified node has its own obligation discharged and every dependency certified), an obligation that is not discharged anywhere along a dependency path blocks certification at the start of the path (no_promotion), in particular a waiver (waiver_blocks_certification). If two ledgers have one summary and differ in whether an obligation is established, no decoder of the summary recovers that (handoff_no_decoder). Rust: code/rust/src/spine/information/accountability.rs mirrors the verdict of one report class, the correct response, Resolution, establishes, closed and the largest set satisfying CertRule, and calls fibre_policy of DER-117 for the common-action test; code/rust/src/checks/checks_g05/tests/test_accountability_fixtures.rs recomputes the expected outcome of each of the fifteen simulated control-room fixtures of dag/derivations/integration/accountability_fixtures.json and requires planted wrong entries to be refused. The fixture rules for an empty report class, stale evidence, authority labels and handoff are rules of the Rust check and have no Lean statement. Admissions: S0_lean_core_host. CertRule and Correct are hypotheses: the theorems state what they imply, not that any system meets them. Not claimed: that any deployed system satisfies Correct or CertRule; any statement about authority, roles or identity (TFQ-0684 and DER-189 hold the split-class statement for authorization); anything about time, stale readings, dependent sensors with rates, or whether the admitted presentations contain the actual situation. Those are OWE-121.",
+  "statement_sha256": "703c7f0816147104c9245fc6406f8b691f9166e13e0cd339c456bb587359e912",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "fibre-criteria-for-verdicts-actions-and-certification",
+      "role": "primary",
+      "statement_sha256": "703c7f0816147104c9245fc6406f8b691f9166e13e0cd339c456bb587359e912",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "fibre-criteria-for-verdicts-actions-and-certification",
+      "role": "secondary",
+      "statement_sha256": "703c7f0816147104c9245fc6406f8b691f9166e13e0cd339c456bb587359e912",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "fibre-criteria-for-verdicts-actions-and-certification",
+      "role": "secondary",
+      "statement_sha256": "703c7f0816147104c9245fc6406f8b691f9166e13e0cd339c456bb587359e912",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded forms use the same fibre criterion for supplied evaluators, correct-response terms and ledger states. The certification implication uses the declared dependency rule.",
+    "reviewed_statement_sha256": "703c7f0816147104c9245fc6406f8b691f9166e13e0cd339c456bb587359e912",
+    "slug": "fibre-criteria-for-verdicts-actions-and-certification",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Accountability Instances of the Fibre Criterion: Three Kinds of Local Green and Global Red, the Justified No-Change as the One Correct Response, Context Change, and Closing an Obligation without Establishing It"
+}

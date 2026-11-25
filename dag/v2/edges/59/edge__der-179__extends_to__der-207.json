@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-179::extends_to::DER-207",
+  "edge_terms_docs": [],
+  "from_id": "DER-179",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the certified rational interval enclosures over Int with cleared denominators; here bounds for every natural from a start by forward differences over Q; cited, not imported.",
+  "note_sha256": "f0092f34fee35a556988d79dbe37a745d577da18e35b32a33c895af01e8d5c2b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-207"
+}

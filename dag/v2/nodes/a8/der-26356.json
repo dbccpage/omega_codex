@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Remaining/ProofBoundaries.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Remaining.ProofBoundaries",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ProofBoundaries.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d2d8230d7a23854f019c11355fabfdcc83060cb060ce8d92ee426e040aa36f79",
+      "theorems": [
+        "singleton_order"
+      ]
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9cc311f98d5139d30d9f3e972dfdb9fc1e7370af3d285ff5837b1dc088ea551b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-47.map.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-6356",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26356",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26356"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26356::extends_to::OWE-6356"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "One tensor with one open index of dimension 2 and B=S=1 admits the empty contraction order. The reference replay returns total cost 0 and intermediate peak 0. There is no final merge to which the asserted bound applies.",
+  "statement_sha256": "20cd3987a3288bdf90a32ee94e707aaeb7057687feb62798c74349a0773698d8",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "one-tensor-empty-order-has-no-final-contraction",
+      "role": "primary",
+      "statement_sha256": "20cd3987a3288bdf90a32ee94e707aaeb7057687feb62798c74349a0773698d8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "one-tensor-empty-order-has-no-final-contraction",
+      "role": "secondary",
+      "statement_sha256": "20cd3987a3288bdf90a32ee94e707aaeb7057687feb62798c74349a0773698d8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "With one tensor the empty order has zero charge and zero peak under the stated accounting. The claimed final-step lower bound has no merge to apply to.",
+    "reviewed_statement_sha256": "20cd3987a3288bdf90a32ee94e707aaeb7057687feb62798c74349a0773698d8",
+    "slug": "one-tensor-empty-order-has-no-final-contraction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Every complete contraction order has final step cost >= P and final size = P, P = product of open-leg …"
+}

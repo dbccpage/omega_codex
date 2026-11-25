@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-15050",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies Lean 4.33.0 core host types, decidable equality, propext, and Quot.sound for the engine obstruction gate adapter and F_2 dual-mask soundness.",
+  "note_sha256": "7ca144e26be588153ea14ad831259cfc8145e37e3f6a5b008b7710e96f4b612b",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-15050"
+}

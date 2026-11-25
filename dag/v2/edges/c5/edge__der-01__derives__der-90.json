@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-01::derives::DER-90",
+  "edge_terms_docs": [],
+  "from_id": "DER-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "ApartnessSchemaPrices extends the primitive irreflexive difference to observer apartness and its cotransitivity/locatedness/stability laws; no import.",
+  "note_sha256": "5a34ad4ed19b6ec7816e7cd31e732a8a95c0805d7b8ab2d78b0f7795aa8546c8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-90"
+}

@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "LGGR-C26-MERMIN-PERES-PARITY-OBSTRUCTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16026",
+  "incoming_edge_ids": [
+    "EDGE::DER-16025::derives::DER-16026",
+    "EDGE::OWE-01::supplies_terms::DER-16026"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C26"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every row and column context of the magic square is satisfiable, but no global +/-1 assignment meets row products (1,1,1) and column products (1,1,-1).",
+  "statement_sha256": "3e25383454eebfa8bfaa6039c5bcfad03a97bf14757ee391f5b653962bba1fa7",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "mermin-peres-row-column-parity-obstruction",
+      "role": "primary",
+      "statement_sha256": "3e25383454eebfa8bfaa6039c5bcfad03a97bf14757ee391f5b653962bba1fa7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "mermin-peres-row-column-parity-obstruction",
+      "role": "secondary",
+      "statement_sha256": "3e25383454eebfa8bfaa6039c5bcfad03a97bf14757ee391f5b653962bba1fa7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Multiplying the six prescribed context products gives incompatible global signs even though each row and column has satisfying assignments.",
+    "reviewed_statement_sha256": "3e25383454eebfa8bfaa6039c5bcfad03a97bf14757ee391f5b653962bba1fa7",
+    "slug": "mermin-peres-row-column-parity-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Mermin-Peres parity obstruction"
+}

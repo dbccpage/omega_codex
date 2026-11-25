@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44977::derives::DER-44980",
+  "edge_terms_docs": [],
+  "from_id": "DER-44977",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "counts satisfying assignments of fanoPatch and fanoComplete under global pole-flip involution.",
+  "note_sha256": "6f0a5b7fa0741440a942f47b46229a0e64520a5e176f6785ea33d844690897b6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44980"
+}

@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/Chains.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.Chains",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_5/Chains.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2f08343670c3177cab05b572a4ecdf96be8c309dc1648ff84bd4b6897fc80562",
+      "theorems": [
+        "lift_filling",
+        "obstruction_pairing",
+        "transport_obstruction"
+      ]
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58373d52ca29176fc602a0e3b72fde9c5dbc1a009fd1cb590342727da385c7be",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_03.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3bde0411e9c60a2b639a56aa4d2422a123f0ab4a12065af4e6853477a60835ac",
+      "kind": "local_disk",
+      "path": "code/rust/src/homology/src/integral_chain_equivalence.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4739",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24739",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24739"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24739::extends_to::OWE-4739"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For p:S→T and i:T→S, d_T b=pz lifts to d_S(ib−Hz)=z on source cycles when ip−id=dH+Hd. For a target cycle y and cocycle α, the source cycle iy and source cocycle α∘p have the same nonzero pairing by pi−id=dG+Gd.",
+  "statement_sha256": "c43b2664716bd1c5b5697e7e45b9f59cd0e3146b7034bbcc39017a6175818a89",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "chain-homotopy-equivalence-transports-fillings-and-pairings",
+      "role": "primary",
+      "statement_sha256": "c43b2664716bd1c5b5697e7e45b9f59cd0e3146b7034bbcc39017a6175818a89",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source homotopy adjusts the lifted filling by Hz. The other chain homotopy preserves the nonzero cycle and cocycle pairing.",
+    "reviewed_statement_sha256": "c43b2664716bd1c5b5697e7e45b9f59cd0e3146b7034bbcc39017a6175818a89",
+    "slug": "chain-homotopy-equivalence-transports-fillings-and-pairings",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For p:S→T and i:T→S, d_T b=pz lifts to d_S(ib−Hz)=z on source cycles when ip−id=dH+Hd"
+}

@@ -1,0 +1,163 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CancellationCertificate.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CancellationCertificate",
+      "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_cancellation_certificate_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "bf67cc25962f2f10754f553ea5676ccf16fba36363e9b532c71524535bdf9ae8",
+      "theorems": [
+        "cnt_append",
+        "cnt_pairBlock_balanced",
+        "cnt_zero_of_nonneg",
+        "cnt_zero_of_nonpos",
+        "cnt_del",
+        "length_del",
+        "findNeg_some",
+        "findNeg_none",
+        "certificate_dominated",
+        "step_dominated",
+        "step_rearr",
+        "descent_pos",
+        "cnt_map_neg",
+        "nonneg_map_neg",
+        "dominated_certificate_pos",
+        "dominated_certificate_neg",
+        "certificate_iff_dominated",
+        "rearr_of_perm",
+        "wedge_total",
+        "refusal_total",
+        "wedge_no_certificate",
+        "refusal_no_certificate",
+        "control_certificate",
+        "control_has_certificate",
+        "signless_certificate_trivial",
+        "single_sign_needed",
+        "pos_not_neg",
+        "neg_not_pos"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "c2b416e5d2f08fcbe41172576e68a61d16142fd673efc7e7b1c219d94d4bb83e",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cancellation_certificate_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cancellation_certificate_mutations"
+    },
+    {
+      "bound_sha256": "0fe28b764f5463570db83bd40b1c5a89341c2da07923cf11cf5927f0dc484942",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_certificate_refusal.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_certificate_refusal"
+    },
+    {
+      "bound_sha256": "c53ac126955489ebdf75cbbb762d3701b1bed3231b5a361c571f74c06252ee18",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_check_certificate_refusal.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_certificate_refusal"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "9fc5b9ea7113ac17db011eabc850c175012b10644b990e1382a6c53b83055189",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/cancellation.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cd8442d5b60604e7deeb33a9105c927bbe777f12d6763baed69adeecb6735ac5",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_129_cancellation_certificate_domination.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "L57-CANCELLATION-CERTIFICATE-DOMINATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-129",
+  "incoming_edge_ids": [
+    "EDGE::DER-71::extends_to::DER-129",
+    "EDGE::DER-76::extends_to::DER-129",
+    "EDGE::OWE-01::supplies_terms::DER-129"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-129::extends_to::DER-16807",
+    "EDGE::DER-129::extends_to::DER-31959",
+    "EDGE::DER-129::motivates_bridge::OWE-3290",
+    "EDGE::DER-129::motivates_bridge::OWE-4205",
+    "EDGE::DER-129::motivates_bridge::OWE-6196"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/CancellationCertificate.lean (core-only reconstruction of 19L57G1@217130a:research/natural_sections/lean/NaturalSections/SignRepair.lean; layer structural obstruction): for a list of integers, a certificate is a rearrangement (equal counts at every integer) into a block of exact-opposite pairs x, -x followed by a residual that is all non-negative or all non-positive. States: a certificate forces per-magnitude domination in one orientation (certificate_dominated); domination on the non-negative side yields a certificate by descent on a fuel bound (dominated_certificate_pos) and on the other side by negating the list (dominated_certificate_neg); so a certificate exists iff the list is dominated in one orientation (certificate_iff_dominated). The wedge [-2,-2,-1,2,2,2] has total 1 and no certificate (wedge_total, wedge_no_certificate); the refusal witness [2,-1,-1] has total 0 and no certificate (refusal_total, refusal_no_certificate); [1,2,-1] carries an exhibited certificate (control_certificate, control_has_certificate); equal counts follow from List.Perm (rearr_of_perm). Negative fixtures: without the sign condition the wedge has a rearrangement into pair block plus residual but no certificate (single_sign_needed, signless_certificate_trivial); [1] is dominated only in one orientation and [-1] only in the other (pos_not_neg, neg_not_pos). Minima: none claimed. Admissions without a catalog key, named in the module: List Int carrier, equal-count formalisation of rearrangement chosen because core Perm and erase lemmas use Classical.choice, DecidableEq Int, the certificate shape. Differences from the source: own count and delete, negation for the second orientation, witness and separability parts not carried. Differs from DER-71 (zero-sum cycle conservation on cochains) and DER-76 (counting forces an l1 cost). OPEN/OWED: the bounded and row censuses (Python), the converse of rearr_of_perm, real-valued weights.",
+  "statement_sha256": "2f4e238bdc7fdb0652728d906e11af88e0b7744f4a66ee96b276d4b924fc5840",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "exact-opposite-cancellation-and-dominated-remainder",
+      "role": "primary",
+      "statement_sha256": "2f4e238bdc7fdb0652728d906e11af88e0b7744f4a66ee96b276d4b924fc5840",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "exact-opposite-cancellation-and-dominated-remainder",
+      "role": "secondary",
+      "statement_sha256": "2f4e238bdc7fdb0652728d906e11af88e0b7744f4a66ee96b276d4b924fc5840",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An integer list splits into opposite pairs and a one-sign remainder exactly when counts at every magnitude have one common direction of domination.",
+    "reviewed_statement_sha256": "2f4e238bdc7fdb0652728d906e11af88e0b7744f4a66ee96b276d4b924fc5840",
+    "slug": "exact-opposite-cancellation-and-dominated-remainder",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cancellation Certificate on Integer Lists Exists Exactly When Per-Magnitude Domination Holds"
+}

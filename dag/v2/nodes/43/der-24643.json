@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "f7d33c6f49b21c27fab5ca9ee3750f1052557a8a93fab88dac761ca413e2d7f5",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_original_hosts.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_grade_one_original_hosts"
+    },
+    {
+      "content_sha256": "203e3585bad881b22d922c2307d36f7a5415c959af43222f6760a65c8a6eca47",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/GradeOne/OriginalRationalGates.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d78caf28e7355e5a9350f90e38ad30475111466e0e7312fb9d6a98fe890fe679",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/OriginalRationalGates.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f88694fc02e8592bf0320db84e63176b8ecefbf3eae0cd34c17aeb16004768a0",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82",
+      "kind": "local_disk",
+      "path": "lean4/Tfqm/Imported/OperatorLifts/Lifts.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4643",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24643",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24643"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24643::extends_to::OWE-4643"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Primary decrease is accepted.",
+  "statement_sha256": "29359fc2ce32ce70ee27d29e6385fb8fa08349959b5e6e155095b4131a05eb3a",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "primary-score-decrease-after-ratio-guard",
+      "role": "primary",
+      "statement_sha256": "29359fc2ce32ce70ee27d29e6385fb8fa08349959b5e6e155095b4131a05eb3a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "primary-score-decrease-after-ratio-guard",
+      "role": "secondary",
+      "statement_sha256": "29359fc2ce32ce70ee27d29e6385fb8fa08349959b5e6e155095b4131a05eb3a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A finite candidate within the ratio cap passes when its primary score falls by more than the stated tolerance.",
+    "reviewed_statement_sha256": "29359fc2ce32ce70ee27d29e6385fb8fa08349959b5e6e155095b4131a05eb3a",
+    "slug": "primary-score-decrease-after-ratio-guard",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Primary decrease is accepted"
+}

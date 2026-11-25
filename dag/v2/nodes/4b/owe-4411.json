@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4411",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4411",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::motivates_bridge::OWE-4411",
+    "EDGE::OWE-3000::supplies_terms::OWE-4411"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): legacy_debt census 35+20+9+8+3+2+2 = 79 across 7 crates with sealed=0; f64 proposals rejected (same theorem, part 3) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 15. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1eaf4eb66371c5694d7a76b3bcac5872e2ba76a6cfaab96068cb8a5118670a08",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "legacy-debt-crate-counts-and-float-proposal-gate",
+      "role": "primary",
+      "statement_sha256": "1eaf4eb66371c5694d7a76b3bcac5872e2ba76a6cfaab96068cb8a5118670a08",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "legacy-debt-crate-counts-and-float-proposal-gate",
+      "role": "secondary",
+      "statement_sha256": "1eaf4eb66371c5694d7a76b3bcac5872e2ba76a6cfaab96068cb8a5118670a08",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The arithmetic sums seven supplied counts to 79. The Boolean gate and finite bit mask are separate checks in the same declaration.",
+    "reviewed_statement_sha256": "1eaf4eb66371c5694d7a76b3bcac5872e2ba76a6cfaab96068cb8a5118670a08",
+    "slug": "legacy-debt-crate-counts-and-float-proposal-gate",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "legacy_debt census 35+20+9+8+3+2+2 = 79 across 7 crates with sealed=0; f64 proposals rejected (same …"
+}

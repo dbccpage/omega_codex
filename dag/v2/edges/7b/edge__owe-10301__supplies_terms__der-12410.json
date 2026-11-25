@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10301::supplies_terms::DER-12410",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10301",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Isotropic Born norm readout uses quarter_turn_invariance_terms.",
+  "note_sha256": "0ff82a5b775fa5164e5a21d78f414e21b65965f7f6d2aea129d35145af827432",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "quarter_turn_invariance_terms"
+  ],
+  "to_id": "DER-12410"
+}

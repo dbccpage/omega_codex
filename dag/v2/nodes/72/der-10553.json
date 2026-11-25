@@ -1,0 +1,101 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/CochainBoundary.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.CochainBoundary",
+      "receipt_path": "dag/derivations/cw_migration/evidence/cochain_boundary_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee",
+      "theorems": [
+        "gradient_cancel",
+        "edge_double",
+        "potential_triangles",
+        "rewiring_cells",
+        "retained_change",
+        "delivery_numerators",
+        "closed_cycle",
+        "potential_sixths",
+        "empty_carrier"
+      ]
+    },
+    {
+      "bound_sha256": "1d5ba08d4d580b67b0b2d0e10bdbf46d6997e6709b28a17412edaa43ff33ffde",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_cochain_boundary.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_cochain_boundary"
+    },
+    {
+      "content_sha256": "1ee838346e347878468f10892a49383adc72fed8f818fe1e6bc23502f68cab7f",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CW-M13-COCHAIN",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10553",
+  "incoming_edge_ids": [
+    "EDGE::DER-52::extends_to::DER-10553",
+    "EDGE::OWE-01::supplies_terms::DER-10553"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10553::extends_to::DER-10578",
+    "EDGE::DER-10553::extends_to::DER-10593"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For all integers a, b, and c, (c - b) - (c - a) + (b - a) equals 0, and every integer x satisfies x - x = 0. On potentials 1, -7, 8, and 2, the oriented triples (3, 2, 1) and (0, 3, 1) have alternating face sum 0. The three rewired cells have face sums 0, 0, and 1. The retained cell changes by numerator -1 when face (0, 2) has weight 1 and the denominator 3 is nonzero. Live delivery on the triangle has numerator 0 and the one-held delivery has numerator -1, while the timestamps 0 and 1 on face (0, 1) differ and the denominator 5 is nonzero. The filled triangle of zero edges sums to 0 and the unfilled walk sums to 1. In sixths, the potential 0, 2, 11, 0 has differences -9, -2, 11, and 0, while 7 differs from 11 and 3 differs from 0. The empty carrier has length 0. These are finite identities in CognitiveWarfare.CochainBoundary. The three-window obstruction stays at DER-52.",
+  "statement_sha256": "e8f3f734679daeea99e112518b9da76fbb5026f943c3f8cf9366c28ca6b5cfd0",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "triangle-coboundary-and-rewired-stale-face-defect-controls",
+      "role": "primary",
+      "statement_sha256": "e8f3f734679daeea99e112518b9da76fbb5026f943c3f8cf9366c28ca6b5cfd0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "triangle-coboundary-and-rewired-stale-face-defect-controls",
+      "role": "secondary",
+      "statement_sha256": "e8f3f734679daeea99e112518b9da76fbb5026f943c3f8cf9366c28ca6b5cfd0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Potential differences sum to zero on the closed triangle. The rewired and held-delivery fixtures give the stated nonzero face residuals.",
+    "reviewed_statement_sha256": "e8f3f734679daeea99e112518b9da76fbb5026f943c3f8cf9366c28ca6b5cfd0",
+    "slug": "triangle-coboundary-and-rewired-stale-face-defect-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Coboundary cancellation and edge-potential numerals"
+}

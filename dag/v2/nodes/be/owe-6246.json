@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6246",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6246",
+  "incoming_edge_ids": [
+    "EDGE::DER-125::motivates_bridge::OWE-6246",
+    "EDGE::OWE-3000::supplies_terms::OWE-6246"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Of nine declared costs, rule_span is additive, base-reading, non-exact (both methods), zero on all self-loops, nonzero on 4 non-self basis cycles; reach/context_opening read the base yet telescope. Legacy source: research/path_dependent_cost/exactness.py; costs.py; CLAIM_LEDGER.md:PD-13..PD-20. Listed in the legacy claim map legacy_2026-11-09/L57-research-15.map.json as L57-research-15/nine-cost-quadrants; main carries only a special case or weaker form (DER-125). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f47fd6a0a3e484acf35aea6e5ceec219ed0bd19b5dd5f1866fc354beb40d7228",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "declared-move-cost-bases-cycle-obstruction-and-telescope-census",
+      "role": "primary",
+      "statement_sha256": "f47fd6a0a3e484acf35aea6e5ceec219ed0bd19b5dd5f1866fc354beb40d7228",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "declared-move-cost-bases-cycle-obstruction-and-telescope-census",
+      "role": "secondary",
+      "statement_sha256": "f47fd6a0a3e484acf35aea6e5ceec219ed0bd19b5dd5f1866fc354beb40d7228",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "declared-move-cost-bases-cycle-obstruction-and-telescope-census",
+      "role": "secondary",
+      "statement_sha256": "f47fd6a0a3e484acf35aea6e5ceec219ed0bd19b5dd5f1866fc354beb40d7228",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The nine named costs are compared on additivity, base dependence and exactness. Four nonself cycles witness the rule-span obstruction.",
+    "reviewed_statement_sha256": "f47fd6a0a3e484acf35aea6e5ceec219ed0bd19b5dd5f1866fc354beb40d7228",
+    "slug": "declared-move-cost-bases-cycle-obstruction-and-telescope-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Of nine declared costs, rule_span is additive, base-reading, non-exact (both methods), zero on all …"
+}

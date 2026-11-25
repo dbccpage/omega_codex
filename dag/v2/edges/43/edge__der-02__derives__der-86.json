@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-02::derives::DER-86",
+  "edge_terms_docs": [],
+  "from_id": "DER-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "OccurrenceLadder imports TorsorAndOperations (IsApart).",
+  "note_sha256": "8f3b3754d9b411b9a3b8b773b5e53a885339c9d01f5884ef2b0a0f9a0b31a0be",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-86"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent3/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4418",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4418",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::motivates_bridge::OWE-4418",
+    "EDGE::DER-33011::extends_to::OWE-4418",
+    "EDGE::OWE-3000::supplies_terms::OWE-4418"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-33011. Historical intake. Recovered claim (low value): PG to S(n) to WDP route chain: two admissions to separate, monotone counts prevent return, free trace non-commutative vs abelian Parikh counts (pg_to_sn_and_wdp_route_chain_composition) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 18. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "39598b9b3e1d22e291a8484b3ed5629bdd4c71a89609f0ddcd58e7e25a0c8a95",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "monotone-site-count-and-parikh-order-loss",
+      "role": "primary",
+      "statement_sha256": "39598b9b3e1d22e291a8484b3ed5629bdd4c71a89609f0ddcd58e7e25a0c8a95",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "monotone-site-count-and-parikh-order-loss",
+      "role": "secondary",
+      "statement_sha256": "39598b9b3e1d22e291a8484b3ed5629bdd4c71a89609f0ddcd58e7e25a0c8a95",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-33011",
+      "edge_note_sha256": "32f2087eeeca28afdbcc23054b7bd24dad7fd4dd3e36fb958996a78861af31ff",
+      "statement_sha256": "32f2087eeeca28afdbcc23054b7bd24dad7fd4dd3e36fb958996a78861af31ff"
+    },
+    "rationale": "Two term additions give the declared count. The two ordered words have identical symbol counts, which hide their order.",
+    "reviewed_statement_sha256": "39598b9b3e1d22e291a8484b3ed5629bdd4c71a89609f0ddcd58e7e25a0c8a95",
+    "slug": "monotone-site-count-and-parikh-order-loss",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "PG to S(n) to WDP route chain: two admissions to separate, monotone counts prevent return, free trace …"
+}

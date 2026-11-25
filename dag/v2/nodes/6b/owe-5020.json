@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "eb4246f8693b9b4aa2a8559431e6641137437b4284dc3bde7a0cd41b988fa6ca",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "H3-TWENTYTHIRD-OPEN-REMAINDER",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-5020",
+  "incoming_edge_ids": [
+    "EDGE::DER-9324::motivates_bridge::OWE-5020",
+    "EDGE::DER-9355::motivates_bridge::OWE-5020",
+    "EDGE::OWE-01::supplies_terms::OWE-5020"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Historical helper declarations of the twentythird seed are not restated one by one. Map.lean has no declaration-level home on DER-9324. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables only; the twentythird table is not antisymmetric, so its least-value relation with Phi_1 stays open as OWE-9301. This node records that open remainder.",
+  "statement_sha256": "7c68d92ef8db30ecd284aa6fd4b95779431334ed2982b537e0efbbe36c2e56ba",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "twenty-third-seed-original-map-and-least-shift-correspondence",
+      "role": "primary",
+      "statement_sha256": "7c68d92ef8db30ecd284aa6fd4b95779431334ed2982b537e0efbbe36c2e56ba",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "twenty-third-seed-original-map-and-least-shift-correspondence",
+      "role": "secondary",
+      "statement_sha256": "7c68d92ef8db30ecd284aa6fd4b95779431334ed2982b537e0efbbe36c2e56ba",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "twenty-third-seed-original-map-and-least-shift-correspondence",
+      "role": "secondary",
+      "statement_sha256": "7c68d92ef8db30ecd284aa6fd4b95779431334ed2982b537e0efbbe36c2e56ba",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical remainder records the original Map declarations and the distinction between this table and the antisymmetric equality. Current two-sided least-value bounds have their own row.",
+    "reviewed_statement_sha256": "7c68d92ef8db30ecd284aa6fd4b95779431334ed2982b537e0efbbe36c2e56ba",
+    "slug": "twenty-third-seed-original-map-and-least-shift-correspondence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unrestated helpers of the twentythird seed"
+}

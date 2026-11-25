@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-195",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The cost measure is the additive unweighted sum of absolute residuals (S5_additive_cost_target).",
+  "note_sha256": "9f943648f4d092171d8fddc4a349727e72f6e0d9ea41fc6a68d0815c17c1151b",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-195"
+}

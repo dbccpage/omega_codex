@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1f9a0c2621eb8dbe279d6a21ba4e6cc92e4df3868b0b1d424279dc56f849cc6b",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3233",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3233",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::motivates_bridge::OWE-3233",
+    "EDGE::OWE-3000::supplies_terms::OWE-3233"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Coercive operator estimate: K>=0 symmetric with gap lambda on ker K complement gives Ka=KQa and lambda||Qa|| <= ||Ka||. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md (sha256 1f9a0c2621eb), Proposal 3, Thm 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fc0d190b0892011058367470af442320908bbbc09835e8cd82475bc09dc11c93",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "kernel-complement-coercive-operator-bound",
+      "role": "primary",
+      "statement_sha256": "fc0d190b0892011058367470af442320908bbbc09835e8cd82475bc09dc11c93",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "kernel-complement-coercive-operator-bound",
+      "role": "secondary",
+      "statement_sha256": "fc0d190b0892011058367470af442320908bbbc09835e8cd82475bc09dc11c93",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "kernel-complement-coercive-operator-bound",
+      "role": "secondary",
+      "statement_sha256": "fc0d190b0892011058367470af442320908bbbc09835e8cd82475bc09dc11c93",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared operator domain is preserved by the projections. Symmetry and the positive form gap on the kernel complement give the norm lower bound by Cauchy–Schwarz.",
+    "reviewed_statement_sha256": "fc0d190b0892011058367470af442320908bbbc09835e8cd82475bc09dc11c93",
+    "slug": "kernel-complement-coercive-operator-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Coercive operator estimate: K>=0 symmetric with gap lambda on ker K complement gives Ka=KQa and …"
+}

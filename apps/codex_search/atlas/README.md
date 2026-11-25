@@ -58,3 +58,13 @@ python apps/codex_search/atlas/omega_memory.py embedding-delta --from-snapshot P
 ```
 
 The delta groups active section and chunk texts by `embedding_text_sha256`. It reports the counts of new, reused, and retired text hashes, with one indexed record ID per displayed new hash. Increase the limit to the reported new count to enumerate every changed text. Line numbers, section ordinals, and Git revisions stay in the source records. An insertion above an unchanged section updates its citation while preserving its embedding text. To compare with an index made by the older location-based exporter, export both revisions with the current format first. Existing vectors can be reused wherever their original text hash still matches. All six steps run locally.
+
+## Hosted PostgreSQL preflight and Gemini workflow
+
+Before enabling or updating hosted PostgreSQL / Supabase sync (`supabase_research_memory_schema.sql`), verify upgrading a populated pre-taxonomy database and re-applying the schema a second time (plus negative-control schema mutations):
+
+```sh
+uv run --offline --python 3.12 --with pgserver --with "psycopg[binary]" python apps/codex_search/atlas/verify_postgres_schema_migration.py --ephemeral
+```
+
+For the multi-store Gemini workflow across PostgreSQL, FTS, vector stores, `atlas/archive/`, indexed Lean/Rust sources, and Anomalon's Omega Engine, see [GEMINI_RESEARCH_MEMORY_WORKFLOW.md](../GEMINI_RESEARCH_MEMORY_WORKFLOW.md).

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-09::derives::DER-44",
+  "edge_terms_docs": [],
+  "from_id": "DER-09",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "RetentionAndRefusal observer semantics connect to the six-field OriginalGenesisObserver adapter.",
+  "note_sha256": "5b10d1b76afb8bd33b20c597cd78b05b04c488bcf006d98f01178a9bb806f186",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44"
+}

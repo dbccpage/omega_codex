@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-260::derives::DER-261",
+  "edge_terms_docs": [],
+  "from_id": "DER-260",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports PauliStrings and uses Pauli, mul, neg, smul, ident, symp, herm, act with act_mul, act_neg, mul_swap, commute_of_symp_false, anticommute_of_symp_true, symp_mul_right and mul_self for the Jordan-Wigner strings, the parity string and the Majorana link.",
+  "note_sha256": "879d6013ff3d4b2a37a6e2ffa62dee98e014d794edab23d90bc2b79249c51f0a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-261"
+}

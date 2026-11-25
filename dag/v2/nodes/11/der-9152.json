@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RepairMassBridge.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RepairMassBridge",
+      "receipt_path": "dag/derivations/06_wdp/repair_mass_bridge/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7e7f326ad35bd7855056ca10cde4cb8b2d593fb16b87b5802d7a45c3d0445ea1",
+      "theorems": [
+        "arc_boundary_lower",
+        "arc_boundary_attained",
+        "split_boundary_minimum",
+        "split_minimum_lower",
+        "split_minimum_interval",
+        "interval_witness_sound",
+        "interval_witness_exact",
+        "joint_attainment_iff_intersection",
+        "quotient_chart_gauge_preserves_circulation",
+        "chart_cost_transport",
+        "chart_charge_and_minimum_transport",
+        "aggregate_disjoint_total",
+        "aggregate_disjoint_normalization",
+        "common_denominator_total",
+        "common_denominator_normalization",
+        "count_sector_exact",
+        "shared_root_realizes_profile",
+        "split_circulation",
+        "split_sector_minimum",
+        "split_sector_cost",
+        "sector_joint_attainment_iff_intersection",
+        "reoptimized_pair_minimum",
+        "closed_cost",
+        "closed_hol",
+        "distance_ordered",
+        "fraction_add",
+        "glued_left",
+        "glued_right",
+        "pair_lower",
+        "pair_strict",
+        "positive_pair",
+        "qabs_flip",
+        "qabs_of_nonneg",
+        "qabs_of_nonpos",
+        "split_distance",
+        "split_from_sector_potential",
+        "sum_split",
+        "total_append"
+      ]
+    },
+    {
+      "bound_sha256": "b4ffa3888795c5acad9dc2a8ef55537a8c673881e5df8d22c72e514d423f1df7",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_repair_mass_bridge.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_repair_mass_bridge"
+    },
+    {
+      "content_sha256": "c0e37df93f4f6148f4281724f10263bf2afdb1d3b48d6a595165eafd8301ca9b",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/repair_mass_bridge/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CYCLE-OVERLAP-RATIONAL-REPAIR-MASS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9152",
+  "incoming_edge_ids": [
+    "EDGE::DER-9137::derives::DER-9152",
+    "EDGE::DER-9138::derives::DER-9152",
+    "EDGE::DER-9139::derives::DER-9152",
+    "EDGE::DER-9142::derives::DER-9152",
+    "EDGE::DER-9150::motivates_bridge::DER-9152",
+    "EDGE::OWE-01::supplies_terms::DER-9152"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "Compares exact interval feasibility and certificates with direct bounded potential search, and checks positive rational profiles, aggregation and chart transport."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9152::derives::DER-9155",
+    "EDGE::DER-9152::derives::DER-9156",
+    "EDGE::DER-9152::motivates_bridge::OWE-09"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For two supplied weighted integer cycle charts sharing the root and one other vertex, separately minimal repair costs are attainable together exactly when the intervals of admissible relative values intersect, including ties and zero prices. The checked chart transport preserves circulation and declared costs, disjoint aggregation commutes with normalization, and unit-price shared-root cycles realize every supplied finite nonnegative rational profile with a positive common denominator and positive total. Rust checks 8,748 chart cases and 252 profiles. Chart and price selection remain supplied.",
+  "statement_sha256": "76bb33b46e22a29d233faff2c1fb6f88a51e7d1a50f28260337d954ad36c9ae9",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "joint-cycle-repair-minima-iff-relative-value-intervals-overlap",
+      "role": "primary",
+      "statement_sha256": "76bb33b46e22a29d233faff2c1fb6f88a51e7d1a50f28260337d954ad36c9ae9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "joint-cycle-repair-minima-iff-relative-value-intervals-overlap",
+      "role": "secondary",
+      "statement_sha256": "76bb33b46e22a29d233faff2c1fb6f88a51e7d1a50f28260337d954ad36c9ae9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "joint-cycle-repair-minima-iff-relative-value-intervals-overlap",
+      "role": "secondary",
+      "statement_sha256": "76bb33b46e22a29d233faff2c1fb6f88a51e7d1a50f28260337d954ad36c9ae9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two supplied shared-vertex charts include ties and zero prices. Their admissible relative interval overlap is exactly joint attainment.",
+    "reviewed_statement_sha256": "76bb33b46e22a29d233faff2c1fb6f88a51e7d1a50f28260337d954ad36c9ae9",
+    "slug": "joint-cycle-repair-minima-iff-relative-value-intervals-overlap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cycle overlap and rational repair mass"
+}

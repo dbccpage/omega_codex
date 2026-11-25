@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-201::extends_to::DER-10555",
+  "edge_terms_docs": [],
+  "from_id": "DER-201",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the support-overlap counts beside the contextual-fraction checks at DER-201.",
+  "note_sha256": "4210f369f3fc3e97f43f1c8c461099c32619084735c5b7235d19983aeee4348d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10555"
+}

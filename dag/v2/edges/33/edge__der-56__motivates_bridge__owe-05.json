@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-56::motivates_bridge::OWE-05",
+  "edge_terms_docs": [],
+  "from_id": "DER-56",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Exhaustive 16-relation Bool classification vs. single and multi-channel Unit irreflexivity obstructions isolate the bipartite endpoint split S1 for OWE-05.",
+  "note_sha256": "35599a1e8f2d919c16c2693630190d28584c7b61db7ede2e94b9318f53beb2f2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-05"
+}

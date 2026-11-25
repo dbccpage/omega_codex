@@ -1,0 +1,120 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WolandNewestRecheck.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WolandNewestRecheck",
+      "receipt_path": "dag/derivations/06_wdp/woland_newest_recheck/evidence/lean_receipts/woland_newest_recheck_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7aab5a46d74189c20ac8debb3a01f54a650fc19ddeff201bcac7f70f92379150",
+      "theorems": [
+        "first_eligible_exact",
+        "none_iff_no_eligible",
+        "select_newest_iff",
+        "future_continuation_invisible",
+        "boundary_continuation_visible",
+        "replay_unchanged_by_future_continuation",
+        "blocked_matching_recheck_eligible"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "f5ee1a8d89292fb3344cb69594669e1b88dffa2043b2f33afc3345555c7401c2",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_woland_newest_recheck.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_woland_newest_recheck"
+    },
+    {
+      "content_sha256": "512292313fe4f25d6dc3d215388544e31891d06bd90476819791672c2081f3f1",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_newest_recheck/evidence/rust_verification.json",
+      "role": "rust_verification_receipt"
+    },
+    {
+      "content_sha256": "c8b2fea36365745144f20deee6fcb3daf740427de1b80ee93303c8d739fea940",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_newest_recheck/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "512292313fe4f25d6dc3d215388544e31891d06bd90476819791672c2081f3f1",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/woland_newest_recheck/evidence/rust_verification.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WOLAND-NEWEST-RECHECK",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-370",
+  "incoming_edge_ids": [
+    "EDGE::DER-369::derives::DER-370",
+    "EDGE::OWE-01::supplies_terms::DER-370"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-370::derives::DER-371"
+  ],
+  "research_map_refs": [
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In a finite chronological Woland history with admitted continuation markers, replay at index i sees precisely the earlier observations and the markers effective at or before i. A pair is eligible when its observation carries a check or is blocked and the replayed action is a recheck with the same action ID. The selector returns the newest eligible pair, or none if every pair is ineligible. Later continuation markers leave earlier replay unchanged. A blocked eligible pair outranks any older completed check. The result concerns replay-pair selection; receipt binding and verdict evaluation follow selection.",
+  "statement_sha256": "89a6e667ed61b149b29c115c5b5deef75105d6afb4eb76a8aa76c7bbcd434a1c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "newest-eligible-recheck-selected-from-chronological-replay-prefixes",
+      "role": "primary",
+      "statement_sha256": "89a6e667ed61b149b29c115c5b5deef75105d6afb4eb76a8aa76c7bbcd434a1c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "newest-eligible-recheck-selected-from-chronological-replay-prefixes",
+      "role": "secondary",
+      "statement_sha256": "89a6e667ed61b149b29c115c5b5deef75105d6afb4eb76a8aa76c7bbcd434a1c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "newest-eligible-recheck-selected-from-chronological-replay-prefixes",
+      "role": "secondary",
+      "statement_sha256": "89a6e667ed61b149b29c115c5b5deef75105d6afb4eb76a8aa76c7bbcd434a1c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A row is eligible under the supplied replay-action binding and the checked-or-blocked condition. The newest eligible row wins and later markers preserve earlier replay.",
+    "reviewed_statement_sha256": "89a6e667ed61b149b29c115c5b5deef75105d6afb4eb76a8aa76c7bbcd434a1c",
+    "slug": "newest-eligible-recheck-selected-from-chronological-replay-prefixes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Woland newest replay pair across successors"
+}

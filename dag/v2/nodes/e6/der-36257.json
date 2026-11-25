@@ -1,0 +1,112 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/UpstreamProofs.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.UpstreamProofs",
+      "receipt_path": "dag/derivations/integration/agent4_final_grade_one/UpstreamProofs.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d96b57ed80461d247ef4ba28a12ff375cad016805dc06875e16e67d2d64931a2",
+      "theorems": [
+        "up_mu1_agree",
+        "up_mu2_agree",
+        "up_responses_differ",
+        "up_of_mu2_is_blind",
+        "up_separating_is_not_base_free"
+      ]
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad8aefa663a44761068864baa7d465c4fd3af39679c2163957c4eaa03a91d2bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8dc9dfa41155c77075709e5ad22c583fd477e7eca1a15e8cd5c5bd587b5da90e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78a7806ead58b313cd4a74c4337efaa5ecafdf23edfb137b9031e24e7fe3ae7e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f06d9f1da82f0d6c9906d5088d56297df89bb5c044055176267197d0ac46ef10",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/upstream.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "A4-FINAL-6257",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36257",
+  "incoming_edge_ids": [
+    "EDGE::DER-144::motivates_bridge::DER-36257",
+    "EDGE::OWE-01::supplies_terms::DER-36257"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36257::extends_to::OWE-6257"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The instance and rule singleton lists agree on μ₁ and μ₂ and differ in response. Every function equal on equal μ₂ assigns them the same value, so any separator fails to factor through μ₂.",
+  "statement_sha256": "75cacb2057dd9b4c1f0d542034b71ddae7a250bb9a44c94785094c2022a7d0fc",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "equal-two-measure-reports-cannot-separate-distinct-responses",
+      "role": "primary",
+      "statement_sha256": "75cacb2057dd9b4c1f0d542034b71ddae7a250bb9a44c94785094c2022a7d0fc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "equal-two-measure-reports-cannot-separate-distinct-responses",
+      "role": "secondary",
+      "statement_sha256": "75cacb2057dd9b4c1f0d542034b71ddae7a250bb9a44c94785094c2022a7d0fc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two singleton records agree on both measures and give distinct responses. Every function of the second measure identifies the pair.",
+    "reviewed_statement_sha256": "75cacb2057dd9b4c1f0d542034b71ddae7a250bb9a44c94785094c2022a7d0fc",
+    "slug": "equal-two-measure-reports-cannot-separate-distinct-responses",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Equal μ₂ observations conceal different responses"
+}

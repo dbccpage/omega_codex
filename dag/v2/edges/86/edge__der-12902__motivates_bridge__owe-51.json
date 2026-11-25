@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12902::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-12902",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "A language cut by the cubic witness bound is in NP of this model. Whether P and NP agree is not answered.",
+  "note_sha256": "ed327b9fe37be0806ab59f32e5c6a67f298e590c2f0f185eb2760f453f8d9a35",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

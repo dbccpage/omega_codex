@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6065",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6065",
+  "incoming_edge_ids": [
+    "EDGE::DER-197::motivates_bridge::OWE-6065",
+    "EDGE::OWE-3000::supplies_terms::OWE-6065"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Package S3 and Q8 tables satisfy the group axioms, are nonabelian of orders 6 and 8, Q8 has a unique element of order 2; non-group tables are refused. Legacy source: papers/pfp/publication/010/claim_ledger.source.md:PFP10-01,PFP10-02. Listed in the legacy claim map legacy_2026-11-10/PFP-25.map.json as PFP-25/p010-group-tables-s3-q8; main carries only a special case or weaker form (DER-197 GroupPlaquetteHolonomy.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "98b1f3a8ec063e949ba4eb430be00c416378422e370c0f48ab17c4735193b3bc",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "s3-q8-group-table-validation-and-involution-counts",
+      "role": "primary",
+      "statement_sha256": "98b1f3a8ec063e949ba4eb430be00c416378422e370c0f48ab17c4735193b3bc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "s3-q8-group-table-validation-and-involution-counts",
+      "role": "secondary",
+      "statement_sha256": "98b1f3a8ec063e949ba4eb430be00c416378422e370c0f48ab17c4735193b3bc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two declared tables meet the finite group laws and orders. The quaternion table has one nonidentity involution, with invalid tables as controls.",
+    "reviewed_statement_sha256": "98b1f3a8ec063e949ba4eb430be00c416378422e370c0f48ab17c4735193b3bc",
+    "slug": "s3-q8-group-table-validation-and-involution-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Package S3 and Q8 tables satisfy the group axioms, are nonabelian of orders 6 and 8, Q8 has a unique …"
+}

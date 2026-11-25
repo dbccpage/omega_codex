@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteGluingExamples.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteGluingExamples",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/FiniteGluingExamples.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "556ff50e7de713a17c360abe40fc1cc36ed9f9275965bd41b2e03537d825ac8a",
+      "theorems": [
+        "two_sites_three_classes"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "SINGLE-LINK-THREE-CLASSES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16802",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16802"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16802::extends_to::OWE-3219"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Gluing the first poles of two two-pole sites gives three classes. Each site keeps its poles distinct, and no two classes cover the quotient.",
+  "statement_sha256": "82d3970dc6a5258cc5a11759700e359f708ac62a429a393cf2ca58c1148f02e3",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "two-locally-faithful-sites-glue-to-three-classes",
+      "role": "primary",
+      "statement_sha256": "82d3970dc6a5258cc5a11759700e359f708ac62a429a393cf2ca58c1148f02e3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "two-locally-faithful-sites-glue-to-three-classes",
+      "role": "secondary",
+      "statement_sha256": "82d3970dc6a5258cc5a11759700e359f708ac62a429a393cf2ca58c1148f02e3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "One pair of poles is glued and the two site maps remain injective into a three-class quotient.",
+    "reviewed_statement_sha256": "82d3970dc6a5258cc5a11759700e359f708ac62a429a393cf2ca58c1148f02e3",
+    "slug": "two-locally-faithful-sites-glue-to-three-classes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two locally faithful sites with three quotient classes"
+}

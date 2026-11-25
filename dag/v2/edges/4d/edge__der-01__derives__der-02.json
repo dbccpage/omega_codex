@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-01::derives::DER-02",
+  "edge_terms_docs": [],
+  "from_id": "DER-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "TorsorAndOperations imports PrimitiveDifference and extends S2/counterpart to C2 torsor and relation census.",
+  "note_sha256": "43d69ee69b37df58bb3d8d3ea0ad1ade7d70b892f2c9d6330e60e136d8a66bd1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-02"
+}

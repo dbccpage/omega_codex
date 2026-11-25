@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13000::motivates_bridge::OWE-11000",
+  "edge_terms_docs": [],
+  "from_id": "DER-13000",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The claim contract checked in the Codex is owed in the engine, run on its own output.",
+  "note_sha256": "6c3ceaf9c7cbe914efc5559374cf88b82604e8335f4cf181f82c1c2283549dba",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-11000"
+}

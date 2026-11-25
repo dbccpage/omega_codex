@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Dict, Protocol
+from typing import Any, Dict, Protocol
 
 from ..models.paper_spec import MonographEnvelope
 
@@ -33,4 +33,16 @@ class RenderExportPort(Protocol):
 
     def generate_sha256sums(self, target_dir: str) -> Dict[str, str]:
         """Calculates deterministic SHA256SUMS for all files in directory."""
+        ...
+
+    def materialize_dag_deposit(
+        self,
+        *,
+        out_dir: str,
+        slug: str,
+        zip_name: str,
+        payload_files: Dict[str, bytes],
+        compile_output_dict: Dict[str, Any],
+    ) -> str:
+        """Write payload files, compile_output.json, manifests, and hermetic ZIP; return ZIP SHA-256."""
         ...

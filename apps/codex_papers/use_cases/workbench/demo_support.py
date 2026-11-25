@@ -8,13 +8,13 @@ from __future__ import annotations
 from dataclasses import asdict
 from typing import Any, Callable, Iterable, Mapping, Optional
 
-from omega_engine_operations.domain.rop.result import Err, Ok, Refusal, Result
+from apps.codex_papers.domain.rop.result import Err, Ok, Refusal, Result
 
-from omega_engine_research_papers.domain.workbench.boundary import SourceLoad
-from omega_engine_research_papers.domain.workbench.models import DemoCase, DemoReport, SourceDescriptor
-from omega_engine_research_papers.domain.workbench.ports import SourceLoaderPort
-from omega_engine_research_papers.infrastructure.workbench.source_loader import load_source
-from omega_engine_research_papers.use_cases.workbench.catalog import source_by_identifier
+from apps.codex_papers.domain.workbench.boundary import SourceLoad
+from apps.codex_papers.domain.workbench.models import DemoCase, DemoReport, SourceDescriptor
+from apps.codex_papers.domain.workbench.ports import SourceLoaderPort
+from apps.codex_papers.infrastructure.workbench.source_loader import load_source
+from apps.codex_papers.use_cases.workbench.catalog import source_by_identifier
 
 
 def default_source_loader() -> SourceLoaderPort:

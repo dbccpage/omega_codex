@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-175::derives::DER-176",
+  "edge_terms_docs": [],
+  "from_id": "DER-175",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports CharacterOrthogonality and uses Scalars, NoZeroDivisors, sumTo and nontrivial_sum_zero",
+  "note_sha256": "9b9c561e2b8b66bb51d2f5c5f9b622f52e25d5b05d68a115348204113729ebfe",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-176"
+}

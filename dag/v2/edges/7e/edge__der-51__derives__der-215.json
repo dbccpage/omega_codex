@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::derives::DER-215",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Obstruction and uses qabs, sumOver and dual_certificate_lower_bound with the duals (1,1,1) and (-1,-1,-1) for the triangle minimum; adds that a zero triangle obstruction (claims in im d0 on the declared edges, phi1_zero_iff_exact) does not fix the claims on declared shared edges.",
+  "note_sha256": "e57721b6e218fb3ad7a1f99c6351d28f1ca1433fc21f3228b3556a117e9a9370",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-215"
+}

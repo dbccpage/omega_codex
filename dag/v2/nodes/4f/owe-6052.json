@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6052",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6052",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::motivates_bridge::OWE-6052",
+    "EDGE::OWE-3000::supplies_terms::OWE-6052"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Sealed Python refinement orders repr strings, native orders structured values, so canonical labels differ; agreement needs 16,092 data/form bijection certificates, not label bytes or counts. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g03/strict_label_failure.json; g03/adapter_design.md; g01/finite_disagreement_diagnostic_v1. Listed in the legacy claim map legacy_2026-11-10/PFP-20.map.json as PFP-20/g03-canonical-labels-implementation-dependent; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5db4bb0e04048361b1b83fe5fb36d70581606b281fcb2a22f6afa390411a284c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "canonical-label-mismatch-and-bijection-certificate-reconciliation",
+      "role": "primary",
+      "statement_sha256": "5db4bb0e04048361b1b83fe5fb36d70581606b281fcb2a22f6afa390411a284c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "canonical-label-mismatch-and-bijection-certificate-reconciliation",
+      "role": "secondary",
+      "statement_sha256": "5db4bb0e04048361b1b83fe5fb36d70581606b281fcb2a22f6afa390411a284c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "canonical-label-mismatch-and-bijection-certificate-reconciliation",
+      "role": "secondary",
+      "statement_sha256": "5db4bb0e04048361b1b83fe5fb36d70581606b281fcb2a22f6afa390411a284c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two implementations order different representations. The checked renamings compare classes despite different serialized labels.",
+    "reviewed_statement_sha256": "5db4bb0e04048361b1b83fe5fb36d70581606b281fcb2a22f6afa390411a284c",
+    "slug": "canonical-label-mismatch-and-bijection-certificate-reconciliation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sealed Python refinement orders repr strings, native orders structured values, so canonical labels differ; …"
+}

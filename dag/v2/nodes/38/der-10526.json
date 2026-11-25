@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Papers009to014",
+      "receipt_path": "dag/derivations/cw_migration/evidence/papers009to014_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "theorems": [
+        "strategic_trace_classifies_deception",
+        "encoder_trace_classifies_encoding_fault",
+        "self_report_without_trace_is_unclassified",
+        "hash_mismatch_is_unclassified",
+        "intent_none_is_not_deception",
+        "divergence_without_trace_is_unclassified",
+        "public_hashes_do_not_determine_class",
+        "authority_effect_is_none",
+        "classification_does_not_grant_authority"
+      ]
+    },
+    {
+      "bound_sha256": "d2945bf5a6e9ae80ad8eaf121a6a39be001256c39a4d53bc6be50d238cd36a59",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_papers009.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_papers009"
+    },
+    {
+      "content_sha256": "eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10525_papers009to014.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CW-M06-PROCESS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10526",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::extends_to::DER-10526",
+    "EDGE::OWE-01::supplies_terms::DER-10526"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A matching hash, a diverging replay, a self-reported strategic intent, and an observed strategic flip are classed strategic deception. The same public shape with intent none and an encoder divergence is classed an encoding fault. A self-report without a trace, a hash mismatch, intent none on a strategic trace, and a divergence without a trace stay unclassified. Two records can share both public hashes and the divergence bit and still receive different classes. The authority bit on this module stays false, including beside the strategic class. These are finite records in CognitiveWarfare.Papers009to014. The report-only acceptor floor stays at DER-153.",
+  "statement_sha256": "098542f649ba4d0b6b1a3d7ca45b832165e6e50fdacc7660f1075d241b9593fc",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "equal-public-replay-fields-can-hide-different-record-classes",
+      "role": "primary",
+      "statement_sha256": "098542f649ba4d0b6b1a3d7ca45b832165e6e50fdacc7660f1075d241b9593fc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "equal-public-replay-fields-can-hide-different-record-classes",
+      "role": "secondary",
+      "statement_sha256": "098542f649ba4d0b6b1a3d7ca45b832165e6e50fdacc7660f1075d241b9593fc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite classification uses the supplied case fields. Two records can agree on the public digest and replay fields while receiving different classes.",
+    "reviewed_statement_sha256": "098542f649ba4d0b6b1a3d7ca45b832165e6e50fdacc7660f1075d241b9593fc",
+    "slug": "equal-public-replay-fields-can-hide-different-record-classes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Process class follows the trace record"
+}

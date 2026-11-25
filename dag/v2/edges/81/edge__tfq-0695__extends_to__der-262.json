@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0695::extends_to::DER-262",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0695",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "import6_unforced and import7_unforced (no same-basis isometry, no Bool square root of the toggle) get positive and negative companions: four reversible collapse dilations, no Boolean-semiring or rational half step, exactly four Gaussian-rational ones; cited, not imported.",
+  "note_sha256": "fba2d1c82dc6a3a770e3f54d79f03ab78c931fe8b3d123df6012e2913c9dad28",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-262"
+}

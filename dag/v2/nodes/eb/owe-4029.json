@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "8051d3cf0662e163e8b5f965303f577206ad745ac3274cff3aa4d7c8b76b21d9",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_41_wdp_faithful_representation_profile_injectivity.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4029",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4029",
+  "incoming_edge_ids": [
+    "EDGE::DER-41::motivates_bridge::OWE-4029",
+    "EDGE::OWE-3000::supplies_terms::OWE-4029"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Prose: faithful state-to-profile representation, injective descent to profile quotient, 3-state countermodels separating static faithfulness from dynamic congruence. Read in dag/derivations/06_wdp/der_41_wdp_faithful_representation_profile_injectivity.md (sha256 1daef195a4e8), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "678991c7e19b1a726c3b60cae68b9b8324d7d9e8dc386b11bc1c6e5a5899d819",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "profile-injectivity-and-dynamical-congruence-independence",
+      "role": "primary",
+      "statement_sha256": "678991c7e19b1a726c3b60cae68b9b8324d7d9e8dc386b11bc1c6e5a5899d819",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "profile-injectivity-and-dynamical-congruence-independence",
+      "role": "secondary",
+      "statement_sha256": "678991c7e19b1a726c3b60cae68b9b8324d7d9e8dc386b11bc1c6e5a5899d819",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "profile-injectivity-and-dynamical-congruence-independence",
+      "role": "secondary",
+      "statement_sha256": "678991c7e19b1a726c3b60cae68b9b8324d7d9e8dc386b11bc1c6e5a5899d819",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical target separates static faithfulness from update descent with concrete profiles. The registered transport module gives soundness and coverage properties for witness systems.",
+    "reviewed_statement_sha256": "678991c7e19b1a726c3b60cae68b9b8324d7d9e8dc386b11bc1c6e5a5899d819",
+    "slug": "profile-injectivity-and-dynamical-congruence-independence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prose: faithful state-to-profile representation, injective descent to profile quotient, 3-state …"
+}

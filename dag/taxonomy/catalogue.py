@@ -11,6 +11,7 @@ import json
 from pathlib import Path, PurePosixPath
 import re
 import subprocess
+import sys
 import unicodedata
 
 
@@ -18,6 +19,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 DAG_PATH = "dag/derivation_dag.json"
 ID_PATTERN = re.compile(r"(DER|OWE|IMG|TFQ)-(\d+)")
+GENERIC_ID_PATTERN = re.compile(r"([A-Z][A-Z0-9_]*)-([A-Za-z0-9_-]+)")
 SLUG_PATTERN = re.compile(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*")
 ARTIFACT_FIELDS = {
     "lean_file": "lean_source",
@@ -64,11 +66,68 @@ def sha256(data: str) -> str:
     return hashlib.sha256(data.encode("utf-8")).hexdigest()
 
 
-def id_order(dag_id: str) -> tuple[str, int, str]:
+def id_order(dag_id: str, *, allow_generic: bool = False) -> tuple[str, int, str]:
     match = ID_PATTERN.fullmatch(dag_id)
-    if not match:
-        raise ValueError(f"Invalid canonical DAG ID: {dag_id!r}")
-    return match[1], int(match[2]), dag_id
+    if match:
+        return match[1], int(match[2]), dag_id
+    if allow_generic:
+        generic = GENERIC_ID_PATTERN.fullmatch(dag_id)
+        if generic:
+            suffix = generic[2]
+            num = int(suffix) if suffix.isdigit() else sys.maxsize
+            return generic[1], num, dag_id
+    raise ValueError(f"Invalid canonical DAG ID: {dag_id!r}")
+
+
+def load_subject_systems(path: Path | None = None) -> dict[str, dict]:
+    target = path or (HERE / "subject_systems.json")
+    rows = json.loads(target.read_text(encoding="utf-8"))
+    systems = keyed(rows, "system")
+    for system_id, entry in systems.items():
+        for req in ("system", "domain", "label", "url", "code_pattern", "cross_domain_default_edge"):
+            if not isinstance(entry.get(req), str) or not entry[req].strip():
+                raise ValueError(f"Subject system {system_id} missing non-empty {req}")
+        re.compile(entry["code_pattern"])
+    return systems
+
+
+def load_vocabulary(
+    *, include_extensions: bool = False, extensions_dir: Path | None = None, vocab_path: Path | None = None
+) -> dict[str, dict]:
+    base_path = vocab_path or (HERE / "vocabulary.json")
+    vocab = keyed(json.loads(base_path.read_text(encoding="utf-8")), "key")
+    if include_extensions:
+        ext_root = extensions_dir or (HERE / "vocabulary_extensions")
+        if ext_root.is_dir():
+            for ext_file in sorted(ext_root.glob("*.json")):
+                for row in json.loads(ext_file.read_text(encoding="utf-8")):
+                    key = row["key"]
+                    if key in vocab:
+                        raise ValueError(f"Duplicate vocabulary key in extension {ext_file.name}: {key}")
+                    vocab[key] = row
+    return vocab
+
+
+def validate_subject_refs(
+    subjects: list[dict], subject_systems: dict[str, dict], vocabulary: dict[str, dict]
+) -> None:
+    compiled_patterns = {sys_id: re.compile(defn["code_pattern"]) for sys_id, defn in subject_systems.items()}
+    for subj in subjects:
+        sys_id = subj.get("system")
+        code = subj.get("code")
+        if not isinstance(sys_id, str) or sys_id not in subject_systems:
+            raise ValueError(f"Unregistered subject system: {sys_id!r}")
+        if not isinstance(code, str) or not compiled_patterns[sys_id].fullmatch(code):
+            raise ValueError(f"Invalid subject code {code!r} for system {sys_id}")
+        key = subj.get("key")
+        if key is not None:
+            if key not in vocabulary:
+                raise ValueError(f"Unregistered vocabulary key: {key!r}")
+            entry = vocabulary[key]
+            if entry["system"] != sys_id or entry["code"] != code:
+                raise ValueError(
+                    f"Subject {key!r} disagrees with vocabulary ({entry['system']}:{entry['code']} != {sys_id}:{code})"
+                )
 
 
 def keyed(rows: list[dict], key: str) -> dict:
@@ -1024,11 +1083,110 @@ def catalogue_outputs(revision: str | None) -> dict[str, str]:
     }
 
 
+def _infer_v2_repo_root(v2_root: Path, explicit_repo_root: Path | None = None) -> Path:
+    if explicit_repo_root is not None:
+        return explicit_repo_root.resolve()
+    resolved = v2_root.resolve()
+    for candidate in (resolved.parent.parent, resolved.parent):
+        if (candidate / "dag/taxonomy/subject_systems.json").is_file() or (
+            candidate / "dag/taxonomy/vocabulary.json"
+        ).is_file():
+            return candidate
+    if resolved.parent.name == "dag":
+        return resolved.parent.parent
+    return ROOT
+
+
+def validate_v2_taxonomy(v2_root: Path, *, repo_root: Path | None = None) -> dict:
+    base_root = _infer_v2_repo_root(v2_root, repo_root)
+    manifest = json.loads((v2_root / "manifest.json").read_text(encoding="utf-8"))
+    sys_ref = manifest.get("subject_systems_ref")
+    if sys_ref:
+        if repo_root is not None or (base_root / sys_ref).is_file():
+            sys_path = base_root / sys_ref
+        elif (ROOT / sys_ref).is_file():
+            sys_path = ROOT / sys_ref
+        else:
+            sys_path = base_root / sys_ref
+    else:
+        local_sys = base_root / "dag/taxonomy/subject_systems.json"
+        sys_path = local_sys if local_sys.is_file() else (HERE / "subject_systems.json")
+
+    vocab_candidate = sys_path.parent / "vocabulary.json"
+    vocab_path = vocab_candidate if vocab_candidate.is_file() else (HERE / "vocabulary.json")
+
+    ext_ref = manifest.get("vocabulary_extensions_dir")
+    if ext_ref:
+        if repo_root is not None or (base_root / ext_ref).is_dir():
+            ext_dir = base_root / ext_ref
+        elif (ROOT / ext_ref).is_dir():
+            ext_dir = ROOT / ext_ref
+        else:
+            ext_dir = base_root / ext_ref
+    else:
+        local_ext = sys_path.parent / "vocabulary_extensions"
+        ext_dir = local_ext if local_ext.is_dir() else (HERE / "vocabulary_extensions")
+
+    systems = load_subject_systems(sys_path)
+    vocabulary = load_vocabulary(include_extensions=True, extensions_dir=ext_dir, vocab_path=vocab_path)
+
+    node_files = sorted((v2_root / "nodes").rglob("*.json"))
+    edge_files = sorted((v2_root / "edges").rglob("*.json"))
+    systems_used: Counter = Counter()
+    review_states: Counter = Counter()
+    for nf in node_files:
+        node = json.loads(nf.read_text(encoding="utf-8"))
+        nid = node["id"]
+        id_order(nid, allow_generic=True)
+        stmt_sha = sha256(node["statement"])
+        if node.get("statement_sha256") != stmt_sha:
+            raise ValueError(f"Statement SHA mismatch for {nid}")
+        tax_rev = node.get("taxonomy_review")
+        if tax_rev is not None:
+            rev_sha = tax_rev.get("reviewed_statement_sha256")
+            if rev_sha is not None and rev_sha != stmt_sha:
+                raise ValueError(f"Reviewed claim changed. Read and renew the review for {nid}")
+            review_states[tax_rev.get("topic_review", "reviewed")] += 1
+        else:
+            review_states["unreviewed"] += 1
+        subjects = node.get("subjects") or []
+        validate_subject_refs(subjects, systems, vocabulary)
+        for s in subjects:
+            systems_used[s["system"]] += 1
+
+    return {
+        "schema_version": manifest.get("schema_version", "2.0.0"),
+        "v2_root": str(v2_root),
+        "canonical_nodes": len(node_files),
+        "canonical_edges": len(edge_files),
+        "registered_subject_systems": sorted(systems),
+        "vocabulary_entries": len(vocabulary),
+        "systems_used": dict(sorted(systems_used.items())),
+        "taxonomy_review_states": dict(sorted(review_states.items())),
+    }
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=["generate", "check"])
     parser.add_argument("--revision", help="Read the DAG and tracked filenames from this Git revision")
+    parser.add_argument("--v2-root", help="Validate sharded DAG v2 taxonomy and subject extensions under this root")
+    parser.add_argument("--repo-root", help="Repository root for resolving --v2-root and taxonomy references")
     args = parser.parse_args()
+    if args.v2_root:
+        explicit_repo = Path(args.repo_root).resolve() if args.repo_root else None
+        raw_v2 = Path(args.v2_root)
+        if raw_v2.is_absolute():
+            v2_root = raw_v2
+        elif explicit_repo is not None:
+            v2_root = explicit_repo / raw_v2
+        elif (Path.cwd() / raw_v2).exists():
+            v2_root = Path.cwd() / raw_v2
+        else:
+            v2_root = ROOT / raw_v2
+        summary = validate_v2_taxonomy(v2_root, repo_root=explicit_repo)
+        print(json.dumps(summary, indent=2))
+        return 0
     outputs = catalogue_outputs(args.revision)
     if args.mode == "generate":
         for name, contents in outputs.items():

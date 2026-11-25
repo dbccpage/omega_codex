@@ -1,0 +1,166 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ChordSquareRepairPrice",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_chord_square_repair_price_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
+      "theorems": [
+        "inv_e",
+        "inv_inv",
+        "cancel_left",
+        "eq_of_op_inv_eq_e",
+        "eq_inv_of_op_eq_e",
+        "op_inv_cancel",
+        "eq_inv_of_op_eq_e_right",
+        "inv_op_rev",
+        "assoc3",
+        "tele",
+        "tr_back",
+        "section_of_potential",
+        "flux_of_fixed",
+        "outer_flux_eq_sum",
+        "compT1_true",
+        "compT2_true",
+        "section_fluxes_flat",
+        "potential_steps",
+        "section_iff_faces_flat",
+        "ctr_flux1",
+        "ctr_fluxOuter",
+        "outer_zero_but_obstructed",
+        "ctr_identity_has_section",
+        "compSq_true",
+        "square_section_iff_flux_zero",
+        "flux1_d0",
+        "flux2_d0",
+        "coboundary_of_flat",
+        "ind_zero_iff",
+        "ind_le_one",
+        "ind_one_of_ne",
+        "mass_zero_iff",
+        "mass_congr",
+        "repair_mass_zero_iff_faces_flat",
+        "repair_mass_zero_iff_section",
+        "resA_e01",
+        "resA_e13",
+        "resA_e32",
+        "resA_e20",
+        "resA_e03",
+        "resB_e01",
+        "resB_e03",
+        "resB_e32",
+        "resB_e20",
+        "repair_mass_le_two",
+        "axes_of_small_residual",
+        "repair_mass_le_one_iff",
+        "pairRep_flux1",
+        "pairRep_flux2",
+        "z3_outer_zero_obstructed",
+        "z3_price_zero_exact",
+        "z3_price_one_exact",
+        "z3_price_two_exact"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "201fa3f7427563aa1d8dcefdc301fcb133ca764a6fa7c5ac1a6fa00a075c4012",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_chord_square_repair_price_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_chord_square_repair_price_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "L57-CHORD-SQUARE-REPAIR-PRICE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-133",
+  "incoming_edge_ids": [
+    "EDGE::DER-132::derives::DER-133",
+    "EDGE::DER-47::extends_to::DER-133",
+    "EDGE::DER-51::extends_to::DER-133",
+    "EDGE::OWE-01::supplies_terms::DER-133",
+    "EDGE::OWE-03::supplies_terms::DER-133"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-133::derives::DER-170",
+    "EDGE::DER-133::derives::DER-197",
+    "EDGE::DER-133::derives::DER-342",
+    "EDGE::DER-133::motivates_bridge::DER-33671",
+    "EDGE::DER-133::motivates_bridge::OWE-3671",
+    "EDGE::DER-133::motivates_bridge::OWE-6095"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ChordSquareRepairPrice.lean (core-only reconstruction of 19L57G1@217130a:research/natural_sections/lean/NaturalSections/TwoComplex.lean, QuotientMass.lean and HopFixturePhase.lean; layer structural obstruction): over a group structure Grp with no commutativity field, the chord square (four vertices, five edges, two declared faces, phases in the group, an instance of HFamily from NaturalSectionHolonomy) has outer flux equal to the face-1 flux followed by the face-2 flux (outer_flux_eq_sum); a natural section exists iff both face fluxes are the identity (section_iff_faces_flat, no commutativity); the outer flux being the identity does not suffice: for every Phi different from the identity the separating assignment has outer flux the identity and no section (outer_zero_but_obstructed), decided at Z_3 (z3_outer_zero_obstructed), and the hypothesis Phi different from the identity is needed (ctr_identity_has_section). Repair price: a gauge repair w - d0 theta has support mass 0 iff both fluxes vanish iff a section exists (repair_mass_zero_iff_faces_flat, repair_mass_zero_iff_section, no commutativity); for every Grp, commutative or not, a repair of mass at most 1 exists iff f1 = 0 or f2 = 0 or f2 = -f1 (repair_mass_le_one_iff, with axes_of_small_residual) and a repair of mass at most 2 always exists (repair_mass_le_two), by two explicit tree potentials; decided Z_3 fixtures attain price exactly 0, 1 and 2 (z3_price_zero_exact, z3_price_one_exact, z3_price_two_exact). One-edge flux square with registers in a group: a natural section exists iff the flux is the identity (square_section_iff_flux_zero). Negative fixtures: Phi = identity in the outer-blind countermodel; the Z_3 fixtures show the price is not always 0 and the axis condition can fail. Minima: task = make the phase assignment a coboundary by changing edge values within its gauge class, comparison class = gauge repairs w - d0 theta of the fixed five-edge chord square, cost measure = support mass (number of edges whose residual is not the identity); bounds in general, exact at the Z_3 fixtures. Admissions without a catalog key, named in the module: chosen carriers V4, E5 and Bool labels, supplied group structure, DecidableEq on the register type for the mass only, declared hop rule and faces, none for commutativity (not assumed). Differences from the source: the group structure is not named AbGroup and has no commutativity field; Z_3 fixtures replace the Z_4 instances; the one-edge flux square has four objects (the legacy has an extra frozen particle); fill_transfers is not carried as its own statement. OPEN/OWED: the gauge-class description by flux pairs (not carried), the Z_N census, other cost measures, a bridge to the Int-valued quotient statements of DER-51 and DER-47.",
+  "statement_sha256": "a7e24320a6f26eb2b148c5d04dcad81e9f51d645dfdb2a9b6670a447ec212674",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "chord-square-face-flux-and-gauge-repair-cost",
+      "role": "primary",
+      "statement_sha256": "a7e24320a6f26eb2b148c5d04dcad81e9f51d645dfdb2a9b6670a447ec212674",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "chord-square-face-flux-and-gauge-repair-cost",
+      "role": "secondary",
+      "statement_sha256": "a7e24320a6f26eb2b148c5d04dcad81e9f51d645dfdb2a9b6670a447ec212674",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "chord-square-face-flux-and-gauge-repair-cost",
+      "role": "secondary",
+      "statement_sha256": "a7e24320a6f26eb2b148c5d04dcad81e9f51d645dfdb2a9b6670a447ec212674",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Both declared face products must be identity for a section even when the outer product is identity. The named support cost is bounded by two and exact in the supplied fixtures.",
+    "reviewed_statement_sha256": "a7e24320a6f26eb2b148c5d04dcad81e9f51d645dfdb2a9b6670a447ec212674",
+    "slug": "chord-square-face-flux-and-gauge-repair-cost",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Chord Square Natural Section Iff Both Faces Flat, Outer-Blind Countermodel, and the Support-Mass Repair Price 0 / 1 / 2"
+}

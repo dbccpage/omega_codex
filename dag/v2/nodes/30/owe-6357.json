@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6357",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6357",
+  "incoming_edge_ids": [
+    "EDGE::DER-26357::extends_to::OWE-6357",
+    "EDGE::OWE-3000::supplies_terms::OWE-6357"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-26357. For each binary merge the source charges the product of dimensions on I∪J. With at most two occurrences per index the surviving indices form I△J, so their dimension product is the output size. A full binary order for n inputs has n−1 merges and the accumulator sums their charges. Recovered claim (low value): Pairwise contraction of tensors with index sets I,J costs prod_{e in I∪J} dim(e) and yields I△J; total cost = sum over n-1 steps; size = prod of result dims. Legacy source: workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/reference_solver/tensor_network.py. Listed in the legacy claim map legacy_2026-11-10/PFP-47.map.json as PFP-47/tn-step-cost; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5c8e744f20cee9baedf22bb16a23865fed07acfdca3b8b0f73df4b660a784541",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "binary-tensor-contraction-index-and-cost-accounting",
+      "role": "primary",
+      "statement_sha256": "5c8e744f20cee9baedf22bb16a23865fed07acfdca3b8b0f73df4b660a784541",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "binary-tensor-contraction-index-and-cost-accounting",
+      "role": "secondary",
+      "statement_sha256": "5c8e744f20cee9baedf22bb16a23865fed07acfdca3b8b0f73df4b660a784541",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-26357",
+    "rationale": "Inherited subject classification from discharged source DER-26357.",
+    "reviewed_statement_sha256": "5c8e744f20cee9baedf22bb16a23865fed07acfdca3b8b0f73df4b660a784541",
+    "slug": "binary-tensor-contraction-index-and-cost-accounting",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Pairwise contraction of tensors with index sets I,J costs prod_{e in I∪J} dim(e) and yields I△J; total …"
+}

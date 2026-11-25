@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ProjectorSectors.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ProjectorSectors",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ProjectorSectors.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ee9a4dd9cf6be9b67cf2f437af166bbf9070da5d763f0e3a8344b3f31a09120f",
+      "theorems": [
+        "stage6_d3_x_d3_five_sector_ranks_and_rational_involution"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "QUEUE-PROOF-3343",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16437",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16437"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16437::extends_to::OWE-3343",
+    "EDGE::DER-16437::extends_to::OWE-4826"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the nine-point product, the five sector ranks are 1, 2, 2, 3, 1. The swap traces and the singlet minor distinguish the specified symmetric, alternating and separable cases.",
+  "statement_sha256": "ddecdd8cc75edd6545981819d1593cac617d7727ccb873ed2246a50c0e915fac",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "nine-point-tensor-sector-ranks",
+      "role": "primary",
+      "statement_sha256": "ddecdd8cc75edd6545981819d1593cac617d7727ccb873ed2246a50c0e915fac",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "nine-point-tensor-sector-ranks",
+      "role": "secondary",
+      "statement_sha256": "ddecdd8cc75edd6545981819d1593cac617d7727ccb873ed2246a50c0e915fac",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared tensor sectors have the listed ranks and the stated comparisons distinguish the fixtures.",
+    "reviewed_statement_sha256": "ddecdd8cc75edd6545981819d1593cac617d7727ccb873ed2246a50c0e915fac",
+    "slug": "nine-point-tensor-sector-ranks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Five sectors and a singlet minor on the nine-point product"
+}

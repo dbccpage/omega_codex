@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6183",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6183",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-6183",
+    "EDGE::TFQ-0663::motivates_bridge::OWE-6183"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): If A 0, B (n+1) and every i <= n+1 is in A or B, then some m <= n has A m and B (m+1); adjacent intervals there overlap (discrete intermediate-value step). Legacy source: research/endogenous_continuum/lean/IntervalDomain.lean:discrete_boundary_witness,partition_boundary_overlap. Listed in the legacy claim map legacy_2026-11-09/L57-research-05.map.json as L57-research-05/discrete-boundary-witness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4010227bc3305c009d7e44c8d1ed83f3bf0b55a0a9724c336d9199b905d31e22",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "covered-finite-interval-adjacent-boundary-witness",
+      "role": "primary",
+      "statement_sha256": "4010227bc3305c009d7e44c8d1ed83f3bf0b55a0a9724c336d9199b905d31e22",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "covered-finite-interval-adjacent-boundary-witness",
+      "role": "secondary",
+      "statement_sha256": "4010227bc3305c009d7e44c8d1ed83f3bf0b55a0a9724c336d9199b905d31e22",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "covered-finite-interval-adjacent-boundary-witness",
+      "role": "secondary",
+      "statement_sha256": "4010227bc3305c009d7e44c8d1ed83f3bf0b55a0a9724c336d9199b905d31e22",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Membership at the two endpoints and coverage of every index give an adjacent A-to-B pair. The dyadic interpretation uses the overlap at that pair.",
+    "reviewed_statement_sha256": "4010227bc3305c009d7e44c8d1ed83f3bf0b55a0a9724c336d9199b905d31e22",
+    "slug": "covered-finite-interval-adjacent-boundary-witness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If A 0, B (n+1) and every i <= n+1 is in A or B, then some m <= n has A m and B (m+1); adjacent intervals …"
+}

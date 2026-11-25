@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteAuthorityObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteAuthorityObligations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteAuthorityObligations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "00062d2bd94b741046eaf7985edcaa4f4c82fe47dd7d220d6a984891a92bfa0e",
+      "theorems": [
+        "localGreenGlobalRed_context_obstruction_of_witness"
+      ]
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4/DegreeSeparation.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "INTAKE-RESULT-4637",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24637",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24637"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24637::extends_to::OWE-4637"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Given a context and two zero-related inputs with distinct global readouts, the readout admits no factor through the residual quotient of the context extension.",
+  "statement_sha256": "27d10ace98db5f84d5589f4d9dc2860decd7b89713c3e48e0d7c08a077f9a2d3",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "context-extension-fiber-collision-obstructs-descent",
+      "role": "primary",
+      "statement_sha256": "27d10ace98db5f84d5589f4d9dc2860decd7b89713c3e48e0d7c08a077f9a2d3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "context-extension-fiber-collision-obstructs-descent",
+      "role": "secondary",
+      "statement_sha256": "27d10ace98db5f84d5589f4d9dc2860decd7b89713c3e48e0d7c08a077f9a2d3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two supplied zero-related inputs with different global readouts obstruct any factor through the residual quotient of that context.",
+    "reviewed_statement_sha256": "27d10ace98db5f84d5589f4d9dc2860decd7b89713c3e48e0d7c08a077f9a2d3",
+    "slug": "context-extension-fiber-collision-obstructs-descent",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witness of local-green/global-red yields a context obstruction"
+}

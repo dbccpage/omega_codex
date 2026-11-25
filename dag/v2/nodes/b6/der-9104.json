@@ -1,0 +1,118 @@
+{
+  "artifacts": [
+    {
+      "file": "lean4/WitnessedDifference/LggrICancellation.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrICancellation",
+      "receipt_path": "dag/derivations/09_information/der_9104/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4f1391c037b6ce1f2858bcda1ca515c89433fb249b3e703ac07af99faf5f386b",
+      "theorems": [
+        "source_delta_matches_omega",
+        "source_fixture_matches_omega",
+        "D4_cancellation_not_pointwise_zero",
+        "retained_defect_count"
+      ]
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "bound_sha256": "8651fb57c9ceaf09833f72873b8dc8343f4d6fdd3a5f02622ee067c2e3ef838c",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_cancellation.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_cancellation"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "df504c5e3826748669de0af11c0013008947c65594cb4c3b3f1dd562023d0891",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/lggr_cancellation.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "362f7b6eaf992ebe3373d599e8d5ed83441f1e18866115726d09b7313785006c",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9104_lggr_i_d4_cancellation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a54bf4d37df383b8325815816b3f889686798554e2fca078148c765b986cc8fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9104/evidence/source_custody.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9104",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::derives::DER-9104",
+    "EDGE::DER-365::derives::DER-9104",
+    "EDGE::OWE-01::supplies_terms::DER-9104"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9104::derives::DER-9130",
+    "EDGE::DER-9104::derives::DER-9131"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N28",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The exact published two-trace fixture has Boolean verdicts (true,true,false) and (false,false,true), giving integer defects -1 and +1. Their signed residual is zero while each defect is nonzero and their nonzero-defect count is two. D4_cancellation_not_pointwise_zero is obtained directly from the existing DER-162 cancellation_countermodel; source_delta_matches_omega and source_fixture_matches_omega establish correspondence to the byte-preserved LGGR arithmetic definitions and exact source fixture. All four adapter theorems have empty axiom sets. Independent Rust retains every pointwise defect separately from both signed count and weighted residual. Actual Lean and Rust agree on all 1600 ordered pairs of Boolean triples and nonnegative rational weights from {0,1/3,1,5/2,7}; unequal weights, zero-weight defects, reordered occurrences, empty and singleton lists, malformed rationals and arithmetic overflow are tested. The counterexample refutes residual-zero implying pointwise-zero, even at strictly positive unit weights. It is not a semantic adequacy criterion or a claim about empirical frequencies. The exact published root source edition is preserved additionally because it differs from the older Omega archive; neither version is overwritten and no LGGR deletion is certified.",
+  "statement_sha256": "c8dc0a508f2545d04d7f89e6cf704c55bce451c977a3af4954786dcd39b9b7cf",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "zero-signed-defect-with-two-nonzero-occurrences",
+      "role": "primary",
+      "statement_sha256": "c8dc0a508f2545d04d7f89e6cf704c55bce451c977a3af4954786dcd39b9b7cf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "zero-signed-defect-with-two-nonzero-occurrences",
+      "role": "secondary",
+      "statement_sha256": "c8dc0a508f2545d04d7f89e6cf704c55bce451c977a3af4954786dcd39b9b7cf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two supplied traces have defects minus one and plus one. The signed aggregate cancels and the nonzero count is two.",
+    "reviewed_statement_sha256": "c8dc0a508f2545d04d7f89e6cf704c55bce451c977a3af4954786dcd39b9b7cf",
+    "slug": "zero-signed-defect-with-two-nonzero-occurrences",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR I D4: cancellation retains nonzero pointwise defects"
+}

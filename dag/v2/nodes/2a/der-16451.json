@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/CategoryWitnesses.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.CategoryWitnesses",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/CategoryWitnesses.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5aa4fe28c6876b72c44fd3b87d2f67c60a24f7021a5dd9579529552a597b6cdb",
+      "theorems": [
+        "delooping_tensor",
+        "delooping_interchange"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "QUEUE-PROOF-3368",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16451",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16451"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16451::extends_to::OWE-3368"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A monoidal category gives an explicit one-object bicategory. Tensor composition provides the required interchange.",
+  "statement_sha256": "94256a144a281a6d7f21badeef939519fb36be3c194f7a1857a80b63ac516089",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "monoidal-category-delooping",
+      "role": "primary",
+      "statement_sha256": "94256a144a281a6d7f21badeef939519fb36be3c194f7a1857a80b63ac516089",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18M05",
+      "key": "monoidal-categories",
+      "label": "Monoidal categories, symmetric monoidal categories",
+      "review_slug": "monoidal-category-delooping",
+      "role": "secondary",
+      "statement_sha256": "94256a144a281a6d7f21badeef939519fb36be3c194f7a1857a80b63ac516089",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The tensor structure gives a one-object bicategory and supplies the stated interchange.",
+    "reviewed_statement_sha256": "94256a144a281a6d7f21badeef939519fb36be3c194f7a1857a80b63ac516089",
+    "slug": "monoidal-category-delooping",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Monoidal delooping and interchange"
+}

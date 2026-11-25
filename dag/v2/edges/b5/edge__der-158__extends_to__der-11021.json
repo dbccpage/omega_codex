@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-158::extends_to::DER-11021",
+  "edge_terms_docs": [],
+  "from_id": "DER-158",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The census runs the Rust mirror of DER-158 over every pair of partitions of carriers of size 2 to 4 and over the supplied observers on three-node graphs.",
+  "note_sha256": "978c7de5eddc83ab5d47c38cd2e3fef131f166f56fba37d858128e17190c88f2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11021"
+}

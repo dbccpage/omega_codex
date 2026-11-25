@@ -1,0 +1,120 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/MinimalSeparation.lean",
+      "kind": "lean_decl",
+      "module": "MinimalSeparation",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
+      "theorems": [
+        "explicit_pair_round_bound",
+        "quotient_refinement_bound",
+        "quotient_refinement_from_one",
+        "strict_gap_for_n_ge_3",
+        "n3_unary_splits_two_pairs",
+        "rt09_unrequested_pair_recollapse_witness",
+        "rt09_fresh_form_strictly_refines_all_pairs"
+      ]
+    },
+    {
+      "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9346b6822c3ddc85fc81b51f4a5478d700e5a0c210ea91653d4862f82a8218f7",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_08_oq_05_rt_09_multi_round_closure.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "OQ-05-RT-09-MULTI-ROUND-CLOSURE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-08",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::derives::DER-08",
+    "EDGE::DER-24::derives::DER-08",
+    "EDGE::OWE-01::supplies_terms::DER-08",
+    "EDGE::OWE-04::supplies_terms::DER-08"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-08::derives::DER-33",
+    "EDGE::DER-08::extends_to::DER-122",
+    "EDGE::DER-08::extends_to::DER-124",
+    "EDGE::DER-08::motivates_bridge::OWE-3555"
+  ],
+  "research_map_refs": [
+    "N12",
+    "OQ-05",
+    "RT-09"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a fixed finite carrier of size n (r.data = n fixed), any QuotRefRun sequence whose transitions satisfy per-step class-count growth c + 1 <= c' satisfies c0 + m <= n and m <= n - 1 when 1 <= c0 (quotient_refinement_bound, quotient_refinement_from_one), strictly below the explicit pair-demand bound n*(n - 1)/2 for n >= 3 (explicit_pair_round_bound, strict_gap_for_n_ge_3). Includes an n = 3 fresh-form existence witness (rt09_fresh_form_strictly_refines_all_pairs) and preserves the existing-form re-collapse counterexample (rt09_unrequested_pair_recollapse_witness) where appending an instance of an existing form can re-collapse an unrequested pair; connected to general Regime4 transitions by DER-24.",
+  "statement_sha256": "54a135e72958ef0e2039bd7e36b1c43a9c4bb5fd9c8064761004c9e8dc39571c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "strict-partition-refinement-round-bound",
+      "role": "primary",
+      "statement_sha256": "54a135e72958ef0e2039bd7e36b1c43a9c4bb5fd9c8064761004c9e8dc39571c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "strict-partition-refinement-round-bound",
+      "role": "secondary",
+      "statement_sha256": "54a135e72958ef0e2039bd7e36b1c43a9c4bb5fd9c8064761004c9e8dc39571c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "strict-partition-refinement-round-bound",
+      "role": "secondary",
+      "statement_sha256": "54a135e72958ef0e2039bd7e36b1c43a9c4bb5fd9c8064761004c9e8dc39571c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On a fixed n-element carrier every strict class-count increase spends one of the available increases. The explicit pair-demand count and re-collapse witness have separate terms.",
+    "reviewed_statement_sha256": "54a135e72958ef0e2039bd7e36b1c43a9c4bb5fd9c8064761004c9e8dc39571c",
+    "slug": "strict-partition-refinement-round-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Quotient-Refinement Round Bound and Explicit-vs-Derived Accounting Gap (OQ-05 / RT-09)"
+}

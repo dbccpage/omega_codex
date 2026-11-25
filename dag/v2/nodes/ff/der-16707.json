@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/StreamingRecovery.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.StreamingRecovery",
+      "receipt_path": "dag/derivations/integration/next_thousand/StreamingRecovery.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "79c648d9b5ddc90acdd1d435ca5dd62b34c7bf9f9319ab2c9519095877ef39f3",
+      "theorems": [
+        "overloaded_deadline_burst_serial_edf_vs_bin_packing_and_escalation"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FINITE-RECOVERY-16707",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16707",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::derives::DER-16707",
+    "EDGE::OWE-01::supplies_terms::DER-16707"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16707::extends_to::OWE-4106"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The registered theorem overloaded_deadline_burst_serial_edf_vs_bin_packing_and_escalation has the complete type of LGGR.LggrVIII, declaration LggrVIII.overloaded_deadline_burst_serial_edf_vs_bin_packing_and_escalation at lean4/LGGR/LggrVIII.lean line 2065. One conjunct is (∀ s0 f1 f2 tau_h : Int, (f1 > 0 ∧ f2 > 0 ∧ f1 + f2 > tau_h) → ((s0 + 2 > s0 + 1) ∧ ¬ (f1 + f2 ≤ tau_h) ∧ (f1 + f2 ≤ tau_h + ((f1 + f2) - tau_h)))). Quantifiers, fixed examples and numerical conventions are those in that declaration.",
+  "statement_sha256": "424a85ca6e4b9dab3709f208adaef8aa146d279fb8b5ea71f0e6e3ea50f665d1",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "90B35",
+      "key": "scheduling",
+      "label": "Deterministic scheduling theory in operations research",
+      "review_slug": "overloaded-unit-deadline-and-budget-gap",
+      "role": "primary",
+      "statement_sha256": "424a85ca6e4b9dab3709f208adaef8aa146d279fb8b5ea71f0e6e3ea50f665d1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "overloaded-unit-deadline-and-budget-gap",
+      "role": "secondary",
+      "statement_sha256": "424a85ca6e4b9dab3709f208adaef8aa146d279fb8b5ea71f0e6e3ea50f665d1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two simultaneous unit jobs cannot both finish at the first tick. The given cap shortfall and amended budget are arithmetic constraints on the example.",
+    "reviewed_statement_sha256": "424a85ca6e4b9dab3709f208adaef8aa146d279fb8b5ea71f0e6e3ea50f665d1",
+    "slug": "overloaded-unit-deadline-and-budget-gap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Overloaded deadline burst serial edf vs bin packing and escalation"
+}

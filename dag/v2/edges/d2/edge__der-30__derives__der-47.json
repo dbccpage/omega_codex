@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-30::derives::DER-47",
+  "edge_terms_docs": [],
+  "from_id": "DER-30",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Rooted cochain primitives primTriangleInt and primTet1Int generalize to spanning-tree gauge potentials.",
+  "note_sha256": "5d23aa63e49b194774339590e871a1d2190f917a4d80406dafd2741bd1f6dc5e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-47"
+}

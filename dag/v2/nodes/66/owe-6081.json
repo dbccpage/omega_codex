@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6081",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6081",
+  "incoming_edge_ids": [
+    "EDGE::DER-214::motivates_bridge::OWE-6081",
+    "EDGE::OWE-3000::supplies_terms::OWE-6081"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): With all one-hop relations (D3) local views miss exactly H1 (300/3,000: copied system drifted from posed item); read-only D4 misses H1,H2,H5,M4 (1,200/3,000). Otherwise local verdicts glue. Legacy source: pfp/documentation/detector_adequacy/results/local_b1_2026-10-15/README.md; local_summary.json. Listed in the legacy claim map legacy_2026-11-10/PFP-27.map.json as PFP-27/da-locality-boundary; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "33645a7e19daa15b2cbabef027e339367ccac0ba798e3baf72a9d22de823e58c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "local-detector-relations-and-hidden-drift-census",
+      "role": "primary",
+      "statement_sha256": "33645a7e19daa15b2cbabef027e339367ccac0ba798e3baf72a9d22de823e58c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "local-detector-relations-and-hidden-drift-census",
+      "role": "secondary",
+      "statement_sha256": "33645a7e19daa15b2cbabef027e339367ccac0ba798e3baf72a9d22de823e58c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "local-detector-relations-and-hidden-drift-census",
+      "role": "secondary",
+      "statement_sha256": "33645a7e19daa15b2cbabef027e339367ccac0ba798e3baf72a9d22de823e58c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two observation regimes expose different mutant families on the same 3000 cases. The result has the named observation and test-deck terms.",
+    "reviewed_statement_sha256": "33645a7e19daa15b2cbabef027e339367ccac0ba798e3baf72a9d22de823e58c",
+    "slug": "local-detector-relations-and-hidden-drift-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "With all one-hop relations (D3) local views miss exactly H1 (300/3,000: copied system drifted from posed …"
+}

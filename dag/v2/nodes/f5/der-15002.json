@@ -1,0 +1,122 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.DiscreteSchrodingerRefinement",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e7d8e3a7b759057049bbaea97a427423810e7c7db6d0d02a4f97d5d6a41e2e8e",
+      "theorems": [
+        "der15002_geometric_sum_identity",
+        "der15002_parallelogram_identity",
+        "der15002_explicit_gap_cancellation",
+        "der15002_first_quadrant_countermodel",
+        "der15002_countermodel_k1_q",
+        "der15002_countermodel_k2_sqrt2"
+      ]
+    },
+    {
+      "bound_sha256": "2139a97bbf1079be80b8fb073ff2654406a7ecdc3e8c3f8c5f004762770dbba2",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_discrete_schrodinger_refinement"
+    },
+    {
+      "bound_sha256": "e30e1310568cd294ce12af18cb62adb784b1cc8aa1b21d805583db46aa89cc2b",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_discrete_schrodinger_refinement_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_discrete_schrodinger_refinement_mutations"
+    },
+    {
+      "content_sha256": "74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/discrete_schrodinger_refinement.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "03f424597313b9e4d2968c0a82d26a04717ed2b3d217fd1b6e93c12177b2f8d7",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_15002_cancellation_gap.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "HYPOTHESIS-H-T1A-CANCELLATION-GAP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-15002",
+  "incoming_edge_ids": [
+    "EDGE::DER-9123::derives::DER-15002",
+    "EDGE::DER-9124::derives::DER-15002",
+    "EDGE::OWE-01::supplies_terms::DER-15002"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays geometric telescoping, parallelogram identity, sufficient-gap 4/(g K^2) decay for K in {1, 2, 4, 8, 16}, Q(i) shrinking-gap decay positive control (m in {1, 2, 3, 4, 5, 8}), first-quadrant |D/K|^2 >= 1/2 countermodels for K in {1..=16} via <= 2^(-20) Sturm intervals, and typed NonPositiveGap / NonPositiveParameter(K=0) refusals."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-15002::motivates_bridge::OWE-120"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N23",
+    "OQ-05",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean (Wave 1 Test 1a, claim_version v1; imports WitnessedDifference.ConstructiveRationalHost and WitnessedDifference.ConstructiveOrderedField; dependencies within propext and Quot.sound): certifies the linear-action geometric telescoping identity (q - 1) D = z^(s_0)(q^K - 1) (der15002_geometric_sum_identity) and unit-norm parallelogram identity |(q - 1) D|^2 + |q^K + 1|^2 = 4 (der15002_parallelogram_identity); derives the sufficient positive-gap cancellation upper bound |D / K|^2 <= 4 / (g K^2) whenever 0 < g <= |z^d - 1|^2 (der15002_explicit_gap_cancellation, controlled by K^2 g_K); and exhibits the first-quadrant quarter-turn countermodel family (z^K = i, N = 4 K, d = 1) where |z - 1|^2 <= 4 / K^2 yet |D / K|^2 >= 1/2 uniformly (der15002_first_quadrant_countermodel), constructively inhabited at K = 1 over Q (der15002_countermodel_k1_q) and K = 2 over Q(sqrt 2) (der15002_countermodel_k2_sqrt2). Removing a uniform positive gap permits noncancelling families without forcing noncancellation: the exact Q(i) shrinking-gap positive control K = m^2, q_m = (m^2 - 1)/(m^2 + 1) + i(2m)/(m^2 + 1) (g_m = 4/(m^2 + 1) -> 0) still satisfies |D/K|^2 <= (m^2 + 1)/m^4 <= 2/m^2 -> 0. OWE-120 item 3 (non-quadratic stationary phase) stays explicitly open. Exact BigRational and Sturm-interval Rust replay confirms fixed-gap cancellation up to K = 16, shrinking-gap Q(i) decay for m in {1, 2, 3, 4, 5, 8}, first-quadrant countermodels up to K = 16, and typed refusals on K = 0 and g <= 0.",
+  "statement_sha256": "b35ca1783bbd4f182817c50d007eae6b115e384d03879fb8baee5b6e8aec054b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "linear-action-phase-cancellation-with-an-explicit-gap",
+      "role": "primary",
+      "statement_sha256": "b35ca1783bbd4f182817c50d007eae6b115e384d03879fb8baee5b6e8aec054b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+      "key": "schrodinger-equation",
+      "label": "Schroedinger equation",
+      "review_slug": "linear-action-phase-cancellation-with-an-explicit-gap",
+      "role": "secondary",
+      "statement_sha256": "b35ca1783bbd4f182817c50d007eae6b115e384d03879fb8baee5b6e8aec054b",
+      "system": "PhySH"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "linear-action-phase-cancellation-with-an-explicit-gap",
+      "role": "secondary",
+      "statement_sha256": "b35ca1783bbd4f182817c50d007eae6b115e384d03879fb8baee5b6e8aec054b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Geometric telescoping bounds the normalized phase sum in terms of the explicit gap and number of branches. The quarter-turn family exhibits failure when the gap shrinks sufficiently fast.",
+    "reviewed_statement_sha256": "b35ca1783bbd4f182817c50d007eae6b115e384d03879fb8baee5b6e8aec054b",
+    "slug": "linear-action-phase-cancellation-with-an-explicit-gap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Explicit-gap linear action phase cancellation vs first-quadrant no-fixed-gap countermodel (H_refinement QM leg)"
+}

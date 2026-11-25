@@ -1,0 +1,176 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch3.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch3",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch3_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "66a624574fcf88645e5c9820576f801c027c42ee3396aa93e72c22b718837d7e",
+      "theorems": [
+        "legalSwapPath_trans",
+        "legalSwapPath_left_legal",
+        "legalSwapPath_symm",
+        "star_contraction_to_center_aux",
+        "star_contraction_reaches_center",
+        "star_shaped_swap_complex_connected",
+        "swapTotal_append",
+        "swapMoves_preserve_total",
+        "star_shaped_loop_cochain_zero",
+        "punctured_square_loop_not_contractible",
+        "obs_decoder_unique_on_nonempty",
+        "eight_state_realizable_observation_gen_wdp_71",
+        "reuse_g10_f01",
+        "reuse_g21_f12",
+        "reuse_decode_encode2",
+        "reuse_encode_decode_image",
+        "reuse_soundness_iff",
+        "reuse_coverage_iff",
+        "reuse_scan_thresholds_and_task2_trap",
+        "clippedAt_eq_self_of_sum_le",
+        "minH_eq_of_lt",
+        "minH_ge_of_not_lt",
+        "signedCountSum_tail_eq",
+        "signedCountSum_head_eq",
+        "natSum_tail_le_two_h",
+        "natSum_tail_le_h",
+        "general_horizon_clipped_signed_counts_unique",
+        "general_horizon_sharp_collision",
+        "horizonLayerPath_length",
+        "general_horizon_composition_bound",
+        "deformed_probability_normalized",
+        "deformed_probability_nonnegative",
+        "born_rule_nonselection_gen_wdp_65"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "34c3b71d916ed62ec3396329f0f8df552bfb3d65f8c75ed2a8dd85149f6093ff",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0579_wdp_born_rule_nonselection.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "56ba87255cf5b930ba52f88692952e2853a06b82a4d282ab02c4562dadf39785",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/quantum_foundations.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "PGW-WDP-BORN-RULE-NONSELECTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0579",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0579",
+    "EDGE::TFQ-0575::derives::TFQ-0579"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0580"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0575"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/quantum_foundations.rs",
+    "stage": "06_wdp",
+    "uuid": "9f65d95a-13bb-573b-af27-6e985d56a639"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0579::derives::TFQ-0580",
+    "EDGE::TFQ-0579::motivates_bridge::OWE-3061",
+    "EDGE::TFQ-0579::motivates_bridge::OWE-3135",
+    "EDGE::TFQ-0579::motivates_bridge::OWE-3151",
+    "EDGE::TFQ-0579::motivates_bridge::OWE-3159",
+    "EDGE::TFQ-0579::motivates_bridge::OWE-3160",
+    "EDGE::TFQ-0579::motivates_bridge::OWE-3163",
+    "EDGE::TFQ-0579::motivates_bridge::OWE-3171",
+    "EDGE::TFQ-0579::motivates_bridge::OWE-3886",
+    "EDGE::TFQ-0579::motivates_bridge::OWE-3888",
+    "EDGE::TFQ-0579::motivates_bridge::OWE-3908",
+    "EDGE::TFQ-0579::motivates_bridge::OWE-4800"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The standard Born quadratic rule $\\mathrm{tr}(\rho E)$ is not uniquely selected by probability axioms alone without contextuality or Gleason constraints. Probability axioms alone admit a 1-parameter family of valid readouts, leaving the standard Born rule unselected.",
+  "statement_sha256": "0f044ad80e25a320c7a9eb485bbed2a97e5477806ba29b91f8b88c91d75143ed",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "deformed-probabilities-and-born-rule-nonselection",
+      "role": "primary",
+      "statement_sha256": "0f044ad80e25a320c7a9eb485bbed2a97e5477806ba29b91f8b88c91d75143ed",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "deformed-probabilities-and-born-rule-nonselection",
+      "role": "secondary",
+      "statement_sha256": "0f044ad80e25a320c7a9eb485bbed2a97e5477806ba29b91f8b88c91d75143ed",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "deformed-probabilities-and-born-rule-nonselection",
+      "role": "secondary",
+      "statement_sha256": "0f044ad80e25a320c7a9eb485bbed2a97e5477806ba29b91f8b88c91d75143ed",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0572",
+      "statement_sha256": "be333f599e2e964c24bcc75ea9711b00de26843c3733c2f42645c0f9d650e084"
+    },
+    "rationale": "The model supplies a normalized family on the certified readout frames and a sharp qubit frame with differing values. The assignment concerns probability-rule selection on those terms.",
+    "reviewed_statement_sha256": "0f044ad80e25a320c7a9eb485bbed2a97e5477806ba29b91f8b88c91d75143ed",
+    "slug": "deformed-probabilities-and-born-rule-nonselection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Born Rule Nonselection"
+}

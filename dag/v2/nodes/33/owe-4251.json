@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b5511fceeb179ba1c3161a7c20babff031d42fb459592baed57f9ed9dfc2afa6",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s3/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4251",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4251",
+  "incoming_edge_ids": [
+    "EDGE::DER-342::motivates_bridge::OWE-4251",
+    "EDGE::OWE-3000::supplies_terms::OWE-4251"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rust vs Lean comparison corpus: 4,848 requests incl. 2,048 C5 offer-subset/price/hidden cases, zero mismatches Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Reproducible checks. A check exists (code/rust/src/autop/autop_s2/tests/s3_conformance) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "cea4766526bb93cc706eed85f7d2042886a898d03cf6897635923dfbe305de74",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "priced-policy-lean-rust-conformance-corpus",
+      "role": "primary",
+      "statement_sha256": "cea4766526bb93cc706eed85f7d2042886a898d03cf6897635923dfbe305de74",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "priced-policy-lean-rust-conformance-corpus",
+      "role": "secondary",
+      "statement_sha256": "cea4766526bb93cc706eed85f7d2042886a898d03cf6897635923dfbe305de74",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "priced-policy-lean-rust-conformance-corpus",
+      "role": "secondary",
+      "statement_sha256": "cea4766526bb93cc706eed85f7d2042886a898d03cf6897635923dfbe305de74",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The cross-language comparison records agreement on 4848 requests including 2048 C5 offer, price and hidden cases. The corpus defines its scope.",
+    "reviewed_statement_sha256": "cea4766526bb93cc706eed85f7d2042886a898d03cf6897635923dfbe305de74",
+    "slug": "priced-policy-lean-rust-conformance-corpus",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust vs Lean comparison corpus: 4,848 requests incl"
+}

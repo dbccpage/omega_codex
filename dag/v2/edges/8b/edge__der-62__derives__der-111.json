@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-62::derives::DER-111",
+  "edge_terms_docs": [],
+  "from_id": "DER-62",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The order-4 witnesses reuse the Gaussian-integer carrier and norm of GaussianIntQuantumReadout (imported, used in sign_pair, mu4_triple, mu4_readout_invariant, mu4_readout_values, mu4_realizes_three).",
+  "note_sha256": "b72de36c337534405aaa5afd3d6e199752b362183ef16baded11048a8f84a776",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-111"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-17::derives::DER-14900",
+  "edge_terms_docs": [],
+  "from_id": "DER-17",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports InternalMetatheory for diagNeg, diagNeg_differs_at_self, and diagonal_non_exhaustion.",
+  "note_sha256": "218885ebb7a95cdc399c33cf6eddcdbca53dee4de1198339243b6fd401a64a99",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14900"
+}

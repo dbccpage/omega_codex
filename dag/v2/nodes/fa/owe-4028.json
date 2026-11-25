@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b5013f7e2a9e38528b0eff89ffac43e05176832e4b28053a9e1d73c76a99e896",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_40_wdp_context_reflection_kernel_refinement.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4028",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4028",
+  "incoming_edge_ids": [
+    "EDGE::DER-40::motivates_bridge::OWE-4028",
+    "EDGE::OWE-3000::supplies_terms::OWE-4028"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Prose 1.2 claims run_empty, context_kernel_refl, enlarged_words_refine_kernel, multi_step_horizon_lower_bound, pair-resolution budget lower bounds; none of these declarations exist in ContextReflection.lean. Read in dag/derivations/06_wdp/der_40_wdp_context_reflection_kernel_refinement.md (sha256 32a1f13dbe89), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "410019b4653069d39b598e792b54b958a32dd0cb7e8f225890b588d674937979",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "context-word-kernel-refinement-and-horizon-prices",
+      "role": "primary",
+      "statement_sha256": "410019b4653069d39b598e792b54b958a32dd0cb7e8f225890b588d674937979",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "context-word-kernel-refinement-and-horizon-prices",
+      "role": "secondary",
+      "statement_sha256": "410019b4653069d39b598e792b54b958a32dd0cb7e8f225890b588d674937979",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "context-word-kernel-refinement-and-horizon-prices",
+      "role": "secondary",
+      "statement_sha256": "410019b4653069d39b598e792b54b958a32dd0cb7e8f225890b588d674937979",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The historical prose targets appended words, monotone observation kernels and pair-resolution bounds. The current ContextReflection registration concerns congruence closure and its universal property.",
+    "reviewed_statement_sha256": "410019b4653069d39b598e792b54b958a32dd0cb7e8f225890b588d674937979",
+    "slug": "context-word-kernel-refinement-and-horizon-prices",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prose 1.2 claims run_empty, context_kernel_refl, enlarged_words_refine_kernel, …"
+}

@@ -1,0 +1,140 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CornerHolonomy.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CornerHolonomy",
+      "receipt_path": "dag/derivations/03_finite_obstruction/floor_and_joints/evidence/corner_holonomy_lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c4ebaac118bdcce70b11b64058eab90c05800715e7394491b7ad1a06eeaa3f8f",
+      "theorems": [
+        "fold_transports",
+        "corner_holonomy_turns",
+        "fold_holonomy_trivial",
+        "among_mem",
+        "fold_rule",
+        "ccw_corner_loops_on_face",
+        "every_corner_loop",
+        "clockwise_loop_inverse",
+        "cubeTurns_closed",
+        "face_stabiliser",
+        "xTurns_commute",
+        "word_mem_cubeTurns",
+        "fixing_ex_is_x_turn",
+        "face_holonomies_commute",
+        "corner_words",
+        "hinges_do_not_commute",
+        "two_hinge_product_axis",
+        "cube_turn_count",
+        "deficit_as_turn"
+      ]
+    },
+    {
+      "bound_sha256": "9fb5cdd0c241afa2e8f72113dc8003590c150ab9dc05e897163b71c40ddf04ac",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/src/checks/checks_g02/src/corner_holonomy.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "file:corner_holonomy"
+    },
+    {
+      "bound_sha256": "e0432b87635441788095df19bbddf3e8e1ff411198a8a0b67b2ead70bca50943",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_corner_holonomy.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_corner_holonomy"
+    },
+    {
+      "bound_sha256": "bd0841b37936a6b0d573db66fe4f305dce675b8548bd3d09da7cbbd97b4cdeb9",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_corner_holonomy_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_corner_holonomy_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_corner_holonomy_mutations"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "e256fe2c206509342070c8586d528980b269ae23cd60da8a221728153d515f65",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/floor_and_joints/der_11301_corner_holonomy.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "610f72db25d311aa516449377adf09814d1ff558d2cc616b47df06b01f34e5a8",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/floor_and_joints/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "CORNER-FRAME-HOLONOMY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "fold_transport_receipt"
+  ],
+  "id": "DER-11301",
+  "incoming_edge_ids": [
+    "EDGE::DER-53::motivates_bridge::DER-11301",
+    "EDGE::OWE-01::supplies_terms::DER-11301",
+    "EDGE::OWE-9300::supplies_terms::DER-11301"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-11301::extends_to::IMG-08",
+    "EDGE::DER-11301::motivates_bridge::DER-12700",
+    "EDGE::DER-11301::motivates_bridge::OWE-10708"
+  ],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/CornerHolonomy.lean (new core-only derivation; no imports; every theorem uses no axioms; structural obstruction on a declared finite frame transport, no physical reading). Frames are integer 3 x 3 matrices; inside a face of a cube nothing turns the frame, and crossing the fold from the face with outward normal n to the adjacent face with outward normal m turns it by the quarter turn about the fold line n x m (foldTurn); for any two adjacent faces this is a frame map taking n to m, crossing back gives its transpose, and it is one of the six quarter turns about the coordinate lines (fold_rule, fold_transports). A loop around a corner is taken counterclockwise seen from outside the cube unless it is called clockwise (orient a b c = 1 for the loop a -> b -> c, -1 for clockwise). (1) Around the corner where x = 1, y = 1, z = 1 meet, the holonomy H fixes the normal e_x of the starting face and turns its tangent plane by a quarter turn; it is not 1, its square is not 1, its fourth power is 1 (corner_holonomy_turns). H is qx, one quarter turn about e_x in the positive sense (e_y to e_z), and the corner's deficit 4 - 3 is one quarter turn (deficit_as_turn). Reading, no theorem: the deficit, sign included, is read as the turn H, loops taken counterclockwise seen from outside. (2) Crossing a fold out and back composes to 1 (fold_holonomy_trivial). Reading, no theorem: a loop around a point of a fold away from the corners does this, so bending without a corner leaves no trace. (3) Counterclockwise, the loops around all four corners (1,1,1), (1,-1,-1), (1,-1,1), (1,1,-1) of the face x = 1, started on that face, give the same turn qx (ccw_corner_loops_on_face); at every corner of the cube and from each of its three faces, the counterclockwise loop gives the positive quarter turn about the starting normal and the clockwise loop its transpose (every_corner_loop). The corner (1,-1,1) traversed the other way (clockwise, faces x = 1 -> y = -1 -> z = 1) gives H' = qx cubed, the transpose of H: H H' = 1 and H' is not H (clockwise_loop_inverse, corner_words). (4) The 24 frame maps that permute the coordinate axes with signs are pairwise distinct, contain 1 and are closed under the six quarter turns about the coordinate lines (cubeTurns_closed), so every product of those turns is among them (word_mem_cubeTurns); among the 24 the maps fixing e_x are the four powers of qx (face_stabiliser), and these commute (xTurns_commute). So a product of the six turns that fixes e_x is a power of qx (fixing_ex_is_x_turn), and two such products commute (face_holonomies_commute). Every fold crossing of the cube is one of the six turns (fold_rule). Reading, no theorem: a loop based on the face x = 1 is a sequence of fold crossings that brings e_x back, so the holonomies based on that face commute. (5) Two quarter-turn hinges along different lines (z and x) do not commute, and the product of the two hinge turns sends no coordinate axis to itself or to its negative (hinges_do_not_commute); it is a turn of order three about the diagonal (1,-1,1) (two_hinge_product_axis): these turns compose, where the cochain curvature d1 omega of DER-53 adds. (6) Supplied counts: with (V,E,F) = (8,12,6) for the cube and (26,48,24) for its 2 x 2 subdivision, the quarter-turn deficits 4 - k_v sum to 4 chi (cube_turn_count, arithmetic on those counts). Reading, no theorem: the added vertices are fold points and face centres, with holonomy 1. Reading, no theorem: no transport reads a length, so the holonomy is of degree zero in scale, against the linear scaling of d1 omega. Receipts: S0_lean_core_host and the fold transport rule (OWE-9300). Not claimed: a model of loops on the cube's surface beyond the three-face corner loops (other loops enter only as products of the six turns), a Regge action, dynamical lengths (IMG-08, OWE-46), a non-abelian gauge sector (IMG-07), or that hinges along different lines occur in a declared three-dimensional complex here; (5) is stated for the two hinge turns only. Fifteen statement mutations fail to compile.",
+  "statement_sha256": "348f597c616a2f1352841be95d9304e27925555b420d32a2888ea45229f0cc80",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "cube-fold-frame-transport-and-corner-holonomy",
+      "role": "primary",
+      "statement_sha256": "348f597c616a2f1352841be95d9304e27925555b420d32a2888ea45229f0cc80",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "cube-fold-frame-transport-and-corner-holonomy",
+      "role": "secondary",
+      "statement_sha256": "348f597c616a2f1352841be95d9304e27925555b420d32a2888ea45229f0cc80",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified signed integer frames give quarter-turn corner transport and inverse fold cancellation. The finite loops include noncommuting hinge turns.",
+    "reviewed_statement_sha256": "348f597c616a2f1352841be95d9304e27925555b420d32a2888ea45229f0cc80",
+    "slug": "cube-fold-frame-transport-and-corner-holonomy",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Curvature as a frame that comes back turned: cube-corner holonomy, trivial fold holonomy, and non-commuting hinges"
+}

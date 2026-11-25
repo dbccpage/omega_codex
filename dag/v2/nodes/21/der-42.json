@@ -1,0 +1,163 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.GuardedHistoryCoherence",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_guarded_history_coherence_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543",
+      "theorems": [
+        "run_cons_some",
+        "run_cons_none",
+        "helper_swap_preserves_run",
+        "commuting_swap_preserves_run",
+        "add_before_remove_helps",
+        "count_kernel_swap",
+        "remove_first_refused_at_zero",
+        "total_append",
+        "backtrack_invariant",
+        "face_move_invariant",
+        "moves_preserve_total"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_earlier_layers_suites"
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ff8ecca42c2ffe3d2e0888c751969ee8cd4f62292fb4d9ce3c8a8dffda261d92",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_42_wdp_guarded_history_coherence_exact_boundaries.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-GUARDED-HISTORY-COHERENCE-EXACT-BOUNDARIES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-42",
+  "incoming_edge_ids": [
+    "EDGE::DER-13::derives::DER-42",
+    "EDGE::DER-31::derives::DER-42",
+    "EDGE::DER-38::derives::DER-42",
+    "EDGE::OWE-01::supplies_terms::DER-42",
+    "EDGE::OWE-03::supplies_terms::DER-42",
+    "EDGE::OWE-04::supplies_terms::DER-42"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-42::derives::DER-128",
+    "EDGE::DER-42::derives::DER-251",
+    "EDGE::DER-42::derives::DER-50",
+    "EDGE::DER-42::derives::DER-57",
+    "EDGE::DER-42::extends_to::DER-212",
+    "EDGE::DER-42::extends_to::OWE-3117",
+    "EDGE::DER-42::motivates_bridge::OWE-3462",
+    "EDGE::DER-42::motivates_bridge::OWE-3782",
+    "EDGE::DER-42::motivates_bridge::OWE-3808"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N26",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A helper swap that preserves a successful two-event run also preserves its final state under arbitrary prefixes and suffixes. On cochains antisymmetric under reversal and closed on the declared faces, a supplied sequence of backtracks and face moves preserves the total. Simple connectivity of the whole history space is argued in the written account.",
+  "statement_sha256": "74c62a7a6d57adfcd5e2e6ce598f85b74a36867c05c7957a4730945b783a30ef",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "guarded-history-swap-and-circulation",
+      "role": "primary",
+      "statement_sha256": "74c62a7a6d57adfcd5e2e6ce598f85b74a36867c05c7957a4730945b783a30ef",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "guarded-history-swap-and-circulation",
+      "role": "secondary",
+      "statement_sha256": "74c62a7a6d57adfcd5e2e6ce598f85b74a36867c05c7957a4730945b783a30ef",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "guarded-history-swap-and-circulation",
+      "role": "secondary",
+      "statement_sha256": "74c62a7a6d57adfcd5e2e6ce598f85b74a36867c05c7957a4730945b783a30ef",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The local swap law preserves terminal state. On the supplied closed antisymmetric cochains, the declared moves preserve circulation. The statement locates the wider connectivity argument in the written account.",
+    "reviewed_statement_sha256": "74c62a7a6d57adfcd5e2e6ce598f85b74a36867c05c7957a4730945b783a30ef",
+    "slug": "guarded-history-swap-and-circulation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed-Difference Guarded History Coherence, Exact Boundary Annihilation, and Paid Defect Lower Bound"
+}

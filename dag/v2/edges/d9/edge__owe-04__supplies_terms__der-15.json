@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-15",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-15 requires explicit admission(s) provided by OWE-04.",
+  "note_sha256": "c67f0f47e97d26194a69b98d9fd3b7738838e67f5c665393491eafe6abf176ad",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M1_carrier_multiplicity"
+  ],
+  "to_id": "DER-15"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3814",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3814",
+  "incoming_edge_ids": [
+    "EDGE::DER-62::motivates_bridge::OWE-3814",
+    "EDGE::OWE-3000::supplies_terms::OWE-3814"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): At q = exp(i pi/4), labels 0, 1/2, 1, the transcribed normalized F-table isingF over Q(sqrt2) (values 0, +-1, +-sqrt2/2): quantum dimensions (1, sqrt2, 1) with d1^2 - d0 = d2; 36 nonzero entries of 729; orthogonality for all admissible labels; pentagon identity on all 3^9 = 19683 label assignments. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-2.map.json as gauge_field-2/tv-level2-ising-pentagon; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9ba342cd8d85d084860506f5422b039d8d63ac09fc2326ba67346e72f70b7b3a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18M05",
+      "key": "monoidal-categories",
+      "label": "Monoidal categories, symmetric monoidal categories",
+      "review_slug": "level-two-ising-f-table-orthogonality-pentagon-census",
+      "role": "primary",
+      "statement_sha256": "9ba342cd8d85d084860506f5422b039d8d63ac09fc2326ba67346e72f70b7b3a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18M15",
+      "key": "ribbon-categories",
+      "label": "Braided monoidal categories and ribbon categories",
+      "review_slug": "level-two-ising-f-table-orthogonality-pentagon-census",
+      "role": "secondary",
+      "statement_sha256": "9ba342cd8d85d084860506f5422b039d8d63ac09fc2326ba67346e72f70b7b3a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "level-two-ising-f-table-orthogonality-pentagon-census",
+      "role": "secondary",
+      "statement_sha256": "9ba342cd8d85d084860506f5422b039d8d63ac09fc2326ba67346e72f70b7b3a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite census covers all label assignments on the transcribed normalized table and records orthogonality for the admissible cases.",
+    "reviewed_statement_sha256": "9ba342cd8d85d084860506f5422b039d8d63ac09fc2326ba67346e72f70b7b3a",
+    "slug": "level-two-ising-f-table-orthogonality-pentagon-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "At q = exp(i pi/4), labels 0, 1/2, 1, the transcribed normalized F-table isingF over Q(sqrt2) (values 0, …"
+}

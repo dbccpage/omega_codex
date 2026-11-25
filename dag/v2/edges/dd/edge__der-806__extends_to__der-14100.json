@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-806::extends_to::DER-14100",
+  "edge_terms_docs": [],
+  "from_id": "DER-806",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Extends the four-point non-tight apartness fibre countermodel to W0Prop, W0Type, and K_{2,2} partner relations.",
+  "note_sha256": "b8477e09e60b1ab98ba4fc9c90b342973dbb52de50f7ae55344620cf5b3fcda4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14100"
+}

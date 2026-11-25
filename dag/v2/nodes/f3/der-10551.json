@@ -1,0 +1,110 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.ProbabilisticGluing",
+      "receipt_path": "dag/derivations/cw_migration/evidence/probabilistic_gluing_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e0637bdf517fa146cb4a5b136667e4437b63756bac17a8d9e1d898309cd14b7a",
+      "theorems": [
+        "two_sum",
+        "l1_diracs",
+        "packing_bounds",
+        "capacity_sixth",
+        "separator_costs",
+        "forest_bound",
+        "lighter_context",
+        "elimination_shape",
+        "component_roots",
+        "singleton_l1",
+        "word_powers",
+        "independent_width"
+      ]
+    },
+    {
+      "bound_sha256": "b28bc0fa377b21c96df502b73b703d602544a3a828aff7c03f6b4a841bdd734c",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_probabilistic_gluing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_probabilistic_gluing"
+    },
+    {
+      "content_sha256": "d7f39ff40899f2b5b894dba270214d3fbfc6f069b339f2e42e8b4d007bed9a0a",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M12-GLUE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10551",
+  "incoming_edge_ids": [
+    "EDGE::DER-201::extends_to::DER-10551",
+    "EDGE::OWE-01::supplies_terms::DER-10551"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For natural numbers x, y, and z, (y+z)+(x+z)+(x+y) equals (x+y+z)+(x+y+z), and twice the left side equals 4*(x+y+z). The packing numerals are 3*1*2 = 2*3, 1*2 = 2, 2 < 3, and 4 = 2*2. The capacity numeral is 1*2*6 = 4*3*1. Separator costs are 4+5 = 9, 2+5 = 7, and 2+4 = 6, with 6 < 7 < 9, and the unit cost is 2+2 = 4. The forest numeral is 1*2+1*3 = 5, with 2*5*3 = 6*5 and 10*3 = 6*5. The lighter-context comparison is 2*2 = 4 and 1*3 < 4*2. Elimination lengths 1, 2, and 3 are at most 3, the parent indices satisfy 0 < 1, 1 < 2, and 1 < 3, and the assigned indices 3 and 2 are below 4. After joining index 3 with 0 and then index 0 with 4, the roots are 4, 1, 2, 4, and 4. The singleton gap is (3-2)+(3-2) = 2 and the complement is 5-2 = 3. Also 2^5 = 32, a shift by 5 equals 32, a shift by 130 equals 2^130, and an index list of 130 positions has length 130. These are finite identities in CognitiveWarfare.ProbabilisticGluing. The contextual-fraction checks stay at DER-201.",
+  "statement_sha256": "1b42f57951749ff4613dab91c395a57c521d4c7007411f9c626dc998eb049fb5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "finite-packing-separator-and-component-ledger-checks",
+      "role": "primary",
+      "statement_sha256": "1b42f57951749ff4613dab91c395a57c521d4c7007411f9c626dc998eb049fb5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "finite-packing-separator-and-component-ledger-checks",
+      "role": "secondary",
+      "statement_sha256": "1b42f57951749ff4613dab91c395a57c521d4c7007411f9c626dc998eb049fb5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-packing-separator-and-component-ledger-checks",
+      "role": "secondary",
+      "statement_sha256": "1b42f57951749ff4613dab91c395a57c521d4c7007411f9c626dc998eb049fb5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The retained arithmetic checks separator prices and finite capacity values. The explicit elimination and union controls check declared indices and roots.",
+    "reviewed_statement_sha256": "1b42f57951749ff4613dab91c395a57c521d4c7007411f9c626dc998eb049fb5",
+    "slug": "finite-packing-separator-and-component-ledger-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Separator packing, forest bound, and component roots"
+}

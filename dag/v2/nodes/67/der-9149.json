@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ReceiptAdmission.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ReceiptAdmission",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2ca888248edc0cdae8cc44217002f4659c1738dffbaed5d23e54bbb5d97fc010",
+      "theorems": [
+        "licensed_iff_received_scope_and_unique_fibers",
+        "licensed_has_unique_occurrence",
+        "flip_preserves_license",
+        "check_indexed_iff_licensed"
+      ]
+    },
+    {
+      "bound_sha256": "07a77add168c634bbf5247b44a4ca5f02236d4c17ac54d8d63081af36a5daef7",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_receipt_admission.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_receipt_admission"
+    },
+    {
+      "content_sha256": "94914ec998608605e6934bda6159a33d5d4196d1330bcba5b07621236c2d07df",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g07/src/check_admission_replay.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "b747549a5a7ed188c5b63eea1969519caf2feb698638d60a4bb0d12fea3b9789",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "SCOPED-RECEIPT-OCCURRENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9149",
+  "incoming_edge_ids": [
+    "EDGE::DER-9143::derives::DER-9149",
+    "EDGE::DER-9148::derives::DER-9149",
+    "EDGE::OWE-01::supplies_terms::DER-9149"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "legacy_source_record": {
+    "rust_correspondence": "Exhausts Boolean readout tables on index carriers of size zero through four across the stated scope IDs and frame controls, and compares Lean, Rust and direct fiber counting."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9149::derives::DER-9150",
+    "EDGE::DER-9149::motivates_bridge::OWE-05",
+    "EDGE::DER-9149::motivates_bridge::OWE-3217"
+  ],
+  "research_map_refs": [
+    "N00",
+    "N03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied frame, carrier, and Boolean report, exact receipt and matching supplied scopes with exactly one occupant in each report fiber yield a unique unordered occurrence. Complementing the report preserves licensing. Rust compares 744 indexed cases with Lean and a direct fiber count, including exactly four licenses. Framing, arrival, the report and its trusted binding to the presentation are inputs. OWE-05 remains open.",
+  "statement_sha256": "178e7ef2debcafebf690caa40567a3e3e5859b03089a058516eddeef8eeb5543",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "unique-unordered-occurrence-from-matched-scope-and-singleton-fibres",
+      "role": "primary",
+      "statement_sha256": "178e7ef2debcafebf690caa40567a3e3e5859b03089a058516eddeef8eeb5543",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "unique-unordered-occurrence-from-matched-scope-and-singleton-fibres",
+      "role": "secondary",
+      "statement_sha256": "178e7ef2debcafebf690caa40567a3e3e5859b03089a058516eddeef8eeb5543",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Exact receipt and a trusted matching carrier binding with singleton Boolean fibres yield the unordered occurrence. Complementing the report preserves the model's permission.",
+    "reviewed_statement_sha256": "178e7ef2debcafebf690caa40567a3e3e5859b03089a058516eddeef8eeb5543",
+    "slug": "unique-unordered-occurrence-from-matched-scope-and-singleton-fibres",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Scoped receipt and a two-ended occurrence"
+}

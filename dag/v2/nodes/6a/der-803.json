@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Research/UnnamedStructure/C6/OrientationPrice.lean",
+      "kind": "lean_decl",
+      "module": "Research.UnnamedStructure.C6.OrientationPrice",
+      "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f35375c7031c0e4a8b33c3a692af050a5df9fef374b519bc15175c486ceb8f15",
+      "theorems": [
+        "per_object_orientation_iff_unique_choice_bool"
+      ]
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b3e1da3c2b7d1a0b3129e91a73286e48a3b98909ecab1718505db44e18522abd",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C6/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "U0-ORIENTATION-PRICE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "U0_free_single_orbit"
+  ],
+  "id": "DER-803",
+  "incoming_edge_ids": [
+    "EDGE::DER-801::derives::DER-803",
+    "EDGE::DER-802::derives::DER-803",
+    "EDGE::DER-812::derives::DER-803",
+    "EDGE::OWE-01::supplies_terms::DER-803",
+    "EDGE::OWE-203::supplies_terms::DER-803"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-803::derives::DER-14100",
+    "EDGE::DER-803::extends_to::DER-14102"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N05",
+    "N06"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The proposition that each supplied U0 has some end whose orientation satisfies the local bill is equivalent to UniqueChoiceBool. The per-object existential lives in Prop. The uniform unordered edge extractor on a fixed carrier has the BinarySelection price in DER-800.",
+  "statement_sha256": "4ff8f041dddfdcf627abadaf536c611c17dfc8d978c8f74dec7315d64e05db21",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "per-object-orientation-equivalent-to-boolean-unique-choice",
+      "role": "primary",
+      "statement_sha256": "4ff8f041dddfdcf627abadaf536c611c17dfc8d978c8f74dec7315d64e05db21",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "per-object-orientation-equivalent-to-boolean-unique-choice",
+      "role": "secondary",
+      "statement_sha256": "4ff8f041dddfdcf627abadaf536c611c17dfc8d978c8f74dec7315d64e05db21",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "per-object-orientation-equivalent-to-boolean-unique-choice",
+      "role": "secondary",
+      "statement_sha256": "4ff8f041dddfdcf627abadaf536c611c17dfc8d978c8f74dec7315d64e05db21",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Existence in Prop of a suitable end for each supplied orbit is equivalent to the stated Boolean unique-choice principle.",
+    "reviewed_statement_sha256": "4ff8f041dddfdcf627abadaf536c611c17dfc8d978c8f74dec7315d64e05db21",
+    "slug": "per-object-orientation-equivalent-to-boolean-unique-choice",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The Price of Per-Object Orientation in Prop"
+}

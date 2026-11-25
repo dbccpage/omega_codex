@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6298",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6298",
+  "incoming_edge_ids": [
+    "EDGE::DER-136::motivates_bridge::OWE-6298",
+    "EDGE::OWE-3000::supplies_terms::OWE-6298"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): The three-item tree still records two first-refusal records across 20 runs: widening answers old refusals and reaches new refusing states. Legacy source: research/second_stream/CLAIM_LEDGER.md:ST-12. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/stream-refusal-survives-wider-bound; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5b7e1e5c09f55dbdd8a4b5b25ff5a0a9fdbed18cfc3cde8b9d9c379edf9b0341",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "wider-response-bound-reaches-new-refusing-states",
+      "role": "primary",
+      "statement_sha256": "5b7e1e5c09f55dbdd8a4b5b25ff5a0a9fdbed18cfc3cde8b9d9c379edf9b0341",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "wider-response-bound-reaches-new-refusing-states",
+      "role": "secondary",
+      "statement_sha256": "5b7e1e5c09f55dbdd8a4b5b25ff5a0a9fdbed18cfc3cde8b9d9c379edf9b0341",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "wider-response-bound-reaches-new-refusing-states",
+      "role": "secondary",
+      "statement_sha256": "5b7e1e5c09f55dbdd8a4b5b25ff5a0a9fdbed18cfc3cde8b9d9c379edf9b0341",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The wider bound answers the earlier cases and the new tree contains two first-refusal records among its 20 runs.",
+    "reviewed_statement_sha256": "5b7e1e5c09f55dbdd8a4b5b25ff5a0a9fdbed18cfc3cde8b9d9c379edf9b0341",
+    "slug": "wider-response-bound-reaches-new-refusing-states",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The three-item tree still records two first-refusal records across 20 runs: widening answers old refusals …"
+}

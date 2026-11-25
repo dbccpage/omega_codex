@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3124",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3124",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3124"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-3124::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Let B_0..B_d be d+1 MUBs in C^d. Choose one unit vector from each basis and set rho = sum_b P_b - I. Then Tr rho = (d+1) - d = 1 and Tr rho^2 = (d+1) + 2*C(d+1,2)/d - 2(d+1) + d = d. Since Tr rho^2 = d > 1 = (Tr rho)^2, rho has a negative eigenvalue, so no choice is a density matrix. TFQM checks this by enumerating all 4^5 = 1024 choices for d=4 over Cyc24 and finding a negative 2x2 minor in each. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-1.map.json as mub_numbertheory-1/complete-mub-pseudodensity-identity; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0ed171e0b6a37db3d9e6267e56ff517667f229aeee2e9c034f9a547ca8cc8398",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "complete-mub-pseudodensity-trace-obstruction",
+      "role": "primary",
+      "statement_sha256": "0ed171e0b6a37db3d9e6267e56ff517667f229aeee2e9c034f9a547ca8cc8398",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "complete-mub-pseudodensity-trace-obstruction",
+      "role": "secondary",
+      "statement_sha256": "0ed171e0b6a37db3d9e6267e56ff517667f229aeee2e9c034f9a547ca8cc8398",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "complete-mub-pseudodensity-trace-obstruction",
+      "role": "secondary",
+      "statement_sha256": "0ed171e0b6a37db3d9e6267e56ff517667f229aeee2e9c034f9a547ca8cc8398",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Choosing one projector per basis gives trace one and squared Hilbert-Schmidt norm d. For d greater than one the trace-square inequality prevents positivity.",
+    "reviewed_statement_sha256": "0ed171e0b6a37db3d9e6267e56ff517667f229aeee2e9c034f9a547ca8cc8398",
+    "slug": "complete-mub-pseudodensity-trace-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Let B_0..B_d be d+1 MUBs in C^d"
+}

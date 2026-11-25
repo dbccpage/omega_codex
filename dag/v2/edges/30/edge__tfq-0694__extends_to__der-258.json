@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0694::extends_to::DER-258",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0694",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "InstrumentAdapter has qubit instruments only; the measure-and-prepare letters here are a finite classical-transfer instrument with an exact 3/4 survival bound; cited, not imported.",
+  "note_sha256": "2270daed9b8a61ae94e8888e4bfc967c7888f120cd76eb6f57c62eea5eeecf94",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-258"
+}

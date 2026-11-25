@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3818",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3818",
+  "incoming_edge_ids": [
+    "EDGE::DER-38::motivates_bridge::OWE-3818",
+    "EDGE::OWE-3000::supplies_terms::OWE-3818"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): If i: C -> D is a chain map with a chain retraction r (r∘i = id), then H(i) is injective. An old cycle that is not a boundary in C stays not a boundary in D. Instances: the two-point and hollow-triangle complexes. Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-0.map.json as genesis_computation-0/chain-retraction-injective-homology; main carries only a special case or weaker form (DER-38). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "827be2ea2d8794e98b814813a1f36c73f3220d392826c1968a48b35a23d84302",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "chain-retraction-preserves-nonboundary-classes",
+      "role": "primary",
+      "statement_sha256": "827be2ea2d8794e98b814813a1f36c73f3220d392826c1968a48b35a23d84302",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "chain-retraction-preserves-nonboundary-classes",
+      "role": "secondary",
+      "statement_sha256": "827be2ea2d8794e98b814813a1f36c73f3220d392826c1968a48b35a23d84302",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A chain left inverse induces a homology left inverse. The listed finite complexes illustrate persistence of nonboundary cycles.",
+    "reviewed_statement_sha256": "827be2ea2d8794e98b814813a1f36c73f3220d392826c1968a48b35a23d84302",
+    "slug": "chain-retraction-preserves-nonboundary-classes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If i: C -> D is a chain map with a chain retraction r (r∘i = id), then H(i) is injective"
+}

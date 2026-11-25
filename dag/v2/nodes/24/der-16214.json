@@ -1,0 +1,127 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/PeelCandidateBounds.lean",
+      "kind": "lean_decl",
+      "module": "Computation.PeelCandidateBounds",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/PeelCandidateBounds.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8d71386b632ec6fa02a5a783957a4b3c3ebcb99251b4911aa350193e56d6ae19",
+      "theorems": [
+        "plus_zero",
+        "zero_plus",
+        "plus_zero_iff",
+        "encode_lt",
+        "encode_unpack",
+        "unpack_encode",
+        "read_coeff",
+        "null_point",
+        "low_rank",
+        "row_in_annihilator",
+        "first_budgets",
+        "mem_all",
+        "contraction_rows",
+        "tree_bound"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "43031090c22eba20f427002ba21bd5e3615eaf04fd8caf23cc58820baa4f509e",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/peel_candidate_bounds.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "eb1b671560ebe9b0f377a858ad0da1d524043741f218e27c3b4018a5fb33030e",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/algebra.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4b8fdecb4455744d827398524fd6b3ef03fc60d72d8966ee9bf9c19b977af9ad",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16214_peel_candidate_bounds.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "43bff6ffbb9609e1344efde822066d693bf388102da5499a471d193abc937496",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16214_peel_candidate_bounds.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "PEELCANDIDATEBOUNDS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16214",
+  "incoming_edge_ids": [
+    "EDGE::DER-100::derives::DER-16214",
+    "EDGE::DER-11000::derives::DER-16214",
+    "EDGE::OWE-01::supplies_terms::DER-16214"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16214::extends_to::OWE-9000"
+  ],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In binary coordinates adapted to a null subspace of codimension k, a (k+1)-window avoiding the radical supplies a nonradical null-subspace point. Every contraction there factors through two k-bit row coordinates. A nonzero symmetric bilinear form vanishing on K x K has a nonzero row annihilating K. The product bounds include 9, 945, 893025 and 7059362625. The Rust census checks each bit width from 0 through 4 (31 vectors and 341 pairs) for the zero laws and the encode-unpack inverse, checks branch indices 1 through 4 against 9, 945, 893025 and 7059362625, checks all 7 linear windows and all 5 trilinear forms among 514 Boolean cubes on the coordinate pairs (0, 0), (0, 1) and (1, 0), checks all 1023 admissible count lists at j = 0, and at j = 1 checks only the 111 lists of length 0 through 2; the census does not claim every codimension or every list.",
+  "statement_sha256": "fa20907ec513effb6f7586ef4aeb38c15e96e8c361ebbe4dfb470681962d0680",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "binary-null-subspace-candidate-rank-and-branch-bounds",
+      "role": "primary",
+      "statement_sha256": "fa20907ec513effb6f7586ef4aeb38c15e96e8c361ebbe4dfb470681962d0680",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "binary-null-subspace-candidate-rank-and-branch-bounds",
+      "role": "secondary",
+      "statement_sha256": "fa20907ec513effb6f7586ef4aeb38c15e96e8c361ebbe4dfb470681962d0680",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "binary-null-subspace-candidate-rank-and-branch-bounds",
+      "role": "secondary",
+      "statement_sha256": "fa20907ec513effb6f7586ef4aeb38c15e96e8c361ebbe4dfb470681962d0680",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The adapted coordinate window supplies a nonradical point. Annihilator rows and the two coordinate blocks give the stated search counts on those terms.",
+    "reviewed_statement_sha256": "fa20907ec513effb6f7586ef4aeb38c15e96e8c361ebbe4dfb470681962d0680",
+    "slug": "binary-null-subspace-candidate-rank-and-branch-bounds",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Binary null-subspace points, bounded contraction rows and branch budgets"
+}

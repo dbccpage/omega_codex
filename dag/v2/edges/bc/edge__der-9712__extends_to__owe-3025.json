@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9712::extends_to::OWE-3025",
+  "edge_terms_docs": [],
+  "from_id": "DER-9712",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Supplies the verified native Lean result at the stated terms.",
+  "note_sha256": "07011ed9758ab32713d8bd4b9d82ad258d71e71563d101ccdeebbf9da1d52b75",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3025"
+}

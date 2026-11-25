@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "2e47c0b75e65a57e1cea0bc041508bbf643b971d9a2f7d234c6a1180ab138a33",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/paired_cycle_repair/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4056",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4056",
+  "incoming_edge_ids": [
+    "EDGE::DER-9144::motivates_bridge::OWE-4056",
+    "EDGE::OWE-3000::supplies_terms::OWE-4056"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rust: normalized-potential enumeration over 81 pairs of weighted two-edge sources and their four-edge product cycles Read in dag/derivations/06_wdp/paired_cycle_repair/README.md (sha256 2e47c0b75e65), Checks. The reader could not decide whether a node carries it (DER-9144 (statement does not mention the 81-pair sweep)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6585510ae0df10258c0f0fcfec99fbe032e32e647ba056c7db9512a664cec0be",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "paired-cycle-normalized-potential-minimum-census",
+      "role": "primary",
+      "statement_sha256": "6585510ae0df10258c0f0fcfec99fbe032e32e647ba056c7db9512a664cec0be",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "paired-cycle-normalized-potential-minimum-census",
+      "role": "secondary",
+      "statement_sha256": "6585510ae0df10258c0f0fcfec99fbe032e32e647ba056c7db9512a664cec0be",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "paired-cycle-normalized-potential-minimum-census",
+      "role": "secondary",
+      "statement_sha256": "6585510ae0df10258c0f0fcfec99fbe032e32e647ba056c7db9512a664cec0be",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The executable checks the stated bounded sets of potentials on eighty-one source pairs and their product cycles.",
+    "reviewed_statement_sha256": "6585510ae0df10258c0f0fcfec99fbe032e32e647ba056c7db9512a664cec0be",
+    "slug": "paired-cycle-normalized-potential-minimum-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust: normalized-potential enumeration over 81 pairs of weighted two-edge sources and their four-edge …"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6c8583d363b173fd6e3d390d9623723dc7d9627fd81b0a1fbd8f1eb34b66a07f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6214",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6214",
+  "incoming_edge_ids": [
+    "EDGE::DER-146::motivates_bridge::OWE-6214",
+    "EDGE::DER-26214::extends_to::OWE-6214",
+    "EDGE::OWE-3000::supplies_terms::OWE-6214"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-26214 on the pinned finite runs. Recovered claim (low value): Alternating identify/separate runs: no fresh datum, ruled-form count never falls, but it fails to rise across some cycle in 18 of 38 runs (forms saturated by instances). Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-12. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-exhaustion-not-rule; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "956409015bc2ea93997bcaefd0020f2db4de9208c8d36c9d1e6a50fca28b9c32",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "flat-ruled-form-count-cycles-with-increased-saturation",
+      "role": "primary",
+      "statement_sha256": "956409015bc2ea93997bcaefd0020f2db4de9208c8d36c9d1e6a50fca28b9c32",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "flat-ruled-form-count-cycles-with-increased-saturation",
+      "role": "secondary",
+      "statement_sha256": "956409015bc2ea93997bcaefd0020f2db4de9208c8d36c9d1e6a50fca28b9c32",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-26214",
+      "edge_note_sha256": "6a063a56d7a81d9e94292f0285374c49f0a4d2cbc4999ad3a668af781ccb7107",
+      "statement_sha256": "86efc9cd934cbc6be6d04bd51a05434e2f431bb50bba781e384b5bf23ed068c0"
+    },
+    "rationale": "No falling rule counts occur in the pinned runs. The 18 cases with a flat cycle have new saturation.",
+    "reviewed_statement_sha256": "956409015bc2ea93997bcaefd0020f2db4de9208c8d36c9d1e6a50fca28b9c32",
+    "slug": "flat-ruled-form-count-cycles-with-increased-saturation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Alternating identify/separate runs: no fresh datum, ruled-form count never falls, but it fails to rise …"
+}

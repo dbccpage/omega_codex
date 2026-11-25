@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-18::derives::DER-35",
+  "edge_terms_docs": [],
+  "from_id": "DER-18",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Strict no-return measure laws connect to reachability_strict_iff_acyclic and cycle_refutes_any_strict_extension.",
+  "note_sha256": "38102551bda878f44d4085842c6da426655280ccad77a4514704adf66f27b7ff",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-35"
+}

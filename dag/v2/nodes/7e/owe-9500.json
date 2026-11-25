@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "PHASE-KERNELS-PLANAR-CONVERSE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-9500",
+  "incoming_edge_ids": [
+    "EDGE::DER-11500::extends_to::OWE-9500",
+    "EDGE::OWE-01::supplies_terms::OWE-9500"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: for every odd prime p and every function c on Z/p, if the shift-invariant kernel z^(c(y - x)) keeps mass in Z[zeta_p] (characteristic zero), then c(d) = a d^2 + b d + e with a not 0 mod p. DER-11500 carries the forward direction in Lean and checks the converse by census at p = 3, 5, 7 only. The converse is a known theorem on planar functions over prime fields (Gluck 1990; Ronyai and Szonyi 1989; Hiramine 1989; Theorem 2.2 of Minami and Nakagawa 2008), cited and not checked here. Reading mass keeping as 'all counts equal' needs Phi_p to be the minimal polynomial of zeta_p, which fails in a finite field (F_11, z = 3). Owed: a Lean statement, or a record of why the cited theorem is enough for the dynamics milestone. Reconstruction: The polynomial of shift histogram counts equals the prime cyclotomic polynomial. Each nonzero difference is a permutation. The cited prime-field classification then gives exactly the nondegenerate quadratics. The written import route satisfies this obligation.",
+  "statement_sha256": "11f49d6be35955f0676e924909b8fa3a3963c7eb81f8bcd5e2277c6471391134",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "odd-prime-quadratic-phase-kernels-and-planar-function-converse",
+      "role": "primary",
+      "statement_sha256": "11f49d6be35955f0676e924909b8fa3a3963c7eb81f8bcd5e2277c6471391134",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "odd-prime-quadratic-phase-kernels-and-planar-function-converse",
+      "role": "secondary",
+      "statement_sha256": "11f49d6be35955f0676e924909b8fa3a3963c7eb81f8bcd5e2277c6471391134",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "odd-prime-quadratic-phase-kernels-and-planar-function-converse",
+      "role": "secondary",
+      "statement_sha256": "11f49d6be35955f0676e924909b8fa3a3963c7eb81f8bcd5e2277c6471391134",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The native proof gives the quadratic forward direction. The wider converse uses the cited planar-function theorem and the bounded residue tables.",
+    "reviewed_statement_sha256": "11f49d6be35955f0676e924909b8fa3a3963c7eb81f8bcd5e2277c6471391134",
+    "slug": "odd-prime-quadratic-phase-kernels-and-planar-function-converse",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Mass keeping forces a quadratic step cost at every odd prime (the converse of DER-11500)"
+}

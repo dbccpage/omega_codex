@@ -1,0 +1,72 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "LGGR-C35-EVERY-RECORDED-EXAMPLE-RECEIPT-IS-RE-DER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16035",
+  "incoming_edge_ids": [
+    "EDGE::DER-16002::derives::DER-16035",
+    "EDGE::DER-16012::derives::DER-16035",
+    "EDGE::DER-16015::derives::DER-16035",
+    "EDGE::DER-16016::derives::DER-16035",
+    "EDGE::DER-16017::derives::DER-16035",
+    "EDGE::DER-16019::derives::DER-16035",
+    "EDGE::OWE-01::supplies_terms::DER-16035"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C35"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the 11 receipts in dag/derivations/08_recorded_receipts/ that have a matching example, the Rust kernels reproduce the recorded status.",
+  "statement_sha256": "f5b03f9a0340df458e746b7042f546bc919c55624adfcf25491309a3e335ecc9",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "eleven-example-receipt-status-replays",
+      "role": "primary",
+      "statement_sha256": "f5b03f9a0340df458e746b7042f546bc919c55624adfcf25491309a3e335ecc9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The c35 example test re-derives status values for eleven recorded cases. Archive review checks source preservation and coverage.",
+    "reviewed_statement_sha256": "f5b03f9a0340df458e746b7042f546bc919c55624adfcf25491309a3e335ecc9",
+    "slug": "eleven-example-receipt-status-replays",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Every recorded example receipt is re-derived in Rust"
+}

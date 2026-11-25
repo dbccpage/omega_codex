@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6c8583d363b173fd6e3d390d9623723dc7d9627fd81b0a1fbd8f1eb34b66a07f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6211",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6211",
+  "incoming_edge_ids": [
+    "EDGE::DER-146::motivates_bridge::OWE-6211",
+    "EDGE::DER-26211::extends_to::OWE-6211",
+    "EDGE::OWE-3000::supplies_terms::OWE-6211"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-26211 on the pinned finite runs. Recovered claim (low value): Reading R: every maximal branch reaches the all-collapsed fixpoint in <= n-1 identification rounds; no cut, no terminal_no_response. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-09. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-closure-round-bound; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f1d33566deb4e70f9dea76ef551b95d2390d13485476fbad58482229b4b5aa76",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "pinned-plain-branch-bound-by-initial-data-size",
+      "role": "primary",
+      "statement_sha256": "f1d33566deb4e70f9dea76ef551b95d2390d13485476fbad58482229b4b5aa76",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "pinned-plain-branch-bound-by-initial-data-size",
+      "role": "secondary",
+      "statement_sha256": "f1d33566deb4e70f9dea76ef551b95d2390d13485476fbad58482229b4b5aa76",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-26211",
+      "edge_note_sha256": "6a063a56d7a81d9e94292f0285374c49f0a4d2cbc4999ad3a668af781ccb7107",
+      "statement_sha256": "83f3a6d609221a0f6c3a8b5255c29f714442777a6a5addac9ef2ee8be069b27f"
+    },
+    "rationale": "Every named run row reports no bad leaves and longest branch shorter than initial data size. This supports the stated finite bound.",
+    "reviewed_statement_sha256": "f1d33566deb4e70f9dea76ef551b95d2390d13485476fbad58482229b4b5aa76",
+    "slug": "pinned-plain-branch-bound-by-initial-data-size",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Reading R: every maximal branch reaches the all-collapsed fixpoint in <= n-1 identification rounds; no …"
+}

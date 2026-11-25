@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0615::extends_to::DER-262",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0615",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "phaseU_no_square_root is a half-angle obstruction on the rational circle; here the half step of the swap exists over Q(i) and not over Q; cited, not imported.",
+  "note_sha256": "cd656d57f85f4dee52ee8087599e3bc92153e6f1247e2b2ff42984b5a01e9e2e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-262"
+}

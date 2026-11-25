@@ -1,0 +1,134 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/QuantumImports.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.QuantumImports",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_quantum_imports_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "46aa7043aaa72a7584d98e202bf6158bf3b72569bd8ae50fac7f6ebdfe33ceb8",
+      "theorems": [
+        "discrete_difference_supports_integer_permutation_isometry",
+        "import1_unforced",
+        "import2_unforced",
+        "noncomm_witness",
+        "diagonal_commutes",
+        "import3_unforced",
+        "quarticVal_nonneg",
+        "import4_unforced",
+        "import5_unforced",
+        "import6_unforced",
+        "import7_unforced",
+        "import8_unforced",
+        "quantum_reconstruction_boundary"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "19011ae7f300c9c52de6728be64aa2ab86455d43392a44621497b17b0891bb0c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0695_quantum_imports_unforced_structural_assumptions_and_isometries.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "05878c6abccf8846f597d5a8eb4182f0342cfb6bdd2cbcaa2aaf4f3c9ea9507c",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "WDP-CORE-QUANTUM-IMPORTS-AUDIT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0695",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0695",
+    "EDGE::TFQ-0694::derives::TFQ-0695"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0696"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0694"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
+    "stage": "06_wdp",
+    "uuid": "d10cf802-f530-5324-bd1d-3e433b66728a"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0695::derives::TFQ-0696",
+    "EDGE::TFQ-0695::extends_to::DER-258",
+    "EDGE::TFQ-0695::extends_to::DER-259",
+    "EDGE::TFQ-0695::extends_to::DER-262"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Explicit separation between integer permutation isometries supported by discrete difference and unforced continuum quantum imports. Constructively formalized in Lean 4.33.0 module WitnessedDifference.QuantumImports across 13 checked declaration(s).",
+  "statement_sha256": "8b6fa49306101c2a9d6092ea5d8e34850b0de9c559ad49a76462f4456635b40d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "integer-permutation-isometries-and-quantum-import-countermodels",
+      "role": "primary",
+      "statement_sha256": "8b6fa49306101c2a9d6092ea5d8e34850b0de9c559ad49a76462f4456635b40d",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "integer-permutation-isometries-and-quantum-import-countermodels",
+      "role": "secondary",
+      "statement_sha256": "8b6fa49306101c2a9d6092ea5d8e34850b0de9c559ad49a76462f4456635b40d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite difference model supports the stated permutation isometry. Separate countermodels price the additional quantum structural terms.",
+    "reviewed_statement_sha256": "8b6fa49306101c2a9d6092ea5d8e34850b0de9c559ad49a76462f4456635b40d",
+    "slug": "integer-permutation-isometries-and-quantum-import-countermodels",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Quantum Imports Unforced Structural Assumptions And Isometries"
+}

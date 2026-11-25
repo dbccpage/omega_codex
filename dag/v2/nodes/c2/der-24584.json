@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/RoleQuotients.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.RoleQuotients",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/RoleQuotients.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398",
+      "theorems": [
+        "missing_obligation_not_ready_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "886b54a8bb469334b35b5039713c431d4262f78761fa884f84a20213f9ff1a26",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/RoleFailure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4584",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24584",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24584"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24584::extends_to::OWE-4584"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If the obstruction or authority obligation is false, the system is not globally ready (missing_obligation_not_ready, missing_authority_not_ready).",
+  "statement_sha256": "21ec4a6b5476a9b5af66ec93d51b242df5cf062bdce8ad4b24d95fe618b81e9d",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "missing-obligation-blocks-global-readiness",
+      "role": "primary",
+      "statement_sha256": "21ec4a6b5476a9b5af66ec93d51b242df5cf062bdce8ad4b24d95fe618b81e9d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "missing-obligation-blocks-global-readiness",
+      "role": "secondary",
+      "statement_sha256": "21ec4a6b5476a9b5af66ec93d51b242df5cf062bdce8ad4b24d95fe618b81e9d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Either failed obligation field makes the declared global readiness predicate false.",
+    "reviewed_statement_sha256": "21ec4a6b5476a9b5af66ec93d51b242df5cf062bdce8ad4b24d95fe618b81e9d",
+    "slug": "missing-obligation-blocks-global-readiness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "If the obstruction or authority obligation is false, the system is not globally ready"
+}

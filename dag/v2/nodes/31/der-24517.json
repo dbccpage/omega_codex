@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteFixturesA.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteFixturesA",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesA.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d27df32f7636d2acb173047c7033711a592b194ac1ad1cc5155c921647159428",
+      "theorems": [
+        "CycleWordsVerdicts"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6d42bea3633227141cd1c6d17c1e2cc2edaf4e02d19cd6bbafc4c094c11db79f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/CycleWords.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "INTAKE-RESULT-4517",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24517",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24517"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24517::extends_to::OWE-4517"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Binary words of length 2 fall into 3 rotation classes {00},{01,10},{11} with least periods 1,2,1 and lex-least leads.",
+  "statement_sha256": "0111ac3e86e83a2d5b62952d8c3e15235cd91a670686721a6617cf7559f95258",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "rotation-classes-of-two-bit-words",
+      "role": "primary",
+      "statement_sha256": "0111ac3e86e83a2d5b62952d8c3e15235cd91a670686721a6617cf7559f95258",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "rotation-classes-of-two-bit-words",
+      "role": "secondary",
+      "statement_sha256": "0111ac3e86e83a2d5b62952d8c3e15235cd91a670686721a6617cf7559f95258",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The length-two binary necklaces have the recorded three orbits, whose periods and least representatives are directly checked.",
+    "reviewed_statement_sha256": "0111ac3e86e83a2d5b62952d8c3e15235cd91a670686721a6617cf7559f95258",
+    "slug": "rotation-classes-of-two-bit-words",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Binary words of length 2 fall into 3 rotation classes {00},{01,10},{11} with least periods 1,2,1 and lex-least leads"
+}

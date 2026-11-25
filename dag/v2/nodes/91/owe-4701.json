@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e7d4295a7d2ba567f4365ccdb80cfe7d0c30e67d8750b97edbc59220a54138e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_11.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4701",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4701",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4701"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4701::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Second Symanzik polynomial by three routes agrees: bubble 174, triangle 365, diamond U = 247, 10 two-forests; first Symanzik U = 8 / 101 / 18 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_11.md (sha256 6e7d4295a7d2), rows QM-212, QM-214. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ed95953adfe2c7446c2e4e02347b81bb8aee54e28792bad2c2be1382b2ea97a4",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81T",
+      "key": "quantum-field-theory",
+      "label": "Quantum field theory; related classical field theories",
+      "review_slug": "finite-symanzik-tree-forest-and-laplacian-checks",
+      "role": "primary",
+      "statement_sha256": "ed95953adfe2c7446c2e4e02347b81bb8aee54e28792bad2c2be1382b2ea97a4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "finite-symanzik-tree-forest-and-laplacian-checks",
+      "role": "secondary",
+      "statement_sha256": "ed95953adfe2c7446c2e4e02347b81bb8aee54e28792bad2c2be1382b2ea97a4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-symanzik-tree-forest-and-laplacian-checks",
+      "role": "secondary",
+      "statement_sha256": "ed95953adfe2c7446c2e4e02347b81bb8aee54e28792bad2c2be1382b2ea97a4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The first-polynomial comparisons use tree and cofactor computations. The second-polynomial checks compare forest, inverse-Laplacian and routed-momentum routes on specified examples.",
+    "reviewed_statement_sha256": "ed95953adfe2c7446c2e4e02347b81bb8aee54e28792bad2c2be1382b2ea97a4",
+    "slug": "finite-symanzik-tree-forest-and-laplacian-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Second Symanzik polynomial by three routes agrees: bubble 174, triangle 365, diamond U = 247, 10 …"
+}

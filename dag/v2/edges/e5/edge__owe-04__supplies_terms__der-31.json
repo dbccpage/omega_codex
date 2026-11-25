@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-31",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses M3 step/history dynamics for TransitionSystem step relations and multi-step Path traces.",
+  "note_sha256": "2ea24b5cdf19358541730bec6764d47e85edd436b56b806dfe6fff36b3c28cca",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-31"
+}

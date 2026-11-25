@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "bd07004d3100e6dd65904088cc421c7e8d2e436ddbf80dc153633d605f9966d1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/omega_uros_mssn_complete_math.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4267",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4267",
+  "incoming_edge_ids": [
+    "EDGE::DER-54::motivates_bridge::OWE-4267",
+    "EDGE::OWE-3000::supplies_terms::OWE-4267"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Every finite Omega run terminates in one of five typed terminal states under finite signatures/transitions/budgets Read in dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/omega_uros_mssn_complete_math.md (sha256 bd07004d3100), Section 14. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2166ae7edfc42d31b45b63aef3d6073e1298216722caaf4d266ee40826252662",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-budget-typed-run-termination-terms",
+      "role": "primary",
+      "statement_sha256": "2166ae7edfc42d31b45b63aef3d6073e1298216722caaf4d266ee40826252662",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "finite-budget-typed-run-termination-terms",
+      "role": "secondary",
+      "statement_sha256": "2166ae7edfc42d31b45b63aef3d6073e1298216722caaf4d266ee40826252662",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "finite-budget-typed-run-termination-terms",
+      "role": "secondary",
+      "statement_sha256": "2166ae7edfc42d31b45b63aef3d6073e1298216722caaf4d266ee40826252662",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source specifies five typed terminal states for finite runs under bounded signatures, transitions and budgets. The termination argument needs the actual budget descent rule.",
+    "reviewed_statement_sha256": "2166ae7edfc42d31b45b63aef3d6073e1298216722caaf4d266ee40826252662",
+    "slug": "finite-budget-typed-run-termination-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Every finite Omega run terminates in one of five typed terminal states under finite …"
+}

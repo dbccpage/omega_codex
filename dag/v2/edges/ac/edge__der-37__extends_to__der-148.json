@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-37::extends_to::DER-148",
+  "edge_terms_docs": [],
+  "from_id": "DER-37",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Sits beside Source25PairTransport without importing it; its carry drops degenerate triples as reading C-I1 does here; adds cost, parity failure and reachability for filled triples on the PairExcessCost carrier.",
+  "note_sha256": "c3aa697c84a0142b8e540b20674e04524a312bc052daab0982ea4ce266928f51",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-148"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-54::motivates_bridge::DER-34993",
+  "edge_terms_docs": [],
+  "from_id": "DER-54",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-4993 cites DER-54.",
+  "note_sha256": "586ee6db24897b90900321c9c83174ccbfd759d6e967f8daf9777e29c3da0437",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-34993"
+}

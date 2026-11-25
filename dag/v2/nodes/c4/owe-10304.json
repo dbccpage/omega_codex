@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4456ba1f772130743e48286d896ee6e79c13bb20f68da9d9779095c65ad6a7da",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12304_inner_separability.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "628158985ed90f017f74a08782fc41c90649c5c24483a3fed0683ee9e6a9ebc0",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14600_quantum_stage6.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b80b0b9ea48e89b60678128c2a9ae00d4088294e0d5555bf5793282c50e59921",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/readout.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "supplied-terms",
+  "code": "INNER-SEPARABILITY-TERMS",
+  "defines_terms": [
+    "inner_separability_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "inner_separability_terms"
+  ],
+  "id": "OWE-10304",
+  "incoming_edge_ids": [
+    "EDGE::DER-12304::motivates_bridge::OWE-10304",
+    "EDGE::DER-14600::motivates_bridge::OWE-10304"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10304::motivates_bridge::IMG-03",
+    "EDGE::OWE-10304::supplies_terms::DER-14601"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED term: Priced as NEEDED by DER-14600. DER-12304 checks that inner separability q(m, n) = q(m, 0) + q(0, n), together with weight keeping under the mixing map applied to the two coordinates inside one sector (a separate application of the mixing term from DER-12301's two-sector mixing), forces q = w (m^2 + n^2), with no quadratic shape assumed. DER-14600 (WitnessedDifference.InnerSeparabilityCountermodel) shows qCoupled(m, n) = m^2 - m n + 2 n^2 satisfies strict positive definiteness, inner MixLaw _ 2 1, outer disjoint additivity, outer Keeps _ _ 2 1, unit-atom calibration, and CoprimeCount while refuting Split (10 coupled non-split survivors out of 11 PD + MixLaw + CoprimeCount forms in the 729-form {-4..4}^3 census) and separates DER-13001 list-duplicate witnessCount from MixLaw via Guards A and B, retiring inner_separability_terms as NEEDED DER-14600. Reconstruction: The inner-split route adopts Split and inner mixing. DER-14600 supplies the necessity countermodel.",
+  "statement_sha256": "64e4afae752356b4cbee9251c59f5061451bd2078622c3c4cfe4cc59d3d5bf0a",
+  "status_detail": "SUPPLIED_HOST_TERMS",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "inner-coordinate-additivity-and-mixing",
+      "role": "primary",
+      "statement_sha256": "64e4afae752356b4cbee9251c59f5061451bd2078622c3c4cfe4cc59d3d5bf0a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "inner-coordinate-additivity-and-mixing",
+      "role": "secondary",
+      "statement_sha256": "64e4afae752356b4cbee9251c59f5061451bd2078622c3c4cfe4cc59d3d5bf0a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Inner separability plus inner mixing yields equal single-coordinate weights. A coupled positive-definite form separates inner splitting from the remaining operational terms.",
+    "reviewed_statement_sha256": "64e4afae752356b4cbee9251c59f5061451bd2078622c3c4cfe4cc59d3d5bf0a",
+    "slug": "inner-coordinate-additivity-and-mixing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Inner separability: the inner pair is read by the same additive rule as the outer pair"
+}

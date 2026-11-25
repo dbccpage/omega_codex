@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "57d513cd16ddc3e6e50a226c71c5c88fbbb5f8db44dc70f7826e3e450a158999",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/floor_and_joints/der_11300_shift_sum_phi_one.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3e80ff7005d7bd6dc4ed83ebcbb39d74b739ccaa98d756d730f5fe55191b513e",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/repair.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SHIFT-SUM-PHI1-NON-ANTISYMMETRIC",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-9301",
+  "incoming_edge_ids": [
+    "EDGE::DER-11300::motivates_bridge::OWE-9301",
+    "EDGE::DER-16206::extends_to::OWE-9301",
+    "EDGE::OWE-01::supplies_terms::OWE-9301"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: the relation between the least shift sum (min over g of the shift sum of DER-97) and Phi_1 for integer tables that are not antisymmetric. Known from DER-11300: at each shift g the shift sum is the loop sum plus the unit-weight objective on the complete graph K_n at g for e(x,y) plus the same objective at g for -e(y,x) (shiftSum_doubled); at every g it is at least the loop sum plus the two-way sum over x < y of |e(x,y) + e(y,x)| (shiftSum_ge_twoWay); and the least shift sum is not the loop sum plus the two least objectives: for the table e(0,1) = e(1,0) = 1 on two terms the least shift sum is 2 while the loop sum and both least objectives are 0 (swapState_least_gap). Owed: a closed form, or a checked two-sided bound, for the least shift sum on that class, stated against Phi_1 on a declared complex. Reconstruction: DER-16206 checks the following result. The least integer shift sum lies between the loop cost plus the pair disagreement and that same lower bound plus twice the oriented complete-graph objective at any comparison potential.",
+  "statement_sha256": "6bc9928ec982e4c038cfa64ed5cdbc0e64e47bff7031c952158caf3c3e62dcbc",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "least-shift-sandwich-for-general-integer-tables",
+      "role": "primary",
+      "statement_sha256": "6bc9928ec982e4c038cfa64ed5cdbc0e64e47bff7031c952158caf3c3e62dcbc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "least-shift-sandwich-for-general-integer-tables",
+      "role": "secondary",
+      "statement_sha256": "6bc9928ec982e4c038cfa64ed5cdbc0e64e47bff7031c952158caf3c3e62dcbc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "least-shift-sandwich-for-general-integer-tables",
+      "role": "secondary",
+      "statement_sha256": "6bc9928ec982e4c038cfa64ed5cdbc0e64e47bff7031c952158caf3c3e62dcbc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded result bounds the attained ordered minimum between the loop-and-pair floor and the same floor plus twice the oriented complete-graph cost.",
+    "reviewed_statement_sha256": "6bc9928ec982e4c038cfa64ed5cdbc0e64e47bff7031c952158caf3c3e62dcbc",
+    "slug": "least-shift-sandwich-for-general-integer-tables",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Least shift sum against Phi_1 for tables that are not antisymmetric"
+}

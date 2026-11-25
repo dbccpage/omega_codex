@@ -1,0 +1,153 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/GenesisIncidence.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.GenesisIncidence",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_genesis_incidence_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5ec9ddb95456699825e6d8f970e1dac776a799649f7abf469de162178a880dce",
+      "theorems": [
+        "combine_zero",
+        "d1_columns_independent",
+        "third_column_in_span",
+        "d1_as_combine",
+        "d1_image_is_plane",
+        "d1_kernel_is_cycle",
+        "boundary_boundary_filled",
+        "filled_kernel_equals_face_image",
+        "filled_face_is_injective",
+        "d1_columns_ok",
+        "d1_kernel_ok",
+        "d2_facts",
+        "d1_image_rank_eq",
+        "d1_kernel_dim_eq",
+        "d2_rank_eq",
+        "d1_rank_nullity",
+        "d2_rank_eq_kernel_dim",
+        "cycle_rational_betti",
+        "filled_rational_betti",
+        "cycle_incidence_eq",
+        "filled_incidence_eq",
+        "reversed_endpoint_refused",
+        "missing_face_refused",
+        "duplicate_cell_refused"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a24e76e3be92222ada0a7fcf42608a52fd39aa9cd61f4ae74abf0167b781e380",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/port/standalone_calculi.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:port_standalone_calculi"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dd3648634b97bd4ec6d999387801fc3980a0bc2b781d119c88ffda332abcf6d9",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0692_genesis_incidence_oriented_triangle_nilpotence_and_cycle_span.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-STANDALONE-GENESIS-INCIDENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0692",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0692",
+    "EDGE::TFQ-0691::derives::TFQ-0692"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0693"
+    ],
+    "claim_type": "DERIVED",
+    "parents": [
+      "TFQ-0691"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+    "stage": "06_wdp",
+    "uuid": "8df27fb1-b6de-5d8e-b445-12fd61252632"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0692::derives::DER-214",
+    "EDGE::TFQ-0692::derives::TFQ-0693",
+    "EDGE::TFQ-0692::extends_to::DER-199",
+    "EDGE::TFQ-0692::extends_to::DER-253"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Oriented incidence boundary matrices on the elementary triangle, establishing d1 o d2 = 0 and rank-2 column span. Constructively formalized in Lean 4.33.0 module WitnessedDifference.GenesisIncidence across 24 checked declaration(s).",
+  "statement_sha256": "3e6aa194f02ff42403c76aea11eff0364d6b6741e439f0ca57d0af0a3d68ee13",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "triangle-incidence-image-kernel-and-boundary-composite",
+      "role": "primary",
+      "statement_sha256": "3e6aa194f02ff42403c76aea11eff0364d6b6741e439f0ca57d0af0a3d68ee13",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "triangle-incidence-image-kernel-and-boundary-composite",
+      "role": "secondary",
+      "statement_sha256": "3e6aa194f02ff42403c76aea11eff0364d6b6741e439f0ca57d0af0a3d68ee13",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The oriented triangle columns span the stated rank-two plane. Filling its cycle gives zero boundary composite and the named kernel-image equality.",
+    "reviewed_statement_sha256": "3e6aa194f02ff42403c76aea11eff0364d6b6741e439f0ca57d0af0a3d68ee13",
+    "slug": "triangle-incidence-image-kernel-and-boundary-composite",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Genesis Incidence Oriented Triangle Nilpotence And Cycle Span"
+}

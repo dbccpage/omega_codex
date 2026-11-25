@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6088",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6088",
+  "incoming_edge_ids": [
+    "EDGE::DER-258::motivates_bridge::OWE-6088",
+    "EDGE::DER-36088::extends_to::OWE-6088",
+    "EDGE::OWE-3000::supplies_terms::OWE-6088"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36088. Recovered claim (low value): Selective probes P=diag(1,0), Q=[[1,1],[1,1]]/2 on rho=P: joint probability P then Q is 1/2, Q then P is 1/4. Legacy source: pfp/documentation/qddc_finite_calculus.md:selective probes. Listed in the legacy claim map legacy_2026-11-10/PFP-27.map.json as PFP-27/qddc-probe-order; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2ea9295b4b800b98aeb722a5ecc0680c3295d0f2a44576583a8a2a57a6b57044",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "selective-projector-order-changes-joint-probability",
+      "role": "primary",
+      "statement_sha256": "2ea9295b4b800b98aeb722a5ecc0680c3295d0f2a44576583a8a2a57a6b57044",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "selective-projector-order-changes-joint-probability",
+      "role": "secondary",
+      "statement_sha256": "2ea9295b4b800b98aeb722a5ecc0680c3295d0f2a44576583a8a2a57a6b57044",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "selective-projector-order-changes-joint-probability",
+      "role": "secondary",
+      "statement_sha256": "2ea9295b4b800b98aeb722a5ecc0680c3295d0f2a44576583a8a2a57a6b57044",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36088",
+      "edge_note_sha256": "53a6e991d1ad4b2277db1c754862c8ba7dbc173c29f9b2861366f6b68c151241",
+      "statement_sha256": "843456a5da61b1532efedc725fee357964bb097f3e620de9ede3361b5b158766"
+    },
+    "rationale": "The two projector orders on the same input yield traces one half and one quarter for the unnormalized final states.",
+    "reviewed_statement_sha256": "2ea9295b4b800b98aeb722a5ecc0680c3295d0f2a44576583a8a2a57a6b57044",
+    "slug": "selective-projector-order-changes-joint-probability",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Selective probes P=diag(1,0), Q=[[1,1],[1,1]]/2 on rho=P: joint probability P then Q is 1/2, Q then P is 1/4."
+}

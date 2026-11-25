@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-114::derives::DER-9138",
+  "edge_terms_docs": [],
+  "from_id": "DER-114",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "A strictly lightest edge fixes a minimizing cycle residual; the constructive potential gives its rooted values.",
+  "note_sha256": "21e081000020aea80791982a0de6a82e7440392c717d8be264cf13bd3ce9246c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9138"
+}

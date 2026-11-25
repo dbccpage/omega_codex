@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/TerminalRouting.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.TerminalRouting",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/TerminalRouting.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cff6aeeed63d617ecc675a275a4a9a82d7d46aaeac0391feadf16e658c837ea7",
+      "theorems": [
+        "certificate_implies_every_gate_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "43905002cf5a62655fcd0a088723bc0f7f19f5bc69a101fabb5657c49f79acb2",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TerminalizerPolicy.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5a0141cdb36fedd5a1815c40c8b4ce00edd93f26a552c58d99e83b6d0c772626",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/GradeOne/TerminalPolicy.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "INTAKE-RESULT-4393",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24393",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24393"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24393::extends_to::OWE-4393"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "terminalize returns certificate only for checked reports with localGreen, globalGreen and terminalClaimOK all true; refusal and repair rows preempt the certificate (certificate_implies_every_gate, refusal_or_repair_preempts_certificate).",
+  "statement_sha256": "c3492c936a95e5aa9980eb7467b80f9f33ef57540f791c2eb6c8ce6420189c0f",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "certificate-gates-and-preempting-outcomes",
+      "role": "primary",
+      "statement_sha256": "c3492c936a95e5aa9980eb7467b80f9f33ef57540f791c2eb6c8ce6420189c0f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "certificate-gates-and-preempting-outcomes",
+      "role": "secondary",
+      "statement_sha256": "c3492c936a95e5aa9980eb7467b80f9f33ef57540f791c2eb6c8ce6420189c0f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared checked report must meet the three terminal gates. Earlier refusal or repair rows prevent certification.",
+    "reviewed_statement_sha256": "c3492c936a95e5aa9980eb7467b80f9f33ef57540f791c2eb6c8ce6420189c0f",
+    "slug": "certificate-gates-and-preempting-outcomes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "terminalize returns certificate only for checked reports with localGreen, globalGreen and terminalClaimOK all true; refusal and repair rows preempt the certificate"
+}

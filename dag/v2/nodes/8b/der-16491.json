@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.TreeSubstitutionLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976",
+      "theorems": [
+        "graft_rejected_iff",
+        "compose_rejected_iff",
+        "any_gate_projects_to_bottom"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "QUEUE-PROOF-3415",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16491",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16491"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16491::extends_to::OWE-3415"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A graft is rejected exactly when its outer or inner tree is rejected. Typed composition has the same closure, and failure at any indexed gate of the 22-gate family sends the tree to the quotient bottom.",
+  "statement_sha256": "76b7566f0d4fd06246bb96045efb1e6571309bfd869334a298201ba84f7fb021",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "graft-rejection-and-gate-projections",
+      "role": "primary",
+      "statement_sha256": "76b7566f0d4fd06246bb96045efb1e6571309bfd869334a298201ba84f7fb021",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "graft-rejection-and-gate-projections",
+      "role": "secondary",
+      "statement_sha256": "76b7566f0d4fd06246bb96045efb1e6571309bfd869334a298201ba84f7fb021",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated graft rejection splits into outer and inner failures with the indexed gate criterion.",
+    "reviewed_statement_sha256": "76b7566f0d4fd06246bb96045efb1e6571309bfd869334a298201ba84f7fb021",
+    "slug": "graft-rejection-and-gate-projections",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Occurrence rejection and the twenty-two gate projections"
+}

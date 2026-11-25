@@ -1,0 +1,26 @@
+[
+  {
+    "key": "systematic-theology",
+    "system": "ATLA",
+    "code": "ATLA:Systematic_Theology",
+    "label": "Systematic and philosophical theology",
+    "url": "https://www.atla.com/",
+    "title_pattern": "\\b(systematic theolog\\w*|dogmatics|apophatic|kataphatic|creedal)\\b"
+  },
+  {
+    "key": "hermeneutics-and-exegesis",
+    "system": "ATLA",
+    "code": "ATLA:Hermeneutics",
+    "label": "Textual hermeneutics and canon reception",
+    "url": "https://www.atla.com/",
+    "title_pattern": "\\b(hermeneutic\\w*|exegesis|textual criticism|patristic)\\b"
+  },
+  {
+    "key": "theological-ethics",
+    "system": "ATLA",
+    "code": "ATLA:Ethics_Theology",
+    "label": "Theological ethics and moral reasoning",
+    "url": "https://www.atla.com/",
+    "title_pattern": "\\b(theological ethics|natural law|moral theology)\\b"
+  }
+]

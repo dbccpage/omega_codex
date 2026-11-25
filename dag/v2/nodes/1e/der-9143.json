@@ -1,0 +1,114 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/FirstThings.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FirstThings",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2c9743d6c3998452c15b118f5b9b0e3ff2127535ff116b0214ba745b4f95ed17",
+      "theorems": [
+        "floor_has_two_ends",
+        "decidable_two_ends_supply_floor",
+        "carrier_pair_has_unique_occurrence",
+        "covering_relation_is_distinction",
+        "inscription_underdetermines_floor",
+        "interpreted_pair_seed_has_unique_occurrence",
+        "interpreted_seed_has_unique_orbit",
+        "other_text_has_no_denotation",
+        "literal_does_not_denote_on_bool"
+      ]
+    },
+    {
+      "content_sha256": "cce8547533dc2f7bdccf2787de5e010feaf67f73f7e8773e7183b80561902ce7",
+      "kind": "local_disk",
+      "path": "code/rust/src/tools/first_things_review/bin/check_floor.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "febb65607bb3badaac249f02e74766d2a67fa5dd236c8e1b6753c947826c756c",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5db3a2eb96e6c6e373cad450ff9993496697bf23fcd8d17c534a40b8b7e3f2f2",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/review.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4a2bae9d9da079a19c029e49f85432e8cbc9551745a68fbb4a2814020678d9bf",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/evidence/floor_census.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INSCRIPTION-AND-SUPPLIED-FLOOR",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "U0_free_single_orbit"
+  ],
+  "id": "DER-9143",
+  "incoming_edge_ids": [
+    "EDGE::DER-800::derives::DER-9143",
+    "EDGE::OWE-01::supplies_terms::DER-9143",
+    "EDGE::OWE-203::supplies_terms::DER-9143"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "legacy_source_record": {
+    "rust_correspondence": "cargo run --offline --locked --manifest-path code/rust/src/tools/first_things_review/Cargo.toml --bin check_floor checks all maps and relations of the stated sizes and tests literal-token admission on supplied finite models."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9143::derives::DER-14100",
+    "EDGE::DER-9143::derives::DER-9149",
+    "EDGE::DER-9143::motivates_bridge::DER-9148",
+    "EDGE::DER-9143::motivates_bridge::OWE-05",
+    "EDGE::DER-9143::motivates_bridge::OWE-3222",
+    "EDGE::DER-9143::motivates_bridge::OWE-3223"
+  ],
+  "research_map_refs": [
+    "N00",
+    "N03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A free partner covering one orbit gives a carrier covered by two distinct ends. That propositional pair suffices for a unique unordered occurrence, and with decidable equality it gives existence of a free partner structure. A symmetric irreflexive relation with a covering edge is exactly inequality. The raw inscription alone does not decide which supplied carriers admit the floor. Given either a propositional two-point carrier or a supplied U0, the literal inscription denotes the corresponding unique exchange class under the stated rule. Rust checks 289 maps and 66,067 relations on carriers of sizes zero through four, as well as four spelling refusals. The license to supply the floor remains owed.",
+  "statement_sha256": "91451a281555b05dd6b7bbe51c462d1fec24f387f735541322859d5cc7789112",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "two-ended-inscription-denotation",
+      "role": "primary",
+      "statement_sha256": "91451a281555b05dd6b7bbe51c462d1fec24f387f735541322859d5cc7789112",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "two-ended-inscription-denotation",
+      "role": "secondary",
+      "statement_sha256": "91451a281555b05dd6b7bbe51c462d1fec24f387f735541322859d5cc7789112",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The literal inscription denotes an exchange class on a supplied two-point carrier or U0 presentation. The license to supply that occurrence remains OWE-05.",
+    "reviewed_statement_sha256": "91451a281555b05dd6b7bbe51c462d1fec24f387f735541322859d5cc7789112",
+    "slug": "two-ended-inscription-denotation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The inscription and the supplied two-ended floor"
+}

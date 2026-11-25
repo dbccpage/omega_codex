@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6313",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6313",
+  "incoming_edge_ids": [
+    "EDGE::DER-202::motivates_bridge::OWE-6313",
+    "EDGE::OWE-3000::supplies_terms::OWE-6313"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Exact weighted L1 checker: wrong annihilator or |z_e|>w_e certifies nothing; nonmatching primal gives lower bound only; negative lower bound does not establish nonrepairability; zero/negative weights invalid. Legacy source: tests/test_linear.py (test_wrong_annihilator_cannot_certify_a_bound .. test_dual_bound_against_independent_finite_potential_search). Listed in the legacy claim map legacy_2026-11-10/LGGR-04.map.json as LGGR-04/l1-certificate-adversarial-cases; main carries only a special case or weaker form (code/rust/src/checks/checks_g05/src/l1_cochain_classifier.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "98dc42b7a9e096e28210e7ee7c64224c28a9543d030157bf33f508b8634f2fa3",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "weighted-l1-certificate-refusals-and-bound-optimum-distinction",
+      "role": "primary",
+      "statement_sha256": "98dc42b7a9e096e28210e7ee7c64224c28a9543d030157bf33f508b8634f2fa3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-l1-certificate-refusals-and-bound-optimum-distinction",
+      "role": "secondary",
+      "statement_sha256": "98dc42b7a9e096e28210e7ee7c64224c28a9543d030157bf33f508b8634f2fa3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "weighted-l1-certificate-refusals-and-bound-optimum-distinction",
+      "role": "secondary",
+      "statement_sha256": "98dc42b7a9e096e28210e7ee7c64224c28a9543d030157bf33f508b8634f2fa3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The checker requires the annihilator and weight constraints. Feasible dual data give a lower bound and an equal primal cost certifies the optimum.",
+    "reviewed_statement_sha256": "98dc42b7a9e096e28210e7ee7c64224c28a9543d030157bf33f508b8634f2fa3",
+    "slug": "weighted-l1-certificate-refusals-and-bound-optimum-distinction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact weighted L1 checker: wrong annihilator or |z_e|>w_e certifies nothing; nonmatching primal gives …"
+}

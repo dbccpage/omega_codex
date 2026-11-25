@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6135",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6135",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::motivates_bridge::OWE-6135",
+    "EDGE::OWE-3000::supplies_terms::OWE-6135"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Sequential Bayes: each posterior = weight x likelihood / evidence, recomputed exactly; zero evidence (likelihood 0 on all live alternatives) is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/weighted_update/lean/WeightedUpdate.lean. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/weighted-update-bayes; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/weighted_update/spec.py; pfp/infrastructure/tower_research/level_engine/payload/weighted_update/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b664bfffaa0a4965c4a3e2919de160ee3f29c4acb75230c01d0eba9bcae93e68",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "exact-sequential-bayes-updates-checked-evidence-mass",
+      "role": "primary",
+      "statement_sha256": "b664bfffaa0a4965c4a3e2919de160ee3f29c4acb75230c01d0eba9bcae93e68",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "exact-sequential-bayes-updates-checked-evidence-mass",
+      "role": "secondary",
+      "statement_sha256": "b664bfffaa0a4965c4a3e2919de160ee3f29c4acb75230c01d0eba9bcae93e68",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each stage recomputes posterior weights using its normalization denominator. Zero evidence has a separate refusal.",
+    "reviewed_statement_sha256": "b664bfffaa0a4965c4a3e2919de160ee3f29c4acb75230c01d0eba9bcae93e68",
+    "slug": "exact-sequential-bayes-updates-checked-evidence-mass",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sequential Bayes: each posterior = weight x likelihood / evidence, recomputed exactly; zero evidence …"
+}

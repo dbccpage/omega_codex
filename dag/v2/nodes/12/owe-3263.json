@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "e43e59701f153e969047ee8105a0936d227fd7853ef0eabb05dd959bf457d6ca",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/one_way_of_seeing/05_dag_changes.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3263",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3263",
+  "incoming_edge_ids": [
+    "EDGE::OWE-14::motivates_bridge::OWE-3263",
+    "EDGE::OWE-3000::supplies_terms::OWE-3263"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): With two sectors reciprocity does not imply capacity conservation: the hexagon cost is reciprocal and reaches S=3 (upstream hexagon_radon_reciprocity_without_ficken_reaches_three) Read in dag/derivations/08_spine/one_way_of_seeing/05_dag_changes.md (sha256 e0831a126139), §2 OWE-14 statement. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f08b42413336a74beca3f221fff995935ef027d9093a2c0b0a8335851a0522bb",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "52",
+      "key": "combinatorial-geometry",
+      "label": "Convex and discrete geometry",
+      "review_slug": "reciprocal-hexagon-without-two-sector-capacity-law",
+      "role": "primary",
+      "statement_sha256": "f08b42413336a74beca3f221fff995935ef027d9093a2c0b0a8335851a0522bb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "51",
+      "key": "geometry",
+      "label": "Geometry",
+      "review_slug": "reciprocal-hexagon-without-two-sector-capacity-law",
+      "role": "secondary",
+      "statement_sha256": "f08b42413336a74beca3f221fff995935ef027d9093a2c0b0a8335851a0522bb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "reciprocal-hexagon-without-two-sector-capacity-law",
+      "role": "secondary",
+      "statement_sha256": "f08b42413336a74beca3f221fff995935ef027d9093a2c0b0a8335851a0522bb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "In the two-sector comparison class the reciprocal hexagon reaches capacity score three. Reciprocity alone leaves the capacity law open.",
+    "reviewed_statement_sha256": "f08b42413336a74beca3f221fff995935ef027d9093a2c0b0a8335851a0522bb",
+    "slug": "reciprocal-hexagon-without-two-sector-capacity-law",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "With two sectors reciprocity does not imply capacity conservation: the hexagon cost is reciprocal and …"
+}

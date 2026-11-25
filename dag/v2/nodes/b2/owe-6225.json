@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6225",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6225",
+  "incoming_edge_ids": [
+    "EDGE::DER-143::motivates_bridge::OWE-6225",
+    "EDGE::OWE-3000::supplies_terms::OWE-6225"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Locatedness of VSep on Option ConstitutionDesc (candidate Bl) is neither shown nor refuted; VSep is not != (V6). Legacy source: research/interpreter_verdict/CLAIMS.md:Bl. Listed in the legacy claim map legacy_2026-11-09/L57-research-10.map.json as L57-research-10/vsep-locatedness-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3e66284fc96e27f0a56a3f30922c033ea23835861e7959079f8c60b79d2694d4",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "locatedness-question-for-value-separation-on-constitutions",
+      "role": "primary",
+      "statement_sha256": "3e66284fc96e27f0a56a3f30922c033ea23835861e7959079f8c60b79d2694d4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "locatedness-question-for-value-separation-on-constitutions",
+      "role": "secondary",
+      "statement_sha256": "3e66284fc96e27f0a56a3f30922c033ea23835861e7959079f8c60b79d2694d4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "locatedness-question-for-value-separation-on-constitutions",
+      "role": "secondary",
+      "statement_sha256": "3e66284fc96e27f0a56a3f30922c033ea23835861e7959079f8c60b79d2694d4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The carrier is the optional constitution description. The proposition concerns locatedness of the defined value-separation relation.",
+    "reviewed_statement_sha256": "3e66284fc96e27f0a56a3f30922c033ea23835861e7959079f8c60b79d2694d4",
+    "slug": "locatedness-question-for-value-separation-on-constitutions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Locatedness of VSep on Option ConstitutionDesc (candidate Bl) is neither shown nor refuted; VSep is not != …"
+}

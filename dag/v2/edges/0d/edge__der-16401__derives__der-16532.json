@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16401::derives::DER-16532",
+  "edge_terms_docs": [],
+  "from_id": "DER-16401",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Provides the previously verified invariant and product-setoid descent results used here.",
+  "note_sha256": "bb58d24e8f344ca116d15aac398578710df52ec82a17f7367c39ee851d4306d0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16532"
+}

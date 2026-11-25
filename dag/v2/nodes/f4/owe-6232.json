@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6232",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6232",
+  "incoming_edge_ids": [
+    "EDGE::DER-202::motivates_bridge::OWE-6232",
+    "EDGE::OWE-3000::supplies_terms::OWE-6232"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Exact Fraction Fourier-Motzkin plus bounded branch-and-bound returns a verified primal witness, a Farkas dual (y>=0, yA=0, yb<0), an integer split receipt, or a typed FUEL_EXHAUSTED refusal; 43 tests. Legacy source: research/m114_solver_adapter/solver_adapter.py; tests/test_solver_adapter.py. Listed in the legacy claim map legacy_2026-11-09/L57-research-12.map.json as L57-research-12/m114-python-receipts; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "00cb68c452076df850c95cb762a5f22ec8b6652f3ba890037522847daf80b6f9",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "rational-fourier-motzkin-witnesses-and-bounded-integer-split-receipt",
+      "role": "primary",
+      "statement_sha256": "00cb68c452076df850c95cb762a5f22ec8b6652f3ba890037522847daf80b6f9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "rational-fourier-motzkin-witnesses-and-bounded-integer-split-receipt",
+      "role": "secondary",
+      "statement_sha256": "00cb68c452076df850c95cb762a5f22ec8b6652f3ba890037522847daf80b6f9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "rational-fourier-motzkin-witnesses-and-bounded-integer-split-receipt",
+      "role": "secondary",
+      "statement_sha256": "00cb68c452076df850c95cb762a5f22ec8b6652f3ba890037522847daf80b6f9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exact-rational implementation distinguishes feasibility, a Farkas certificate, an integer split and budget exhaustion. The bounded split has its own replay tests.",
+    "reviewed_statement_sha256": "00cb68c452076df850c95cb762a5f22ec8b6652f3ba890037522847daf80b6f9",
+    "slug": "rational-fourier-motzkin-witnesses-and-bounded-integer-split-receipt",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact Fraction Fourier-Motzkin plus bounded branch-and-bound returns a verified primal witness, a Farkas …"
+}

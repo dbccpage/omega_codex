@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Papers004to008.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Papers004to008",
+      "receipt_path": "dag/derivations/cw_migration/evidence/papers004to008_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f030324f1bfce4da0ab9108677327fba280e330995b81535166cf2d8229f4588",
+      "theorems": [
+        "reserve_same_sum",
+        "reserve_sign_split",
+        "sum_does_not_fix_nonneg"
+      ]
+    },
+    {
+      "bound_sha256": "7477d880f2ef55dc0683847ec6c6081a8b9562a6b692eb4e5e86de97888e5129",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_papers004.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_papers004"
+    },
+    {
+      "content_sha256": "ead8cd2eb43c4a7e667849cbaf2159599e0651d7ac37951c52d494c4a016c8ab",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10521_papers004to008.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CW-M05-RESERVE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10521",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::extends_to::DER-10521",
+    "EDGE::OWE-01::supplies_terms::DER-10521"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The pairs (80, 20) and (120, -20) both sum to 100, and only the first pair is nonnegative in both coordinates. No Bool function of the sum alone returns true on exactly the nonnegative pairs. This is an Int identity in CognitiveWarfare.Papers004to008. It is an arithmetic split, and the fixed-bit side bound stays at DER-209.",
+  "statement_sha256": "5750faf2c0abe2979b3fb13035d4960d4de881f31c07defefa82896db855664f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "equal-integer-totals-hide-componentwise-nonnegativity",
+      "role": "primary",
+      "statement_sha256": "5750faf2c0abe2979b3fb13035d4960d4de881f31c07defefa82896db855664f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "equal-integer-totals-hide-componentwise-nonnegativity",
+      "role": "secondary",
+      "statement_sha256": "5750faf2c0abe2979b3fb13035d4960d4de881f31c07defefa82896db855664f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two declared pairs both total one hundred and differ in componentwise nonnegativity. No function of total separates them.",
+    "reviewed_statement_sha256": "5750faf2c0abe2979b3fb13035d4960d4de881f31c07defefa82896db855664f",
+    "slug": "equal-integer-totals-hide-componentwise-nonnegativity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A shared integer sum does not fix a sign split"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12303::motivates_bridge::OWE-10303",
+  "edge_terms_docs": [],
+  "from_id": "DER-12303",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "H4, cyclic N = 3 and 4 and the weighted example are checked in Lean; the general sign-matrix theorem and H8 are owed.",
+  "note_sha256": "b84c973930d02a54c30046de911c5cc20dd07cf26aa6331e13d35c294cb3c75f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10303"
+}

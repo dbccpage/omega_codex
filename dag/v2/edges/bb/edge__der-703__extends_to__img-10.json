@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-703::extends_to::IMG-10",
+  "edge_terms_docs": [],
+  "from_id": "DER-703",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "a first syntax and checker of the Codex's own, for the reach judgement only; the self-hosting checker stays planned.",
+  "note_sha256": "6a71ac382c06aadfc77914f9e8d7f39e662fc309d23ba34b34a57d06941bad6c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-10"
+}

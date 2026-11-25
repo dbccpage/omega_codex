@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-115::extends_to::DER-202",
+  "edge_terms_docs": [],
+  "from_id": "DER-115",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the box-and-cocycle weak duality for the L1 gauge objective sits beside this LP inequality-form weak duality; cited, not imported, and neither discharges the other.",
+  "note_sha256": "2266978c57f7f0aca950d8978a2a6f67542c421835996890be3e30154a7fd80f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-202"
+}

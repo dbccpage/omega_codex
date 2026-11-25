@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteQuantumModels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteQuantumModels",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteQuantumModels.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e8d3bb2339e1c100ec758c9119b278c18ea8b0837843084d4dcc00e3e01a24a4",
+      "theorems": [
+        "qm030_ungraded_overcount_witness"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4457",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24457",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24457"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24457::extends_to::OWE-4457"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Ungraded path count overcounts identity-padded histories 3 != 1 (qm030_ungraded_overcount_witness).",
+  "statement_sha256": "588cba776820f379ec18918b8fbb793fe245127615ba100c114fbc1125bdd794",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "identity-padding-overcounts-paths",
+      "role": "primary",
+      "statement_sha256": "588cba776820f379ec18918b8fbb793fe245127615ba100c114fbc1125bdd794",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "identity-padding-overcounts-paths",
+      "role": "secondary",
+      "statement_sha256": "588cba776820f379ec18918b8fbb793fe245127615ba100c114fbc1125bdd794",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "identity-padding-overcounts-paths",
+      "role": "secondary",
+      "statement_sha256": "588cba776820f379ec18918b8fbb793fe245127615ba100c114fbc1125bdd794",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The claimed counting discrepancy concerns the explicit identity-padded histories.",
+    "reviewed_statement_sha256": "588cba776820f379ec18918b8fbb793fe245127615ba100c114fbc1125bdd794",
+    "slug": "identity-padding-overcounts-paths",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ungraded path count overcounts identity-padded histories 3 != 1 (qm030_ungraded_overcount_witness)"
+}

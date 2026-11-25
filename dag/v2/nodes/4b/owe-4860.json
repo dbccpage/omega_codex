@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6439ff8b312ff905429fd00a7629ce1a4a457676419c599cbfbe457705cee54d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_relevance_audit_2026_11_09/CLAUDE_REVIEW_HANDOFF.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4860",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4860",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4860",
+    "EDGE::OWE-3000::supplies_terms::OWE-4860"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Level17HodgeDecomposition does not establish the general direct sum. Read in dag/derivations/integration/source_relevance_audit_2026_11_09/CLAUDE_REVIEW_HANDOFF.md (sha256 6439ff8b312f), handoff findings. The reader could not decide whether a node carries it (scope caution only; no node states the general sum). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7bdca3457b4efbb705c6fdca2f78204a1aad3b4acc9f30bf08162badb4d7fcb0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "level-seventeen-hodge-direct-sum-scope",
+      "role": "primary",
+      "statement_sha256": "7bdca3457b4efbb705c6fdca2f78204a1aad3b4acc9f30bf08162badb4d7fcb0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "level-seventeen-hodge-direct-sum-scope",
+      "role": "secondary",
+      "statement_sha256": "7bdca3457b4efbb705c6fdca2f78204a1aad3b4acc9f30bf08162badb4d7fcb0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "level-seventeen-hodge-direct-sum-scope",
+      "role": "secondary",
+      "statement_sha256": "7bdca3457b4efbb705c6fdca2f78204a1aad3b4acc9f30bf08162badb4d7fcb0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source review flags the distinction between the registered level-specific declarations and a general decomposition of a chain space.",
+    "reviewed_statement_sha256": "7bdca3457b4efbb705c6fdca2f78204a1aad3b4acc9f30bf08162badb4d7fcb0",
+    "slug": "level-seventeen-hodge-direct-sum-scope",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Level17HodgeDecomposition does not establish the general direct sum."
+}

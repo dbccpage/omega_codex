@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14101::motivates_bridge::OWE-206",
+  "edge_terms_docs": [],
+  "from_id": "DER-14101",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The internal former grammar is checked in DER-14101. Quantification over user-declared inductives in an open Lean 4 environment stays open.",
+  "note_sha256": "e3f28fcb53a4f0755321ccd3ea2e0606a83f8c0dd66f129a850b54df8f178b24",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-206"
+}

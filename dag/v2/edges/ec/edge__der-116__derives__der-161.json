@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-116::derives::DER-161",
+  "edge_terms_docs": [],
+  "from_id": "DER-116",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ContextParityCertificates and uses total_even, AllEven, degree and ctxSum on the incidence contexts of an edge list.",
+  "note_sha256": "7813b859aa25490a8f1b4c5ebe28a5ccdfe44228ff51806e8d9c330d5532b94f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-161"
+}

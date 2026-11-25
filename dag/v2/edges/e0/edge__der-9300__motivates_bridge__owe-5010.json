@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9300::motivates_bridge::OWE-5010",
+  "edge_terms_docs": [],
+  "from_id": "DER-9300",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The finite check DER-9300 leaves the open remainder OWE-5010.",
+  "note_sha256": "eac881563edafe3eb418f79e4f9a618894fb560dcf5f38adc58fca18f67516bc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-5010"
+}

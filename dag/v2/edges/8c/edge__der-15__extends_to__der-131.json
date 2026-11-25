@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15::extends_to::DER-131",
+  "edge_terms_docs": [],
+  "from_id": "DER-15",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the fixed-pair criterion at one object without importing LocalGlobalObstruction; adds the flat-to-heterogeneous embedding.",
+  "note_sha256": "f0ce2c3248090193493e6b71369cdbb3b93e812d2f07e04daa7958278591dc96",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-131"
+}

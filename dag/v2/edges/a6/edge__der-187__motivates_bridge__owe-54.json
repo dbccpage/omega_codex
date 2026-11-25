@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-187::motivates_bridge::OWE-54",
+  "edge_terms_docs": [],
+  "from_id": "DER-187",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the TM0 model whose step counts the owed cost-model instance needs.",
+  "note_sha256": "590a9059b1cbb840a5695ac6cbfdf95aef5be656cebe76f4167cf106264daa34",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-54"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-64::extends_to::DER-198",
+  "edge_terms_docs": [],
+  "from_id": "DER-64",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside marked gauge transport with Int shifts; here the change is an arbitrary map with inverse laws at each object and transports need not commute.",
+  "note_sha256": "54def53317da3bb33167fd266766a63cf904b8a1156dec32403c9d516c8bbea0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-198"
+}

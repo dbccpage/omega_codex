@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::derives::DER-07",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Binary arity weight uniqueness mu(2) = 1 and RT-01 scope countermodel build on Regime4 separation.",
+  "note_sha256": "442070af699958680f9ed683a4ba812809f17678033bea5f11bab0d6e02dede5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-07"
+}

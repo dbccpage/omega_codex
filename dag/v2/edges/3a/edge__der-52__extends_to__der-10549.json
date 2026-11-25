@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-52::extends_to::DER-10549",
+  "edge_terms_docs": [],
+  "from_id": "DER-52",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the triangle census beside the three-window obstruction at DER-52.",
+  "note_sha256": "fde5dfa23dd65d9013084c92836438fde3104938f6515831d7c829bda6a0acaa",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10549"
+}

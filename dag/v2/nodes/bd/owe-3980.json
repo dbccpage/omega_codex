@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "28ea5159b5c52ed5bff2777bb109e53b689dce79ff70151d68d539f141966d35",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3980",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3980",
+  "incoming_edge_ids": [
+    "EDGE::DER-709::extends_to::OWE-3980",
+    "EDGE::DER-9150::motivates_bridge::OWE-3980",
+    "EDGE::OWE-3000::supplies_terms::OWE-3980"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-709. Each tag has one point per bit and both tags share the frame numeral 7. The points differ. The readout-preserving map from tag false to tag true is sect true composed with read false, and every other such map agrees with it on every point. Source: dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), section 1.",
+  "statement_sha256": "2cd6ddd4ccc8a12c4fa8be257fb9e0a48b949e81054cca85021670586e7160f6",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "unique-readout-preserving-map-between-tagged-carriers",
+      "role": "primary",
+      "statement_sha256": "2cd6ddd4ccc8a12c4fa8be257fb9e0a48b949e81054cca85021670586e7160f6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "unique-readout-preserving-map-between-tagged-carriers",
+      "role": "secondary",
+      "statement_sha256": "2cd6ddd4ccc8a12c4fa8be257fb9e0a48b949e81054cca85021670586e7160f6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-709",
+      "edge_note_sha256": "1e5fbcacdb530d48d76eb7bbf59372f84855fa1a7a8f24d9118db6eb803d8a89",
+      "statement_sha256": "03b68eda2864f823add6acf9fa2af9c119d4298b4305f90020959dfd3c1c3227"
+    },
+    "rationale": "Each tag has exactly one point with each bit. Sending a source point to the unique target point for its bit gives the required map, though the source and target points differ.",
+    "reviewed_statement_sha256": "2cd6ddd4ccc8a12c4fa8be257fb9e0a48b949e81054cca85021670586e7160f6",
+    "slug": "unique-readout-preserving-map-between-tagged-carriers",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two tagged carriers with identical frame/scopes both satisfy the carrier premises; unique up to unique …"
+}

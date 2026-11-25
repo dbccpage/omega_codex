@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/Reasoning/QueueTerms.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.QueueTerms",
+      "receipt_path": "dag/derivations/integration/ready_intake_100/evidence/QueueTerms.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825",
+      "theorems": [
+        "unique_partner"
+      ]
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-TERMS-3222",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16378",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16378"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16378::extends_to::OWE-3222"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Let a≠b cover X. A fixed-point-free map must take a to b, since its only alternatives are a,b, and likewise b to a. Apply the cover to any x and substitute. Thus two such swaps agree at every x without a choice of ordering on the unordered pair.",
+  "statement_sha256": "25e3f2f5cbbd05490a65220edef57d99e3aea2c3858a90aecc731c623e8862a7",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "pointwise-uniqueness-of-a-fixed-point-free-two-point-map",
+      "role": "primary",
+      "statement_sha256": "25e3f2f5cbbd05490a65220edef57d99e3aea2c3858a90aecc731c623e8862a7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "pointwise-uniqueness-of-a-fixed-point-free-two-point-map",
+      "role": "secondary",
+      "statement_sha256": "25e3f2f5cbbd05490a65220edef57d99e3aea2c3858a90aecc731c623e8862a7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A two-point cover forces the partner at every input of any fixed-point-free map.",
+    "reviewed_statement_sha256": "25e3f2f5cbbd05490a65220edef57d99e3aea2c3858a90aecc731c623e8862a7",
+    "slug": "pointwise-uniqueness-of-a-fixed-point-free-two-point-map",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unique free partner on two points"
+}

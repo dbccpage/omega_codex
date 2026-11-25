@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-106::motivates_bridge::OWE-39",
+  "edge_terms_docs": [],
+  "from_id": "DER-106",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "RungIso carries demand transport under Uniform and the forward direction under LabelPreserved, and leaves undecided whether Uniform is necessary.",
+  "note_sha256": "e8d67da5a308bafb0876e9c00da8863962971e00be5b53d32cb03c711a26273a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-39"
+}

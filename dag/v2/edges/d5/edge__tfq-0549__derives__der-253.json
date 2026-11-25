@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0549::derives::DER-253",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0549",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports WdpBatch2 and uses rp2Delta1Table, rp2Delta0Table and matEntry; the certificate rp2_snf_cert carries H^2 = coker delta1 = Z/2, which WdpBatch2 states is not derived there. code/rust/src/checks/checks_g05/src/bin/check_snf_certificates.rs reuses snf, verify_snf, rank_exact, solve_exact and verify_cocycle_witness of code/rust/src/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs.",
+  "note_sha256": "de5f6294246f30250cf969ca6bd92911a9909892702368ff42f2dc1bdd1ce841",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-253"
+}

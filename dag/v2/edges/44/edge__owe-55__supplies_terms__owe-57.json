@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-55::supplies_terms::OWE-57",
+  "edge_terms_docs": [],
+  "from_id": "OWE-55",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "OWE-57 names fixed_interpreter_in_rewriting_model, provided by OWE-55.",
+  "note_sha256": "0974761ed5eb9dc70aff34b9c254bd13924a3f5ba0574f5a013a196f45c7a822",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "fixed_interpreter_in_rewriting_model"
+  ],
+  "to_id": "OWE-57"
+}

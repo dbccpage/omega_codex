@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6369",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6369",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-6369"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Spec says hidden laws are fresh, never from published tables; hidden base is pow2, Fibonacci, Lucas, Pell, Tribonacci, Padovan, Perrin, Catalan, Motzkin, derangements, Schroder, etc. Legacy source: workflows/tasks/certified_challenges/c047_sequence_law_discovery/CHALLENGE.md:41; judge_packet/cases/c047_base_01..40. Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/c047-famous-sequence-bank; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e58cb8b630907a34c59631c2209809dd818a1fa1d236c56da3d58001d92eada6",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "hidden-sequence-bank-freshness-claim-audit",
+      "role": "primary",
+      "statement_sha256": "e58cb8b630907a34c59631c2209809dd818a1fa1d236c56da3d58001d92eada6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "hidden-sequence-bank-freshness-claim-audit",
+      "role": "secondary",
+      "statement_sha256": "e58cb8b630907a34c59631c2209809dd818a1fa1d236c56da3d58001d92eada6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied hidden set uses recognizable sequences. This is a scope check on the test distribution and the stated freshness claim.",
+    "reviewed_statement_sha256": "e58cb8b630907a34c59631c2209809dd818a1fa1d236c56da3d58001d92eada6",
+    "slug": "hidden-sequence-bank-freshness-claim-audit",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Spec says hidden laws are fresh, never from published tables; hidden base is pow2, Fibonacci, Lucas, Pell, …"
+}

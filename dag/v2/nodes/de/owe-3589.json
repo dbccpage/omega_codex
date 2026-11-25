@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "28a3753f6dc61a1561e9f0b6ae46d1a19ef4079df56e986c82cedd546ccf811d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3589",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3589",
+  "incoming_edge_ids": [
+    "EDGE::DER-250::motivates_bridge::OWE-3589",
+    "EDGE::OWE-3000::supplies_terms::OWE-3589"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Configuration space UD2(K5): rank_Q d2 = 15 and rank_F2 = 14, so b1 = 6 over Q and H1 = Z^6 + Z/2. Read in dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md (sha256 28a3753f6dc6), Wrong values. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f699e3a44d8d9ce7934f1efaa839b83b34dedfb1973548a40be248e5d3e4c11e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "k5-unordered-two-particle-configuration-homology",
+      "role": "primary",
+      "statement_sha256": "f699e3a44d8d9ce7934f1efaa839b83b34dedfb1973548a40be248e5d3e4c11e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "k5-unordered-two-particle-configuration-homology",
+      "role": "secondary",
+      "statement_sha256": "f699e3a44d8d9ce7934f1efaa839b83b34dedfb1973548a40be248e5d3e4c11e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "k5-unordered-two-particle-configuration-homology",
+      "role": "secondary",
+      "statement_sha256": "f699e3a44d8d9ce7934f1efaa839b83b34dedfb1973548a40be248e5d3e4c11e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fifteen-square complex has rational second-boundary rank fifteen and binary rank fourteen. The closed nonorientable surface computation identifies the integral two-torsion.",
+    "reviewed_statement_sha256": "f699e3a44d8d9ce7934f1efaa839b83b34dedfb1973548a40be248e5d3e4c11e",
+    "slug": "k5-unordered-two-particle-configuration-homology",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Configuration space UD2(K5): rank_Q d2 = 15 and rank_F2 = 14, so b1 = 6 over Q and H1 = Z^6 + Z/2."
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-04::motivates_bridge::DER-9140",
+  "edge_terms_docs": [],
+  "from_id": "DER-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The two-model observational obstruction motivates the shared versus fresh fillings.",
+  "note_sha256": "d5529439eb023f865f11a335d0d70c969c433b67a8055686cfbbb4622ae6371d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9140"
+}

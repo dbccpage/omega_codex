@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "169dbc197dec8ebf3d1a17409558517ce722c9498f27dde3caa797cda1741637",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0539_wdp_seven_witness_roles.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4068",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4068",
+  "incoming_edge_ids": [
+    "EDGE::DER-31662::extends_to::OWE-4068",
+    "EDGE::OWE-3000::supplies_terms::OWE-4068",
+    "EDGE::TFQ-0539::motivates_bridge::OWE-4068"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31662 (missing_adapter). Recovered claim (low value): Seven witness roles; all 42 off-diagonal role coercions refuse with SCOPE_VIOLATION without a declared adapter Read in dag/derivations/06_wdp/tfq_0539_wdp_seven_witness_roles.md (sha256 169dbc197dec), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7e1cd342c286d99ad80a17f09c037ba5eb9350867c217e292c7541d8d135b656",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "seven-witness-role-missing-adapter-refusals",
+      "role": "primary",
+      "statement_sha256": "7e1cd342c286d99ad80a17f09c037ba5eb9350867c217e292c7541d8d135b656",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "seven-witness-role-missing-adapter-refusals",
+      "role": "secondary",
+      "statement_sha256": "7e1cd342c286d99ad80a17f09c037ba5eb9350867c217e292c7541d8d135b656",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "seven-witness-role-missing-adapter-refusals",
+      "role": "secondary",
+      "statement_sha256": "7e1cd342c286d99ad80a17f09c037ba5eb9350867c217e292c7541d8d135b656",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered comparison records refusal on the forty-two ordered off-diagonal role pairs when the adapter term is absent.",
+    "reviewed_statement_sha256": "7e1cd342c286d99ad80a17f09c037ba5eb9350867c217e292c7541d8d135b656",
+    "slug": "seven-witness-role-missing-adapter-refusals",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Seven witness roles; all 42 off-diagonal role coercions refuse with SCOPE_VIOLATION without a declared adapter"
+}

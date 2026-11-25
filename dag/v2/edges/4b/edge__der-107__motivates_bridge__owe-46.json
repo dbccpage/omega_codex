@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-107::motivates_bridge::OWE-46",
+  "edge_terms_docs": [],
+  "from_id": "DER-107",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DiscreteNoetherLadder carries the integer tier only and leaves the smooth tier open.",
+  "note_sha256": "c29c189ac03f4fc5ea05cc56af9d7d9ef6eef3438b6be82937f7df8e1c5fe184",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-46"
+}

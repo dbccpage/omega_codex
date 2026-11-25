@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9700::motivates_bridge::DER-9701",
+  "edge_terms_docs": [],
+  "from_id": "DER-9700",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Same QM-020 source: the finite Hilbert-lift stages sit beside the normalization laws.",
+  "note_sha256": "930d697249c5395b53b0376e5d243c46be9a7bcd5bf0c25b1574594debb42fbc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9701"
+}

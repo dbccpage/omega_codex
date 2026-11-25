@@ -1,0 +1,161 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/DualWitness/CombinatorialCertificates.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.DualWitness.CombinatorialCertificates",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "53442d6b3b091785197831b5df97f2661afc13766a5a9d2415ff48ecc9d4636e",
+      "theorems": [
+        "sum_ite_mem",
+        "sum_point",
+        "sum_update",
+        "sum_eq_of_le_of_sum_eq",
+        "sum_comp_perm",
+        "source_side_netOut",
+        "netOut_source_eq_crossFlow",
+        "cross_term_le",
+        "flow_le_cut",
+        "cut_certificate_optimal",
+        "equal_cut_forces_slackness",
+        "slackness_gives_equal_cut",
+        "potentials_lower_bound",
+        "potentials_zero_gap_optimal",
+        "potentials_certify_minimiser",
+        "mem_eraseAll",
+        "length_eraseAll_le",
+        "length_eraseAll_lt",
+        "inj_length_le",
+        "hall_violator_cover",
+        "mem_nbr",
+        "hall_violator_no_perfect",
+        "dm_flow_feasible",
+        "dm_cut",
+        "dm_value",
+        "dm_max_flow",
+        "dm_min_cut",
+        "dm_not_tight",
+        "as3_potentials",
+        "as3_gap",
+        "as3_optimal",
+        "as3_all_perms",
+        "as3_identity_cost",
+        "as3_potential_raised",
+        "hall4_violator",
+        "hall4_no_perfect",
+        "hall4_not_violator",
+        "flow_le_cut_needs_flow_nonneg",
+        "flow_le_cut_needs_capacity",
+        "flow_le_cut_needs_conservation",
+        "flow_le_cut_needs_source_in",
+        "flow_le_cut_needs_sink_out",
+        "flow_le_cut_needs_source_node",
+        "potentials_needs_dual",
+        "potentials_needs_range",
+        "potentials_needs_allowed",
+        "potentials_needs_injective",
+        "hall_needs_nodup",
+        "hall_needs_rows_in_range",
+        "hall_needs_strict"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "d52479cd08ee22b26818381978aba3eaa33249eb495690178f3705fd41a9724a",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_combinatorial_certificates_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_combinatorial_certificates_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "PO-DUAL-WITNESS-FLOW-CUT-ASSIGNMENT-HALL-CERTIFICATES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-203",
+  "incoming_edge_ids": [
+    "EDGE::DER-202::derives::DER-203",
+    "EDGE::OWE-01::supplies_terms::DER-203",
+    "EDGE::TFQ-0553::extends_to::DER-203",
+    "EDGE::TFQ-0667::derives::DER-203"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-203::motivates_bridge::OWE-6390"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/ProjectionObstruction/DualWitness/CombinatorialCertificates.lean (core-only reconstruction of the certificate conditions checked by PFP@8050c66:workflows/tasks/certified_challenges/c052_maxflow_mincut_certificates/judge_packet/exact_checker.py check_solution (SOLVED branch) and c055_assignment_with_potentials/judge_packet/exact_checker.py check_exact (kinds OPTIMAL and NO_PERFECT_ASSIGNMENT), with c055 CHALLENGE.md sections 1 to 4 and the examples mf_ex_01_diamond, as_ex_01, as_ex_04; the wf11_dual_certificate_synthesis pilot copies are byte-identical; the source checks these in Python over integers; layer structural obstruction, certificate soundness, not a solver): on a network with nodes below N and arcs k below E given by tail, head, cap and an Int flow f, with net outflow netOut and an s-t cut S : Nat -> Bool whose source side is {v < N, S v}, for every flow with 0 <= f <= cap and conservation at every node other than s, t, and every cut with s < N, S s, not S t, the net outflow at s equals the flow leaving the source side minus the flow entering it (source_side_netOut, netOut_source_eq_crossFlow) and is at most the cut capacity (flow_le_cut); a feasible flow and a cut of equal value give a maximum flow and a minimum cut over every feasible flow and every s-t cut (cut_certificate_optimal); equal value forces every forward cut arc saturated and every backward cut arc empty, so the edgewise slackness check of the source is redundant (equal_cut_forces_slackness), and conversely (slackness_gives_equal_cut). For an n x n cost c with an allowed-pair table, every perfect assignment (injective from [0,n) into [0,n) on allowed pairs) has cost at least sum u + sum v when u_i + v_j <= c_ij on allowed pairs (potentials_lower_bound, through the reindexing lemma sum_comp_perm: sum_i v (tau i) = sum_j v j for every injection tau of [0,n) into itself), so zero gap at sigma bounds the cost of sigma by that of every perfect assignment (potentials_zero_gap_optimal; sigma is not assumed perfect), and when sigma is also perfect the least cost over perfect assignments is attained and equals sum u + sum v (potentials_certify_minimiser). A duplicate-free list S of rows below n whose neighbourhood nbr (columns allowed to some row of S), or any list covering it, is shorter than S leaves no perfect assignment (hall_violator_no_perfect, hall_violator_cover), by a list pigeonhole carried by hand (inj_length_le). Decided instances: the diamond network with flow (3,2,1,2,3) of value 5 and cut {0} of capacity 5, hence maximum flow 5 and minimum cut 5 (dm_flow_feasible, dm_value, dm_cut, dm_max_flow, dm_min_cut); the cost [[4,1,3],[2,0,5],[3,2,2]] with sigma (1,0,2), u (3,2,2), v (0,-2,0): 9 dual inequalities, sum 5, least cost 5 over every perfect assignment (as3_potentials, as3_gap, as3_optimal) and the 6 permutations by decide (as3_all_perms); rows {0,1} of the as_ex_04 pattern have nbr [0] and forbid a perfect assignment (hall4_violator, hall4_no_perfect). Negative fixtures: a feasible flow of value 4 and a cut of capacity 6, against value 5 and capacity 5 (dm_not_tight); the identity costs 6 (as3_identity_cost); raising u_0 to 4 breaks a dual inequality (as3_potential_raised); rows {0,2} meet Hall's condition (hall4_not_violator); for every hypothesis of flow_le_cut, potentials_lower_bound and hall_violator_no_perfect an instance where the others hold and the conclusion fails (flow_le_cut_needs_flow_nonneg, flow_le_cut_needs_capacity, flow_le_cut_needs_conservation, flow_le_cut_needs_source_in, flow_le_cut_needs_sink_out, flow_le_cut_needs_source_node, potentials_needs_dual, potentials_needs_range, potentials_needs_allowed, potentials_needs_injective, hall_needs_nodup, hall_needs_rows_in_range, hall_needs_strict). Bounds: TASK maximise netOut s (dually minimise cutCap S); COMPARISON CLASS every integer feasible flow (every S with S s and not S t); COST MEASURE net outflow at s (summed capacity of arcs leaving the source side). TASK minimise assignCost; COMPARISON CLASS every perfect assignment; COST MEASURE sum_i c i (tau i). Differences from the source: string canonicality, malformed-case and OUT_OF_SCOPE handling, square shape and the sense field are not carried; s != t follows from the cut conditions; the net inflow check at t is not used; maximisation is the minimisation of -c and is not carried separately; the permutation test sorted(sigma) = range(n) is restated as injectivity on [0,n) into [0,n); the Hall row set is a duplicate-free list with rows below n (both needed in this list formulation, which counts by length; the source counts len(set(hall_rows)), so duplicates never mattered there); arcs with an endpoint outside [0,N) are allowed and count as outside the source side. Integer data only; rational data only after clearing denominators by one positive factor; no real-valued version. Not a restatement of LinearCertificates.weak_duality (the LP formulation is not used) nor of ObserverResolution.pigeonhole_resolution_limit (Fin carrier) or OmegaCodex.Computation.CircuitCounting.nodup_length_le_of_subset (the constructive list pigeonhole in subset form on main; cited, not imported; the injection form inj_length_le is carried by hand). Admissions: Lean core host, chosen carrier, supplied certificates, arc list indexing, DecidableEq on Nat. OPEN/OWED: the max-flow min-cut theorem and Hall's theorem (existence of certificates), the solvers, rectangular and weighted bipartite matching.",
+  "statement_sha256": "3f5adecbf4e06576a6c04ae20a49e41eecfc1363f70a1e362e3cc71311716830",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "integer-flow-cut-assignment-and-hall-deficit-certificates",
+      "role": "primary",
+      "statement_sha256": "3f5adecbf4e06576a6c04ae20a49e41eecfc1363f70a1e362e3cc71311716830",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "integer-flow-cut-assignment-and-hall-deficit-certificates",
+      "role": "secondary",
+      "statement_sha256": "3f5adecbf4e06576a6c04ae20a49e41eecfc1363f70a1e362e3cc71311716830",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "integer-flow-cut-assignment-and-hall-deficit-certificates",
+      "role": "secondary",
+      "statement_sha256": "3f5adecbf4e06576a6c04ae20a49e41eecfc1363f70a1e362e3cc71311716830",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A feasible flow and equal cut or a perfect assignment and equal dual objective certify their optima. The finite deficit witness rules out a perfect assignment.",
+    "reviewed_statement_sha256": "3f5adecbf4e06576a6c04ae20a49e41eecfc1363f70a1e362e3cc71311716830",
+    "slug": "integer-flow-cut-assignment-and-hall-deficit-certificates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Combinatorial Dual Certificates over Int: Flow Value at Most Every s-t Cut, Zero-Gap Assignment Potentials, Hall Violator"
+}

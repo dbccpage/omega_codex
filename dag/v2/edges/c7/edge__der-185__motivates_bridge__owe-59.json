@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-185::motivates_bridge::OWE-59",
+  "edge_terms_docs": [],
+  "from_id": "DER-185",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the circuit-counting obstruction is the counting form of the Shannon bound.",
+  "note_sha256": "50f869ee5d98170943b1fe7da1626fd36674d3d0413f1f3c9c0a0758179c49d5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-59"
+}

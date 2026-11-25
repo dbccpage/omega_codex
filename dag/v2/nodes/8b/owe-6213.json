@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6c8583d363b173fd6e3d390d9623723dc7d9627fd81b0a1fbd8f1eb34b66a07f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6213",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6213",
+  "incoming_edge_ids": [
+    "EDGE::DER-146::motivates_bridge::OWE-6213",
+    "EDGE::DER-26213::extends_to::OWE-6213",
+    "EDGE::OWE-3000::supplies_terms::OWE-6213"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-26213 on the pinned finite runs. Recovered claim (low value): Reading P: with sealed separation requirements standing, all 38 trees terminal at root; some never-required pairs also refuse identification within 2 items via shared binary forms. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-11. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-persistence-blocks; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1482707fb427dade35be74b6ae117182cf4723793e82016eabe1c5cded32d170",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "reading-p-standing-separation-refusals-within-two-items",
+      "role": "primary",
+      "statement_sha256": "1482707fb427dade35be74b6ae117182cf4723793e82016eabe1c5cded32d170",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "reading-p-standing-separation-refusals-within-two-items",
+      "role": "secondary",
+      "statement_sha256": "1482707fb427dade35be74b6ae117182cf4723793e82016eabe1c5cded32d170",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-26213",
+      "edge_note_sha256": "6a063a56d7a81d9e94292f0285374c49f0a4d2cbc4999ad3a668af781ccb7107",
+      "statement_sha256": "da706a2076847d4e043948d875192e1e31da17f9147810dd4cd28fe25ccefccb"
+    },
+    "rationale": "The 38 reading-P rows stop at the root. Fourteen row-level free-pair refusals are recorded and g05 gives the explicit two-insertion check.",
+    "reviewed_statement_sha256": "1482707fb427dade35be74b6ae117182cf4723793e82016eabe1c5cded32d170",
+    "slug": "reading-p-standing-separation-refusals-within-two-items",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Reading P: with sealed separation requirements standing, all 38 trees terminal at root; some …"
+}

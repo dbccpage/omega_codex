@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4d8245611dbbab7602c25cc60e653053c5b712be4cf65882a2437f5b005c4bbe",
+      "kind": "local_disk",
+      "path": "dag/derivations/12_reasoning/der_13002_report_descent.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "REPORT-DESCENT-ENGINE-GATE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-11002",
+  "incoming_edge_ids": [
+    "EDGE::DER-13002::motivates_bridge::OWE-11002",
+    "EDGE::DER-13003::motivates_bridge::OWE-11002",
+    "EDGE::DER-13010::extends_to::OWE-11002",
+    "EDGE::DER-13013::extends_to::OWE-11002",
+    "EDGE::DER-14852::extends_to::OWE-11002",
+    "EDGE::OWE-01::supplies_terms::OWE-11002"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-13002 and DER-13003 give the check and its cost. Owed: port descent_check and the scream witness into the anomalon engine (Woland, and Hella's reading of the incoming prompt), run it on every inference that carries a readout across equal reports, with a negative control in which the engine's own output claims a return that the kept distinctions cannot support, and a sizing rule for what an actor or institution must record taken from joint_states_needed.",
+  "statement_sha256": "1992d7246fda8fe5bbdcb468d1334b4b5c2c94d363a35c9af0eeda5e3c0c0d53",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "engine-report-descent-refusal-and-memory-sizing",
+      "role": "primary",
+      "statement_sha256": "1992d7246fda8fe5bbdcb468d1334b4b5c2c94d363a35c9af0eeda5e3c0c0d53",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "engine-report-descent-refusal-and-memory-sizing",
+      "role": "secondary",
+      "statement_sha256": "1992d7246fda8fe5bbdcb468d1334b4b5c2c94d363a35c9af0eeda5e3c0c0d53",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "engine-report-descent-refusal-and-memory-sizing",
+      "role": "secondary",
+      "statement_sha256": "1992d7246fda8fe5bbdcb468d1334b4b5c2c94d363a35c9af0eeda5e3c0c0d53",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The engine must check its own equal-report inferences, exhibit a failing control and carry the stated memory-sizing rule.",
+    "reviewed_statement_sha256": "1992d7246fda8fe5bbdcb468d1334b4b5c2c94d363a35c9af0eeda5e3c0c0d53",
+    "slug": "engine-report-descent-refusal-and-memory-sizing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Report descent as an engine gate: refuse or withhold 'same report, so same readout' unless the readout descends"
+}

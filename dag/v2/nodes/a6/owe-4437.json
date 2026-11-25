@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4437",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4437",
+  "incoming_edge_ids": [
+    "EDGE::DER-24437::extends_to::OWE-4437",
+    "EDGE::DER-263::motivates_bridge::OWE-4437",
+    "EDGE::OWE-3000::supplies_terms::OWE-4437"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Independent result at DER-24437. Every signed numerator is excluded for 0<q<20 in p²=2q². Positive-input Minkowski, trace partition and the 48-row recount hold. Historical custody coverage remains unresolved. Recovered claim (low value): Minkowski 2ab>0 strict subadditivity, sqrt2 irrational for q<20, decoherence trace partition, custody counts (l1_minkowski_sqrt_decoherence_and_scoped_custody_witness) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1055. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "ff8e451b44f654483df818ee49033a8b31600b8b072e3acc6f51f25523fd0da5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "bounded-square-root-and-trace-checks-with-open-custody-coverage",
+      "role": "primary",
+      "statement_sha256": "ff8e451b44f654483df818ee49033a8b31600b8b072e3acc6f51f25523fd0da5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "bounded-square-root-and-trace-checks-with-open-custody-coverage",
+      "role": "secondary",
+      "statement_sha256": "ff8e451b44f654483df818ee49033a8b31600b8b072e3acc6f51f25523fd0da5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "bounded-square-root-and-trace-checks-with-open-custody-coverage",
+      "role": "secondary",
+      "statement_sha256": "ff8e451b44f654483df818ee49033a8b31600b8b072e3acc6f51f25523fd0da5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered arithmetic and trace results cover the displayed inputs. The historical custody claim still requires a common inventory.",
+    "reviewed_statement_sha256": "ff8e451b44f654483df818ee49033a8b31600b8b072e3acc6f51f25523fd0da5",
+    "slug": "bounded-square-root-and-trace-checks-with-open-custody-coverage",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Minkowski 2ab>0 strict subadditivity, sqrt2 irrational for q<20, decoherence trace partition, custody …"
+}

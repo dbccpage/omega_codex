@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6057",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6057",
+  "incoming_edge_ids": [
+    "EDGE::DER-157::motivates_bridge::OWE-6057",
+    "EDGE::OWE-3000::supplies_terms::OWE-6057"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Original Genesis artifact verifier returns verified:true on empty, wrong-task and unproved responses for G01-G25 (75 false accepts); 11 CHECKED labels = 6 timeouts, 2 failures, 3 absent, 0 compiles. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/paper.md:Current evidence and remaining work. Listed in the legacy claim map legacy_2026-11-10/PFP-22.map.json as PFP-22/genesis-verifier-75-false-accepts; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b2fadd72da89a7395f85873c00cb8fb16205bfad4480f4a818f90b21a2f7e10b",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "genesis-artifact-verifier-false-accepts-and-missing-compilations",
+      "role": "primary",
+      "statement_sha256": "b2fadd72da89a7395f85873c00cb8fb16205bfad4480f4a818f90b21a2f7e10b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "genesis-artifact-verifier-false-accepts-and-missing-compilations",
+      "role": "secondary",
+      "statement_sha256": "b2fadd72da89a7395f85873c00cb8fb16205bfad4480f4a818f90b21a2f7e10b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The statement records 75 false accepts on the 25 tasks. The checked-label audit separately finds no successful compilation among the eleven.",
+    "reviewed_statement_sha256": "b2fadd72da89a7395f85873c00cb8fb16205bfad4480f4a818f90b21a2f7e10b",
+    "slug": "genesis-artifact-verifier-false-accepts-and-missing-compilations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Original Genesis artifact verifier returns verified:true on empty, wrong-task and unproved responses for …"
+}

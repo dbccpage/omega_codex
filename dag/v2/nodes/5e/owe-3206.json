@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3206",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3206",
+  "incoming_edge_ids": [
+    "EDGE::DER-103::motivates_bridge::OWE-3206",
+    "EDGE::DER-705::extends_to::OWE-3206",
+    "EDGE::OWE-3000::supplies_terms::OWE-3206"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): nimp_o_f: O does not imply F (countermodel; part of 18-cell O-reading census). Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N25-N38. Discharged by DER-705.",
+  "statement_sha256": "83920520fb90f68fdb95d6401ae856da00a7a72307cb6ea0700864c1fb6e3afb",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "one-way-edge-does-not-force-protected-retention",
+      "role": "primary",
+      "statement_sha256": "83920520fb90f68fdb95d6401ae856da00a7a72307cb6ea0700864c1fb6e3afb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "one-way-edge-does-not-force-protected-retention",
+      "role": "secondary",
+      "statement_sha256": "83920520fb90f68fdb95d6401ae856da00a7a72307cb6ea0700864c1fb6e3afb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-705",
+      "edge_note_sha256": "b530ea9fcc3bd5c7e048d0bee5b9a6d8749fc5dde44eb62ed5c78d2efb4b5a9c",
+      "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60"
+    },
+    "rationale": "The bare one-way model lacks the retained and protected data required by the stronger reading.",
+    "reviewed_statement_sha256": "83920520fb90f68fdb95d6401ae856da00a7a72307cb6ea0700864c1fb6e3afb",
+    "slug": "one-way-edge-does-not-force-protected-retention",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "nimp_o_f: O does not imply F (countermodel; part of 18-cell O-reading census)."
+}

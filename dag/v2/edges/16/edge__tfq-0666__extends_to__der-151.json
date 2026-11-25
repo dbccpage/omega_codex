@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0666::extends_to::DER-151",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0666",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DistinctImageCompletion.quotient_row_hides_realizable_defect is the same quotient-versus-raw pattern on another carrier; cited, not imported.",
+  "note_sha256": "87e6d678020d3fbeb0299b7dd9951dbe22ac4f8e12f90a1d95b06349c9701a74",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-151"
+}

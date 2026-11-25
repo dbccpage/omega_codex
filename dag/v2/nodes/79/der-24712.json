@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Remaining/ProofBoundaries.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Remaining.ProofBoundaries",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ProofBoundaries.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d2d8230d7a23854f019c11355fabfdcc83060cb060ce8d92ee426e040aa36f79",
+      "theorems": [
+        "fractional_cover"
+      ]
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "463dfa2c40bfea14bac4ff8fcd92046181a52ea943df555ac74470faff0d6c23",
+      "kind": "local_disk",
+      "path": "code/rust/src/mub/examples/grade_one_remaining.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "57ea543b038141446683d78f4e1c0a9b5481ff3fec94896db9756d8ae46e103f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9e1a00b90807edbd7c22d5610d96785a1457d0b06382de4a94a1c22de2264ded",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_engine/src/observation_cost.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4712",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24712",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24712"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24712::extends_to::OWE-4712"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Three singleton tests distinguish three states. Primal and dual half-weights both cost 3/2, but each separating integral family costs at least 2 and two tests attain it.",
+  "statement_sha256": "7de996f366b2e8632d997144b7bb9622fd5e59b188b8d7bf18645d43bcd7475e",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "three-state-observation-fractional-and-integral-cost-gap",
+      "role": "primary",
+      "statement_sha256": "7de996f366b2e8632d997144b7bb9622fd5e59b188b8d7bf18645d43bcd7475e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "three-state-observation-fractional-and-integral-cost-gap",
+      "role": "secondary",
+      "statement_sha256": "7de996f366b2e8632d997144b7bb9622fd5e59b188b8d7bf18645d43bcd7475e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Half weights attain fractional value three halves. Integral separation of the three states requires at least two singleton tests and two suffice.",
+    "reviewed_statement_sha256": "7de996f366b2e8632d997144b7bb9622fd5e59b188b8d7bf18645d43bcd7475e",
+    "slug": "three-state-observation-fractional-and-integral-cost-gap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Covering-LP primal/dual pair check (primal cover, dual packing, equal values) certifying the fixed …"
+}

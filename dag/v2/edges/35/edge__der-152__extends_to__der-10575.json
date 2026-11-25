@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-152::extends_to::DER-10575",
+  "edge_terms_docs": [],
+  "from_id": "DER-152",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the adaptive query theorems beside the query budget at DER-152.",
+  "note_sha256": "085eefbe7b9103cb2bbbc986d9817fb41fefb11a8323daf13cbc1d6a99772663",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10575"
+}

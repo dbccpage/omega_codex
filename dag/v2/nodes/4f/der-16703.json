@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/StreamingRecovery.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.StreamingRecovery",
+      "receipt_path": "dag/derivations/integration/next_thousand/StreamingRecovery.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "79c648d9b5ddc90acdd1d435ca5dd62b34c7bf9f9319ab2c9519095877ef39f3",
+      "theorems": [
+        "cumulative_policy_ratchet_drift_vs_lease_revocation"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "FINITE-RECOVERY-16703",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16703",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::derives::DER-16703",
+    "EDGE::OWE-01::supplies_terms::DER-16703"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16703::extends_to::OWE-4102"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The registered theorem cumulative_policy_ratchet_drift_vs_lease_revocation has the complete type of LGGR.LggrVIII, declaration LggrVIII.cumulative_policy_ratchet_drift_vs_lease_revocation at lean4/LGGR/LggrVIII.lean line 1846. One conjunct is (∀ p0 d1 d2 d3 : Int, (((p0 + d1) + d2 + d3) - p0 = d1 + d2 + d3) ∧ ((d1 > 0 ∧ d2 > 0) → ((p0 + d3) - p0 < ((p0 + d1) + d2 + d3) - p0))). Quantifiers, fixed examples and numerical conventions are those in that declaration.",
+  "statement_sha256": "b0ae4501f0e2099982a3a7dcc869f6ee984c1b2f7d6c889935a9917c0204da24",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "cumulative-increment-and-revocation-fixture",
+      "role": "primary",
+      "statement_sha256": "b0ae4501f0e2099982a3a7dcc869f6ee984c1b2f7d6c889935a9917c0204da24",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "cumulative-increment-and-revocation-fixture",
+      "role": "secondary",
+      "statement_sha256": "b0ae4501f0e2099982a3a7dcc869f6ee984c1b2f7d6c889935a9917c0204da24",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The three increments telescope to their sum. Removing two positive increments gives the stated strict decrease, with finite weighted snapshots.",
+    "reviewed_statement_sha256": "b0ae4501f0e2099982a3a7dcc869f6ee984c1b2f7d6c889935a9917c0204da24",
+    "slug": "cumulative-increment-and-revocation-fixture",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cumulative policy ratchet drift vs lease revocation"
+}

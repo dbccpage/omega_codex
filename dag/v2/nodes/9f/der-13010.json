@@ -1,0 +1,120 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/SummarySufficiency.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.SummarySufficiency",
+      "receipt_path": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_summary_sufficiency_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1ecdee9262c03d2be3eb988eb2510dd57ae59a881273e02b079d46e24d66080e",
+      "theorems": [
+        "find_some_mem_and_pred",
+        "find_some_of_mem",
+        "summary_descent_iff_fibre_constant",
+        "checkSummarySufficient_iff",
+        "summaryClosed_iter",
+        "summaryClosed_readout_iter",
+        "hadamard_magnitude_summary_insufficient",
+        "signed_summary_sufficient"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "29bb227247f2cc949f9102613329a64c5a0b1124f03e2149c1b38538c4e3ded0",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_reasoning_m10_gates.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_reasoning_m10_gates"
+    },
+    {
+      "content_sha256": "8b52b48f2fc14bca8b202421b611dcb06445ba54df8977eba4057957c83a9935",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/summary_sufficiency.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "6274ba5a18bae755585d19311dba7d74d09f8921d6c4c9268a7167351dc793c9",
+      "kind": "local_disk",
+      "path": "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "REASONING-SUMMARY-SUFFICIENCY-AND-LOSSY-REFUSAL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-13010",
+  "incoming_edge_ids": [
+    "EDGE::DER-13002::derives::DER-13010",
+    "EDGE::OWE-01::supplies_terms::DER-13010"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-13010::derives::DER-10605",
+    "EDGE::DER-13010::derives::DER-13013",
+    "EDGE::DER-13010::derives::DER-15020",
+    "EDGE::DER-13010::extends_to::OWE-11002"
+  ],
+  "research_map_refs": [
+    "N16",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the supplied finite carrier the readout v after step descends through the summary s exactly when equal summaries imply equal readouts. The Lean construction uses the first matching carrier entry and a supplied fallback for unused summary values. A fibre collision with unequal readouts excludes a decoder on the carrier. The Lean checker characterizes this condition and the Hadamard fixture witnesses failure for the magnitude summary.",
+  "statement_sha256": "67358291889d1bf98b1cdabcb5484e6f02eff65a497e1c8365939c9d66d19da1",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-summary-sufficiency-by-readout-fibre-constancy",
+      "role": "primary",
+      "statement_sha256": "67358291889d1bf98b1cdabcb5484e6f02eff65a497e1c8365939c9d66d19da1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-summary-sufficiency-by-readout-fibre-constancy",
+      "role": "secondary",
+      "statement_sha256": "67358291889d1bf98b1cdabcb5484e6f02eff65a497e1c8365939c9d66d19da1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "finite-summary-sufficiency-by-readout-fibre-constancy",
+      "role": "secondary",
+      "statement_sha256": "67358291889d1bf98b1cdabcb5484e6f02eff65a497e1c8365939c9d66d19da1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The result constructs quotient evaluation on a supplied finite catalogue with a fallback. A magnitude-only summary loses the signed Hadamard readout in the control.",
+    "reviewed_statement_sha256": "67358291889d1bf98b1cdabcb5484e6f02eff65a497e1c8365939c9d66d19da1",
+    "slug": "finite-summary-sufficiency-by-readout-fibre-constancy",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Milestone 10.3: Summary Sufficiency Criterion, Quotient Query Evaluation, and Lossy-Summary Refusal"
+}

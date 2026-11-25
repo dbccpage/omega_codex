@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-43::extends_to::DER-118",
+  "edge_terms_docs": [],
+  "from_id": "DER-43",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside observer descent: both concern glueing along a given report map; no result of DER-43 is used",
+  "note_sha256": "ae65141cd4ee93684c37f55ec763e6bc5158f67bd94c5edc8b0754b37bbdae13",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-118"
+}

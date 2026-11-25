@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6019",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6019",
+  "incoming_edge_ids": [
+    "EDGE::DER-119::motivates_bridge::OWE-6019",
+    "EDGE::OWE-3000::supplies_terms::OWE-6019"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Constant terminalizer T(x)=ExactRepair fails the negative and collision calibration cases; four calibration cases do not certify adequacy on an unbounded class. Legacy source: papers/190_authority_firewall_and_verification_limits/code/tests/test_verification_limits.py:test_minimum_calibration_record_execution. Listed in the legacy claim map legacy_2026-11-10/LGGR-01.map.json as LGGR-01/vl-collapsing-detector; main carries only a special case or weaker form (DER-119). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6aee933d55d4744079a59c80bfd99b9c6ffb2112168cb7eab095ca4fa0259e08",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "constant-terminalizer-fails-negative-and-collision-calibration",
+      "role": "primary",
+      "statement_sha256": "6aee933d55d4744079a59c80bfd99b9c6ffb2112168cb7eab095ca4fa0259e08",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "constant-terminalizer-fails-negative-and-collision-calibration",
+      "role": "secondary",
+      "statement_sha256": "6aee933d55d4744079a59c80bfd99b9c6ffb2112168cb7eab095ca4fa0259e08",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fixed output fails the specified calibration cases. The four cases delimit the tested comparison class.",
+    "reviewed_statement_sha256": "6aee933d55d4744079a59c80bfd99b9c6ffb2112168cb7eab095ca4fa0259e08",
+    "slug": "constant-terminalizer-fails-negative-and-collision-calibration",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Constant terminalizer T(x)=ExactRepair fails the negative and collision calibration cases; four …"
+}

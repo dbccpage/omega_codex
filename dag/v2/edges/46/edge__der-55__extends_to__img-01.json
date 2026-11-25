@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-55::extends_to::IMG-01",
+  "edge_terms_docs": [],
+  "from_id": "DER-55",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Hollow-tetrahedron H^2 duality and 4-simplex pentachoron exactness extend to arbitrary k-simplex WDP cohomology.",
+  "note_sha256": "5eb6daf21e951687bce9fef6b0e472fb44a56e0b837f997009f709b27351f26f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-01"
+}

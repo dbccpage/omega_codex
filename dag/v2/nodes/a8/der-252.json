@@ -1,0 +1,170 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SignatureCensus.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SignatureCensus",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_signature_census_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c28c9bb7ac74784c5a966b995d591a0a81261efc2ebd723d940582c57fad6301",
+      "theorems": [
+        "retention_witness_check",
+        "rcrit_of_constraints",
+        "retention_count",
+        "retention_trivial_unique",
+        "false_of_iff",
+        "eq_false_of_iff",
+        "all_eq_of_trivial",
+        "identity_of_inactive",
+        "recognized_injective",
+        "observable_of_recognized",
+        "minimal_of_observable",
+        "inactive_minimal_iff",
+        "reversible_of_inactive",
+        "trivial_signature",
+        "retention_necessary",
+        "minimal_of_distinguishing",
+        "not_minimal_of_const",
+        "bool_iff_of_beq",
+        "rmatches_of_rcheck",
+        "retention_witness_matches",
+        "retention_census",
+        "functional_witness_check",
+        "fcrit_of_constraints",
+        "functional_count",
+        "functional_exclusions_disjoint",
+        "functional_necessary",
+        "fmatches_of_fcheck",
+        "functional_witness_matches",
+        "functional_census"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "36ee50f2a552ff7ef10f53381cafaba5308cf92750d75f1b163f646439144150",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/src/bin/check_signature_census.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_signature_census"
+    },
+    {
+      "bound_sha256": "b69d05229014e593f06975bb3d3db12cde878c91501e48b3718be55dd2386421",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/tests/test_signature_census.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_signature_census"
+    },
+    {
+      "bound_sha256": "81235dc1a3a7d5f2a12bb59f0d0ed0766de49c8323bee14085f6323c0ee3e317",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_signature_census_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_signature_census_mutations"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "578dac8544aac4f8636e9b3696c2518ddbf2c155ca5af35c7b8913a4efd08b66",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/functional_classification.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1d28fc8c80d06a2624b26421a7f139374f3f3179031c0f3b0197e259c6c64495",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_252_retention_and_functional_signature_census.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "TFQM-RETENTION-AND-FUNCTIONAL-SIGNATURE-CENSUS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-252",
+  "incoming_edge_ids": [
+    "EDGE::DER-39::derives::DER-252",
+    "EDGE::DER-69::derives::DER-252",
+    "EDGE::OWE-01::supplies_terms::DER-252"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-252::motivates_bridge::OWE-6228"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N15",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/SignatureCensus.lean (core-only reconstruction of TFQM@127b1519ded2786543d727ecb666dcdf079c1795:code/rust/src/category_theory/finite_functional_classification.rs and its test PFP@8050c66900899771766f33e8f5fdd200b7dd9120:code/rust/tests/core_category_theory/finite_functional_classification.rs; layer formal distinction with a structural obstruction per excluded case, no phenomenology): Retention. For any state type X with decidable equality, any input type, any raw report raw : X -> O, recognition recog : O -> P and action act : I -> X -> X, the tuple (N two distinct states, V every input injective, O raw injective, T two different raw reports with one recognition, K behavioral equivalence of the recognized report is equality, A some input moves some state) satisfies the criterion rcrit: if N = 0 then (V,O,T,K,A) = (1,1,0,1,0); if N = 1 then O and not T imply K, and not A implies V and (K iff O and not T) (retention_necessary, from trivial_signature, minimal_of_observable, reversible_of_inactive, inactive_minimal_iff, which reuse injective_report_behavioral_minimal, inactive_behavior_iff_report and singleton_identity of FunctionalClassification). Every accepted tuple has a witness on Fin n with n at most 4, one input, Nat labels, and successor identity, cycle, saturating step or constant 0 (retention_witness_matches; minimality is certified by distinguishing words of length below n, or refuted by a constant recognized report via greatest_invariant_relation). Hence rcrit b = true iff b is realised (retention_census), and 19 of 64 tuples are accepted, 1 + 4 + 14 by (N = 0), (N = 1, A = 0), (N = 1, A = 1) (retention_count, retention_trivial_unique). Functional. For any X with decidable equality, presentation q, report s, context t : X -> X and target b, the tuple (F Linked q s, P Stable q t, S Stable s t, C s = b pointwise, B BlindSpot q) satisfies (B or F) and not (F and P and not S) (functional_necessary, from no_blind_spot_linked and linked_stability); every accepted tuple has a witness on Fin n with n at most 3 (functional_witness_matches); hence the census iff (functional_census), and 20 of 32 tuples are accepted, the excluded families of sizes 8 and 4 being disjoint (functional_count, functional_exclusions_disjoint). Differences from the source: necessity is a theorem over every carrier, input type and label type instead of an enumeration of machines with at most three states; reversible is injective action per input (the legacy permutation-column test on finite carriers); the empty carrier is allowed and realises the singleton tuple; recognition is a map on raw report values. Admissions: Lean core host, DecidableEq on the state type, the chosen predicate readings, list-presented Fin n witnesses. The witness sizes 4 and 3 are not claimed as minima. OPEN/OWED: the implication-countermodel functions are not restated in Lean (the census supplies them); report equivalences not induced by a map on raw reports.",
+  "statement_sha256": "cada475bbbc8033f791d290e79a968fbf6ccbf09752c023ee5ba8905ec011851",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "realizable-retention-and-functional-signature-classes",
+      "role": "primary",
+      "statement_sha256": "cada475bbbc8033f791d290e79a968fbf6ccbf09752c023ee5ba8905ec011851",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "realizable-retention-and-functional-signature-classes",
+      "role": "secondary",
+      "statement_sha256": "cada475bbbc8033f791d290e79a968fbf6ccbf09752c023ee5ba8905ec011851",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "realizable-retention-and-functional-signature-classes",
+      "role": "secondary",
+      "statement_sha256": "cada475bbbc8033f791d290e79a968fbf6ccbf09752c023ee5ba8905ec011851",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "General necessity and bounded witnesses give 19 of 64 retention signatures and 20 of 32 functional signatures under the declared predicate readings.",
+    "reviewed_statement_sha256": "cada475bbbc8033f791d290e79a968fbf6ccbf09752c023ee5ba8905ec011851",
+    "slug": "realizable-retention-and-functional-signature-classes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Retention and Functional Signature Census: 19 of 64 and 20 of 32 Realisable, with Witnesses and Necessity"
+}

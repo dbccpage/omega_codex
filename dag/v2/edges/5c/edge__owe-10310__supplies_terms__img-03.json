@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-10310::supplies_terms::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10310",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies inner_slot_independence_terms for the declared isotropic, normalized interpretation.",
+  "note_sha256": "4b29a8779f125893a85cd7793f6356204d304b643732b8ec2e942ad4f3baf563",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "inner_axis_exchange_terms",
+    "inner_slot_independence_terms"
+  ],
+  "to_id": "IMG-03"
+}

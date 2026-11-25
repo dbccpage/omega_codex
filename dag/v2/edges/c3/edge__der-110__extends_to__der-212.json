@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-110::extends_to::DER-212",
+  "edge_terms_docs": [],
+  "from_id": "DER-110",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the observer-visibility node does not carry the legacy repair-mass witness on the scalar coupled diagram; repair_mass_ge_two and repair_mass_attained carry it on Int; cited, not imported.",
+  "note_sha256": "856b604a00b8f84d81b62d1e5123596de63ea502eb7587abbde7ac79072d6c29",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-212"
+}

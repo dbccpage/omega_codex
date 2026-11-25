@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-179::derives::DER-180",
+  "edge_terms_docs": [],
+  "from_id": "DER-179",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "the defect check carries its own exact interval arithmetic in code/rust/src/checks/checks_g03/src/ftc_defect.rs (the Python original imported the interval library that is now code/rust/src/checks/checks_g08/src/ftc_rational_intervals.rs)",
+  "note_sha256": "9e36570446d29c367186d59bc9981191820c76847532f898b6a4eb4fb12d1d52",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-180"
+}

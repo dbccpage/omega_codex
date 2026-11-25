@@ -1,0 +1,137 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ReconstructionClassification.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ReconstructionClassification",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_reconstruction_classification_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f",
+      "theorems": [
+        "negative_indicator_no_classical_realization",
+        "signed_countermodel_positive_total",
+        "pr_violates_quantum_squared_bound",
+        "rational_quantum_witness_bound",
+        "rational_quantum_witness_nonclassical",
+        "factors_of_fibre_invariance",
+        "fibre_invariance_of_factorization"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dc33b6ba731c448ed0b8cf496cc3e1074d750a0ce8faa3cc40c302e4f7bda081",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0595_wdp_ch18_quantum_reconstruction_classical_corner.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "05878c6abccf8846f597d5a8eb4182f0342cfb6bdd2cbcaa2aaf4f3c9ea9507c",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "PGW-WDP-QUANTUM-RECONSTRUCTION-AUDIT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0595",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0595",
+    "EDGE::TFQ-0594::derives::TFQ-0595"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0596"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0594"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
+    "stage": "06_wdp",
+    "uuid": "85536bbe-60ac-52d0-a876-6541d7b18c9c"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0595::derives::TFQ-0596",
+    "EDGE::TFQ-0595::extends_to::DER-257",
+    "EDGE::TFQ-0595::motivates_bridge::OWE-3894",
+    "EDGE::TFQ-0595::motivates_bridge::OWE-4706"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A signed negative indicator has no nonnegative classical realization, the PR value exceeds the squared quantum bound on stated integers, and a readout factors through a surjective report exactly when it is constant on report fibres. Not established here: that a column-stochastic matrix with a column-stochastic inverse is a permutation matrix (no matrix appears in the cited types; ClassicalCorner checks only the converse direction for the two 2x2 permutation matrices).",
+  "statement_sha256": "5808a44907ae7b0f9c265c2816ed148178ca621f5baea4bf3926855bf5eb50f8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "signed-and-pr-box-obstructions-with-fibre-factorization",
+      "role": "primary",
+      "statement_sha256": "5808a44907ae7b0f9c265c2816ed148178ca621f5baea4bf3926855bf5eb50f8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "signed-and-pr-box-obstructions-with-fibre-factorization",
+      "role": "secondary",
+      "statement_sha256": "5808a44907ae7b0f9c265c2816ed148178ca621f5baea4bf3926855bf5eb50f8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "signed-and-pr-box-obstructions-with-fibre-factorization",
+      "role": "secondary",
+      "statement_sha256": "5808a44907ae7b0f9c265c2816ed148178ca621f5baea4bf3926855bf5eb50f8",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A negative indicator obstructs a nonnegative realization and the PR value exceeds the stated quantum bound. The bundle also contains the surjective report factorization law.",
+    "reviewed_statement_sha256": "5808a44907ae7b0f9c265c2816ed148178ca621f5baea4bf3926855bf5eb50f8",
+    "slug": "signed-and-pr-box-obstructions-with-fibre-factorization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Quantum Reconstruction Audit and Classical Corner"
+}

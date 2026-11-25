@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-126::motivates_bridge::DER-36238",
+  "edge_terms_docs": [],
+  "from_id": "DER-126",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6238 cites DER-126.",
+  "note_sha256": "6d94b8b27269ac1459c586dbd2925a0deee36ea4104ea1c563723b09082b86b7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36238"
+}

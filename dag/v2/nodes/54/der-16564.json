@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/RecoveredStructures.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.RecoveredStructures",
+      "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30",
+      "theorems": [
+        "eqv_refl",
+        "eqv_symm",
+        "eqv_trans",
+        "add_respects",
+        "neg_respects",
+        "mul_respects",
+        "inv_respects",
+        "pos_respects"
+      ]
+    },
+    {
+      "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78f6d543b46d54e88b3c49fd6d16de1dd5ea7ca65e4971e436e0c8cf04b5c03f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ExactRat/Basic.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "RECOVERED-4349",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16564",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16564"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16564::extends_to::OWE-4349"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On fractions with positive natural denominators, cross-multiplication is an equivalence. Addition, negation, multiplication, total inverse and positivity respect that equivalence and lift to the quotient QN.",
+  "statement_sha256": "d29dc904e067d0c798e7e85c656671d5e08b53a4adb985404d29b43b9a476ac0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "rational-fraction-quotient-operations",
+      "role": "primary",
+      "statement_sha256": "d29dc904e067d0c798e7e85c656671d5e08b53a4adb985404d29b43b9a476ac0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "rational-fraction-quotient-operations",
+      "role": "secondary",
+      "statement_sha256": "d29dc904e067d0c798e7e85c656671d5e08b53a4adb985404d29b43b9a476ac0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Cross-multiplication defines the equivalence and the listed rational operations respect it.",
+    "reviewed_statement_sha256": "d29dc904e067d0c798e7e85c656671d5e08b53a4adb985404d29b43b9a476ac0",
+    "slug": "rational-fraction-quotient-operations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cross-multiplication and operations on fraction classes"
+}

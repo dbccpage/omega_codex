@@ -1,0 +1,129 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_gauge_rigidity_discrete_coordinate_l1_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "dd8a50e44dd046d8962ee242b9f4a1b2f95c77eeefec5b4fb01164c4e39e868d",
+      "theorems": [
+        "ce1_quadratic_not_l1_scalar",
+        "ce2_weighted_l1_not_uniform",
+        "ce3_cross_edge_coupling_not_edge_local",
+        "ce5_lp_not_homogeneous",
+        "edge_uniformity_collapses_two_edge_l1",
+        "list_weighted_sum_uniform"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fc0b9b3ee973ac8665503c870286658facf6ed7f83d7127bdf2275c305086841",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0603_gs001_m_compatible_gauge_classification.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d6237367ee11bfef93c1aa472912f1f2fadb2fd17e3cd50399340a23a0de843a",
+      "kind": "local_disk",
+      "path": "code/rust/src/gauge_selection/gs001_m_compatible.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-GS-001-M-COMPATIBLE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0603",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0603",
+    "EDGE::TFQ-0602::derives::TFQ-0603"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0604"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0602"
+    ],
+    "primary_rust_module": "code/rust/src/gauge_selection/gs001_m_compatible.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "50138024-010a-52be-9fb5-dcec5689dc2f"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0603::derives::TFQ-0604"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Under maximal bounded-linear symmetry across transitive automorphism orbits, the M-compatible gauge norm collapses to uniform weighted l1.",
+  "statement_sha256": "00d12980ac38e85c6a15bd5e332328c6a646e58acc9d66c1001991da55337c48",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "coordinate-symmetry-and-uniform-l1-weights",
+      "role": "primary",
+      "statement_sha256": "00d12980ac38e85c6a15bd5e332328c6a646e58acc9d66c1001991da55337c48",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "coordinate-symmetry-and-uniform-l1-weights",
+      "role": "secondary",
+      "statement_sha256": "00d12980ac38e85c6a15bd5e332328c6a646e58acc9d66c1001991da55337c48",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0322",
+      "statement_sha256": "d2b701d72e830a3d513653f8164b787bb9ae00dc38c07b9edfe3e63bb0309e17"
+    },
+    "rationale": "The claim concerns symmetry forcing common L1 weights. The two-edge and list Lean laws factor out an already uniform supplied weight. The symmetry-to-uniformity step requires its own evidence.",
+    "reviewed_statement_sha256": "00d12980ac38e85c6a15bd5e332328c6a646e58acc9d66c1001991da55337c48",
+    "slug": "coordinate-symmetry-and-uniform-l1-weights",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Gs001 M Compatible Gauge Classification"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15::extends_to::DER-130",
+  "edge_terms_docs": [],
+  "from_id": "DER-15",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "parent: the flat Family, Sec and IsNatural of the one-arrow case, extended here to words and closure without importing it.",
+  "note_sha256": "0ff5399187ba1420a405bab8cfe28f8d361c86e7892305b25ee2e7ed6301d9b8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-130"
+}

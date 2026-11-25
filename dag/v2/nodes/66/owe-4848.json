@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f5ab181e19331fcfa21e5d021e92449a4c414788a36540c45056a1526eeb37c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4848",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4848",
+  "incoming_edge_ids": [
+    "EDGE::DER-24848::extends_to::OWE-4848",
+    "EDGE::OWE-3000::supplies_terms::OWE-4848"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4848::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-24848. Exhaustive two-colouring of labelled simple graphs on 1,2,3,4,5 vertices counts 1,2,7,41,376 bipartite graphs respectively. Recovered claim (low value): Labelled bipartite graph counts 1, 2, 7, 41, 376 on 1..5 vertices computed by enumeration Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md (sha256 f5ab181e1933), row pfp_refine_separates.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c8db0e6412214a8b4dae633b8019741191c6082248bb62f45b0613ceb816c701",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "labelled-bipartite-graph-census-through-five-vertices",
+      "role": "primary",
+      "statement_sha256": "c8db0e6412214a8b4dae633b8019741191c6082248bb62f45b0613ceb816c701",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "labelled-bipartite-graph-census-through-five-vertices",
+      "role": "secondary",
+      "statement_sha256": "c8db0e6412214a8b4dae633b8019741191c6082248bb62f45b0613ceb816c701",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24848",
+    "rationale": "Inherited subject classification from discharged source DER-24848.",
+    "reviewed_statement_sha256": "c8db0e6412214a8b4dae633b8019741191c6082248bb62f45b0613ceb816c701",
+    "slug": "labelled-bipartite-graph-census-through-five-vertices",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Labelled bipartite graph counts 1, 2, 7, 41, 376 on 1..5 vertices computed by enumeration"
+}

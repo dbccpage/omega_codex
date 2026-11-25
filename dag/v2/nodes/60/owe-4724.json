@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d48615b17d78d916cc239ef4a2c6b580de0ff5f3bd2bc8d8f74728ae1c44bd30",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_6.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4724",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4724",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4724"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4724::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): F6 and diag(zeta12^(j^2)) F6 give unbiased bases in d=6 (all entries of H1*H2 have squared modulus 6), exact. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_6.md (sha256 d48615b17d78), mub6_g1_variety.rs (b) positive test. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bd22f343f2d4ce692186f9cffc3ba3eedff356e999500df40de995e5bd7fca4c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "fourier-and-quadratic-chirp-unbiased-pair",
+      "role": "primary",
+      "statement_sha256": "bd22f343f2d4ce692186f9cffc3ba3eedff356e999500df40de995e5bd7fca4c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "fourier-and-quadratic-chirp-unbiased-pair",
+      "role": "secondary",
+      "statement_sha256": "bd22f343f2d4ce692186f9cffc3ba3eedff356e999500df40de995e5bd7fca4c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "fourier-and-quadratic-chirp-unbiased-pair",
+      "role": "secondary",
+      "statement_sha256": "bd22f343f2d4ce692186f9cffc3ba3eedff356e999500df40de995e5bd7fca4c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The unnormalized dimension-six Fourier and chirped Fourier matrices have cross-product entries of squared modulus six.",
+    "reviewed_statement_sha256": "bd22f343f2d4ce692186f9cffc3ba3eedff356e999500df40de995e5bd7fca4c",
+    "slug": "fourier-and-quadratic-chirp-unbiased-pair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "F6 and diag(zeta12^(j^2)) F6 give unbiased bases in d=6 (all entries of H1*H2 have squared modulus 6), exact."
+}

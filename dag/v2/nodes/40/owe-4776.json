@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f72eea0c91e2e607558ccbc4c64d9fbe29338f763300f9233bb0b46d56469be1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_17.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4776",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4776",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4776"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4776::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Spin-foam toy at zeta12: quantum integers [2]^2=3, [6]=0; 8/64 and 64/1024 admissible labellings; Euler characteristic 2 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_17.md (sha256 f72eea0c91e2), spinfoam row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a6ee7735ced12d9f7726bc9484e79632ff16efee37c8b9cd99e9a7f0069507a5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "6d5b9a32-cad0-4d9f-a837-b0f239f5cdc6",
+      "key": "quantum-gravity",
+      "label": "Quantum gravity",
+      "review_slug": "conductor-twelve-finite-parity-amplitude-census",
+      "role": "primary",
+      "statement_sha256": "a6ee7735ced12d9f7726bc9484e79632ff16efee37c8b9cd99e9a7f0069507a5",
+      "system": "PhySH"
+    },
+    {
+      "code": "81T45",
+      "key": "topological-field-theory",
+      "label": "Topological field theories in quantum mechanics",
+      "review_slug": "conductor-twelve-finite-parity-amplitude-census",
+      "role": "secondary",
+      "statement_sha256": "a6ee7735ced12d9f7726bc9484e79632ff16efee37c8b9cd99e9a7f0069507a5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "conductor-twelve-finite-parity-amplitude-census",
+      "role": "secondary",
+      "statement_sha256": "a6ee7735ced12d9f7726bc9484e79632ff16efee37c8b9cd99e9a7f0069507a5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied spin-foam fixture uses a parity amplitude, two finite labelling censuses and separately computed quantum integers and Euler characteristic.",
+    "reviewed_statement_sha256": "a6ee7735ced12d9f7726bc9484e79632ff16efee37c8b9cd99e9a7f0069507a5",
+    "slug": "conductor-twelve-finite-parity-amplitude-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Spin-foam toy at zeta12: quantum integers [2]^2=3, [6]=0; 8/64 and 64/1024 admissible labellings; Euler …"
+}

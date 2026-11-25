@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b94f95b02e218e1bd2a7d25a81b2b1189eb4cf16ab5043ff905170da9c6095a8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3478",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3478",
+  "incoming_edge_ids": [
+    "EDGE::DER-55::motivates_bridge::OWE-3478",
+    "EDGE::OWE-3000::supplies_terms::OWE-3478"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Flat SU(2) lifts of rational edge rotations on a finite 2-complex: face obstruction bits w, all sign changes with delta s = w as the F2 affine solution space, lift classes counted by |H^1|; Pin+/- obstruction w2 or w2+w1 cup w1 from declared classes. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md (sha256 b94f95b02e21), spin_structure_obstruction.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "70bc48b3525563aee9d4bf07a0cfc0a7faab4e416010d4fbd66454abb0977cc0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "finite-spin-lift-sign-obstruction",
+      "role": "primary",
+      "statement_sha256": "70bc48b3525563aee9d4bf07a0cfc0a7faab4e416010d4fbd66454abb0977cc0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "finite-spin-lift-sign-obstruction",
+      "role": "secondary",
+      "statement_sha256": "70bc48b3525563aee9d4bf07a0cfc0a7faab4e416010d4fbd66454abb0977cc0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "finite-spin-lift-sign-obstruction",
+      "role": "secondary",
+      "statement_sha256": "70bc48b3525563aee9d4bf07a0cfc0a7faab4e416010d4fbd66454abb0977cc0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Flat rationally liftable edge rotations give a face cochain and an affine sign equation over F2. The Pin comparison takes characteristic classes as supplied data.",
+    "reviewed_statement_sha256": "70bc48b3525563aee9d4bf07a0cfc0a7faab4e416010d4fbd66454abb0977cc0",
+    "slug": "finite-spin-lift-sign-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Flat SU(2) lifts of rational edge rotations on a finite 2-complex: face obstruction bits w, all sign …"
+}

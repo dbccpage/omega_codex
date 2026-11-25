@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwoAgentSix.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwoAgentSix",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8",
+      "theorems": [
+        "precondition_exact",
+        "shown_from_complete_cases",
+        "refuted_from_one_case",
+        "missing_case_refuses_shown"
+      ]
+    },
+    {
+      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_6/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "GRADE-TWO-RESULT-6137",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36137",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-36137"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36137::extends_to::OWE-6137"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The precondition enumeration is exact. Complete successful cases establish the triple, a failing member refutes it, and omitting a member defeats completeness.",
+  "statement_sha256": "faadd1d0baaeebb676bf324fe64998bf83df20c611f1fd15ebcf2ed75d6db81b",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "complete-finite-hoare-enumeration-or-failing-witness",
+      "role": "primary",
+      "statement_sha256": "faadd1d0baaeebb676bf324fe64998bf83df20c611f1fd15ebcf2ed75d6db81b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "complete-finite-hoare-enumeration-or-failing-witness",
+      "role": "secondary",
+      "statement_sha256": "faadd1d0baaeebb676bf324fe64998bf83df20c611f1fd15ebcf2ed75d6db81b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Complete successful precondition cases establish the finite triple. A failing member refutes it and an omitted member defeats completeness.",
+    "reviewed_statement_sha256": "faadd1d0baaeebb676bf324fe64998bf83df20c611f1fd15ebcf2ed75d6db81b",
+    "slug": "complete-finite-hoare-enumeration-or-failing-witness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed triples on finite Nat intervals"
+}

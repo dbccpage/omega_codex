@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4f29828e9899095a3bfd93353484907b34974a96cdf9204cdac4ecb5dcde9e62",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/return_pairing_bridge/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4059",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4059",
+  "incoming_edge_ids": [
+    "EDGE::DER-9153::motivates_bridge::OWE-4059",
+    "EDGE::OWE-3000::supplies_terms::OWE-4059"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rust: 27 stage pairs on a three-sector fixture with a zero charge; 49 Gaussian-rational rows, exactly 25 with two nonzero entries, each rejecting descent Read in dag/derivations/06_wdp/return_pairing_bridge/README.md (sha256 2fe014834ee6), Checks. The reader could not decide whether a node carries it (DER-9153 (statement omits counts)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "99f8c8a225fbfdd0c1ccbfa84cc167aae2e5713850e670f2fe9d4994f01c3466",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "bounded-return-stage-and-gaussian-row-descent-census",
+      "role": "primary",
+      "statement_sha256": "99f8c8a225fbfdd0c1ccbfa84cc167aae2e5713850e670f2fe9d4994f01c3466",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "bounded-return-stage-and-gaussian-row-descent-census",
+      "role": "secondary",
+      "statement_sha256": "99f8c8a225fbfdd0c1ccbfa84cc167aae2e5713850e670f2fe9d4994f01c3466",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-return-stage-and-gaussian-row-descent-census",
+      "role": "secondary",
+      "statement_sha256": "99f8c8a225fbfdd0c1ccbfa84cc167aae2e5713850e670f2fe9d4994f01c3466",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stage replay covers twenty-seven pairs on the three-sector fixture. A separate forty-nine-row census rejects descent on all twenty-five two-entry rows.",
+    "reviewed_statement_sha256": "99f8c8a225fbfdd0c1ccbfa84cc167aae2e5713850e670f2fe9d4994f01c3466",
+    "slug": "bounded-return-stage-and-gaussian-row-descent-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust: 27 stage pairs on a three-sector fixture with a zero charge; 49 Gaussian-rational rows, exactly 25 …"
+}

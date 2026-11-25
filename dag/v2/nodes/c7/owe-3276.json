@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "885065ba04682781ea4db5545d5e650c087e9aae5a61248cf4275b5944f46c63",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/lggr_detector_recovery/execution/first-replay.txt",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3276",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3276",
+  "incoming_edge_ids": [
+    "EDGE::DER-162::motivates_bridge::OWE-3276",
+    "EDGE::DER-16388::extends_to::OWE-3276",
+    "EDGE::OWE-3000::supplies_terms::OWE-3276"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16388. Recovered claim (medium value): recover_H2c: on all-locally-green samples, LRGR=0, PGD=0, NGD=EGD and EGD = length - global passes (propext, Quot.sound) Read in dag/derivations/09_information/lggr_detector_recovery/execution/first-replay.txt (sha256 885065ba0468), axiom audit list. A check exists (lean4/DerivationSources/N09Information/LggrDetectorRecovery/DetectorRecovery.lean:LggrDetectorRecovery.recover_H2c) but no node states this result. Also stated in: dag/derivations/09_information/lggr_detector_recovery/execution/proof.txt; dag/derivations/09_information/lggr_detector_recovery/execution/recovery-third.log.txt. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "44a8b38cf9655cd5ff7975de6f98fa96f7a7c95ceac15b51fd2a2e03580c18f3",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "defect-counts-on-all-locally-green-samples",
+      "role": "primary",
+      "statement_sha256": "44a8b38cf9655cd5ff7975de6f98fa96f7a7c95ceac15b51fd2a2e03580c18f3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "defect-counts-on-all-locally-green-samples",
+      "role": "secondary",
+      "statement_sha256": "44a8b38cf9655cd5ff7975de6f98fa96f7a7c95ceac15b51fd2a2e03580c18f3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16388",
+      "edge_note_sha256": "6c728d7701379c9f6831c9793297460ea45544bb87fe6418f2a223530ceb63ef",
+      "statement_sha256": "116196e20e42ee3067bbd6446501e826b57bc7dc0a03f804f2c58f96528f1ccc"
+    },
+    "rationale": "The finite sample count identities follow when every listed evaluation is locally green. The global failures count is the list length minus the number of passes.",
+    "reviewed_statement_sha256": "44a8b38cf9655cd5ff7975de6f98fa96f7a7c95ceac15b51fd2a2e03580c18f3",
+    "slug": "defect-counts-on-all-locally-green-samples",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "recover_H2c: on all-locally-green samples, LRGR=0, PGD=0, NGD=EGD and EGD = length - global passes …"
+}

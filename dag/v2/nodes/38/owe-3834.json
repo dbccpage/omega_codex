@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3834",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3834",
+  "incoming_edge_ids": [
+    "EDGE::DER-253::motivates_bridge::OWE-3834",
+    "EDGE::OWE-3000::supplies_terms::OWE-3834"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): LDL^T (Hermitian LDL*) without pivoting either completes (A is PSD and A = L D L*) or stops with a witness v where v* A v < 0. At a negative pivot, v* A v equals the pivot. At a zero pivot with a nonzero Schur column, v* A v = -1. Instances: [[1,2],[2,1]] with v = (-2,1) gives -3; [[0,1],[1,0]] gives -1; [[1,1,0],[1,1,1],[0,1,1]] gives -1 with a lifted prefix; sigma_y with v = (i/2, 1) gives -1. Listed in the legacy claim map tfqm_pfprust_2026-11-11/linalg_homology-0.map.json as linalg_homology-0/ldlt-non-psd-witness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "63fe649f5795e6c59ac5d7ea38f462443c3d90a10cd9cee27224f88c34d2b659",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "ldl-negative-pivot-and-zero-pivot-witnesses",
+      "role": "primary",
+      "statement_sha256": "63fe649f5795e6c59ac5d7ea38f462443c3d90a10cd9cee27224f88c34d2b659",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "ldl-negative-pivot-and-zero-pivot-witnesses",
+      "role": "secondary",
+      "statement_sha256": "63fe649f5795e6c59ac5d7ea38f462443c3d90a10cd9cee27224f88c34d2b659",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The rational or Hermitian factorization emits a quadratic witness from a failed pivot or Schur column. The controls include lifted prefixes and an imaginary entry.",
+    "reviewed_statement_sha256": "63fe649f5795e6c59ac5d7ea38f462443c3d90a10cd9cee27224f88c34d2b659",
+    "slug": "ldl-negative-pivot-and-zero-pivot-witnesses",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LDL^T (Hermitian LDL*) without pivoting either completes (A is PSD and A = L D L*) or stops with a witness …"
+}

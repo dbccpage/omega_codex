@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13001::motivates_bridge::OWE-11001",
+  "edge_terms_docs": [],
+  "from_id": "DER-13001",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Distinct origins are counted; their statistical independence stays owed.",
+  "note_sha256": "a91c55dc060c42c76d3d1f3e56595f5bd47149e73c8d3f026f673c0937e5d96e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-11001"
+}

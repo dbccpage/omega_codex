@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-343::motivates_bridge::OWE-49",
+  "edge_terms_docs": [],
+  "from_id": "DER-343",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "integer phases with a positive full turn are 1 and -1; a carrier with a primitive root for larger n is owed.",
+  "note_sha256": "a3e6a36ad187d2d50665cbe0c206e291b506efb60201fac11c4f8780f83cec25",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-49"
+}

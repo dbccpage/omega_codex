@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "cc8199cbac8e835cac85a2bd4087ab2d66edd13a26334fa0781725020bacdcfc",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/blind_source_strong_control.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:blind_source_strong_control"
+    },
+    {
+      "content_sha256": "c2398ecc59c565731ccaaf9b650da2e1bc8e36779768e0c686bea455d962905c",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/blind_source.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "1b787e2ee987b9b4c3e1481d6a8d6554a55d1fb5ea159159800acb0c993d8d91",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/blind_source/strong_control.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "54a4c2e4b997e2cc959d7f4900b0b30ab59b281673e76b8a3108326b475ae062",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/bin/replay_ast06.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "45d6c694dd060ee90750137fa26fc9b80b340104039d561819e5c57e8de1c427",
+      "kind": "local_disk",
+      "path": "experiments/institutional_dark_age/AST03_AST06_FOLLOWUP.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00b6721a4657b111daeb99c5e6bfc4b3b458e1af1ec3f799f741ed114dc91005",
+      "kind": "local_disk",
+      "path": "experiments/institutional_dark_age/receipts/ast06_strong_comparison.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-AST06-PAIRED-SOURCE-CONTROL",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "ast06_shared_probe_fixture_terms"
+  ],
+  "id": "DER-10606",
+  "incoming_edge_ids": [
+    "EDGE::DER-10525::extends_to::DER-10606",
+    "EDGE::OWE-01::supplies_terms::DER-10606",
+    "EDGE::OWE-8040::supplies_terms::DER-10606"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the 27 synthetic submissions generated at seed 20261115, the warrant audit and the independently implemented source-checking verdict rule use the same trusted receipt registry and the same metered probe schedule per case. The warrant audit selects the schedule and the control reissues it. Both produce 3 supported, 12 refuted, 11 unresolved, and 1 scope or inconsistency refusal with 0 wrong decisions at 19 probe units each. Decision coverage matches in both the calibration and held-out splits. The fixture labels grade the decisions. The result applies to verdicts on these observations. Independently chosen schedules, probe acquisition outside the model, and attribution fall outside the comparison.",
+  "statement_sha256": "edf86aec22137d047461da67d6ca11cc5f16ca90e7b9a3cdfa17295f58a415d0",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "paired-source-checking-verdict-replay",
+      "role": "primary",
+      "statement_sha256": "edf86aec22137d047461da67d6ca11cc5f16ca90e7b9a3cdfa17295f58a415d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "paired-source-checking-verdict-replay",
+      "role": "secondary",
+      "statement_sha256": "edf86aec22137d047461da67d6ca11cc5f16ca90e7b9a3cdfa17295f58a415d0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Both verdict rules get the same metered observations and tie on coverage and probe cost for the 27-case fixture. Their independent decision rules share the audit-selected schedule.",
+    "reviewed_statement_sha256": "edf86aec22137d047461da67d6ca11cc5f16ca90e7b9a3cdfa17295f58a415d0",
+    "slug": "paired-source-checking-verdict-replay",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Source-checking policies tie on the 27-case shared-schedule replay"
+}

@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "PHASE-KERNELS-CAYLEY-INVERSE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-9504",
+  "incoming_edge_ids": [
+    "EDGE::DER-11507::motivates_bridge::OWE-9504",
+    "EDGE::DER-11513::extends_to::OWE-9504",
+    "EDGE::OWE-01::supplies_terms::OWE-9504"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-11513. OWED (milestone 5.6): DER-11507 takes the inverse of b = 1 + i h as a stated term and holds the Cayley and S-matrix results on any StarAlg. Owed: in Lean core, build n x n matrices over Q(i) with the conjugate transpose as a StarAlg, and show I + i H has a two-sided inverse for every self-adjoint H (for example: (I + i H) v = 0 gives v* v + i v* H v = 0 with both terms rational, so v = 0). Rust checks det(d I + i H) is nonzero on every self-adjoint 2 x 2 matrix over Z[i] with entries in -2..2 and d = 1..4 only.",
+  "statement_sha256": "aabb3c899e37d94345f28da1121cb4abc1a27fceaacbb2b70b4243da86d0ea85",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "constructive-rational-complex-self-adjoint-resolvent-inverse",
+      "role": "primary",
+      "statement_sha256": "aabb3c899e37d94345f28da1121cb4abc1a27fceaacbb2b70b4243da86d0ea85",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "constructive-rational-complex-self-adjoint-resolvent-inverse",
+      "role": "secondary",
+      "statement_sha256": "aabb3c899e37d94345f28da1121cb4abc1a27fceaacbb2b70b4243da86d0ea85",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "constructive-rational-complex-self-adjoint-resolvent-inverse",
+      "role": "secondary",
+      "statement_sha256": "aabb3c899e37d94345f28da1121cb4abc1a27fceaacbb2b70b4243da86d0ea85",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-11513",
+      "edge_note_sha256": "b2d5ef1f8e7b80d1d3def8d305291616f915dfb6ae7b29cdb08b153d143ca3bb",
+      "statement_sha256": "fc246faabc38259be78340ef9dd9e713c27b5e1f8b2555ba8877dd31f6700750"
+    },
+    "rationale": "The finite matrix kernel calculation and explicit inversion yield the stated two-sided inverse and Cayley identities.",
+    "reviewed_statement_sha256": "aabb3c899e37d94345f28da1121cb4abc1a27fceaacbb2b70b4243da86d0ea85",
+    "slug": "constructive-rational-complex-self-adjoint-resolvent-inverse",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For self-adjoint H over Q(i), I + i H is invertible, and n x n matrices over Q(i) meet the StarAlg terms"
+}

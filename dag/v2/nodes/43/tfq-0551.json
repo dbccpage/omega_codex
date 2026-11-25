@@ -1,0 +1,156 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Succession.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Succession",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_succession_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223",
+      "theorems": [
+        "append_assoc",
+        "duration_append",
+        "duration_potential",
+        "exact_duration_path_independent",
+        "constitutiveOrder_trans",
+        "constitutiveOrder_irrefl_of_m3",
+        "immediateSuccession_irrefl_of_m3",
+        "immediateSuccession_asymm_of_m3",
+        "constitutive_arrow_under_closed_witness_free_admission",
+        "chain_beta_succeeds_alpha",
+        "chain_gamma_succeeds_beta",
+        "chain_gamma_does_not_immediately_succeed_alpha",
+        "immediateSuccession_not_transitive_witness",
+        "chain_k11_rank_strictly_increases",
+        "chainPacket_m3",
+        "chain_alpha_constitutively_precedes_gamma",
+        "chain_constitutive_order_separates_immediate_succession"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "fe1d86c3319ec874a47d46e2f7819a107a5fa6d41ea461107c5d9b9f7b9994f7",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/succession_paths.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2adfd5a6ddd07dc8643c7e63928108881c7963bc8c43fa43eee82e81b9332831",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0551_wdp_duration_exactness_period_witness.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "467d8c57944172db791add2aa97916e6c11a78c5caeaf178f10c9af32549623e",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/chapters/ch07_duration_clocks.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-DURATION-EXACTNESS-PERIOD-WITNESS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0551",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0551",
+    "EDGE::TFQ-0550::derives::TFQ-0551"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0552"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0550"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/chapters/ch07_duration_clocks.rs",
+    "stage": "06_wdp",
+    "uuid": "15dfcca5-03d7-5e92-8e37-3d03d8729d14"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0551::derives::DER-343",
+    "EDGE::TFQ-0551::derives::DER-384",
+    "EDGE::TFQ-0551::derives::TFQ-0552"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Exact path duration is path-independent under a 0-cochain clock potential d0 t.",
+  "statement_sha256": "8ee3fd5b7e2aa92b8689fa7f055393f0e2d79f893a49623b71467bac07324e8a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "potential-duration-telescopes",
+      "role": "primary",
+      "statement_sha256": "8ee3fd5b7e2aa92b8689fa7f055393f0e2d79f893a49623b71467bac07324e8a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "potential-duration-telescopes",
+      "role": "secondary",
+      "statement_sha256": "8ee3fd5b7e2aa92b8689fa7f055393f0e2d79f893a49623b71467bac07324e8a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0550",
+      "statement_sha256": "72a869a8e8087479826ee15441206c4870018f154774fd7891dd6dbff56251ca"
+    },
+    "rationale": "Each edge has potential-difference duration. Summing telescopes to the endpoint difference and gives path independence for fixed endpoints.",
+    "reviewed_statement_sha256": "8ee3fd5b7e2aa92b8689fa7f055393f0e2d79f893a49623b71467bac07324e8a",
+    "slug": "potential-duration-telescopes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Duration Potential Exactness and Path Independence"
+}

@@ -1,0 +1,146 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FeedbackRecordReach.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FeedbackRecordReach",
+      "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_feedback_record_reach_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2c8e3a97175d4bcfd78e8691194292b3a2b4cf9b00d1dab7cef2e44cb19f75c6",
+      "theorems": [
+        "oneTerm16_mass",
+        "ara16_mass",
+        "oneTerm16_add",
+        "ara_remove",
+        "no_run_ara16_to_oneTerm16",
+        "has_term_criterion_fails16",
+        "one_way16",
+        "map_eq_self",
+        "glue_fresh",
+        "addTerm_identify",
+        "cycle2_term_route",
+        "cycle2_assert",
+        "cycle2_record",
+        "cycle2_term",
+        "cycle2_of_assertion",
+        "cycles16",
+        "unbounded_term",
+        "unbounded_assert",
+        "ara16_cycles",
+        "add_remove_ne16",
+        "term_cycle_route_needs_wf",
+        "step16_n_pos",
+        "step16_from_empty",
+        "reach16_from_term",
+        "reach16_from_empty",
+        "no_return_to_empty16",
+        "no_cycle_at_empty16",
+        "ofSt_wf_iff",
+        "results_ninth_iff16",
+        "results_pair16",
+        "results_pair16_instance"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cf9327707d57860040c90dca8a6540c5ab2412bbc841afd7dadcb18feb85a674",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_feedback_record_reach_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_feedback_record_reach_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "855c83b34d750e686c806c9972585e9a4640bdaa0389d3b1739155dca78135a6",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_145_feedback_record_reach.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "H3V-FEEDBACK-RECORD-REACH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-145",
+  "incoming_edge_ids": [
+    "EDGE::DER-144::derives::DER-145",
+    "EDGE::DER-70::extends_to::DER-145",
+    "EDGE::OWE-01::supplies_terms::DER-145",
+    "EDGE::OWE-04::supplies_terms::DER-145"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-145::derives::DER-16109",
+    "EDGE::DER-145::derives::DER-9350",
+    "EDGE::DER-145::motivates_bridge::OWE-26",
+    "EDGE::DER-145::motivates_bridge::OWE-35"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/FeedbackRecordReach.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Sixteenth/Reach.lean and State.lean; layer operational specification) on the state RSt of FeedbackRecordCost: the mass never falls along a run (cited from FeedbackRecordCost, aggregate analogue AdmissionCount.every_run_mass_monotone) and is used for one-way reachability: oneTerm16 reaches ara16 in one change and ara16 never reaches oneTerm16, while on the ninth state ara reaches the one-term state, so the has-a-term criterion fails (one_way16, has_term_criterion_fails16, no_run_ara16_to_oneTerm16). Every state with a term reaches itself in two changes (cycle2_term, by the assertion, record-only or add-term route; the add-term route cycle2_term_route needs well-formedness); a state with an assertion reaches itself in two changes by removing its head assertion and admitting the leftover (cycle2_assert, cycle2_of_assertion); so runs of length 2k + j exist for every k (cycles16, unbounded_term, unbounded_assert, ara16_cycles); add-then-remove is not a cycle (add_remove_ne16). The empty state has no cycle and is never returned to (no_cycle_at_empty16, no_return_to_empty16). The ninth's results are exactly the empty-record results (results_ninth_iff16), and any two lists of pairs on the same terms with any record on those terms make a result (results_pair16); that a state is a result iff well formed is result16_iff of FeedbackRecordCost. Negative fixtures: term_cycle_route_needs_wf (route only), no_cycle_at_empty16, add_remove_ne16. No minimum is stated. Admissions without a catalog key, named in the module: record as a list of pairs (reading C-R1), admission as a fourth kind of assertion addition, sum reading of identification on the record, relations as Rel, list order as data. Differences from the source: list carrier instead of Finset multiplicity maps; cycle2_assert stated for the head assertion with exact return, covering every state with an assertion; results_pair16 over pair lists; empty-state facts added. OPEN/OWED: reach16_admit_all, the exchange reachability results, the map to AdmissionCount totals.",
+  "statement_sha256": "bbc794c4e3f82c8ff7453b0892e7f288a85281d8b6ababb2c96b20eafc0d4c94",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "feedback-record-mass-and-one-way-reach",
+      "role": "primary",
+      "statement_sha256": "bbc794c4e3f82c8ff7453b0892e7f288a85281d8b6ababb2c96b20eafc0d4c94",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "feedback-record-mass-and-one-way-reach",
+      "role": "secondary",
+      "statement_sha256": "bbc794c4e3f82c8ff7453b0892e7f288a85281d8b6ababb2c96b20eafc0d4c94",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "feedback-record-mass-and-one-way-reach",
+      "role": "secondary",
+      "statement_sha256": "bbc794c4e3f82c8ff7453b0892e7f288a85281d8b6ababb2c96b20eafc0d4c94",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The mass invariant gives a one-way fixture. Other supplied runs show cycles and controls on admissible reversals.",
+    "reviewed_statement_sha256": "bbc794c4e3f82c8ff7453b0892e7f288a85281d8b6ababb2c96b20eafc0d4c94",
+    "slug": "feedback-record-mass-and-one-way-reach",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Feedback Record Reachability: One-Way Fixtures, Two-Change Cycles with Unbounded Runs, and Results Free of the Record"
+}

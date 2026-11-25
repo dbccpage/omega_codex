@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/CutFactorization.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.CutFactorization",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/CutFactorization.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "af859746404f1e0c88d4a864c87e1ce9793e92be99f478df33c7e0aef88e4514",
+      "theorems": [
+        "diagonal_shortcut_refuses_clean_boundary_factorization_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d576c11933fa90bd6ea4677648973590848d65d4d2482b7ac80af0c6ad58caa4",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02530DiagonalShortcutRefusal.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4293",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24293",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24293"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24293::extends_to::OWE-4293"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Using a diagonal shortcut forces factorizationRefused (an undecomposed diagonal trace is refused).",
+  "statement_sha256": "c86f2d126b21dd554ab7d7fe6d7eab8c527ee40119d8dc995de350992048fd5d",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "diagonal-shortcut-forces-factorization-refusal",
+      "role": "primary",
+      "statement_sha256": "c86f2d126b21dd554ab7d7fe6d7eab8c527ee40119d8dc995de350992048fd5d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "diagonal-shortcut-forces-factorization-refusal",
+      "role": "secondary",
+      "statement_sha256": "c86f2d126b21dd554ab7d7fe6d7eab8c527ee40119d8dc995de350992048fd5d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The encoded classifier refuses a trace with the diagonal shortcut flag.",
+    "reviewed_statement_sha256": "c86f2d126b21dd554ab7d7fe6d7eab8c527ee40119d8dc995de350992048fd5d",
+    "slug": "diagonal-shortcut-forces-factorization-refusal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Using a diagonal shortcut forces factorizationRefused (an undecomposed diagonal trace is refused)"
+}

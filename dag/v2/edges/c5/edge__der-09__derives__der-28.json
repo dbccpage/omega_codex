@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-09::derives::DER-28",
+  "edge_terms_docs": [],
+  "from_id": "DER-09",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "RetentionAndRefusal HWorld and WDPWorld semantics ground the singleton-view embedding embedHWorld into Represented.World",
+  "note_sha256": "c12ae31902b03284e952cd803fd1b9776de0ac96b2b883e585dc3abb02ac6f68",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-28"
+}

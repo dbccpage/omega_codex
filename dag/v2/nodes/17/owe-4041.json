@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3d62e786b0358d0617d2ef968d26df73e264250f81f5ee3ebc998944b8276c4e",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4041",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4041",
+  "incoming_edge_ids": [
+    "EDGE::DER-85::motivates_bridge::OWE-4041",
+    "EDGE::OWE-3000::supplies_terms::OWE-4041"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Upstream (R): spin-factor Jordan algebra trace form satisfies the parallelogram law; Euler four-square and Hopf/Bloch norm identities Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 spinFactor/euler rows. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b114ac28bbb35250377d0604f4c5590d494b1bb6640d409a90dd716a6a55dfab",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "spin-factor-trace-parallelogram-and-norm-identities",
+      "role": "primary",
+      "statement_sha256": "b114ac28bbb35250377d0604f4c5590d494b1bb6640d409a90dd716a6a55dfab",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "spin-factor-trace-parallelogram-and-norm-identities",
+      "role": "secondary",
+      "statement_sha256": "b114ac28bbb35250377d0604f4c5590d494b1bb6640d409a90dd716a6a55dfab",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "spin-factor-trace-parallelogram-and-norm-identities",
+      "role": "secondary",
+      "statement_sha256": "b114ac28bbb35250377d0604f4c5590d494b1bb6640d409a90dd716a6a55dfab",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The spin-factor trace form supplies the stated squared-norm parallelogram identity. The Euler and Hopf–Bloch computations are separate norm identities.",
+    "reviewed_statement_sha256": "b114ac28bbb35250377d0604f4c5590d494b1bb6640d409a90dd716a6a55dfab",
+    "slug": "spin-factor-trace-parallelogram-and-norm-identities",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Upstream (R): spin-factor Jordan algebra trace form satisfies the parallelogram law; Euler four-square and …"
+}

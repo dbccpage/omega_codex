@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3005",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3005",
+  "incoming_edge_ids": [
+    "EDGE::DER-16304::extends_to::OWE-3005",
+    "EDGE::DER-62::motivates_bridge::OWE-3005",
+    "EDGE::OWE-3000::supplies_terms::OWE-3005"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16304. Recovered claim (high value): d = 3 over Z[omega]: 4 mutually unbiased bases (12 stabilizer states) with |<u|v>|^2 = 1/3 across bases. Overlaps are exact: |sum_j omega^delta_j|^2 = a^2 - ab + b^2 with a = c0 - c2, b = c1 - c2. The discrete Wigner function (phase-point operators) is nonnegative on stabilizer states and on lines, Born = 3 sum W_rho W_E, it is Fourier covariant, and the magic state (1,1,-1) has W(0,0) = -1/9 and negativity 4/9. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_python-0.map.json as qm_python-0/qutrit-mubs-and-wigner; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7d4cf1f5694d9962ee381ff5a32ba5fdeec07d4e6526d53aeaacf50841b2a72c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "qutrit-stabilizer-bases-wigner-pairing-and-negative-sample",
+      "role": "primary",
+      "statement_sha256": "7d4cf1f5694d9962ee381ff5a32ba5fdeec07d4e6526d53aeaacf50841b2a72c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "qutrit-stabilizer-bases-wigner-pairing-and-negative-sample",
+      "role": "secondary",
+      "statement_sha256": "7d4cf1f5694d9962ee381ff5a32ba5fdeec07d4e6526d53aeaacf50841b2a72c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "qutrit-stabilizer-bases-wigner-pairing-and-negative-sample",
+      "role": "secondary",
+      "statement_sha256": "7d4cf1f5694d9962ee381ff5a32ba5fdeec07d4e6526d53aeaacf50841b2a72c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recovered Wigner calculation combines a Fourier law with the qutrit basis table. DER-16304 separates the negative mass two ninths from the absolute-mass excess four ninths.",
+    "reviewed_statement_sha256": "7d4cf1f5694d9962ee381ff5a32ba5fdeec07d4e6526d53aeaacf50841b2a72c",
+    "slug": "qutrit-stabilizer-bases-wigner-pairing-and-negative-sample",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "d = 3 over Z[omega]: 4 mutually unbiased bases (12 stabilizer states) with |<u|v>|^2 = 1/3 across bases"
+}

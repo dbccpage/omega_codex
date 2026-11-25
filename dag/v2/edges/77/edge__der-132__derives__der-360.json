@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-132::derives::DER-360",
+  "edge_terms_docs": [],
+  "from_id": "DER-132",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses typed walks and their transport.",
+  "note_sha256": "3f5bdaeb6062c4f80decef830ca948842d75372f2d97ebeeee30c13735087d26",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-360"
+}

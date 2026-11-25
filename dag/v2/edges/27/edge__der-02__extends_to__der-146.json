@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-02::extends_to::DER-146",
+  "edge_terms_docs": [],
+  "from_id": "DER-02",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Sits beside the merger algebra on two positions without importing it; adds the one-change restoration criterion for merging terms.",
+  "note_sha256": "d5ece6f4bfa05cb08fa04e2ddd89bb755520de8b4e551006ee93412739de31b8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-146"
+}

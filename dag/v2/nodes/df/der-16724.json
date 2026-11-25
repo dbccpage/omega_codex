@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/StreamingRecovery.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.StreamingRecovery",
+      "receipt_path": "dag/derivations/integration/next_thousand/StreamingRecovery.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "79c648d9b5ddc90acdd1d435ca5dd62b34c7bf9f9319ab2c9519095877ef39f3",
+      "theorems": [
+        "cptp_state_blindspot_vs_operator_residual_and_completion"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "FINITE-RECOVERY-16724",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16724",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::derives::DER-16724",
+    "EDGE::OWE-01::supplies_terms::DER-16724"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16724::extends_to::OWE-4123"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The registered theorem cptp_state_blindspot_vs_operator_residual_and_completion has the complete type of LGGR.LggrVIII, declaration LggrVIII.cptp_state_blindspot_vs_operator_residual_and_completion at lean4/LGGR/LggrVIII.lean line 3017. Quantifiers, fixed examples and numerical conventions are those in that declaration.",
+  "statement_sha256": "0114c925cd43f857d2f209aea89163622fcc3e6f75792d60f390758c40af7432",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "statewise-trace-blindness-and-operator-residual",
+      "role": "primary",
+      "statement_sha256": "0114c925cd43f857d2f209aea89163622fcc3e6f75792d60f390758c40af7432",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "statewise-trace-blindness-and-operator-residual",
+      "role": "secondary",
+      "statement_sha256": "0114c925cd43f857d2f209aea89163622fcc3e6f75792d60f390758c40af7432",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two-coordinate evaluator can have zero trace discrepancy on one input despite a nonzero residual. The completed fixture has zero residual.",
+    "reviewed_statement_sha256": "0114c925cd43f857d2f209aea89163622fcc3e6f75792d60f390758c40af7432",
+    "slug": "statewise-trace-blindness-and-operator-residual",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cptp state blindspot vs operator residual and completion"
+}

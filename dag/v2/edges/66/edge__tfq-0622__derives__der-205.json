@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0622::derives::DER-205",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0622",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ToricSyndromeCorrespondence and uses matrixRank, mulVec and dot for the F2 ranks and logical certificates; that module covers the L = 3 periodic lattice only, here five small cell surfaces including non-orientable ones.",
+  "note_sha256": "66b373bdcc15c6def1754921ab3b4b244d7ffc5d8cb0068233c37a433833b982",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-205"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44986::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44986",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Upgrades the LocalTableau machine reduction to strict 3-uniform linearity without settling OWE-51.",
+  "note_sha256": "0f47aa804d17f58bbc92c2b6cab34d7397a42be2ca607224824a22ebb6ed92f4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

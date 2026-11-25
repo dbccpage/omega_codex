@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-55::motivates_bridge::OWE-10",
+  "edge_terms_docs": [],
+  "from_id": "DER-55",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Exactness on Delta^4 and L1 strong duality on dDelta^3 ~= S^2 narrow OWE-10 to endogenous carrier emergence and continuum completion.",
+  "note_sha256": "f6ece7ae24a682aef244ccdd3cf709e48e0a033decaa2cb72f815a8ca467a645",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10"
+}

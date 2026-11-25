@@ -1,0 +1,170 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RungAutomorphismMeet.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RungAutomorphismMeet",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_rung_automorphism_meet_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5fa683e80e5346694b300877958adf34662368c5dac17d416bc629aa495792db",
+      "theorems": [
+        "mem_addInst",
+        "mem_addRule",
+        "mem_addReq",
+        "addInst_of_step",
+        "addRule_of_step",
+        "addReq_of_step",
+        "sameMaps_agrees",
+        "inst_back",
+        "req_back",
+        "inst_img_agree",
+        "req_img_agree",
+        "inst_agrees_fix",
+        "rule_agrees_fix",
+        "req_agrees_fix",
+        "inst_meet",
+        "rule_meet",
+        "req_meet",
+        "inst_lost_of_moved",
+        "rule_lost_of_moved",
+        "req_lost_of_moved",
+        "inst_meet_after",
+        "rule_meet_after",
+        "req_meet_after",
+        "inst_meet_after_of_wf",
+        "rule_meet_after_of_wf",
+        "req_meet_after_of_wf",
+        "inst_gained_of_moved",
+        "rule_gained_of_moved",
+        "req_gained_of_moved",
+        "oneOrbit_fixer",
+        "supply_keeps",
+        "extFix_lt",
+        "extFix_ge",
+        "extFix_range",
+        "extFix_inv",
+        "datum_lift",
+        "form_lift",
+        "form_hyp_of_formlt",
+        "form_hyp_of_arity",
+        "datum_lift_of_wf",
+        "form_lift_of_wf",
+        "oneOrbit_datum_lift",
+        "inst_loss",
+        "inst_gain",
+        "rule_loss",
+        "rule_gain",
+        "req_loss",
+        "req_gain",
+        "kinds_move_both_ways",
+        "meets_applied",
+        "inst_meet_needs_new",
+        "rule_meet_needs_new",
+        "req_meet_needs_new",
+        "inst_meet_needs_ok",
+        "rule_meet_needs_ok",
+        "req_meet_needs_ok",
+        "inst_after_needs_wf",
+        "rule_after_needs_wf",
+        "req_after_needs_wf",
+        "datum_lift_needs_wf",
+        "form_lift_needs_wf",
+        "datum_lift_needs_reqs2",
+        "datum_lift_needs_reqs1",
+        "inst_after_needs_formlt",
+        "req_after_needs_sorted",
+        "inst_meet_needs_hf",
+        "req_meet_needs_sorted"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "32338f91303fca434b122eef1a6b1d13ce740fb9c4353b6aed752fa18951b23f",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_rung_automorphism_meet_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_rung_automorphism_meet_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "L57-RUNG-AUTOMORPHISM-MEET-ADDING-EVENTS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-141",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::derives::DER-141",
+    "EDGE::DER-135::derives::DER-141",
+    "EDGE::DER-72::extends_to::DER-141",
+    "EDGE::OWE-01::supplies_terms::DER-141",
+    "EDGE::OWE-04::supplies_terms::DER-141"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-141::extends_to::DER-31678",
+    "EDGE::DER-141::motivates_bridge::OWE-3678",
+    "EDGE::DER-141::motivates_bridge::OWE-3679",
+    "EDGE::DER-141::motivates_bridge::OWE-3680",
+    "EDGE::DER-141::motivates_bridge::OWE-6301"
+  ],
+  "research_map_refs": [
+    "N12",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/RungAutomorphismMeet.lean (core-only reconstruction of 19L57G1@217130a:research/second_symmetry/lean/SecondSymmetry/IsoKernel.lean, Aut.lean, Grow.lean, Meet.lean, Witness.lean; layer formal distinction): an automorphism is a value of RungIso.Iso r r; it fixes an instance e when its image is e, a rule f when fmap f = f, a requirement q when its sorted image is q. A supply step returns the regime (supply_keeps). For a regime whose instance arguments and requirement components are admitted (datum_lift) or whose instances have a form in range or no arguments (form_lift), every automorphism has an agreeing extension, fixing the new index, to the regime after admitDatum and after admitForm (datum_lift, form_lift), so these two kinds lose none, and an orbit of admitted data persists after admitDatum (oneOrbit_datum_lift). For a new instance, rule or requirement with admitted form and arguments, an automorphism survives into the regime after (same four maps) exactly when it fixes the element (inst_meet, rule_meet, req_meet); for a regime before whose listed elements of that kind have admitted indices (one or two clauses per kind; _of_wf corollaries for wf r), an automorphism of the regime after fixes the element exactly when its four maps are those of an automorphism before (inst_meet_after, rule_meet_after, req_meet_after); both rest on cores stating that agreement on the admitted data and forms forces both to fix the element (inst_agrees_fix, rule_agrees_fix, req_agrees_fix), and a fixer keeps orbits (oneOrbit_fixer). Six witnesses on well-formed regimes with a new admitted element: for each adding kind one regime where an automorphism has no agreeing automorphism after (lost) and one where an automorphism after has no agreeing automorphism before (gained) (inst_loss, inst_gain, rule_loss, rule_gain, req_loss, req_gain, kinds_move_both_ways); the six meet statements apply to the loss regimes (meets_applied). WdpBatch10.rung5_symmetry_step_law_and_both_ways_witness covers admitInst by an S3 count and is cited, not restated. Negative fixtures: not already admitted (inst_meet_needs_new, rule_meet_needs_new, req_meet_needs_new), admitted form and arguments (inst_meet_needs_ok, rule_meet_needs_ok, req_meet_needs_ok), the clauses read by the after direction (inst_after_needs_wf, inst_after_needs_formlt, rule_after_needs_wf, req_after_needs_wf, req_after_needs_sorted, req_meet_needs_sorted, inst_meet_needs_hf) and by the lifts (datum_lift_needs_wf, datum_lift_needs_reqs1, datum_lift_needs_reqs2, form_lift_needs_wf). Minima: none stated, no count of automorphisms. Admissions without a catalog key, named in the module: chosen carrier RungRegime, DecidableEq through insertNew, supplied Iso values, the three fixing equations as readout, survival as equal maps and agreement as equal maps on admitted ranges. Differences from the source: Iso and sortPair cited from RungIso; two iff statements per kind and agreement cores in place of three one-direction facts; loss and gain use agreement on admitted ranges (stronger than equal maps); supply_keeps is true by the step; lifts are stated on stepRung. OPEN/OWED: counts of automorphisms, composition along a history.",
+  "statement_sha256": "0b8d10adc7c8575f786018c7f7c4c73da427427114cff747fa8ed3363295bdb2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "surviving-regime-automorphisms-as-fixer-meet",
+      "role": "primary",
+      "statement_sha256": "0b8d10adc7c8575f786018c7f7c4c73da427427114cff747fa8ed3363295bdb2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "surviving-regime-automorphisms-as-fixer-meet",
+      "role": "secondary",
+      "statement_sha256": "0b8d10adc7c8575f786018c7f7c4c73da427427114cff747fa8ed3363295bdb2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Preservation of the added instance, rule or requirement imposes the corresponding fixer condition on old automorphisms under the stated well-formedness terms.",
+    "reviewed_statement_sha256": "0b8d10adc7c8575f786018c7f7c4c73da427427114cff747fa8ed3363295bdb2",
+    "slug": "surviving-regime-automorphisms-as-fixer-meet",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Which Automorphisms of a Rung Regime Survive an Adding Event: Fixer Meet for Instances, Rules and Requirements, Datum and Form Lifts, and Six Loss and Gain Witnesses"
+}

@@ -1,0 +1,153 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProfilePreorderAndGenerator.lean",
+      "kind": "lean_decl",
+      "module": "ProfilePreorderAndGenerator",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+      "theorems": [
+        "graphProfileD_obstruction_of_ge",
+        "graphProfileD_inj_of_le",
+        "graphProfileD_separates_all_iff",
+        "adaptiveRadius_reflState_bound",
+        "adaptive_radius_retains_full_separation_all_rounds",
+        "pigeonhole_inj_le",
+        "multi_round_memory_capacity_lower_bound",
+        "multi_round_memory_collision_of_lt_pow2"
+      ]
+    },
+    {
+      "bound_sha256": "6f3ecb4fc73f80b1c9b02c03c3a3106fcc40507f75b2ca9a6a163ffcb3d71fa4",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:profile_preorder_and_generator_models"
+    },
+    {
+      "bound_sha256": "5f8dfb4247e6dc2bab46a8d7be12ec7e2b1882b136c076be7f01d042b7e1d679",
+      "crate": "checks_g06",
+      "file": "code/rust/src/checks/checks_g06/tests/test_profile_preorder_and_generator.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_profile_preorder_and_generator"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "d0c5e4b78f1ae7b899ae651ded7027f56152d9f8602dbaf2fc2694d3262ff043",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/window_capacity.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d676ed2551613dd15070ecf55229d0b9635ff002b75617dcccdaef8d4c4d0278",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_26_slice_xi_multi_round_capacity_scaling_and_adaptive_horizon.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SLICE-XI-MULTI-ROUND-CAPACITY-SCALING-AND-ADAPTIVE-HORIZON",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-26",
+  "incoming_edge_ids": [
+    "EDGE::DER-03::derives::DER-26",
+    "EDGE::DER-06::derives::DER-26",
+    "EDGE::DER-21::derives::DER-26",
+    "EDGE::OWE-01::supplies_terms::DER-26",
+    "EDGE::OWE-04::supplies_terms::DER-26"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26::derives::DER-100",
+    "EDGE::DER-26::derives::DER-154",
+    "EDGE::DER-26::derives::DER-184",
+    "EDGE::DER-26::derives::DER-209",
+    "EDGE::DER-26::derives::DER-23",
+    "EDGE::DER-26::derives::DER-34",
+    "EDGE::DER-26::derives::DER-56",
+    "EDGE::DER-26::extends_to::DER-10508",
+    "EDGE::DER-26::extends_to::DER-152",
+    "EDGE::DER-26::extends_to::DER-31701",
+    "EDGE::DER-26::motivates_bridge::OWE-13",
+    "EDGE::DER-26::motivates_bridge::OWE-3618",
+    "EDGE::DER-26::motivates_bridge::OWE-3701"
+  ],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Along the reflective chain reflState n on {0, ..., n}, the bidirectional radius-d endpoint-distance profile graphProfileD n i d = (backwardHit i d, forwardHit n i d) exhibits deep-interior collision at d + 1 != d + 2 whenever n >= 2 * d + 3 (graphProfileD_obstruction_of_ge) and is injective on {0, ..., n} whenever n <= 2 * d + 2 (graphProfileD_inj_of_le), yielding the exact iff threshold graphProfileD_separates_all_iff (separation of all pairs i, j <= n holds iff n <= 2 * d + 2). Reading the internal tag store length directly via adaptiveRadius s = s.tags.length / 2 without external round parameters satisfies n <= 2 * adaptiveRadius (reflState n) + 2 (adaptiveRadius_reflState_bound) and retains full pairwise separation at every round n (adaptive_radius_retains_full_separation_all_rounds). For general multi-round binary history retention, the constructive finite pigeonhole theorem (compressBelow, pigeonhole_inj_le) establishes that any encoder separating all 2^k histories of length k within a memory carrier of size mCard requires 2^k <= mCard (multi_round_memory_capacity_lower_bound), with mandatory collision whenever mCard < 2^k (multi_round_memory_collision_of_lt_pow2).",
+  "statement_sha256": "5c5753d66b46c20c9ba437e6ab1aa8d1f4cc0dba1b33c303f0158cc61ac0e1ec",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "radius-threshold-for-chain-profile-separation",
+      "role": "primary",
+      "statement_sha256": "5c5753d66b46c20c9ba437e6ab1aa8d1f4cc0dba1b33c303f0158cc61ac0e1ec",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "radius-threshold-for-chain-profile-separation",
+      "role": "secondary",
+      "statement_sha256": "5c5753d66b46c20c9ba437e6ab1aa8d1f4cc0dba1b33c303f0158cc61ac0e1ec",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "radius-threshold-for-chain-profile-separation",
+      "role": "secondary",
+      "statement_sha256": "5c5753d66b46c20c9ba437e6ab1aa8d1f4cc0dba1b33c303f0158cc61ac0e1ec",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Endpoint-distance profiles separate the vertices precisely at the stated radius threshold. The tag list supplies the adaptive radius in the defined chain.",
+    "reviewed_statement_sha256": "5c5753d66b46c20c9ba437e6ab1aa8d1f4cc0dba1b33c303f0158cc61ac0e1ec",
+    "slug": "radius-threshold-for-chain-profile-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact Radius-d Separation Threshold, Endogenous Tag-Count Adaptive Horizon, and 2^k Memory Capacity Scaling (N22)"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10553::extends_to::DER-10578",
+  "edge_terms_docs": [],
+  "from_id": "DER-10553",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the context-graph theorems beside the coboundary numerals at DER-10553.",
+  "note_sha256": "26503eb013645d016b5840f89a8de2aed3618e04a1119aa0fe91e988f9efe8fc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10578"
+}

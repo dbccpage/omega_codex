@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44984::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44984",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Separates SupportDeriv from CountDeriv and establishes all-length chain vs bounded-degree graph reversal defect barriers without settling OWE-51.",
+  "note_sha256": "4810c2fa70b737995a2226a4f9237d1b10880b667b672b3462c956e0932f5da5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

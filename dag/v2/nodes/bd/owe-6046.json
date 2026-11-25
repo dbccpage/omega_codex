@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6046",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6046",
+  "incoming_edge_ids": [
+    "EDGE::DER-215::motivates_bridge::OWE-6046",
+    "EDGE::OWE-3000::supplies_terms::OWE-6046"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Same 8 raw K4 traces under strict vs historical zero-fill policy: Llama baseline terminal Phi1 8 vs 5; Llama scratchpad zero state preserves vs loses shared edges. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreation_design.md:K4 table. Listed in the legacy claim map legacy_2026-11-10/PFP-21.map.json as PFP-21/k4-zero-fill-readout-policy; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a7982444bdc41fa0e8f01a18da059cefb7a4092b3c9fef1de913369f4773e089",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "k4-trace-strict-and-zero-fill-readout-comparison",
+      "role": "primary",
+      "statement_sha256": "a7982444bdc41fa0e8f01a18da059cefb7a4092b3c9fef1de913369f4773e089",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "k4-trace-strict-and-zero-fill-readout-comparison",
+      "role": "secondary",
+      "statement_sha256": "a7982444bdc41fa0e8f01a18da059cefb7a4092b3c9fef1de913369f4773e089",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The same eight traces yield different residual scores and edge records under the two readout policies.",
+    "reviewed_statement_sha256": "a7982444bdc41fa0e8f01a18da059cefb7a4092b3c9fef1de913369f4773e089",
+    "slug": "k4-trace-strict-and-zero-fill-readout-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Same 8 raw K4 traces under strict vs historical zero-fill policy: Llama baseline terminal Phi1 8 vs 5; …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12600::extends_to::IMG-02",
+  "edge_terms_docs": [],
+  "from_id": "DER-12600",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "A checked group of frame maps that keep the supplied cone; the observer functor and clock synchronization stay open.",
+  "note_sha256": "f1fe42becacef73a23ff039eea3b1392309a8ca335685579f8754abbf5017c0b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-02"
+}

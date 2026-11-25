@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "a66d0467afddedede2ad891fec71b2f4fa19a65dfc5fb1c2b8353bcdbd1ab35f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_3.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4721",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4721",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4721"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4721::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Regenerated 648 quadratic equations in 320 real coordinates for three d=6 Hadamard matrices and transitions (moduli, Gram - 6I, core minus product, core moduli - 6); 42 rows empty (23 gauge moduli + 19 Gram rows). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_3.md (sha256 a66d0467afdd), mub6_balanced_table_replay.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4392a929511c09bf17820792d56edca8b8c9f8c9b9d124da88803425657f5fd2",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "dimension-six-balanced-table-quadratic-equation-regeneration",
+      "role": "primary",
+      "statement_sha256": "4392a929511c09bf17820792d56edca8b8c9f8c9b9d124da88803425657f5fd2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "dimension-six-balanced-table-quadratic-equation-regeneration",
+      "role": "secondary",
+      "statement_sha256": "4392a929511c09bf17820792d56edca8b8c9f8c9b9d124da88803425657f5fd2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "dimension-six-balanced-table-quadratic-equation-regeneration",
+      "role": "secondary",
+      "statement_sha256": "4392a929511c09bf17820792d56edca8b8c9f8c9b9d124da88803425657f5fd2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reported 648 rows describe three gauge-fixed Hadamards and transition moduli in 320 real coordinates. The 42 empty rows are split into the stated groups.",
+    "reviewed_statement_sha256": "4392a929511c09bf17820792d56edca8b8c9f8c9b9d124da88803425657f5fd2",
+    "slug": "dimension-six-balanced-table-quadratic-equation-regeneration",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Regenerated 648 quadratic equations in 320 real coordinates for three d=6 Hadamard matrices and …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::IMG-04::extends_to::IMG-05",
+  "edge_terms_docs": [],
+  "from_id": "IMG-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Finite quantum state spaces extend to composite tensor products and MUBs.",
+  "note_sha256": "381b7b151ec37ed7cfd7e376d8e01f9272e0a38c970d5e1a75d59531a6f3c9bd",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-05"
+}

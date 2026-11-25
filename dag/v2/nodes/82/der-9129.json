@@ -1,0 +1,152 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/ExpertAggregation.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ExpertAggregation",
+      "receipt_path": "dag/derivations/09_information/der_9129/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cf767dd72d4a8b7f2224cfc3efedd18292b5a6f5ca53553d5f82007e3985416e",
+      "theorems": [
+        "hard_empty",
+        "hard_iff_all",
+        "hard_refusal",
+        "accepted_mass_nonnegative",
+        "accepted_mass_le_total",
+        "score_nonnegative",
+        "score_le_one",
+        "all_accept_mass",
+        "all_accept_score",
+        "hard_accept_implies_vote",
+        "zero_threshold_accepts_supported",
+        "total_weight_scaled",
+        "accepted_mass_scaled",
+        "score_scaled",
+        "false_accept_monotone",
+        "false_reject_antitone",
+        "expert_false_accept_bound",
+        "expert_false_reject_bound",
+        "source_asymmetric_disagreement",
+        "negative_truth_prefers_hard",
+        "positive_truth_prefers_vote",
+        "zero_weights_break_acceptance_inclusion",
+        "threshold_above_one_breaks_acceptance_inclusion",
+        "zero_weight_refusal_is_ignored_by_vote"
+      ]
+    },
+    {
+      "bound_sha256": "b959c3791577703de4154f47e292d21d57163941f95d5af08d9297a1e4633226",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_expert_aggregation.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_expert_aggregation"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "50de9c2e320bd1bac73a7e7dc4d6acca8c871c01f323101edba0163e88cf277e",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g09/src/expert_aggregation.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "bb15f9272ff637668d901556cc9ea014f1462759bbe5c0451906406939cf6302",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9129_lggr_i_f5_expert_aggregation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b83d5f58965fcbfa774e643318814f0ec638c6ece6c4ff84ddc782754cfb5f86",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9129/evidence/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6ef930da6afd50ac7651e5dd631324d585a77db37deaa3047ccd619f9b351a86",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9129/evidence/validation.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0ee05d7dc6bd071e511e2d44cc80925f172d955537dd8890ec5a153c21df7b14",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/Der9129/Evidence/ExpertOracle.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "LGGR-F5-EXPERT-AGGREGATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9129",
+  "incoming_edge_ids": [
+    "EDGE::DER-9123::derives::DER-9129",
+    "EDGE::DER-9124::derives::DER-9129",
+    "EDGE::DER-9128::derives::DER-9129",
+    "EDGE::OWE-01::supplies_terms::DER-9129"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9129::derives::DER-9131"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The published F5 statement remains engineering positioning. For the actual binary decision helpers, arbitrary finite reports with nonnegative weights and positive total over a supplied decidably ordered field have score in [0,1]; all-hard-accept implies weighted-vote accept for threshold at most one. Consequently hard conjunction has no more false accepts and no fewer false rejects than the vote on any finite labeled sample with those premises. Positive common weight scaling preserves exact score. The same asymmetric source reports with opposite truth labels give strict opposite total-error preferences, excluding uniform accuracy dominance. Twenty-four Lean declarations reuse finite sum/scaling lemmas and Lean core countP monotonicity. Rust preserves exact verdict types, validation order, empty/zero-total distinctions and inclusive threshold; its bounded census agrees with actual Lean on 7770 cases. This is neither an empirical superiority claim nor a comparison theorem for normalized PoE distribution ranking. No LGGR deletion is authorized.",
+  "statement_sha256": "d3d0e374268cb8e02be7e57cbdcc96dcd3cd6d360914ad473fb887583ffaf3dd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "hard-conjunction-and-weighted-vote-error-count-bounds",
+      "role": "primary",
+      "statement_sha256": "d3d0e374268cb8e02be7e57cbdcc96dcd3cd6d360914ad473fb887583ffaf3dd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "hard-conjunction-and-weighted-vote-error-count-bounds",
+      "role": "secondary",
+      "statement_sha256": "d3d0e374268cb8e02be7e57cbdcc96dcd3cd6d360914ad473fb887583ffaf3dd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "hard-conjunction-and-weighted-vote-error-count-bounds",
+      "role": "secondary",
+      "statement_sha256": "d3d0e374268cb8e02be7e57cbdcc96dcd3cd6d360914ad473fb887583ffaf3dd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On a finite labelled sample, hard acceptance implies weighted acceptance under the weight and threshold terms. Opposite truth labels reverse the strict total-error preference in the stated fixture.",
+    "reviewed_statement_sha256": "d3d0e374268cb8e02be7e57cbdcc96dcd3cd6d360914ad473fb887583ffaf3dd",
+    "slug": "hard-conjunction-and-weighted-vote-error-count-bounds",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR F5 companion: hard conjunction and weighted-vote error tradeoff"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d5db5dfdb6b00a2279ab97d03e67a9bdf9e16dd4a476edbc05b202148513ce62",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3304",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3304",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-3304",
+    "EDGE::OWE-3000::supplies_terms::OWE-3304"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Closed-nonexact condition countermodel: hollow triangle tau=(1,-1,0), z=(1,0,0) Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), refuted rows. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6880121b9381ffd1757924ec94f2d929602d4cf85cecd681db88cb1a77f37218",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "hollow-triangle-closed-nonexact-condition-countermodel",
+      "role": "primary",
+      "statement_sha256": "6880121b9381ffd1757924ec94f2d929602d4cf85cecd681db88cb1a77f37218",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "hollow-triangle-closed-nonexact-condition-countermodel",
+      "role": "secondary",
+      "statement_sha256": "6880121b9381ffd1757924ec94f2d929602d4cf85cecd681db88cb1a77f37218",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The paired cochains in the hollow-triangle fixture separate closure, exactness and the tested condition on a complex without a filled face.",
+    "reviewed_statement_sha256": "6880121b9381ffd1757924ec94f2d929602d4cf85cecd681db88cb1a77f37218",
+    "slug": "hollow-triangle-closed-nonexact-condition-countermodel",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Closed-nonexact condition countermodel: hollow triangle tau=(1,-1,0), z=(1,0,0)"
+}

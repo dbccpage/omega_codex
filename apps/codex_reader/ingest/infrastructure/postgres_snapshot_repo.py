@@ -108,9 +108,10 @@ class PostgresSnapshotRepository:
             """
             INSERT INTO codex_reader.snapshots (
                 git_revision, claim_map_revision, preferred_path_rule, is_published,
-                node_count, edge_count, file_count, blob_uploaded_count, blob_omitted_count
+                node_count, edge_count, file_count, blob_uploaded_count, blob_omitted_count,
+                dag_schema_version
             )
-            VALUES (%s, %s, %s, FALSE, %s, %s, %s, %s, %s)
+            VALUES (%s, %s, %s, FALSE, %s, %s, %s, %s, %s, %s)
             RETURNING snapshot_id
             """,
             (
@@ -122,6 +123,7 @@ class PostgresSnapshotRepository:
                 len(bundle.files),
                 uploaded_cnt,
                 omitted_cnt,
+                bundle.dag_schema_version,
             ),
         )
         row = cur.fetchone()
@@ -140,9 +142,11 @@ class PostgresSnapshotRepository:
             INSERT INTO codex_reader.claims (
                 snapshot_id, id, code, title, statement, bucket, status_detail,
                 status_category, is_open_obligation, layer, place,
-                holds_on, defines_terms, statement_sha256, metadata
+                holds_on, defines_terms, statement_sha256, metadata,
+                gate_status, revision, gate_receipt_sha256, primary_subject_key,
+                primary_subject_code, taxonomy_review, outgoing_edge_ids, incoming_edge_ids
             )
-            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s::jsonb)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s::jsonb, %s, %s, %s, %s, %s, %s::jsonb, %s, %s)
             """,
             [
                 (
@@ -161,6 +165,14 @@ class PostgresSnapshotRepository:
                     list(c.defines_terms),
                     c.statement_sha256,
                     json.dumps(c.metadata, ensure_ascii=False),
+                    c.gate_status,
+                    c.revision,
+                    c.gate_receipt_sha256,
+                    c.primary_subject_key,
+                    c.primary_subject_code,
+                    json.dumps(c.taxonomy_review, ensure_ascii=False) if c.taxonomy_review else None,
+                    list(c.outgoing_edge_ids),
+                    list(c.incoming_edge_ids),
                 )
                 for c in bundle.claims
             ],
@@ -216,12 +228,16 @@ class PostgresSnapshotRepository:
             """
             INSERT INTO codex_reader.blobs (
                 git_blob, byte_size, content_type, storage_key,
-                body_omitted, head_excerpt, head_excerpt_lines
+                body_omitted, head_excerpt, head_excerpt_lines,
+                is_truncated, storage_object_sha256, cas_provider
             )
-            VALUES (%s, %s, %s, %s, %s, %s, %s)
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
             ON CONFLICT (git_blob) DO UPDATE SET
                 storage_key = EXCLUDED.storage_key,
                 body_omitted = EXCLUDED.body_omitted,
+                is_truncated = EXCLUDED.is_truncated,
+                storage_object_sha256 = COALESCE(EXCLUDED.storage_object_sha256, codex_reader.blobs.storage_object_sha256),
+                cas_provider = EXCLUDED.cas_provider,
                 head_excerpt = COALESCE(EXCLUDED.head_excerpt, codex_reader.blobs.head_excerpt),
                 head_excerpt_lines = GREATEST(EXCLUDED.head_excerpt_lines, codex_reader.blobs.head_excerpt_lines)
             """,
@@ -234,6 +250,9 @@ class PostgresSnapshotRepository:
                     b.body_omitted,
                     b.head_excerpt,
                     b.head_excerpt_lines,
+                    b.is_truncated,
+                    b.storage_object_sha256,
+                    b.cas_provider,
                 )
                 for b in bundle.blobs
             ],
@@ -537,6 +556,173 @@ class PostgresSnapshotRepository:
                 (snapshot_id, "atlas_readme", bundle.atlas_readme_markdown),
             ],
         )
+
+        if bundle.subject_systems:
+            cur.executemany(
+                """
+                INSERT INTO codex_reader.subject_systems (
+                    snapshot_id, system, domain, label, url, code_pattern,
+                    cross_domain_default_edge, verifier_adapter
+                )
+                VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
+                """,
+                [
+                    (
+                        snapshot_id,
+                        ss.system,
+                        ss.domain,
+                        ss.label,
+                        ss.url,
+                        ss.code_pattern,
+                        ss.cross_domain_default_edge,
+                        ss.verifier_adapter,
+                    )
+                    for ss in bundle.subject_systems
+                ],
+            )
+
+        if bundle.claim_subjects:
+            cur.executemany(
+                """
+                INSERT INTO codex_reader.claim_subjects (
+                    snapshot_id, claim_id, subject_role, subject_system,
+                    subject_code, subject_key, subject_label, review_slug, statement_sha256
+                )
+                VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
+                ON CONFLICT DO NOTHING
+                """,
+                [
+                    (
+                        snapshot_id,
+                        cs.claim_id,
+                        cs.subject_role,
+                        cs.subject_system,
+                        cs.subject_code,
+                        cs.subject_key,
+                        cs.subject_label,
+                        cs.review_slug,
+                        cs.statement_sha256,
+                    )
+                    for cs in bundle.claim_subjects
+                ],
+            )
+
+        if bundle.edges_v2:
+            cur.executemany(
+                """
+                INSERT INTO codex_reader.edge_transitions (
+                    snapshot_id, edge_id, from_id, to_id, kind, is_deductive,
+                    premise_group_ids, terms_applied, gate_status, gate_receipt_sha256,
+                    note, note_sha256
+                )
+                VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+                """,
+                [
+                    (
+                        snapshot_id,
+                        ev2.edge_id,
+                        ev2.from_id,
+                        ev2.to_id,
+                        ev2.kind,
+                        ev2.is_deductive,
+                        list(ev2.premise_group_ids),
+                        list(ev2.terms_applied),
+                        ev2.gate_status,
+                        ev2.gate_receipt_sha256,
+                        ev2.note,
+                        ev2.note_sha256,
+                    )
+                    for ev2 in bundle.edges_v2
+                ],
+            )
+
+        if bundle.edge_terms_docs:
+            cur.executemany(
+                """
+                INSERT INTO codex_reader.edge_terms_docs (
+                    snapshot_id, edge_id, doc_ordinal, doc_id, title, rule_ids,
+                    terms_applied, rationale, countermodels_and_excluded_scope,
+                    witness_locators, approval_status, doc_sha256, reviewer_ref
+                )
+                VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s::jsonb, %s, %s, %s)
+                """,
+                [
+                    (
+                        snapshot_id,
+                        td.edge_id,
+                        td.doc_ordinal,
+                        td.doc_id,
+                        td.title,
+                        list(td.rule_ids),
+                        list(td.terms_applied),
+                        td.rationale,
+                        list(td.countermodels_and_excluded_scope),
+                        json.dumps(list(td.witness_locators), ensure_ascii=False),
+                        td.approval_status,
+                        td.doc_sha256,
+                        td.reviewer_ref,
+                    )
+                    for td in bundle.edge_terms_docs
+                ],
+            )
+
+        if bundle.artifact_locators:
+            cur.executemany(
+                """
+                INSERT INTO codex_reader.artifact_locators (
+                    snapshot_id, owner_kind, owner_id, locator_ordinal, kind, role,
+                    target_ref, content_sha256, health_status, byte_size, is_truncated,
+                    body_omitted, head_excerpt, storage_object_sha256, locator_json
+                )
+                VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s::jsonb)
+                """,
+                [
+                    (
+                        snapshot_id,
+                        loc.owner_kind,
+                        loc.owner_id,
+                        loc.locator_ordinal,
+                        loc.kind,
+                        loc.role,
+                        loc.target_ref,
+                        loc.content_sha256,
+                        loc.health_status.value,
+                        loc.byte_size,
+                        loc.is_truncated,
+                        loc.body_omitted,
+                        loc.head_excerpt,
+                        loc.storage_object_sha256,
+                        json.dumps(loc.locator_json, ensure_ascii=False),
+                    )
+                    for loc in bundle.artifact_locators
+                ],
+            )
+
+        if bundle.gate_receipts:
+            cur.executemany(
+                """
+                INSERT INTO codex_reader.gate_receipts (
+                    snapshot_id, receipt_sha256, target_id, target_kind, mode,
+                    status, checks, summary, evaluated_at_utc
+                )
+                VALUES (%s, %s, %s, %s, %s, %s, %s::jsonb, %s::jsonb, %s)
+                ON CONFLICT DO NOTHING
+                """,
+                [
+                    (
+                        snapshot_id,
+                        gr.receipt_sha256,
+                        gr.target_id,
+                        gr.target_kind,
+                        gr.mode,
+                        gr.status,
+                        json.dumps(list(gr.checks), ensure_ascii=False),
+                        json.dumps(gr.summary, ensure_ascii=False),
+                        gr.evaluated_at_utc,
+                    )
+                    for gr in bundle.gate_receipts
+                ],
+            )
 
         # Atomically flip published pointer inside the same transaction
         cur.execute(

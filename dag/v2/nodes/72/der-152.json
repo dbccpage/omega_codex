@@ -1,0 +1,160 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/AdaptiveQueryBudget.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.AdaptiveQueryBudget",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_adaptive_query_budget_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "702bff4645863e9d99c92a0be71379497d96a2640cad1d40f96802d2990cedb4",
+      "theorems": [
+        "possible_iff_bounded_plan",
+        "rejected_budget_excludes_plan",
+        "actual_world_retained",
+        "valid_reaches_leaf",
+        "leaf_sound",
+        "single_member_unique",
+        "leaf_identifies",
+        "fixture_two_queries_suffice",
+        "fixture_one_query_insufficient",
+        "adaptive_minimum_two",
+        "fixture_every_fixed_pair_collides",
+        "fixture_fixed_three_identify",
+        "panel_within_pair_fails",
+        "panel_three_identifies",
+        "fixed_panel_minimum_three",
+        "fixture_empty_allowed_refuses",
+        "fixture_restricted_allowed_refuses"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "28f1029a82edce32db8fc72cc868545b5b8cbeac8bbb0e5a4d29c37c13b77182",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_adaptive_query_budget_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_adaptive_query_budget_mutations"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "09e6a87d6413e8ed2b64713a865bf2cd1a473768b3ad215ae2d09ef229223c08",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/adaptive_query_budget.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d963f725790f09add5a82dfc9cd2b7fc3f999226fb16db2c89356c048d26319f",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_152_adaptive_query_budget_depth_2_versus_fixed_3.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CW-ADAPTIVE-QUERY-BUDGET-DEPTH-2-VERSUS-FIXED-3",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-152",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::extends_to::DER-152",
+    "EDGE::DER-26::extends_to::DER-152",
+    "EDGE::OWE-01::supplies_terms::DER-152"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-152::extends_to::DER-10506",
+    "EDGE::DER-152::extends_to::DER-10510",
+    "EDGE::DER-152::extends_to::DER-10527",
+    "EDGE::DER-152::extends_to::DER-10533",
+    "EDGE::DER-152::extends_to::DER-10541",
+    "EDGE::DER-152::extends_to::DER-10544",
+    "EDGE::DER-152::extends_to::DER-10547",
+    "EDGE::DER-152::extends_to::DER-10556",
+    "EDGE::DER-152::extends_to::DER-10557",
+    "EDGE::DER-152::extends_to::DER-10575",
+    "EDGE::DER-152::extends_to::DER-10591",
+    "EDGE::DER-152::motivates_bridge::OWE-3177",
+    "EDGE::DER-152::motivates_bridge::OWE-3178",
+    "EDGE::DER-152::motivates_bridge::OWE-3179",
+    "EDGE::DER-152::motivates_bridge::OWE-3483",
+    "EDGE::DER-152::motivates_bridge::OWE-3626",
+    "EDGE::DER-152::motivates_bridge::OWE-4683",
+    "EDGE::DER-152::motivates_bridge::OWE-8017",
+    "EDGE::DER-152::motivates_bridge::OWE-8020",
+    "EDGE::DER-152::motivates_bridge::OWE-8029"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/AdaptiveQueryBudget.lean (core-only reconstruction of CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/QueryBudget.lean possible_iff_bounded_plan, rejected_budget_excludes_plan, actual_world_retained, valid_reaches_checked_leaf and the fixture_* theorems, with papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py test_adaptive_two_queries_versus_fixed_three; layer operational specification; no agent or institutional reading): beliefs are lists of worlds, queries are Boolean, a plan is a binary tree with a depth and a validity predicate against an allowed query list and a supplied done predicate; possible n s, defined by recursion on the budget, holds iff some valid plan on s has depth at most n (possible_iff_bounded_plan), so a rejected budget excludes every plan of that depth (rejected_budget_excludes_plan); following a valid plan on the answers of a world w in s, the leaf belief contains w and satisfies done (actual_world_retained, valid_reaches_leaf, leaf_sound), and with done = at most one world every world in the leaf equals w (leaf_identifies). Decided fixture on worlds 0..3 with query rows (0,0,1,1), (0,1,0,0), (0,0,0,1): depth 2 suffices adaptively (fixture_two_queries_suffice), depth 1 does not (fixture_one_query_insufficient), together the minimum adaptive depth is 2 (adaptive_minimum_two); every fixed panel of at most two declared queries leaves two worlds with equal answers (fixture_every_fixed_pair_collides, fixed_panel_minimum_three), the panel of all three identifies (fixture_fixed_three_identify, panel_three_identifies). Minima: TASK identify the world exactly (at most one world left); COST MEASURE worst-case number of queries; COMPARISON CLASS A adaptive plans over the three declared queries, minimum 2; COMPARISON CLASS B fixed panels of declared queries, minimum 3; both for this fixture only. Negative fixtures: depth 1 (fixture_one_query_insufficient), fixed pairs (fixture_every_fixed_pair_collides), the empty allowed list refuses even budget 4 (fixture_empty_allowed_refuses; the legacy name says no allowed query, the statement is the empty list), allowed list without query 0 refuses at every budget up to 4 (fixture_restricted_allowed_refuses). Differences from the source: lists instead of Mathlib Finset and no decidable equality on worlds; the real-valued checked_leaf_error and informative_branch_card_lt are not carried (leaf_sound is the supplied-property version); the fixed-panel minimum is quantified over every list of at most two declared queries. Admissions: Lean core host, fixtureObserve default-else (query numbers at least 2 give the row of query 2, so the a < 3 bounds only scope the panel statements), chosen carrier (Nat worlds 0..3, queries 0..2 in the fixture), Boolean deterministic non-destructive queries, done supplied (length at most 1 in the fixture), beliefs as lists. OPEN/OWED: tolerance and the Python optimal_queries optimizer, other query tables or carriers, non-Boolean queries.",
+  "statement_sha256": "bd414b260ef39b786f7286f9f278bb6c18270df3ce1e98a5782830d6c80586e8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "bounded-adaptive-query-plan-existence-and-leaf-soundness",
+      "role": "primary",
+      "statement_sha256": "bd414b260ef39b786f7286f9f278bb6c18270df3ce1e98a5782830d6c80586e8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "bounded-adaptive-query-plan-existence-and-leaf-soundness",
+      "role": "secondary",
+      "statement_sha256": "bd414b260ef39b786f7286f9f278bb6c18270df3ce1e98a5782830d6c80586e8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "bounded-adaptive-query-plan-existence-and-leaf-soundness",
+      "role": "secondary",
+      "statement_sha256": "bd414b260ef39b786f7286f9f278bb6c18270df3ce1e98a5782830d6c80586e8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Boolean query recursion decides existence of a valid plan at each depth. The four-world fixture needs adaptive depth two and three fixed queries.",
+    "reviewed_statement_sha256": "bd414b260ef39b786f7286f9f278bb6c18270df3ce1e98a5782830d6c80586e8",
+    "slug": "bounded-adaptive-query-plan-existence-and-leaf-soundness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Adaptive Query Budget: Exact Plan Depth, Leaf Soundness, and Depth 2 versus Fixed Panel 3 on One Fixture"
+}

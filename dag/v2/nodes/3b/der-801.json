@@ -1,0 +1,102 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Research/UnnamedStructure/C2/Presentations.lean",
+      "kind": "lean_decl",
+      "module": "Research.UnnamedStructure.C2.Presentations",
+      "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_Presentations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43",
+      "theorems": [
+        "bool_graph_iff_s2",
+        "free_single_orbit_is_involutive",
+        "occurrence_independent",
+        "occurrence_roundtrips",
+        "maps_to_bool_iff_decidable"
+      ]
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c61ddfa47093d769f83337e1f4e056514525765babcdd836f3c28015348ab4fb",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C2/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "U0-PRESENTATIONS",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "U0_free_single_orbit"
+  ],
+  "id": "DER-801",
+  "incoming_edge_ids": [
+    "EDGE::DER-800::derives::DER-801",
+    "EDGE::OWE-01::supplies_terms::DER-801",
+    "EDGE::OWE-203::supplies_terms::DER-801"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-801::derives::DER-14100",
+    "EDGE::DER-801::derives::DER-803"
+  ],
+  "research_map_refs": [
+    "N05",
+    "N06",
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Freeness and coverage force the involution law. A supplied end and decidable carrier equality give explicit round trips between the orbit, the pair-label quotient and the full-support symmetric one-edge relation. Equivariant maps modulo postcomposition by the target partner form a singleton with decidable equality on the source. When the target class includes the Boolean orbit, existence of such a map class into it implies decidable equality of the source in Prop. The singleton of equivariant map classes and the general one-edge relation round trip are carried by the parent DER-800 (Unnamed.unique_map_class, Unnamed.relation_iff_ends); this node's own theorems give the Bool fixture bool_graph_iff_s2.",
+  "statement_sha256": "57c03f9acb8f5e4d60a33369d288442a63df8e8956862f2c89dac7851bc834bd",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "free-orbit-involution-and-boolean-map-class",
+      "role": "primary",
+      "statement_sha256": "57c03f9acb8f5e4d60a33369d288442a63df8e8956862f2c89dac7851bc834bd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "free-orbit-involution-and-boolean-map-class",
+      "role": "secondary",
+      "statement_sha256": "57c03f9acb8f5e4d60a33369d288442a63df8e8956862f2c89dac7851bc834bd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "free-orbit-involution-and-boolean-map-class",
+      "role": "secondary",
+      "statement_sha256": "57c03f9acb8f5e4d60a33369d288442a63df8e8956862f2c89dac7851bc834bd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Freeness and single-orbit coverage yield involutivity. Decidable equality and a chosen end govern the explicit presentations and the map-class comparison to Bool.",
+    "reviewed_statement_sha256": "57c03f9acb8f5e4d60a33369d288442a63df8e8956862f2c89dac7851bc834bd",
+    "slug": "free-orbit-involution-and-boolean-map-class",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Presentations of U0 and Equivariant Map Classes"
+}

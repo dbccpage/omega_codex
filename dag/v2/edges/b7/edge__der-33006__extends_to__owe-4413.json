@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-33006::extends_to::OWE-4413",
+  "edge_terms_docs": [],
+  "from_id": "DER-33006",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "For two integer amplitudes the four Gaussian phases cancel the cross term in the summed intensity, giving four times the diagonal intensity. Inputs (1,1) and (1,−1) agree on squared entries and yield unnormalized Hadamard intensities (4,0) and (0,4). The supplied rungs 2–6 are finite readout, composition, interference, cancellation and fourth-power witnesses. Averaging or observing only the input diagonal discards the sign needed by the mixer.",
+  "note_sha256": "85402b118d0fcc8bf9546796217967da53b96ae0fa918bd64de08d3a9bdd7360",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4413"
+}

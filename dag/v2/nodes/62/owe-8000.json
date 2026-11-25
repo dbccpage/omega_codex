@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6bf1fb8e631d6bde0e7ab6e93f1e0b334e616c0e429c8d4e1c73ff0da0aed288",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10500_paper000_relational.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "CW-M01-CONTEXT-FRACTION-GAP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8000",
+  "incoming_edge_ids": [
+    "EDGE::DER-16808::extends_to::OWE-8000",
+    "EDGE::DER-51::motivates_bridge::OWE-8000",
+    "EDGE::OWE-01::supplies_terms::OWE-8000"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N22"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16808. The archive compares a contextual fraction with half an unweighted L1 distance, including two disjoint box rows said to have contextual fraction 1 and L1 distance 4. That finite equality is not reconstructed in this module, so the comparison stays owed. The cochain obstruction already recorded at DER-51 is a separate claim and is left unchanged.",
+  "statement_sha256": "0667ac2bc2ccdfd6a5f164cff6f370cae668f9e195d5b3fb89a5f1b6f4d4cc0f",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "contextual-fraction-and-l1-distance",
+      "role": "primary",
+      "statement_sha256": "0667ac2bc2ccdfd6a5f164cff6f370cae668f9e195d5b3fb89a5f1b6f4d4cc0f",
+      "system": "PhySH"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "contextual-fraction-and-l1-distance",
+      "role": "secondary",
+      "statement_sha256": "0667ac2bc2ccdfd6a5f164cff6f370cae668f9e195d5b3fb89a5f1b6f4d4cc0f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The graph gives a discharged status while its statement says the particular equality stays owed. The preserved status and the mathematical topic require separate reconciliation.",
+    "reviewed_statement_sha256": "0667ac2bc2ccdfd6a5f164cff6f370cae668f9e195d5b3fb89a5f1b6f4d4cc0f",
+    "slug": "contextual-fraction-and-l1-distance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Contextual fraction against half an L1 distance stays unreconstructed"
+}

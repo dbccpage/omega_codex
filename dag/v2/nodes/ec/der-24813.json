@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "da5383c48c8b8ab95f0c3c11dea5ccddc9ecda67a561cd87819395d488f7cc32",
+      "theorems": [
+        "interfering_readout"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f521ee9eff1441cec67bcd538a177efc212d3ced7de515f4bdd12f4a3dbaedc5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2ac7384f58b61d51eb67c00c2612101491efe3bd5cc426800947d806de081309",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_engine/src/amplitude_bridge.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4813",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24813",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24813"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24813::extends_to::OWE-4813"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Interfering quadratic readout N(z1+z2) for amplitude pairs (Rust) versus non-interfering sum |z_i|^2 (Python) - Rust is fuller statement.",
+  "statement_sha256": "253519867dbda9478b45054a3bbe4904e42897b1e301fea6a378347887d77a27",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "quadratic-interference-of-amplitude-pairs",
+      "role": "primary",
+      "statement_sha256": "253519867dbda9478b45054a3bbe4904e42897b1e301fea6a378347887d77a27",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "quadratic-interference-of-amplitude-pairs",
+      "role": "secondary",
+      "statement_sha256": "253519867dbda9478b45054a3bbe4904e42897b1e301fea6a378347887d77a27",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The formula compares squaring the sum of amplitudes with adding the separate square readouts, where the cross term matters.",
+    "reviewed_statement_sha256": "253519867dbda9478b45054a3bbe4904e42897b1e301fea6a378347887d77a27",
+    "slug": "quadratic-interference-of-amplitude-pairs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Interfering quadratic readout N(z1+z2) for amplitude pairs"
+}

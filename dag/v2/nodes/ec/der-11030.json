@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RepairPieces.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RepairPieces",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_repair_pieces_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "265524c6e65c4bbf017ebab072aaa7461f24ffdede3f04301ea7c3f8f69c4a9f",
+      "theorems": [
+        "signs_length",
+        "mem_signs",
+        "signs_sound",
+        "dot_le_sumAbs",
+        "signOf_length",
+        "signOf_isSign",
+        "dot_signOf",
+        "dot_self",
+        "dot_le_length",
+        "piece_strict",
+        "sumAbs_is_max_of_sign_pieces",
+        "sign_piece_needed",
+        "tri_pieces",
+        "theta_pieces",
+        "diamond_pieces",
+        "eight_pieces",
+        "k4_pieces",
+        "count_not_a_function_of_cycle_rank"
+      ]
+    },
+    {
+      "bound_sha256": "a30da2d70360aca6088b3bba4d612bb4fee5274dd4adea60b9e685cc30313eac",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_repair_pieces.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_repair_pieces"
+    },
+    {
+      "bound_sha256": "aedeb880d696d972d36631eed5533e3a3244716877e720e7c6cdff11d6e64a00",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_repair_pieces_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_repair_pieces_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_repair_pieces_mutations"
+    },
+    {
+      "content_sha256": "b8343528c18de4620110f4d1c9566ab5ab62fd2c43ceb03438b4c61167952f2f",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/repair_pieces.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "db2be877508f96eaacff90896044c067dae63f1711416f3d843cb13886a61fa1",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_11030_repair_pieces.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "REPAIR-COST-LINEAR-PIECES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11030",
+  "incoming_edge_ids": [
+    "EDGE::DER-11020::extends_to::DER-11030",
+    "EDGE::DER-114::extends_to::DER-11030",
+    "EDGE::OWE-01::supplies_terms::DER-11030"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module enumerates the conserved labellings with acyclic zero set for any edge list, deciding the cycle condition by merging endpoints where Lean uses a listed set of cycles. The test compares its counts with the five Lean counts, compares the least cost found by search over potentials with the largest piece value on small loads, checks that each piece is alone at the top on its own load, and compares the sum of absolute values with the largest sign piece for lengths up to 6."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-11030::extends_to::OWE-9030"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N27"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/RepairPieces.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the statement comes from the Omega Engine synthesis of 2026-11-16, document 02, section 4.2, and nothing is copied from a legacy repository; layer formal distinction on integer lists and on five declared graphs, a finite-sum statement only, no reading of any physical system). Part 1, for every length k: there are 2^k sign lists (signs_length), and they are exactly the lists of that length with entries 1 or -1 (mem_signs, signs_sound); for every integer list h each sign piece s.h is at most the sum of absolute values of h (dot_le_sumAbs) and the piece that follows the signs of h reaches it (dot_signOf), so the sum of absolute values is the maximum of the listed sign pieces (sumAbs_is_max_of_sign_pieces); on the load s the piece s takes the value k and every other sign piece of that length is strictly below (dot_self, dot_le_length, piece_strict), so no listed piece can be left out (sign_piece_needed). Part 2, by decide: the number of edge labellings with entries in {-1, 0, 1} that are conserved at every vertex and whose zero edges contain none of the listed cycles is 2 on the 3-cycle, namely (1,1,1) and (-1,-1,-1) (tri_pieces), 6 on three parallel edges (theta_pieces), 6 on two triangles sharing an edge (diamond_pieces), 4 on two triangles sharing a vertex (eight_pieces) and 14 on the complete graph on four vertices (k4_pieces); 6 and 4 occur at the same number of independent cycles (count_not_a_function_of_cycle_rank). Minimum: task, write the sum of absolute values of h as a maximum of linear forms; comparison class, families of sign lists of length k; cost measure, the number of forms; value 2^k, and only that each sign list is needed within that family is carried. Read with DER-114 (least cost |h| on one cycle) Part 1 is the piece count 2^k for k cycles that meet only at vertices; the additivity of the least cost over such cycles is checked in Rust on one graph and is not a Lean statement. That the labellings of Part 2 are exactly the linear pieces of the least cost on every graph is OWE-9030.",
+  "statement_sha256": "d8cb6de3b3b1c709a70466ed1401727fa1f50d77a44f3a287e384d2d942a2de2",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "irredundant-sign-list-pieces-and-five-graph-circulation-counts",
+      "role": "primary",
+      "statement_sha256": "d8cb6de3b3b1c709a70466ed1401727fa1f50d77a44f3a287e384d2d942a2de2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "irredundant-sign-list-pieces-and-five-graph-circulation-counts",
+      "role": "secondary",
+      "statement_sha256": "d8cb6de3b3b1c709a70466ed1401727fa1f50d77a44f3a287e384d2d942a2de2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "irredundant-sign-list-pieces-and-five-graph-circulation-counts",
+      "role": "secondary",
+      "statement_sha256": "d8cb6de3b3b1c709a70466ed1401727fa1f50d77a44f3a287e384d2d942a2de2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The maximum of the listed sign forms is the absolute sum and each sign list is needed within that family. Graph piece counts are separate finite fixtures.",
+    "reviewed_statement_sha256": "d8cb6de3b3b1c709a70466ed1401727fa1f50d77a44f3a287e384d2d942a2de2",
+    "slug": "irredundant-sign-list-pieces-and-five-graph-circulation-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Linear pieces of the least L1 repair cost: 2^k sign pieces for a sum of k absolute values, each needed, and piece counts on five graphs"
+}

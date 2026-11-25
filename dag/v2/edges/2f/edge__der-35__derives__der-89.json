@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-35::derives::DER-89",
+  "edge_terms_docs": [],
+  "from_id": "DER-35",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Step-relation quotients and reachability acyclicity in RelationalRetention frame the termination-plus-local-confluence route to confluence and normal-form classes.",
+  "note_sha256": "ab66282c58c17bdd4e955f893d0ad989c53e0d761cf0231e877dd94564ff8043",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-89"
+}

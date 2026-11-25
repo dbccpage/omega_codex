@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6117",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6117",
+  "incoming_edge_ids": [
+    "EDGE::DER-199::motivates_bridge::OWE-6117",
+    "EDGE::OWE-3000::supplies_terms::OWE-6117"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Incidence tables derived from cells must compose to zero; the rim is exactly edges with one incident face plus their endpoints; the split-square diagonal declared rim is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/rim_cochains/lean/RimCochains.lean:pos_rim_exact,own_neg_rim_exact. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/rim-cochains; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d405a2ac089e221eff9d1ffe61acb94c71bcee5cefc5184ecb312b815ae91930",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cellular-rim-extraction-and-incidence-composition-check",
+      "role": "primary",
+      "statement_sha256": "d405a2ac089e221eff9d1ffe61acb94c71bcee5cefc5184ecb312b815ae91930",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "cellular-rim-extraction-and-incidence-composition-check",
+      "role": "secondary",
+      "statement_sha256": "d405a2ac089e221eff9d1ffe61acb94c71bcee5cefc5184ecb312b815ae91930",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "cellular-rim-extraction-and-incidence-composition-check",
+      "role": "secondary",
+      "statement_sha256": "d405a2ac089e221eff9d1ffe61acb94c71bcee5cefc5184ecb312b815ae91930",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The rim uses edges with one incident face and their endpoints. The finite split-square control distinguishes its internal diagonal.",
+    "reviewed_statement_sha256": "d405a2ac089e221eff9d1ffe61acb94c71bcee5cefc5184ecb312b815ae91930",
+    "slug": "cellular-rim-extraction-and-incidence-composition-check",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Incidence tables derived from cells must compose to zero; the rim is exactly edges with one incident face …"
+}

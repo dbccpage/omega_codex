@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-10304::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10304",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "An L2 reading with |z|^2 can hold on inner_separability_terms together with mixing applied to the coordinates inside each sector, instead of quarter_turn_invariance_terms; inner separability with two-sector mixing alone is not enough (m^2 + 2n^2).",
+  "note_sha256": "8f87163099447550676f5c7da7922aa74df2b58ae9b72863cc97c72facef9fbb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-804::extends_to::DER-14100",
+  "edge_terms_docs": [],
+  "from_id": "DER-804",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Extends the C1 yardstick discipline to the explicit nine-candidate C_left_tail bill syntax and cost order.",
+  "note_sha256": "a48a26f6613b1670dd880a0fc6eeaa839c626820c38be5f16ea44e6d2ee5dcd7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14100"
+}

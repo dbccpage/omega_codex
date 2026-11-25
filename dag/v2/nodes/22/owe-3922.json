@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3922",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3922",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3922",
+    "EDGE::TFQ-0609::motivates_bridge::OWE-3922"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): On the seven declared instances and t in {1/100, 1/10}, sup |D - nu t| / (g^2 t^2) <= 1987/1000 (near xx_pair at t = 1/100, where the ratio tends to 2). So a 23 g^2, or even a 2 g^2, bound would also pass. The tests show that 24 is sufficient here; they do not show that 24 is sharp. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/po000-24-not-sharp; main carries only a special case or weaker form (TFQ-0609:24 g^2 t^2 envelope). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "045eae26644b3dead414943e7dfdfa3886d9b22ec13bfdd186ce733c603a62a7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "finite-hamiltonian-defect-samples-allow-smaller-coefficient",
+      "role": "primary",
+      "statement_sha256": "045eae26644b3dead414943e7dfdfa3886d9b22ec13bfdd186ce733c603a62a7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "finite-hamiltonian-defect-samples-allow-smaller-coefficient",
+      "role": "secondary",
+      "statement_sha256": "045eae26644b3dead414943e7dfdfa3886d9b22ec13bfdd186ce733c603a62a7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fourteen sample comparisons bound the scaled defect below two on those inputs. The coefficient question over the full class remains separate.",
+    "reviewed_statement_sha256": "045eae26644b3dead414943e7dfdfa3886d9b22ec13bfdd186ce733c603a62a7",
+    "slug": "finite-hamiltonian-defect-samples-allow-smaller-coefficient",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On the seven declared instances and t in {1/100, 1/10}, sup |D - nu t| / (g^2 t^2) <= 1987/1000 (near …"
+}

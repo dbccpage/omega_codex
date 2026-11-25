@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9146::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "DER-9146",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Characterizes the cyclic alternative within a supplied central binary lift; the kernel, lift law and cyclic selection still need an upstream source.",
+  "note_sha256": "70f1c21c41332f55322eac66849990f2c6b4afcd3ec2d26528f03f8f076512b3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

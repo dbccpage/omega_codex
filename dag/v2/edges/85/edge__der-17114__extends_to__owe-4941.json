@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-17114::extends_to::OWE-4941",
+  "edge_terms_docs": [],
+  "from_id": "DER-17114",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Reasoning.SourceReadouts.commuting_separate_lines establishes the source result for OWE-4941.",
+  "note_sha256": "c2b194d4c7e7c147912d392d9a9a3d0757be2e7af1a028b931f09fe2e5c4a5a6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4941"
+}

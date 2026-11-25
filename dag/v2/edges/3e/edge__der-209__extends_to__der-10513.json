@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-209::extends_to::DER-10513",
+  "edge_terms_docs": [],
+  "from_id": "DER-209",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records a Bool invariant separation beside the side-record minimum at DER-209.",
+  "note_sha256": "ab5b312b4eeb5cf4bf0cc72c7addf3d6a47efb4499bf79d39799937d81fc9dcd",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10513"
+}

@@ -1,0 +1,319 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CycleL1Minimum.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CycleL1Minimum",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_cycle_l1_minimum_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12",
+      "theorems": [
+        "sumOver_append",
+        "sumOver_range_succ",
+        "sumOver_const_mul",
+        "sumOver_sub",
+        "sumOver_congr",
+        "sumOver_indicator",
+        "sumOver_nonneg_zero",
+        "qabs_nonneg",
+        "qabs_add_le",
+        "qabs_eq_zero",
+        "qabs_sum_le",
+        "tele_sum",
+        "cobd_sum_zero",
+        "cycle_lower_bound",
+        "concPot_end",
+        "concPot_cobd",
+        "cycle_attained",
+        "cycle_minimum",
+        "cycle_unit_minimum",
+        "cycle_unique_residual",
+        "tri_hol",
+        "tie_two_minimisers",
+        "l1_cost",
+        "cut_cost",
+        "proj_cost",
+        "proj_stationary",
+        "cut_unit_weights_cost",
+        "cut_not_minimal",
+        "proj_not_minimal",
+        "cut_minimum_value",
+        "cut_unique_residual",
+        "c4_along_edge3",
+        "c4_potential_residual",
+        "c4_cost_three",
+        "c4_along_residual_negates_declared",
+        "c4_minimum",
+        "c4_dual_feasible",
+        "c4_dual_conservation_fails",
+        "c4_constant_dual",
+        "term_le",
+        "margin_le_dirDeriv",
+        "dirDeriv_pos",
+        "margin_needs_nonneg_weight"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "adf2e0b5abe5db5a0c0bb9f4cb71ef91e4cb97e3738bd752fec2272285621cda",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cycle_l1_minimum_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cycle_l1_minimum_mutations"
+    },
+    {
+      "bound_sha256": "a421cb6ad1f796d0acdba9182741d585c3ac583e23796c9b0727cfeec5012d90",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lggr_cochain_recovery"
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dabbcf2278ace19a3e40f13d8ec324b84593a5eac7fe30d74c8c655f63f8a0a2",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "31940d7e3733b2a62a966efbd5e4d686e9688c1d68b20e0d3b9aeedfaec04644",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a6799e665b2963dd218d0ad526227e736423a3a21ab5d686b87a339475d95d45",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/source_claims.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f2ec960af0b872302c0aa9b40ec72c7a59682d2e42175532c8b9299fe5ff6c6c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "12eda10b871a235bae913068e52657cec6811a60778ac9c21aa6eb91aeed3ccb",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/inputs.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "18b9652804f24e66b5ef02d48b7a5bb8ed0cf6ff31021c41cddf4657ed378994",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/CochainRecovery.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9626e1b365979e99974fad2fc3c4f2645b64cbe3fed059a007f9fec235a93917",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalCycle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalForest.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d9cc68424c1298f401a3e06c09bb997b4fc5f718b849bf65b188b148a1ee8077",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1c1bdd61e569c29637a9be9c50ace2b903efdba63e154b18eed699b5302d7a99",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrCochainRecovery/Oracle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1d436c80fd6f68e376a3dab26678da8e1e54936ab14c5369d6a72b5565def719",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/summary.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-114",
+  "incoming_edge_ids": [
+    "EDGE::DER-115::derives::DER-114",
+    "EDGE::DER-14::extends_to::DER-114",
+    "EDGE::DER-208::derives::DER-114",
+    "EDGE::DER-219::derives::DER-114",
+    "EDGE::DER-50::extends_to::DER-114",
+    "EDGE::DER-51::derives::DER-114",
+    "EDGE::OWE-01::supplies_terms::DER-114",
+    "EDGE::OWE-03::supplies_terms::DER-114"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-114::derives::DER-173",
+    "EDGE::DER-114::derives::DER-195",
+    "EDGE::DER-114::derives::DER-212",
+    "EDGE::DER-114::derives::DER-9137",
+    "EDGE::DER-114::derives::DER-9138",
+    "EDGE::DER-114::extends_to::DER-11020",
+    "EDGE::DER-114::extends_to::DER-11030",
+    "EDGE::DER-114::extends_to::DER-16812",
+    "EDGE::DER-114::extends_to::DER-215",
+    "EDGE::DER-114::extends_to::DER-31660",
+    "EDGE::DER-114::extends_to::DER-31662",
+    "EDGE::DER-114::extends_to::DER-31730",
+    "EDGE::DER-114::extends_to::DER-31753",
+    "EDGE::DER-114::extends_to::DER-31760",
+    "EDGE::DER-114::extends_to::DER-31772",
+    "EDGE::DER-114::extends_to::OWE-3593",
+    "EDGE::DER-114::motivates_bridge::DER-34992",
+    "EDGE::DER-114::motivates_bridge::DER-36072",
+    "EDGE::DER-114::motivates_bridge::OWE-3023",
+    "EDGE::DER-114::motivates_bridge::OWE-3295",
+    "EDGE::DER-114::motivates_bridge::OWE-3296",
+    "EDGE::DER-114::motivates_bridge::OWE-3297",
+    "EDGE::DER-114::motivates_bridge::OWE-3299",
+    "EDGE::DER-114::motivates_bridge::OWE-3300",
+    "EDGE::DER-114::motivates_bridge::OWE-3301",
+    "EDGE::DER-114::motivates_bridge::OWE-3302",
+    "EDGE::DER-114::motivates_bridge::OWE-3303",
+    "EDGE::DER-114::motivates_bridge::OWE-3304",
+    "EDGE::DER-114::motivates_bridge::OWE-3305",
+    "EDGE::DER-114::motivates_bridge::OWE-3419",
+    "EDGE::DER-114::motivates_bridge::OWE-3420",
+    "EDGE::DER-114::motivates_bridge::OWE-3438",
+    "EDGE::DER-114::motivates_bridge::OWE-3442",
+    "EDGE::DER-114::motivates_bridge::OWE-3596",
+    "EDGE::DER-114::motivates_bridge::OWE-3597",
+    "EDGE::DER-114::motivates_bridge::OWE-3598",
+    "EDGE::DER-114::motivates_bridge::OWE-3599",
+    "EDGE::DER-114::motivates_bridge::OWE-3601",
+    "EDGE::DER-114::motivates_bridge::OWE-3602",
+    "EDGE::DER-114::motivates_bridge::OWE-3645",
+    "EDGE::DER-114::motivates_bridge::OWE-3646",
+    "EDGE::DER-114::motivates_bridge::OWE-3661",
+    "EDGE::DER-114::motivates_bridge::OWE-37",
+    "EDGE::DER-114::motivates_bridge::OWE-3866",
+    "EDGE::DER-114::motivates_bridge::OWE-4215",
+    "EDGE::DER-114::motivates_bridge::OWE-4216",
+    "EDGE::DER-114::motivates_bridge::OWE-4217",
+    "EDGE::DER-114::motivates_bridge::OWE-4218",
+    "EDGE::DER-114::motivates_bridge::OWE-4219",
+    "EDGE::DER-114::motivates_bridge::OWE-4220",
+    "EDGE::DER-114::motivates_bridge::OWE-4221",
+    "EDGE::DER-114::motivates_bridge::OWE-4222",
+    "EDGE::DER-114::motivates_bridge::OWE-4223",
+    "EDGE::DER-114::motivates_bridge::OWE-4224",
+    "EDGE::DER-114::motivates_bridge::OWE-4225",
+    "EDGE::DER-114::motivates_bridge::OWE-4226",
+    "EDGE::DER-114::motivates_bridge::OWE-4227",
+    "EDGE::DER-114::motivates_bridge::OWE-4228",
+    "EDGE::DER-114::motivates_bridge::OWE-4229",
+    "EDGE::DER-114::motivates_bridge::OWE-4231",
+    "EDGE::DER-114::motivates_bridge::OWE-4232",
+    "EDGE::DER-114::motivates_bridge::OWE-4233",
+    "EDGE::DER-114::motivates_bridge::OWE-4234",
+    "EDGE::DER-114::motivates_bridge::OWE-4235",
+    "EDGE::DER-114::motivates_bridge::OWE-4236",
+    "EDGE::DER-114::motivates_bridge::OWE-4237",
+    "EDGE::DER-114::motivates_bridge::OWE-4238",
+    "EDGE::DER-114::motivates_bridge::OWE-4674",
+    "EDGE::DER-114::motivates_bridge::OWE-4675",
+    "EDGE::DER-114::motivates_bridge::OWE-4955",
+    "EDGE::DER-114::motivates_bridge::OWE-4957",
+    "EDGE::DER-114::motivates_bridge::OWE-4958",
+    "EDGE::DER-114::motivates_bridge::OWE-4992",
+    "EDGE::DER-114::motivates_bridge::OWE-6033",
+    "EDGE::DER-114::motivates_bridge::OWE-6072"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N27",
+    "N28",
+    "N29",
+    "N30",
+    "OQ-02"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/CycleL1Minimum.lean (core-only reconstruction of PFP@8050c66:papers/pfp/004_pfp_native_verification_and_evidence_custody/lean4/SparseLanding.lean and SparseLandingGeneral.lean, with the cycle, CUT and worked-example sources; structural obstruction over the class of all Int potentials on a k-cycle, a finite-sum inequality only, not a statement about any physical system). Task: zero the circulation h = sum of claims; comparison class: all Int potentials; cost measure: sum w_e*|c_e - (u_(e+1) - u_e)|. The coboundary sums to zero around the cycle (cobd_sum_zero); for 0 <= wmin <= w_e every potential costs at least wmin*|h| (cycle_lower_bound, from Obstruction.dual_certificate_lower_bound with the constant dual +-wmin); a potential with residual h on one edge j and zero elsewhere costs w_j*|h| (cycle_attained), so with a lightest edge the minimum is wmin*|h| (cycle_minimum), and for unit weights it is |h| (cycle_unit_minimum, any k including 0). If edge j is strictly lightest and w_j >= 0, every potential whose cost is w_j*|h| has residual h on j and zero elsewhere (cycle_unique_residual; the spec hypothesis h != 0 is unused and dropped; potentials are unique only up to an additive constant). Negative fixtures: on the unit triangle two potentials with different residuals both reach the minimum 4 (tie_two_minimisers), so the legacy nearest coboundary is not unique; on weights (1,2,2) the CUT residual costs 8 and the spread residual (2,1,1) costs 6 against the minimum 4 (cut_cost, proj_cost, cut_not_minimal, proj_not_minimal, cut_minimum_value, cut_unique_residual), while under unit weights the CUT costs 4, the unit-weight minimum (cut_unit_weights_cost, tie_two_minimisers); the vector (-1,-1,-1,0) fails conservation on the declared C4 (c4_dual_conservation_fails); a negative weight breaks the margin inequality (margin_needs_nonneg_weight). C4 fixture with edge 03 declared against the cycle direction: claims (2,-3,5,7), along-cycle claim -7 on edge 30, holonomy -3, potential (0,2,-1,4) leaves residual (0,0,0,3) at cost 3, dual (-1,-1,-1,1) is box-feasible, conserved at every vertex and pairs with the claims to 3 (c4_along_edge3, c4_potential_residual, c4_cost_three, c4_minimum, c4_dual_feasible, c4_constant_dual). Margin lemma with supplied sign and support bits: margin <= directional derivative for nonnegative weights (margin_le_dirDeriv, dirDeriv_pos). Cites WdpBatch9.weighted_l1_unique_minimal_mass_concentration as the k = 4 nonnegative-residual case, without importing it. Differences from the source: Int weights with 0 <= wmin, general k, no h != 0; the sign bit is arbitrary data. Admissions: Lean core host, additive cost target, chosen carrier of Nat-indexed Int functions. OPEN/OWED: rational uniqueness is not yet transported; arbitrary real-valued statements require a separate argument; the legacy convexity closure of the uniqueness prose; graphs other than the cycle. The LGGR C17 recovery in lean4/DerivationSources/N06Wdp/LggrCochainRecovery/RationalCycle.lean formally lifts the lower bound and attainment to every rational potential on every finite nonempty rational weighted cycle, with arbitrary edge orientations, a supplied minimum-weight index and nonnegative minimum weight. It applies the existing integer cycle_lower_bound and cycle_attained through DER-219 finite_common_scale (a common-denominator helper, not its minimax conclusion) and DER-115 rational finite sums; weighted cost scales by the square of the denominator. All source integer circulation conjuncts and the DER-208 unfilled-triangle witness are recovered separately. Thirteen result declarations across the shared C15-C18 package have actual propext/Quot.sound audits. Native Lean executes 1116 rational cycle and 603 forest cases against exact Rust LP, certificate and original source-monitor outputs, with rejected mutations. Positive-weight runtime admission is narrower than the nonnegative-weight theorem. Single-cycle minima do not add on overlapping cycles; the shared-edge counterexample is checked. Rational uniqueness, arbitrary real data and general-graph minima remain open; no new DAG node or LGGR retirement.",
+  "statement_sha256": "04531f4afc8cecb4bc15f2e15162cf41257bb5d33e2e4d8aa571c73abdcba216",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "weighted-cycle-l1-minimum-and-lightest-edge",
+      "role": "primary",
+      "statement_sha256": "04531f4afc8cecb4bc15f2e15162cf41257bb5d33e2e4d8aa571c73abdcba216",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-cycle-l1-minimum-and-lightest-edge",
+      "role": "secondary",
+      "statement_sha256": "04531f4afc8cecb4bc15f2e15162cf41257bb5d33e2e4d8aa571c73abdcba216",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "weighted-cycle-l1-minimum-and-lightest-edge",
+      "role": "secondary",
+      "statement_sha256": "04531f4afc8cecb4bc15f2e15162cf41257bb5d33e2e4d8aa571c73abdcba216",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Among integer potentials on the declared cycle, the minimum cost is the lightest weight times absolute circulation. Strict lightness governs uniqueness of the residual.",
+    "reviewed_statement_sha256": "04531f4afc8cecb4bc15f2e15162cf41257bb5d33e2e4d8aa571c73abdcba216",
+    "slug": "weighted-cycle-l1-minimum-and-lightest-edge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Weighted L1 Minimum w_min*|h| on a k-Cycle, Uniqueness on a Strictly Lightest Edge, Tie Countermodel and C4 Fixture"
+}

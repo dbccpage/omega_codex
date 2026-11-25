@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOneRetained.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOneRetained",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneRetained.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "14b3a81f5330008cfc5cd054cd995308466befdbcd24710e623ebdd040c2943b",
+      "theorems": [
+        "query_execution",
+        "join_execution",
+        "query_result_membership",
+        "join_result_membership",
+        "rows_canonical_nodup",
+        "rows_canonical_membership"
+      ]
+    },
+    {
+      "bound_sha256": "fde85015f5a1a57ee3316a2268361627b57acf2ed3c71f9b816188954b684e37",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/src/autop/autop_s2/tests/semantics.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "file:semantics"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "A1-OWE-3308-PAIRED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16826",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16826"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16826::extends_to::OWE-3308"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Successful predicate/projection evaluation yields the canonicalized finite query or join image. Membership has a selected witness, and canonicalization preserves membership and removes duplicates.",
+  "statement_sha256": "8c5e7e4d71f42246d716b2e8e662a782afe1b452444cb3d15bd876e216b6161c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "canonicalized-finite-query-and-join-images",
+      "role": "primary",
+      "statement_sha256": "8c5e7e4d71f42246d716b2e8e662a782afe1b452444cb3d15bd876e216b6161c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "canonicalized-finite-query-and-join-images",
+      "role": "secondary",
+      "statement_sha256": "8c5e7e4d71f42246d716b2e8e662a782afe1b452444cb3d15bd876e216b6161c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Successful predicate and projection evaluation selects the witnesses. Query and join return their images with duplicate rows removed and membership preserved.",
+    "reviewed_statement_sha256": "8c5e7e4d71f42246d716b2e8e662a782afe1b452444cb3d15bd876e216b6161c",
+    "slug": "canonicalized-finite-query-and-join-images",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite query and join preserve their selected images"
+}

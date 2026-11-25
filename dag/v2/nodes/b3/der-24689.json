@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "da5383c48c8b8ab95f0c3c11dea5ccddc9ecda67a561cd87819395d488f7cc32",
+      "theorems": [
+        "three_tangle"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d696714f4c538b022cbc3be5ddb4c581f8e12702064a8795dae6754de0dbd348",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_03.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4ebb0a10fd3b7a36acc6680ce141aef620403c13723c60f824483bc4d9b1ef79",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/src/entanglement.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4689",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24689",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24689"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24689::extends_to::OWE-4689"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Cayley hyperdeterminant three-tangle: GHZ 1, W 0.",
+  "statement_sha256": "bcaaf3fb8687ef026f0a9df209cb90f22f58dea3d33e9a91ac2e42cc6ef07ab1",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "5de0faa9-608e-450b-8d04-5aa4219dad8d",
+      "key": "quantum-entanglement",
+      "label": "Quantum entanglement",
+      "review_slug": "three-tangle-for-ghz-and-w-fixtures",
+      "role": "primary",
+      "statement_sha256": "bcaaf3fb8687ef026f0a9df209cb90f22f58dea3d33e9a91ac2e42cc6ef07ab1",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "three-tangle-for-ghz-and-w-fixtures",
+      "role": "secondary",
+      "statement_sha256": "bcaaf3fb8687ef026f0a9df209cb90f22f58dea3d33e9a91ac2e42cc6ef07ab1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Cayley hyperdeterminant calculation distinguishes the specified GHZ and W states by their three-tangle values.",
+    "reviewed_statement_sha256": "bcaaf3fb8687ef026f0a9df209cb90f22f58dea3d33e9a91ac2e42cc6ef07ab1",
+    "slug": "three-tangle-for-ghz-and-w-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cayley hyperdeterminant three-tangle: GHZ 1, W 0"
+}

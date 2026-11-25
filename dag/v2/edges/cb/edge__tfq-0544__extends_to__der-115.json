@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0544::extends_to::DER-115",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0544",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the WdpBatch4 L1 duality node without importing it; states the box-and-cocycle derivation of dual <= primal on Fin m -> Int",
+  "note_sha256": "0461089f8973d344145111e77cbc9c7c62b1ab1be89d099a34a138a447106ce4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-115"
+}

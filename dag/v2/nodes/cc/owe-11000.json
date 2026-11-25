@@ -1,0 +1,64 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3770360eb7735c1a201cd196c7bfa4503c8fc31455fd187284225eb22058d3f6",
+      "kind": "local_disk",
+      "path": "dag/derivations/12_reasoning/der_13000_claim_terms.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "ENGINE-CLAIM-TERMS-PORT",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-11000",
+  "incoming_edge_ids": [
+    "EDGE::DER-13000::motivates_bridge::OWE-11000",
+    "EDGE::DER-13013::extends_to::OWE-11000",
+    "EDGE::DER-14852::extends_to::OWE-11000",
+    "EDGE::DER-15050::motivates_bridge::OWE-11000",
+    "EDGE::OWE-01::supplies_terms::OWE-11000"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-13000 states the claim contract and checks it in omega_codex only. Owed: a port of Terms, Receipt, Claim and the one-claim terms check into the Omega Engine (anomalon omega_engine), a run on actual Woland output in which each reported result carries its terms and a receipt that is re-read before the report, and a local benchmark of refusals on missing, changed or transplanted receipts and on claims whose terms do not resolve. The port must keep the rule that an imagined provider owes no link. Nothing about the truth of engine claims is owed here; that needs the original-task checks of the later Milestone 10 slices.",
+  "statement_sha256": "1bc907491459ff17777d357d6a46e170a274e85c2dfc0bd825983ac9c8d59e76",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "live-engine-claim-terms-and-receipt-checking",
+      "role": "primary",
+      "statement_sha256": "1bc907491459ff17777d357d6a46e170a274e85c2dfc0bd825983ac9c8d59e76",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "live-engine-claim-terms-and-receipt-checking",
+      "role": "secondary",
+      "statement_sha256": "1bc907491459ff17777d357d6a46e170a274e85c2dfc0bd825983ac9c8d59e76",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The open terms include a run on actual Woland output and re-reading the receipt carried with each result.",
+    "reviewed_statement_sha256": "1bc907491459ff17777d357d6a46e170a274e85c2dfc0bd825983ac9c8d59e76",
+    "slug": "live-engine-claim-terms-and-receipt-checking",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it reports"
+}

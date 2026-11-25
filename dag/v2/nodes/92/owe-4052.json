@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1756ac10be73689b401ad2ec911ff8cd5b6c6d8dcbbd32763a4f153e691e5357",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_relabel_noether.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4052",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4052",
+  "incoming_edge_ids": [
+    "EDGE::DER-16610::extends_to::OWE-4052",
+    "EDGE::DER-348::motivates_bridge::OWE-4052",
+    "EDGE::OWE-3000::supplies_terms::OWE-4052"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16610. Recovered claim (low value): Derived (prose): a path whose steps all carry the same charge has a stationary interior (converse of charge_conserved), via stationary_iff_charge_kept at each interior point Read in dag/derivations/06_wdp/notes/wdp_relabel_noether.md (sha256 9023869cca25), Statements, last row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c2779c3e706e461b21a505a27c52fe32d7dc8e851776e41ef8ed780dedac875e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "49",
+      "key": "variational-calculus",
+      "label": "Calculus of variations and optimal control; optimization",
+      "review_slug": "stationary-interior-from-equal-adjacent-edge-charges",
+      "role": "primary",
+      "statement_sha256": "c2779c3e706e461b21a505a27c52fe32d7dc8e851776e41ef8ed780dedac875e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "stationary-interior-from-equal-adjacent-edge-charges",
+      "role": "secondary",
+      "statement_sha256": "c2779c3e706e461b21a505a27c52fe32d7dc8e851776e41ef8ed780dedac875e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16610",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "829d83e02aa8046453d5936a3a5eb833fa1e5912a0f07a0db81c291482eadf23"
+    },
+    "rationale": "Apply the discrete stationarity equivalence at each pair of successive steps on the path.",
+    "reviewed_statement_sha256": "c2779c3e706e461b21a505a27c52fe32d7dc8e851776e41ef8ed780dedac875e",
+    "slug": "stationary-interior-from-equal-adjacent-edge-charges",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Derived (prose): a path whose steps all carry the same charge has a stationary interior (converse of …"
+}

@@ -1,0 +1,72 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "4456ba1f772130743e48286d896ee6e79c13bb20f68da9d9779095c65ad6a7da",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_l1_to_l2/der_12304_inner_separability.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b80b0b9ea48e89b60678128c2a9ae00d4088294e0d5555bf5793282c50e59921",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/readout.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "supplied-terms",
+  "code": "WEIGHT-AS-PROBABILITY-TERMS",
+  "defines_terms": [
+    "weight_as_probability_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "weight_as_probability_terms"
+  ],
+  "id": "OWE-10305",
+  "incoming_edge_ids": [
+    "EDGE::DER-12304::motivates_bridge::OWE-10305",
+    "EDGE::DER-12305::motivates_bridge::OWE-10305"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10305::supplies_terms::IMG-03"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED interpretive term: DER-12304 fixes the readout as w (m^2 + n^2) with w >= 0. Reading normalised values of this readout as probabilities is a separate term, not a consequence of the mixing law or of inner separability. Owed: say what supplies normalisation and additivity over outcomes, or record it as a term IMG-03 holds on. Reconstruction: The probability interpretation uses finite mutually exclusive outcomes, additive nonnegative weights and a strictly positive total for normalization.",
+  "statement_sha256": "8b9822f5e99d4056fd7876c9b80a743d6326a7cc00d497235de99c138ace407f",
+  "status_detail": "SUPPLIED_HOST_TERMS",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "finite-outcome-probability-normalization",
+      "role": "primary",
+      "statement_sha256": "8b9822f5e99d4056fd7876c9b80a743d6326a7cc00d497235de99c138ace407f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "finite-outcome-probability-normalization",
+      "role": "secondary",
+      "statement_sha256": "8b9822f5e99d4056fd7876c9b80a743d6326a7cc00d497235de99c138ace407f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The probability interpretation supplies disjoint outcomes, additive nonnegative weights and a positive common total.",
+    "reviewed_statement_sha256": "8b9822f5e99d4056fd7876c9b80a743d6326a7cc00d497235de99c138ace407f",
+    "slug": "finite-outcome-probability-normalization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Reading the weight w of the square readout as a probability"
+}

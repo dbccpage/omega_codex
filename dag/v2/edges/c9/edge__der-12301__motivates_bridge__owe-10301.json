@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12301::motivates_bridge::OWE-10301",
+  "edge_terms_docs": [],
+  "from_id": "DER-12301",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Mixing selects the PSD forms; the square of the modulus is selected exactly by quarter-turn invariance (quarter_turn_iff), which is owed.",
+  "note_sha256": "272547c1e563a60c964410089e3bea5c0cd47569c4225f61a37868b4cfbd5e6b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10301"
+}

@@ -1,0 +1,138 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "531889a4b5d55b09d08ff585cbaf639a62fead69956c98d1279667891122b24c",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/verify_genesis_record.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:verify_genesis_record"
+    },
+    {
+      "bound_sha256": "3fe54152a85cc552d1faf3ddff2f504888009974d178520fcdfa02d9b7859894",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_verify_genesis_record.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_verify_genesis_record.json",
+      "role": "rust_check",
+      "target": "test:test_verify_genesis_record"
+    },
+    {
+      "content_sha256": "d01d5406dea6ae44c21b8ebaf0db34c1ecead23d2a41c072eaab4b8d7bb01230",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9d8ab07f9f39d4a29ac68a23ee06efcb58623f48c82382cad9f08a1b95085f85",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit/migration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "83c0b7f2132c73f182a7a8ca6d6870a7ac69e39d68f3abdf2c5ad7cf6a51f1e1",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit/migration_inventory.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "556b2b14857edc89d002c4bc54ba9b85186b9dcd9e0ef6d9d9b0eb4b3d5be3d9",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "de24d2ad24dc4e0c645aa4081a9f3926e923d9237b6c0e1dce34d39ac9dce348",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/genesis_discussion.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "EVIDENCE-SEED-AUDIT-BASELINE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-20",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-20"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-20::derives::DER-16606",
+    "EDGE::DER-20::extends_to::DER-16788",
+    "EDGE::DER-20::extends_to::DER-16789",
+    "EDGE::DER-20::extends_to::DER-31662",
+    "EDGE::DER-20::extends_to::DER-31959",
+    "EDGE::DER-20::motivates_bridge::DER-34994",
+    "EDGE::DER-20::motivates_bridge::DER-36037",
+    "EDGE::DER-20::motivates_bridge::DER-36060",
+    "EDGE::DER-20::motivates_bridge::OWE-3194",
+    "EDGE::DER-20::motivates_bridge::OWE-3962",
+    "EDGE::DER-20::motivates_bridge::OWE-3963",
+    "EDGE::DER-20::motivates_bridge::OWE-3964",
+    "EDGE::DER-20::motivates_bridge::OWE-3965",
+    "EDGE::DER-20::motivates_bridge::OWE-3966",
+    "EDGE::DER-20::motivates_bridge::OWE-3967",
+    "EDGE::DER-20::motivates_bridge::OWE-3968",
+    "EDGE::DER-20::motivates_bridge::OWE-3969",
+    "EDGE::DER-20::motivates_bridge::OWE-4961",
+    "EDGE::DER-20::motivates_bridge::OWE-4994",
+    "EDGE::DER-20::motivates_bridge::OWE-6032",
+    "EDGE::DER-20::motivates_bridge::OWE-6034",
+    "EDGE::DER-20::motivates_bridge::OWE-6037",
+    "EDGE::DER-20::motivates_bridge::OWE-6041",
+    "EDGE::DER-20::motivates_bridge::OWE-6047",
+    "EDGE::DER-20::motivates_bridge::OWE-6048",
+    "EDGE::DER-20::motivates_bridge::OWE-6060",
+    "EDGE::DER-20::motivates_bridge::OWE-6061",
+    "EDGE::DER-20::motivates_bridge::OWE-6062",
+    "EDGE::DER-20::motivates_bridge::OWE-6064",
+    "EDGE::DER-20::motivates_bridge::OWE-6066",
+    "EDGE::DER-20::motivates_bridge::OWE-6067",
+    "EDGE::DER-20::motivates_bridge::OWE-6069",
+    "EDGE::DER-20::motivates_bridge::OWE-6077",
+    "EDGE::DER-20::motivates_bridge::OWE-6090",
+    "EDGE::DER-20::motivates_bridge::OWE-6106",
+    "EDGE::DER-20::motivates_bridge::OWE-6107",
+    "EDGE::DER-20::motivates_bridge::OWE-6108"
+  ],
+  "research_map_refs": [
+    "N00",
+    "N12",
+    "N24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The 76-file Genesis seed audit in dag/derivations/01_pregenesis/der_20_seed_audit matches the first published Omega Codex record at 1864f8671706b0aa82db2dff8feeec29d440c2fc. The Rust verifier checks the publication inventory, exact archive file set and hashes, and both archived SHA-256 manifests. It also checks 25 recorded prompt and answer associations, nine separate conversation histories, and audit and source-chat coverage. This is a historical custody claim with Rust evidence.",
+  "statement_sha256": "9b433041d2fdf351fce08235b84f5b4ba8c601ac83b2e07237b5fd65c9ae20aa",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "genesis-seed-archive-custody",
+      "role": "primary",
+      "statement_sha256": "9b433041d2fdf351fce08235b84f5b4ba8c601ac83b2e07237b5fd65c9ae20aa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered Rust checker validates the bounded archive inventory, hashes, prompt-answer associations and isolated histories against the pinned record.",
+    "reviewed_statement_sha256": "9b433041d2fdf351fce08235b84f5b4ba8c601ac83b2e07237b5fd65c9ae20aa",
+    "slug": "genesis-seed-archive-custody",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Anchored Historical Seed Audit Record and Hash Manifest"
+}

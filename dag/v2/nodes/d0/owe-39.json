@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e266b8dd096f163962e27d50eecc905c4e034303e63c8bfee0ea245f76f40ed4",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/stake_menu_and_demand.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "STAKE-UNIFORM-NECESSITY-FOR-TWO-WAY-DEMAND-TRANSPORT",
+  "defines_terms": [
+    "stake_weaker_than_uniform_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "stake_weaker_than_uniform_terms"
+  ],
+  "id": "OWE-39",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::motivates_bridge::OWE-39",
+    "EDGE::DER-16039::extends_to::OWE-39"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N12",
+    "N30",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16039. A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport.",
+  "statement_sha256": "f80ee1a13e512392bff283ca2d9f2d01ead549d2cc7fad9a1bfcd5cd520ccf91",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "demand-transport-for-stakes-constant-on-increasing-pairs",
+      "role": "primary",
+      "statement_sha256": "f80ee1a13e512392bff283ca2d9f2d01ead549d2cc7fad9a1bfcd5cd520ccf91",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "demand-transport-for-stakes-constant-on-increasing-pairs",
+      "role": "secondary",
+      "statement_sha256": "f80ee1a13e512392bff283ca2d9f2d01ead549d2cc7fad9a1bfcd5cd520ccf91",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated stake condition gives both transport directions, with the specified nonuniform witness.",
+    "reviewed_statement_sha256": "f80ee1a13e512392bff283ca2d9f2d01ead549d2cc7fad9a1bfcd5cd520ccf91",
+    "slug": "demand-transport-for-stakes-constant-on-increasing-pairs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Whether two-way demand transport along every rung isomorphism forces a uniform stake"
+}

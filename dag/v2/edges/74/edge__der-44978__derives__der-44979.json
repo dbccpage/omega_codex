@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44978::derives::DER-44979",
+  "edge_terms_docs": [],
+  "from_id": "DER-44978",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses twoEdgeTree boundary forcing from DER-44978 alongside hyperforest 3-boundary transparency to mark the exact |B| = 4 threshold.",
+  "note_sha256": "8b45685bd78715c7cf1a781645ba2274e4ff1d0caa363fadac4224f3e1404529",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44979"
+}

@@ -1,0 +1,165 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/TrotterCharPoly.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.TrotterCharPoly",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_trotter_char_poly_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "81c3376af11eca130e706463bb040e441d5c850ab83dafc7b3d347853c13a0d2",
+      "theorems": [
+        "m1_dim_eq_8m",
+        "m1_zero_mode_law",
+        "m1_root_zero_eval",
+        "m1_root_pos1_eval",
+        "m1_root_pos2_eval",
+        "m1_root_pos3_eval",
+        "m1_root_neg_eval",
+        "m1_total_degree",
+        "m2_dim_eq_8m",
+        "m2_zero_mode_law",
+        "m2_root_zero_eval",
+        "m2_root_pos1_eval",
+        "m2_root_pos2_eval",
+        "m2_root_pos3_eval",
+        "m2_root_pos4_eval",
+        "m2_root_pos5_eval",
+        "m2_root_neg_eval",
+        "m2_total_degree",
+        "m3_dim_eq_8m",
+        "m3_zero_mode_law",
+        "m3_root_zero_eval",
+        "m3_root_pos1_eval",
+        "m3_root_pos2_eval",
+        "m3_root_pos3_eval",
+        "m3_root_pos4_eval",
+        "m3_root_pos5_eval",
+        "m3_root_pos6_eval",
+        "m3_root_neg_eval",
+        "m3_total_degree",
+        "m1_closed_form_exact",
+        "m2_closed_form_numerator",
+        "m1_decays_to_m2",
+        "m2_decays_to_m3"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "ce07df90ab1781b9e3cda465f03cb32d11624eaf742a7297cd25cf330ee182a3",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/trotter_characteristic_polynomials.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:trotter_characteristic_polynomials"
+    },
+    {
+      "bound_sha256": "1b8def537a28c27e6db0380c7dc4b01005e9a49f1df34113f5abd4d981e20e64",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_trotter_characteristic_polynomials"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4c77a0aa7916be959239142c92a93e462f7a85106390f2df438e1a7ea712f2d8",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_49_wdp_trotter_char_poly_spectral_invariance.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WDP-TROTTER-CHAR-POLY-SPECTRAL-INVARIANCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S3_endomorphism_composition",
+    "M1_carrier_multiplicity",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-49",
+  "incoming_edge_ids": [
+    "EDGE::DER-14::derives::DER-49",
+    "EDGE::DER-22::derives::DER-49",
+    "EDGE::DER-48::derives::DER-49",
+    "EDGE::OWE-01::supplies_terms::DER-49",
+    "EDGE::OWE-03::supplies_terms::DER-49",
+    "EDGE::OWE-04::supplies_terms::DER-49"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-49::derives::DER-65",
+    "EDGE::DER-49::motivates_bridge::OWE-3496",
+    "EDGE::DER-49::motivates_bridge::OWE-4772",
+    "EDGE::DER-49::motivates_bridge::OWE-6130"
+  ],
+  "research_map_refs": [
+    "N19",
+    "N20",
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/TrotterCharPoly.lean, establishes cyclic permutation invariance of the trace, quadratic trace invariant, determinant, and full characteristic polynomial of 3x3 integer/ring matrix products (including Trotter-ordered operator words), shows transpose reversal invariance comparing forward and reversed update words, and exhibits non-cyclic word-order pairs where trace and characteristic polynomial split.",
+  "statement_sha256": "b61e8e4f58f285fea1e988417382c9ea74ee065af8c5c79804c470168c41077f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "matrix-word-spectral-invariance",
+      "role": "primary",
+      "statement_sha256": "b61e8e4f58f285fea1e988417382c9ea74ee065af8c5c79804c470168c41077f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "matrix-word-spectral-invariance",
+      "role": "secondary",
+      "statement_sha256": "b61e8e4f58f285fea1e988417382c9ea74ee065af8c5c79804c470168c41077f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The DAG describes general cyclic and reversal laws for matrix words. The registered Lean file checks recorded fractions, dimensions and multiplicities in three supplied cases. The registered Rust source has finite rational trace and transpose tests.",
+    "reviewed_statement_sha256": "b61e8e4f58f285fea1e988417382c9ea74ee065af8c5c79804c470168c41077f",
+    "slug": "matrix-word-spectral-invariance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed-Difference Cyclic Product Trace/Determinant Invariance, 3x3 Characteristic Polynomial Identity, and Word-Reversal Transpose Law"
+}

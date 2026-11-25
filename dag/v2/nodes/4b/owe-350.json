@@ -1,0 +1,104 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "58ace728ac50b9523fb3cd280edcaea6a3acdc7f9ae66973f538342e716d760a",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_finite_to_continuum/cubical_agda_track.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5d2c18e85279b7401e199bef736c76c0ab035c67375bae9092b36ba30c99b26d",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4b3afe3dd00ae0454415860ea6f3ffd074f6e986bffe24b9a614563ccf21ce28",
+      "kind": "local_disk",
+      "path": "agda/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "72ab1977f5518e4a6281a97c07aee438247ae96adf27ddd0d0e68889d13cc87d",
+      "kind": "local_disk",
+      "path": "agda/ObserverIdentity.agda",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "72ab1977f5518e4a6281a97c07aee438247ae96adf27ddd0d0e68889d13cc87d",
+      "kind": "local_disk",
+      "path": "agda/ObserverIdentity.agda",
+      "role": "agda_formalization"
+    },
+    {
+      "content_sha256": "ac923535023583feabbf68df89a007b5da7786994bb3f748af675534776c601f",
+      "kind": "local_disk",
+      "path": "agda/XorPresentation.agda",
+      "role": "agda_formalization"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SPINE-R6-UNTRUNCATED-UNIVALENCE-UNIVALENT-HOST",
+  "defines_terms": [
+    "univalent_identity_host_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "univalent_identity_host_terms"
+  ],
+  "id": "OWE-350",
+  "incoming_edge_ids": [
+    "EDGE::DER-14302::motivates_bridge::OWE-350",
+    "EDGE::DER-701::motivates_bridge::OWE-350"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Partially discharged. DER-14302 prices the built-in Lean equality obstruction and supplies witnessed groupoid paths. In safe Cubical Agda, ObserverIdentity establishes (P ≡ Q) ≃ ExplicitPresIso P Q for varying set-valued carriers and readouts, with explicit inverses, all preservation fields, unit and inverse laws, associativity and distinct XOR loops. Checked with Agda 2.8.0.1-001a4ed and Cubical v0.9. Whether the R7 syntax and checker themselves yield this identification remains open.",
+  "statement_sha256": "5ebea011406ac17554f2896f3a649bfdded21745fbd6ce9be1c2c1714a78a620",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "finite-presentation-univalence",
+      "role": "primary",
+      "statement_sha256": "5ebea011406ac17554f2896f3a649bfdded21745fbd6ce9be1c2c1714a78a620",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "finite-presentation-univalence",
+      "role": "secondary",
+      "statement_sha256": "5ebea011406ac17554f2896f3a649bfdded21745fbd6ce9be1c2c1714a78a620",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "finite-presentation-univalence",
+      "role": "secondary",
+      "statement_sha256": "5ebea011406ac17554f2896f3a649bfdded21745fbd6ce9be1c2c1714a78a620",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Cubical Agda construction and the question whether the Codex supplies univalent identity are different claims.",
+    "reviewed_statement_sha256": "5ebea011406ac17554f2896f3a649bfdded21745fbd6ce9be1c2c1714a78a620",
+    "slug": "finite-presentation-univalence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Untruncated Univalence for Finite Presentations in a Host with Univalent Identity Types, and Whether It Arises from the Codex Itself"
+}

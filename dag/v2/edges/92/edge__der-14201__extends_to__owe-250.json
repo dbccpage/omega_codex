@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14201::extends_to::OWE-250",
+  "edge_terms_docs": [],
+  "from_id": "DER-14201",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Discharges host-Nat-free iteration index NCode and host-List-free occurrence histories OccHistCode inside U Bool over S0_lean_core_host while ungenerated step supply stays in OWE-07.",
+  "note_sha256": "87f2d85b99715f993533bc3031c3c2812dafa20a74559ed93c17c6ced58d633c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-250"
+}

@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ArchiveFacts.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "54a2ba5c5beb09b727140c79077ad7331183cf7fc69044dbc97a32e55d112eba",
+      "theorems": [
+        "dropped_twins"
+      ]
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d7f408ec3d54de0b5bb5551d5dcf2dd7651f3f590dfc079069eb417150656f0d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-37.map.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "catalogue-record",
+  "code": "INTAKE-RESULT-6147",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26147",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26147"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26147::extends_to::OWE-6147"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "All nine named twins record the Lean evidence as DROPPED and rely on Python. T061 and T066 use the plural possessive in the source.",
+  "statement_sha256": "15a57044d753e19555780cdd305e2eb813df7078bf1c066330229fc92d3ccd70",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The nine retained adapter ledger entries identify dropped Lean citations and reliance on the Python checks.",
+    "reviewed_statement_sha256": "15a57044d753e19555780cdd305e2eb813df7078bf1c066330229fc92d3ccd70",
+    "slug": "research-adapter-twin-evidence-custody",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Every research-tree twin (T023,T058-T062,T065,T066,T072) books the tree's Lean as a DROPPED loss row: 'not …"
+}

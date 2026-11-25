@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-368::derives::DER-369",
+  "edge_terms_docs": [],
+  "from_id": "DER-368",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Continue its admitted successor scenario through the successor’s own replay pair while retaining the final-manifest criterion.",
+  "note_sha256": "a47203f1b1a6c6974aad9276296de07c8ffe7a5bde15853ba4500da3697431d2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-369"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "25233ca43c350b1fe0b0c8b7c1407d71e78ca67ec46ca4779c96dc8d5cb9767a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent2/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6099",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6099",
+  "incoming_edge_ids": [
+    "EDGE::DER-26099::extends_to::OWE-6099",
+    "EDGE::DER-36099::extends_to::OWE-6099",
+    "EDGE::OWE-3000::supplies_terms::OWE-6099"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-26099. Given validated controller and orbit replays, surviving repair IDs take priority. A child proposal requires accepted independent replay and complete same-level search. The other branches produce the three source refusal codes. Historical obligation: Recovered claim (low value): Given validated finite inputs, the controller returns exactly one of SameLevelRepair, TypedRefusal (NO_ACTIVE_OBSTRUCTION, INCOMPLETE_SEARCH_EVIDENCE, NO_ADMISSIBLE_RESPONSE) or a replayed ConservativeExtensionProposal. Legacy source: pfp/infrastructure/adapters/retained_profile_cec_bridge.py:_terminalize_declared_search_impl,evaluate_cec_child_packet. Listed in the legacy claim map legacy_2026-11-10/PFP-39.map.json as PFP-39/cec-terminal-trichotomy; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8b59effca6eee4b1e2c1daf462e7ce62a0e07d1c1c893f9dbce6e13db858c28d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "validated-controller-repair-refusal-or-child-proposal",
+      "role": "primary",
+      "statement_sha256": "8b59effca6eee4b1e2c1daf462e7ce62a0e07d1c1c893f9dbce6e13db858c28d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "validated-controller-repair-refusal-or-child-proposal",
+      "role": "secondary",
+      "statement_sha256": "8b59effca6eee4b1e2c1daf462e7ce62a0e07d1c1c893f9dbce6e13db858c28d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-26099",
+      "edge_note_sha256": "b7ddf473a54a13617c167f19537cbed2407fd6ee2437d074941b5267cd61e14c",
+      "statement_sha256": "39ab4f494e88720bb4486bb886e2e94deba888481c5a071d681328b2dedecddc"
+    },
+    "rationale": "The original replay checks branch priority. The stronger controller also requires that the child's complete parent problem equal the caller.",
+    "reviewed_statement_sha256": "8b59effca6eee4b1e2c1daf462e7ce62a0e07d1c1c893f9dbce6e13db858c28d",
+    "slug": "validated-controller-repair-refusal-or-child-proposal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Given validated finite inputs, the controller returns exactly one of SameLevelRepair, TypedRefusal …"
+}

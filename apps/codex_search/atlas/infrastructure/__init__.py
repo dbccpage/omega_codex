@@ -16,13 +16,16 @@ from .filesystem_adapter import (
     ZipArchiveWriterAdapter,
 )
 from .git_adapter import SubprocessGitRepository
+from .graph_store_adapter import PostgresGraphStoreAdapter, ShardedDagV2GraphAdapter
 from .inkscape_adapter import InkscapePdfRendererAdapter
 from .openai_adapter import UrllibOpenAIVectorStoreAdapter
+from .postgres_memory_store import PostgresResearchMemoryStore
 from .sqlite_memory_store import (
     SqliteResearchMemoryStore,
     init_db,
     resolve_snapshot_on_conn,
 )
+from .vector_store_sync_adapter import VectorStoreSyncAdapter
 
 __all__ = [
     "FileSystemExportBundleReader",
@@ -30,11 +33,15 @@ __all__ = [
     "InkscapePdfRendererAdapter",
     "LocalFileSystemAdapter",
     "PlaywrightBrowserExportAdapter",
+    "PostgresGraphStoreAdapter",
+    "PostgresResearchMemoryStore",
     "PyYamlParserAdapter",
+    "ShardedDagV2GraphAdapter",
     "SqliteResearchMemoryStore",
     "SubprocessGitRepository",
     "SubprocessScriptRunnerAdapter",
     "UrllibOpenAIVectorStoreAdapter",
+    "VectorStoreSyncAdapter",
     "ZipArchiveWriterAdapter",
     "file_sha256",
     "init_db",

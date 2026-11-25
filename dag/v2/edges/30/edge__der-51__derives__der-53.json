@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::derives::DER-53",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Cochain curvature holonomy contrasts with combinatorial Regge vertex deficit and discrete Gauss-Bonnet.",
+  "note_sha256": "ecb224275775ee9d2d8ce8d03b099122a21d725f4c2f9c06fa1dc9509ef754d8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-53"
+}

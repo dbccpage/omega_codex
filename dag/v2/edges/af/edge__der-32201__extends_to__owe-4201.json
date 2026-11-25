@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-32201::extends_to::OWE-4201",
+  "edge_terms_docs": [],
+  "from_id": "DER-32201",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Resolved by DER-32201 (fixture_results).",
+  "note_sha256": "2980732233f75111d1103697810cf29443de3874384e5a67320ded636f2948dc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4201"
+}

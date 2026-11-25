@@ -1,0 +1,191 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/OmegaCodex/Presentation.lean",
+      "kind": "lean_decl",
+      "module": "OmegaCodex.Presentation",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_presentation_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "57712d2898d7bd1ddf1afb6aaeabeb6dcdc0aaf21629e0deb5e1f1a6d5410b79",
+      "theorems": [
+        "emit_nil",
+        "emit_cons",
+        "same_iff",
+        "Same.refl",
+        "Same.symm",
+        "Same.trans",
+        "same_iff_behavioralEq",
+        "map_run",
+        "emit_eq",
+        "same",
+        "preserves_same",
+        "ext",
+        "kernel_le_behavioral",
+        "quotient_same_iff_eq",
+        "factor_spec",
+        "factor_unique",
+        "quotient_coarsest_of_section",
+        "kernelComparison_unique",
+        "rewrite_emit",
+        "rewrite_same_iff_nf_eq",
+        "rewrite_same_iff_eqv",
+        "sameOn_iff_same",
+        "countTrue_le_length",
+        "countTrue_mono",
+        "eq_of_countTrue_eq",
+        "all_false_of_countTrue_zero",
+        "length_flatMap_const",
+        "mem_allPairs",
+        "allPairs_length",
+        "bool_not_inj",
+        "rel_true_iff",
+        "exists_word_of_rel_false",
+        "rel_succ_eq_of_stable",
+        "stable_succ",
+        "stable_add",
+        "rel_add_eq_of_stable",
+        "rel_true_iff_of_stable",
+        "falseCount_le",
+        "rel_succ_imp",
+        "falseCount_step_imp",
+        "falseCount_mono",
+        "stable_of_falseCount_eq",
+        "stable_zero_of_falseCount_zero",
+        "stable_or_count",
+        "price_rounds",
+        "rounds_lt",
+        "strict_run_length_le",
+        "lookup_tabulate",
+        "entries_map_const",
+        "entries_tabulate",
+        "lookup_tables",
+        "decideSame_eq_rel",
+        "decideSame_correct",
+        "decideSame_iff_same",
+        "distinguishing_word_lt",
+        "not_sameOn_iff_short_word",
+        "readoutComparisons_eq",
+        "entries_tables",
+        "price_arith",
+        "price_total",
+        "unit_mem_singleton",
+        "parity2_parity4_decided",
+        "parity2_same_parity4",
+        "parity2_isThree4_decided",
+        "parity2_isThree4_word",
+        "parity2_not_same_isThree4"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "8647f16b88bbbcfcb04c588cb9d00cfe61bb51785bb34b4e47359a4d9408f95f",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/presentation/observers.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:presentation_observers"
+    },
+    {
+      "content_sha256": "e2da49d14fb2742ce499b67a61dbac56cda0d22089a7c4f5ea6a301747656eb3",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/sameness.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "7a7c1de16f9be812f49205fbb11ca2950ca08ff006a0c35a0b24871728e29ac9",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/behavioral.rs",
+      "role": "rust_adapter"
+    },
+    {
+      "content_sha256": "c54b3cd3b525d5477491172aaef08b9f18fb10c85eb38395e73993b1d009a778",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/rewriting.rs",
+      "role": "rust_adapter"
+    },
+    {
+      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/codex_spine.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CODEX-PRESENTATION-SAMENESS-DECIDED-AND-PRICED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-600",
+  "incoming_edge_ids": [
+    "EDGE::DER-34::derives::DER-600",
+    "EDGE::DER-39::derives::DER-600",
+    "EDGE::DER-89::derives::DER-600",
+    "EDGE::OWE-01::supplies_terms::DER-600",
+    "EDGE::OWE-04::supplies_terms::DER-600"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "legacy_source_record": {
+    "rust_correspondence": "sameness.rs mirrors the new two-presentation procedure (rel, refineRel, rounds, decideSame, readoutComparisons, lookupBudget) and is tested on finite instances in code/rust/tests/presentation/observers.rs (der_600_*): parity on 2 and 4 states, parity against is-three on 4 states, carriers of sizes 3 and 6, and every presentation and start pair for (n, m) = (1, 1), (1, 2), (2, 2) over 2 contexts and with n = 3, m = 2 over 1 context (Bool readouts, every start pair, 37380 cases) against literal comparison of all words up to length n*m. Its operation counts are counts of this Rust code, not Lean theorems. behavioral.rs and rewriting.rs are the DER-39 and DER-89 routes that the Lean adapters reuse; they do not implement the new procedure."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-600::derives::DER-12200",
+    "EDGE::DER-600::derives::DER-16220",
+    "EDGE::DER-600::derives::DER-9141",
+    "EDGE::DER-600::derives::DER-9710",
+    "EDGE::DER-600::extends_to::DER-14302",
+    "EDGE::DER-600::extends_to::DER-14400"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N15",
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/OmegaCodex/Presentation.lean, gives rung 5 one shared vocabulary: a Presentation over declared contexts and readouts is a carrier with an action and an observer; emission emit P x sends a finite context word to the readout after running it; two pointed presentations are Same when their emissions are equal (same_iff), which on one carrier is DER-39's behavioural equivalence (same_iff_behavioralEq). A Compression is a surjective carrier map commuting with action and observer; it preserves emission and sameness (Compression.emit_eq, Compression.preserves_same), compressions compose, and DER-39's behavioural quotient is a compression whose points are Same only when equal (quotient_same_iff_eq). Given a section of a compression's map as data, the compression factors the quotient map uniquely (quotient_coarsest_of_section, Compression.factor_unique); kernelComparison_unique is the kernel form. The current construction assumes the section; an attempted sectionless proof used Classical.choice and is not in the module, and no theorem states that a section or choice is necessary. A terminating, locally confluent rewrite system with a supplied normaliser presents its equivalence classes: two terms are Same iff their normal forms agree iff they are equivalent (rewrite_same_iff_nf_eq, rewrite_same_iff_eqv, via DER-89). Exit test, for presentations on Fin n and Fin m, a finite context list cs and decidable readout equality: Moore refinement on the n*m product table decides SameOn cs (decideSame_correct), and decides Same when cs lists every context (decideSame_iff_same). Three kinds of result are kept apart. On the refinement relation: it is stable after n*m - 1 rounds (price_rounds, rounds_lt), so any difference shows on a word over cs of length < n*m (distinguishing_word_lt, not_sameOn_iff_short_word). On the tables: the round-0 table has n*m entries, one readout comparison each (readoutComparisons_eq). On a supplied accounting model: lookupBudget is a stated expression and price_total is an inequality about it; it is not an instrumented count of an execution and not a runtime or optimality result. The comparison class is this one procedure; no lower bound is stated. Parity on 2 and 4 states is decided Same; parity against is-three on 4 states is decided not Same with the one-letter word exhibited.",
+  "statement_sha256": "38849982543fbd070b5150a22aeb26acf7e6d4adfd89e922d95e12237fcd2151",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-presentation-sameness",
+      "role": "primary",
+      "statement_sha256": "38849982543fbd070b5150a22aeb26acf7e6d4adfd89e922d95e12237fcd2151",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "finite-presentation-sameness",
+      "role": "secondary",
+      "statement_sha256": "38849982543fbd070b5150a22aeb26acf7e6d4adfd89e922d95e12237fcd2151",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite presentations have a bounded sameness decision and a declared lookup cost model. Lean and Rust references have separate implementation, adapter, and check roles.",
+    "reviewed_statement_sha256": "38849982543fbd070b5150a22aeb26acf7e6d4adfd89e922d95e12237fcd2151",
+    "slug": "finite-presentation-sameness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced"
+}

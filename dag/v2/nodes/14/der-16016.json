@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "LGGR-C16-FILLED-TRIANGLE-CLOSURE-FAILURE-VS-BUDGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16016",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16016"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16016::derives::DER-16019",
+    "EDGE::DER-16016::derives::DER-16020",
+    "EDGE::DER-16016::derives::DER-16035"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "D_1 D_0 = 0; D_1 (1, 1, 1) = 1 != 0 (closure failure); (1, 1, 2) = D_0 (0, 1, 2) is exact.",
+  "statement_sha256": "cf84f3ea5a40b2b9ba6bbe2b2da8118c00c4b0cc8f5ea05426183129448f5a0d",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "filled-triangle-closure-failure-and-exact-sample",
+      "role": "primary",
+      "statement_sha256": "cf84f3ea5a40b2b9ba6bbe2b2da8118c00c4b0cc8f5ea05426183129448f5a0d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "filled-triangle-closure-failure-and-exact-sample",
+      "role": "secondary",
+      "statement_sha256": "cf84f3ea5a40b2b9ba6bbe2b2da8118c00c4b0cc8f5ea05426183129448f5a0d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The triangle coboundaries compose to zero. The cochain with all entries one fails closure and the supplied gradient with entries 1, 1, 2 is exact.",
+    "reviewed_statement_sha256": "cf84f3ea5a40b2b9ba6bbe2b2da8118c00c4b0cc8f5ea05426183129448f5a0d",
+    "slug": "filled-triangle-closure-failure-and-exact-sample",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Filled triangle: closure failure vs budget exactness"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5bfa40b033dae4a0f8f77d4a09e23d3403d909ba1f7086b03d153e07c890d77e",
+      "kind": "local_disk",
+      "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4189",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4189",
+  "incoming_edge_ids": [
+    "EDGE::DER-384::motivates_bridge::OWE-4189",
+    "EDGE::OWE-3000::supplies_terms::OWE-4189"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): LGGR joint-kernel replay: 729 pairs of 2x2 D and 1x2 Q over {-1,0,1}; nonzero QD row has perpendicular spanning vector in [-2,2] box, making direct search complete for those shapes. Read in dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md (sha256 685fce2befa7), L8298. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d9359131dc8a425711d8e3714cecf48f564172e00672e928d7c02db2bee8462a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-by-two-report-kernel-witness-grid-census",
+      "role": "primary",
+      "statement_sha256": "d9359131dc8a425711d8e3714cecf48f564172e00672e928d7c02db2bee8462a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "two-by-two-report-kernel-witness-grid-census",
+      "role": "secondary",
+      "statement_sha256": "d9359131dc8a425711d8e3714cecf48f564172e00672e928d7c02db2bee8462a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-by-two-report-kernel-witness-grid-census",
+      "role": "secondary",
+      "statement_sha256": "d9359131dc8a425711d8e3714cecf48f564172e00672e928d7c02db2bee8462a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The ternary grid compares 729 ordered matrix pairs. For a nonzero report row its perpendicular spans the kernel with coordinates inside the tested box.",
+    "reviewed_statement_sha256": "d9359131dc8a425711d8e3714cecf48f564172e00672e928d7c02db2bee8462a",
+    "slug": "two-by-two-report-kernel-witness-grid-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR joint-kernel replay: 729 pairs of 2x2 D and 1x2 Q over {-1,0,1}; nonzero QD row has perpendicular …"
+}

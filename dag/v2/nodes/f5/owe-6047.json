@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6047",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6047",
+  "incoming_edge_ids": [
+    "EDGE::DER-20::motivates_bridge::OWE-6047",
+    "EDGE::OWE-3000::supplies_terms::OWE-6047"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Meron 2D/3D/4D/SU(2) replay compares wire strings to sealed fixtures; 24/24 rates are generate_mock_model_response; c2 in Z/2, Hopf linking, partition sums are fixture constants. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/fixture_replay_2026_10_03_meron_offline_mock/summary.json. Listed in the legacy claim map legacy_2026-11-10/PFP-19.map.json as PFP-19/meron-fixture-offline-mock; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "14e648fe44ece66b2c15be26cff4f64275d20e5bc8c4d232f4c9ccbefbf557e5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "offline-meron-fixture-wire-custody-replay",
+      "role": "primary",
+      "statement_sha256": "14e648fe44ece66b2c15be26cff4f64275d20e5bc8c4d232f4c9ccbefbf557e5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "82",
+      "key": "statistical-mechanics",
+      "label": "Statistical mechanics, structure of matter",
+      "review_slug": "offline-meron-fixture-wire-custody-replay",
+      "role": "secondary",
+      "statement_sha256": "14e648fe44ece66b2c15be26cff4f64275d20e5bc8c4d232f4c9ccbefbf557e5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "offline-meron-fixture-wire-custody-replay",
+      "role": "secondary",
+      "statement_sha256": "14e648fe44ece66b2c15be26cff4f64275d20e5bc8c4d232f4c9ccbefbf557e5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The 24 fixture comparisons replay generated wire strings. The topological and partition quantities are fixture contents.",
+    "reviewed_statement_sha256": "14e648fe44ece66b2c15be26cff4f64275d20e5bc8c4d232f4c9ccbefbf557e5",
+    "slug": "offline-meron-fixture-wire-custody-replay",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Meron 2D/3D/4D/SU(2) replay compares wire strings to sealed fixtures; 24/24 rates are …"
+}

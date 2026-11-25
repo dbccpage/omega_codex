@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-30::motivates_bridge::OWE-10",
+  "edge_terms_docs": [],
+  "from_id": "DER-30",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Explicit rooted cochain primitives and L1 strong duality on Delta^2/Delta^3 narrow OWE-10 to endogenous simplicial complex emergence",
+  "note_sha256": "5f2c4966152dbc1ccbf0c8a9d54a93b8453f9bd68f8b4aecb124b335c1e735f7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10"
+}

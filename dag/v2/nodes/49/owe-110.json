@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "732f3d57da5af5b7ed954c515196a9760767459322944718261adf10b3dbb1b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "ASS-OBSERVATION-TO-CHARACTER-CONNECTOR",
+  "defines_terms": [
+    "exchange_observation_character_connector"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "exchange_observation_character_connector"
+  ],
+  "id": "OWE-110",
+  "incoming_edge_ids": [
+    "EDGE::DER-16101::extends_to::OWE-110",
+    "EDGE::DER-330::motivates_bridge::OWE-110"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N04",
+    "N08"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16101 on the stated terms. For the stated sum/difference port model a record returns a character exactly when its fit is unique. Equal nonzero arms with a dark sum port select the sign. A one-arm record fits both characters. The result uses the declared measurement model and asserts no performed experiment. Historical obligation: OWED: DER-330 classifies the exchange characters (exactly the trivial one and the sign) and shows that the character laws do not select the sign; its equivalences (operational_nontrivial_iff_faithful, operational_nontrivial_iff_labels_separate) relate readings of one supplied character. Not established: which character an observation realises. Discharge requires a declared observation type whose values do not contain a character, a map from observations to ExchangeCharacter (or to the DER-174 index below 2) defined without reference to the desired value, and core Lean statements that the map is determined by the observation and that a declared class of observations yields OperationalNontrivial; or, for an observation that does not determine the character, an explicit unresolved result instead of a default to the sign. Supplying the sign, nontriviality, faithfulness or label separation as an input does not discharge this node. Source: adversarial review of PR #52 (2026-11-11), finding 3; 19L57G1 ASS-11 keeps the end-to-end connector open. Until met, DER-330 is a classification over supplied characters and is not an operational or physical derivation of the sign.",
+  "statement_sha256": "74df04ad79dca69f2142561ac5e3e4ea148cfdfb6b9220adb16fc1ad234d791f",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "unique-port-fit-selects-an-exchange-character",
+      "role": "primary",
+      "statement_sha256": "74df04ad79dca69f2142561ac5e3e4ea148cfdfb6b9220adb16fc1ad234d791f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "unique-port-fit-selects-an-exchange-character",
+      "role": "secondary",
+      "statement_sha256": "74df04ad79dca69f2142561ac5e3e4ea148cfdfb6b9220adb16fc1ad234d791f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "unique-port-fit-selects-an-exchange-character",
+      "role": "secondary",
+      "statement_sha256": "74df04ad79dca69f2142561ac5e3e4ea148cfdfb6b9220adb16fc1ad234d791f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared measured record selects only a unique character fit. Both candidates fit the one-arm witness.",
+    "reviewed_statement_sha256": "74df04ad79dca69f2142561ac5e3e4ea148cfdfb6b9220adb16fc1ad234d791f",
+    "slug": "unique-port-fit-selects-an-exchange-character",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Operational bridge for the exchange sign: an observation that does not contain the character determines which character it realises"
+}

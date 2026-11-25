@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0617::derives::DER-9200",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0617",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses the Gaussian-rational carrier, multiplicative square norm and the supplied i.",
+  "note_sha256": "973afd19f7ab9b5a4c904307f32b4e74191d0ce97fcdc8ad545e068c7c25a104",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9200"
+}

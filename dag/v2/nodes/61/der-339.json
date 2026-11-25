@@ -1,0 +1,129 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/PricedHiddenChordSquare.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.PricedHiddenChordSquare",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/PricedHiddenChordSquare.verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b1ff3d89170c2ca3b6887f8179de40f347ddc4a2619de768f0cd2a943e2e5bb9",
+      "theorems": [
+        "read_separates",
+        "repairCorrect_iff_correct",
+        "readOnce_has_decoder",
+        "readOnce_correct",
+        "readOnce_cost",
+        "every_repair_policy_pays",
+        "cheapest_adaptive_policy",
+        "adaptiveOpt_eq_cheapest",
+        "equal_unit_total_optimum",
+        "both_mem",
+        "cheapest_attained",
+        "cheapest_le",
+        "common_edit_forces_equal",
+        "fiber_eq_both",
+        "instrument_cases",
+        "minimum_choices",
+        "price_le_path",
+        "read_injective",
+        "state_cases",
+        "states_eq_both",
+        "strategy_cost_eq_wc"
+      ]
+    },
+    {
+      "bound_sha256": "4588a35afbd1ab013a5537a261221f3c3d426e9834a6200f2d5fe59f09c02055",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_editable_chord_square.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_editable_chord_square"
+    },
+    {
+      "content_sha256": "2218497ee8d1a523a5511e7fd23315f57331e73d138482aec1781cda1977666d",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4a10744c03d81dc5c042e6df0fe679b0e35190400b572e30104b433cd981bb22",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "WDP-BINARY-PRICED-HIDDEN-CHORD-REPAIR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-339",
+  "incoming_edge_ids": [
+    "EDGE::DER-338::derives::DER-339",
+    "EDGE::DER-340::derives::DER-339",
+    "EDGE::OWE-01::supplies_terms::DER-339",
+    "EDGE::OWE-03::supplies_terms::DER-339"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-339::motivates_bridge::OWE-4243",
+    "EDGE::DER-339::motivates_bridge::OWE-4244",
+    "EDGE::DER-339::motivates_bridge::OWE-4246",
+    "EDGE::DER-339::motivates_bridge::OWE-4247",
+    "EDGE::DER-339::motivates_bridge::OWE-4248"
+  ],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a fixed visible record and mask in DER-338, assume both hidden chord completions have a finite minimum edit. A deterministic finite adaptive tree may read the chord or either full face parity at independently supplied natural-number prices. The reads leave the state fixed and leaf edits must be minimum for every completion that reaches them. The least worst-case summed read price is the minimum of the three prices, attained by one cheapest read followed by a minimum edit. Each path of any correct tree pays at least that price, including trees with repeated reads. PricedObservation.adaptiveOpt yields the same value by a correctness equivalence. If both minimum edit costs are one and a flip costs one in the read-price unit, the minimum worst-case total increases by one. Rust direct vertex-label search supplies the minimum edit sets, and independent adaptive policy search agrees with the price formula and tied cheapest first reads on 10584 cases: 392 feasible pairs times 27 positive price triples. The other 120 pairs fail the two-feasible policy boundary. A live Lean check also compares the generic optimum with Rust for 27 triples on the equal-cost fixture.",
+  "statement_sha256": "7eb91a3957e09fa45b3d04e75c4244e8add8e183f8a976f362a5d1e4d267cf3b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "minimum-worst-case-read-price-for-two-feasible-hidden-chord-completions",
+      "role": "primary",
+      "statement_sha256": "7eb91a3957e09fa45b3d04e75c4244e8add8e183f8a976f362a5d1e4d267cf3b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "minimum-worst-case-read-price-for-two-feasible-hidden-chord-completions",
+      "role": "secondary",
+      "statement_sha256": "7eb91a3957e09fa45b3d04e75c4244e8add8e183f8a976f362a5d1e4d267cf3b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "minimum-worst-case-read-price-for-two-feasible-hidden-chord-completions",
+      "role": "secondary",
+      "statement_sha256": "7eb91a3957e09fa45b3d04e75c4244e8add8e183f8a976f362a5d1e4d267cf3b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "With independent supplied prices, the minimum is the least price of the three separating reads. A correct leaf edit is minimal for every completion reaching it.",
+    "reviewed_statement_sha256": "7eb91a3957e09fa45b3d04e75c4244e8add8e183f8a976f362a5d1e4d267cf3b",
+    "slug": "minimum-worst-case-read-price-for-two-feasible-hidden-chord-completions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Least Worst-Case Observation Cost for Hidden-Chord Repair"
+}

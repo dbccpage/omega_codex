@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/PresentationObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.PresentationObligations",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/PresentationObligations.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6b6c4713f09717f311678d30337c6a7fcad95bb6b024a55330cd012816f1ce14",
+      "theorems": [
+        "family_never_grows_carrier",
+        "internal_family_cannot_grow_carrier",
+        "graph_growth_is_supplied"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SHORTLIST-3572",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16414",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16414"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16414::extends_to::OWE-3572",
+    "EDGE::DER-16414::extends_to::OWE-6337"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every internal replay fixes the graph stores, and no nextFamilyP block grows the carrier. In a live, well-formed state with an existing parent, the supplied upBlock increments the occurrence and each of the three graph relation store lengths by one.",
+  "statement_sha256": "c7fa29ea4ac862bef1f8d95dc340615d75cc39d001a09c79c58ea5b3dc54e9a0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "internal-replay-carrier-invariance",
+      "role": "primary",
+      "statement_sha256": "c7fa29ea4ac862bef1f8d95dc340615d75cc39d001a09c79c58ea5b3dc54e9a0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "internal-replay-carrier-invariance",
+      "role": "secondary",
+      "statement_sha256": "c7fa29ea4ac862bef1f8d95dc340615d75cc39d001a09c79c58ea5b3dc54e9a0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The internal response family fixes graph stores and cannot enlarge the declared carrier.",
+    "reviewed_statement_sha256": "c7fa29ea4ac862bef1f8d95dc340615d75cc39d001a09c79c58ea5b3dc54e9a0",
+    "slug": "internal-replay-carrier-invariance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Internal response families preserve the carrier"
+}

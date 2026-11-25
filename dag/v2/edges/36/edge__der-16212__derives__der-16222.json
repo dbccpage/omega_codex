@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16212::derives::DER-16222",
+  "edge_terms_docs": [],
+  "from_id": "DER-16212",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Computation.BinaryTMClock for the checked construction.",
+  "note_sha256": "eaa1da5ed53ad8dce0bc105be4afa01d18e0e88986e7a2ccca8da0311369be87",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16222"
+}

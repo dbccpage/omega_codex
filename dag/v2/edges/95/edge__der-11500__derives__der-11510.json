@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11500::derives::DER-11510",
+  "edge_terms_docs": [],
+  "from_id": "DER-11500",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "RootOrderAllModuli imports QuadraticMassKeeping.",
+  "note_sha256": "dc9a0011553c7d9a5e5feac32533eb84872b4093949aac19d58d26ebe5e14abe",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11510"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44988::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44988",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Establishes treewidth and exact-integer factor-rank lower bounds on CountDeriv contrasting with constant-arity chains without settling OWE-51.",
+  "note_sha256": "d49d58bebf809df311886ef9d0a45c54ce8ceafc13732a1b12860a66be9d47ee",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

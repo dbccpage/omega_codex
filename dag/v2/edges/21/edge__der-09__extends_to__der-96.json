@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-09::extends_to::DER-96",
+  "edge_terms_docs": [],
+  "from_id": "DER-09",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-09's refusal modes have no mode in which a refused input is remembered and performed when attempted again. ObstructionProtocolWitnesses specifies such a mode on a different carrier and shows that it delays and does not keep out (two_attempt_difference, performed_within_double). RetentionAndRefusal is not imported.",
+  "note_sha256": "9422682cfa75ddfe11025d283e3a05b16b89579463dcf47d3e694e63c44d8b5a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-96"
+}

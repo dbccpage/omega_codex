@@ -1,0 +1,149 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ObserverCoverage.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ObserverCoverage",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_observer_coverage_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4f15ad6f501b68b65cb850adbad58815d3e631a250979922715fdee684dc7685",
+      "theorems": [
+        "coord_le_weightedNorm",
+        "observer_bounds_coordinate",
+        "bundle_relative_non_tearing",
+        "bundle_non_tearing_unit_bound",
+        "transfer_rejected_on_excess",
+        "blindBundle_unmonitored_coord2",
+        "blind_transfer_admitted",
+        "adequateBundle_is_jointly_adequate",
+        "adequate_bundle_rejects_transfer",
+        "blindBundle_bound_fails",
+        "blindBundle_not_jointly_adequate",
+        "wnorm_truncates_to_shorter_list",
+        "worstPhi_ge_mem",
+        "max_bounds_each",
+        "excess_not_ceiling",
+        "empty_not_jointly_adequate",
+        "quotient_zero_for_every_t",
+        "raw_coordinate_of_every_t",
+        "quotient_residual_bounds_no_raw_coordinate",
+        "raw_bundle_rejects_shift"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "55c6d70bb4dbfc830970b1d40771b5bc69ad92a29f311ec65fe1fe5a808f9969",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_observer_coverage_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_observer_coverage_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_observer_coverage_mutations"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "b93d84a77a36a05846a67552079b58ee3ef83a0abcd683cbfa380caeee0493bd",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/observer_coverage.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c899c06aee04bb0164769e27d4133e326bab836f94877d318c1aa8e06d82ba1d",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_151_observer_coverage_bound_blind_mode_countermodels.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "LGGR-OBSERVER-COVERAGE-BOUND-BLIND-MODE-COUNTERMODELS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-151",
+  "incoming_edge_ids": [
+    "EDGE::DER-69::extends_to::DER-151",
+    "EDGE::OWE-01::supplies_terms::DER-151",
+    "EDGE::TFQ-0666::extends_to::DER-151"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-151::motivates_bridge::OWE-3332",
+    "EDGE::DER-151::motivates_bridge::OWE-3333",
+    "EDGE::DER-151::motivates_bridge::OWE-6027"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N15",
+    "OQ-06",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ObserverCoverage.lean (core-only reconstruction of LGGR@0b026fa:papers/140_observer_robust_control_of_obstruction_diagnostics/lean4/{ObserverRobustControlCore,JointDetectorAdequacy}.lean and code/tests/test_coordinate_scope.py; the PFP mirror at 8050c66 papers/non_pfp/008_... has identical Lean files; layer structural obstruction, no detector or institutional reading): with Nat weights, Int cochains and a weighted L1 norm on lists, an observer whose norm of c' is within tolerance of its norm of c bounds each weighted coordinate (coord_le_weightedNorm, observer_bounds_coordinate); under JointlyAdequate and BundleAdmissible every coordinate k < m has an observer o whose weight on k is some w > 0 (o.weights[k]? = some w) with w*|c'_k| <= norm(c) + tol, and |c'_k| itself since w >= 1 (bundle_relative_non_tearing, bundle_non_tearing_unit_bound); the bundle with weights [1,0,0],[0,1,0] and tolerance 0 admits [1,1,0] -> [0,0,K] for every K (blind_transfer_admitted), the bound fails for the blind bundle when K >= 2 (blindBundle_bound_fails), adding [0,0,1] makes it jointly adequate and rejects every K >= 1 (adequateBundle_is_jointly_adequate, adequate_bundle_rejects_transfer); ceiling lemmas (worstPhi_ge_mem, max_bounds_each, excess_not_ceiling, empty_not_jointly_adequate); on one edge with coboundary B = (-1,1), for every t the cochain (t) has zero residual against the supplied potential (0,t) while its raw coordinate is |t|, so a residual against the hand-supplied potential (0,t) being zero bounds no raw coordinate (quotient_residual_bounds_no_raw_coordinate, raw_bundle_rejects_shift). Negative fixtures: blindBundle_bound_fails, blindBundle_not_jointly_adequate, blindBundle_unmonitored_coord2, wnorm_truncates_to_shorter_list, empty_not_jointly_adequate. Differences from the source: the legacy bundle_relative_non_tearing left the weight w untied to the observer's weight on coordinate k (so it was only the unit bound) and is repaired here; the legacy ceiling_bounds_each took a ceiling-admitted hypothesis whose admissibility part was unused and is restated as max_bounds_each; transfer_rejected_on_excess is the legacy transfer_detected_and_rejected; coordinates read with l[k]?, observers carry no name; the legacy quotient-vs-raw claim was python-checked only and is a theorem over Int for all t here, with the residual taken against a supplied potential and no residual minimisation defined; covered-transfer-and-drift prose not carried. Admissions: Lean core host, Nat weights and Int cochains as lists (rational data scaled to Int, no real version), weighted norm truncates to the shorter list, raw norm with no quotient minimisation, declared 3-coordinate bundle with zero tolerances, hand-supplied one-edge incidence map. No minimum is claimed. OPEN/OWED: residual minimisation over a quotient, covered-transfer-and-drift behaviour over many steps, any LP or float observer.",
+  "statement_sha256": "9a7c3c338d2f07504535a7c3ce0439039036e5fea898027269da5f7d7b1277d0",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "jointly-adequate-observer-coordinate-bounds-and-blind-mode",
+      "role": "primary",
+      "statement_sha256": "9a7c3c338d2f07504535a7c3ce0439039036e5fea898027269da5f7d7b1277d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "jointly-adequate-observer-coordinate-bounds-and-blind-mode",
+      "role": "secondary",
+      "statement_sha256": "9a7c3c338d2f07504535a7c3ce0439039036e5fea898027269da5f7d7b1277d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "jointly-adequate-observer-coordinate-bounds-and-blind-mode",
+      "role": "secondary",
+      "statement_sha256": "9a7c3c338d2f07504535a7c3ce0439039036e5fea898027269da5f7d7b1277d0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The weighted norm gives a coordinate bound where a declared observer has positive weight. A blind coordinate and a zero-residual raw shift give separate failures.",
+    "reviewed_statement_sha256": "9a7c3c338d2f07504535a7c3ce0439039036e5fea898027269da5f7d7b1277d0",
+    "slug": "jointly-adequate-observer-coordinate-bounds-and-blind-mode",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Observer-Bundle Coverage Bound, Blind-Mode Countermodels and Quotient-Versus-Raw Fixture"
+}

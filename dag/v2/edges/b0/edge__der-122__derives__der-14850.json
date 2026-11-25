@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-122::derives::DER-14850",
+  "edge_terms_docs": [],
+  "from_id": "DER-122",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.ProbeAcquisition for Tr, Eval, Proto, runP, Consistent, Sharp, and promisedCount.",
+  "note_sha256": "f4a5535bf09281b0a78cce268726e5f2675ada4be9019e92d9096d94164a501a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14850"
+}

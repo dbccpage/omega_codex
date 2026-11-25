@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "9be5e330cac132df2ac5eb615fc7fad164a592aaded573ff5acb23fe2630aeef",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g3_top_a_2.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4730",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4730",
+  "incoming_edge_ids": [
+    "EDGE::DER-24730::extends_to::OWE-4730",
+    "EDGE::DER-61::motivates_bridge::OWE-4730",
+    "EDGE::OWE-3000::supplies_terms::OWE-4730"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24730. Recovered claim (low value): Finite groupoid check over a dagger category: the monoid {1,z} with z^2=z and identity dagger is a dagger category but not a groupoid; C3 is a groupoid; components rooted with chosen arrows from the root. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g3_top_a_2.md (sha256 9be5e330cac1), T:finite_groupoid.rs tests 190-260. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "44390d947d58f5798bfbc791cf1acbd6a192b6a030afe9a8d10e6a35e2b6a24a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "dagger-monoid-counterexample-and-rooted-groupoid-coordinates",
+      "role": "primary",
+      "statement_sha256": "44390d947d58f5798bfbc791cf1acbd6a192b6a030afe9a8d10e6a35e2b6a24a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "dagger-monoid-counterexample-and-rooted-groupoid-coordinates",
+      "role": "secondary",
+      "statement_sha256": "44390d947d58f5798bfbc791cf1acbd6a192b6a030afe9a8d10e6a35e2b6a24a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "dagger-monoid-counterexample-and-rooted-groupoid-coordinates",
+      "role": "secondary",
+      "statement_sha256": "44390d947d58f5798bfbc791cf1acbd6a192b6a030afe9a8d10e6a35e2b6a24a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24730",
+      "edge_note_sha256": "d286a2cc53e726a57aced8168fcddf5566adefd0a547f77b6243d718877bfa9d",
+      "statement_sha256": "6c244c8a5c0a213b488a318de60da7e4a52728950913cad8a6aa7ebf11683d95"
+    },
+    "rationale": "The idempotent dagger monoid contains a noninvertible element. The cyclic example has inverses, and the chosen rooted arrows give mutually inverse coordinate maps.",
+    "reviewed_statement_sha256": "44390d947d58f5798bfbc791cf1acbd6a192b6a030afe9a8d10e6a35e2b6a24a",
+    "slug": "dagger-monoid-counterexample-and-rooted-groupoid-coordinates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite groupoid check over a dagger category: the monoid {1,z} with z^2=z and identity dagger is a dagger …"
+}

@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "289d6552f2130afb90c4bc6314accbc227fa4df22dbfe82cb2406404a591050b",
+      "kind": "local_disk",
+      "path": "atlas/archive/070_pea/110_conditional_density_lift_and_dual_witness_xi_functional/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "catalogue-record",
+  "code": "LGGR-PAPER-009",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8124",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::extends_to::OWE-8124",
+    "EDGE::OWE-01::supplies_terms::OWE-8124"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-P009"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Preserved byte-locked archive package for Paper 009 (110_conditional_density_lift_and_dual_witness_xi_functional), containing 79 files and 15 source claims retained as unverified historical source records.",
+  "statement_sha256": "2118592c752fb274e817c9a754acc1b43b60ac76eee1ba5a1a5c3a530036cd6b",
+  "status_detail": "ARCHIVED_UNREPLAYED_PAPER",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The node registers a byte-preserved paper package containing historical source claims. The subjects of particular claims belong to their own records.",
+    "reviewed_statement_sha256": "2118592c752fb274e817c9a754acc1b43b60ac76eee1ba5a1a5c3a530036cd6b",
+    "slug": "conditional-density-lift-and-dual-witness-xi-functional",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Archived Paper Package 009: 110_conditional_density_lift_and_dual_witness_xi_functional"
+}

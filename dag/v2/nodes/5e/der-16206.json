@@ -1,0 +1,115 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ShiftMinimumBounds.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ShiftMinimumBounds",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/ShiftMinimumBounds.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a8aa5fe2c8e2291a6cbb70455f11e8a92b720b4606d99f4479c7483fe9b25f2b",
+      "theorems": [
+        "reverse_cost_le",
+        "minimum_bounds"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "e44099c70b7519a0851380e605eb6f76cf560fce98e8bfe985dc9acf573f2d4e",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/shift_minimum_bounds.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "3e80ff7005d7bd6dc4ed83ebcbb39d74b739ccaa98d756d730f5fe55191b513e",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/repair.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3707b6396df4b3b3ed688ead6650b75c6e71035b43f3827d55b498198aa9940c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16206_shift_minimum_bounds.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a2244adcf980e28bf19d25730eb2d064ed466e4e678942c9f75e17d879b1eda5",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16206_shift_minimum_bounds.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "SHIFTMINIMUMBOUNDS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16206",
+  "incoming_edge_ids": [
+    "EDGE::DER-11300::derives::DER-16206",
+    "EDGE::OWE-01::supplies_terms::DER-16206"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16206::extends_to::OWE-9301"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The least integer shift sum lies between the loop cost plus the pair disagreement and that same lower bound plus twice the oriented complete-graph objective at any comparison potential. The Rust census checks the 81 ordered atom lists with term count 0 through 2 and length 0 through 2 whose endpoints lie below that count, against the potentials in {-1, 0, 1} on those terms (679 pairs): each pair meets the reverse residual bound and the loop-plus-disagreement floor, and on each list the least shift sum inside that box meets the upper bound at every potential in the box; that census does not claim the box contains the global integer minimizer and does not claim every state.",
+  "statement_sha256": "ba402429777233f9a8dbd7438401bc462e1b58b262c55586a3da1ea53bcca55d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "two-sided-integer-shift-minimum-bounds-with-pair-disagreement",
+      "role": "primary",
+      "statement_sha256": "ba402429777233f9a8dbd7438401bc462e1b58b262c55586a3da1ea53bcca55d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "two-sided-integer-shift-minimum-bounds-with-pair-disagreement",
+      "role": "secondary",
+      "statement_sha256": "ba402429777233f9a8dbd7438401bc462e1b58b262c55586a3da1ea53bcca55d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "two-sided-integer-shift-minimum-bounds-with-pair-disagreement",
+      "role": "secondary",
+      "statement_sha256": "ba402429777233f9a8dbd7438401bc462e1b58b262c55586a3da1ea53bcca55d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The minimum is bounded below by loop-plus-pair disagreement and above by that floor plus twice the oriented complete-graph objective at any comparison potential.",
+    "reviewed_statement_sha256": "ba402429777233f9a8dbd7438401bc462e1b58b262c55586a3da1ea53bcca55d",
+    "slug": "two-sided-integer-shift-minimum-bounds-with-pair-disagreement",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two-sided bounds for the least integer shift"
+}

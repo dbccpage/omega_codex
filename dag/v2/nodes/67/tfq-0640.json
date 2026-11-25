@@ -1,0 +1,127 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/GuardedHistoryCoherence.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.GuardedHistoryCoherence",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_guarded_history_coherence_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543",
+      "theorems": [
+        "run_cons_some",
+        "run_cons_none",
+        "helper_swap_preserves_run",
+        "commuting_swap_preserves_run",
+        "add_before_remove_helps",
+        "count_kernel_swap",
+        "remove_first_refused_at_zero",
+        "total_append",
+        "backtrack_invariant",
+        "face_move_invariant",
+        "moves_preserve_total"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4e961b0f04555645648cfdcd15cd7124bd8293a44851fb3effe86a0ed595d1e1",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0640_wdp_gb15_guarded_history_coherence_swap_invariance.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-GB15-HISTORY-COHERENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0640",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0640",
+    "EDGE::TFQ-0639::derives::TFQ-0640"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0641"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0639"
+    ],
+    "stage": "06_wdp",
+    "uuid": "9d5ebb25-04e8-583f-ab49-c55dc9e9d729"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0640::derives::TFQ-0641"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb15 guarded history coherence swap invariance formalizes exact relations verified by Lean theorems helper_swap_preserves_run, run_cons_some over declared finite carriers.",
+  "statement_sha256": "0620e99605251e3d634a2de30927d5cabdd9a7b84ed197e86d22999edaf3fd37",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "guarded-swap-and-successful-run",
+      "role": "primary",
+      "statement_sha256": "0620e99605251e3d634a2de30927d5cabdd9a7b84ed197e86d22999edaf3fd37",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "guarded-swap-and-successful-run",
+      "role": "secondary",
+      "statement_sha256": "0620e99605251e3d634a2de30927d5cabdd9a7b84ed197e86d22999edaf3fd37",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "DER-42",
+      "statement_sha256": "74c62a7a6d57adfcd5e2e6ce598f85b74a36867c05c7957a4730945b783a30ef"
+    },
+    "rationale": "A supplied legal two-event swap preserves the result in any larger successful run. A successful head step can be evaluated before the remainder.",
+    "reviewed_statement_sha256": "0620e99605251e3d634a2de30927d5cabdd9a7b84ed197e86d22999edaf3fd37",
+    "slug": "guarded-swap-and-successful-run",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb15 Guarded History Coherence Swap Invariance"
+}

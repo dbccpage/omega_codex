@@ -1,0 +1,148 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Presheaf.SheafContextuality",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_presheaf_sheaf_contextuality_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f0fefb6ed1ff0720d0392af906d7611dcd3a6ee51fbe2a6994b7f757be727e5e",
+      "theorems": [
+        "presheaf_marginalization_commutes",
+        "bell_chsh_deterministic_bound",
+        "pr_box_chsh_parameter",
+        "pr_box_violates_classical_bound",
+        "pr_box_non_lhv"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "256f97b1a14b3b533962489ee7f7372d6718c34dea0e2aa9d3a71ecf1c1d6a94",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0611_po000_graph_state_minimax_visibility_gap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f8393e546f5e6096620a96594bdf1039be26bf3be9a279dfffea8d48722fbe7d",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "02c9b972404a291a1b2eddb62ef10769344334de25431dac3712fe757162c0ab",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d2ba67aaf934b87c19cc38c929be27bd5f7585256c327fa35109007cd482f25e",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/code/rust/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7d05205f53fbb149847148addcfbda41e7eedde1a6ceb7299180147cedcfe8c4",
+      "kind": "local_disk",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/release_review.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/core_types.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_alignment": {
+    "note": "Earlier statement: a graph-state local/global visibility gap at optimal cluster time. The recorded theorems are deterministic CHSH and PR-box facts; restated to them.",
+    "reviewed": "2026-11-17",
+    "status": "MATCHED"
+  },
+  "claim_role": "impossibility",
+  "code": "PGW-PO-000-GRAPH-STATE-MINIMAX",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0611",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0611",
+    "EDGE::TFQ-0600::derives::TFQ-0611"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0600"
+    ],
+    "primary_rust_module": "code/rust/src/po/core_types.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "ba87bc4e-f2e3-5f5a-8b3c-953429f7b752"
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Integer CHSH facts: the two marginal sums of a four-entry table agree (presheaf_marginalization_commutes); every deterministic +-1 assignment has -2 <= S <= 2 (bell_chsh_deterministic_bound); the PR-box correlator table has S = 4 (pr_box_chsh_parameter), so no deterministic +-1 assignment reproduces it (pr_box_violates_classical_bound, pr_box_non_lhv). Not established here: any graph state, cluster time, two-site reduced state, entanglement or obstruction distance r_2.",
+  "statement_sha256": "21843c2800a3b0168f34d8541d8ef660e477042851e19925fde9afcce9705bdf",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "deterministic-chsh-bound-and-pr-box-separation",
+      "role": "primary",
+      "statement_sha256": "21843c2800a3b0168f34d8541d8ef660e477042851e19925fde9afcce9705bdf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "deterministic-chsh-bound-and-pr-box-separation",
+      "role": "secondary",
+      "statement_sha256": "21843c2800a3b0168f34d8541d8ef660e477042851e19925fde9afcce9705bdf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four-entry marginal sums agree, deterministic sign assignments have CHSH magnitude at most two, and the PR assignment gives four.",
+    "reviewed_statement_sha256": "21843c2800a3b0168f34d8541d8ef660e477042851e19925fde9afcce9705bdf",
+    "slug": "deterministic-chsh-bound-and-pr-box-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Po000 Graph State Minimax Visibility Gap"
+}

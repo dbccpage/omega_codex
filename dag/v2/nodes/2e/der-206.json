@@ -1,0 +1,189 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/Z2Associator.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.Z2Associator",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_z2_associator_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108",
+      "theorems": [
+        "t2_eta",
+        "t3_eta",
+        "xyz_coherent",
+        "xyz_not_coboundary_exhaustive",
+        "xyz_not_coboundary",
+        "xyz_coherent_nontrivial",
+        "cob_coherent_vals",
+        "cob_coherent",
+        "cob_inv_vals",
+        "cob_inv",
+        "eq_of_pointwise",
+        "not_coboundary_of_inv",
+        "xor_five",
+        "coherent_add",
+        "inv_add",
+        "xyz_inv",
+        "coherent_inv_zero_vals",
+        "coherent_inv_zero_coboundary",
+        "coherent_class_dichotomy",
+        "xyz_shift_not_coboundary",
+        "own_neg_not_coherent",
+        "mut_not_coherent",
+        "own_neg_not_coboundary",
+        "own_neg_dichotomy_fails",
+        "xor_five_needs_hyps",
+        "coherent_add_needs_hyps",
+        "zero_is_coboundary"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "4891dc4c12d0fa983d3a5fbfdc9885361a77ab325ad0f22dc462bef3a91796d6",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_z2_associator_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_z2_associator_mutations"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "WDP-Z2-COHERENT-NONTRIVIAL-ASSOCIATOR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-206",
+  "incoming_edge_ids": [
+    "EDGE::DER-55::extends_to::DER-206",
+    "EDGE::OWE-01::supplies_terms::DER-206"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-206::derives::DER-14402",
+    "EDGE::DER-206::derives::DER-14503",
+    "EDGE::DER-206::motivates_bridge::OWE-3100",
+    "EDGE::DER-206::motivates_bridge::OWE-3115",
+    "EDGE::DER-206::motivates_bridge::OWE-3373",
+    "EDGE::DER-206::motivates_bridge::OWE-3374",
+    "EDGE::DER-206::motivates_bridge::OWE-3375",
+    "EDGE::DER-206::motivates_bridge::OWE-3376",
+    "EDGE::DER-206::motivates_bridge::OWE-3377",
+    "EDGE::DER-206::motivates_bridge::OWE-3379",
+    "EDGE::DER-206::motivates_bridge::OWE-3380",
+    "EDGE::DER-206::motivates_bridge::OWE-3381",
+    "EDGE::DER-206::motivates_bridge::OWE-3382",
+    "EDGE::DER-206::motivates_bridge::OWE-3384",
+    "EDGE::DER-206::motivates_bridge::OWE-3385",
+    "EDGE::DER-206::motivates_bridge::OWE-3386",
+    "EDGE::DER-206::motivates_bridge::OWE-3790",
+    "EDGE::DER-206::motivates_bridge::OWE-3791",
+    "EDGE::DER-206::motivates_bridge::OWE-3792",
+    "EDGE::DER-206::motivates_bridge::OWE-3793",
+    "EDGE::DER-206::motivates_bridge::OWE-3795",
+    "EDGE::DER-206::motivates_bridge::OWE-3807",
+    "EDGE::DER-206::motivates_bridge::OWE-3840",
+    "EDGE::DER-206::motivates_bridge::OWE-4513",
+    "EDGE::DER-206::motivates_bridge::OWE-4514",
+    "EDGE::DER-206::motivates_bridge::OWE-4515",
+    "EDGE::DER-206::motivates_bridge::OWE-4516",
+    "EDGE::DER-206::motivates_bridge::OWE-4517",
+    "EDGE::DER-206::motivates_bridge::OWE-4518",
+    "EDGE::DER-206::motivates_bridge::OWE-4519",
+    "EDGE::DER-206::motivates_bridge::OWE-4521",
+    "EDGE::DER-206::motivates_bridge::OWE-4522",
+    "EDGE::DER-206::motivates_bridge::OWE-4523",
+    "EDGE::DER-206::motivates_bridge::OWE-4524",
+    "EDGE::DER-206::motivates_bridge::OWE-4525",
+    "EDGE::DER-206::motivates_bridge::OWE-4526",
+    "EDGE::DER-206::motivates_bridge::OWE-4527",
+    "EDGE::DER-206::motivates_bridge::OWE-4528",
+    "EDGE::DER-206::motivates_bridge::OWE-4529",
+    "EDGE::DER-206::motivates_bridge::OWE-4530",
+    "EDGE::DER-206::motivates_bridge::OWE-4531",
+    "EDGE::DER-206::motivates_bridge::OWE-4532",
+    "EDGE::DER-206::motivates_bridge::OWE-4533",
+    "EDGE::DER-206::motivates_bridge::OWE-4534",
+    "EDGE::DER-206::motivates_bridge::OWE-4535",
+    "EDGE::DER-206::motivates_bridge::OWE-4536",
+    "EDGE::DER-206::motivates_bridge::OWE-4537",
+    "EDGE::DER-206::motivates_bridge::OWE-4538",
+    "EDGE::DER-206::motivates_bridge::OWE-4539",
+    "EDGE::DER-206::motivates_bridge::OWE-4540",
+    "EDGE::DER-206::motivates_bridge::OWE-4541",
+    "EDGE::DER-206::motivates_bridge::OWE-4542",
+    "EDGE::DER-206::motivates_bridge::OWE-4543",
+    "EDGE::DER-206::motivates_bridge::OWE-4544",
+    "EDGE::DER-206::motivates_bridge::OWE-4545"
+  ],
+  "research_map_refs": [
+    "N27"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/Z2Associator.lean (core-only reconstruction of PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v1/payload/associator_tables/lean/AssociatorTables.lean pos_coherent, pos_class_exact and the fixtures own_neg, near_class, mut, with the research adapter tower_research/level_engine/payload/associator_tables/spec.py and RESTATEMENT.md; layer structural obstruction): for the skeletal table with objects Z/2 and self-maps Z/2 under trivial action, Z/2 carried as Bool with xor, the three-table a(x,y,z) = xyz satisfies the five-term coherence a(w+x,y,z) + a(w,x,y+z) = a(x,y,z) + a(w,x+y,z) + a(w,x,y) at all 16 quadruples (xyz_coherent) and differs from the coboundary b(y,z) + b(x+y,z) + b(x,y+z) + b(x,y) of each of the 16 two-tables (xyz_not_coboundary_exhaustive, by decide), hence of every two-table b (xyz_not_coboundary, via t2_eta; headline xyz_coherent_nontrivial). Structure carried beyond the source: every coboundary is coherent (cob_coherent); coherence and the readout inv a = a(1,1,1) + a(1,0,1) are additive (coherent_add, inv_add); inv vanishes on every coboundary (cob_inv), so any table with inv a = 1 is no coboundary without search (not_coboundary_of_inv); a coherent table with inv a = 0 is a coboundary, decided over all 256 three-tables (coherent_inv_zero_coboundary); hence every coherent table is a coboundary or differs from xyz by one (coherent_class_dichotomy), and xyz + cob b stays coherent and non-trivial for every b (xyz_shift_not_coboundary). Negative fixtures: the legacy own_neg (one only at (1,1,0)) and mut tables are not coherent (own_neg_not_coherent, mut_not_coherent); own_neg has inv 0 and is no coboundary, and neither it nor own_neg + xyz is a coboundary, so coherence is needed in the converse and the dichotomy (own_neg_not_coboundary, own_neg_dichotomy_fails); the zero table has inv 0 and is a coboundary (zero_is_coboundary); coherent_add_needs_hyps (zero table coherent, ownNeg + 0 and 0 + ownNeg incoherent) and xor_five_needs_hyps (one instance for each of the two hypotheses) show the remaining hypotheses are needed. Differences from the source: Bool carrier instead of Nat row lists with find? lookup; only n = m = 2 is carried, not general cyclic n, m; the class is a Prop over all functions b rather than a recomputed mark; the relational clauses table_total, one_value, value_typed, well_formed and the near misses near_gap, near_two, near_stray are not carried (a function carrier is total and single-valued); the ExactRat import is dropped. Admissions: Lean core host, chosen carrier, trivial action, supplied tables, DecidableEq Bool, exhaustive decide over 16 two-tables and 256 three-tables. No minimum is claimed. OPEN/OWED: general cyclic groups Z/n with values Z/m, non-trivial actions, a link to a monoidal-category or group-cohomology library.",
+  "statement_sha256": "7e61944fe005636deba991da8d7eb726bbe2aec0080e0f93945e3009f0393edb",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M05",
+      "key": "monoidal-categories",
+      "label": "Monoidal categories, symmetric monoidal categories",
+      "review_slug": "nontrivial-coherent-z2-associator-modulo-two-table-coboundaries",
+      "role": "primary",
+      "statement_sha256": "7e61944fe005636deba991da8d7eb726bbe2aec0080e0f93945e3009f0393edb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "nontrivial-coherent-z2-associator-modulo-two-table-coboundaries",
+      "role": "secondary",
+      "statement_sha256": "7e61944fe005636deba991da8d7eb726bbe2aec0080e0f93945e3009f0393edb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "nontrivial-coherent-z2-associator-modulo-two-table-coboundaries",
+      "role": "secondary",
+      "statement_sha256": "7e61944fe005636deba991da8d7eb726bbe2aec0080e0f93945e3009f0393edb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The table xyz meets the five-term equation and has nonzero invariant modulo the supplied coboundaries. The finite comparison classifies the coherent tables.",
+    "reviewed_statement_sha256": "7e61944fe005636deba991da8d7eb726bbe2aec0080e0f93945e3009f0393edb",
+    "slug": "nontrivial-coherent-z2-associator-modulo-two-table-coboundaries",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Coherent Non-Trivial Associator over Z/2: the Table xyz Satisfies the Five-Term Coherence and Is No Coboundary"
+}

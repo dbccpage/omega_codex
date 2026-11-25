@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0549::derives::DER-255",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0549",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "code/rust/src/checks/checks_g04/src/bin/check_gamma_reconciliation.rs reuses phi1, solve_exact, rank_exact and Refusal from code/rust/src/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs for the exact projections.",
+  "note_sha256": "58881c963fda9789482bcfbb60d0a440cad288f1aa9fd447a4af1c2d83c3eb26",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-255"
+}

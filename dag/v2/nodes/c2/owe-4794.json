@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f682a691d018f74de41f5cf0c384da08077a239aa1ef840f6ce1ec079a4688f1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4794",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4794",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4794"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4794::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): CRT idempotent counts 4, 28, 136, 1216; permutation order 32589158477190044730; cube f-vector (8,12,6) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md (sha256 f682a691d018), misc rows. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e928deeb61f91b9b6c07d0d2def72ce859e6c1388f8cd843bc5b1fa8b99c909c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "crt-idempotent-permutation-order-and-cube-fixtures",
+      "role": "primary",
+      "statement_sha256": "e928deeb61f91b9b6c07d0d2def72ce859e6c1388f8cd843bc5b1fa8b99c909c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "crt-idempotent-permutation-order-and-cube-fixtures",
+      "role": "secondary",
+      "statement_sha256": "e928deeb61f91b9b6c07d0d2def72ce859e6c1388f8cd843bc5b1fa8b99c909c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "crt-idempotent-permutation-order-and-cube-fixtures",
+      "role": "secondary",
+      "statement_sha256": "e928deeb61f91b9b6c07d0d2def72ce859e6c1388f8cd843bc5b1fa8b99c909c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "52",
+      "key": "combinatorial-geometry",
+      "label": "Convex and discrete geometry",
+      "review_slug": "crt-idempotent-permutation-order-and-cube-fixtures",
+      "role": "secondary",
+      "statement_sha256": "e928deeb61f91b9b6c07d0d2def72ce859e6c1388f8cd843bc5b1fa8b99c909c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The numbers are CRT residues, a permutation order from cycle lengths and a three-cube face-count vector. The subject list preserves all three computations.",
+    "reviewed_statement_sha256": "e928deeb61f91b9b6c07d0d2def72ce859e6c1388f8cd843bc5b1fa8b99c909c",
+    "slug": "crt-idempotent-permutation-order-and-cube-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "CRT idempotent counts 4, 28, 136, 1216; permutation order 32589158477190044730; cube f-vector (8,12,6)"
+}

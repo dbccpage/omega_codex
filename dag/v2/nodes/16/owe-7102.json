@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m3"
+    },
+    {
+      "content_sha256": "361d1b4828866c6bdd9c3d96fba652dc20071969a75c71787ac55e3a615be6fd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28dbcca91c6b91d520bfaa720c9a7ac1eb2b1fde5fbcc892f58caf46ac899d30",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/passage_and_face_matches.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SNF-M3-AONF-EXTENSION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7102",
+  "incoming_edge_ids": [
+    "EDGE::DER-250::extends_to::OWE-7102",
+    "EDGE::OWE-7999::supplies_terms::OWE-7102"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.extension_resolves, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. extension_resolves clears the pair when a live, licensed, funded state executes a valid separating column. Discharged by DER-250.",
+  "statement_sha256": "95f578081dcf04a6b6af2ff22cc8fe094bf1e3489f658a7436e05be580b395c7",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "funded-separating-column-clears-obstruction",
+      "role": "primary",
+      "statement_sha256": "95f578081dcf04a6b6af2ff22cc8fe094bf1e3489f658a7436e05be580b395c7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "funded-separating-column-clears-obstruction",
+      "role": "secondary",
+      "statement_sha256": "95f578081dcf04a6b6af2ff22cc8fe094bf1e3489f658a7436e05be580b395c7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-250",
+      "edge_note_sha256": "8146fd5ab059c272a687667590c12fbc67f0c06f5b75f3f39b8756ec4a2270be",
+      "statement_sha256": "104112c9cbfc258209d1537d84935dcc27899b91ccb545f9dd9d24ebd92ebe89"
+    },
+    "rationale": "A live licensed state with positive budget accepts a valid separating column and clears the named pair's obstruction.",
+    "reviewed_statement_sha256": "95f578081dcf04a6b6af2ff22cc8fe094bf1e3489f658a7436e05be580b395c7",
+    "slug": "funded-separating-column-clears-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open AONF obligation on extension resolution"
+}

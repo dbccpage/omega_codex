@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ed4679bdf596815497170753777126714640d2f7733c659448cad04201540523",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "FEEDBACK-RECORD-CARRYING-CRITERION-SUFFICIENCY",
+  "defines_terms": [
+    "carrying_criterion_sufficiency_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "carrying_criterion_sufficiency_terms"
+  ],
+  "id": "OWE-26",
+  "incoming_edge_ids": [
+    "EDGE::DER-144::motivates_bridge::OWE-26",
+    "EDGE::DER-145::motivates_bridge::OWE-26",
+    "EDGE::DER-16109::extends_to::OWE-26",
+    "EDGE::DER-9318::motivates_bridge::OWE-26"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16109 on the stated terms. For well-formed feedback-record states g and h, g reaches the exact target h if g has no terms, or if some bounded map of its terms sends to each pair at most its multiplicity in h. The proof realizes the map by additions and identifications, then reconstructs both ordered lists. Historical obligation: OWED: For states g and h of FeedbackRecordCost.RSt, both well formed, if g has no terms or some map f from the terms of g to the terms of h sends, onto every pair of h, at most that pair's mass (assertions plus recorded pairs, counted after f), then there is k with Reach16 g h k. Already carried: that the total mass never falls along a run (reach16_mass_le, DER-144), which follows from necessity of the criterion and is not that necessity (reach implies a carrying map, and the diagonal-mass inequality of the source, are not carried), the case of g empty (reach16_by_additions, result16_iff, DER-144) and the one-way and cycle fixtures of DER-145; reach16_admit_all is listed there as not carried. Source: H3V7N5QF@e38945d paper/sixteenth/claim_ledger.md row O3 and paper/sixteenth/paper.md section 13; the criterion agrees with a 7-round bounded search on 27,889 ordered pairs of the 167 results within 3 terms and 5 rounds, which is a finite check and not a statement for all states. Admission: the record is a list of pairs counted by occurrence and admission is typed as an assertion addition with a recorded pair; if the criterion is used before discharge it enters as a hypothesis on the pair (g, h). Discharge: a core-only Lean theorem of the shape above whose proof routes through identifications along f, added terms, removal of every assertion, direct addition of the missing mass and admission of the wanted multiplicities, or a carried countermodel of the criterion.",
+  "statement_sha256": "de97749c6fc7a1cc384ce9682ee62e5f9d4a180ddc6869c57a38946f109b9ad6",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "exact-feedback-record-reach-from-a-bounded-pair-mass-map",
+      "role": "primary",
+      "statement_sha256": "de97749c6fc7a1cc384ce9682ee62e5f9d4a180ddc6869c57a38946f109b9ad6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "exact-feedback-record-reach-from-a-bounded-pair-mass-map",
+      "role": "secondary",
+      "statement_sha256": "de97749c6fc7a1cc384ce9682ee62e5f9d4a180ddc6869c57a38946f109b9ad6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Under well-formedness, the recorded sufficiency theorem realizes the bounded map and finishes the ordered assertion and record targets.",
+    "reviewed_statement_sha256": "de97749c6fc7a1cc384ce9682ee62e5f9d4a180ddc6869c57a38946f109b9ad6",
+    "slug": "exact-feedback-record-reach-from-a-bounded-pair-mass-map",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sufficiency of the carrying criterion for reachability between feedback record states"
+}

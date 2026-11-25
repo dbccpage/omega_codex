@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-709::extends_to::OWE-3980",
+  "edge_terms_docs": [],
+  "from_id": "DER-709",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-709 discharges the two tagged carriers and the readout-preserving map.",
+  "note_sha256": "1e5fbcacdb530d48d76eb7bbf59372f84855fa1a7a8f24d9118db6eb803d8a89",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3980"
+}

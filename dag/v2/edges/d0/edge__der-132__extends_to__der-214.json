@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-132::extends_to::DER-214",
+  "edge_terms_docs": [],
+  "from_id": "DER-132",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "NaturalSectionHolonomy (Forest, section_iff_generators): forests as walk data over observer sections; here integer exactness on a leaf-peeling edge list. Cited, not imported.",
+  "note_sha256": "b0430b1615c948c46d5253187b9ecce4b83116c2cbe3c8cdc092d9ca81d11a8f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-214"
+}

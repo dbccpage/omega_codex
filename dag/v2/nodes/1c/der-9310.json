@@ -1,0 +1,108 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeEighth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeEighth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_eighth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a4ad7b3415a46cb3b5e0894cf924be7356331a77c64fe5291aeb93712dba0773",
+      "theorems": [
+        "given_lists",
+        "given_carrier_le_two",
+        "one_concrete_step",
+        "add_r_changes_size_by_one",
+        "concrete_step_exists",
+        "add_term_step",
+        "add_term_changes_size_by_one",
+        "add_s_step",
+        "add_s_changes_size_by_one",
+        "remove_step",
+        "remove_changes_size_by_one",
+        "identify_step_on_given",
+        "identify_changes_size_by_one",
+        "rename_swaps_given",
+        "rename_preserves_size",
+        "compare_pair_split",
+        "costA8_eq",
+        "costA8_eq_size",
+        "s_costs_its_total",
+        "both_rels_reach_iff",
+        "given_r_reach"
+      ]
+    },
+    {
+      "bound_sha256": "c140dd5d54cf30146816f8a39748c1dd31625a7d86d57fbfcc765c40ff4c3326",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_eighth.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_eighth"
+    },
+    {
+      "content_sha256": "29d4f3591aaaa968b2b52aa0fc23eedcf15e9d5cc0640f276fe1208e2377d09e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "H3-EIGHTH-SIZE-STEP",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9310",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9310"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_eighth."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9310::motivates_bridge::OWE-5007"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the eighth pin carrier, adding a term, adding either relation, removing, and identifying each change the size by one on the concrete states named in the module, and one rename preserves the size. costA8 on this carrier is the r-part cost plus the s-atom count, and one s-addition from the given state to both relations keeps the r-part. Task: compare the size before and after one concrete step, and compare that cost on this one state. Comparison class: those five steps on the given state and the one-term state, plus this one carrier. Cost: the absolute change in size, which is 1 on each of those steps, and the r-part cost plus the s-atom count on this state. The two-name statement for every well-formed state stays OWE-42.",
+  "statement_sha256": "0c21d1245f29c6dbdd4c29694319627e92702d3a224eb0672d2a6167e04c2078",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "concrete-eighth-size-changes-and-r-part-cost",
+      "role": "primary",
+      "statement_sha256": "0c21d1245f29c6dbdd4c29694319627e92702d3a224eb0672d2a6167e04c2078",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "concrete-eighth-size-changes-and-r-part-cost",
+      "role": "secondary",
+      "statement_sha256": "0c21d1245f29c6dbdd4c29694319627e92702d3a224eb0672d2a6167e04c2078",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named additions, removal and identification change size by one on the given examples. A rename preserves the size and the stated s-addition keeps the r-part.",
+    "reviewed_statement_sha256": "0c21d1245f29c6dbdd4c29694319627e92702d3a224eb0672d2a6167e04c2078",
+    "slug": "concrete-eighth-size-changes-and-r-part-cost",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "One step changes the eighth size by one"
+}

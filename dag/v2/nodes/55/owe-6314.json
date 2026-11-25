@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6314",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6314",
+  "incoming_edge_ids": [
+    "EDGE::DER-143::motivates_bridge::OWE-6314",
+    "EDGE::OWE-3000::supplies_terms::OWE-6314"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Unit 44 generic driver: the 'closed' tag (next s = none) can be returned while a retained, protected zero-pair remains active; closed is not 'no active obstruction'. Legacy source: textbook/audit/READING_REVIEW_2026-10-28.md:Unit 44 generic driver. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/closed-tag-not-unobstructed; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8cd2ce3e1c87cc4381f53505f13baec6194f6d03bba55656da31e002ff31635b",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "closed-runner-tag-can-retain-active-protected-obstruction",
+      "role": "primary",
+      "statement_sha256": "8cd2ce3e1c87cc4381f53505f13baec6194f6d03bba55656da31e002ff31635b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "closed-runner-tag-can-retain-active-protected-obstruction",
+      "role": "secondary",
+      "statement_sha256": "8cd2ce3e1c87cc4381f53505f13baec6194f6d03bba55656da31e002ff31635b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "closed-runner-tag-can-retain-active-protected-obstruction",
+      "role": "secondary",
+      "statement_sha256": "8cd2ce3e1c87cc4381f53505f13baec6194f6d03bba55656da31e002ff31635b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The generic runner stops when its next function is empty. A retained protected pair can still be active on that state.",
+    "reviewed_statement_sha256": "8cd2ce3e1c87cc4381f53505f13baec6194f6d03bba55656da31e002ff31635b",
+    "slug": "closed-runner-tag-can-retain-active-protected-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unit 44 generic driver: the 'closed' tag (next s = none) can be returned while a retained, protected …"
+}

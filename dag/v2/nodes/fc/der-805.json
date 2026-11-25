@@ -1,0 +1,108 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Research/UnnamedStructure/C3/ApartFirst.lean",
+      "kind": "lean_decl",
+      "module": "Research.UnnamedStructure.C3.ApartFirst",
+      "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartFirst.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c071a27b475c98e4d408503ca11e7c4af79e9c7d1dbb566f5c75d2bfd481a67f",
+      "theorems": [
+        "same_equivalence",
+        "same_can_fail_transitivity",
+        "tight_pair_gives_ends",
+        "single_orbit_apart",
+        "observer_cotransitivity_price",
+        "restricted_forcing_can_be_stronger",
+        "relative_unique_map_class",
+        "distinction_at_type_level"
+      ]
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "abf3b17234d07989911375aa8406be98a31df813fe71260c5bdd5cfbc536dc99",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C3/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "U0-APART-FIRST",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "U0_free_single_orbit"
+  ],
+  "id": "DER-805",
+  "incoming_edge_ids": [
+    "EDGE::DER-401::derives::DER-805",
+    "EDGE::DER-800::derives::DER-805",
+    "EDGE::DER-90::derives::DER-805",
+    "EDGE::OWE-01::supplies_terms::DER-805",
+    "EDGE::OWE-203::supplies_terms::DER-805"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-805::extends_to::DER-14100",
+    "EDGE::DER-805::extends_to::DER-806",
+    "EDGE::DER-805::motivates_bridge::OWE-201"
+  ],
+  "research_map_refs": [
+    "N05",
+    "N06",
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Cotransitivity gives transitivity of sameness defined as absence of apartness. Tightness supplies the bridge into host equality for recovering a partner presentation. The DER-90 observer cotransitivity schema has the WLEM price. A declared catalogue can strengthen what its listed models force, and the map-class result restricts to a catalogue. Unit and Empty also supply a pair of types at the next universe level. The host-former inventory remains open under OWE-201.",
+  "statement_sha256": "a26e0f95135d833d0a97b25d266a73ff40160db245552acad5cbe2fe57b0427a",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "apartness-cotransitivity-and-tight-orbit-presentation",
+      "role": "primary",
+      "statement_sha256": "a26e0f95135d833d0a97b25d266a73ff40160db245552acad5cbe2fe57b0427a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "apartness-cotransitivity-and-tight-orbit-presentation",
+      "role": "secondary",
+      "statement_sha256": "a26e0f95135d833d0a97b25d266a73ff40160db245552acad5cbe2fe57b0427a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "apartness-cotransitivity-and-tight-orbit-presentation",
+      "role": "secondary",
+      "statement_sha256": "a26e0f95135d833d0a97b25d266a73ff40160db245552acad5cbe2fe57b0427a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Cotransitivity makes absence of apartness transitive. Tightness gives the equality comparison needed for a partner presentation. Restricted model catalogues affect the forcing comparison.",
+    "reviewed_statement_sha256": "a26e0f95135d833d0a97b25d266a73ff40160db245552acad5cbe2fe57b0427a",
+    "slug": "apartness-cotransitivity-and-tight-orbit-presentation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Apartness-First Orbit, Tightness and Restricted Forcing"
+}

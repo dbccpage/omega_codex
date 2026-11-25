@@ -1,0 +1,96 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Paper003Bell.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Paper003Bell",
+      "receipt_path": "dag/derivations/cw_migration/evidence/paper003_bell_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
+      "theorems": [
+        "smoothed_k2",
+        "smoothed_k3",
+        "smoothed_k4",
+        "smoothed_k5",
+        "smoothed_k6",
+        "smoothed_k7",
+        "ratios_increase_on_six"
+      ]
+    },
+    {
+      "bound_sha256": "794efa11b3dbb9574e24f4065ef3935b2331efe75465a5b3bec47f621851a846",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_paper003.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_paper003"
+    },
+    {
+      "content_sha256": "4e5e21ae939251b35a3c9ee3865b04834ce043cf842b81a61ab74c803f44a8fe",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10517_paper003_bell.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M04-SMOOTH-ARITH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10519",
+  "incoming_edge_ids": [
+    "EDGE::DER-201::extends_to::DER-10519",
+    "EDGE::OWE-01::supplies_terms::DER-10519"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For each size k from 2 through 7, (3k-4)(k+1)+3 equals 3k squared minus k minus 1. The values are 9, 23, 43, 69, 101, and 139. At k=2 the numerator is 3 times the denominator 3. Cross-multiplication shows the ratio increases from each checked size to the next. This is Nat arithmetic in CognitiveWarfare.Paper003Bell. The Gram matrix, the Clifford embedding, and the all-size operator comparison stay unformalized. The rational chain certificates stay at DER-201.",
+  "statement_sha256": "766a95d8c3f13d8075f1aa449844fcebd94f9d17f46c2c904c18076e9d3e65a4",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "bounded-chain-ratio-arithmetic-from-size-two-through-seven",
+      "role": "primary",
+      "statement_sha256": "766a95d8c3f13d8075f1aa449844fcebd94f9d17f46c2c904c18076e9d3e65a4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "bounded-chain-ratio-arithmetic-from-size-two-through-seven",
+      "role": "secondary",
+      "statement_sha256": "766a95d8c3f13d8075f1aa449844fcebd94f9d17f46c2c904c18076e9d3e65a4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated polynomial values and cross-multiplied inequalities check the recorded six sizes.",
+    "reviewed_statement_sha256": "766a95d8c3f13d8075f1aa449844fcebd94f9d17f46c2c904c18076e9d3e65a4",
+    "slug": "bounded-chain-ratio-arithmetic-from-size-two-through-seven",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cleared arithmetic of the smoothed ratio on six sizes"
+}

@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "29988daa119bfd463d2f2b846428c645956cbf69bea678b6a514fb4e021d8188",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_pointing_floor.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3261",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3261",
+  "incoming_edge_ids": [
+    "EDGE::DER-103::motivates_bridge::OWE-3261",
+    "EDGE::DER-705::extends_to::OWE-3261",
+    "EDGE::OWE-3000::supplies_terms::OWE-3261"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): WirPrimitiveChecks section B: the one-way property O as a tenth reading against DER-103's matrix: O implies W and D, O excludes Bs, and non-implications O vs A, Bs, Bc, Bl, C, E, F and W, A, Bs, Bc, Bl, C, D, E vs O (o_excludes_bs, nimp_o_*, nimp_*_o) Read in dag/derivations/06_wdp/notes/wdp_pointing_floor.md (sha256 164b00b871e2), Not claimed / Against the source file. Discharged by DER-705.",
+  "statement_sha256": "56d6daabecd21897c114f70b06b1dd3a0af6f9486680d7225058107b525547eb",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "one-way-reading-implications-and-countermodels",
+      "role": "primary",
+      "statement_sha256": "56d6daabecd21897c114f70b06b1dd3a0af6f9486680d7225058107b525547eb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "one-way-reading-implications-and-countermodels",
+      "role": "secondary",
+      "statement_sha256": "56d6daabecd21897c114f70b06b1dd3a0af6f9486680d7225058107b525547eb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-705",
+      "edge_note_sha256": "2985f89d8b94f16634501ac418f323f71bbc519eed4957b0b5af61e7fb85bc2c",
+      "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60"
+    },
+    "rationale": "The linked results add separate implications and countermodels for the one-way predicate. They do not extend the indexed Lean matrix in DER-103.",
+    "reviewed_statement_sha256": "56d6daabecd21897c114f70b06b1dd3a0af6f9486680d7225058107b525547eb",
+    "slug": "one-way-reading-implications-and-countermodels",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "WirPrimitiveChecks section B: the one-way property O as a tenth reading against DER-103's matrix: O …"
+}

@@ -1,0 +1,116 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeFifteenth.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeFifteenth",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_fifteenth.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "14eb2713f9aad4a0bf89527841a438141c4a41884517769e78555b8d466da655",
+      "theorems": [
+        "two_acts_reach",
+        "plain_one_act",
+        "one_act_does_not",
+        "plain_at_least_one",
+        "admitted_at_least_two",
+        "plain_minimum",
+        "admitted_minimum",
+        "four_kinds_land_unadmitted",
+        "record_keeps_n",
+        "admission_swap",
+        "admission_swap_admitted",
+        "swap_keeps_admission",
+        "swap_leaves_admitted_on_concrete",
+        "Step15.swap"
+      ]
+    },
+    {
+      "bound_sha256": "7b85c03ca944d33f2e0724ff17a2ede285ec6848280964e412367b7e493c273c",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_fifteenth.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_fifteenth"
+    },
+    {
+      "content_sha256": "2a7a41729e59219b1bb4fb879f6a3583362ffb9a5bcec5f83a18043ccd9d6624",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9317_fifteenth.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "H3-FIFTEENTH-ADMITTED-MINIMUM",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9317",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9317"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_fifteenth."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9317::extends_to::OWE-5014"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the fifteenth pin carrier, two acts reach the admitted one-term result and one act does not, and the admitted minimum is 2. Task: reach the admitted one-term tag from the empty unadmitted tag. Comparison class: the four changes, each of which lands unadmitted, and the separate record act. Cost: the number of acts, which is 1 for the unadmitted one-term tag and 2 for the admitted one-term tag. This admission bit is not the sixteenth aggregate.",
+  "statement_sha256": "f9bd658cfca697824de88a9278c7def5532e355054bde6a2f2007fb86143b11d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "accepted-one-term-record-has-minimum-act-count-two",
+      "role": "primary",
+      "statement_sha256": "f9bd658cfca697824de88a9278c7def5532e355054bde6a2f2007fb86143b11d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "accepted-one-term-record-has-minimum-act-count-two",
+      "role": "secondary",
+      "statement_sha256": "f9bd658cfca697824de88a9278c7def5532e355054bde6a2f2007fb86143b11d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "accepted-one-term-record-has-minimum-act-count-two",
+      "role": "secondary",
+      "statement_sha256": "f9bd658cfca697824de88a9278c7def5532e355054bde6a2f2007fb86143b11d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target includes its record tag. Adding the term and applying the record act attains two with every one-act candidate excluded.",
+    "reviewed_statement_sha256": "f9bd658cfca697824de88a9278c7def5532e355054bde6a2f2007fb86143b11d",
+    "slug": "accepted-one-term-record-has-minimum-act-count-two",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two acts reach the admitted one-term tag"
+}

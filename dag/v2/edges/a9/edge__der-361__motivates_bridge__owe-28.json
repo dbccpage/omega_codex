@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-361::motivates_bridge::OWE-28",
+  "edge_terms_docs": [],
+  "from_id": "DER-361",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Gives a conditional construction and a lower bound on unrestricted gluing.",
+  "note_sha256": "b30b6673a4fd3f211a9381daecce719efba8cf080ca599c0cea36130c4118f8d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-28"
+}

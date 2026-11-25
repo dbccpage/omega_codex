@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ExactMeasurementTables.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ExactMeasurementTables",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ExactMeasurementTables.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028",
+      "theorems": [
+        "joint_rank_pos_unit_size",
+        "joint_rank_pos_rank_exact",
+        "joint_rank_own_neg_unit_size",
+        "joint_rank_own_neg_rank_exact",
+        "product_table_rank_one"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "QUEUE-PROOF-3381",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16463",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16463"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16463::extends_to::OWE-3381"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The normalized entangled table has rank two and the product table has rank one. An additional Lean evaluation checked the latter rank directly.",
+  "statement_sha256": "f342536981b059104eb593950f30592f51c9418f3ca3e1138d22ee7d1ae56160",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "5de0faa9-608e-450b-8d04-5aa4219dad8d",
+      "key": "quantum-entanglement",
+      "label": "Quantum entanglement",
+      "review_slug": "entangled-and-product-ranks",
+      "role": "primary",
+      "statement_sha256": "f342536981b059104eb593950f30592f51c9418f3ca3e1138d22ee7d1ae56160",
+      "system": "PhySH"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "entangled-and-product-ranks",
+      "role": "secondary",
+      "statement_sha256": "f342536981b059104eb593950f30592f51c9418f3ca3e1138d22ee7d1ae56160",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated matrices have distinct ranks, with the product rank checked directly.",
+    "reviewed_statement_sha256": "f342536981b059104eb593950f30592f51c9418f3ca3e1138d22ee7d1ae56160",
+    "slug": "entangled-and-product-ranks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact Schmidt ranks of entangled and product tables"
+}

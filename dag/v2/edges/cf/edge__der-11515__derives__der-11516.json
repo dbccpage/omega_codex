@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11515::derives::DER-11516",
+  "edge_terms_docs": [],
+  "from_id": "DER-11515",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "PhaseKernels.PrimeGaussSignLaw imports PhaseKernels.FiniteFieldGaussNorm and builds the prime-field sign law on DER-11501 gauss_norm.",
+  "note_sha256": "8ed342d06abf58f55e0631f0145edc6608709462b0885e30917ab71f0ad21002",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11516"
+}

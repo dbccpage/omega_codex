@@ -1,0 +1,152 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/OmegaCodex/ReadoutDescent.lean",
+      "kind": "lean_decl",
+      "module": "OmegaCodex.ReadoutDescent",
+      "receipt_path": "dag/derivations/06_wdp/maps_test/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
+      "theorems": [
+        "descends_of_factor",
+        "not_descends_of_pair",
+        "factor_of_descends",
+        "descends_iff_factor",
+        "Compression.observe_descends",
+        "mod_descends_of_dvd",
+        "lt_of_dvd_of_not_dvd",
+        "mod_not_descends",
+        "mod_descends_iff",
+        "mod_descends_iff_general",
+        "mod_descends_without_dvd_N",
+        "run_replicate",
+        "no_compression",
+        "compression_exists_iff",
+        "fixture_twelve_four_two",
+        "fixture_twelve_four_three"
+      ]
+    },
+    {
+      "bound_sha256": "bbb4df23e3049288b8aa67dfa14a7e21af2bb00ee46a699aa6a834ba8b069b6b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_maps_test.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_maps_test"
+    },
+    {
+      "bound_sha256": "24f3c1432e070db5839a174dca3288d3aa23e4383ece8ed07fdbd7d19465d7fd",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_readout_descent_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_readout_descent_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_readout_descent_mutations"
+    },
+    {
+      "content_sha256": "cdfb4274f0d10e5345ffad694726898ecd084edf21d0795d284d76f66fcef32b",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/maps_test.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "accd5a7cf1ba7d949c083b45d94423b5784cb3cd650a0ad5e23d61ca2599f152",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g07/src/run_maps_test.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "ac6bc716d7c7aee93c66ae1948f734ad1ac84afae9168cb6e076f1b59a503dfc",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/maps_test/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3fc180921713b5b1c53d1ef0364757f382b23632cef91d8998d7dae694df0b1a",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/maps_test/evidence/zmod_run_001.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "508b2ce0adb71608fe39f83ee1669ccf32dc1ac90d888815139ba7c3586cd7f0",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/maps_test/evidence/zmod_run_002.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "MAPS-TEST-ZMOD-READOUT-DESCENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12200",
+  "incoming_edge_ids": [
+    "EDGE::DER-600::derives::DER-12200",
+    "EDGE::OWE-01::supplies_terms::DER-12200"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust checker decides every descent claim for n <= 24 and all 1 <= m, d <= n from the tables, builds r_bar on the report image and re-checks r = r_bar o q, checks the reduction against DER-600's compression squares and searches all carrier maps for a compression for n <= 12; the test re-derives each descent by an all-pairs scan against mod_descends_iff_general, each existence by enumerating the step-commuting maps x -> x + c mod m against compression_exists_iff, verifies every refuting pair on the tables, checks refusal of packets without a negative control, terms or Lean binding, that a flipped expectation is a disagreement and a tiny budget is unresolved, and that both receipts match a fresh run byte for byte. Thirteen statement mutations of the Lean module fail to compile."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12200::derives::DER-12201",
+    "EDGE::DER-12200::derives::DER-12202",
+    "EDGE::DER-12200::extends_to::DER-13002",
+    "EDGE::DER-12200::motivates_bridge::OWE-10200",
+    "EDGE::DER-12200::motivates_bridge::OWE-10201"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N15",
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/OmegaCodex/ReadoutDescent.lean, on DER-600's vocabulary: a readout r descends along a report q when q x = q y forces r x = r y (Descends). A factor through q gives descent, one pair with equal report and unequal readout refutes it, and with a section s of q given as data a descended readout has the explicit factor r o s (factor_of_descends, descends_iff_factor); a DER-600 compression is exactly an action-commuting map with a section along which the observer descends (Compression.observe_descends, compression_of_descends). On Fin N with report x mod m and readout x mod d: with the terms m | N and d | N, descent holds iff d | m, refuted by the pair (0, m) (mod_descends_iff); with no divisibility terms, descent holds iff d | m or N <= m (mod_descends_iff_general); the control N = m = 4, d = 3 shows mod_descends_iff needs d | N or m < N. For the cyclic presentation (Z/N, step, mod d) and the same terms, some compression onto (Z/m, step, mod d) exists iff d | m, and when d does not divide m no carrier map at all is a compression (compression_exists_iff, no_compression). The Rust checker code/rust/src/presentation/maps_test.rs validates a typed packet (presentations, maps, readouts, terms, a lookup budget, a Lean binding per claim, at least one negative control), decides each claim from the tables (descent with r_bar built on the report image and r = r_bar o q re-checked; compression squares; exhaustive existence search, budget exhaustion unresolved), and compares the packet's expectations with the outcomes. First execution, n <= 24 (existence n <= 12): run 001, 5146 claims, 0 disagreements, 259 retained counterexamples; off the terms 216 descents with d not dividing m, all at m = n, which led to the general theorem; run 002, 5673 claims, 0 disagreements, 43 off-terms compressions found, all the identity at m = n. The general existence statement off the terms is DER-12202, which discharges OWE-10201. Not claimed: other number families (OWE-10200), or any verdict on the working hypothesis that the world is nothing but maps.",
+  "statement_sha256": "601687c0bc17af1f9f58f554fc5ad6635ae0ba04190286ad85327828a0af7233",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "modular-readout-descent-and-divisibility-for-cyclic-presentations",
+      "role": "primary",
+      "statement_sha256": "601687c0bc17af1f9f58f554fc5ad6635ae0ba04190286ad85327828a0af7233",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "modular-readout-descent-and-divisibility-for-cyclic-presentations",
+      "role": "secondary",
+      "statement_sha256": "601687c0bc17af1f9f58f554fc5ad6635ae0ba04190286ad85327828a0af7233",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "modular-readout-descent-and-divisibility-for-cyclic-presentations",
+      "role": "secondary",
+      "statement_sha256": "601687c0bc17af1f9f58f554fc5ad6635ae0ba04190286ad85327828a0af7233",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Equality modulo m determines the declared mod-d readout under the stated divisibility or whole-carrier conditions. A supplied section constructs a factor.",
+    "reviewed_statement_sha256": "601687c0bc17af1f9f58f554fc5ad6635ae0ba04190286ad85327828a0af7233",
+    "slug": "modular-readout-descent-and-divisibility-for-cyclic-presentations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Maps test, first run: which readouts descend along which reductions in the Z/n family"
+}

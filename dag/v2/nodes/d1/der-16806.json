@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ShadowAugmentation.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ShadowAugmentation",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/ShadowAugmentation.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ade046d71ca3ffca081333825af3a845197a6f9eb8134c3d05ddcb6522a781aa",
+      "theorems": [
+        "word_extensions_disagree"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "WORD-OBSERVATIONS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16806",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16806"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16806::extends_to::OWE-3600"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The empty report identifies a, ab and aa. Both contains-b and length-greater-than-one distinguish a from ab, and their readings differ on aa.",
+  "statement_sha256": "a81e5665986f131886f7e2e6f80cde481f35b82bad4893b9820af2d59c759f91",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "two-inequivalent-extensions-resolving-one-word-collision",
+      "role": "primary",
+      "statement_sha256": "a81e5665986f131886f7e2e6f80cde481f35b82bad4893b9820af2d59c759f91",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "two-inequivalent-extensions-resolving-one-word-collision",
+      "role": "secondary",
+      "statement_sha256": "a81e5665986f131886f7e2e6f80cde481f35b82bad4893b9820af2d59c759f91",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two predicates separate the same word pair and disagree on the third word, exhibiting nonuniqueness of the extension.",
+    "reviewed_statement_sha256": "a81e5665986f131886f7e2e6f80cde481f35b82bad4893b9820af2d59c759f91",
+    "slug": "two-inequivalent-extensions-resolving-one-word-collision",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two different predicates resolve the same word collision"
+}

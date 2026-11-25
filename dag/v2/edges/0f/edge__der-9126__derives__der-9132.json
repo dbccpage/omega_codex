@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9126::derives::DER-9132",
+  "edge_terms_docs": [],
+  "from_id": "DER-9126",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Existing activation-score derivative, rational quadratic and boundary examples.",
+  "note_sha256": "93cd0c1af4074a8713a9718bce30d741aa86e601d60e29d531177f7117217feb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9132"
+}

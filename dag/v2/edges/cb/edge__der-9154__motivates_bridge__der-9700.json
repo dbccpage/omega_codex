@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9154::motivates_bridge::DER-9700",
+  "edge_terms_docs": [],
+  "from_id": "DER-9154",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Same QM-020 source: the conditional coordinate lift supplies the finite weights whose completion is the open part.",
+  "note_sha256": "14f175ba08d76094dc0a6fbecf4b66312cac2c4a4448ca7afdc753bd13359d50",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9700"
+}

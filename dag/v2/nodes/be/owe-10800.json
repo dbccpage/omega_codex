@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "9a315f95458921e9b0029cb1cb56ddc28426d702c65830863831090b604c7d33",
+      "kind": "local_disk",
+      "path": "dag/derivations/12_black_holes/der_12800_report_fibre.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "FINITE-HORIZON-FIBRE-SIZES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10800",
+  "incoming_edge_ids": [
+    "EDGE::DER-12800::motivates_bridge::OWE-10800",
+    "EDGE::DER-12802::extends_to::OWE-10800",
+    "EDGE::OWE-01::supplies_terms::OWE-10800"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N31"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-12802. DER-12800 carries read-back existence across a reversible step for every carrier, but the count of states over each report value only on its four-state fixture (fibres_after_tangle); Rust checks the count for every bijection of 0..n with n at most 5. A Lean statement for every finite carrier (a complete duplicate-free list of states, a reversible step, a report with decidable equality on its values: the fibre of r after the step at b has as many states as the fibre of r at b) needs a permutation argument on lists that the core-only module does not carry.",
+  "statement_sha256": "89bc30cd7d7c5de451f474af9a4e90b365dbeb54a8d6bc44ee5dc2e83d13d00c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "fibre-count-invariance-under-reversible-steps-on-finite-carriers",
+      "role": "primary",
+      "statement_sha256": "89bc30cd7d7c5de451f474af9a4e90b365dbeb54a8d6bc44ee5dc2e83d13d00c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "fibre-count-invariance-under-reversible-steps-on-finite-carriers",
+      "role": "secondary",
+      "statement_sha256": "89bc30cd7d7c5de451f474af9a4e90b365dbeb54a8d6bc44ee5dc2e83d13d00c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "fibre-count-invariance-under-reversible-steps-on-finite-carriers",
+      "role": "secondary",
+      "statement_sha256": "89bc30cd7d7c5de451f474af9a4e90b365dbeb54a8d6bc44ee5dc2e83d13d00c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-12802",
+      "edge_note_sha256": "9986f85a87de096966c1c4e07c70df03c105473dac421ef1e9f5fc7dce856145",
+      "statement_sha256": "ca006b4c2836b1339157b7178ad2f8356b361652bf5613d84da568e174a2bf3f"
+    },
+    "rationale": "The finite result uses a complete duplicate-free state list and decidable report equality. A supplied inverse transports the permutation and fibre counts.",
+    "reviewed_statement_sha256": "89bc30cd7d7c5de451f474af9a4e90b365dbeb54a8d6bc44ee5dc2e83d13d00c",
+    "slug": "fibre-count-invariance-under-reversible-steps-on-finite-carriers",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fibre sizes of a report are kept by a reversible step on every finite carrier"
+}

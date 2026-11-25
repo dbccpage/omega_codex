@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3169",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3169",
+  "incoming_edge_ids": [
+    "EDGE::DER-83::motivates_bridge::OWE-3169",
+    "EDGE::OWE-3000::supplies_terms::OWE-3169"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): On Q^n (Hermitian on Q(i)^n), a symmetric Gram form whose quadratic readout is additive on disjoint sector supports (G_ij + G_ji = 0 off the diagonal) and invariant under a transitive set of sector permutations is cI. Countermodels: diag(1,2) (additive, not symmetric), 1 + J, and the Hermitian [[1,i],[-i,1]] (additive along real directions only). Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-0.map.json as qm_rust_dag-0/sector-form-uniqueness; main carries only a special case or weaker form (DER-83/DER-76). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5839bd0960eece44f80c4dc7337e56690994e11483ba9b62f21798ea17a288d8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "sector-additive-symmetric-gram-form-with-transitive-permutations",
+      "role": "primary",
+      "statement_sha256": "5839bd0960eece44f80c4dc7337e56690994e11483ba9b62f21798ea17a288d8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "sector-additive-symmetric-gram-form-with-transitive-permutations",
+      "role": "secondary",
+      "statement_sha256": "5839bd0960eece44f80c4dc7337e56690994e11483ba9b62f21798ea17a288d8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "sector-additive-symmetric-gram-form-with-transitive-permutations",
+      "role": "secondary",
+      "statement_sha256": "5839bd0960eece44f80c4dc7337e56690994e11483ba9b62f21798ea17a288d8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The sector comparisons remove off-diagonal entries and transitivity makes diagonal entries equal. The complex control shows how real-direction tests can miss a skew phase entry.",
+    "reviewed_statement_sha256": "5839bd0960eece44f80c4dc7337e56690994e11483ba9b62f21798ea17a288d8",
+    "slug": "sector-additive-symmetric-gram-form-with-transitive-permutations",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On Q^n (Hermitian on Q(i)^n), a symmetric Gram form whose quadratic readout is additive on disjoint sector …"
+}

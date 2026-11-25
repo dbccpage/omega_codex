@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::motivates_bridge::DER-36007",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6007 cites DER-51.",
+  "note_sha256": "49fa50ff562d218edece5c45eec5f5a2f5548e1b388b1cafd708ee3303d2dec2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36007"
+}

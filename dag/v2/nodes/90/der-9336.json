@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3AccountSeventh.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3AccountSeventh",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_seventh.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "959e5c28f4a27132063515e60ab8de659c25175d2bb1cc4f79b0641ee9ae15bd",
+      "theorems": [
+        "size_apply",
+        "size_le",
+        "run_append",
+        "termAdds_length",
+        "assertAdds_length",
+        "run_terms",
+        "run_asserts",
+        "fewest_changes7"
+      ]
+    },
+    {
+      "content_sha256": "855d6a48b17eb515f63220c17c7fc7a785648abff3bce644e813b3446e3847c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "H3-ACCOUNT-SEVENTH-MODULE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9336",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9336"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9336::motivates_bridge::OWE-5006"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task: reach a counted state of n terms and m assertions from the empty state. Comparison class: the four seventh changes (add a term, add an assertion, remove an assertion, identify two terms). Cost measure: the number of changes. On a state that is empty or already has a term, the minimum is n + m. This carrier is the seventh. It does not call the ninth's part_fewest_changes. Lean module WitnessedDifference.H3AccountSeventh at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventh seed (DER-9309; row partial). It does not change any seed row.",
+  "statement_sha256": "c68679c1b2fc2529615c053735daa1a52eb84b3b5e8217204ed01157714797cd",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "least-counted-seventh-walk-length-equals-state-size",
+      "role": "primary",
+      "statement_sha256": "c68679c1b2fc2529615c053735daa1a52eb84b3b5e8217204ed01157714797cd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "least-counted-seventh-walk-length-equals-state-size",
+      "role": "secondary",
+      "statement_sha256": "c68679c1b2fc2529615c053735daa1a52eb84b3b5e8217204ed01157714797cd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "In the four-change counted model every valid act changes size by one. Additions attain n plus m when the assertion target is feasible.",
+    "reviewed_statement_sha256": "c68679c1b2fc2529615c053735daa1a52eb84b3b5e8217204ed01157714797cd",
+    "slug": "least-counted-seventh-walk-length-equals-state-size",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Seventh seed: fewest changes from nothing is the size"
+}

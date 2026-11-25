@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "857bac9b52cd655ff617823a7a6beb96a27bd3d22377b3741d80619fa523c218",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3190",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3190",
+  "incoming_edge_ids": [
+    "EDGE::DER-07::motivates_bridge::OWE-3190",
+    "EDGE::OWE-3000::supplies_terms::OWE-3190"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): markK family gives infinitely many mu1 ties Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md (sha256 857bac9b52cd), markK. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bd9eb036b5d7d90b5a19796f6f8e2be59c64e2dd992685f591eff80a30d55b4f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "arbitrary-arity-two-item-marking-ties",
+      "role": "primary",
+      "statement_sha256": "bd9eb036b5d7d90b5a19796f6f8e2be59c64e2dd992685f591eff80a30d55b4f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "arbitrary-arity-two-item-marking-ties",
+      "role": "secondary",
+      "statement_sha256": "bd9eb036b5d7d90b5a19796f6f8e2be59c64e2dd992685f591eff80a30d55b4f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "arbitrary-arity-two-item-marking-ties",
+      "role": "secondary",
+      "statement_sha256": "bd9eb036b5d7d90b5a19796f6f8e2be59c64e2dd992685f591eff80a30d55b4f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For each positive arity the new form and its supported instance use two items and separate the stated pair. Different form arities distinguish the resulting regimes.",
+    "reviewed_statement_sha256": "bd9eb036b5d7d90b5a19796f6f8e2be59c64e2dd992685f591eff80a30d55b4f",
+    "slug": "arbitrary-arity-two-item-marking-ties",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "markK family gives infinitely many mu1 ties"
+}

@@ -1,0 +1,139 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/LocalGlobalObstruction.lean",
+      "kind": "lean_decl",
+      "module": "LocalGlobalObstruction",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cbfc21e395e4b77d3b03faa6b4c12363edc4ef09ca66301e450b0ad7bae5516d",
+      "theorems": [
+        "fixed_pair_of_natural_section",
+        "natural_section_exists_iff_fixed_pair",
+        "rt07_carrier_fixed_point_insufficient_fin3",
+        "selection_is_possible_naturality_is_not",
+        "untwisted_triangle_glues_uniquely",
+        "twisted_triangle_pairwise_solvable_no_global",
+        "faithful_network_descent_forces_trivial_loops"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3f8450bb55d42191d983bd1832545b2653caea3f29382827911c043465c0816e",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_15_rt_07_rt_08_natural_section_and_holonomy.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0313bc57a09edcd901c3370f1be6a2ed43de691aefd461f30151ffbd21b9f621",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "RT-07-RT-08-NATURAL-SECTION-AND-HOLONOMY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M1_carrier_multiplicity"
+  ],
+  "id": "DER-15",
+  "incoming_edge_ids": [
+    "EDGE::DER-13::derives::DER-15",
+    "EDGE::OWE-01::supplies_terms::DER-15",
+    "EDGE::OWE-04::supplies_terms::DER-15"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-15::derives::DER-52",
+    "EDGE::DER-15::extends_to::DER-121",
+    "EDGE::DER-15::extends_to::DER-130",
+    "EDGE::DER-15::extends_to::DER-131",
+    "EDGE::DER-15::extends_to::DER-132",
+    "EDGE::DER-15::extends_to::DER-198",
+    "EDGE::DER-15::extends_to::IMG-01",
+    "EDGE::DER-15::motivates_bridge::OWE-3186",
+    "EDGE::DER-15::motivates_bridge::OWE-3187",
+    "EDGE::DER-15::motivates_bridge::OWE-3259",
+    "EDGE::DER-15::motivates_bridge::OWE-3566",
+    "EDGE::DER-15::motivates_bridge::OWE-3935"
+  ],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18",
+    "N28",
+    "N30",
+    "RT-06",
+    "RT-07",
+    "RT-08"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A natural section sec : Unit -> alpha x alpha of AdmissiblePair obs under endomorphism sigma exists iff sigma fixes both components of an admissible pair; on Bool with obs = id and sigma = counterpart, raw admissible selection (false, true) exists while naturality is obstructed, and on Fin 3 a single fixed carrier point 0 under swap3 is insufficient (N17 / RT-07); on a 3-locus Bool triangle, untwisted transports glue uniquely while twisted transports are pairwise solvable with no global section (N18 / RT-08); faithful network descent forces trivial loop holonomy (RT-06).",
+  "statement_sha256": "4059c26b1d6479e908d5b8a46ea8f2291616e42b323513cc5194d4032ea1e2d9",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "equivariant-pair-selection-and-holonomy-obstruction",
+      "role": "primary",
+      "statement_sha256": "4059c26b1d6479e908d5b8a46ea8f2291616e42b323513cc5194d4032ea1e2d9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "equivariant-pair-selection-and-holonomy-obstruction",
+      "role": "secondary",
+      "statement_sha256": "4059c26b1d6479e908d5b8a46ea8f2291616e42b323513cc5194d4032ea1e2d9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "equivariant-pair-selection-and-holonomy-obstruction",
+      "role": "secondary",
+      "statement_sha256": "4059c26b1d6479e908d5b8a46ea8f2291616e42b323513cc5194d4032ea1e2d9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Naturality requires an admissible pair fixed componentwise. The examples distinguish raw pair selection, overlap agreement and existence of a global section.",
+    "reviewed_statement_sha256": "4059c26b1d6479e908d5b8a46ea8f2291616e42b323513cc5194d4032ea1e2d9",
+    "slug": "equivariant-pair-selection-and-holonomy-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Off-Diagonal Fixed-Pair Criterion for Natural Sections and Twisted Holonomy Obstruction (RT-07 / RT-08)"
+}

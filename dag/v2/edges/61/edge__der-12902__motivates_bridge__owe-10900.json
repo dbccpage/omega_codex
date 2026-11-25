@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12902::motivates_bridge::OWE-10900",
+  "edge_terms_docs": [],
+  "from_id": "DER-12902",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The witness bound is supplied. A polynomial bound on certificate length for every reachable target stays open.",
+  "note_sha256": "8e94e8ebbd2ff22346b119f80e23c0b34ed82696a5b9522058370265d1e8c42a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10900"
+}

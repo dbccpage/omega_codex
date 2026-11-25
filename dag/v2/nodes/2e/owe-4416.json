@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent3/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4416",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4416",
+  "incoming_edge_ids": [
+    "EDGE::DER-263::motivates_bridge::OWE-4416",
+    "EDGE::DER-33009::extends_to::OWE-4416",
+    "EDGE::OWE-3000::supplies_terms::OWE-4416"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-33009. Historical intake. Recovered claim (low value): Heisenberg picture: Schrodinger and Heisenberg traces agree under swap unitary for every 2x2 A, rho; off-diagonal global weight 2*d12; conditioning idempotent (ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 17. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "4443ddaccf25e67d0fac6845d2e218814829e294e437a4a32de948cd3ae963c5",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "swap-conjugation-trace-duality-and-diagonal-pinching",
+      "role": "primary",
+      "statement_sha256": "4443ddaccf25e67d0fac6845d2e218814829e294e437a4a32de948cd3ae963c5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "swap-conjugation-trace-duality-and-diagonal-pinching",
+      "role": "secondary",
+      "statement_sha256": "4443ddaccf25e67d0fac6845d2e218814829e294e437a4a32de948cd3ae963c5",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-33009",
+      "edge_note_sha256": "450abb7073f4551ca578742963871ca3a435ebb4d1d5cf9628a34acf9a1a7ca8",
+      "statement_sha256": "450abb7073f4551ca578742963871ca3a435ebb4d1d5cf9628a34acf9a1a7ca8"
+    },
+    "rationale": "The two paired traces agree for the supplied swap. The total-minus-diagonal identity and idempotent pinching use the declared two-by-two model.",
+    "reviewed_statement_sha256": "4443ddaccf25e67d0fac6845d2e218814829e294e437a4a32de948cd3ae963c5",
+    "slug": "swap-conjugation-trace-duality-and-diagonal-pinching",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Heisenberg picture: Schrodinger and Heisenberg traces agree under swap unitary for every 2x2 A, rho; …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-153::extends_to::DER-10548",
+  "edge_terms_docs": [],
+  "from_id": "DER-153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the composition and support numerals beside report-only acceptance at DER-153.",
+  "note_sha256": "01b1ff1c83881ac061f4022f381abb799b318af98d0b8c9e871030c286ee2552",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10548"
+}

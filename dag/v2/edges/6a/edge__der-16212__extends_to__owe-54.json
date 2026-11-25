@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16212::extends_to::OWE-54",
+  "edge_terms_docs": [],
+  "from_id": "DER-16212",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Clocked finite-state TM0 on binary input and output on the stated carrier.",
+  "note_sha256": "70eecd729a2de187a52a2ba3f27b1ee0e644c6cb8244001f14b98af372dbc115",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-54"
+}

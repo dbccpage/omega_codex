@@ -1,0 +1,174 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.GenerativeHistoryCompression",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_generative_history_compression_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4",
+      "theorems": [
+        "Path.nil_comp",
+        "Path.comp_nil",
+        "Path.comp_assoc",
+        "replay_transitionEvents",
+        "transitionEvents_comp",
+        "Path.fold_comp",
+        "Path.fold_unique",
+        "contextEq_refl",
+        "contextEq_symm",
+        "contextEq_trans",
+        "contextEq_preserves_question",
+        "contextEq_prefix",
+        "contextEq_suffix",
+        "greatest_question_preserving_congruence",
+        "compressed_left_identity",
+        "compressed_right_identity",
+        "compressed_associative",
+        "contextEq_iff_equal_compressed_classes",
+        "compressedAsk_mk",
+        "Path.vertexBoundary_telescopes",
+        "parallel_comparison_boundary_zero"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_earlier_layers_suites"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "1e776f382c9fd206fa6bfeab2e2e840106cf0a450cce2d881931fe9ad215f476",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/history_compression.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "24bc2267776c710074cecd80290d7e1d5bb6cdbd54aa6a7ee99c881cc0d624c0",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a7f825391b23586d5ebde5571a95c4e8318063cfd86083d38b06362ed968b7d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_31_wdp_generative_history_compression.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "WDP-GENERATIVE-HISTORY-COMPRESSION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S3_endomorphism_composition",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-31",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::derives::DER-31",
+    "EDGE::OWE-01::supplies_terms::DER-31",
+    "EDGE::OWE-03::supplies_terms::DER-31",
+    "EDGE::OWE-04::supplies_terms::DER-31"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-31::derives::DER-32",
+    "EDGE::DER-31::derives::DER-33",
+    "EDGE::DER-31::derives::DER-37",
+    "EDGE::DER-31::derives::DER-42",
+    "EDGE::DER-31::derives::DER-89",
+    "EDGE::DER-31::motivates_bridge::OWE-4714"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N16",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/GenerativeHistoryCompression.lean, establishes the free path category Path over a TransitionSystem (Path.nil_comp, Path.comp_nil, Path.comp_assoc, replay_transitionEvents, transitionEvents_comp), unique functorial catamorphism folding into any CategoryTarget (Path.fold_comp, Path.fold_unique), question-preserving contextual equivalence ContextEq as the greatest congruence preserving Question.ask (contextEq_refl, contextEq_symm, contextEq_trans, contextEq_preserves_question, contextEq_prefix, contextEq_suffix, greatest_question_preserving_congruence), the compressed history quotient CompressedHistory with induced composition and question factorization (compressed_left_identity, compressed_right_identity, compressed_associative, contextEq_iff_equal_compressed_classes, compressedAsk_mk), and vertex-boundary telescoping across composable paths and parallel 2-cells (Path.vertexBoundary_telescopes, parallel_comparison_boundary_zero).",
+  "statement_sha256": "2978fab69e7ffbf40f78d795e67c3bd365f77762e0b866770ea8f8cbb28b97b8",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "free-path-category-and-context-quotient",
+      "role": "primary",
+      "statement_sha256": "2978fab69e7ffbf40f78d795e67c3bd365f77762e0b866770ea8f8cbb28b97b8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "free-path-category-and-context-quotient",
+      "role": "secondary",
+      "statement_sha256": "2978fab69e7ffbf40f78d795e67c3bd365f77762e0b866770ea8f8cbb28b97b8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "free-path-category-and-context-quotient",
+      "role": "secondary",
+      "statement_sha256": "2978fab69e7ffbf40f78d795e67c3bd365f77762e0b866770ea8f8cbb28b97b8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The free path category supports a universal fold and quotienting by question-preserving context equivalence. Parallel comparisons also supply a boundary identity.",
+    "reviewed_statement_sha256": "2978fab69e7ffbf40f78d795e67c3bd365f77762e0b866770ea8f8cbb28b97b8",
+    "slug": "free-path-category-and-context-quotient",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed-Difference Free Path Category, Question-Preserving Context Congruence, and Compressed History Quotient"
+}

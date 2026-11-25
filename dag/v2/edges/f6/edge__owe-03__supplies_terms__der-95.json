@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-95",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "ObstructionReadings requires the additive cost target S5_additive_cost_target: the cost of a sequence is its number of changes, and costA, costB and addedCount are additive in listed terms and pairs.",
+  "note_sha256": "8fcde8e8cc4d20273f0da0ae318192feb8c43d90955d15884e67f0db2fa15c9e",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-95"
+}

@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LeftoverTotality.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LeftoverTotality",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/der_16102.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a5b0eb273e729197d7b2c73152d611fa7169915e4e8ca826b5ab500ff2055fe0",
+      "theorems": [
+        "valid_count_rename",
+        "removal_undone_iff",
+        "every_step_classified",
+        "unique_outcome"
+      ]
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LEFTOVER-TOTALITY",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-16102",
+  "incoming_edge_ids": [
+    "EDGE::DER-146::derives::DER-16102",
+    "EDGE::OWE-01::supplies_terms::DER-16102",
+    "EDGE::OWE-04::supplies_terms::DER-16102"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16102::extends_to::OWE-36"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every step has exactly one of the three leftover outcomes, including removals from ill-formed states. A removed assertion is restored up to renaming in one step exactly when both its endpoints were in range. The identification case decides the two bareness tests on endpoint lists.",
+  "statement_sha256": "4e9893f9c19b6985713f049d50fa50b339626d253a53ac88a9ce229e2e1fb07d",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "total-exclusive-leftover-classification-for-the-four-change-system",
+      "role": "primary",
+      "statement_sha256": "4e9893f9c19b6985713f049d50fa50b339626d253a53ac88a9ce229e2e1fb07d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "total-exclusive-leftover-classification-for-the-four-change-system",
+      "role": "secondary",
+      "statement_sha256": "4e9893f9c19b6985713f049d50fa50b339626d253a53ac88a9ce229e2e1fb07d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Every step has one outcome, including the out-of-range removal cases. The restoration and identification conditions decide the respective one-step tests.",
+    "reviewed_statement_sha256": "4e9893f9c19b6985713f049d50fa50b339626d253a53ac88a9ce229e2e1fb07d",
+    "slug": "total-exclusive-leftover-classification-for-the-four-change-system",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Total and exclusive one-step leftover classification"
+}

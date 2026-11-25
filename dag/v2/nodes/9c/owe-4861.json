@@ -1,0 +1,59 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6abff226d3a09901bb196ac9edd55913ab5027c9714d806fd5a01599882ee22a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4861",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4861",
+  "incoming_edge_ids": [
+    "EDGE::DER-17040::extends_to::OWE-4861",
+    "EDGE::DER-189::motivates_bridge::OWE-4861",
+    "EDGE::OWE-3000::supplies_terms::OWE-4861"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17040. Recovered claim (low value): May closed formula 9+floor(3(n-4)/2) gives 10 at n=5 against the table value 9. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "94f6b7e22dcda634fcae99a2761aa0b02da5e3c24d4986de4a1b97ab8a4d9b93",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "may-tower-formula-disagrees-at-index-five",
+      "role": "primary",
+      "statement_sha256": "94f6b7e22dcda634fcae99a2761aa0b02da5e3c24d4986de4a1b97ab8a4d9b93",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The printed formula and table have values ten and nine at the selected index.",
+    "reviewed_statement_sha256": "94f6b7e22dcda634fcae99a2761aa0b02da5e3c24d4986de4a1b97ab8a4d9b93",
+    "slug": "may-tower-formula-disagrees-at-index-five",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "May closed formula 9+floor(3(n-4)/2) gives 10 at n=5 against the table value 9."
+}

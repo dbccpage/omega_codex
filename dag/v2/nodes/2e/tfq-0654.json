@@ -1,0 +1,141 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ExactProgressQuotient.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ExactProgressQuotient",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_exact_progress_quotient_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "41587b2e40b9d22b0a125765893b20d0e144f2744fb8b1d4ec7c0e12c5db5805",
+      "theorems": [
+        "fiber_laws_construct_exact",
+        "exact_implies_fiber_laws",
+        "exact_quotient_exists_iff",
+        "exact_preserves_all_budgets",
+        "stabilized_reports_preserved",
+        "coarsest_reported_refinement",
+        "reported_refinement_fixed"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "632b8a9c40043a901006f7047f4ffcd70d9d1355476519f23b82fef95911ce40",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/certified_progress.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "be3ff533ce20be4f7062e2dae34a5c733117b1e0297703869c8815478c6e7dae",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0654_wdp_sc07_exact_progress_quotient_fiber_laws.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-SC07-EXACT-PROGRESS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0654",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0654",
+    "EDGE::TFQ-0653::derives::TFQ-0654"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0655"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0653"
+    ],
+    "stage": "06_wdp",
+    "uuid": "713187e7-9f5b-504f-b4bb-14dfd54fda0d"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0654::derives::TFQ-0655"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc07 exact progress quotient fiber laws formalizes exact relations verified by Lean theorems fiber_laws_construct_exact, exact_quotient_exists_iff over declared finite carriers.",
+  "statement_sha256": "b31edbfc2230a07dd63979beac18e282863ef6b02f3d94706ff7d44c5bb3d4e5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "91A",
+      "key": "game-theory",
+      "label": "Game theory",
+      "review_slug": "exact-progress-quotient-iff-fibre-laws",
+      "role": "primary",
+      "statement_sha256": "b31edbfc2230a07dd63979beac18e282863ef6b02f3d94706ff7d44c5bb3d4e5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "exact-progress-quotient-iff-fibre-laws",
+      "role": "secondary",
+      "statement_sha256": "b31edbfc2230a07dd63979beac18e282863ef6b02f3d94706ff7d44c5bb3d4e5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "exact-progress-quotient-iff-fibre-laws",
+      "role": "secondary",
+      "statement_sha256": "b31edbfc2230a07dd63979beac18e282863ef6b02f3d94706ff7d44c5bb3d4e5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated fibre laws characterize an exact progress quotient. Such quotients preserve achievable budgets on the declared terms.",
+    "reviewed_statement_sha256": "b31edbfc2230a07dd63979beac18e282863ef6b02f3d94706ff7d44c5bb3d4e5",
+    "slug": "exact-progress-quotient-iff-fibre-laws",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc07 Exact Progress Quotient Fiber Laws"
+}

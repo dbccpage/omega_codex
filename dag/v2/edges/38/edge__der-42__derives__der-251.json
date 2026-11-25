@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-42::derives::DER-251",
+  "edge_terms_docs": [],
+  "from_id": "DER-42",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports GuardedHistoryCoherence; the partial run is its run, the counter guard is its countStep, and raw_commute_independent relates commuting_swap_preserves_run to the state-relative swap.",
+  "note_sha256": "cca12476dd509ec023296cb967908eefee314072861069bb656501d504458aeb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-251"
+}

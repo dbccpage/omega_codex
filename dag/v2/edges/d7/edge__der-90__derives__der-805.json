@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-90::derives::DER-805",
+  "edge_terms_docs": [],
+  "from_id": "DER-90",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The observer part uses the observer cotransitivity equivalence.",
+  "note_sha256": "d7be7311723952b92af9eec1fa656618fd483112888a970febe6cd847d7896d0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-805"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16575::derives::DER-16576",
+  "edge_terms_docs": [],
+  "from_id": "DER-16575",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses ChalmersCoreBridge S3 and enacted shadow carrier.",
+  "note_sha256": "45c10334e76afc8d814c63f5ee263be075c728a27df29a48fbbdf1a35ae6fe34",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16576"
+}

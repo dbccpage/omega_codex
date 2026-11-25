@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12301::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "DER-12301",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "On Gaussian-integer sectors mixing keeps exactly the PSD forms at scale 2; IMG-03 stays IMAGINED.",
+  "note_sha256": "465a360a8f7fab4846967202a6422c48c3eafda2608ecb2601af040bab29de40",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

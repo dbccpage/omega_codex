@@ -233,6 +233,94 @@ def init_db(conn: sqlite3.Connection) -> None:
             heading_path,
             text
         );
+
+        CREATE TABLE IF NOT EXISTS subject_systems (
+            system TEXT PRIMARY KEY,
+            domain TEXT NOT NULL,
+            label TEXT NOT NULL,
+            url TEXT,
+            code_pattern TEXT,
+            cross_domain_default_edge TEXT NOT NULL DEFAULT 'motivates_bridge'
+        );
+
+        CREATE TABLE IF NOT EXISTS edge_transitions (
+            snapshot_revision TEXT NOT NULL,
+            edge_id TEXT NOT NULL,
+            from_id TEXT NOT NULL,
+            to_id TEXT NOT NULL,
+            kind TEXT NOT NULL,
+            is_deductive INTEGER NOT NULL,
+            premise_group_ids_json TEXT NOT NULL DEFAULT '[]',
+            terms_applied_json TEXT NOT NULL DEFAULT '[]',
+            gate_status TEXT NOT NULL DEFAULT 'LEGACY_UNATTESTED',
+            gate_receipt_sha256 TEXT,
+            note TEXT NOT NULL DEFAULT '',
+            note_sha256 TEXT,
+            PRIMARY KEY (snapshot_revision, edge_id)
+        );
+        CREATE INDEX IF NOT EXISTS idx_edge_trans_from ON edge_transitions(snapshot_revision, from_id);
+        CREATE INDEX IF NOT EXISTS idx_edge_trans_to ON edge_transitions(snapshot_revision, to_id);
+
+        CREATE TABLE IF NOT EXISTS edge_terms_docs (
+            snapshot_revision TEXT NOT NULL,
+            edge_id TEXT NOT NULL,
+            doc_id TEXT NOT NULL,
+            title TEXT NOT NULL,
+            rule_ids_json TEXT NOT NULL DEFAULT '[]',
+            terms_applied_json TEXT NOT NULL DEFAULT '[]',
+            rationale TEXT NOT NULL,
+            countermodels_json TEXT NOT NULL DEFAULT '[]',
+            witness_locators_json TEXT NOT NULL DEFAULT '[]',
+            approval_status TEXT NOT NULL DEFAULT 'PENDING',
+            doc_sha256 TEXT NOT NULL,
+            reviewer_ref TEXT,
+            PRIMARY KEY (snapshot_revision, edge_id, doc_id)
+        );
+
+        CREATE TABLE IF NOT EXISTS artifact_locators (
+            snapshot_revision TEXT NOT NULL,
+            target_kind TEXT NOT NULL,
+            target_id TEXT NOT NULL,
+            locator_ordinal INTEGER NOT NULL,
+            kind TEXT NOT NULL,
+            role TEXT NOT NULL,
+            locator_payload_json TEXT NOT NULL DEFAULT '{}',
+            health_status TEXT NOT NULL DEFAULT 'UNVERIFIED_EXTERNAL',
+            content_sha256 TEXT,
+            is_truncated INTEGER NOT NULL DEFAULT 0,
+            body_omitted INTEGER NOT NULL DEFAULT 0,
+            head_excerpt TEXT,
+            byte_size INTEGER,
+            storage_key TEXT,
+            PRIMARY KEY (snapshot_revision, target_kind, target_id, locator_ordinal)
+        );
+        CREATE INDEX IF NOT EXISTS idx_art_loc_target ON artifact_locators(snapshot_revision, target_kind, target_id);
+
+        CREATE TABLE IF NOT EXISTS gate_receipts (
+            snapshot_revision TEXT NOT NULL,
+            target_kind TEXT NOT NULL,
+            target_id TEXT NOT NULL,
+            schema_version TEXT NOT NULL,
+            status TEXT NOT NULL,
+            mode TEXT,
+            checks_json TEXT NOT NULL DEFAULT '[]',
+            receipt_sha256 TEXT NOT NULL,
+            evaluated_at_utc TEXT NOT NULL,
+            PRIMARY KEY (snapshot_revision, target_kind, target_id)
+        );
+
+        CREATE TABLE IF NOT EXISTS storage_objects_meta (
+            object_sha256 TEXT PRIMARY KEY,
+            storage_key TEXT NOT NULL UNIQUE,
+            original_path TEXT NOT NULL,
+            media_type TEXT NOT NULL,
+            size_bytes INTEGER NOT NULL,
+            source_category TEXT NOT NULL,
+            body_omitted INTEGER NOT NULL DEFAULT 0,
+            is_truncated INTEGER NOT NULL DEFAULT 0,
+            head_excerpt TEXT,
+            head_excerpt_bytes INTEGER NOT NULL DEFAULT 0
+        );
         """
     )
     with conn:
@@ -248,6 +336,11 @@ def init_db(conn: sqlite3.Connection) -> None:
             ("descriptive_slug", "TEXT DEFAULT ''"),
             ("topic_review", "TEXT DEFAULT ''"),
             ("subjects_json", "TEXT DEFAULT '[]'"),
+            ("outgoing_edge_ids_json", "TEXT DEFAULT '[]'"),
+            ("incoming_edge_ids_json", "TEXT DEFAULT '[]'"),
+            ("gate_status", "TEXT DEFAULT 'LEGACY_UNATTESTED'"),
+            ("statement_sha256", "TEXT DEFAULT ''"),
+            ("revision", "INTEGER DEFAULT 1"),
         ):
             if col_name not in rc_cols:
                 conn.execute(f"ALTER TABLE result_cards ADD COLUMN {col_name} {col_ddl}")
@@ -411,8 +504,13 @@ class SqliteResearchMemoryStore:
                                 claim_role,
                                 descriptive_slug,
                                 topic_review,
-                                subjects_json
-                            ) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+                                subjects_json,
+                                outgoing_edge_ids_json,
+                                incoming_edge_ids_json,
+                                gate_status,
+                                statement_sha256,
+                                revision
+                            ) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
                             """,
                             (
                                 snap,
@@ -448,6 +546,11 @@ class SqliteResearchMemoryStore:
                                 tax_obj.descriptive_slug if tax_obj else "",
                                 tax_obj.topic_review if tax_obj else "",
                                 json.dumps(all_subjs),
+                                json.dumps(c.get("outgoing_edge_ids", [])),
+                                json.dumps(c.get("incoming_edge_ids", [])),
+                                str(c.get("gate_status", "LEGACY_UNATTESTED")),
+                                str(c.get("statement_sha256") or ""),
+                                int(c.get("revision", 1)),
                             ),
                         )
                         if tax_obj is not None:
@@ -1099,3 +1202,377 @@ class SqliteResearchMemoryStore:
             bundle,
             lambda cards, secs, chks, mans: self.replace_snapshot(bundle.summary, cards, secs, chks, mans),
         )
+
+    def upsert_dag_v2_snapshot(
+        self,
+        snapshot_revision: str,
+        subject_systems: Iterable[dict[str, Any]],
+        edges: Iterable[dict[str, Any]],
+        terms_docs: Iterable[dict[str, Any]],
+        locators: Iterable[dict[str, Any]],
+        gate_receipts: Iterable[dict[str, Any]],
+        storage_objects: Iterable[dict[str, Any]],
+    ) -> Result[dict[str, Any], Refusal]:
+        self._db_path.parent.mkdir(parents=True, exist_ok=True)
+        conn = self._connect()
+        init_db(conn)
+        counts = {
+            "subject_systems": 0,
+            "edges": 0,
+            "terms_docs": 0,
+            "locators": 0,
+            "gate_receipts": 0,
+            "storage_objects": 0,
+        }
+        try:
+            with conn:
+                for tbl in ("edge_transitions", "edge_terms_docs", "artifact_locators", "gate_receipts"):
+                    conn.execute(f"DELETE FROM {tbl} WHERE snapshot_revision = ?", (snapshot_revision,))
+                for sys_row in subject_systems:
+                    conn.execute(
+                        """
+                        INSERT OR REPLACE INTO subject_systems
+                        (system, domain, label, url, code_pattern, cross_domain_default_edge)
+                        VALUES (?,?,?,?,?,?)
+                        """,
+                        (
+                            sys_row["system"],
+                            sys_row["domain"],
+                            sys_row["label"],
+                            sys_row.get("url"),
+                            sys_row.get("code_pattern"),
+                            sys_row.get("cross_domain_default_edge", "motivates_bridge"),
+                        ),
+                    )
+                    counts["subject_systems"] += 1
+                for e in edges:
+                    conn.execute(
+                        """
+                        INSERT OR REPLACE INTO edge_transitions
+                        (snapshot_revision, edge_id, from_id, to_id, kind, is_deductive,
+                         premise_group_ids_json, terms_applied_json, gate_status,
+                         gate_receipt_sha256, note, note_sha256)
+                        VALUES (?,?,?,?,?,?,?,?,?,?,?,?)
+                        """,
+                        (
+                            snapshot_revision,
+                            e["edge_id"],
+                            e["from_id"],
+                            e["to_id"],
+                            e["kind"],
+                            1 if e.get("is_deductive", e["kind"] != "motivates_bridge") else 0,
+                            json.dumps(e.get("premise_group_ids", [])),
+                            json.dumps(e.get("terms_applied", [])),
+                            e.get("gate_status", "LEGACY_UNATTESTED"),
+                            e.get("gate_receipt_sha256"),
+                            e.get("note", ""),
+                            e.get("note_sha256"),
+                        ),
+                    )
+                    counts["edges"] += 1
+                for d in terms_docs:
+                    conn.execute(
+                        """
+                        INSERT OR REPLACE INTO edge_terms_docs
+                        (snapshot_revision, edge_id, doc_id, title, rule_ids_json,
+                         terms_applied_json, rationale, countermodels_json,
+                         witness_locators_json, approval_status, doc_sha256, reviewer_ref)
+                        VALUES (?,?,?,?,?,?,?,?,?,?,?,?)
+                        """,
+                        (
+                            snapshot_revision,
+                            d["edge_id"],
+                            d["doc_id"],
+                            d["title"],
+                            json.dumps(d.get("rule_ids", [])),
+                            json.dumps(d.get("terms_applied", [])),
+                            d["rationale"],
+                            json.dumps(d.get("countermodels_and_excluded_scope", [])),
+                            json.dumps(d.get("witness_locators", [])),
+                            d.get("approval_status", "PENDING"),
+                            d["doc_sha256"],
+                            d.get("reviewer_ref"),
+                        ),
+                    )
+                    counts["terms_docs"] += 1
+                for loc in locators:
+                    conn.execute(
+                        """
+                        INSERT OR REPLACE INTO artifact_locators
+                        (snapshot_revision, target_kind, target_id, locator_ordinal, kind, role,
+                         locator_payload_json, health_status, content_sha256, is_truncated,
+                         body_omitted, head_excerpt, byte_size, storage_key)
+                        VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+                        """,
+                        (
+                            snapshot_revision,
+                            loc["target_kind"],
+                            loc["target_id"],
+                            int(loc["locator_ordinal"]),
+                            loc["kind"],
+                            loc["role"],
+                            json.dumps(loc.get("locator_payload", {})),
+                            loc.get("health_status", "UNVERIFIED_EXTERNAL"),
+                            loc.get("content_sha256"),
+                            1 if loc.get("is_truncated") else 0,
+                            1 if loc.get("body_omitted") else 0,
+                            loc.get("head_excerpt"),
+                            loc.get("byte_size"),
+                            loc.get("storage_key"),
+                        ),
+                    )
+                    counts["locators"] += 1
+                for rec in gate_receipts:
+                    conn.execute(
+                        """
+                        INSERT OR REPLACE INTO gate_receipts
+                        (snapshot_revision, target_kind, target_id, schema_version,
+                         status, mode, checks_json, receipt_sha256, evaluated_at_utc)
+                        VALUES (?,?,?,?,?,?,?,?,?)
+                        """,
+                        (
+                            snapshot_revision,
+                            rec["target_kind"],
+                            rec["target_id"],
+                            rec["schema_version"],
+                            rec["status"],
+                            rec.get("mode"),
+                            json.dumps(rec.get("checks", [])),
+                            rec["receipt_sha256"],
+                            rec["evaluated_at_utc"],
+                        ),
+                    )
+                    counts["gate_receipts"] += 1
+                for sto in storage_objects:
+                    conn.execute(
+                        """
+                        INSERT OR REPLACE INTO storage_objects_meta
+                        (object_sha256, storage_key, original_path, media_type, size_bytes,
+                         source_category, body_omitted, is_truncated, head_excerpt, head_excerpt_bytes)
+                        VALUES (?,?,?,?,?,?,?,?,?,?)
+                        """,
+                        (
+                            sto["object_sha256"],
+                            sto["storage_key"],
+                            sto["original_path"],
+                            sto.get("media_type", "text/plain"),
+                            int(sto["size_bytes"]),
+                            sto.get("source_category", "dag_v2_locator"),
+                            1 if sto.get("body_omitted") else 0,
+                            1 if sto.get("is_truncated") else 0,
+                            sto.get("head_excerpt"),
+                            int(sto.get("head_excerpt_bytes", 0)),
+                        ),
+                    )
+                    counts["storage_objects"] += 1
+        except (KeyError, sqlite3.Error, ValueError) as exc:
+            return Err(Refusal(AtlasErrorCode.STORAGE_ERROR, str(exc)))
+        finally:
+            conn.close()
+        return Ok(counts)
+
+    def get_edge(self, edge_id: str, snapshot: str | None = None) -> Result[dict[str, Any] | None, Refusal]:
+        with closing(self._connect()) as conn:
+            snap_res = resolve_snapshot_on_conn(conn, snapshot)
+            if snap_res.is_err:
+                return Err(snap_res.unwrap_err())
+            snap = snap_res.unwrap()
+            row = conn.execute(
+                """
+                SELECT edge_id, from_id, to_id, kind, is_deductive, premise_group_ids_json,
+                       terms_applied_json, gate_status, gate_receipt_sha256, note, note_sha256
+                FROM edge_transitions
+                WHERE snapshot_revision = ? AND edge_id = ?
+                """,
+                (snap, edge_id),
+            ).fetchone()
+            if not row:
+                return Ok(None)
+            docs = conn.execute(
+                """
+                SELECT doc_id, title, rule_ids_json, terms_applied_json, rationale,
+                       countermodels_json, witness_locators_json, approval_status, doc_sha256, reviewer_ref
+                FROM edge_terms_docs
+                WHERE snapshot_revision = ? AND edge_id = ?
+                ORDER BY doc_id ASC
+                """,
+                (snap, edge_id),
+            ).fetchall()
+            return Ok(
+                {
+                    "snapshot_revision": snap,
+                    "edge_id": row[0],
+                    "from_id": row[1],
+                    "to_id": row[2],
+                    "kind": row[3],
+                    "is_deductive": bool(row[4]),
+                    "premise_group_ids": json.loads(row[5]),
+                    "terms_applied": json.loads(row[6]),
+                    "gate_status": row[7],
+                    "gate_receipt_sha256": row[8],
+                    "note": row[9],
+                    "note_sha256": row[10],
+                    "edge_terms_docs": [
+                        {
+                            "doc_id": d[0],
+                            "title": d[1],
+                            "rule_ids": json.loads(d[2]),
+                            "terms_applied": json.loads(d[3]),
+                            "rationale": d[4],
+                            "countermodels_and_excluded_scope": json.loads(d[5]),
+                            "witness_locators": json.loads(d[6]),
+                            "approval_status": d[7],
+                            "doc_sha256": d[8],
+                            "reviewer_ref": d[9],
+                        }
+                        for d in docs
+                    ],
+                }
+            )
+
+    def list_node_edges(
+        self,
+        node_id: str,
+        snapshot: str | None = None,
+        include_non_deductive: bool = True,
+    ) -> Result[dict[str, Any], Refusal]:
+        with closing(self._connect()) as conn:
+            snap_res = resolve_snapshot_on_conn(conn, snapshot)
+            if snap_res.is_err:
+                return Err(snap_res.unwrap_err())
+            snap = snap_res.unwrap()
+            clause = "" if include_non_deductive else "AND is_deductive = 1"
+            out_rows = conn.execute(
+                f"""
+                SELECT edge_id, from_id, to_id, kind, is_deductive, terms_applied_json, gate_status, note
+                FROM edge_transitions
+                WHERE snapshot_revision = ? AND from_id = ? {clause}
+                ORDER BY edge_id ASC
+                """,
+                (snap, node_id),
+            ).fetchall()
+            in_rows = conn.execute(
+                f"""
+                SELECT edge_id, from_id, to_id, kind, is_deductive, terms_applied_json, gate_status, note
+                FROM edge_transitions
+                WHERE snapshot_revision = ? AND to_id = ? {clause}
+                ORDER BY edge_id ASC
+                """,
+                (snap, node_id),
+            ).fetchall()
+
+            def _fmt(r: tuple[Any, ...]) -> dict[str, Any]:
+                return {
+                    "edge_id": r[0],
+                    "from_id": r[1],
+                    "to_id": r[2],
+                    "kind": r[3],
+                    "is_deductive": bool(r[4]),
+                    "terms_applied": json.loads(r[5]),
+                    "gate_status": r[6],
+                    "note": r[7],
+                }
+
+            return Ok(
+                {
+                    "snapshot_revision": snap,
+                    "node_id": node_id,
+                    "outgoing": [_fmt(r) for r in out_rows],
+                    "incoming": [_fmt(r) for r in in_rows],
+                }
+            )
+
+    def get_artifact_locators(
+        self,
+        target_id: str,
+        target_kind: str = "node",
+        snapshot: str | None = None,
+    ) -> Result[list[dict[str, Any]], Refusal]:
+        with closing(self._connect()) as conn:
+            snap_res = resolve_snapshot_on_conn(conn, snapshot)
+            if snap_res.is_err:
+                return Err(snap_res.unwrap_err())
+            snap = snap_res.unwrap()
+            rows = conn.execute(
+                """
+                SELECT locator_ordinal, kind, role, locator_payload_json, health_status,
+                       content_sha256, is_truncated, body_omitted, head_excerpt, byte_size, storage_key
+                FROM artifact_locators
+                WHERE snapshot_revision = ? AND target_kind = ? AND target_id = ?
+                ORDER BY locator_ordinal ASC
+                """,
+                (snap, target_kind, target_id),
+            ).fetchall()
+            return Ok(
+                [
+                    {
+                        "locator_ordinal": r[0],
+                        "kind": r[1],
+                        "role": r[2],
+                        "locator_payload": json.loads(r[3]),
+                        "health_status": r[4],
+                        "content_sha256": r[5],
+                        "is_truncated": bool(r[6]),
+                        "body_omitted": bool(r[7]),
+                        "head_excerpt": r[8],
+                        "byte_size": r[9],
+                        "storage_key": r[10],
+                    }
+                    for r in rows
+                ]
+            )
+
+    def get_gate_receipt(
+        self,
+        target_id: str,
+        target_kind: str = "node",
+        snapshot: str | None = None,
+    ) -> Result[dict[str, Any] | None, Refusal]:
+        with closing(self._connect()) as conn:
+            snap_res = resolve_snapshot_on_conn(conn, snapshot)
+            if snap_res.is_err:
+                return Err(snap_res.unwrap_err())
+            snap = snap_res.unwrap()
+            row = conn.execute(
+                """
+                SELECT schema_version, status, mode, checks_json, receipt_sha256, evaluated_at_utc
+                FROM gate_receipts
+                WHERE snapshot_revision = ? AND target_kind = ? AND target_id = ?
+                """,
+                (snap, target_kind, target_id),
+            ).fetchone()
+            if not row:
+                return Ok(None)
+            return Ok(
+                {
+                    "snapshot_revision": snap,
+                    "target_kind": target_kind,
+                    "target_id": target_id,
+                    "schema_version": row[0],
+                    "status": row[1],
+                    "mode": row[2],
+                    "checks": json.loads(row[3]),
+                    "receipt_sha256": row[4],
+                    "evaluated_at_utc": row[5],
+                }
+            )
+
+    def list_subject_systems(self) -> Result[list[dict[str, Any]], Refusal]:
+        with closing(self._connect()) as conn:
+            init_db(conn)
+            rows = conn.execute(
+                "SELECT system, domain, label, url, code_pattern, cross_domain_default_edge FROM subject_systems ORDER BY system ASC"
+            ).fetchall()
+            return Ok(
+                [
+                    {
+                        "system": r[0],
+                        "domain": r[1],
+                        "label": r[2],
+                        "url": r[3],
+                        "code_pattern": r[4],
+                        "cross_domain_default_edge": r[5],
+                    }
+                    for r in rows
+                ]
+            )

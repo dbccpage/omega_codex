@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-18::extends_to::DER-146",
+  "edge_terms_docs": [],
+  "from_id": "DER-18",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Sits beside the strict no-return law without importing it; adds exactly when an identification is returned from in one change.",
+  "note_sha256": "dddbfa2c44b796d3e9a40c57534e50570b7d1532862aad41372e38a005cbfd8f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-146"
+}

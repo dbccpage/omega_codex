@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-37",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses S5 additive cost target for separate termAdditions and assertionAdditions pricing in execute.",
+  "note_sha256": "5a8095931baac81dbd3fadd6e5a180ea8d1f19c678b20015c096342cafeaacb1",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-37"
+}

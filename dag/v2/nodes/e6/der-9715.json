@@ -1,0 +1,119 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Histories.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LggrRecovery.Batch01.Histories",
+      "receipt_path": "dag/derivations/integration/lggr_recovery_batch_01/histories/evidence/execution/lean_receipt.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "73070a18a3b1f369363439c24b7c61fa3652bef6761bf0ec3d2b70e481a160bd",
+      "theorems": [
+        "absInt_eq_qabs",
+        "two_step_telescope",
+        "three_step_telescope",
+        "local_steps_do_not_imply_endpoint_bound",
+        "every_prefix_strictly_stronger_than_endpoint",
+        "prefix_strictly_stronger_than_endpoint",
+        "unsigned_report_collision_archive",
+        "streaming_chain_telescoping",
+        "prefix_violation_monotonicity",
+        "cross_branch_audit_splice_budget_breach",
+        "multi_stage_gluing_associativity_and_defect_bound",
+        "coarsened_macro_stage_masks_internal_prefix_breach",
+        "deferred_obligation_and_scope_migration_separation",
+        "sliding_window_green_vs_horizon_drift_breach",
+        "arrival_order_endpoint_invariance_vs_prefix_divergence"
+      ]
+    },
+    {
+      "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
+      "role": "rust_check",
+      "target": "test:test_lggr_batch01_lean"
+    },
+    {
+      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8a4e8e880559766782892cc8dad63cb2b6cefbf3cf8a6a5a5441005bc97a6319",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/histories/review.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "LGGR-BATCH01-HISTORIES",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9715",
+  "incoming_edge_ids": [
+    "EDGE::DER-208::derives::DER-9715",
+    "EDGE::OWE-01::supplies_terms::DER-9715"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "Reprints each theorem's axioms and compares them with the stored receipt."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9715::extends_to::OWE-3025"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/LggrRecovery/Batch01/Histories.lean (imports PrefixEndpointAdmissibility (DER-208)). Adapters citing DER-208: two- and three-step telescopes (two_step_telescope, three_step_telescope), local steps do not bound the endpoint and every prefix condition is strictly stronger than the endpoint condition (local_steps_do_not_imply_endpoint_bound, every_prefix_strictly_stronger_than_endpoint, prefix_strictly_stronger_than_endpoint), unsigned reports collide (unsigned_report_collision_archive), with absInt_eq_qabs. Six LGGR VIII history fixtures at their source types: streaming_chain_telescoping, prefix_violation_monotonicity, cross_branch_audit_splice_budget_breach (the witness 2, 2, 3), multi_stage_gluing_associativity_and_defect_bound (with the associativity conjuncts for addition and Boolean and), coarsened_macro_stage_masks_internal_prefix_breach, deferred_obligation_and_scope_migration_separation, sliding_window_green_vs_horizon_drift_breach, arrival_order_endpoint_invariance_vs_prefix_divergence. A supplied peeling order is not graph acyclicity implying a peeling order; that obligation is not in this module.",
+  "statement_sha256": "00f3ebdb6b572de90fb25f0bc1eae8b6d1a0183e4ddf7c835a8017064827b466",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "prefix-and-endpoint-conditions-with-finite-history-controls",
+      "role": "primary",
+      "statement_sha256": "00f3ebdb6b572de90fb25f0bc1eae8b6d1a0183e4ddf7c835a8017064827b466",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "prefix-and-endpoint-conditions-with-finite-history-controls",
+      "role": "secondary",
+      "statement_sha256": "00f3ebdb6b572de90fb25f0bc1eae8b6d1a0183e4ddf7c835a8017064827b466",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "prefix-and-endpoint-conditions-with-finite-history-controls",
+      "role": "secondary",
+      "statement_sha256": "00f3ebdb6b572de90fb25f0bc1eae8b6d1a0183e4ddf7c835a8017064827b466",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite histories distinguish local, prefix and endpoint tests through telescoping, unsigned collisions and the recorded splice and window fixtures.",
+    "reviewed_statement_sha256": "00f3ebdb6b572de90fb25f0bc1eae8b6d1a0183e4ddf7c835a8017064827b466",
+    "slug": "prefix-and-endpoint-conditions-with-finite-history-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR recovery batch 01: prefix, endpoint and telescope history rows on DER-208"
+}

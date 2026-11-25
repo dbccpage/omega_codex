@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0626::derives::DER-9134",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0626",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Applies equal_report_opposite_decision_no_decoder to the shared public report and to equal resolved recommendations with different supplied permissions.",
+  "note_sha256": "fcd1b7131c415640e75573e2978a2be31b3f9e50c1a3d4060ca3b41fa11a740e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9134"
+}

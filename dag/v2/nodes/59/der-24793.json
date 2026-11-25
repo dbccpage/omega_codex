@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteReadouts",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "da5383c48c8b8ab95f0c3c11dea5ccddc9ecda67a561cd87819395d488f7cc32",
+      "theorems": [
+        "two_coefficients"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f682a691d018f74de41f5cf0c384da08077a239aa1ef840f6ce1ec079a4688f1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "08ba5b4ad4d5a4d5321d217db98efa56dc4a15fbc5a60628e30917c595ccb21d",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_uniform_volume.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4793",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24793",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24793"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24793::extends_to::OWE-4793"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "lambda1 closed form gives -1/87426958080 at r=1/192 and -1/706440 at r=1/10.",
+  "statement_sha256": "16fd2eed8fd04f302db4733d260bf2b484320592a937f03dd398686ecf1a38e8",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "two-closed-form-rational-coefficients",
+      "role": "primary",
+      "statement_sha256": "16fd2eed8fd04f302db4733d260bf2b484320592a937f03dd398686ecf1a38e8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The candidate closed form is evaluated at two specified rational inputs, checking the exact negative coefficients.",
+    "reviewed_statement_sha256": "16fd2eed8fd04f302db4733d260bf2b484320592a937f03dd398686ecf1a38e8",
+    "slug": "two-closed-form-rational-coefficients",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "lambda1 closed form gives -1/87426958080 at r=1/192 and -1/706440 at r=1/10"
+}

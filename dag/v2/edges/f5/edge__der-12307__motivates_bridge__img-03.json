@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12307::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "DER-12307",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Classifies quarter-turn vs inner-bookkeeping selection of alpha(|a|^2 + |b|^2) on Z[i]^2; IMG-03 stays IMAGINED.",
+  "note_sha256": "335edf30332873675de985d6480379ae4e69eac11c08fd2f282f71601ef919c9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

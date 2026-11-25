@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4101",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4101",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::motivates_bridge::OWE-4101",
+    "EDGE::DER-16702::extends_to::OWE-4101",
+    "EDGE::OWE-3000::supplies_terms::OWE-4101"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16702. Recovered claim (low value): asymmetric_weighted_policy_relaxation_tie_breaking_vs_unweighted_slack: Formalizes Asymmetric Risk-Weighted (ℓ¹_w) Policy-Relaxation Trade-Offs on Equal-Unweighted-Slack Ties: 1. (Equal Unweighted ℓ¹ Slack vs. Strict Weighted ℓ¹_w Separation Over ℤ): For any positive integer relaxation step d > 0 an Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L1797. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.asymmetric_weighted_policy_relaxation_tie_breaking_vs_unweighted_slack) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b0522c0cbb2308bb48ccd18546381e70ae138fcccd839070f687c865a68fda1a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "weighted-slack-breaks-unweighted-tie",
+      "role": "primary",
+      "statement_sha256": "b0522c0cbb2308bb48ccd18546381e70ae138fcccd839070f687c865a68fda1a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "weighted-slack-breaks-unweighted-tie",
+      "role": "secondary",
+      "statement_sha256": "b0522c0cbb2308bb48ccd18546381e70ae138fcccd839070f687c865a68fda1a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16702",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "3f67a31232480ca8cc16e4fadfe2a671cfe059087ed55deec21f0c026aa52c0b"
+    },
+    "rationale": "A positive increment ordered by two different weights produces strict weighted separation despite equal unweighted movement. The recorded policies instantiate the comparison.",
+    "reviewed_statement_sha256": "b0522c0cbb2308bb48ccd18546381e70ae138fcccd839070f687c865a68fda1a",
+    "slug": "weighted-slack-breaks-unweighted-tie",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "asymmetric_weighted_policy_relaxation_tie_breaking_vs_unweighted_slack: Formalizes Asymmetric …"
+}

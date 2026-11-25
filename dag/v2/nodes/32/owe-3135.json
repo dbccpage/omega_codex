@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3135",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3135",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3135",
+    "EDGE::TFQ-0579::motivates_bridge::OWE-3135"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): The pairing (E,rho) -> Tr(E N(rho)), with N the Hadamard-symmetric channel with Kraus operators I/3, 2X/3, 2Z/3, passes the same finite operational checks as the Born pairing (normalisation, positivity, frame additivity on the tested frames), so those checks do not select Born. Listed in the legacy claim map tfqm_pfprust_2026-11-11/pfp_quantum-0.map.json as pfp_quantum-0/noisy-born-pairing-rival; main carries only a special case or weaker form (TFQ-0579; DER-85). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "16d4cd54b0535005b8a76ade39d0999f9e31f8cf774a168454c5a266270b1dde",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "noisy-channel-rival-to-finite-born-checks",
+      "role": "primary",
+      "statement_sha256": "16d4cd54b0535005b8a76ade39d0999f9e31f8cf774a168454c5a266270b1dde",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "noisy-channel-rival-to-finite-born-checks",
+      "role": "secondary",
+      "statement_sha256": "16d4cd54b0535005b8a76ade39d0999f9e31f8cf774a168454c5a266270b1dde",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Hadamard-symmetric channel changes the pairing and preserves the normalization, positivity and additivity checked on the stated frames.",
+    "reviewed_statement_sha256": "16d4cd54b0535005b8a76ade39d0999f9e31f8cf774a168454c5a266270b1dde",
+    "slug": "noisy-channel-rival-to-finite-born-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The pairing (E,rho) -> Tr(E N(rho)), with N the Hadamard-symmetric channel with Kraus operators I/3, 2X/3, …"
+}

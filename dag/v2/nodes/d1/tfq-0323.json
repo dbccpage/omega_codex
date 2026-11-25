@@ -1,0 +1,127 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Factorization.AuthorizationBoundary",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_authorization_boundary_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a4acbe3b6174807b8ca5ac186852a0a62f1679b6a137359e7a956413ccf9c872",
+      "theorems": [
+        "no_report_decision",
+        "report_decision_if_fiber_constant",
+        "negative_fiber",
+        "negative_model",
+        "positive_fiber_constant",
+        "positive_model",
+        "extra_recovers_negative"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/kernels.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8ad221495956d9f758408af0e474c1da9eee9be396ae257b50172749b55260f5",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0323_declared_report_fibers_and_section_separate_data.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/core_types.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "PGW-FO-REPORT-FIBERS-SECTIONS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0323",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0323",
+    "EDGE::TFQ-0322::derives::TFQ-0323"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0324"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0322"
+    ],
+    "primary_rust_module": "code/rust/src/po/core_types.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "58c80ead-818e-5746-a839-d8a7e96f925d"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0323::derives::TFQ-0324"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A section s : M -> X of a surjective projection p : X -> M selects a single point per fiber, which does not equal the full fiber p^{-1}(m).",
+  "statement_sha256": "6748acf4c137951f935179b9c0c061418d5f0525105d898ee27ea8911794aafb",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "section-selects-a-fiber-representative",
+      "role": "primary",
+      "statement_sha256": "6748acf4c137951f935179b9c0c061418d5f0525105d898ee27ea8911794aafb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0319",
+      "statement_sha256": "2525e092e2c3103b458dea0a8a6ab22d0c1bf0e09fa3ff99c67f9617e751c09c"
+    },
+    "rationale": "Under a supplied section each fiber has a selected point. A fiber with two points separates the section image on that fiber from the whole fiber. Singleton fibers allow equality.",
+    "reviewed_statement_sha256": "6748acf4c137951f935179b9c0c061418d5f0525105d898ee27ea8911794aafb",
+    "slug": "section-selects-a-fiber-representative",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Declared Report Fibers And Section Separate Data"
+}

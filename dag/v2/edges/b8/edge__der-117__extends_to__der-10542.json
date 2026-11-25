@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-117::extends_to::DER-10542",
+  "edge_terms_docs": [],
+  "from_id": "DER-117",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the threshold drift beside the fibre criterion at DER-117.",
+  "note_sha256": "70f32c1f50b0086f18dec9e35c93010d5622c3c3c18c60484f67fba8a5d3aad8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10542"
+}

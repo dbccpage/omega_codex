@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-9163",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplied Lean core host, rational carriers and comparison semantics; no derivation of the boundary mark or physical continuation.",
+  "note_sha256": "1afb3b09f5f9470aa53f4c031366e8032168dc73822b887365067b7defc1b2ca",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-9163"
+}

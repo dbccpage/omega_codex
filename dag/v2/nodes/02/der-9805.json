@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/BookedPhase/CCZCompiler.lean",
+      "kind": "lean_decl",
+      "module": "BookedPhase.CCZCompiler",
+      "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/ccz_compiler/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "db40d6da3a9f7f07c46ecfb847b434d8993c7cc6cb97982442871f4f8c0ea2d8",
+      "theorems": [
+        "step2_len",
+        "cubVal_shift",
+        "val2_S",
+        "val2_CCZ",
+        "weq_cx",
+        "val2_CX",
+        "val2_H",
+        "step_correct",
+        "foldl_correct",
+        "zero_correct2",
+        "run_eq_val2",
+        "wire_append_len",
+        "cubicVal_mk",
+        "val2_eq_cqAmp",
+        "compile_len",
+        "ccz_amplitude",
+        "cub_count",
+        "ccz_book_count",
+        "hcczh_000",
+        "hcczh_k"
+      ]
+    },
+    {
+      "bound_sha256": "c971f7223ec37681a667e52f7cc3218eeb0078ea3c9fd114676777332a1b6554",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_booked_phase.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_booked_phase"
+    },
+    {
+      "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_booked_phase_mutations"
+    },
+    {
+      "content_sha256": "e0f1849a685b0f460f5e8dadeb9e24c0c1ee37ded1b226a4c73a98ffa7d1cea3",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase_registered/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ea41fa70c284094efe0488ee451664206b6b36ed23962d19272de3a1ab07f43a",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase/llm.txt",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "BOOKED-PHASE-CCZ-COMPILER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9805",
+  "incoming_edge_ids": [
+    "EDGE::DER-9804::derives::DER-9805",
+    "EDGE::OWE-01::supplies_terms::DER-9805"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "legacy_source_record": {
+    "rust_correspondence": "Compares the compiled Clifford+CCZ path sum with the brute-force run and counts one booking per CCZ gate."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9805::derives::DER-9806"
+  ],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/BookedPhase/CCZCompiler.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/CCZCompiler.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AffineBook (DER-9804).) Clifford+CCZ circuits compile to path sums with cubic terms whose booked evaluation equals the brute-force run from the zero state (ccz_amplitude), and the booking has exactly one form per CCZ gate (ccz_book_count), so the cost is at most 2^#CCZ evaluator calls. Simulation cost exponential in the number of non-Clifford gates is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "995cf26504e974313e1e32aa7942adf63a29c7779b349be8913087cad9fd14aa",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "clifford-ccz-amplitudes-with-one-conditioned-form-per-ccz",
+      "role": "primary",
+      "statement_sha256": "995cf26504e974313e1e32aa7942adf63a29c7779b349be8913087cad9fd14aa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "clifford-ccz-amplitudes-with-one-conditioned-form-per-ccz",
+      "role": "secondary",
+      "statement_sha256": "995cf26504e974313e1e32aa7942adf63a29c7779b349be8913087cad9fd14aa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "clifford-ccz-amplitudes-with-one-conditioned-form-per-ccz",
+      "role": "secondary",
+      "statement_sha256": "995cf26504e974313e1e32aa7942adf63a29c7779b349be8913087cad9fd14aa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite path sum evaluates to the brute-force zero-input amplitude. The compiler supplies one form for each CCZ gate.",
+    "reviewed_statement_sha256": "995cf26504e974313e1e32aa7942adf63a29c7779b349be8913087cad9fd14aa",
+    "slug": "clifford-ccz-amplitudes-with-one-conditioned-form-per-ccz",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Clifford+CCZ circuits compile with one booked form per CCZ gate"
+}

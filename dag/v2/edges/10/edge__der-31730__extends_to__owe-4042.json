@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-31730::extends_to::OWE-4042",
+  "edge_terms_docs": [],
+  "from_id": "DER-31730",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Resolved by DER-31730 (half_turn).",
+  "note_sha256": "e21c06ecf7ee17608150f26bb56728265b80ba48790863a205a6bccb44ef9c6c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4042"
+}

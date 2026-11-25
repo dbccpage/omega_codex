@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-156::extends_to::DER-11508",
+  "edge_terms_docs": [],
+  "from_id": "DER-156",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-156 cancels a signed sum by a sign-reversing involution; DER-11508 bounds the signed closed-path sum of a transfer by its absolute sum and exhibits the strict gap on the triangle.",
+  "note_sha256": "dc8917c166587e911501e1f7088860327c9544bb0a4e034736da703e46d11970",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11508"
+}

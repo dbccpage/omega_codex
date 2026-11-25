@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "f7d33c6f49b21c27fab5ca9ee3750f1052557a8a93fab88dac761ca413e2d7f5",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_original_hosts.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_grade_one_original_hosts"
+    },
+    {
+      "content_sha256": "203e3585bad881b22d922c2307d36f7a5415c959af43222f6760a65c8a6eca47",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/GradeOne/OriginalRationalGates.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d78caf28e7355e5a9350f90e38ad30475111466e0e7312fb9d6a98fe890fe679",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/OriginalRationalGates.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N018ConstraintLevelRegulationViaMultiChannelObstructionDiagnostics/Lean4/Regulate.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4654",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24654",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24654"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24654::extends_to::OWE-4654"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Lift rejected without licence.",
+  "statement_sha256": "1c8a31fa7bec5bd46fff61b0ae3f6cfafc99bf71db1a8ed9634d6032e1ed85f4",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "lift-score-at-or-below-penalty",
+      "role": "primary",
+      "statement_sha256": "1c8a31fa7bec5bd46fff61b0ae3f6cfafc99bf71db1a8ed9634d6032e1ed85f4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "lift-score-at-or-below-penalty",
+      "role": "secondary",
+      "statement_sha256": "1c8a31fa7bec5bd46fff61b0ae3f6cfafc99bf71db1a8ed9634d6032e1ed85f4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The lift condition is false when the weighted gain is at or below the penalty.",
+    "reviewed_statement_sha256": "1c8a31fa7bec5bd46fff61b0ae3f6cfafc99bf71db1a8ed9634d6032e1ed85f4",
+    "slug": "lift-score-at-or-below-penalty",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Lift rejected without licence"
+}

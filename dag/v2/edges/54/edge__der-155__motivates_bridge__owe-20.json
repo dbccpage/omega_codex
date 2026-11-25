@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-155::motivates_bridge::OWE-20",
+  "edge_terms_docs": [],
+  "from_id": "DER-155",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The signed-graph balance module carries the gauge-iff-even-closed-walk statement that a configuration-graph reading of the exchange matrix would use.",
+  "note_sha256": "a06394897ccd57c52c162281743db9272299421e106ca0c389208feea9e19add",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-20"
+}

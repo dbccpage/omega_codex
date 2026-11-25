@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-153::motivates_bridge::OWE-8028",
+  "edge_terms_docs": [],
+  "from_id": "DER-153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Named errors and the amplitude comparison stay owed beside report-only acceptance at DER-153.",
+  "note_sha256": "10e98e10fb5778e31b1d72cfbb7cb0919eb736bd037b9455fe33f3f92cf10126",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8028"
+}

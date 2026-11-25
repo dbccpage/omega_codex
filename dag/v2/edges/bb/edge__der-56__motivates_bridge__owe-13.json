@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-56::motivates_bridge::OWE-13",
+  "edge_terms_docs": [],
+  "from_id": "DER-56",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Fixed-distance collision vs. shortcut-edge distance-1 repair isolates endogenous graph rewiring as the remaining premise for OWE-13.",
+  "note_sha256": "d1b60a0152ea3b88541d6651fbc22667be7d8a7279befd9f99856e5e784f66d0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-13"
+}

@@ -1,0 +1,87 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m3"
+    },
+    {
+      "content_sha256": "361d1b4828866c6bdd9c3d96fba652dc20071969a75c71787ac55e3a615be6fd",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0f9bcc5054719a028f0a162c08007a24745da6c5e3f63e3866c8f939b967686a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SNF-M3-OBNF-COLLIDE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7107",
+  "incoming_edge_ids": [
+    "EDGE::DER-37107::extends_to::OWE-7107",
+    "EDGE::OWE-7999::supplies_terms::OWE-7107"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.identification_always_collides, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. Identifying the endpoints of an asserted pair gives a diagonal pair in the pushed relation. Discharged by DER-37107.",
+  "statement_sha256": "2a216c95da6379064dd0e97624a39c98d2cab1c20a7417e48f6a0c07c9ad7295",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "endpoint-identification-produces-diagonal-image",
+      "role": "primary",
+      "statement_sha256": "2a216c95da6379064dd0e97624a39c98d2cab1c20a7417e48f6a0c07c9ad7295",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "endpoint-identification-produces-diagonal-image",
+      "role": "secondary",
+      "statement_sha256": "2a216c95da6379064dd0e97624a39c98d2cab1c20a7417e48f6a0c07c9ad7295",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-37107",
+      "edge_note_sha256": "3c2ebb12b169033f244f13c97855abf1a5f2bd74d8db128eefb68d1185319abf",
+      "statement_sha256": "b4903fb4a7a65324f1af7776f030cb24961763c4cd80b32d55f9976ac8f09e3f"
+    },
+    "rationale": "Mapping the ends of one asserted pair to the same point yields a diagonal in the pushed relation.",
+    "reviewed_statement_sha256": "2a216c95da6379064dd0e97624a39c98d2cab1c20a7417e48f6a0c07c9ad7295",
+    "slug": "endpoint-identification-produces-diagonal-image",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open OBNF obligation on identification as a collision"
+}

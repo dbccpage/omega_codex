@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/WeightedKernels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.WeightedKernels",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/WeightedKernels.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3c5c476d3680e715daa5629345bfc520c9a5afa3f87779bf40b57f8f369d6cb3",
+      "theorems": [
+        "recover_P5_independent_corpus"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SHORTLIST-3279",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16390",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16390"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16390::extends_to::OWE-3279"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the supplied G1 decomposition, the Boolean evaluator on a concatenation is conjunction, and the action and proposal multiply. The evaluated sum of proposal times action equals the sum over boundary classes of right and left weighted sums multiplied together.",
+  "statement_sha256": "f390ae70493ee5b783119f1748e03024a5f9b3e16ab21661ffa8889396cc6a11",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "finite-corpus-weighted-sum-over-boundary-classes",
+      "role": "primary",
+      "statement_sha256": "f390ae70493ee5b783119f1748e03024a5f9b3e16ab21661ffa8889396cc6a11",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-corpus-weighted-sum-over-boundary-classes",
+      "role": "secondary",
+      "statement_sha256": "f390ae70493ee5b783119f1748e03024a5f9b3e16ab21661ffa8889396cc6a11",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied boundary decomposition, conjunctive evaluator, and multiplicative action and proposal give a sum of products of two weighted sums for each boundary class.",
+    "reviewed_statement_sha256": "f390ae70493ee5b783119f1748e03024a5f9b3e16ab21661ffa8889396cc6a11",
+    "slug": "finite-corpus-weighted-sum-over-boundary-classes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Weighted sums on a decomposed corpus"
+}

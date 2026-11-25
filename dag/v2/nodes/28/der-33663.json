@@ -1,0 +1,99 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/LocalSectionAgreement.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.LocalSectionAgreement",
+      "receipt_path": "dag/derivations/integration/agent2_grade_two_first20/LocalSectionAgreement.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "27997c1cbc84cf1dc402db0dfb05fa2eddf2216d3e4af6b174fb2cd222af28cc",
+      "theorems": [
+        "signed_normalized_potential",
+        "zero_potential_is_unnormalized",
+        "global_restrictions_agree",
+        "supported_family_can_disagree"
+      ]
+    },
+    {
+      "content_sha256": "c3bf8e4289dffb427fea0b4c12156730eea8701db7d782d2ad807085dcd310e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_two_first20/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "LOCAL-SECTION-AGREEMENT",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-33663",
+  "incoming_edge_ids": [
+    "EDGE::DER-16808::extends_to::DER-33663",
+    "EDGE::OWE-01::supplies_terms::DER-33663"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33663::extends_to::OWE-3663"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A unit-denominator signed potential can sum to one and contain a negative entry. The zero potential fails probability normalization. Two restrictions of a global assignment agree at every shared site, whereas a family of local choices can disagree there. The cochain and marginal programs therefore have distinct declared input constraints.",
+  "statement_sha256": "fbf39338c5bd4eaf1afe56ddfd0eb3b057fcc27534890e97469d980f9ae836f5",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "cochain-potential-and-marginal-weight-constraints-differ",
+      "role": "primary",
+      "statement_sha256": "fbf39338c5bd4eaf1afe56ddfd0eb3b057fcc27534890e97469d980f9ae836f5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "cochain-potential-and-marginal-weight-constraints-differ",
+      "role": "secondary",
+      "statement_sha256": "fbf39338c5bd4eaf1afe56ddfd0eb3b057fcc27534890e97469d980f9ae836f5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cochain-potential-and-marginal-weight-constraints-differ",
+      "role": "secondary",
+      "statement_sha256": "fbf39338c5bd4eaf1afe56ddfd0eb3b057fcc27534890e97469d980f9ae836f5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "cochain-potential-and-marginal-weight-constraints-differ",
+      "role": "secondary",
+      "statement_sha256": "fbf39338c5bd4eaf1afe56ddfd0eb3b057fcc27534890e97469d980f9ae836f5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Signed potentials need neither nonnegativity nor normalization. A global assignment gives overlap agreement, with incompatible local sections as a control.",
+    "reviewed_statement_sha256": "fbf39338c5bd4eaf1afe56ddfd0eb3b057fcc27534890e97469d980f9ae836f5",
+    "slug": "cochain-potential-and-marginal-weight-constraints-differ",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Separate feasible inputs for cochain repair and marginal fitting"
+}

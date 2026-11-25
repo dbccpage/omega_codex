@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "080e0bf0784f7d8ba7719adb804ddc4ad9ebd575924a29638ad45848a7668836",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4260",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4260",
+  "incoming_edge_ids": [
+    "EDGE::DER-24260::extends_to::OWE-4260",
+    "EDGE::DER-342::motivates_bridge::OWE-4260",
+    "EDGE::OWE-3000::supplies_terms::OWE-4260"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24260. Recovered claim (low value): Circuit receipt: seven authored statements unchanged (5 axiom-free, 1 propext, 1 propext+Quot.sound) plus generated TSV equality Read in dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md (sha256 080e0bf0784f), Checks and exact scope. A check exists (lean4/Atpu/AtpuC5Circuit.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "82f5b86bb70305ced15561dad22db12944a349fb1b6a659a6f8b3aad7ba0258b",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "authored-circuit-theorem-and-generated-equality-dependency-receipt",
+      "role": "primary",
+      "statement_sha256": "82f5b86bb70305ced15561dad22db12944a349fb1b6a659a6f8b3aad7ba0258b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q06",
+      "key": "circuit-complexity",
+      "label": "Networks and circuits as models of computation; circuit complexity",
+      "review_slug": "authored-circuit-theorem-and-generated-equality-dependency-receipt",
+      "role": "secondary",
+      "statement_sha256": "82f5b86bb70305ced15561dad22db12944a349fb1b6a659a6f8b3aad7ba0258b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24260",
+      "edge_note_sha256": "d286a2cc53e726a57aced8168fcddf5566adefd0a547f77b6243d718877bfa9d",
+      "statement_sha256": "a220865bbb1237842601ceee4ad835db3159f2ce7d14e5463d035544e6642e49"
+    },
+    "rationale": "The historical receipt distinguishes the seven authored circuit dependency reports from the generated equality. The registered scope also includes the finite Rust replay.",
+    "reviewed_statement_sha256": "82f5b86bb70305ced15561dad22db12944a349fb1b6a659a6f8b3aad7ba0258b",
+    "slug": "authored-circuit-theorem-and-generated-equality-dependency-receipt",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Circuit receipt: seven authored statements unchanged (5 axiom-free, 1 propext, 1 propext+Quot.sound) plus …"
+}

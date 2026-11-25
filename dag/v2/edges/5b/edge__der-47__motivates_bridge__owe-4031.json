@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-47::motivates_bridge::OWE-4031",
+  "edge_terms_docs": [],
+  "from_id": "DER-47",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Recovered claim that belongs next to DER-47.",
+  "note_sha256": "a88b9fb9b0d7d8846e5c48c1d1004414bd4abf523d2cc7a372cbf74c28d5e271",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4031"
+}

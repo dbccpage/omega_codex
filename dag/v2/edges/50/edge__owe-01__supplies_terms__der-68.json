@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-68",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-68 requires host/mechanism admissions supplied by OWE-01.",
+  "note_sha256": "87fbbe0c6e73b5b88547f4ebfbe5c2e998732b8ecce86285e62f29ebac8b65f3",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-68"
+}

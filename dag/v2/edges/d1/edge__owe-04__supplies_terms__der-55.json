@@ -1,0 +1,16 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-55",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-55 requires explicit admission(s) provided by OWE-04.",
+  "note_sha256": "16a8c6f0db424f3a6e74c37f8e84e5af1f589403ac9ac4d3cc0f37777923bea8",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M1_carrier_multiplicity",
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-55"
+}

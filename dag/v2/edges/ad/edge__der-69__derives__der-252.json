@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-69::derives::DER-252",
+  "edge_terms_docs": [],
+  "from_id": "DER-69",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports FunctionalClassification and reuses no_blind_spot_linked, linked_stability, injective_report_behavioral_minimal, inactive_behavior_iff_report and singleton_identity for the necessity side; adds the sufficiency witnesses and the census iff.",
+  "note_sha256": "96c205ec8c5bac3f9301be4dd6e1e109bebc3e5a0bbbd0845bde10f5e004f981",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-252"
+}

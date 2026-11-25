@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0626::derives::DER-349",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0626",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "FiberConstant, FactorsOnImage and equal_report_opposite_decision_no_decoder are imported; every statement of the node is an instance of that criterion.",
+  "note_sha256": "9b446b3b762d7199cef71f98dbc3adca2f09a2640e886dc0f76329074ad7a4a9",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-349"
+}

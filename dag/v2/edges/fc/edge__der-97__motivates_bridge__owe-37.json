@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-97::motivates_bridge::OWE-37",
+  "edge_terms_docs": [],
+  "from_id": "DER-97",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The change cost is carried as n plus the least shift sum over ordered pairs with no statement about Phi_1 on edge cochains.",
+  "note_sha256": "c3448027ee7efe0305f31d75dfb3aeff61ef423f919e21151909524296b8e0a5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-37"
+}

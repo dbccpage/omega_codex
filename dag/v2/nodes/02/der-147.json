@@ -1,0 +1,153 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CarryingMapObstruction.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CarryingMapObstruction",
+      "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_carrying_map_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5e38b71256f579693d7a1a0327e25ad52942913839c4f511037f0ef9436addbb",
+      "theorems": [
+        "Carries.id",
+        "Carries.comp",
+        "mem_identify_iff",
+        "Step3.carries",
+        "Reach.carries",
+        "no_return_to_legal",
+        "Step3.legal",
+        "Reach.legal_iff",
+        "obstruction_persists",
+        "identify_images_obstructed",
+        "Step3.ne_remove",
+        "names_stay_apart",
+        "removal_answer_unreachable",
+        "Carries.split",
+        "split_mono",
+        "least_split_mono",
+        "split_zero_false",
+        "step_path_tri",
+        "fixture_split_rises",
+        "fixture_removal_lowers_split",
+        "least_split_path",
+        "least_split_tri",
+        "fixture_least_split",
+        "fixture_instance",
+        "fixture_removal_reachable_without_pair"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "1d6b142cc16e9b4592b7c12656b8d93f464a3b4ab96023c37f981c2516fe1570",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_carrying_map_obstruction_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_carrying_map_obstruction_mutations"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "6047667afb5b5079f1d775e7c1387d28f421ef3aededdb093ec6a128e63437ea",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/carrying_map.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "aab471e61b59ae1aacd0445fd0a0090494bc1f2c8129e9437c459c4695a14d8b",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_147_carrying_map_obstruction_split_mono.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "H3V-CARRYING-MAP-OBSTRUCTION-SPLIT-MONO",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-147",
+  "incoming_edge_ids": [
+    "EDGE::DER-02::extends_to::DER-147",
+    "EDGE::DER-87::derives::DER-147",
+    "EDGE::OWE-01::supplies_terms::DER-147",
+    "EDGE::OWE-04::supplies_terms::DER-147",
+    "EDGE::TFQ-0537::extends_to::DER-147"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-147::derives::DER-16103",
+    "EDGE::DER-147::motivates_bridge::OWE-38"
+  ],
+  "research_map_refs": [
+    "N04",
+    "N08"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/CarryingMapObstruction.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Second/Carry.lean, Step.lean, Answers.lean; layer structural obstruction): for the change system without removal (identify, add a term, add an assertion; Step3, Reach) every change and every sequence has a carrying map sending terms to terms, assertions to assertions and names to names (Step3.carries, Reach.carries); a loop is never cleared and legality is preserved both ways along a sequence (no_return_to_legal, Reach.legal_iff); an asserted pair keeps its images related and identifying them stays obstructed, using identification_obstructed_iff (obstruction_persists, identify_images_obstructed); no change is a removal and the outcome of removing a r b then identifying a and b is unreachable from a state asserting a r b (Step3.ne_remove, names_stay_apart, removal_answer_unreachable); a k-split of the later state gives a k-split of the earlier one and least split numbers do not decrease (split_mono, least_split_mono, split_zero_false). Negative fixtures: the split number can rise (fixture_split_rises), a removal lowers it (fixture_removal_lowers_split), and without a r b asserted the removal outcome is reached (fixture_removal_reachable_without_pair); fixture_instance and fixture_least_split show the hypotheses are satisfiable. Minima: task is a split of the colours into classes with no asserted pair inside a class, comparison class is colourings c : Nat -> Fin k of all of Nat, cost measure is k. Admissions without a catalog key, named in the module: term and assertion lists as carrier, DecidableEq Nat inside merge, colouring of all of Nat. Differences from the source: lists instead of finite sets, extensional removal, no step count. OPEN/OWED: names_apart and two_terms of the source, a clique lower bound.",
+  "statement_sha256": "f70077d6b9a851ed8f35ab4dc7f202597882e915d55a838f77dea9e57cb02d0d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "carrying-maps-preserve-loops-without-removal",
+      "role": "primary",
+      "statement_sha256": "f70077d6b9a851ed8f35ab4dc7f202597882e915d55a838f77dea9e57cb02d0d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "carrying-maps-preserve-loops-without-removal",
+      "role": "secondary",
+      "statement_sha256": "f70077d6b9a851ed8f35ab4dc7f202597882e915d55a838f77dea9e57cb02d0d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "carrying-maps-preserve-loops-without-removal",
+      "role": "secondary",
+      "statement_sha256": "f70077d6b9a851ed8f35ab4dc7f202597882e915d55a838f77dea9e57cb02d0d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each allowed change carries tracked assertions and names forward. A loop surviving those maps prevents return to a legal relation.",
+    "reviewed_statement_sha256": "f70077d6b9a851ed8f35ab4dc7f202597882e915d55a838f77dea9e57cb02d0d",
+    "slug": "carrying-maps-preserve-loops-without-removal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Carrying Maps Along Changes Without Removal, Persisting Obstructions, and the Split Number"
+}

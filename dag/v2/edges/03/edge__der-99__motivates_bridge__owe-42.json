@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-99::motivates_bridge::OWE-42",
+  "edge_terms_docs": [],
+  "from_id": "DER-99",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "TwoRelationChangeCost carries additivity only with nothing given and leaves the forms with two given names open.",
+  "note_sha256": "f383b730f3ebee75d1ec57255ca8ce3d35ce8489a2c20d9572c84b57ee1129fe",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-42"
+}

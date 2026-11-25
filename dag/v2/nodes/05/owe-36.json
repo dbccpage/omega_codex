@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d4bcaee18327ac00bcdc6ec2faac94b5ae516568baee4e1c7c63ab5dc3eb08d2",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/owe_36_leftover_classification_totality.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "LEFTOVER-CLASSIFICATION-TOTALITY",
+  "defines_terms": [
+    "undone_excluded_middle_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "undone_excluded_middle_terms"
+  ],
+  "id": "OWE-36",
+  "incoming_edge_ids": [
+    "EDGE::DER-14102::motivates_bridge::OWE-36",
+    "EDGE::DER-146::motivates_bridge::OWE-36",
+    "EDGE::DER-16102::extends_to::OWE-36"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-36::motivates_bridge::OWE-4080"
+  ],
+  "research_map_refs": [
+    "N27",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16102 on the stated terms. Every step has exactly one of the three leftover outcomes, including removals from ill-formed states. A removed assertion is restored up to renaming in one step exactly when both its endpoints were in range. The identification case decides the two bareness tests on endpoint lists. Historical obligation: OWED: For every change from a state G to a state H of the four-change system, at least one of the three outcomes nothing left, clearable, uncleared holds, where clearable and uncleared split on whether some one later change K from H is G up to renaming (Undone G H). DER-146 carries each outcome as the relation Leftover.holds, the three cases for addition, removal and identification (removal_clearable, identify_clearable_iff, identify_uncleared_iff) and exclusivity for two of the three pairs (outcomes_exclusive_nl_cl, outcomes_exclusive_cl_un; nothing left against uncleared only by addition_nothing_left and removal_only_clearable, the general argument unformalised), but not totality, which needs Undone or its negation. The legacy classifier leftoverOf is a noncomputable function defined by case split under open Classical; no Lean theorem of the repository states totality of the relation Leftover.holds. The carried theorems cover addition (addition_nothing_left), removal from a well-formed state and identification; the residue to be settled includes a removal from a state that is not well formed (compare removal_needs_wf). Source: H3V7N5QF@e38945d:lean4/Tenth/Step.lean (leftoverOf); WAVE3_REPORT.md section 8 (IdentificationUndo). Admission: excluded middle on Undone (a decidability of Undone for each pair of states). Discharge: a core-only Lean theorem of totality, for example through a decision procedure for Undone by enumerating the finitely many one-change successors of H and searching renamings.",
+  "statement_sha256": "3727a66e5ece03a498d7fe11ce9ebe519574bc45162541754be018729c6d5d87",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "decidable-total-and-exclusive-one-step-leftover-outcomes",
+      "role": "primary",
+      "statement_sha256": "3727a66e5ece03a498d7fe11ce9ebe519574bc45162541754be018729c6d5d87",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "decidable-total-and-exclusive-one-step-leftover-outcomes",
+      "role": "secondary",
+      "statement_sha256": "3727a66e5ece03a498d7fe11ce9ebe519574bc45162541754be018729c6d5d87",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated four-change model decides the restoration tests and partitions every step into exactly one leftover outcome.",
+    "reviewed_statement_sha256": "3727a66e5ece03a498d7fe11ce9ebe519574bc45162541754be018729c6d5d87",
+    "slug": "decidable-total-and-exclusive-one-step-leftover-outcomes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Totality of the Three-Outcome Leftover Classification After an Identification or Removal"
+}

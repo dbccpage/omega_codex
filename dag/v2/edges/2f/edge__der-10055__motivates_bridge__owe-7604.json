@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10055::motivates_bridge::OWE-7604",
+  "edge_terms_docs": [],
+  "from_id": "DER-10055",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The IR wiring port replays the sequential associativity cases against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "03716dfdad59bd0cf697050ed853d5d7150f36e085f72b8d48a4409260b0fdc3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7604"
+}

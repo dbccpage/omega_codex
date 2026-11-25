@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-35",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses M3 labelled step/history transition dynamics for Approximation refinement and Reach paths.",
+  "note_sha256": "d52b4d0f2031e4cccff30b8ab286faa4dbebc1a0019aa128724d32fe00b5a8a5",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-35"
+}

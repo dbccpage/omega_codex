@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16829::extends_to::OWE-3509",
+  "edge_terms_docs": [],
+  "from_id": "DER-16829",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "For w=(0,0,1,1), wᵀ(M_bad/2)w=−1. The unit-ray expectation divides by wᵀw=2 and equals −1/2. The original wording is corrected on these normalization terms.",
+  "note_sha256": "a34aaba4980d1ae9b7aa58e5b1c99db72253f1a2633dd09587dad2cac7388a8f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3509"
+}

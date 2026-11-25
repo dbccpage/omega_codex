@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44977::derives::DER-44982",
+  "edge_terms_docs": [],
+  "from_id": "DER-44977",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses AllMixed and mixedBit_iff from DER-44977.",
+  "note_sha256": "9572e95b05ce9596c5c6ece755483ee64785916d4a37297a44177d0e93adc0d8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44982"
+}

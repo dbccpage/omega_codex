@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9110::derives::DER-9115",
+  "edge_terms_docs": [],
+  "from_id": "DER-9110",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Preserved E6 defect-class and occurrence comparison table.",
+  "note_sha256": "2d897b3eae449b3a00c6c51fbb11011c5db5d14870a553f0eca15c8519fe8ec7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9115"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9318::motivates_bridge::OWE-26",
+  "edge_terms_docs": [],
+  "from_id": "DER-9318",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The finite check DER-9318 leaves the recorded remainder OWE-26.",
+  "note_sha256": "5c500c7a5d46c57c3e41acc43c0cac7658b96d3831c5b6c306973e2ceef805ba",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-26"
+}

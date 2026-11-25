@@ -1,0 +1,142 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch7.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch7",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch7_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "325cb7b3dd05bf6b4c4f5081935af36bbddc9493b7404f2bb3cce46bc0e32fc5",
+      "theorems": [
+        "closure_round_bound_allPairs",
+        "closure_fixpoint_no_unresolved_demand",
+        "collapsed_pair_needs_external_policy_or_supply",
+        "identity_is_index_not_profile_u0f",
+        "distinct_indices_can_share_profile",
+        "no_hom_from_self_loop_to_strict_clock",
+        "stuttered_adequate_process_not_state_minimal",
+        "sealed_terminal_clauses_a_to_f_bundle",
+        "sn4_terminal_demand_empty_with_retained_history",
+        "complete_graph_cycle_rank_identity"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "5160a6320af671d9f4e8c3ad59fdab4005216f714d3eeddc1015da478bfca71e",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/demand_closure.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "60f13c600908cca2364877ee29703f5d8c34987a3e53ab80ae5bec4351e0569f",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0451_no_endogenous_demand_generator.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a873603f0b0c3ee749ac94020c59476f3d2e6e0aca6e429a65c55d938a50e16d",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/genesis_and_sn.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "PGW-NO-ENDOGENOUS-DEMAND-GENERATOR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0451",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0451",
+    "EDGE::TFQ-0570::derives::TFQ-0451"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0452"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0570"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/genesis_and_sn.rs",
+    "stage": "06_wdp",
+    "uuid": "d2dfaec3-d3a3-59e1-ba78-27c8c6ba1ff4"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0451::derives::TFQ-0452"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Demand accounting on finite presentation sets terminates at a fixpoint with no endogenous demand generation. All-pairs demand is bounded by $n(n-1)/2$ and terminates at a zero-demand fixpoint.",
+  "statement_sha256": "c5a4bae5c26187fa13a0a440ff9bdafb5321d3efef176e72b5462a239ba1c18e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "all-pairs-demand-bound-and-fixpoint",
+      "role": "primary",
+      "statement_sha256": "c5a4bae5c26187fa13a0a440ff9bdafb5321d3efef176e72b5462a239ba1c18e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "all-pairs-demand-bound-and-fixpoint",
+      "role": "secondary",
+      "statement_sha256": "c5a4bae5c26187fa13a0a440ff9bdafb5321d3efef176e72b5462a239ba1c18e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fixed-carrier demand is bounded by its number of pairs. The fixpoint lemma assumes all distinct pairs are separated and excludes unresolved pairs there. The operational termination claim needs the stated closure process.",
+    "reviewed_statement_sha256": "c5a4bae5c26187fa13a0a440ff9bdafb5321d3efef176e72b5462a239ba1c18e",
+    "slug": "all-pairs-demand-bound-and-fixpoint",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "No Endogenous Demand Generator"
+}

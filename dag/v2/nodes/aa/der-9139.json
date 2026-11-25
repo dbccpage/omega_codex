@@ -1,0 +1,100 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/SignedCycleWeightBlocks.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.SignedCycleWeightBlocks",
+      "receipt_path": "dag/derivations/06_wdp/signed_cycle_weight_blocks/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "78fd2bed2649401010271de154501cb92f16ad7f60d35671364a76e3a517e466",
+      "theorems": [
+        "WitnessedDifference.SignedCycleWeightBlocks.signed_block_recovers_charge",
+        "WitnessedDifference.SignedCycleWeightBlocks.signed_block_mass",
+        "WitnessedDifference.SignedCycleWeightBlocks.reverse_charge_negates_block",
+        "WitnessedDifference.SignedCycleWeightBlocks.lift_recovers_charges",
+        "WitnessedDifference.SignedCycleWeightBlocks.lift_normalized",
+        "WitnessedDifference.SignedCycleWeightBlocks.lift_equality_iff_charges",
+        "WitnessedDifference.SignedCycleWeightBlocks.magnitude_recovers_cycle_weights",
+        "WitnessedDifference.SignedCycleWeightBlocks.cycle_charges_gauge_invariant",
+        "WitnessedDifference.SignedCycleWeightBlocks.mix_preserves_pair_mass",
+        "WitnessedDifference.SignedCycleWeightBlocks.fixed_mixing_sees_cycle_sign"
+      ]
+    },
+    {
+      "bound_sha256": "e7dcc9dbfa43ecdf2e1d0e723144585e1d9271312e01155ec522693d221ce180",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_signed_cycle_weight_blocks.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_signed_cycle_weight_blocks"
+    },
+    {
+      "content_sha256": "3268f93cab7b3f134102da8cee507936ef2fba1092ec609986c37c87416dea02",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/signed_cycle_weight_blocks/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "SIGNED-CYCLE-REPAIR-WEIGHT-BLOCKS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9139",
+  "incoming_edge_ids": [
+    "EDGE::DER-9136::derives::DER-9139",
+    "EDGE::DER-9137::derives::DER-9139",
+    "EDGE::OWE-01::supplies_terms::DER-9139"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9139::derives::DER-9144",
+    "EDGE::DER-9139::derives::DER-9152",
+    "EDGE::DER-9139::derives::DER-9154",
+    "EDGE::DER-9139::derives::DER-9203",
+    "EDGE::DER-9139::motivates_bridge::IMG-03"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For supplied oriented weighted cycles, multiplying circulation by the lightest edge price gives an integer charge c whose magnitude is the separately attained cycle cost of DER-9137. The weighted charges survive common gauge shifts. For positive sum N of charge magnitudes, negating DER-9136 coordinates on negative charges gives block sum c, block square mass |c|/N, and total square mass one on N*N coordinates. Equality of full lift records is equality of ordered charge lists. For the given (1,1) and (1,-1) cycle charges, identical squared input weights produce the distinct outputs (49/50,1/50) and (1/50,49/50) under one specified rational mixer. Orientation, prices, alignment, and mixer are supplied; coherent phase and the general inner-product bridge remain open.",
+  "statement_sha256": "58fe07fadebdb1657479e5552a42eaa77f67f03cf6f241d4f4c1d8709ea52521",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "signed-rational-square-mass-blocks-and-mixing-output-separation",
+      "role": "primary",
+      "statement_sha256": "58fe07fadebdb1657479e5552a42eaa77f67f03cf6f241d4f4c1d8709ea52521",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "signed-rational-square-mass-blocks-and-mixing-output-separation",
+      "role": "secondary",
+      "statement_sha256": "58fe07fadebdb1657479e5552a42eaa77f67f03cf6f241d4f4c1d8709ea52521",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The signed charges determine block sums and square masses at positive total. The declared mixer separates equal input weights with different charge signs.",
+    "reviewed_statement_sha256": "58fe07fadebdb1657479e5552a42eaa77f67f03cf6f241d4f4c1d8709ea52521",
+    "slug": "signed-rational-square-mass-blocks-and-mixing-output-separation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Signed rational repair blocks and a finite mixing comparison"
+}

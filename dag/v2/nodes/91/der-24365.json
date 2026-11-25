@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/CochainArithmetic.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.CochainArithmetic",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/CochainArithmetic.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cf2bb4ee9ce93cc546add31db4d96e332305bf46f0380774b60bdbcf1800d3ac",
+      "theorems": [
+        "lp_weak_duality_gap_nonnegative_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "62414135a2239c7fa944d1998aee48626c7daa461c9b4a7e0eeda9a22f5b87a4",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Level18ZeroFloatLaw.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "projection-of-terms",
+  "code": "INTAKE-RESULT-4365",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24365",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24365"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24365::extends_to::OWE-4365"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "LP duality gap dual-primal is >= 0, zero gap gives equal objectives, positive defect gives positive gap (lp_weak_duality_gap_nonnegative etc.; feasibility is a structure field).",
+  "statement_sha256": "a7db87f020417f319977762b8780b71b7c945afa006b9ab86b7b05b3b695ae33",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "duality-gap-under-supplied-feasibility",
+      "role": "primary",
+      "statement_sha256": "a7db87f020417f319977762b8780b71b7c945afa006b9ab86b7b05b3b695ae33",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "duality-gap-under-supplied-feasibility",
+      "role": "secondary",
+      "statement_sha256": "a7db87f020417f319977762b8780b71b7c945afa006b9ab86b7b05b3b695ae33",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The certified feasibility package supplies the objective inequality, from which the gap sign and zero-gap equalities follow.",
+    "reviewed_statement_sha256": "a7db87f020417f319977762b8780b71b7c945afa006b9ab86b7b05b3b695ae33",
+    "slug": "duality-gap-under-supplied-feasibility",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LP duality gap dual-primal is >= 0, zero gap gives equal objectives, positive defect gives positive gap"
+}

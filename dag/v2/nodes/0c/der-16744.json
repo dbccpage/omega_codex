@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/StreamingRecovery.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.StreamingRecovery",
+      "receipt_path": "dag/derivations/integration/next_thousand/StreamingRecovery.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "79c648d9b5ddc90acdd1d435ca5dd62b34c7bf9f9319ab2c9519095877ef39f3",
+      "theorems": [
+        "cptp_codebase_state_blindspot_and_operator_completion_audit"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "FINITE-RECOVERY-16744",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16744",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::derives::DER-16744",
+    "EDGE::OWE-01::supplies_terms::DER-16744"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16744::extends_to::OWE-4143"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The registered theorem cptp_codebase_state_blindspot_and_operator_completion_audit has the complete type of LGGR.LggrVIII, declaration LggrVIII.cptp_codebase_state_blindspot_and_operator_completion_audit at lean4/LGGR/LggrVIII.lean line 4108. One conjunct is (∀ d1 d2 : Int, (d1 ≥ 1 ∧ d2 ≥ 1) → (let k0 : Int := 1 and let tr_diff_rho0 := k0 - 1 and let res_p1 := d1 + d2 and let res_p2 := d2 and let res_p3 : Int := 0 and (tr_diff_rho0 = 0) ∧ (res_p1 ≥ 2) ∧ (res_p2 < res_p1) ∧ (res_p2 ≥ 1) ∧ (res_p3 = 0))). Quantifiers, fixed examples and numerical conventions are those in that declaration.",
+  "statement_sha256": "e567d6d9ec9a51a2059311100c32db5952345ad1e6b2d7092375e421d7684352",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "selected-input-trace-check-and-nonzero-residual",
+      "role": "primary",
+      "statement_sha256": "e567d6d9ec9a51a2059311100c32db5952345ad1e6b2d7092375e421d7684352",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "selected-input-trace-check-and-nonzero-residual",
+      "role": "secondary",
+      "statement_sha256": "e567d6d9ec9a51a2059311100c32db5952345ad1e6b2d7092375e421d7684352",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The chosen trace coordinate agrees while the sum of two positive residual contributions stays positive. A second probe and the zero-residual example have stated values.",
+    "reviewed_statement_sha256": "e567d6d9ec9a51a2059311100c32db5952345ad1e6b2d7092375e421d7684352",
+    "slug": "selected-input-trace-check-and-nonzero-residual",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cptp codebase state blindspot and operator completion audit"
+}

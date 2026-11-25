@@ -1,0 +1,143 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.ReplayFiniteCover",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/replay_finite_cover_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957",
+      "theorems": [
+        "manifest_partition",
+        "replay_partition",
+        "salience_gate",
+        "overlap_necessary",
+        "overlap_product",
+        "atom_facts",
+        "compatible_add",
+        "local_overlap",
+        "corr_add",
+        "corr_scale",
+        "chsh_scale",
+        "canonical_value",
+        "value_add",
+        "value_zero",
+        "canonical_feasible",
+        "mixture_bound",
+        "dual_criterion",
+        "all_plus_infeasible",
+        "joint_bound",
+        "finite_boxes",
+        "no_global_joint",
+        "hardy_event",
+        "mix_corr",
+        "mix_score",
+        "visibility_to_bound",
+        "visibility_example",
+        "scope_separation"
+      ]
+    },
+    {
+      "bound_sha256": "b860db7bad867c864383645bdb49f512e547592968ffa84aaf7885d2a21f8c40",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/m34_replay_finite_cover.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:m34_replay_finite_cover"
+    },
+    {
+      "content_sha256": "1855e33898d720767ad5ab9c452200b182cfd65bae9c6235be38ed5c7b8aaeec",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10585_replay_finite_cover.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9dd46386e34d1a213f69187e677d05e49c334da0517d6f693db3844538527d3a",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/astra_DER-10585_audit.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "52a2cf8c1ee65b227c2289d4cb5a6e77cf91c97b0ea4bbda222075bb7e2b2a7f",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-MAT-01/manuscript.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M34-REPLAY-MAT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10585",
+  "incoming_edge_ids": [
+    "EDGE::DER-10525::motivates_bridge::DER-10585",
+    "EDGE::OWE-01::supplies_terms::DER-10585"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplayFiniteCover specifies the 15 N-MAT and 15 U-MAT attempt directories (25 policy and 5 Bell attempts, 90 files total) and checks salience gating, overlap restriction and product laws, finite-mixture 16-atom duality, non-joint PR and Hardy-type finite tables, white-noise correlators, visibility-scaled CHSH bounds, and input separation from DER-10525 across 27 theorems. code/rust/src/cognitive_warfare/tests/m34_replay_finite_cover.rs checks directory and leaf partitions, exact raw byte lengths and SHA-256 digests, manuscript markers, JSON roles and mechanisms, selected positive/negative semantic contrasts, and structural byte controls. The edition binary replay_observer_context.rs is checked for path separation only and not executed on these fixtures; papers 009-014 warrant numerals remain at DER-10525.",
+  "statement_sha256": "7d13b6633b9ff636df8bad5bbc8663f56c42413786de43469dc4bf570da15993",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-cover-replay-manifest-and-selected-overlap-controls",
+      "role": "primary",
+      "statement_sha256": "7d13b6633b9ff636df8bad5bbc8663f56c42413786de43469dc4bf570da15993",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "finite-cover-replay-manifest-and-selected-overlap-controls",
+      "role": "secondary",
+      "statement_sha256": "7d13b6633b9ff636df8bad5bbc8663f56c42413786de43469dc4bf570da15993",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-cover-replay-manifest-and-selected-overlap-controls",
+      "role": "secondary",
+      "statement_sha256": "7d13b6633b9ff636df8bad5bbc8663f56c42413786de43469dc4bf570da15993",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The thirty attempts have exact recorded partitions and byte bindings. The formal controls cover overlap, mixtures, visibility and finite non-joint tables.",
+    "reviewed_statement_sha256": "7d13b6633b9ff636df8bad5bbc8663f56c42413786de43469dc4bf570da15993",
+    "slug": "finite-cover-replay-manifest-and-selected-overlap-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite-cover replay: 90 host byte pins and local-overlap models"
+}

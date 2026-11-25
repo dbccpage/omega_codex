@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10528::extends_to::DER-10607",
+  "edge_terms_docs": [],
+  "from_id": "DER-10528",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Adds the distinct-voice guard to the source-bound correction classifier.",
+  "note_sha256": "d195db25e276bb9cb9c4d7c2874886ffffc3366c69804c3016a479f4a199be08",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10607"
+}

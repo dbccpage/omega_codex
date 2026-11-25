@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteReadoutLaws.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteReadoutLaws",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/FiniteReadoutLaws.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f390af86e197b6a6b6607aed319d0dd961d6b2f151adca91e7a14c532fa5e5cb",
+      "theorems": [
+        "obstruction_cannot_pass_truthful_guards"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-PROOF-3450",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16502",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16502"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16502::extends_to::OWE-3450",
+    "EDGE::DER-16502::extends_to::OWE-3637"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the specified coboundary test, a truthful delta guard turns a passing delta bit into a coboundary witness. A non-coboundary therefore cannot pass all seven guards.",
+  "statement_sha256": "bf10cf5442b2619dd1dc329daf15be1030ef5ba6861d93cd19532c2abdad85f5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "truthful-delta-guard-rejects-non-coboundary",
+      "role": "primary",
+      "statement_sha256": "bf10cf5442b2619dd1dc329daf15be1030ef5ba6861d93cd19532c2abdad85f5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "truthful-delta-guard-rejects-non-coboundary",
+      "role": "secondary",
+      "statement_sha256": "bf10cf5442b2619dd1dc329daf15be1030ef5ba6861d93cd19532c2abdad85f5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Truthfulness of the supplied delta guard turns a passing bit into a coboundary witness. This blocks an all-green guard verdict on a non-coboundary.",
+    "reviewed_statement_sha256": "bf10cf5442b2619dd1dc329daf15be1030ef5ba6861d93cd19532c2abdad85f5",
+    "slug": "truthful-delta-guard-rejects-non-coboundary",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A truthful guard rejects a nonzero obstruction"
+}

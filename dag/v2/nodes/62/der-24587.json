@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/AuthorityGaps.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.AuthorityGaps",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/AuthorityGaps.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "fc8201d99d91fa5d9bf7737712571a7c954813ef15c768173f521d1ca6b634f8",
+      "theorems": [
+        "missing_descent_is_refuted_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "94982201338429c18df28d814b25b2e31148d8a6cb41b5f9a483e71ef1630533",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N005TheAuthorityGap/Lean4/AuthorityGap.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4587",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24587",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24587"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24587::extends_to::OWE-4587"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The exactness-fraud rule refutes an authorized exact claim with missing descent or non-exact residual, and does not refute a scoped claim (missing_descent_is_refuted, nonzero_residual_is_refuted, scoped_residual_is_outside_this_rule).",
+  "statement_sha256": "b1ef3ba288c82a35ec46fa6bcd2648e097438fc2d70e1238bb441447b7938888",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "exact-claim-refutation-under-failed-descent-or-exactness",
+      "role": "primary",
+      "statement_sha256": "b1ef3ba288c82a35ec46fa6bcd2648e097438fc2d70e1238bb441447b7938888",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "exact-claim-refutation-under-failed-descent-or-exactness",
+      "role": "secondary",
+      "statement_sha256": "b1ef3ba288c82a35ec46fa6bcd2648e097438fc2d70e1238bb441447b7938888",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The rule assesses authorized exactness against descent and residual terms. Its scope excludes the separately tagged scoped-claim case.",
+    "reviewed_statement_sha256": "b1ef3ba288c82a35ec46fa6bcd2648e097438fc2d70e1238bb441447b7938888",
+    "slug": "exact-claim-refutation-under-failed-descent-or-exactness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The exactness-fraud rule refutes an authorized exact claim with missing descent or non-exact residual, and does not refute a scoped claim"
+}

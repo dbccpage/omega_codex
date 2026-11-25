@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-36000::extends_to::OWE-6000",
+  "edge_terms_docs": [],
+  "from_id": "DER-36000",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-36000 checks the recovered assertion on the terms in its linked receipt.",
+  "note_sha256": "ae9e5b9079c04485fbd48a971475e38426a80c86dc0b5335a3b00ac9ac9330d0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-6000"
+}

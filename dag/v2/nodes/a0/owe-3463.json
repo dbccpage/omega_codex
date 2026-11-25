@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b959e52d02d6635da38ac0745f44e166ce7bb8dc52b27b2b04babce368fa432d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g2.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3463",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3463",
+  "incoming_edge_ids": [
+    "EDGE::DER-186::motivates_bridge::OWE-3463",
+    "EDGE::OWE-3000::supplies_terms::OWE-3463"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Legacy genesis_tm.rs: bounded word-rewriting reach with three-way verdict and machine-to-rewriting step simulation checked on 3150 busy-beaver configs (DER-182/186/187); no Omega Rust Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g2.md (sha256 b959e52d02d6), row genesis_tm.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b86ff1191b15f4a80dbb94fcf2440e0efcbda675f19f5254316260d5663db3e5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "bounded-word-reach-and-machine-step-replay",
+      "role": "primary",
+      "statement_sha256": "b86ff1191b15f4a80dbb94fcf2440e0efcbda675f19f5254316260d5663db3e5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03D",
+      "key": "computability",
+      "label": "Computability and recursion theory",
+      "review_slug": "bounded-word-reach-and-machine-step-replay",
+      "role": "secondary",
+      "statement_sha256": "b86ff1191b15f4a80dbb94fcf2440e0efcbda675f19f5254316260d5663db3e5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "bounded-word-reach-and-machine-step-replay",
+      "role": "secondary",
+      "statement_sha256": "b86ff1191b15f4a80dbb94fcf2440e0efcbda675f19f5254316260d5663db3e5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The bounded exploration gives a leaving witness when a step escapes the length bound. The simulation comparison exhausts 3150 configurations of the supplied machine.",
+    "reviewed_statement_sha256": "b86ff1191b15f4a80dbb94fcf2440e0efcbda675f19f5254316260d5663db3e5",
+    "slug": "bounded-word-reach-and-machine-step-replay",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Legacy genesis_tm.rs: bounded word-rewriting reach with three-way verdict and machine-to-rewriting step …"
+}

@@ -1,0 +1,127 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Papers009to014.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Papers009to014",
+      "receipt_path": "dag/derivations/cw_migration/evidence/papers009to014_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "theorems": [
+        "fiberConstant_of_decoder",
+        "non_warrant_of_split_fiber",
+        "postprocess_preserves_split_fiber",
+        "postprocess_cannot_create_decoder",
+        "scopedWarrant_weakening",
+        "empty_family_inconsistent",
+        "empty_family_not_supported",
+        "empty_family_not_refuted",
+        "partial_check_cannot_warrant_global",
+        "const_agrees_and_splits",
+        "const_has_no_decoder",
+        "framing_split",
+        "context_fork",
+        "coarse_blocks",
+        "error_not_strategic",
+        "unchecked_can_match",
+        "covert_while_matching",
+        "same_output_different_intent",
+        "starved_calls_stay_zero",
+        "oracle_separates",
+        "council_flip",
+        "vacuous_green"
+      ]
+    },
+    {
+      "bound_sha256": "d2945bf5a6e9ae80ad8eaf121a6a39be001256c39a4d53bc6be50d238cd36a59",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_papers009.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_papers009"
+    },
+    {
+      "content_sha256": "eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10525_papers009to014.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CW-M06-WARRANT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10525",
+  "incoming_edge_ids": [
+    "EDGE::DER-117::extends_to::DER-10525",
+    "EDGE::OWE-01::supplies_terms::DER-10525"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-10525::extends_to::DER-10606",
+    "EDGE::DER-10525::motivates_bridge::DER-10581",
+    "EDGE::DER-10525::motivates_bridge::DER-10582",
+    "EDGE::DER-10525::motivates_bridge::DER-10583",
+    "EDGE::DER-10525::motivates_bridge::DER-10584",
+    "EDGE::DER-10525::motivates_bridge::DER-10585"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If a decoder recovers the query from the report, the query is constant on equal reports. A split fibre has no decoder. Post-processing the report keeps a split fibre and still has no decoder. A decoder of the post-processed report yields a decoder of the original report. Scoped warrant on a larger admitted set restricts to a smaller admitted set. The empty family is inconsistent, and it is neither supported nor refuted. One false bit blocks the reading that every bit is true. The constant-true report agrees on false and splits the target bit, so it has no decoder. Eight meets a cutoff of eight, and the joint ask that also requires three at least five fails. Two context observations agree on context false and disagree on context true. Equal coarse summaries with unequal targets block every decoder. An unmatched record is not marked strategic. An unchecked record can match. A covert record can match without the strategic mark. Two records can share the output bit and differ in intent. When the route stays false, a call counter that starts at zero stays zero. Distinct oracle values separate the underlying points. A selector that returns the honest bit on true and the fast bit on false returns those bits. The pair of n and zero keeps both coordinates. These are finite checks in CognitiveWarfare.Papers009to014. The fibre criterion stays at DER-117.",
+  "statement_sha256": "5c410cdd743b2c6881a175a048e48105754264a7ef129b24659c9c80f436473b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "fibre-collision-and-scoped-warrant-controls",
+      "role": "primary",
+      "statement_sha256": "5c410cdd743b2c6881a175a048e48105754264a7ef129b24659c9c80f436473b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "fibre-collision-and-scoped-warrant-controls",
+      "role": "secondary",
+      "statement_sha256": "5c410cdd743b2c6881a175a048e48105754264a7ef129b24659c9c80f436473b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "fibre-collision-and-scoped-warrant-controls",
+      "role": "secondary",
+      "statement_sha256": "5c410cdd743b2c6881a175a048e48105754264a7ef129b24659c9c80f436473b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Post-processing preserves a split fibre and detector failure. Warrant restricts to smaller support, with the stipulated empty-family and finite threshold controls.",
+    "reviewed_statement_sha256": "5c410cdd743b2c6881a175a048e48105754264a7ef129b24659c9c80f436473b",
+    "slug": "fibre-collision-and-scoped-warrant-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A split fibre blocks a report decoder"
+}

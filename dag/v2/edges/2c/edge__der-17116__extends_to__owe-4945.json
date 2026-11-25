@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-17116::extends_to::OWE-4945",
+  "edge_terms_docs": [],
+  "from_id": "DER-17116",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Reasoning.SourceReadouts.euler_ambiguity establishes the source result for OWE-4945.",
+  "note_sha256": "f89ec22ff2ec24b7b2bb8be040affa041f1f0dfdf56432d676786588a3f9139a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-4945"
+}

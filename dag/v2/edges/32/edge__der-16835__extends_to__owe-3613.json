@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16835::extends_to::OWE-3613",
+  "edge_terms_docs": [],
+  "from_id": "DER-16835",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "For the two specified swaps, K=R−R² is skew with trace zero and K³+3K=0 on every integer vector. Both R²+R+I and K²+3I annihilate each zero-sum vector.",
+  "note_sha256": "635c4dcf6f6efe96c5ca5ca54ae229ebc43f4561f6fa736e69a8648996eaa480",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3613"
+}

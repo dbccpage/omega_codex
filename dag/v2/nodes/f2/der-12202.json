@@ -1,0 +1,130 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/OmegaCodex/ReadoutDescent.lean",
+      "kind": "lean_decl",
+      "module": "OmegaCodex.ReadoutDescent",
+      "receipt_path": "dag/derivations/06_wdp/maps_test/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
+      "theorems": [
+        "dvd_of_compression",
+        "compression_exists_iff_general",
+        "fixture_six_four_none",
+        "fixture_four_four_three"
+      ]
+    },
+    {
+      "bound_sha256": "bbb4df23e3049288b8aa67dfa14a7e21af2bb00ee46a699aa6a834ba8b069b6b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_maps_test.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_maps_test"
+    },
+    {
+      "bound_sha256": "24f3c1432e070db5839a174dca3288d3aa23e4383ece8ed07fdbd7d19465d7fd",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_readout_descent_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_readout_descent_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_readout_descent_mutations"
+    },
+    {
+      "content_sha256": "cdfb4274f0d10e5345ffad694726898ecd084edf21d0795d284d76f66fcef32b",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/maps_test.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "accd5a7cf1ba7d949c083b45d94423b5784cb3cd650a0ad5e23d61ca2599f152",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g07/src/run_maps_test.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "ac6bc716d7c7aee93c66ae1948f734ad1ac84afae9168cb6e076f1b59a503dfc",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/maps_test/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e34bced2074d499080f91ad219e84fd77b1398b22c9869056653a571bb51f9ba",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/maps_test/evidence/zmod_run_004.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "MAPS-TEST-ZMOD-COMPRESSION-EXISTS-IFF",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-12202",
+  "incoming_edge_ids": [
+    "EDGE::DER-12200::derives::DER-12202",
+    "EDGE::OWE-01::supplies_terms::DER-12202"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust checker searches every carrier map for a compression of (Z/n, step, mod d) onto (Z/m, step, mod d) for n <= 24 and all 1 <= m, d <= n, with no divisibility terms; run 004 records 4900 claims and 0 disagreements, and every compression it finds with d not dividing m is the identity at m = n. The test compares that receipt with a fresh run byte for byte. Four of the thirteen statement mutations of the Lean module, on dvd_of_compression, compression_exists_iff_general, fixture_six_four_none and fixture_four_four_three, fail to compile."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-12202::extends_to::OWE-10201"
+  ],
+  "research_map_refs": [
+    "N14",
+    "N15",
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/OmegaCodex/ReadoutDescent.lean, with no divisibility terms: for 0 < N and 0 < m, some compression of (Z/N, step, mod d) onto (Z/m, step, mod d) exists iff m | N and (d | m or m = N). dvd_of_compression: N steps return every point of Z/N to itself, so a compression onto Z/m forces m | N. compression_exists_iff_general is that biconditional. fixture_six_four_none: Z/6 onto Z/4 has no compression for any readout, since 4 does not divide 6. fixture_four_four_three: Z/4 onto Z/4 with readout mod 3 has the identity compression, although 3 does not divide 4. The Rust checker code/rust/src/presentation/maps_test.rs ran the existence search with no divisibility terms as run 004 (zmod_run_004.json), n <= 24 and all 1 <= m, d <= n: 4900 claims, 0 disagreements; 216 compressions where m = n and d does not divide m, each the identity; 3704 refuted where m does not divide n; 777 refuted where m divides n, m < n and d does not divide m; 203 where m | n and d | m. Three tests in test_maps_test.rs re-check the packet against a fresh run. Thirteen statement mutations of the Lean module fail to compile, four of them on these four statements. This discharges OWE-10201. Not claimed: other number families (OWE-10200), or any verdict on the working hypothesis that the world is nothing but maps. Finite runs are evidence for the cases run only.",
+  "statement_sha256": "e897cc74123ac01855f01dd1ac0908ba56f9b8dbafb7d08d840f3097ffd4b13b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "cyclic-presentation-compression-with-the-identity-exception",
+      "role": "primary",
+      "statement_sha256": "e897cc74123ac01855f01dd1ac0908ba56f9b8dbafb7d08d840f3097ffd4b13b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "cyclic-presentation-compression-with-the-identity-exception",
+      "role": "secondary",
+      "statement_sha256": "e897cc74123ac01855f01dd1ac0908ba56f9b8dbafb7d08d840f3097ffd4b13b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "cyclic-presentation-compression-with-the-identity-exception",
+      "role": "secondary",
+      "statement_sha256": "e897cc74123ac01855f01dd1ac0908ba56f9b8dbafb7d08d840f3097ffd4b13b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target modulus divides the source period. The mod-d readout further requires divisibility by d or equal source and target sizes.",
+    "reviewed_statement_sha256": "e897cc74123ac01855f01dd1ac0908ba56f9b8dbafb7d08d840f3097ffd4b13b",
+    "slug": "cyclic-presentation-compression-with-the-identity-exception",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A compression of (Z/N, step, mod d) onto (Z/m, step, mod d) exists iff m | N and (d | m or m = N)"
+}

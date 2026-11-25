@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16::derives::DER-143",
+  "edge_terms_docs": [],
+  "from_id": "DER-16",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses interp_describe and kernelDesc of the constitutional interpreter.",
+  "note_sha256": "bb662ded571f70746ae8973387638d8a8dbb737a1810931a51291cb92909ba6f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-143"
+}

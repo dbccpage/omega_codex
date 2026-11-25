@@ -1,0 +1,139 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CechToHolonomyBridge.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CechToHolonomyBridge",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "06d3cb3b0b80a02b9807190167a181c56ab6e4d581bef4342a266149b0eab9d9",
+      "theorems": [
+        "c5_report_shape",
+        "c5_action_marginals",
+        "c5_equal_reports",
+        "c5_stabilizer_values",
+        "c5_no_stabilizer_from_report",
+        "c5_basis_parity_zero",
+        "c5_parity_class_nonzero",
+        "c5_retraction_defect",
+        "ch07_19_sector_triangle_bounds",
+        "gr_tidal_loop_regauge_invariant",
+        "no_z2_hom_detects_s3_commutator",
+        "cech_to_holonomy_bridge",
+        "hostile_drop_qmPhaseTerms_collapses_ghz_and_c5",
+        "hostile_drop_grHolonomyTerms_collapses_tidal_detector"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_chalmers_paths3_to_5_mainline"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/cech_to_holonomy_bridge.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "1bd805408159b8ae93d1545cb9b44a59a57884b1818ca1338c9f99f4235350c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f259a9a09dead035e0208c050f226dd2788961c4fe6d1d0c8de1f93e467ee460",
+      "kind": "local_disk",
+      "path": "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "CHALMERS-PATH3-CECH-HOLONOMY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "ruler_presentation_terms"
+  ],
+  "id": "DER-16576",
+  "incoming_edge_ids": [
+    "EDGE::DER-14501::derives::DER-16576",
+    "EDGE::DER-14603::derives::DER-16576",
+    "EDGE::DER-14701::derives::DER-16576",
+    "EDGE::DER-16575::derives::DER-16576",
+    "EDGE::OWE-01::supplies_terms::DER-16576",
+    "EDGE::OWE-10707::supplies_terms::DER-16576"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Bridges C5 5-qubit cycle-graph vs maximally mixed 180-entry 2-marginal report equality and 5-context stabilizer separation (unnormalized 32 vs 0; normalized 1 vs 0) with nonzero H1Z2 class, CH-07 19-sector 12-qubit triangle cocycle bounds ((9+3*sqrt(2))/16 > 5/8 > 1/2), and S3 tidal loop invariance across 1,296 vertex regaugings with zero Z2 homomorphism detectors on S0_lean_core_host and ruler_presentation_terms.",
+  "statement_sha256": "81632c535d286c976b0f07ba22e9422b1d2ca14fe9404a2e99152a0e5f8c293f",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "cech-parity-to-holonomy-obstruction-bridge",
+      "role": "primary",
+      "statement_sha256": "81632c535d286c976b0f07ba22e9422b1d2ca14fe9404a2e99152a0e5f8c293f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "5de0faa9-608e-450b-8d04-5aa4219dad8d",
+      "key": "quantum-entanglement",
+      "label": "Quantum entanglement",
+      "review_slug": "cech-parity-to-holonomy-obstruction-bridge",
+      "role": "secondary",
+      "statement_sha256": "81632c535d286c976b0f07ba22e9422b1d2ca14fe9404a2e99152a0e5f8c293f",
+      "system": "PhySH"
+    },
+    {
+      "code": "6287ac05-d956-4c3c-9882-8ea7a798f964",
+      "key": "general-relativity",
+      "label": "General relativity",
+      "review_slug": "cech-parity-to-holonomy-obstruction-bridge",
+      "role": "secondary",
+      "statement_sha256": "81632c535d286c976b0f07ba22e9422b1d2ca14fe9404a2e99152a0e5f8c293f",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Links C5 five-qubit cycle-graph vs maximally mixed reports and stabilizer expectations, nineteen-sector triangle bounds, and S_3 commutator non-detection on finite carriers.",
+    "reviewed_statement_sha256": "81632c535d286c976b0f07ba22e9422b1d2ca14fe9404a2e99152a0e5f8c293f",
+    "slug": "cech-parity-to-holonomy-obstruction-bridge",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "C5 Z2 Cech contextuality, CH-07 19-sector Q(sqrt(2)) cocycle, and S3 tidal holonomy bridge"
+}

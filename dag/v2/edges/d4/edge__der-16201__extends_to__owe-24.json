@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16201::extends_to::OWE-24",
+  "edge_terms_docs": [],
+  "from_id": "DER-16201",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Initial declaration under finite run-prefix inclusion on the stated carrier.",
+  "note_sha256": "f7cf126821db0a11dae9d9403189b05fbd9bb04bf54d94d27e29c64fc8bc8c89",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-24"
+}

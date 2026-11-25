@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "301bef40673c4b4f035ffa70f5ef9708ae87d49f4c037327bc69099e987bf63f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3548",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3548",
+  "incoming_edge_ids": [
+    "EDGE::DER-186::motivates_bridge::OWE-3548",
+    "EDGE::OWE-3000::supplies_terms::OWE-3548"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): SnOffImage exact image/refusal characterization. Read in dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md (sha256 301bef40673c), recovery target. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7d4f57c7dc5f87730188a6a3cafd5825ab7796487641b87d13204c4fe2db6855",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "sn-image-membership-and-descent-refusal-characterization",
+      "role": "primary",
+      "statement_sha256": "7d4f57c7dc5f87730188a6a3cafd5825ab7796487641b87d13204c4fe2db6855",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "sn-image-membership-and-descent-refusal-characterization",
+      "role": "secondary",
+      "statement_sha256": "7d4f57c7dc5f87730188a6a3cafd5825ab7796487641b87d13204c4fe2db6855",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "sn-image-membership-and-descent-refusal-characterization",
+      "role": "secondary",
+      "statement_sha256": "7d4f57c7dc5f87730188a6a3cafd5825ab7796487641b87d13204c4fe2db6855",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The S_n recovery separates the old image criterion from the refusal behavior on its complement.",
+    "reviewed_statement_sha256": "7d4f57c7dc5f87730188a6a3cafd5825ab7796487641b87d13204c4fe2db6855",
+    "slug": "sn-image-membership-and-descent-refusal-characterization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "SnOffImage exact image/refusal characterization."
+}

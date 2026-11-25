@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/CycleGaugeBounds.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.CycleGaugeBounds",
+      "receipt_path": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208",
+      "theorems": [
+        "l1_quotient_subadditive",
+        "circulation_residual",
+        "quotientCost_invariant",
+        "quotientCost_lower_bound",
+        "quotientCost_is_minimum",
+        "quotientCost_subadditive"
+      ]
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "QUEUE-PROOF-3421",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16496",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16496"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16496::extends_to::OWE-3421"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For nonnegative integer weights the minimum residual cost over integer potentials equals the least edge weight times the absolute oriented circulation. A gauge-fixed potential attains it, coboundary shifts preserve it, and it is subadditive under cochain addition.",
+  "statement_sha256": "a917b5e1c1cbbbc2b0fd4f2ebdcefaf96ae380f1b40416fa28340b479cff46c4",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-three-cycle-quotient-seminorm",
+      "role": "primary",
+      "statement_sha256": "a917b5e1c1cbbbc2b0fd4f2ebdcefaf96ae380f1b40416fa28340b479cff46c4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "weighted-three-cycle-quotient-seminorm",
+      "role": "secondary",
+      "statement_sha256": "a917b5e1c1cbbbc2b0fd4f2ebdcefaf96ae380f1b40416fa28340b479cff46c4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "weighted-three-cycle-quotient-seminorm",
+      "role": "secondary",
+      "statement_sha256": "a917b5e1c1cbbbc2b0fd4f2ebdcefaf96ae380f1b40416fa28340b479cff46c4",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The minimum residual cost equals the least edge weight times absolute circulation for nonnegative integer weights. A root-fixed potential realizes the minimum and the resulting function is invariant under coboundary shifts and subadditive.",
+    "reviewed_statement_sha256": "a917b5e1c1cbbbc2b0fd4f2ebdcefaf96ae380f1b40416fa28340b479cff46c4",
+    "slug": "weighted-three-cycle-quotient-seminorm",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Weighted quotient seminorm on the oriented three-cycle"
+}

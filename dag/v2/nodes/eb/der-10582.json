@@ -1,0 +1,136 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/ReplayInstitution.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.ReplayInstitution",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/replay_institution_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4714277f4d8ec861c203ee7baceedacd732b9166236ed2442ac831d89d89455f",
+      "theorems": [
+        "manifest_counts",
+        "manifest_iff",
+        "warrant_iff",
+        "truth_only_control",
+        "tracking_le_correct",
+        "tracking_majority",
+        "echo_counts",
+        "five_threshold",
+        "tie_and_wrong_majority",
+        "echo_threshold_neutral",
+        "joint_controls",
+        "joint_kernel",
+        "constant_coordinate",
+        "diagonal_not_enough",
+        "history_not_subset",
+        "path_gate",
+        "connected_but_constant",
+        "reopen_local_iff",
+        "clock_controls",
+        "replay_scope"
+      ]
+    },
+    {
+      "bound_sha256": "9ea8b884c1f044629017c21f442b53c54dce3ee9e9aad71b351ae9e009860ef8",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/m31_replay_institution.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:m31_replay_institution"
+    },
+    {
+      "content_sha256": "2e8ebcee9d95cb6b310571a66e6c812c01a5ea94288715d1196881bd51ac2b87",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10582_replay_institution.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9721df2fd3f76a9cd52c79aa5b3f42f32de2f18dd43ded904e13def4cfb9464b",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/astra_DER-10582_audit.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "cea709e008eca6a69f1ce5468630c71a9e8da6d2f3c5efb877cbb2bc6659275f",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-INS-01/manuscript.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M31-REPLAY-INS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10582",
+  "incoming_edge_ids": [
+    "EDGE::DER-10525::motivates_bridge::DER-10582",
+    "EDGE::OWE-01::supplies_terms::DER-10582"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the observer-context run of 2026-11-15, the binding covers N-INS-01 through N-INS-15 and U-INS-01 through U-INS-15 under dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/: 30 directories, each with manuscript.md, positive.json and negative.json. CognitiveWarfare.Source.ReplayInstitution specifies the exact manifest and the finite warrant, dilution, composition, correction-path and event-time results across 20 theorems. code/rust/src/cognitive_warfare/tests/m31_replay_institution.rs checks directory and leaf sets, destination byte lengths and SHA-256 pins, manuscript markers, JSON roles and mechanisms, selected finite rules, and independent negative controls. The test is separate from replay_observer_context.rs, which reads edition fixtures. This is not a semantic replay of every record pair. Paper 009 to 014 warrant numerals remain at DER-10525.",
+  "statement_sha256": "4a487303b3324d1b2aab9fd2ea30582e8c9f7281676ef63068f8f0c6511c4980",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "institution-replay-manifest-and-selected-warrant-controls",
+      "role": "primary",
+      "statement_sha256": "4a487303b3324d1b2aab9fd2ea30582e8c9f7281676ef63068f8f0c6511c4980",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "institution-replay-manifest-and-selected-warrant-controls",
+      "role": "secondary",
+      "statement_sha256": "4a487303b3324d1b2aab9fd2ea30582e8c9f7281676ef63068f8f0c6511c4980",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "institution-replay-manifest-and-selected-warrant-controls",
+      "role": "secondary",
+      "statement_sha256": "4a487303b3324d1b2aab9fd2ea30582e8c9f7281676ef63068f8f0c6511c4980",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The retained ninety files have checked names, formats and digests. The registered finite rules concern warrant, dilution, correction and event time.",
+    "reviewed_statement_sha256": "4a487303b3324d1b2aab9fd2ea30582e8c9f7281676ef63068f8f0c6511c4980",
+    "slug": "institution-replay-manifest-and-selected-warrant-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Institution replay: 90 copied files pinned, with selected warrant and recovery checks"
+}

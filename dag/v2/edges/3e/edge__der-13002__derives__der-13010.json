@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13002::derives::DER-13010",
+  "edge_terms_docs": [],
+  "from_id": "DER-13002",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Summary sufficiency and lossy-summary refusal pair with DER-13002 report descent.",
+  "note_sha256": "b6cacfbda182b22010db3e5cd031cdca48b01771272a2c87ac3fedff921d44b3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-13010"
+}

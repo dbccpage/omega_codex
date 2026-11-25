@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-64::extends_to::DER-132",
+  "edge_terms_docs": [],
+  "from_id": "DER-64",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside rooted spanning trees and cycle holonomy of marked gauge transport; here the forest is data and no tree property is used.",
+  "note_sha256": "37ddb52ae09035ae95b31423e04ff6453893971760148487abd4f4c34c581033",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-132"
+}

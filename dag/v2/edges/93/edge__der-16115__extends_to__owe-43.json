@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16115::extends_to::OWE-43",
+  "edge_terms_docs": [],
+  "from_id": "DER-16115",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-16115 answers the stated obligation on the documented domain.",
+  "note_sha256": "8e97e52ae6613a68041c07528c64c6ec27240f106d76550729070c48a76e4da8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-43"
+}

@@ -1,0 +1,140 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/MinimalSeparation.lean",
+      "kind": "lean_decl",
+      "module": "MinimalSeparation",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
+      "theorems": [
+        "cost1_insufficient_general",
+        "genesis_mark_not_separable4",
+        "mu2_unique_general",
+        "mu2_unique_F_general",
+        "phiLinear4_strict",
+        "pow_pos_of_pos4",
+        "phiSingleHole4_strict",
+        "pow_succ_gap4",
+        "phiMultiHole4_strict",
+        "rt01_zero_unary_weight_three_item_countermodel"
+      ]
+    },
+    {
+      "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f4af860a160f0a29d051b00d394b1c51278b2877d6d156a461bd2ccdd471e541",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_07_oq_04_rt_01_arity_cost_uniqueness.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ebb48ccf60d9cf36770d5db53699cabbe56232f361501c6d1cc429af1e5e40e5",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "OQ-04-RT-01-ARITY-COST-UNIQUENESS",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-07",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::derives::DER-07",
+    "EDGE::OWE-01::supplies_terms::DER-07",
+    "EDGE::OWE-03::supplies_terms::DER-07"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-07::derives::DER-104",
+    "EDGE::DER-07::extends_to::DER-124",
+    "EDGE::DER-07::extends_to::DER-31959",
+    "EDGE::DER-07::motivates_bridge::OWE-3189",
+    "EDGE::DER-07::motivates_bridge::OWE-3190",
+    "EDGE::DER-07::motivates_bridge::OWE-3192",
+    "EDGE::DER-07::motivates_bridge::OWE-3193",
+    "EDGE::DER-07::motivates_bridge::OWE-3323",
+    "EDGE::DER-07::motivates_bridge::OWE-3328",
+    "EDGE::DER-07::motivates_bridge::OWE-3329",
+    "EDGE::DER-07::motivates_bridge::OWE-3574",
+    "EDGE::DER-07::motivates_bridge::OWE-3580",
+    "EDGE::DER-07::motivates_bridge::OWE-3789",
+    "EDGE::DER-07::motivates_bridge::OWE-3823",
+    "EDGE::DER-07::motivates_bridge::OWE-3945",
+    "EDGE::DER-07::motivates_bridge::OWE-3953",
+    "EDGE::DER-07::motivates_bridge::OWE-3954",
+    "EDGE::DER-07::motivates_bridge::OWE-3955",
+    "EDGE::DER-07::motivates_bridge::OWE-3959",
+    "EDGE::DER-07::motivates_bridge::OWE-3960",
+    "EDGE::DER-07::motivates_bridge::OWE-3961",
+    "EDGE::DER-07::motivates_bridge::OWE-4319",
+    "EDGE::DER-07::motivates_bridge::OWE-4335",
+    "EDGE::DER-07::motivates_bridge::OWE-6191",
+    "EDGE::DER-07::motivates_bridge::OWE-6192",
+    "EDGE::DER-07::motivates_bridge::OWE-6193",
+    "EDGE::DER-07::motivates_bridge::OWE-6194",
+    "EDGE::DER-07::motivates_bridge::OWE-6195",
+    "EDGE::DER-07::motivates_bridge::OWE-6233",
+    "EDGE::DER-07::motivates_bridge::OWE-6234",
+    "EDGE::DER-07::motivates_bridge::OWE-6235",
+    "EDGE::DER-07::motivates_bridge::OWE-6236"
+  ],
+  "research_map_refs": [
+    "N29",
+    "OQ-04",
+    "RT-01"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For any arity weight phi : Nat -> Nat with phi(1) >= 1 and phi(1) < phi(k) for all k >= 2, no response list of total cost <= 1 separates (0, 1) from R2L4, and among 2-item responses [a, b] (mu1 = 2) with phiSum4 phi [a, b] <= phi(1), the unary separator U0_4 (and U0F_4) is unique up to regime isomorphism (OQ-04); if phi(1) = 0 is allowed without fixing response length to 2, the 3-item response [newForm 1, newForm 1, newInst 0 [0]] separates (0, 1) on R2L4 at phiSum4 = 0 with 2 forms instead of 1 (RT-01).",
+  "statement_sha256": "43b5188cab43b4abf78a72b95af29dde0e4bc6f4a5a52fd89462bbf78eb84d8d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "unary-separation-under-arity-tariff",
+      "role": "primary",
+      "statement_sha256": "43b5188cab43b4abf78a72b95af29dde0e4bc6f4a5a52fd89462bbf78eb84d8d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "unary-separation-under-arity-tariff",
+      "role": "secondary",
+      "statement_sha256": "43b5188cab43b4abf78a72b95af29dde0e4bc6f4a5a52fd89462bbf78eb84d8d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The comparison uses separating response lists and the supplied arity tariff. Relaxing the unary price gives the stated three-item competitor.",
+    "reviewed_statement_sha256": "43b5188cab43b4abf78a72b95af29dde0e4bc6f4a5a52fd89462bbf78eb84d8d",
+    "slug": "unary-separation-under-arity-tariff",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unary Separator Uniqueness at Cost 2 and Zero-Unary-Weight Three-Item Countermodel (OQ-04 / RT-01)"
+}

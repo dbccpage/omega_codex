@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::motivates_bridge::OWE-8000",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The cochain obstruction at DER-51 stays separate from the unreconstructed fraction comparison.",
+  "note_sha256": "d7ecf849efbfb99bfe6059a0649bfbee739405e1bf14a33699122a098670ed23",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8000"
+}

@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/RationalCircuitError.lean",
+      "kind": "lean_decl",
+      "module": "Computation.RationalCircuitError",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/RationalCircuitError.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "86b6a83c8a45777c5640be85294752e67ce8f329643e21159357fe2ed8ded20d",
+      "theorems": [
+        "dual_action",
+        "unitary_ball",
+        "adjoint_unitary",
+        "compose",
+        "unitary_product",
+        "telescope"
+      ]
+    },
+    {
+      "bound_sha256": "694cf3e753a89625c55ba305fdcbed7554f93c903e3c1fe1c133bdc4319db886",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_obligation_derivations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_obligation_derivations"
+    },
+    {
+      "content_sha256": "8e453aa2ea51e2a703b1859153e386809d482b0e5bdde49d94741b52c5f5717d",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/rational_circuit.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "RATIONALCIRCUITERROR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16211",
+  "incoming_edge_ids": [
+    "EDGE::DER-11513::derives::DER-16211",
+    "EDGE::DER-9703::derives::DER-16211",
+    "EDGE::OWE-01::supplies_terms::DER-16211"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16211::extends_to::OWE-60"
+  ],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For actual rational-complex matrices, two-sided unitaries preserve the rational unit ball. Dual-pairing error bounds add under composition and telescope for every finite circuit. The companion Rust model checks exact finite gates, basis probabilities and Frobenius certificates.",
+  "statement_sha256": "859b3c80e6980da02d88d4a4be4d720884bc67af80cc447ecc39cabd6c54b544",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "rational-unitary-circuit-dual-pairing-error-telescope",
+      "role": "primary",
+      "statement_sha256": "859b3c80e6980da02d88d4a4be4d720884bc67af80cc447ecc39cabd6c54b544",
+      "system": "MSC2020"
+    },
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "rational-unitary-circuit-dual-pairing-error-telescope",
+      "role": "secondary",
+      "statement_sha256": "859b3c80e6980da02d88d4a4be4d720884bc67af80cc447ecc39cabd6c54b544",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "rational-unitary-circuit-dual-pairing-error-telescope",
+      "role": "secondary",
+      "statement_sha256": "859b3c80e6980da02d88d4a4be4d720884bc67af80cc447ecc39cabd6c54b544",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The rational-complex unit ball is preserved by the declared unitaries. The local error estimates add under composition.",
+    "reviewed_statement_sha256": "859b3c80e6980da02d88d4a4be4d720884bc67af80cc447ecc39cabd6c54b544",
+    "slug": "rational-unitary-circuit-dual-pairing-error-telescope",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rational-complex operator-error telescope for finite unitary circuits"
+}

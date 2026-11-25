@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-347::derives::DER-14602",
+  "edge_terms_docs": [],
+  "from_id": "DER-347",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.QuadraticPathSum for iph and quadratic_middle_sum_general.",
+  "note_sha256": "bb9449f6f1ae2715a50ed21fdfbfd734d520e389b839013b541bef1fcbd02942",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14602"
+}

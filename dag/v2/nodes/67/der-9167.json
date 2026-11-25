@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/EdgeWithoutNodes.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.EdgeWithoutNodes",
+      "receipt_path": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "465012b4306b211659e898c9d84be20f42e4cad575bd6c976ebb873e3e368f96",
+      "theorems": [
+        "exchange_preserves_answer",
+        "no_exchange_fixed_port",
+        "reading_iff_answer",
+        "no_empty_filling",
+        "path_has_one_junction",
+        "disjoint_has_no_junction",
+        "no_local_junction_classifier"
+      ]
+    },
+    {
+      "content_sha256": "cac9c512ca7ba03f30d2e7b9809f2cd069d121a1fc3d77d581c4d7e0c9d2637d",
+      "kind": "local_disk",
+      "path": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "EDGE-WITHOUT-NODES",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9167",
+  "incoming_edge_ids": [
+    "EDGE::DER-9140::derives::DER-9167",
+    "EDGE::OWE-01::supplies_terms::DER-9167"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9167::motivates_bridge::OWE-05"
+  ],
+  "research_map_refs": [
+    "N00",
+    "N01"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A supplied occurrence has two formal positions. Within-occurrence equality is invariant under exchange, and every locally distinct filling gives the same answers. Two disjoint edges on four occupants and a path on three agree on every such question. Only the path has a shared end. No predicate of the complete local answer table classifies touching in every locally distinct filling. An inhabited occurrence index also excludes a filling on the empty vertex type. OWE-05 remains open for the binding and coverage of a received mark.",
+  "statement_sha256": "ec01812cbb5a2c7ecf2824bc4c97c2c078a562f07a6e9fbeb3496863303a5e93",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "edge-incidence-local-indistinguishability",
+      "role": "primary",
+      "statement_sha256": "ec01812cbb5a2c7ecf2824bc4c97c2c078a562f07a6e9fbeb3496863303a5e93",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "edge-incidence-local-indistinguishability",
+      "role": "secondary",
+      "statement_sha256": "ec01812cbb5a2c7ecf2824bc4c97c2c078a562f07a6e9fbeb3496863303a5e93",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Two distinct incidence structures agree on the full table of within-edge comparisons. Inter-edge touching needs a cross-edge comparison.",
+    "reviewed_statement_sha256": "ec01812cbb5a2c7ecf2824bc4c97c2c078a562f07a6e9fbeb3496863303a5e93",
+    "slug": "edge-incidence-local-indistinguishability",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An edge without nodes"
+}

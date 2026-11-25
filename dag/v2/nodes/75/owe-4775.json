@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f72eea0c91e2e607558ccbc4c64d9fbe29338f763300f9233bb0b46d56469be1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_17.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4775",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4775",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4775"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4775::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Newton identities between power sums and elementary symmetric polynomials Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_17.md (sha256 f72eea0c91e2), newton row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e620cd4569f869d89de66b4ba36112dc924226e05b4e2483e7d61050096bcda7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "newton-power-sum-elementary-symmetric-recurrences",
+      "role": "primary",
+      "statement_sha256": "e620cd4569f869d89de66b4ba36112dc924226e05b4e2483e7d61050096bcda7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "newton-power-sum-elementary-symmetric-recurrences",
+      "role": "secondary",
+      "statement_sha256": "e620cd4569f869d89de66b4ba36112dc924226e05b4e2483e7d61050096bcda7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "newton-power-sum-elementary-symmetric-recurrences",
+      "role": "secondary",
+      "statement_sha256": "e620cd4569f869d89de66b4ba36112dc924226e05b4e2483e7d61050096bcda7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reviewed routines convert power sums and elementary symmetric polynomials in both directions under the stated exact arithmetic.",
+    "reviewed_statement_sha256": "e620cd4569f869d89de66b4ba36112dc924226e05b4e2483e7d61050096bcda7",
+    "slug": "newton-power-sum-elementary-symmetric-recurrences",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Newton identities between power sums and elementary symmetric polynomials"
+}

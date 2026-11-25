@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-209::motivates_bridge::OWE-8012",
+  "edge_terms_docs": [],
+  "from_id": "DER-209",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Campaign and institutional prose stay owed beside the side bound at DER-209.",
+  "note_sha256": "9fb15021b6a31a614bf098b664f0642a9d13bb8b87a968824b11f0642dec616f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8012"
+}

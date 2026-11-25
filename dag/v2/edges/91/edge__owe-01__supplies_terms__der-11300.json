@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-11300",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-11300 requires explicit admission(s) provided by OWE-01.",
+  "note_sha256": "6cc63ecf9a082bf58b5975662d6aaf3b8890e39f234c1c08c3adbff02dd4b07a",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-11300"
+}

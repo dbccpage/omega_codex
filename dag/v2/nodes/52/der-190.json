@@ -1,0 +1,153 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/AuthorizationMachines.lean",
+      "kind": "lean_decl",
+      "module": "Computation.AuthorizationMachines",
+      "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_machines_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d65770c8acab2e78a13a8958cd0558b419205530d054720524f9758a39ddb1be",
+      "theorems": [
+        "blank_symbol_is_not_option_absence",
+        "step_halted_iff_declared_halt",
+        "execute_halted_of_declared_halt",
+        "write_and_halt_transition_writes_mark",
+        "write_and_halt_transition_reaches_declared_halt",
+        "empty_rule_fixture_is_stuck",
+        "looping_fixture_exhausts_bounded_fuel",
+        "write_and_halt_executes_to_syntactic_halt",
+        "syntactic_halt_does_not_select_direct_machine_policy",
+        "decodeTapeSymbol_encodeTapeSymbol",
+        "decodeMove_encodeMove",
+        "decodeRules_encodeRules",
+        "decodeMachine_encodeMachine",
+        "encodeMachine_injective",
+        "encodeRules_length",
+        "encodeMachine_length",
+        "empty_machine_code_is_rejected",
+        "truncated_rule_code_is_rejected",
+        "invalid_symbol_tag_is_rejected",
+        "invalid_move_tag_is_rejected",
+        "blank_is_a_declared_tape_cell",
+        "halting_presentations_share_control_report",
+        "read_is_syntactic_selection",
+        "unread_report_forgets_scanned_cell",
+        "same_read_token_allows_distinct_semantic_adapters",
+        "shared_halt_control_splits_content_contract",
+        "syntactic_halt_does_not_select_terminal_policy",
+        "same_halt_control_blocks_control_only_decider",
+        "unread_report_blocks_content_decider",
+        "read_report_decides_content_on_halt",
+        "transition_exposes_advance_stay_and_halt",
+        "transition_output_satisfies_clean_terminal_contract",
+        "transition_preserves_clean_terminal_contract",
+        "marked_contract_countertrace",
+        "transition_does_not_preserve_marked_cell_contract",
+        "shared_stay_control_splits_marked_cell_contract",
+        "shared_stay_control_blocks_control_only_contract_decider",
+        "full_configuration_report_adequate_for_marked_cell_contract",
+        "full_configuration_report_admits_marked_cell_decider",
+        "control_report_not_adequate_for_marked_cell_contract",
+        "trusted_checker_matches_true_contract",
+        "self_pass_cannot_authorize_invalid_content",
+        "checker_substitution_is_binding_rejected",
+        "contract_version_substitution_is_binding_rejected",
+        "schema_version_substitution_is_binding_rejected",
+        "issued_receipt_replays_exact_submission",
+        "replay_rejects_payload_substitution",
+        "replayed_status_requires_bound_submission",
+        "terminal_policy_is_not_selected_by_verification",
+        "verify_ignores_selfPass",
+        "issued_receipt_replays_own_submission"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "fcc0145771146116f90ccb45c8a68974624b3f03b2bb218a0e3570150130217a",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_authorization_machines_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_authorization_machines_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_authorization_machines_mutations"
+    },
+    {
+      "content_sha256": "e5d76a45a281b61bbf4b9b89640aec335ed6e1210a26dce0c49dee0aa5436ac3",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_190_authorization_machines.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "82bab9bca64cbc41f8d7edb8b95b5af6e8f95a7ea4ea0c0cc4f0998bebd850fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "COMP-AUTHORIZATION-MACHINES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-190",
+  "incoming_edge_ids": [
+    "EDGE::DER-187::extends_to::DER-190",
+    "EDGE::DER-189::extends_to::DER-190",
+    "EDGE::OWE-01::supplies_terms::DER-190"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-190::motivates_bridge::OWE-4264"
+  ],
+  "research_map_refs": [
+    "N08",
+    "N24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/AuthorizationMachines.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:lean4/AuthIncompleteness/DirectTM.lean, TokenCode.lean, TapeControl.lean, TapeTransition.lean, Replay.lean, and atlas 090_computation_complexity_pvnp/computation_proofs.md sections 3.3 items 3 and 4, 3.4 items 1, 3 and 4, 3.5; layer operational specification with finite structural obstructions; no Turing completeness, no fixed interpreter, no halting, Rice or P versus NP statement): for a direct machine with a halt state, a left-biased finite rule list and a total tape Int -> {blank, marked}, one step returns halted iff the configuration state is the halt state (step_halted_iff_declared_halt), and then the fuel-bounded evaluator returns halted at every fuel (execute_halted_of_declared_halt); fixtures write a mark, get stuck with no rule, and exhaust fuel; a halted result gets true from acceptHalted and false from leaveAllOpen (syntactic_halt_does_not_select_direct_machine_policy). With a machine encoded as its halt-state token followed by one five-token frame per rule, decoding inverts encoding on symbols, moves, rule lists and machines (decodeRules_encodeRules, decodeMachine_encodeMachine), so the encoder is injective and has length 5 * rules + 1 (encodeMachine_injective, encodeMachine_length), and the decoder rejects [], [0,0,0,1], [0,0,2,1,0,0] and [0,0,0,1,0,3] (four fixture evaluations). In the tape-control model the control-only report and the always-unread report each take one value on two halting presentations that the content contract separates, so neither decides it (same_halt_control_blocks_control_only_decider, unread_report_blocks_content_decider), while the reading observer does on halting presentations (read_report_decides_content_on_halt); the same read token gets opposite verdicts from two adapters and halt gets opposite values from two policies (fixture evaluations). On the four-configuration table every successor is accepted by the clean-terminal contract, so it is preserved (transition_preserves_clean_terminal_contract), the marked-cell contract is not (transition_does_not_preserve_marked_cell_contract, running marked to running blank), the identity report is adequate for it and the control report is not since halted blank and halted marked both report stay (full_configuration_report_adequate_for_marked_cell_contract, control_report_not_adequate_for_marked_cell_contract, shared_stay_control_blocks_control_only_contract_decider). In the finite replay model a replayed status implies the observed submission equals the bound one (replayed_status_requires_bound_submission), a receipt issued for a submission replays it for every root (issued_receipt_replays_own_submission), verification ignores the self-pass field for every root and submission (verify_ignores_selfPass), substitution fixtures are binding-rejected, and a verified result gets authorized or open from the two policies (terminal_policy_is_not_selected_by_verification). Replay equality is structural, not a digest. Differences from the source: simp replaced by case analysis, rfl or noConfusion, except four simp only calls; full_configuration_report_admits_marked_cell_decider is changed to read through the report (the legacy statement did not mention it) and holds by definition, the report being the identity; blank_symbol_is_not_option_absence is carried but is Option constructor disjointness with no model content; encodeMachine_injective, encodeMachine_length, read_report_decides_content_on_halt, verify_ignores_selfPass and issued_receipt_replays_own_submission are new; fixture evaluations kept and marked. Admissions: Lean core host, Nat tokens, Int heads, total tapes, left-biased lookup, the fuel bound, the declared fixtures. No minimum is claimed.",
+  "statement_sha256": "b54ec9e95d89e470944b0c950d642fa3238733949eb06339d3a2db0edd3b0f20",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "direct-tape-halt-token-round-trip-and-finite-report-controls",
+      "role": "primary",
+      "statement_sha256": "b54ec9e95d89e470944b0c950d642fa3238733949eb06339d3a2db0edd3b0f20",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "direct-tape-halt-token-round-trip-and-finite-report-controls",
+      "role": "secondary",
+      "statement_sha256": "b54ec9e95d89e470944b0c950d642fa3238733949eb06339d3a2db0edd3b0f20",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The direct interpreter distinguishes declared halt, stuck and fuel exhaustion. The registered token and tape controls have exact finite round-trip and replay terms.",
+    "reviewed_statement_sha256": "b54ec9e95d89e470944b0c950d642fa3238733949eb06339d3a2db0edd3b0f20",
+    "slug": "direct-tape-halt-token-round-trip-and-finite-report-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Authorization Machines: Direct Machine Halt, Token Code Round Trip, Tape-Control Reports and Replay Binding"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d5db5dfdb6b00a2279ab97d03e67a9bdf9e16dd4a476edbc05b202148513ce62",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4234",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4234",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-4234",
+    "EDGE::OWE-3000::supplies_terms::OWE-4234"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): l1of iterator one-edge countermodel Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), refuted rows. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1a403af5a66d782002c89b50c584d2b12a01686088b2ab4efdf27361c1eb6f27",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "one-edge-primal-dual-iterator-stalling-and-feasibility-countermodel",
+      "role": "primary",
+      "statement_sha256": "1a403af5a66d782002c89b50c584d2b12a01686088b2ab4efdf27361c1eb6f27",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "one-edge-primal-dual-iterator-stalling-and-feasibility-countermodel",
+      "role": "secondary",
+      "statement_sha256": "1a403af5a66d782002c89b50c584d2b12a01686088b2ab4efdf27361c1eb6f27",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared one-edge update has a nonoptimal fixed point and can leave the dual unit ball under its stated parameters.",
+    "reviewed_statement_sha256": "1a403af5a66d782002c89b50c584d2b12a01686088b2ab4efdf27361c1eb6f27",
+    "slug": "one-edge-primal-dual-iterator-stalling-and-feasibility-countermodel",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "l1of iterator one-edge countermodel"
+}

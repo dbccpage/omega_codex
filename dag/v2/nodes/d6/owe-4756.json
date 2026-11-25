@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "e02ba751c678e69a1b302b0e3b15a00307fb884fda93c57d99a5161d3ca9b683",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_10.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4756",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4756",
+  "incoming_edge_ids": [
+    "EDGE::DER-24756::extends_to::OWE-4756",
+    "EDGE::DER-262::motivates_bridge::OWE-4756",
+    "EDGE::OWE-3000::supplies_terms::OWE-4756"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24756. Recovered claim (low value): Commutant dimension: diag(0,1,2) has commutant dim 3, diag(0,0,1) has dim 5 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_10.md (sha256 e02ba751c678), commutant row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "37613c0d03019c2219feeeb25b0874e58f9b82652fa238cfa587e4647ee93d5b",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "distinct-and-repeated-eigenvalue-commutants",
+      "role": "primary",
+      "statement_sha256": "37613c0d03019c2219feeeb25b0874e58f9b82652fa238cfa587e4647ee93d5b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "distinct-and-repeated-eigenvalue-commutants",
+      "role": "secondary",
+      "statement_sha256": "37613c0d03019c2219feeeb25b0874e58f9b82652fa238cfa587e4647ee93d5b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-24756",
+    "rationale": "Inherited subject classification from discharged source DER-24756.",
+    "reviewed_statement_sha256": "37613c0d03019c2219feeeb25b0874e58f9b82652fa238cfa587e4647ee93d5b",
+    "slug": "distinct-and-repeated-eigenvalue-commutants",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Commutant dimension: diag(0,1,2) has commutant dim 3, diag(0,0,1) has dim 5"
+}

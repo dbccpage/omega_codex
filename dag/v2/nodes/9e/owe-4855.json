@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "54f1f8b869c423b3113f8d3e4f5bfc4e07dd1ed50b942889c99bafc2b3129802",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_12_functional_gr_lggr_majorana.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4855",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4855",
+  "incoming_edge_ids": [
+    "EDGE::DER-17101::extends_to::OWE-4855",
+    "EDGE::DER-254::motivates_bridge::OWE-4855",
+    "EDGE::OWE-3000::supplies_terms::OWE-4855"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17101. Recovered claim (low value): Bipartite 4-cycle has dim H^1(G;Z2)=1, contradicting the legacy doc. Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_12_functional_gr_lggr_majorana.md (sha256 54f1f8b869c4), slice_12 harmonic section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "62b769c986f18b2ca8ad528a46750197f93619883b7767014f53e62f482cef0e",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "square-graph-cohomology-by-edge-parity",
+      "role": "primary",
+      "statement_sha256": "62b769c986f18b2ca8ad528a46750197f93619883b7767014f53e62f482cef0e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "square-graph-cohomology-by-edge-parity",
+      "role": "secondary",
+      "statement_sha256": "62b769c986f18b2ca8ad528a46750197f93619883b7767014f53e62f482cef0e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "square-graph-cohomology-by-edge-parity",
+      "role": "secondary",
+      "statement_sha256": "62b769c986f18b2ca8ad528a46750197f93619883b7767014f53e62f482cef0e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered comparison identifies the two parity classes of edge cochains modulo vertex coboundaries for the square graph with no face.",
+    "reviewed_statement_sha256": "62b769c986f18b2ca8ad528a46750197f93619883b7767014f53e62f482cef0e",
+    "slug": "square-graph-cohomology-by-edge-parity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bipartite 4-cycle has dim H^1(G;Z2)=1, contradicting the legacy doc."
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6182",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6182",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-6182",
+    "EDGE::TFQ-0663::motivates_bridge::OWE-6182"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Dyadic intervals <k,i> = [i/2^k,(i+2)/2^k]; any two same-scale intervals are joined by an explicit overlapping chain; overlap-invariant observables are constant on a scale. Legacy source: research/endogenous_continuum/lean/IntervalDomain.lean:canonical_cover_chain_connected,overlap_invariant_observable_constant. Listed in the legacy claim map legacy_2026-11-09/L57-research-05.map.json as L57-research-05/dyadic-overlap-chain-connected; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9cab3126ef7f5021457e7c2b44acaab997d1089f9b6088a98e3605570e2eed62",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "same-scale-dyadic-interval-overlap-connectivity",
+      "role": "primary",
+      "statement_sha256": "9cab3126ef7f5021457e7c2b44acaab997d1089f9b6088a98e3605570e2eed62",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "same-scale-dyadic-interval-overlap-connectivity",
+      "role": "secondary",
+      "statement_sha256": "9cab3126ef7f5021457e7c2b44acaab997d1089f9b6088a98e3605570e2eed62",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "same-scale-dyadic-interval-overlap-connectivity",
+      "role": "secondary",
+      "statement_sha256": "9cab3126ef7f5021457e7c2b44acaab997d1089f9b6088a98e3605570e2eed62",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Consecutive indexed intervals overlap, giving a path between any two same-scale indices. A reading invariant on overlaps is therefore constant on that scale.",
+    "reviewed_statement_sha256": "9cab3126ef7f5021457e7c2b44acaab997d1089f9b6088a98e3605570e2eed62",
+    "slug": "same-scale-dyadic-interval-overlap-connectivity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Dyadic intervals <k,i> = [i/2^k,(i+2)/2^k]; any two same-scale intervals are joined by an explicit …"
+}

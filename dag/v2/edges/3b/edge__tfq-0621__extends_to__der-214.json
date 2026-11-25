@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0621::extends_to::DER-214",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0621",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "path_coboundary_telescopes is the two-step path case of the prefix-sum potential. Cited, not imported.",
+  "note_sha256": "c62f2584f35900534b8dc6e58854cf8e07cea316a114993a70ecd5080d5808d7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-214"
+}

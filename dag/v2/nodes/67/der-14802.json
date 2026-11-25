@@ -1,0 +1,138 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/UnaryCheckConverse.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.UnaryCheckConverse",
+      "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_unary_check_converse_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3ea9d48d463edfa613a0192264d75b08a2c4c391da92e85be807c4a267e3a165",
+      "theorems": [
+        "allUnaryFormsBool_iff",
+        "getD_mem_of_lt",
+        "forms_getD_eq_one_of_allUnary",
+        "wfCtx_allUnary_slots_eq_singleton_none",
+        "separable_implies_unarySeparatedBool_of_allUnary",
+        "unarySeparatedBool_iff_separable",
+        "unarySeparatedBool_false_iff_collapsed",
+        "not_unarySeparatedBool_iff_collapsed",
+        "honoursLabelBool_iff_honour",
+        "demandAtPairBool_iff_demand_of_lt",
+        "orderedHasDemandBool_iff_hasDemand",
+        "symmetricStake_of_uniform",
+        "hasDemandBool_iff_hasDemand_of_symmetric",
+        "allUnary_step",
+        "allUnary_replay",
+        "unaryFormEvents_take",
+        "findOpt_range_eq_some_iff",
+        "firstDemandIndexOpt_eq_some_iff_isFirstDemandIndex",
+        "arity_two_breaks_converse",
+        "ill_formed_breaks_soundness",
+        "asymmetric_stake_separates_unordered_hasDemandBool",
+        "unary_vs_binary_regime_censuses",
+        "binary_form_data3_census_512"
+      ]
+    },
+    {
+      "bound_sha256": "da0158ef5775a15bf350aa8b4983a4a728a5a8be79b7e76ae940154c8fddad59",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_reasoning_gates_stage8"
+    },
+    {
+      "bound_sha256": "b043f46a008079ea69b95f24b626868c382a51f517f590cfdfcfcd903bcf5228",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_reasoning_gates_stage8_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_reasoning_gates_stage8_mutations"
+    },
+    {
+      "content_sha256": "d01d4299edc2462915b15311880f9cf3c8d61417c87251b29adc09794c4c3af4",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/reasoning_gates_stage8.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "0547e37b62178cebb488fa610d8a0bd3d41c2a2bcfff04af7ae8ed6325786e80",
+      "kind": "local_disk",
+      "path": "dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "REASONING-STAGE8-UNARY-CHECK-CONVERSE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-14802",
+  "incoming_edge_ids": [
+    "EDGE::DER-106::derives::DER-14802",
+    "EDGE::OWE-01::supplies_terms::DER-14802"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "legacy_source_record": {
+    "rust_correspondence": "Exhaustively replays 8 and 64 data = 2 unary regimes, 272 data = 3 unary regimes (2,448 pairs, 0 discrepancies), arity-one firstDemandIndexOpt histories, asymmetric stake separation, malformed regime control, and 32 (data = 2) plus 512 (data = 3) binary countermodels."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14802::derives::DER-14851",
+    "EDGE::DER-14802::extends_to::OWE-22"
+  ],
+  "research_map_refs": [
+    "N12",
+    "N30",
+    "N32"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/UnaryCheckConverse.lean (formal distinction on WdpBatch9.RungRegime and RungIso; imports WitnessedDifference.RungIso; dependencies within propext and Quot.sound): establishes wfCtx_allUnary_slots_eq_singleton_none showing every well-formed context of an AllUnaryForms RungRegime has singleton hole slots [none], yielding separable_implies_unarySeparatedBool_of_allUnary, unarySeparatedBool_iff_separable, unarySeparatedBool_false_iff_collapsed, not_unarySeparatedBool_iff_collapsed, honoursLabelBool_iff_honour, orderedHasDemandBool_iff_hasDemand, hasDemandBool_iff_hasDemand_of_symmetric, and firstDemandIndexOpt_eq_some_iff_isFirstDemandIndex along arity-one event histories (discharging OWE-22 unary_check_converse_terms on R7 as DISCHARGED_BY DER-14802), alongside arity_two_breaks_converse, ill_formed_breaks_soundness, asymmetric_stake_separates_unordered_hasDemandBool, unary_vs_binary_regime_censuses, and binary_form_data3_census_512, replayed across 272 data = 3 unary regimes (2,448 pairs, 0 discrepancies) and 512 binary tables (1,488 unordered / 2,976 ordered discrepancies) in code/rust/src/spine/information/reasoning_gates_stage8.rs.",
+  "statement_sha256": "3f86c1882eca85be078da666b899f155e931f2842b084648a65a3c874dcb0dc3",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "well-formed-unary-context-separation-iff-the-executable-check",
+      "role": "primary",
+      "statement_sha256": "3f86c1882eca85be078da666b899f155e931f2842b084648a65a3c874dcb0dc3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "well-formed-unary-context-separation-iff-the-executable-check",
+      "role": "secondary",
+      "statement_sha256": "3f86c1882eca85be078da666b899f155e931f2842b084648a65a3c874dcb0dc3",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "well-formed-unary-context-separation-iff-the-executable-check",
+      "role": "secondary",
+      "statement_sha256": "3f86c1882eca85be078da666b899f155e931f2842b084648a65a3c874dcb0dc3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A well-formed unary context has one hole, giving the stated criterion. Binary, ill-formed and asymmetric cases have their own controls.",
+    "reviewed_statement_sha256": "3f86c1882eca85be078da666b899f155e931f2842b084648a65a3c874dcb0dc3",
+    "slug": "well-formed-unary-context-separation-iff-the-executable-check",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Single-hole context collapse and constructive arity-one unary Boolean separation converse discharging OWE-22 on R7"
+}

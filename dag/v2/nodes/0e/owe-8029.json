@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f2a514bc76fff4c76263eeb9a230d181bcb23f9f499fac9035a66e4e445b78e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10556_guarded_query.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M14-PROSE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8029",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::motivates_bridge::OWE-8029",
+    "EDGE::OWE-01::supplies_terms::OWE-8029"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The process CPU clock, named refusal enumerations, the 65536-row partition search, the 262440-row guarded replay beyond the product 262440, the optimal query search beyond the recorded ticks, and the intervention search that returns initial error 7 are not finite Bool or Int identities in CognitiveWarfare.GuardedQuery. They stay owed. Prefix numerals are DER-10556. Query numerals are DER-10557. Planner and latency numerals are DER-10558. The query budget stays at DER-152.",
+  "statement_sha256": "9278ceae1f48908fca61a7e6193ebda6e1dbeb0301e3fa3b10abd325fe701009",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "guarded-query-full-search-and-latency-evidence",
+      "role": "primary",
+      "statement_sha256": "9278ceae1f48908fca61a7e6193ebda6e1dbeb0301e3fa3b10abd325fe701009",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "guarded-query-full-search-and-latency-evidence",
+      "role": "secondary",
+      "statement_sha256": "9278ceae1f48908fca61a7e6193ebda6e1dbeb0301e3fa3b10abd325fe701009",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "guarded-query-full-search-and-latency-evidence",
+      "role": "secondary",
+      "statement_sha256": "9278ceae1f48908fca61a7e6193ebda6e1dbeb0301e3fa3b10abd325fe701009",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The host search and timing records cover cases beyond the checked counts. A product of sizes alone gives no replay coverage.",
+    "reviewed_statement_sha256": "9278ceae1f48908fca61a7e6193ebda6e1dbeb0301e3fa3b10abd325fe701009",
+    "slug": "guarded-query-full-search-and-latency-evidence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Process clock and the large searches stay unformalized"
+}

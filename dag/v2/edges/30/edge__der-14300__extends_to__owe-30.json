@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14300::extends_to::OWE-30",
+  "edge_terms_docs": [],
+  "from_id": "DER-14300",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Establishes the 2-groupoid WPath / WPath2 with interchange and Bij (WPath2 K L) (PLift (K = L)), retiring presentation_record_equality_terms as DISCHARGED_BY DER-14300.",
+  "note_sha256": "ffb973ec6372127563731f0f6a54e51d2ed3b0c7b1cea10b1d037559f1284701",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-30"
+}

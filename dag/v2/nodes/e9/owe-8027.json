@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d7f39ff40899f2b5b894dba270214d3fbfc6f069b339f2e42e8b4d007bed9a0a",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M12-PROSE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8027",
+  "incoming_edge_ids": [
+    "EDGE::DER-200::motivates_bridge::OWE-8027",
+    "EDGE::OWE-01::supplies_terms::OWE-8027"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Pivot search order, tableau-size branches, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose are not finite Bool or Int identities in CognitiveWarfare.ProbabilisticGluing. The one-click census beyond the two archived matchings and the K4 count is likewise unformalized. They stay owed. Triangle parity is DER-10549. Cycle numerals are DER-10550. Separator numerals are DER-10551. The archived ray table is DER-10552. Bell checks stay at DER-200.",
+  "statement_sha256": "1c9da55804164f1f54b10f0fcca221f9fe5ccb515b6bb94aa67f81cf95890745",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "probabilistic-gluing-solver-and-one-click-census-port",
+      "role": "primary",
+      "statement_sha256": "1c9da55804164f1f54b10f0fcca221f9fe5ccb515b6bb94aa67f81cf95890745",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "probabilistic-gluing-solver-and-one-click-census-port",
+      "role": "secondary",
+      "statement_sha256": "1c9da55804164f1f54b10f0fcca221f9fe5ccb515b6bb94aa67f81cf95890745",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "probabilistic-gluing-solver-and-one-click-census-port",
+      "role": "secondary",
+      "statement_sha256": "1c9da55804164f1f54b10f0fcca221f9fe5ccb515b6bb94aa67f81cf95890745",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source solver behavior and remaining finite census require separate checks. The registered parity, cycle and ray fixtures cover listed cases.",
+    "reviewed_statement_sha256": "1c9da55804164f1f54b10f0fcca221f9fe5ccb515b6bb94aa67f81cf95890745",
+    "slug": "probabilistic-gluing-solver-and-one-click-census-port",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Pivot limits and search branches stay unformalized"
+}

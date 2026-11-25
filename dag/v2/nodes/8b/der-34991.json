@@ -1,0 +1,104 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Constructive.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Constructive",
+      "receipt_path": "dag/derivations/integration/agent4_final_grade_one/Constructive.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026",
+      "theorems": [
+        "projection_distance",
+        "abs_nonneg",
+        "signed_le_abs"
+      ]
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad8aefa663a44761068864baa7d465c4fd3af39679c2163957c4eaa03a91d2bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65bdd9d84e16f323e6918efbd9660f797259685641e22cac1b72ab405a0ddb38",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "A4-FINAL-4991",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-34991",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-34991",
+    "EDGE::TFQ-0612::motivates_bridge::DER-34991"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-34991::extends_to::OWE-4991"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The rational projection C(a,b)=(a+b,0) is idempotent. At (0,1) its L1 residual is 2 and the exact minimum distance to its image is 1, attained at the origin.",
+  "statement_sha256": "76041bd60e01d80d5f168222ab353daed6ff36b38fb1e0e953426180cc245e08",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "idempotent-projection-residual-can-exceed-minimum-l1-distance",
+      "role": "primary",
+      "statement_sha256": "76041bd60e01d80d5f168222ab353daed6ff36b38fb1e0e953426180cc245e08",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "idempotent-projection-residual-can-exceed-minimum-l1-distance",
+      "role": "secondary",
+      "statement_sha256": "76041bd60e01d80d5f168222ab353daed6ff36b38fb1e0e953426180cc245e08",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The projection is idempotent. Its residual at the stated point has norm two, while the minimum distance to its image is one.",
+    "reviewed_statement_sha256": "76041bd60e01d80d5f168222ab353daed6ff36b38fb1e0e953426180cc245e08",
+    "slug": "idempotent-projection-residual-can-exceed-minimum-l1-distance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An idempotent's residual can exceed its image distance"
+}

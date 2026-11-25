@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteQuantumModels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteQuantumModels",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteQuantumModels.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e8d3bb2339e1c100ec758c9119b278c18ea8b0837843084d4dcc00e3e01a24a4",
+      "theorems": [
+        "l1_and_ds_imported_assumption_separation_certificates"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4452",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24452",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24452"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24452::extends_to::OWE-4452"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Independent 2-torus phases cancel the cross term (sum = 4(a^2+b^2)) while correlated phases keep 4ab; Z[sqrt2] norm -1 and +1 units, a^2 != 2b^2 on Fin 15 (l1_and_ds_imported_assumption_separation_certificates).",
+  "statement_sha256": "98fa7eefd424f52ee96dbfff8f23951527281defe5503eecf0580423638bbf14",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "independent-phase-cross-term-cancellation",
+      "role": "primary",
+      "statement_sha256": "98fa7eefd424f52ee96dbfff8f23951527281defe5503eecf0580423638bbf14",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "independent-phase-cross-term-cancellation",
+      "role": "secondary",
+      "statement_sha256": "98fa7eefd424f52ee96dbfff8f23951527281defe5503eecf0580423638bbf14",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "independent-phase-cross-term-cancellation",
+      "role": "secondary",
+      "statement_sha256": "98fa7eefd424f52ee96dbfff8f23951527281defe5503eecf0580423638bbf14",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Independent phase averaging cancels an explicit cross term that correlated phases retain.",
+    "reviewed_statement_sha256": "98fa7eefd424f52ee96dbfff8f23951527281defe5503eecf0580423638bbf14",
+    "slug": "independent-phase-cross-term-cancellation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Independent 2-torus phases cancel the cross term"
+}

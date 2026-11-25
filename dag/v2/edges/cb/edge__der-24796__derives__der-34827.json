@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-24796::derives::DER-34827",
+  "edge_terms_docs": [],
+  "from_id": "DER-24796",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuses the finite graph owner for subset enumeration and propagation.",
+  "note_sha256": "0442f0f15bd34b9bf2ffed67fcd2a54494acaad23e036e07c8e36373a62efcef",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-34827"
+}

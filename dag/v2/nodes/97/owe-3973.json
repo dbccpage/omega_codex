@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "82e5724d99e522edbe063ea1bf3965c4ff537e326df12efb999a5cedf00bb9fe",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3973",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3973",
+  "incoming_edge_ids": [
+    "EDGE::DER-86::motivates_bridge::OWE-3973",
+    "EDGE::OWE-3000::supplies_terms::OWE-3973"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Legacy reifyUntagged_eq_occurrence does not transfer to the new ladder. Read in dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md (sha256 82e5724d99e5), body. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "166df50e4af89796b6f94d64b0ade54245ce571565271b750a6901598f3d25fe",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "fresh-reification-breaks-legacy-occurrence-identity",
+      "role": "primary",
+      "statement_sha256": "166df50e4af89796b6f94d64b0ade54245ce571565271b750a6901598f3d25fe",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "fresh-reification-breaks-legacy-occurrence-identity",
+      "role": "secondary",
+      "statement_sha256": "166df50e4af89796b6f94d64b0ade54245ce571565271b750a6901598f3d25fe",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "fresh-reification-breaks-legacy-occurrence-identity",
+      "role": "secondary",
+      "statement_sha256": "166df50e4af89796b6f94d64b0ade54245ce571565271b750a6901598f3d25fe",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The newer reification allocates by current carrier length and the legacy step appends its supplied token. The corresponding legacy occurrence equality does not transfer automatically.",
+    "reviewed_statement_sha256": "166df50e4af89796b6f94d64b0ade54245ce571565271b750a6901598f3d25fe",
+    "slug": "fresh-reification-breaks-legacy-occurrence-identity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Legacy reifyUntagged_eq_occurrence does not transfer to the new ladder."
+}

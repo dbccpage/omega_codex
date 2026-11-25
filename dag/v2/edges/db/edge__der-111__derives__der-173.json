@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-111::derives::DER-173",
+  "edge_terms_docs": [],
+  "from_id": "DER-111",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports PhaseMultiplicity and uses weights, mix and sign_pair; quad is mix after a quarter turn of the second amplitude",
+  "note_sha256": "9baa0de78f31bc91122176fc6acf059125de6bf0c6be5b0603b5e05ffcb15ae3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-173"
+}

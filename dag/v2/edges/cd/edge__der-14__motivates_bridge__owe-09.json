@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14::motivates_bridge::OWE-09",
+  "edge_terms_docs": [],
+  "from_id": "DER-14",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "RT-11 non-transitive countermodel shows canonical L1 weights on asymmetric quotients remain owed.",
+  "note_sha256": "38c6482254f33618d3e3d425733c3d8e729d69bf9300d4d81397740e999a654a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-09"
+}

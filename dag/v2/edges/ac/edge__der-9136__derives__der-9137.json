@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9136::derives::DER-9137",
+  "edge_terms_docs": [],
+  "from_id": "DER-9136",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Applies the rational block construction to the resulting list of sector minima.",
+  "note_sha256": "3acbf827300fce83baa979bdde72dd7fd37ee893194680ec88b1dd6e9df7e403",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9137"
+}

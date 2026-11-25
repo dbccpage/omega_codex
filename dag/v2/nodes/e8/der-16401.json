@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/QuotientFactors.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.QuotientFactors",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/QuotientFactors.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d7ceb5913e2b41d8ec4bc183d68875a8788bd41e44e76060a75b98265b8eed47",
+      "theorems": [
+        "invariantFactorMod_pair_exists_iff_component_factors",
+        "invariantFactorMod_exists_iff_invariantCongruentMod",
+        "invariantFactorMod_pair_exists_iff",
+        "localGreenGlobalRed_pair_mod_obstruction_of_witness"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SHORTLIST-3319",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16401",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16401"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16401::derives::DER-16532",
+    "EDGE::DER-16401::derives::DER-16533",
+    "EDGE::DER-16401::extends_to::OWE-3319",
+    "EDGE::DER-16401::extends_to::OWE-3454",
+    "EDGE::DER-16401::extends_to::OWE-3455",
+    "EDGE::DER-16401::extends_to::OWE-3458",
+    "EDGE::DER-16401::extends_to::OWE-3461"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A quotient-valued invariant factors exactly when it is congruent modulo S. Pairing two invariants gives a factor modulo the product setoid exactly when both components factor. A single zero-related pair violating the second setoid relation obstructs the joint factor even when the first descends.",
+  "statement_sha256": "d3fd829bcfd0cb6b12efbb3e576234920f56abe2f7730edc3f7ccd94dcbdfddd",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "single-and-paired-invariant-descent-modulo-setoids",
+      "role": "primary",
+      "statement_sha256": "d3fd829bcfd0cb6b12efbb3e576234920f56abe2f7730edc3f7ccd94dcbdfddd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "single-and-paired-invariant-descent-modulo-setoids",
+      "role": "secondary",
+      "statement_sha256": "d3fd829bcfd0cb6b12efbb3e576234920f56abe2f7730edc3f7ccd94dcbdfddd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The quotient-valued invariant factors on the supplied congruence terms. A paired invariant factors exactly when both components do, and a witness in the failing component obstructs the joint factor.",
+    "reviewed_statement_sha256": "d3fd829bcfd0cb6b12efbb3e576234920f56abe2f7730edc3f7ccd94dcbdfddd",
+    "slug": "single-and-paired-invariant-descent-modulo-setoids",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Invariant and paired descent modulo setoids"
+}

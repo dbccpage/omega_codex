@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-132::motivates_bridge::OWE-28",
+  "edge_terms_docs": [],
+  "from_id": "DER-132",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The holonomy criterion section_iff_loops_fixed carries a constant-roots hypothesis and leaves the statement without it uncarried.",
+  "note_sha256": "1db936e25784d53afefd1b87832ca58a0768ec8e61ab16844dac24f89f46fe58",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-28"
+}

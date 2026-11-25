@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteAlgebra.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteAlgebra",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteAlgebra.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f51a3d4ad4cc949c50dd8df0e5d0cab52fcfe229cac39151043d848b4dc2dd04",
+      "theorems": [
+        "pauli_ground"
+      ]
+    },
+    {
+      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f682a691d018f74de41f5cf0c384da08077a239aa1ef840f6ce1ec079a4688f1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4795",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24795",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24795"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24795::extends_to::OWE-4795"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Stabilizer XX,ZZ,YY: ground energy 1, degeneracy 3; YY=-XX*ZZ.",
+  "statement_sha256": "3ab833087102a2fd5b4b1d300a454cf817122fe75e2d7f9f70b044b78aaad648",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "two-qubit-stabilizer-energy-and-degeneracy",
+      "role": "primary",
+      "statement_sha256": "3ab833087102a2fd5b4b1d300a454cf817122fe75e2d7f9f70b044b78aaad648",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-qubit-stabilizer-energy-and-degeneracy",
+      "role": "secondary",
+      "statement_sha256": "3ab833087102a2fd5b4b1d300a454cf817122fe75e2d7f9f70b044b78aaad648",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite stabilizer fixture gives the recorded energy, degeneracy and signed product relation.",
+    "reviewed_statement_sha256": "3ab833087102a2fd5b4b1d300a454cf817122fe75e2d7f9f70b044b78aaad648",
+    "slug": "two-qubit-stabilizer-energy-and-degeneracy",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Stabilizer XX,ZZ,YY: ground energy 1, degeneracy 3; YY=-XX*ZZ"
+}

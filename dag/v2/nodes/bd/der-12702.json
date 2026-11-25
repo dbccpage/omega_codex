@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "df1561b6742c2d6b2a3cefd1ab1bcdfabce113f7cc8c4fc7928cdd30948ffe9c",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_area_spectrum_six_j.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_area_spectrum_six_j"
+    },
+    {
+      "content_sha256": "dfe2a4ea1ff7acea53db1ec4fe8a52461056e34e45ee71d84d39c0375709fadd",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/six_j.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "516668047c634b815a131f7d8a98b6ad69a64bc1c8380be0da499d04c2de8f62",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ae05e8f75429666549f15bc73c2cf915d433e2abc64d6106779560fa80db2a77",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "SIX-J-EXACT-FIXTURES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "su2_racah_terms"
+  ],
+  "id": "DER-12702",
+  "incoming_edge_ids": [
+    "EDGE::DER-12701::motivates_bridge::DER-12702",
+    "EDGE::OWE-01::supplies_terms::DER-12702",
+    "EDGE::OWE-10703::supplies_terms::DER-12702"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-12702::extends_to::IMG-08"
+  ],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "FINITE_COMPUTATION, Rust only, no Lean. In code/rust/src/checks/checks_g02/src/six_j.rs (new), SU(2) 6j symbols are computed exactly, with spins doubled, by the Racah formula (su2_racah_terms, OWE-10703: the formula is supplied, not derived here from the recoupling of ladder representations): each symbol is kept as a rational Racah sum S times the square root of a rational D, the product of four squared triangle coefficients, so its square and sign are exact; no floats. code/rust/src/checks/checks_g02/tests/test_area_spectrum_six_j.rs checks: the closed form {a b c; 0 c b} = (-1)^(a+b+c)/sqrt((2b+1)(2c+1)) for all admissible a, b, c up to spin 3; the values {1 1 1; 1 1 1} = 1/6 and {1/2 1/2 1; 1/2 1/2 0} = 1/2; all 24 tetrahedral symmetries, exactly, on every admissible symbol with spins up to 3; orthogonality, sum over x of (2x+1)(2p+1){a b x; c d p}{a b x; c d q} = delta_pq, exactly, for all a, b, c, d up to spin 2 (for p different from q the rational factor multiplying the common root is shown to be zero); and that inadmissible triads are refused. Kept as fixtures for TFQM's loop-quantum-gravity targets. Not claimed: a spin-foam amplitude, the Ponzano-Regge asymptotics (which relate 6j symbols to the Regge action of a tetrahedron and need a real host), or any theory of gravity.",
+  "statement_sha256": "c4d7994f245c661970e4f99ce0070f9c93a032a3f34e663585ca13d44946d5a4",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "bounded-su2-six-j-racah-fixtures",
+      "role": "primary",
+      "statement_sha256": "c4d7994f245c661970e4f99ce0070f9c93a032a3f34e663585ca13d44946d5a4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "bounded-su2-six-j-racah-fixtures",
+      "role": "secondary",
+      "statement_sha256": "c4d7994f245c661970e4f99ce0070f9c93a032a3f34e663585ca13d44946d5a4",
+      "system": "MSC2020"
+    },
+    {
+      "code": "6d5b9a32-cad0-4d9f-a837-b0f239f5cdc6",
+      "key": "quantum-gravity",
+      "label": "Quantum gravity",
+      "review_slug": "bounded-su2-six-j-racah-fixtures",
+      "role": "secondary",
+      "statement_sha256": "c4d7994f245c661970e4f99ce0070f9c93a032a3f34e663585ca13d44946d5a4",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied Racah formula evaluates doubled spins as a rational times a square root. The zero-entry and symmetry sweeps reach spin three and the orthogonality sweep reaches spin two. Recoupling remains the separate OWE-10703 obligation.",
+    "reviewed_statement_sha256": "c4d7994f245c661970e4f99ce0070f9c93a032a3f34e663585ca13d44946d5a4",
+    "slug": "bounded-su2-six-j-racah-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact SU(2) 6j symbols as finite fixtures: closed form at a zero entry, all 24 tetrahedral symmetries and orthogonality, checked exactly as a rational times a square root"
+}

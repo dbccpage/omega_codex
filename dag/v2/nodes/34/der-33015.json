@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/SourceChecks.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.SourceChecks",
+      "receipt_path": "dag/derivations/integration/grade2_agent3/SourceChecks.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "92616ea76d19fe51f0541c52c22cb5efb0d01362426bf9f850afb8b61bb3407b",
+      "theorems": [
+        "tao_spectrum",
+        "two_circulant_spectrum"
+      ]
+    },
+    {
+      "bound_sha256": "3bd3287a1706cebe53f8e4dee901aa0d0301e577de5b8084a5a2051e424c456d",
+      "crate": "omega_mub",
+      "file": "code/rust/tests/mub/test_target_3_normalized_triples.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:mub_normalized_triples"
+    },
+    {
+      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent3/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7943d902007ae760af1851d258b7ebc944d6e3db43f4c6836928ab3d9474c164",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "G2-A3-4825",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-33015",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-33015"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-33015::extends_to::OWE-4825"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Enumerate the 225 rectangles using increasing row and column pairs. At exponents (0,8,16) modulo 24 Tao has counts (45,93,87). For the labelled two-circulant fixture the counts at (0,6,12,18) are (30,60,75,60). Thus 75 belongs to −1. Reversing the orientation would exchange conjugate bins. These are results for two explicit matrices.",
+  "statement_sha256": "3a2642afb6920e75bb67addfd2fc192f764a9353b07478c3ea899ea2af542c5e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "labelled-tao-and-two-circulant-rectangle-exponent-spectra",
+      "role": "primary",
+      "statement_sha256": "3a2642afb6920e75bb67addfd2fc192f764a9353b07478c3ea899ea2af542c5e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "labelled-tao-and-two-circulant-rectangle-exponent-spectra",
+      "role": "secondary",
+      "statement_sha256": "3a2642afb6920e75bb67addfd2fc192f764a9353b07478c3ea899ea2af542c5e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The fixed orientation counts 225 rectangles for each matrix. In the two-circulant data the bin of size 75 belongs to minus one.",
+    "reviewed_statement_sha256": "3a2642afb6920e75bb67addfd2fc192f764a9353b07478c3ea899ea2af542c5e",
+    "slug": "labelled-tao-and-two-circulant-rectangle-exponent-spectra",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Oriented cross-ratio spectra"
+}

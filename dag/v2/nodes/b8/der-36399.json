@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Remainder.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Remainder",
+      "receipt_path": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d",
+      "theorems": [
+        "literal_scorer_calls"
+      ]
+    },
+    {
+      "bound_sha256": "5460851b9982becf8e3e8140ad1c1b81490fd0085f5fb550f16f380591afd01e",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_remainder.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_agent_four_remainder"
+    },
+    {
+      "content_sha256": "0f9bcc5054719a028f0a162c08007a24745da6c5e3f63e3866c8f939b967686a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "42090bd41137012364b21ba29fc3e40a547a0c2c07c2c2b2e11f5d501e838fba",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3901af7a86d31fbba9b76ee7a37d56737efc2d93a5030aee5898fbfc531d78c1",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/replay.py",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d6939c0375e893adcb86df796e0d46741d7f059f06dfec96e50cd8ab424c7286",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/source_excerpts.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "A4-REMAINDER-6399",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36399",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-36399"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36399::extends_to::OWE-6399"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The pinned run_self_test supplies literal arguments to H1 through H13 and packs their verdicts into the report. Its first two controls include accuracies 0.40 and 0.65 and stages 1, 3, 5 and 8. The separate H0 path consumes a gate receipt. The H1–H13 self-test establishes evaluator plumbing only.",
+  "statement_sha256": "6675f61ab24bde3172c0b20d1d5686cfdcf53ef43ec3964b048dac47e18895e5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "evaluator-self-test-uses-literal-controls",
+      "role": "primary",
+      "statement_sha256": "6675f61ab24bde3172c0b20d1d5686cfdcf53ef43ec3964b048dac47e18895e5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The pinned calls supply literal fixture values to evaluators H1 through H13. The separate H0 path consumes the specified gate receipt.",
+    "reviewed_statement_sha256": "6675f61ab24bde3172c0b20d1d5686cfdcf53ef43ec3964b048dac47e18895e5",
+    "slug": "evaluator-self-test-uses-literal-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Literal controls in the evaluator self-test"
+}

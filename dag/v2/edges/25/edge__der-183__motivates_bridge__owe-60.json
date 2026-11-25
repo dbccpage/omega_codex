@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-183::motivates_bridge::OWE-60",
+  "edge_terms_docs": [],
+  "from_id": "DER-183",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the reversible embedding is a self-inverse bijection; unitarity is a further step.",
+  "note_sha256": "2c9fd01bbb43fa82655af272960d65eb486181793881cb296d5c45666431d6fb",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-60"
+}

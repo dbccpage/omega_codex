@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/PresentationObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.PresentationObligations",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/PresentationObligations.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6b6c4713f09717f311678d30337c6a7fcad95bb6b024a55330cd012816f1ce14",
+      "theorems": [
+        "validResponse_rename"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SHORTLIST-3330",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16409",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16409"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16409::extends_to::OWE-3330"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a domain renaming of size n, assume in-range instance arguments, ordered in-range requirements and in-range queried indices. The padded item renaming is valid at the renamed pair exactly when the original response is valid.",
+  "statement_sha256": "27665705bcecfd7fe2a622e4af2479bdb9f0a5ca74b4ee2a13f25ee7f74b3fed",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "response-validity-under-renaming",
+      "role": "primary",
+      "statement_sha256": "27665705bcecfd7fe2a622e4af2479bdb9f0a5ca74b4ee2a13f25ee7f74b3fed",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "response-validity-under-renaming",
+      "role": "secondary",
+      "statement_sha256": "27665705bcecfd7fe2a622e4af2479bdb9f0a5ca74b4ee2a13f25ee7f74b3fed",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Under the listed in-range conditions, padding and renaming preserve and reflect validity.",
+    "reviewed_statement_sha256": "27665705bcecfd7fe2a622e4af2479bdb9f0a5ca74b4ee2a13f25ee7f74b3fed",
+    "slug": "response-validity-under-renaming",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Renaming preserves and reflects response validity"
+}

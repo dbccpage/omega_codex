@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-31::derives::DER-32",
+  "edge_terms_docs": [],
+  "from_id": "DER-31",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "GenesisConstruction imports GenerativeHistoryCompression and specializes TransitionSystem and Path to multi-event replay and literal root construction.",
+  "note_sha256": "3bea648085ffa1178eec4f4998c8ac776df073841994b96a68127c00d530ee83",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-32"
+}

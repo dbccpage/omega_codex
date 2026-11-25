@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "52d9421d3cb40e024d1c930f054c4c71903b1499b3325042d8a7ef04e508e26d",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-growth-demand.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4930",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4930",
+  "incoming_edge_ids": [
+    "EDGE::DER-17108::extends_to::OWE-4930",
+    "EDGE::DER-189::motivates_bridge::OWE-4930",
+    "EDGE::OWE-3000::supplies_terms::OWE-4930"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17108. Recovered claim (low value): Two demand policies (halt vs separate-all) differ on the same two-datum regime. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-growth-demand.md (sha256 52d9421d3cb4), row GenesisDemandPolicy. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a05188136397f8b5304effebb300bb28955a0f1a57be1b751581b48e916313fa",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "halt-and-separate-all-demand-policy-countermodel",
+      "role": "primary",
+      "statement_sha256": "a05188136397f8b5304effebb300bb28955a0f1a57be1b751581b48e916313fa",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "halt-and-separate-all-demand-policy-countermodel",
+      "role": "secondary",
+      "statement_sha256": "a05188136397f8b5304effebb300bb28955a0f1a57be1b751581b48e916313fa",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two supplied policies give different demands on one two-datum regime.",
+    "reviewed_statement_sha256": "a05188136397f8b5304effebb300bb28955a0f1a57be1b751581b48e916313fa",
+    "slug": "halt-and-separate-all-demand-policy-countermodel",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two demand policies (halt vs separate-all) differ on the same two-datum regime."
+}

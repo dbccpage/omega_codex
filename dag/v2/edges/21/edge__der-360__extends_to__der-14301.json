@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-360::extends_to::DER-14301",
+  "edge_terms_docs": [],
+  "from_id": "DER-360",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Generalizes heterogeneous crossing to functorial carrier, readout, and NonZeroPair transport along arbitrary WPath A B.",
+  "note_sha256": "ff3b819dd68e81d4b928f6269bebe63a50159cbc8b374138fbfa029aab439687",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14301"
+}

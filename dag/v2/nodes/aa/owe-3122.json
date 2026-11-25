@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3122",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3122",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3122",
+    "EDGE::OWE-61::motivates_bridge::OWE-3122"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): (a) For rational Bloch vectors and rational rotations R (R^T R = I), noisy steps r -> (1-p) R r give sqDist(run r, run s) = prod (1-p_i)^2 * sqDist(r, s), at most ((1-p)^2)^t sqDist(r,s) when every p_i in [p,1]; (b) (v.sigma)^2 = (v.v) I for rational v as 2x2 Gaussian-rational matrices; (c) scalar decay (1-p)^t <= 1/(1+pt) for 0 <= p <= 1, and t >= (1/delta - 1)/p gives (1-p)^t <= delta. Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-1.map.json as genesis_computation-1/qcv-rational-bloch-decay; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5343c50d344ea2bda2859ec35e1634ecbea74b7383ffc9ee87529ab70bea77eb",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "rational-bloch-distance-decay-under-rotations-and-noise",
+      "role": "primary",
+      "statement_sha256": "5343c50d344ea2bda2859ec35e1634ecbea74b7383ffc9ee87529ab70bea77eb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-bloch-distance-decay-under-rotations-and-noise",
+      "role": "secondary",
+      "statement_sha256": "5343c50d344ea2bda2859ec35e1634ecbea74b7383ffc9ee87529ab70bea77eb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "rational-bloch-distance-decay-under-rotations-and-noise",
+      "role": "secondary",
+      "statement_sha256": "5343c50d344ea2bda2859ec35e1634ecbea74b7383ffc9ee87529ab70bea77eb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each orthogonal step scales squared distance by the squared damping factor. The uniform lower bound on noise gives a separate scalar decay estimate.",
+    "reviewed_statement_sha256": "5343c50d344ea2bda2859ec35e1634ecbea74b7383ffc9ee87529ab70bea77eb",
+    "slug": "rational-bloch-distance-decay-under-rotations-and-noise",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "(a) For rational Bloch vectors and rational rotations R (R^T R = I), noisy steps r -> (1-p) R r give …"
+}

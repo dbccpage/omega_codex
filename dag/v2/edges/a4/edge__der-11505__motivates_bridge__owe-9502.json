@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11505::motivates_bridge::OWE-9502",
+  "edge_terms_docs": [],
+  "from_id": "DER-11505",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The classification beyond p = 5 stays owed beside the complete p = 5 census of DER-11505.",
+  "note_sha256": "996aea82d4b55f03305ef6f491772ae0e8355bb95b30bf3f28710e5bd1b8664d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-9502"
+}

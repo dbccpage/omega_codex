@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteProductObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteProductObligations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteProductObligations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9591dfb44a67cc05b432f088c54841aa76f2aba106455576591bded725898fd3",
+      "theorems": [
+        "supplied_labels_iff"
+      ]
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7e301af9cfbcd197dc5a4a09663688ddaee1539100ca3286345d9e89dc9f5f9b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4259",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24259",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24259"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24259::extends_to::OWE-4259"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For every edge assignment and supplied labelling, all network residual bits vanish if and only if the labelling fits the assignment.",
+  "statement_sha256": "bd17161d7b71efcd1b84b0ae523026082ed2e5e0db423b7e962ad19481fd04bc",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q06",
+      "key": "circuit-complexity",
+      "label": "Networks and circuits as models of computation; circuit complexity",
+      "review_slug": "zero-circuit-residuals-characterize-fitting-vertex-labels",
+      "role": "primary",
+      "statement_sha256": "bd17161d7b71efcd1b84b0ae523026082ed2e5e0db423b7e962ad19481fd04bc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "zero-circuit-residuals-characterize-fitting-vertex-labels",
+      "role": "secondary",
+      "statement_sha256": "bd17161d7b71efcd1b84b0ae523026082ed2e5e0db423b7e962ad19481fd04bc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied vertex labelling fits exactly when all rendered edge residuals vanish.",
+    "reviewed_statement_sha256": "bd17161d7b71efcd1b84b0ae523026082ed2e5e0db423b7e962ad19481fd04bc",
+    "slug": "zero-circuit-residuals-characterize-fitting-vertex-labels",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Zero residuals characterize fitting labels"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-95::derives::DER-503",
+  "edge_terms_docs": [],
+  "from_id": "DER-95",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports WitnessedDifference.ObstructionReadings and uses clearedRev, costA, givenA, Reach17.toReachAll and fewest_depends_on_listing.",
+  "note_sha256": "7e8491a461f81c72715b4cd9e12dc1957eb606d88b0a0dbf0ba537fbe10e794e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-503"
+}

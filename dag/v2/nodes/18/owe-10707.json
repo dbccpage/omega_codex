@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6bc11df8a0d3a33b65c544a2ef7c92469968fe1f9f4e1e9d04f8f3b3a093e97f",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ae05e8f75429666549f15bc73c2cf915d433e2abc64d6106779560fa80db2a77",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/gravity/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0f08f5c475b2fb30d3710130b3380753cbbe6e149621573fc928367079fd61e4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14700_relativity_stage7.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "RULER-PRESENTATION-TERMS",
+  "defines_terms": [
+    "ruler_presentation_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10707",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::OWE-10707"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10707::supplies_terms::DER-12703",
+    "EDGE::OWE-10707::supplies_terms::DER-12710",
+    "EDGE::OWE-10707::supplies_terms::DER-14701",
+    "EDGE::OWE-10707::supplies_terms::DER-16576"
+  ],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: Priced as NEEDED by DER-14701 (WitnessedDifference.NonabelianCurvatureShadow): relaxing shared site relabelling c(sigma x, sigma u) to independent source/target relabellings (id, z5PermInt) trivializes k * x * z5PermInt u and its plaq readout back to k * x * u (independent_end_relabel_trivializes_z5Witness), whereas 0/120 shared permutations on Fin 5 trivialize plaq of z5Witness modulo 5 across nonzero k, q (shared_end_relabel_cannot_trivialize_z5Witness), retiring ruler_presentation_terms as NEEDED DER-14701. DER-12703 takes as terms that the permitted presentation changes of a step cost are one relabelling of the sites acting on both ends, onsite terms on each end, and a constant. Owed: say from what the step is (a map from a space to itself, not between two spaces) why one relabelling must act on both ends, and whether diagonal gauge and onsite factors that change the dynamics (PR #293 separates these) are rightly merged here at the level of the readout.",
+  "statement_sha256": "aa0b13eb4db469003e2b947b6c901918a523eb19bfbbd88605f9eb2bc96790dd",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "shared-site-relabeling-of-step-costs",
+      "role": "primary",
+      "statement_sha256": "aa0b13eb4db469003e2b947b6c901918a523eb19bfbbd88605f9eb2bc96790dd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "37",
+      "key": "dynamical-systems",
+      "label": "Dynamical systems and ergodic theory",
+      "review_slug": "shared-site-relabeling-of-step-costs",
+      "role": "secondary",
+      "statement_sha256": "aa0b13eb4db469003e2b947b6c901918a523eb19bfbbd88605f9eb2bc96790dd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "shared-site-relabeling-of-step-costs",
+      "role": "secondary",
+      "statement_sha256": "aa0b13eb4db469003e2b947b6c901918a523eb19bfbbd88605f9eb2bc96790dd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The plaquette test distinguishes shared relabelling from independent endpoint permutations. The compatibility of this rule with dynamics remains open.",
+    "reviewed_statement_sha256": "aa0b13eb4db469003e2b947b6c901918a523eb19bfbbd88605f9eb2bc96790dd",
+    "slug": "shared-site-relabeling-of-step-costs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ruler presentation terms: one site relabelling on both ends of a step, onsite terms and a constant are the only changes that keep the dynamics the same"
+}

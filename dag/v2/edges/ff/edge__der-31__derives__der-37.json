@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-31::derives::DER-37",
+  "edge_terms_docs": [],
+  "from_id": "DER-31",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Typed transition history preservation specializes to execute nativeFormulaStep = execute sourceStep.",
+  "note_sha256": "1678eed3d6739c67ae154ba5f3023f13c9064e6670d1219c5aa533a8481917d6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-37"
+}

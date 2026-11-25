@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6366",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6366",
+  "incoming_edge_ids": [
+    "EDGE::DER-26366::extends_to::OWE-6366",
+    "EDGE::OWE-3000::supplies_terms::OWE-6366"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-26366. Recovered claim (low value): Catalog ids [18,4] S3xC3, [32,21] C8xC4, [32,45] C4xC4xC2, [64,182] C4^3 do not match SmallGroups numbering (GAP: [18,3], [32,3], [32,21], [64,55]); tables match names. Legacy source: workflows/tasks/certified_challenges/c044_finite_group_identification/catalog/small_groups_catalog.json. Listed in the legacy claim map legacy_2026-11-10/PFP-48.map.json as PFP-48/group-catalog-ids; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "098d3715d1564e16fdb2b00d8c70cd4ac9a29ac12a35e342b953aeb8ee31d203",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "four-group-table-product-laws-and-catalogue-identifiers",
+      "role": "primary",
+      "statement_sha256": "098d3715d1564e16fdb2b00d8c70cd4ac9a29ac12a35e342b953aeb8ee31d203",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "four-group-table-product-laws-and-catalogue-identifiers",
+      "role": "secondary",
+      "statement_sha256": "098d3715d1564e16fdb2b00d8c70cd4ac9a29ac12a35e342b953aeb8ee31d203",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-26366",
+      "edge_note_sha256": "4f3c33d7681b458a49536f50ca07f6441888f27cf1c5c13d74ef86daf0299c5a",
+      "statement_sha256": "df40f63f71508ac59a2f732f52c229c60fcce6aaf72344ac2b503eedde9244bf"
+    },
+    "rationale": "The four product laws reproduce the tables. The reported regular-permutation group identifiers differ from the identifiers printed with the tables.",
+    "reviewed_statement_sha256": "098d3715d1564e16fdb2b00d8c70cd4ac9a29ac12a35e342b953aeb8ee31d203",
+    "slug": "four-group-table-product-laws-and-catalogue-identifiers",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Catalog ids [18,4] S3xC3, [32,21] C8xC4, [32,45] C4xC4xC2, [64,182] C4^3 do not match SmallGroups …"
+}

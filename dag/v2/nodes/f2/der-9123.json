@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/ConstructiveOrderedField.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ConstructiveOrderedField",
+      "receipt_path": "dag/derivations/09_information/der_9123/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
+      "theorems": [
+        "le_of_not_le",
+        "lt_of_not_le",
+        "le_of_not_lt",
+        "lt_of_le_of_ne",
+        "not_lt_of_le",
+        "mul_nonneg",
+        "sub_mul",
+        "mul_sub",
+        "mul_le_right",
+        "mul_le_left",
+        "mul_nonpos_of_nonneg_of_nonpos",
+        "mul_nonpos_of_nonpos_of_nonneg",
+        "mul_nonneg_of_nonpos_of_nonpos",
+        "inv_pos",
+        "sub_add_sub_cancel",
+        "add_sub_add",
+        "product_sub",
+        "product_error",
+        "quotient_add",
+        "quotient_product_sub",
+        "sub_nonpos",
+        "neg_lt_neg"
+      ]
+    },
+    {
+      "bound_sha256": "c46c9ef04c731103f265fc885ca8b20910929c2024ae65604533d36a7587a462",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_constructive_ordered_field.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_constructive_ordered_field.json",
+      "role": "rust_check",
+      "target": "test:test_constructive_ordered_field"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "35ead906b0bd856fe6dcc2f64076d941d14fc5f459e819ec868d20ceb28df34d",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9123_constructive_ordered_field.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9714713c3e9614858887d723290c05c9fd1a897d702736bcbe682a5d6780eefa",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9123/evidence/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "aef060954ca76554437ff98127ceb2034995db1ad006c38abc956016c3a69774",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9123/evidence/validation.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "CONSTRUCTIVE-ORDERED-FIELD-SUPPORT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9123",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9123"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9123::derives::DER-15000",
+    "EDGE::DER-9123::derives::DER-15001",
+    "EDGE::DER-9123::derives::DER-15002",
+    "EDGE::DER-9123::derives::DER-9125",
+    "EDGE::DER-9123::derives::DER-9128",
+    "EDGE::DER-9123::derives::DER-9129"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Under a supplied Lean core linearly ordered field with explicit decidable comparison, 22 theorems establish constructive order conversions, signs of products and inverses, multiplication monotonicity, subtraction identities and exact product-difference quotient decompositions. Six named instances derive equality and strict-order decisions plus associative and commutative operations from those same assumptions. All 28 declarations exclude Classical.choice and sorryAx; actual logical axioms are at most propext and Quot.sound. Independent exact Rust checks cover 49 pairs, 343 triples, 2401 quadruples and 16807 quotient cases over seven rational inputs, including zero and negative boundary controls. Twenty-two altered theorem statements are checked for Lean rejection with a compiling original. This is generic host support motivated by LGGR Volume I F2, not yet a derivative, an interior-optimum theorem, an inhabited rational field adapter, or a construction of the real numbers. The field and its order laws are quantified supplied data, not derived from the initial mark. Quotient identities include zero denominators under the field inverse-zero convention and do not cancel division by zero. F2 remains incomplete; no LGGR deletion is enabled.",
+  "statement_sha256": "8866fcff94b20b57058f1de1630448747e5ee4a60eb067034de034736021ea1a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "ordered-field-arithmetic-with-constructive-comparison",
+      "role": "primary",
+      "statement_sha256": "8866fcff94b20b57058f1de1630448747e5ee4a60eb067034de034736021ea1a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "ordered-field-arithmetic-with-constructive-comparison",
+      "role": "secondary",
+      "statement_sha256": "8866fcff94b20b57058f1de1630448747e5ee4a60eb067034de034736021ea1a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A supplied linearly ordered field and explicit comparison support sign, order and exact product-difference identities. Quotient formulas use the total inverse convention.",
+    "reviewed_statement_sha256": "8866fcff94b20b57058f1de1630448747e5ee4a60eb067034de034736021ea1a",
+    "slug": "ordered-field-arithmetic-with-constructive-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Constructive ordered-field support: explicit comparison and exact product differences"
+}

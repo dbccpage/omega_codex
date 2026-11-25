@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10556::extends_to::DER-10588",
+  "edge_terms_docs": [],
+  "from_id": "DER-10556",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the planner theorems beside the prefix-budget numerals at DER-10556.",
+  "note_sha256": "4f5f700b94031b3f9210018d29d310a0088adcf15afb1ba0b3c2e7fc09865b7c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10588"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-809::derives::DER-810",
+  "edge_terms_docs": [],
+  "from_id": "DER-809",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The PR and Specker instances use the cover and overlap model.",
+  "note_sha256": "160a11e08f32b066eafaa671f2e74f795fdae9f1eacbec7b4c7d7d6f7a811967",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-810"
+}

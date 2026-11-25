@@ -14,6 +14,7 @@ from ..rop import AtlasErrorCode, Err, Ok, Refusal, Result
 TOKEN_ESTIMATE_METHOD = "max_words_x1.35_and_utf8_bytes_div4"
 
 _CLAIM_RE = re.compile(r"^(DER|OWE|TFQ|IMG)[-_]([0-9]{1,5})$", re.IGNORECASE)
+_DAG_NODE_ID_RE = re.compile(r"^[A-Z][A-Z0-9_]*-[A-Za-z0-9_-]+$")
 _SNAPSHOT_RE = re.compile(r"^[0-9a-fA-F]{4,40}$")
 _SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 
@@ -83,6 +84,38 @@ class ClaimId:
                 )
             )
         return cls.from_parts(match.group(1), match.group(2))
+
+
+@dataclass(frozen=True)
+class DagNodeId:
+    """Domain-agnostic DAG v2 node identifier (e.g., DER-52, SYS-01, MED-12, THE-03)."""
+
+    value: str
+
+    def __eq__(self, other: object) -> bool:
+        if type(self) is not type(other):
+            return False
+        return self.value == other.value
+
+    def __hash__(self) -> int:
+        return hash((DagNodeId, self.value))
+
+    def __str__(self) -> str:
+        return self.value
+
+    @classmethod
+    def parse(cls, raw: str) -> Result["DagNodeId", Refusal]:
+        if not isinstance(raw, str):
+            return Err(Refusal(AtlasErrorCode.INVALID_IDENTIFIER, "DAG v2 node identifier must be a string"))
+        cleaned = raw.strip()
+        if not _DAG_NODE_ID_RE.fullmatch(cleaned):
+            return Err(
+                Refusal(
+                    AtlasErrorCode.INVALID_IDENTIFIER,
+                    f"Invalid DAG v2 node identifier {raw!r}: expected ^[A-Z][A-Z0-9_]*-[A-Za-z0-9_-]+$",
+                )
+            )
+        return Ok(cls(value=cleaned))
 
 
 @dataclass(frozen=True)

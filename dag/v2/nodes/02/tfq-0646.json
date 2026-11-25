@@ -1,0 +1,144 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/LocalObservationCompletion.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.LocalObservationCompletion",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_observation_completion_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "60e65899d16c3e711d33e218b50a03b9c014c82a93b42c701884d3e26395ee91",
+      "theorems": [
+        "decoder_iff",
+        "concrete_binary_decoder",
+        "blind_observer_collision",
+        "abs_le_iff",
+        "abs_triangle",
+        "local_readout_bound",
+        "conditioning_bound",
+        "common_report_error",
+        "triangle_circulation_invariant",
+        "corrected_triangle_gradient",
+        "actual_exchange_product",
+        "six_negative_hops_do_not_exchange"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/local_observation.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00701d50dbcaf4521156bd9056cef88f9ec49d186f8c9f87269ae866a0ffcad7",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0646_wdp_gb21_local_observation_completion_blind_collision.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1a3c126df543508a6bbb030f211805abc5cdb4191e6bf4ab1e79d3be1e030cc3",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/local_observation.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-GB21-LOCAL-OBSERVATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0646",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0646",
+    "EDGE::TFQ-0645::derives::TFQ-0646"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0647"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0645"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/local_observation.rs",
+    "stage": "06_wdp",
+    "uuid": "f83790e3-ffe1-5a7e-be51-843b5f8776ec"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0646::derives::TFQ-0647"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb21 local observation completion blind collision formalizes exact relations verified by Lean theorems decoder_iff, blind_observer_collision over declared finite carriers.",
+  "statement_sha256": "ac9d3751bb66b1611e57615520c35d6b358c39f08675461d4a30b679ea2f7025",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "local-decoder-fibre-test-and-blind-observer-collision",
+      "role": "primary",
+      "statement_sha256": "ac9d3751bb66b1611e57615520c35d6b358c39f08675461d4a30b679ea2f7025",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "local-decoder-fibre-test-and-blind-observer-collision",
+      "role": "secondary",
+      "statement_sha256": "ac9d3751bb66b1611e57615520c35d6b358c39f08675461d4a30b679ea2f7025",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The exact decoder criterion is fibre constancy. The binary example separates decoder construction from the blind collision, with additional stated error controls.",
+    "reviewed_statement_sha256": "ac9d3751bb66b1611e57615520c35d6b358c39f08675461d4a30b679ea2f7025",
+    "slug": "local-decoder-fibre-test-and-blind-observer-collision",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb21 Local Observation Completion Blind Collision"
+}

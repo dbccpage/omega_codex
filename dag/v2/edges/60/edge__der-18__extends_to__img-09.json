@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-18::extends_to::IMG-09",
+  "edge_terms_docs": [],
+  "from_id": "DER-18",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Strict measure no-return extends to thermodynamic irreversibility.",
+  "note_sha256": "8973968fafa01aaf86634766c51007f264a1bd23f2219bc170807bad009c4bd2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-09"
+}

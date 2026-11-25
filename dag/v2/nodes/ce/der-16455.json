@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/CategoryWitnesses.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.CategoryWitnesses",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/CategoryWitnesses.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5aa4fe28c6876b72c44fd3b87d2f67c60a24f7021a5dd9579529552a597b6cdb",
+      "theorems": [
+        "whisker_exchange"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "QUEUE-PROOF-3372",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16455",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16455"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16455::extends_to::OWE-3372"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In a strict 2-category, the two orders of whiskering agree by interchange.",
+  "statement_sha256": "a86e4326fb15979f779cd5838db84a3aecd58853844225f5890f26f83e9988e7",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "strict-whiskering-interchange",
+      "role": "primary",
+      "statement_sha256": "a86e4326fb15979f779cd5838db84a3aecd58853844225f5890f26f83e9988e7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "strict-whiskering-interchange",
+      "role": "secondary",
+      "statement_sha256": "a86e4326fb15979f779cd5838db84a3aecd58853844225f5890f26f83e9988e7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Strict interchange gives the stated equality of two orders of whiskering.",
+    "reviewed_statement_sha256": "a86e4326fb15979f779cd5838db84a3aecd58853844225f5890f26f83e9988e7",
+    "slug": "strict-whiskering-interchange",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Whiskering exchange in a strict 2-category"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-72::derives::DER-136",
+  "edge_terms_docs": [],
+  "from_id": "DER-72",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses WdpBatch10 Stake, IsFirstDemandIndex, successor_first_demand_not_inert, demandAtPairBool, unarySeparatedBool_false_of_no_insts through RungIso.",
+  "note_sha256": "ec20f06211f48db93b9efe0654d1c0daa4260c946401d09ec784e59b8a022f86",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-136"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-102::derives::DER-802",
+  "edge_terms_docs": [],
+  "from_id": "DER-102",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The rebuild recovers the earlier pointed-initial comparison and its Boolean object.",
+  "note_sha256": "d15b0450b6d9c9eca09833e297a8859b7373127a74a140bd1423f93917cd1b84",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-802"
+}

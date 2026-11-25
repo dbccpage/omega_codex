@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteTable.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteTable",
+      "receipt_path": "dag/derivations/integration/next_thousand/FiniteTable.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "35edc9b6093dce807105f4a0a48effec99e02d87948c48c9f7573d6a3bb70a74",
+      "theorems": [
+        "finite_table_dichotomy",
+        "collision_excludes_decoder"
+      ]
+    },
+    {
+      "content_sha256": "484d7f9417aaed029f380066d4686ec69af7ccb7ec93e90971227e90e943393a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "FINITE-RECOVERY-16600",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16600",
+  "incoming_edge_ids": [
+    "EDGE::DER-16002::derives::DER-16600",
+    "EDGE::OWE-01::supplies_terms::DER-16600"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16600::extends_to::OWE-8108"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-O01"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Given an exhaustive list of inputs and decidable equality on report and answer values, inspecting ordered pairs either returns a lookup decoder correct on every input or returns two inputs with equal reports and unequal answers. Such a pair rules out every decoder.",
+  "statement_sha256": "5a6120d81c096b7a732c252022ae053fdbaf488213ca8e8a4544d8dbfadd7689",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "finite-table-decoder-or-collision",
+      "role": "primary",
+      "statement_sha256": "5a6120d81c096b7a732c252022ae053fdbaf488213ca8e8a4544d8dbfadd7689",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-table-decoder-or-collision",
+      "role": "secondary",
+      "statement_sha256": "5a6120d81c096b7a732c252022ae053fdbaf488213ca8e8a4544d8dbfadd7689",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An exhaustive list and decidable equality give a constructive pair search. It returns a correct lookup decoder or a report collision with distinct answers, which excludes every decoder.",
+    "reviewed_statement_sha256": "5a6120d81c096b7a732c252022ae053fdbaf488213ca8e8a4544d8dbfadd7689",
+    "slug": "finite-table-decoder-or-collision",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Constructive finite-table decoder or colliding pair"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15022::derives::DER-16577",
+  "edge_terms_docs": [],
+  "from_id": "DER-15022",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses ResidueRefinement report extension laws.",
+  "note_sha256": "7479d8134a0f21ee0f795b65183e7a67e42371270cb291e0d7058ce1aef656f2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16577"
+}

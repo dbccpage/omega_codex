@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12305::motivates_bridge::OWE-10308",
+  "edge_terms_docs": [],
+  "from_id": "DER-12305",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Cross ratios do not depend on w, but ratio-only observation is not forced.",
+  "note_sha256": "1650ce000a15f7f7c259c1a8ef9f4244190b1a927cd8aa0a563dd75a16d74b38",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10308"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::IMG-01::extends_to::IMG-08",
+  "edge_terms_docs": [],
+  "from_id": "IMG-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Simplicial 2-face holonomy and deficit angles extend to 3D/4D Regge gravity.",
+  "note_sha256": "da842027a3daff860f0082fddf947d0634b589aad4269161c04bb233db37d12a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-08"
+}

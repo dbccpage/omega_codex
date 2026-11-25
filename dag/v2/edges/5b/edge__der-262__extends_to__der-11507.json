@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-262::extends_to::DER-11507",
+  "edge_terms_docs": [],
+  "from_id": "DER-262",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-262 gives the Gaussian half steps of the toggle over Q(i); DER-11507 gives the exact unitary step for any self-adjoint generator once the stated inverse is held.",
+  "note_sha256": "cb6b1c3e9076991910c0351c6a0d6392de33f071d96b280fa96ba6e6c5707770",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11507"
+}

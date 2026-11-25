@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-192",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-192 names S0_lean_core_host, provided by OWE-01.",
+  "note_sha256": "32daecb68aa6aa08e86bb9af80a9b6c4eee4c0059138c4b63cd2f1d670b50bf1",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-192"
+}

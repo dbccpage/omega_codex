@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9140::derives::DER-9167",
+  "edge_terms_docs": [],
+  "from_id": "DER-9140",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuses tagged poles, the fresh filling and the within-occurrence equality theorem.",
+  "note_sha256": "87988f59d9b74d888de2e91ea5cc7fe4535f49fb295c818e32de9531dc2c1d9c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9167"
+}

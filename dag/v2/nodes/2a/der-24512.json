@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/HigherCategories.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.HigherCategories",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "03610f95c1947683ec574897c8e5acf845cbbe17a72f85a3a1d2564c1ebe58f1",
+      "theorems": [
+        "eqToIso2_refl"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "670e4493baa6345a265ec54a489e096b6839d070a773c7c16e8d120811fbc271",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/TwoCategory.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4512",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24512",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24512"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24512::extends_to::OWE-4512"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "eqToIso2 of rfl is the identity 2-isomorphism (eqToIso2_refl).",
+  "statement_sha256": "958cca1cc765623693f65ebe4d9e048ac6b41d8317589e58a0a834d246e5fe20",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "reflexive-equality-two-isomorphism",
+      "role": "primary",
+      "statement_sha256": "958cca1cc765623693f65ebe4d9e048ac6b41d8317589e58a0a834d246e5fe20",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The identity 2-isomorphism is the reflexive instance of eqToIso2.",
+    "reviewed_statement_sha256": "958cca1cc765623693f65ebe4d9e048ac6b41d8317589e58a0a834d246e5fe20",
+    "slug": "reflexive-equality-two-isomorphism",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "eqToIso2 of rfl is the identity 2-isomorphism (eqToIso2_refl)."
+}

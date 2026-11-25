@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/StackTransfers.lean",
+      "kind": "lean_decl",
+      "module": "Computation.StackTransfers",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/StackTransfers.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "939cf3a8a1004ec8c24c1a4398dc59e31010dd81fdb11bd5c43ae097993c2c45",
+      "theorems": [
+        "push_at",
+        "read_at",
+        "seq_done",
+        "transfer_done"
+      ]
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "STACKTRANSFERS",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16234",
+  "incoming_edge_ids": [
+    "EDGE::DER-16232::derives::DER-16234",
+    "EDGE::OWE-01::supplies_terms::DER-16234"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16234::derives::DER-16235",
+    "EDGE::DER-16234::derives::DER-16237"
+  ],
+  "research_map_refs": [
+    "N01",
+    "N24"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Finite stack routines reverse a source onto a destination and can double its bits during transfer. Their trace contracts preserve the caller frame and bound the instruction count.",
+  "statement_sha256": "12b17de534d07a049820f123b2c34fc735b1d0eb31cd857d7974935b4522f785",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "bounded-binary-stack-transfer-and-copy-routines",
+      "role": "primary",
+      "statement_sha256": "12b17de534d07a049820f123b2c34fc735b1d0eb31cd857d7974935b4522f785",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "bounded-binary-stack-transfer-and-copy-routines",
+      "role": "secondary",
+      "statement_sha256": "12b17de534d07a049820f123b2c34fc735b1d0eb31cd857d7974935b4522f785",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two finite transfer routines have explicit count bounds and preserve the declared caller frame.",
+    "reviewed_statement_sha256": "12b17de534d07a049820f123b2c34fc735b1d0eb31cd857d7974935b4522f785",
+    "slug": "bounded-binary-stack-transfer-and-copy-routines",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bounded transfer and copying instructions on binary stacks"
+}

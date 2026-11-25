@@ -1,0 +1,147 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/SourceCoding.lean",
+      "kind": "lean_decl",
+      "module": "Computation.SourceCoding",
+      "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/computation_source_coding_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "dec0844f6b214b0e5605dd67d14ba62e99da342a049386ca7a45dbcff1bcdde4",
+      "theorems": [
+        "lsum_perm",
+        "kraftL_cons",
+        "kraftL_perm",
+        "mem_branch",
+        "prefixFree_branch",
+        "prefixFree_nil_mem",
+        "kraftSum_split",
+        "kraft",
+        "prefixFree_eq",
+        "prefix_decode_unique",
+        "ofBits_append",
+        "word_length",
+        "bval_word",
+        "bval_lt",
+        "bval_append",
+        "start_of_prefix",
+        "canon_spec",
+        "ins_perm",
+        "isort_perm",
+        "ins_sorted",
+        "isort_sorted",
+        "kraft_converse",
+        "kraft_iff",
+        "fixture_code_prefix_free"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "ca560547819bc37d004d66f454ed672b9a64eb46212a105706b682594f5e4039",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_source_coding.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_source_coding"
+    },
+    {
+      "bound_sha256": "c004c11b5d5c8b72f5b97fb7a768e947f497b5e944fcf523f7d1861117f1d9e1",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_check_source_coding"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "7156db211197dec69a7aec810fa9758abaca5c6ae62f83d0da908e0b57717bbd",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/source_coding.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/codex_spine.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "79da99dd76b18cb683e2feb5ec8e0122d2edc9c0bb208c75c2ae69b3aeb11046",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_501_kraft_inequality.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INFO-KRAFT-PREFIX-CODES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-501",
+  "incoming_edge_ids": [
+    "EDGE::DER-184::derives::DER-501",
+    "EDGE::OWE-01::supplies_terms::DER-501"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-501::derives::DER-16111",
+    "EDGE::DER-501::derives::DER-502",
+    "EDGE::DER-501::motivates_bridge::OWE-59"
+  ],
+  "research_map_refs": [
+    "N09"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Computation/SourceCoding.lean (core-only new derivation of Kraft 1949; no legacy Lean or Rust is reconstructed, anomalon@cdbd787a9f011d6e3391db12a04d3c9e5436e8a5 omega_finite_probability and TFQM@e45ed2e133920aa3790af8c5e072ee9829898490 finite_probability carry no Kraft sum; layer structural obstruction and operational specification, no physical reading): a code is a list of Bool words, PrefixFree when no codeword is a prefix of a codeword at another position (the singleton [[]] is prefix-free, and by prefixFree_nil_mem it is the only prefix-free code containing the empty word); kraftL L ls is the sum of 2^(L - l) and kraftSum L C that of the codeword lengths. Kraft: a prefix-free code with lengths at most L has kraftSum L C <= 2^L (kraft), by splitting on the first bit (branch, mem_branch, prefixFree_branch, prefixFree_nil_mem, kraftSum_split) and induction on L. Converse: labelled lengths at most L with Kraft sum at most 2^L are, up to the order of the list, the lengths of the prefix-free code kraftCode L, which sorts by length (isort, ins_perm, isort_perm, ins_sorted, isort_sorted) and hands out consecutive blocks as big-endian words built from toBits of Computation.BinaryCoding (canon, canon_spec, kraft_converse; block nesting start_of_prefix from ofBits_append, bval_append, bval_lt, bval_word, word_length); both directions on length vectors in kraft_iff; the Kraft sum is order-independent (lsum_perm, kraftL_perm, kraftL_cons). Lossless: over a prefix-free code without the empty word a concatenation of codewords determines the sequence (prefixFree_eq, prefix_decode_unique); the hypothesis that no codeword is empty is needed for arbitrary-length streams, since over [[]] one and two empty codewords both concatenate to the empty string, and for [[]] only a single-shot reading with an externally known symbol count remains (not a Lean statement). Decided fixture: the code 0, 10, 11 is prefix-free with Kraft sum exactly 2^2 (fixture_code_prefix_free). Comparison class is prefix-free codes over two marks; McMillan's extension to uniquely decodable codes is not derived.",
+  "statement_sha256": "e003419c1d8eae66b14e1bdb643e05e529bdf78ff3cef0f84f75bd97a5f02d8a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "binary-prefix-free-kraft-bound-and-canonical-converse",
+      "role": "primary",
+      "statement_sha256": "e003419c1d8eae66b14e1bdb643e05e529bdf78ff3cef0f84f75bd97a5f02d8a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "binary-prefix-free-kraft-bound-and-canonical-converse",
+      "role": "secondary",
+      "statement_sha256": "e003419c1d8eae66b14e1bdb643e05e529bdf78ff3cef0f84f75bd97a5f02d8a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The leaf-capacity sum gives the necessary inequality for bounded lengths. Canonical code construction attains every length list meeting it and decodes prefixes uniquely.",
+    "reviewed_statement_sha256": "e003419c1d8eae66b14e1bdb643e05e529bdf78ff3cef0f84f75bd97a5f02d8a",
+    "slug": "binary-prefix-free-kraft-bound-and-canonical-converse",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Kraft's Inequality for Prefix-Free Binary Codes, Its Converse by the Canonical Code, and Unique Decoding"
+}

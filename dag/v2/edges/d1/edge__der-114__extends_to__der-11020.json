@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-114::extends_to::DER-11020",
+  "edge_terms_docs": [],
+  "from_id": "DER-114",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "cycle_unit_minimum gives the least cost on one cycle; this node compares it with the balanced residual and adds a graph with two cycles through one edge; cited, not imported.",
+  "note_sha256": "42ad915ae1bdd6d08ab15de09b507b4aaba134a8f1191fd5d099f2fc1e3652fe",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11020"
+}

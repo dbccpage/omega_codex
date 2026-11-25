@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-175::extends_to::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "DER-175",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "exact orthogonality of finite characters is the finite side of the Parseval phase bridge",
+  "note_sha256": "76ce405718ab076b462be5dd260c844cde79abb5cbb0869c92ce0fa7c7d63215",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

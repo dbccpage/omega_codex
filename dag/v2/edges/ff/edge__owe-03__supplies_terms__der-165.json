@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-165",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The check is stated on the carrier of the Lean statements it instantiates, which name S5_additive_cost_target.",
+  "note_sha256": "5cfb2c14f650e77f5427f2a1c61c059b31a6a3c85686a758d9ef13f8f850a4e5",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S5_additive_cost_target"
+  ],
+  "to_id": "DER-165"
+}

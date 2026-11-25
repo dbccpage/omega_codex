@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ebbaaa5c31bc73820c52b116c2f0d15320b78bc6055b3dc295fb18bc1dbfe0ff",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g5_top_z_2.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4733",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4733",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4733"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4733::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Natural transformations of endofunctors of C3 as a one-object category: naturality holds exactly when the two multipliers agree (27 cases); horizontal component equals b*p+q mod 3 (81); vertical units/associativity (27) and interchange (81) hold; non-commuting paths on the four endomaps of a... Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g5_top_z_2.md (sha256 ebbaaa5c31bc), T:natural_trans_composition.rs tests. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "6627e02aad1e11c29cf90aa2b391618a013afdf9ff63b8a2a9b14409718041e6",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "cyclic-three-natural-transformation-composition-census",
+      "role": "primary",
+      "statement_sha256": "6627e02aad1e11c29cf90aa2b391618a013afdf9ff63b8a2a9b14409718041e6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "cyclic-three-natural-transformation-composition-census",
+      "role": "secondary",
+      "statement_sha256": "6627e02aad1e11c29cf90aa2b391618a013afdf9ff63b8a2a9b14409718041e6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "cyclic-three-natural-transformation-composition-census",
+      "role": "secondary",
+      "statement_sha256": "6627e02aad1e11c29cf90aa2b391618a013afdf9ff63b8a2a9b14409718041e6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated multiplier criterion and composition tables are exercised exhaustively on the cyclic-three carrier. A two-point endomap case tests refusal of disagreeing paths.",
+    "reviewed_statement_sha256": "6627e02aad1e11c29cf90aa2b391618a013afdf9ff63b8a2a9b14409718041e6",
+    "slug": "cyclic-three-natural-transformation-composition-census",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Natural transformations of endofunctors of C3 as a one-object category: naturality holds exactly when the …"
+}

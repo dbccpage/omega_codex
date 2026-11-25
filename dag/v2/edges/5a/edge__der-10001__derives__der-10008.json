@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10001::derives::DER-10008",
+  "edge_terms_docs": [],
+  "from_id": "DER-10001",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Repair invariance is the coboundary cancellation of DER-10001 applied to the residual.",
+  "note_sha256": "0f81fe437c6c35448030d836e06eabf94415c96678dd7c282ea7e75502adcf83",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10008"
+}

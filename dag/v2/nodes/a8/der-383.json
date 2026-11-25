@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/EffectAckCrash.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.EffectAckCrash",
+      "receipt_path": "dag/derivations/06_wdp/effect_ack_crash/evidence/lean_receipts/effect_ack_crash.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "29d2598ece1e0a0211e71909867cf1589747d1e7a2960124c39cdb9b6f720d72",
+      "theorems": [
+        "indistinguishable_cuts_no_exactly_once",
+        "retry_after_effect_counts_twice",
+        "observed_cut_suffices"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "95a788006befa050605f184d16cae27837145f1b70967ccca699ca4ded2ea195",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_effect_ack_crash.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_effect_ack_crash"
+    },
+    {
+      "content_sha256": "e7c9aa74ac563e8695076b11840fa6a117cf737bcf361fb4d714f58aa2b273d3",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/effect_ack_crash/evidence/rust_verification.json",
+      "role": "rust_verification_receipt"
+    },
+    {
+      "content_sha256": "3e341a4426353bae3fe53246560951d92d860d3132523e50337bb4cf98aab4e3",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/effect_ack_crash/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5a864d872afcb1a1db33a274ad76a309df1068116d77d6fe45a0c612eb6f767d",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/effect_ack_crash/evidence/replay.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "ENGINE-EFFECT-ACK-CRASH",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-383",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-383"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-383::motivates_bridge::OWE-3255",
+    "EDGE::DER-383::motivates_bridge::OWE-3256"
+  ],
+  "research_map_refs": [
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a single non-idempotent effect with one serial recovery decision, if a crash before execution and a crash after execution but before any durable outcome give the same recovery observation, no deterministic hold-or-retry policy based on that observation yields exactly one execution in both cases. Retrying after the effect has occurred gives two executions. Correct per-effect readback of which cut occurred supplies a policy that yields exactly one.",
+  "statement_sha256": "c391b5cb085de0b6a9ff20554abffb0260b54f2cf83bd8dd0c1b23eb8b945c01",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "indistinguishable-crash-cuts-preclude-exactly-once-recovery",
+      "role": "primary",
+      "statement_sha256": "c391b5cb085de0b6a9ff20554abffb0260b54f2cf83bd8dd0c1b23eb8b945c01",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "indistinguishable-crash-cuts-preclude-exactly-once-recovery",
+      "role": "secondary",
+      "statement_sha256": "c391b5cb085de0b6a9ff20554abffb0260b54f2cf83bd8dd0c1b23eb8b945c01",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The single-effect serial decision has identical observations before and after execution. Readback distinguishing the cuts supplies the stated recovery policy.",
+    "reviewed_statement_sha256": "c391b5cb085de0b6a9ff20554abffb0260b54f2cf83bd8dd0c1b23eb8b945c01",
+    "slug": "indistinguishable-crash-cuts-preclude-exactly-once-recovery",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Equal crash evidence blocks exactly-once retry"
+}

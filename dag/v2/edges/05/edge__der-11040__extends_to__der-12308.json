@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11040::extends_to::DER-12308",
+  "edge_terms_docs": [],
+  "from_id": "DER-11040",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-12308 tests DER-11040 disjoint-support additivity on the inner two-slot record, showing equivalence with IntrinsicSplit once degree-1 axis homogeneity is dropped.",
+  "note_sha256": "1da1aadbe910f9e67ac212fa6c146c5dd1c211cb8ce22e12aad41cc40a35d8e1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12308"
+}

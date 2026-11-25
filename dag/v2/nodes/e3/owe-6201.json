@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6201",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6201",
+  "incoming_edge_ids": [
+    "EDGE::DER-195::motivates_bridge::OWE-6201",
+    "EDGE::DER-36201::extends_to::OWE-6201",
+    "EDGE::OWE-3000::supplies_terms::OWE-6201"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36201. Recovered claim (low value): In an additive carrier with absorbing zero the step-zero fresh total is zero, so it differs from freshCount whenever freshCount>0 (additive_trivial_total_ne_freshCount): menu member V1 fails. Legacy source: research/fresh_characters/lean/FreshCharacters/Characters.lean:additive_step_zero_total,additive_trivial_total_ne_freshCount. Listed in the legacy claim map legacy_2026-11-09/L57-research-07.map.json as L57-research-07/fc-additive-obstruction; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c60da63fcf441b61173493bf8d4304a5a9d29d6e0b9113f7b9442fb96d36d67f",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "zero-preserving-fold-cannot-match-positive-fresh-count",
+      "role": "primary",
+      "statement_sha256": "c60da63fcf441b61173493bf8d4304a5a9d29d6e0b9113f7b9442fb96d36d67f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "zero-preserving-fold-cannot-match-positive-fresh-count",
+      "role": "secondary",
+      "statement_sha256": "c60da63fcf441b61173493bf8d4304a5a9d29d6e0b9113f7b9442fb96d36d67f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36201",
+      "edge_note_sha256": "8669037d2d4bdd458cfdb3c2b9e8c8edae802166c2da53dac90545fc2b7ac477",
+      "statement_sha256": "2cd08fb3ef3379a0158f90e67d6d268654a89373d4ba54195ece294b8868f0e1"
+    },
+    "rationale": "The zero fold stays zero when the operation maps the pair of zeros to zero. It therefore differs from every positive fresh count.",
+    "reviewed_statement_sha256": "c60da63fcf441b61173493bf8d4304a5a9d29d6e0b9113f7b9442fb96d36d67f",
+    "slug": "zero-preserving-fold-cannot-match-positive-fresh-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "In an additive carrier with absorbing zero the step-zero fresh total is zero, so it differs from …"
+}

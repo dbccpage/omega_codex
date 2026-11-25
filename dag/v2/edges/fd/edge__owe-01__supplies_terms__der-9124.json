@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-9124",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplied Lean core with Int, Nat, inductive types, quotient, propext and Quot.sound; no real-number or analytic completion is supplied by this node.",
+  "note_sha256": "9fed6a60b51428b804173b8ad00b6b5a32ecd0ec5189ecf3f123a8d2994d7dd7",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-9124"
+}

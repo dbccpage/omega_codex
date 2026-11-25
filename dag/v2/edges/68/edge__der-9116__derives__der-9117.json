@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9116::derives::DER-9117",
+  "edge_terms_docs": [],
+  "from_id": "DER-9116",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Exact five-field packet, diagnostic quotient and packet transport.",
+  "note_sha256": "2774db5da5f8fcc9a7af02b1b5f8d2464f0933f438f698fe5450f403a0daaa3d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9117"
+}

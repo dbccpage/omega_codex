@@ -1,0 +1,164 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CertifiedProgress.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CertifiedProgress",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_certified_progress_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2607b08776206d80ffb1b77e09f91f5eea5b39dd85cff05af5790fac75db5b94",
+      "theorems": [
+        "reach_target",
+        "reach_step",
+        "reach_mono",
+        "finite_successor_bound",
+        "winning_fixed_point",
+        "least_closed_region",
+        "trap_excludes_reach",
+        "trap_excludes_winning",
+        "exists_not_of_not_forall",
+        "losing_complement_is_trap",
+        "loss_iff_trap_at_initial",
+        "dead_end_is_losing_only_when_not_target",
+        "rank_certificate_sound",
+        "checked_partition_characterizes_winning",
+        "budget_forgets_cost",
+        "budget_mono",
+        "optimal_upper_budget",
+        "optimal_lower_budget",
+        "certificate_exact_optimality",
+        "successful_terminal_cannot_be_stalled_loss",
+        "positive_upper_step_decreases_value",
+        "terminal_boundary_blocks_constant_shift",
+        "operating_savings_do_not_imply_setup_payback"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "632b8a9c40043a901006f7047f4ffcd70d9d1355476519f23b82fef95911ce40",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/certified_progress.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "18586c9d473cdef78608c2f10f3a29fbf29c54ff26282b45932eafd1ee78c4fd",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0652_wdp_sc05_certified_progress_ranked_termination.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-SC05-CERTIFIED-PROGRESS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0652",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0652",
+    "EDGE::TFQ-0651::derives::TFQ-0652"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0653"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0651"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+    "stage": "06_wdp",
+    "uuid": "a88520a1-c03c-5932-9ee4-b2f91285b1b3"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0652::derives::TFQ-0653"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc05 certified progress ranked termination formalizes exact relations verified by Lean theorems reach_target, reach_mono over declared finite carriers.",
+  "statement_sha256": "be5c5e6672b56bf519ad36e06109d1c7338442c96b881a7dd799cb36e4c3c855",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "91A",
+      "key": "game-theory",
+      "label": "Game theory",
+      "review_slug": "finite-winning-fixed-point-traps-and-rank-progress",
+      "role": "primary",
+      "statement_sha256": "be5c5e6672b56bf519ad36e06109d1c7338442c96b881a7dd799cb36e4c3c855",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "finite-winning-fixed-point-traps-and-rank-progress",
+      "role": "secondary",
+      "statement_sha256": "be5c5e6672b56bf519ad36e06109d1c7338442c96b881a7dd799cb36e4c3c855",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-winning-fixed-point-traps-and-rank-progress",
+      "role": "secondary",
+      "statement_sha256": "be5c5e6672b56bf519ad36e06109d1c7338442c96b881a7dd799cb36e4c3c855",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The winning region is the least closed reachability region on the stated game terms. Losing traps and a rank certificate supply complementary controls.",
+    "reviewed_statement_sha256": "be5c5e6672b56bf519ad36e06109d1c7338442c96b881a7dd799cb36e4c3c855",
+    "slug": "finite-winning-fixed-point-traps-and-rank-progress",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc05 Certified Progress Ranked Termination"
+}

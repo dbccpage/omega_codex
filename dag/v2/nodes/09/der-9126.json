@@ -1,0 +1,155 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/ActivationScore.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ActivationScore",
+      "receipt_path": "dag/derivations/09_information/der_9126/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5a3746d398beaa5582a92b4756678745ffd1378cefb0da672dcb535113787b09",
+      "theorems": [
+        "activation_derivative",
+        "activation_interior_condition",
+        "activation_derivative_formula",
+        "activation_first_order_condition",
+        "mid_interior",
+        "peak_derivative",
+        "peak_gap",
+        "peak_maximum",
+        "peak_stationary",
+        "peak_balance",
+        "boundary_control",
+        "bowl_stationary",
+        "bowl_not_maximum",
+        "cusp_maximum",
+        "cusp_no_derivative"
+      ]
+    },
+    {
+      "bound_sha256": "8f8bb8b1131dce78ae07cdbab93450e72554b5737930f46be636a6d825af4637",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_f2_calculus.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_f2_calculus"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "0b5334f10f9fc7ac71a784a8923bf9644bba18fffd370d0fb872f60fa6e79ee7",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_activation_foc.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_activation_foc"
+    },
+    {
+      "content_sha256": "cec8af5d5ae16fc31591f6583694ba3bfd1b429fa85f6d98f881a37b313b83c3",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g09/src/activation_foc.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "e7d1aa6a63d44d9aad1c1860abf70c814bbfe1df8bb2d7b124bb3882685ee558",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/f2_local_calculus.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a668b45ee4b4246447b717984deeeb2d1af43b2bab34aafabedc763acca79371",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/f2_activation_helper.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "03406f69277b97fcacfba62fffbeb315dfb6c4c8f3e7709b6d5a744cb8ad76f6",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9126/helper_port/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8dc2fcefe6756967edab9789f850b38ff22b8c14c26393a9725a34afd88c5a09",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9126/helper_port/validation.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "LGGR-F2-ACTIVATION-SCORE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9126",
+  "incoming_edge_ids": [
+    "EDGE::DER-9124::derives::DER-9126",
+    "EDGE::DER-9125::derives::DER-9126",
+    "EDGE::OWE-01::supplies_terms::DER-9126"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9126::derives::DER-9127",
+    "EDGE::DER-9126::derives::DER-9132",
+    "EDGE::DER-9126::derives::DER-9704",
+    "EDGE::DER-9126::extends_to::DER-32089",
+    "EDGE::DER-9126::motivates_bridge::OWE-4089",
+    "EDGE::DER-9126::motivates_bridge::OWE-4093"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximum relative to [0,1], c*(1-D(a))=C(a)*d. Rational examples exhibit a quadratic peak and give counterexamples to omitting interiority, differentiability or treating stationarity as sufficient. The archived integer expression and conditional rearrangement are retained as algebraic baselines. This is the local-calculus F2 reconstruction; the literal real-valued source specialization remains open, complete_f2_import and LGGR deletion eligibility stay false.",
+  "statement_sha256": "0a3b48eed3cdcc5117c7eec4d4dc8b58e05efc8b195450567778bd82cd23cddd",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "activation-product-derivative-and-interior-stationarity",
+      "role": "primary",
+      "statement_sha256": "0a3b48eed3cdcc5117c7eec4d4dc8b58e05efc8b195450567778bd82cd23cddd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "activation-product-derivative-and-interior-stationarity",
+      "role": "secondary",
+      "statement_sha256": "0a3b48eed3cdcc5117c7eec4d4dc8b58e05efc8b195450567778bd82cd23cddd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "activation-product-derivative-and-interior-stationarity",
+      "role": "secondary",
+      "statement_sha256": "0a3b48eed3cdcc5117c7eec4d4dc8b58e05efc8b195450567778bd82cd23cddd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied derivatives give the activation product rule. At an interior relative maximum the derivative vanishes. Rational controls test the role of the stated terms.",
+    "reviewed_statement_sha256": "0a3b48eed3cdcc5117c7eec4d4dc8b58e05efc8b195450567778bd82cd23cddd",
+    "slug": "activation-product-derivative-and-interior-stationarity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR F2: derivative and necessary interior condition"
+}

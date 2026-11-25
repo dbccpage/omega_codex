@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12201::motivates_bridge::OWE-10200",
+  "edge_terms_docs": [],
+  "from_id": "DER-12201",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Settles the cyclotomic against finite-field piece for histograms; Galois maps, Z[sqrt2], Q and the dyadic tower stay owed.",
+  "note_sha256": "658a1dbb360c85da9bf7b4f1780c3f8ea331459c049a3ff61f61423eda5a11a4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10200"
+}

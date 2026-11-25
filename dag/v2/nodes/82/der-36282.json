@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "file": "lean4/Reasoning/GradeThree/ThirdPartyCensus.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeThree.ThirdPartyCensus",
+      "receipt_path": "dag/derivations/integration/grade_two_native_follow_up/third_party/ThirdPartyCensus.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6cc28e4a0dbe14052152e13d7f7b7f50a9d7396c9eb162e69ba428d5327e8b58",
+      "theorems": [
+        "third_party_census"
+      ]
+    },
+    {
+      "content_sha256": "b9cab1aab567b242e43a37fe8bc6f665cbf561d1fc76fc435450a3de31477225",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "finite-census",
+  "code": "GRADE-TWO-NATIVE-FOLLOWUP-4882",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36282",
+  "incoming_edge_ids": [
+    "EDGE::DER-26210::derives::DER-36282",
+    "EDGE::OWE-01::supplies_terms::DER-36282"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36282::extends_to::OWE-4882"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The source-bound 38 reading-R tree rows contain 288 accepted identification-minimum edges, of which 208 change a third-party profile.",
+  "statement_sha256": "d53193f5ee126e519cc743a85d66666fa59b1931e0a7f566dcb19bb77e783d4e",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "third-party-profile-changes-on-the-pinned-reading-r-runs",
+      "role": "primary",
+      "statement_sha256": "d53193f5ee126e519cc743a85d66666fa59b1931e0a7f566dcb19bb77e783d4e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "third-party-profile-changes-on-the-pinned-reading-r-runs",
+      "role": "secondary",
+      "statement_sha256": "d53193f5ee126e519cc743a85d66666fa59b1931e0a7f566dcb19bb77e783d4e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source-bound count list has 38 rows, each bounded by its accepted total. The aggregate is 208 changes out of 288 edges.",
+    "reviewed_statement_sha256": "d53193f5ee126e519cc743a85d66666fa59b1931e0a7f566dcb19bb77e783d4e",
+    "slug": "third-party-profile-changes-on-the-pinned-reading-r-runs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Changed third-party profiles on the pinned reading-R trees"
+}

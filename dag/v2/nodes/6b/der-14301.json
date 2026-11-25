@@ -1,0 +1,142 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ReadoutPathDescent.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ReadoutPathDescent",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_readout_path_descent_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5b7cc1b2b6adc4bd78da256b50e4b126b993d8b3a30d850e40a128f80da21160",
+      "theorems": [
+        "transportCarrier_id",
+        "transportCarrier_comp",
+        "transportCarrier_inv_left",
+        "transportCarrier_inv_right",
+        "transportCarrier_apply_fwd",
+        "pullbackCarrier_eq_transport_inv",
+        "transportCarrier_wpath2",
+        "transportRes_id",
+        "transportRes_comp",
+        "transportRes_inv_left",
+        "transportRes_wpath2",
+        "transportPair_id",
+        "transportPair_comp",
+        "transportPair_inv_left",
+        "transportPair_inv_right",
+        "transportPair_apply_mapPair",
+        "transportPair_wpath2",
+        "heterogeneous_bool_fin2_crossing",
+        "factorsThroughPresClass_iff_pathInvariant",
+        "selfPathInvariant_iff_transport_fixed",
+        "selfPathInvariant_iff_fibreConstant",
+        "selfPathInvariant_iff_reportDescends",
+        "fin2XorOrbitReport_isOrbitReport",
+        "fin2ConstReadout_invariant_and_descends",
+        "fin2AsymReadout_not_invariant_and_not_descends"
+      ]
+    },
+    {
+      "bound_sha256": "64e7ba181878a57f3ea5794b1853bc5a62727c222eb39beed74fce310f3ce552",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_witnessed_identity_stage3.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_witnessed_identity_stage3"
+    },
+    {
+      "bound_sha256": "3b3d3e5f66b0ce5cdb95f0502750593ab8b8d89448122cec49522d80e421aadd",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_witnessed_identity_stage3_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_witnessed_identity_stage3_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_witnessed_identity_stage3_mutations"
+    },
+    {
+      "content_sha256": "49fa3e565e2b6b48eb7b79a159ff9205625654cfc34395d21b983645e429f7c4",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/witnessed_identity_stage3.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "5d2c18e85279b7401e199bef736c76c0ab035c67375bae9092b36ba30c99b26d",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "IDENTITY-STAGE3-READOUT-PATH-DESCENT-AND-CROSSING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-14301",
+  "incoming_edge_ids": [
+    "EDGE::DER-13002::derives::DER-14301",
+    "EDGE::DER-14300::derives::DER-14301",
+    "EDGE::DER-360::extends_to::DER-14301",
+    "EDGE::OWE-01::supplies_terms::DER-14301"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module checks three-way agreement among Aut(P) self-path invariance, FibreConstant, and report_descent::descent_check across all 26 lawful DiffObs on 1 <= n <= 2, 1 <= m <= 2 (94 readout pairs: 68 descending, 26 non-descending) and all 522 lawful DiffObs on (3, 2) (4,176 pairs, 0 mismatches), PresClass quotient factorization on (2, 2), and typed BoolCarrier <-> TwoSlotCarrier crossing transport."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14301::extends_to::OWE-29"
+  ],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/ReadoutPathDescent.lean (formal distinction with bridge to DER-13002; imports WitnessedIdentityGroupoid and Reasoning.ReportDescent; dependencies within propext and Quot.sound): defines heterogeneous transport of carrier readouts (transportCarrierReadout, pullbackCarrierReadout), difference-symbol readouts (transportResReadout), and NonZeroPair readouts (transportPairReadout) along WPath A B across arbitrary carrier types A.X and B.X, establishing identity, composition, inverse, evaluation, and WPath2-invariance laws (transportCarrier_id, transportCarrier_comp, transportCarrier_inv_left, transportCarrier_inv_right, transportCarrier_apply_fwd, pullbackCarrier_eq_transport_inv, transportCarrier_wpath2, transportRes_id, transportRes_comp, transportRes_inv_left, transportRes_wpath2, transportPair_id, transportPair_comp, transportPair_inv_left, transportPair_inv_right, transportPair_apply_mapPair, transportPair_wpath2) together with an explicit Bool-to-Fin-2 carrier-crossing witness (heterogeneous_bool_fin2_crossing), retiring heterogeneous_crossing_carrier_terms on OWE-29 as DISCHARGED_BY DER-14301. Establishes that F : Pres -> Val factors uniquely through PresClass iff invariant along all WPath A B (factorsThroughPresClass_iff_pathInvariant), and for finite P : DiffObs (Fin n) R, integer readout a : Fin n -> Int, and orbit report q : Fin n -> K ([DecidableEq K]) satisfying q x = q y <-> exists G : PresIso P P, G.car.fwd x = y, equates self-path invariance with FibreConstant and OmegaCodex.Reasoning.ReportDescent.Descends q a (selfPathInvariant_iff_transport_fixed, selfPathInvariant_iff_fibreConstant, selfPathInvariant_iff_reportDescends, citing descends_iff_fibre_constant, plus fin2XorOrbitReport_isOrbitReport, fin2ConstReadout_invariant_and_descends, and fin2AsymReadout_not_invariant_and_not_descends).",
+  "statement_sha256": "6816f11b301c70c905c3a1c4d149e0ec7e73c1e160319f90723d057b5f7dd312",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "heterogeneous-readout-transport-and-descent-along-witnessed-paths",
+      "role": "primary",
+      "statement_sha256": "6816f11b301c70c905c3a1c4d149e0ec7e73c1e160319f90723d057b5f7dd312",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "heterogeneous-readout-transport-and-descent-along-witnessed-paths",
+      "role": "secondary",
+      "statement_sha256": "6816f11b301c70c905c3a1c4d149e0ec7e73c1e160319f90723d057b5f7dd312",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "heterogeneous-readout-transport-and-descent-along-witnessed-paths",
+      "role": "secondary",
+      "statement_sha256": "6816f11b301c70c905c3a1c4d149e0ec7e73c1e160319f90723d057b5f7dd312",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The carrier and difference maps transport readings with the named functorial laws. Invariance along all witnessed paths gives unique presentation-quotient descent.",
+    "reviewed_statement_sha256": "6816f11b301c70c905c3a1c4d149e0ec7e73c1e160319f90723d057b5f7dd312",
+    "slug": "heterogeneous-readout-transport-and-descent-along-witnessed-paths",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Heterogeneous carrier-crossing readout and pair transport along witnessed paths, quotient descent, and finite orbit-report descent equivalence"
+}

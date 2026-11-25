@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6332",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6332",
+  "incoming_edge_ids": [
+    "EDGE::DER-124::motivates_bridge::OWE-6332",
+    "EDGE::OWE-3000::supplies_terms::OWE-6332"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Search stop reasons are distinct: terminal_all_separated vs frontier_guard; the 40-node pre-expansion guard is not a hard cap (40 edges, 14 frontier_guard nodes at 5 rounds with supply). Legacy source: textbook/search_lab/recorded_lab.json:stopping; 05_why_the_search_stopped.md. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-03.map.json as L57-textbook-03/search-stop-reasons; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "09c45c0295f8fd5cd21aca4e65df2875097449e8093649493e0e7a6befb76a8c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "search-terminal-and-frontier-guard-stop-reason-distinction",
+      "role": "primary",
+      "statement_sha256": "09c45c0295f8fd5cd21aca4e65df2875097449e8093649493e0e7a6befb76a8c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "search-terminal-and-frontier-guard-stop-reason-distinction",
+      "role": "secondary",
+      "statement_sha256": "09c45c0295f8fd5cd21aca4e65df2875097449e8093649493e0e7a6befb76a8c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "search-terminal-and-frontier-guard-stop-reason-distinction",
+      "role": "secondary",
+      "statement_sha256": "09c45c0295f8fd5cd21aca4e65df2875097449e8093649493e0e7a6befb76a8c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "One reason records that every pair is separated. The pre-expansion guard gives a different outcome and permits the recorded frontier overshoot.",
+    "reviewed_statement_sha256": "09c45c0295f8fd5cd21aca4e65df2875097449e8093649493e0e7a6befb76a8c",
+    "slug": "search-terminal-and-frontier-guard-stop-reason-distinction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Search stop reasons are distinct: terminal_all_separated vs frontier_guard; the 40-node pre-expansion …"
+}

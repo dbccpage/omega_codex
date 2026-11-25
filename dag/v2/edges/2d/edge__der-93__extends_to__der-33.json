@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-93::extends_to::DER-33",
+  "edge_terms_docs": [],
+  "from_id": "DER-93",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Since AdmissionReplay.replay_eq_applyDelta identifies WDP History replay with applyDelta4, the cycle collapse and instance retention apply to those histories; no Lean import links the two modules.",
+  "note_sha256": "32eb2cc09504e3a429f9385a9813e3506ada5375a8137238bc23eb2a507b0ebc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-33"
+}

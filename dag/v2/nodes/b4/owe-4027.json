@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "df8850e17bb4c36c6b9ac696afe108c2e0ea5eba5deeed91688ee4ccebb090fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-design.answer.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4027",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4027",
+  "incoming_edge_ids": [
+    "EDGE::DER-9154::motivates_bridge::OWE-4027",
+    "EDGE::OWE-3000::supplies_terms::OWE-4027"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): [model] Theorem E grouping/flattening: q_ij = p_i t_ij and S(A_i B_ij)=q_ij for nested jointly attained minima. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-design.answer.md (sha256 df8850e17bb4), sec 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7e0c5a2db1f3a9a10100a08c78b15df9a8a35aefc2b9852b72b7109bc735d52a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "nested-joint-minima-grouping-and-weight-flattening",
+      "role": "primary",
+      "statement_sha256": "7e0c5a2db1f3a9a10100a08c78b15df9a8a35aefc2b9852b72b7109bc735d52a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "nested-joint-minima-grouping-and-weight-flattening",
+      "role": "secondary",
+      "statement_sha256": "7e0c5a2db1f3a9a10100a08c78b15df9a8a35aefc2b9852b72b7109bc735d52a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "nested-joint-minima-grouping-and-weight-flattening",
+      "role": "secondary",
+      "statement_sha256": "7e0c5a2db1f3a9a10100a08c78b15df9a8a35aefc2b9852b72b7109bc735d52a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stipulated joint attainer makes block minima add. On positive active totals the fine normalized weights factor into block and conditional weights.",
+    "reviewed_statement_sha256": "7e0c5a2db1f3a9a10100a08c78b15df9a8a35aefc2b9852b72b7109bc735d52a",
+    "slug": "nested-joint-minima-grouping-and-weight-flattening",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "[model] Theorem E grouping/flattening: q_ij = p_i t_ij and S(A_i B_ij)=q_ij for nested jointly attained …"
+}

@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/IntegerDifferences.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.IntegerDifferences",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/IntegerDifferences.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1716742c2a2fa1931f34b81ea97eb8313610a53adfbaf96b71f35c3808894261",
+      "theorems": [
+        "diff_self_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f59243d870e042b6c44b46de65f54cca9f78edad19cb527e333a76b32cdc6dc4",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/PrimitiveDifference.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+      "kind": "local_disk",
+      "path": "lean4/LGGR/PrimitiveDifference.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4677",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24677",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24677"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24677::extends_to::OWE-4677"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Int difference: self zero, zero iff equal, antisymmetric, cocycle.",
+  "statement_sha256": "1989caa93a5f25e12850f7a4ea0f90fb03e0771689d1be9c8cee19939008be60",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "integer-difference-and-cocycle-identities",
+      "role": "primary",
+      "statement_sha256": "1989caa93a5f25e12850f7a4ea0f90fb03e0771689d1be9c8cee19939008be60",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "integer-difference-and-cocycle-identities",
+      "role": "secondary",
+      "statement_sha256": "1989caa93a5f25e12850f7a4ea0f90fb03e0771689d1be9c8cee19939008be60",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Signed integer difference separates values, is antisymmetric and telescopes under composition.",
+    "reviewed_statement_sha256": "1989caa93a5f25e12850f7a4ea0f90fb03e0771689d1be9c8cee19939008be60",
+    "slug": "integer-difference-and-cocycle-identities",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Int difference: self zero, zero iff equal, antisymmetric, cocycle"
+}

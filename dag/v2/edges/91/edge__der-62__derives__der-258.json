@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-62::derives::DER-258",
+  "edge_terms_docs": [],
+  "from_id": "DER-62",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports GaussianIntQuantumReadout and uses GaussianInt, gadd, gmul, gconj, gnorm, gnorm_nonneg, int_sq_nonneg, gaussian_ext, and the six vectors z0, z1, xPlus, xMinus, yPlus, yMinus with inner2 and overlapSq for the six-state overlaps and census.",
+  "note_sha256": "d992c8a4bb9ee7896e2edbb7db8112703ac7908492831afa0cc43e71dc024272",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-258"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-69::extends_to::DER-151",
+  "edge_terms_docs": [],
+  "from_id": "DER-69",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "FunctionalClassification has a single-observer BlindSpot; here a bundle of weighted observers with a blind coordinate and its coverage repair.",
+  "note_sha256": "6c91be2354f9f783dcac93dda386a7938c5b21a20213317b77845006761c9101",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-151"
+}

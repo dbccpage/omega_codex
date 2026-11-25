@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-187::derives::DER-9710",
+  "edge_terms_docs": [],
+  "from_id": "DER-187",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Turing machines by rewriting are imported for the clocked TM0 semantics.",
+  "note_sha256": "94b87a1359c1ff3caae8db68eba8a00b55b0e49e0ff9e0a2b88a29c64b8fb575",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9710"
+}

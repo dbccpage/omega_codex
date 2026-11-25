@@ -1,0 +1,121 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3DischargeTwentythird.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3DischargeTwentythird",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentythird.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8c79ca4c8fe11de761ce92682217e3c33c417eb5cd8e991f7a521ad8b9357f35",
+      "theorems": [
+        "triple_edges",
+        "cancel_shift",
+        "pair_abs_ge",
+        "add_sub_assoc",
+        "rearrange",
+        "two_way",
+        "edge_01",
+        "edge_12",
+        "loop_zero",
+        "term_loop_0",
+        "term_loop_1",
+        "term_loop_2",
+        "le_rest",
+        "shiftSum_ge_two",
+        "shift_at_zero_is_least",
+        "cost_on_example",
+        "shift_sum_differs_from_triple_total",
+        "cost_not_identified_with_owed_translation",
+        "record_at_least_shift",
+        "same_least_record",
+        "reach_criterion",
+        "reach_zero_zero",
+        "reach_zero_two",
+        "reach_two_three",
+        "not_reach_two_zero"
+      ]
+    },
+    {
+      "bound_sha256": "112cbb4ad317a926f7c1e5d2b267565d43d99643309f642420836692985fb911",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_discharge_twentythird.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_discharge_twentythird"
+    },
+    {
+      "content_sha256": "5b8b0b18b5a054f3d4125c22e8b6fc19198dea4289ff43980cb007de9d5bf70c",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "H3-TWENTYTHIRD-SHIFT-COST",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9324",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9324"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust test calls the shipped functions of checks_g10::h3_discharge_twentythird."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9324::motivates_bridge::OWE-5020"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On the twenty-third pin carrier, the example triple (1, -1, 0) on edges (0, 1), (1, 2), and (2, 0) has gauge 0 and shift sum 2, and the cost at n = 3 is 5. The example cost is n plus the least shift sum. The zero gauge is at most the shift sum at gauge (1, 0). A term count reaches another exactly when the other count is positive or both counts are zero. Task: compare term counts on this three-term example. Comparison class: term counts on this example. Cost: n plus the least shift sum on the example. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables only; this table is not antisymmetric, so only the identity at each gauge and the lower bound of DER-11300 apply.",
+  "statement_sha256": "d5327f95071b4dd001c7c563e734ffad2660eac5e9c9e649591641bf43a4600a",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "minimum-ordered-shift-sum-on-the-forward-triangle",
+      "role": "primary",
+      "statement_sha256": "d5327f95071b4dd001c7c563e734ffad2660eac5e9c9e649591641bf43a4600a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "minimum-ordered-shift-sum-on-the-forward-triangle",
+      "role": "secondary",
+      "statement_sha256": "d5327f95071b4dd001c7c563e734ffad2660eac5e9c9e649591641bf43a4600a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "minimum-ordered-shift-sum-on-the-forward-triangle",
+      "role": "secondary",
+      "statement_sha256": "d5327f95071b4dd001c7c563e734ffad2660eac5e9c9e649591641bf43a4600a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated forward table has two invariant pair discrepancies giving floor two. The zero gauge attains the floor and total cost five.",
+    "reviewed_statement_sha256": "d5327f95071b4dd001c7c563e734ffad2660eac5e9c9e649591641bf43a4600a",
+    "slug": "minimum-ordered-shift-sum-on-the-forward-triangle",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cost is the term count plus the least shift sum"
+}

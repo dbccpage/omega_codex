@@ -1,0 +1,136 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BornReadoutCharacterization",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_born_readout_characterization_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c602574983680e7e234d0f1e89d90359194f14d4df2eb8d0f3db0e1372026396",
+      "theorems": [
+        "dephase_pureDensity",
+        "pureDensity_hermitian",
+        "cexp_pureDensity_hermitian_pos",
+        "matrixReadout_descends_dephase_iff_cexp_invariant",
+        "matrixReadout_finite_report_descends",
+        "bornTrace_cexp",
+        "bornTrace_descends_dephase",
+        "bornTrace_pureDensity_eq_norm_sum",
+        "born_slot_characterization_iff",
+        "born_readout_characterization_iff",
+        "quadRe_allOnes_not_dephase_descend",
+        "inner_separability_pillar_needed",
+        "coprime_counting_pillar_needed"
+      ]
+    },
+    {
+      "bound_sha256": "05d05a166c41e809484b50b2b52c284e494dd0fff770570fa7612e01f96be8a3",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_quantum_stage6.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_quantum_stage6"
+    },
+    {
+      "bound_sha256": "e9b4cf2854d97ca22655f166197f12c2e9d51fdfd8e9496eb27d913c02b875e8",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_quantum_stage6_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_quantum_stage6_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_quantum_stage6_mutations"
+    },
+    {
+      "content_sha256": "749c1ede311af7ebabf5b99c9679540b66b56275aa21d6f560fb371c8c9611f5",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/quantum_stage6.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "628158985ed90f017f74a08782fc41c90649c5c24483a3fed0683ee9e6a9ebc0",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14600_quantum_stage6.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "QUANTUM-STAGE6-BORN-READOUT-CHARACTERIZATION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "inner_separability_terms",
+    "mixing_weight_keeping_terms",
+    "coprime_counting_terms"
+  ],
+  "id": "DER-14601",
+  "incoming_edge_ids": [
+    "EDGE::DER-12304::derives::DER-14601",
+    "EDGE::DER-12305::derives::DER-14601",
+    "EDGE::DER-12400::derives::DER-14601",
+    "EDGE::DER-13002::derives::DER-14601",
+    "EDGE::DER-14600::derives::DER-14601",
+    "EDGE::OWE-01::supplies_terms::DER-14601",
+    "EDGE::OWE-10300::supplies_terms::DER-14601",
+    "EDGE::OWE-10304::supplies_terms::DER-14601",
+    "EDGE::OWE-10306::supplies_terms::DER-14601"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "Evaluates Gaussian-integer pure_density, dephase, cexp, 16-term Mat 2 and 64-term Mat 3 phase-conjugation sums 4^n * cexp(rho), and the 5-candidate non-redundancy table (Born, QuadReAllOnes, QCoupled, TwoBorn, L1Tally)."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14601::motivates_bridge::IMG-04"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Born readout = the dephasing-descended (DER-12400), unit-calibrated (DER-12305), inner-separable (DER-12304) mixing readout on terms S0_lean_core_host (OWE-01), inner_separability_terms (OWE-10304), mixing_weight_keeping_terms (OWE-10300), and coprime_counting_terms (OWE-10306). In lean4/WitnessedDifference/BornReadoutCharacterization.lean (formal algebraic characterization over Gaussian-integer vectors and matrices; imports BornObserver.DiagonalRetraction, WitnessedDifference.InnerSeparability, WitnessedDifference.UnitCalibration, WitnessedDifference.InnerSeparabilityCountermodel, and Reasoning.ReportDescent; dependencies within propext and Quot.sound): defines pureDensity psi on Fin n -> GaussInt with diagonal dephase_pureDensity, pureDensity_hermitian, and cexp_pureDensity_hermitian_pos; equates factorization of F : Mat n -> Int through dephase with cexp invariance (matrixReadout_descends_dephase_iff_cexp_invariant, matrixReadout_finite_report_descends, bornTrace_descends_dephase); establishes born_slot_characterization_iff and born_readout_characterization_iff showing q : P -> Int satisfies q(0,0) = 0, nonnegativity, Split q (OWE-10304), MixLaw q 2 1 (OWE-10300), and CoprimeCount q (OWE-10306) iff q = UnitCalibration.E and iff its n-slot pure-state sum equals bornTrace (pureDensity psi); and exhibits three-pillar independence countermodels quadRe_allOnes_not_dephase_descend (dropping dephase descent), inner_separability_pillar_needed (qCoupled dropping Split), and coprime_counting_pillar_needed (qw 2 = 2 * E dropping CoprimeCount, retiring coprime_counting_terms on OWE-10306 as NEEDED DER-14601). Integer-only Rust replay checks 4^n * cexp(rho) diagonal phase-conjugation sums on Mat 2 and Mat 3 and the 5-candidate readout non-redundancy table.",
+  "statement_sha256": "bf3683932896b48dcdadd9e89b7cb89e2fbc95499c2dfb44890e477fe8063af1",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "dephasing-descended-and-calibrated-born-readout",
+      "role": "primary",
+      "statement_sha256": "bf3683932896b48dcdadd9e89b7cb89e2fbc95499c2dfb44890e477fe8063af1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "dephasing-descended-and-calibrated-born-readout",
+      "role": "secondary",
+      "statement_sha256": "bf3683932896b48dcdadd9e89b7cb89e2fbc95499c2dfb44890e477fe8063af1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "dephasing-descended-and-calibrated-born-readout",
+      "role": "secondary",
+      "statement_sha256": "bf3683932896b48dcdadd9e89b7cb89e2fbc95499c2dfb44890e477fe8063af1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A trace on the Gaussian-integer pure-state model is characterized by the stated coordinate terms and dephasing invariance. The three countermodels separate descent, splitting and calibration.",
+    "reviewed_statement_sha256": "bf3683932896b48dcdadd9e89b7cb89e2fbc95499c2dfb44890e477fe8063af1",
+    "slug": "dephasing-descended-and-calibrated-born-readout",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Born readout as the dephasing-descended, unit-calibrated, inner-separable mixing readout on Gaussian-integer states and three-pillar non-redundancy"
+}

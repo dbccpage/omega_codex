@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15::extends_to::DER-198",
+  "edge_terms_docs": [],
+  "from_id": "DER-15",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "parent: the fixed-pair criterion for natural sections; here a pair fixed by every closed walk stays fixed after a change of labels at every object, and a one-end change is refused on a triangle.",
+  "note_sha256": "9192a0f7cca7ae56b37bf82d3de5cbc485990d934447d034b94fbfad26c216ff",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-198"
+}

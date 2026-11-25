@@ -1,0 +1,59 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "24bc2267776c710074cecd80290d7e1d5bb6cdbd54aa6a7ee99c881cc0d624c0",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4060",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4060",
+  "incoming_edge_ids": [
+    "EDGE::DER-31772::extends_to::OWE-4060",
+    "EDGE::DER-33::motivates_bridge::OWE-4060",
+    "EDGE::OWE-3000::supplies_terms::OWE-4060"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31772 (recollapse). Recovered claim (low value): Old-form re-collapse control: on three data, adding an instance of the existing form at datum 2 loses separation of (0,2) while a fresh form keeps old separations and adds (1,2) Read in dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md (sha256 9da0c8709c7c), Executed checks, last paragraph. The reader could not decide whether a node carries it (DER-33 (fresh_response_has_history); re-collapse example not explicit in statement). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1de7bb4f6796d1dd77f471b9689523d1a36789012ba84bed9bbf10c2ebe8eca3",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "old-form-instance-recollapses-a-separated-pair",
+      "role": "primary",
+      "statement_sha256": "1de7bb4f6796d1dd77f471b9689523d1a36789012ba84bed9bbf10c2ebe8eca3",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Adding an instance to the named existing form changes its predicate and loses the recorded separation. A fresh form preserves that pair in the example.",
+    "reviewed_statement_sha256": "1de7bb4f6796d1dd77f471b9689523d1a36789012ba84bed9bbf10c2ebe8eca3",
+    "slug": "old-form-instance-recollapses-a-separated-pair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Old-form re-collapse control: on three data, adding an instance of the existing form at datum 2 loses …"
+}

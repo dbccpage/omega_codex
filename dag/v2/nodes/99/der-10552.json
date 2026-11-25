@@ -1,0 +1,104 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/ProbabilisticGluing.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.ProbabilisticGluing",
+      "receipt_path": "dag/derivations/cw_migration/evidence/probabilistic_gluing_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e0637bdf517fa146cb4a5b136667e4437b63756bac17a8d9e1d898309cd14b7a",
+      "theorems": [
+        "basis_geometry",
+        "archived_matchings",
+        "k4_selection_sum",
+        "k4_feasible",
+        "hyperplane_patterns",
+        "first_ray_support"
+      ]
+    },
+    {
+      "bound_sha256": "b28bc0fa377b21c96df502b73b703d602544a3a828aff7c03f6b4a841bdd734c",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_probabilistic_gluing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_probabilistic_gluing"
+    },
+    {
+      "content_sha256": "d7f39ff40899f2b5b894dba270214d3fbfc6f069b339f2e42e8b4d007bed9a0a",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "CW-M12-CLICK",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10552",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::extends_to::DER-10552",
+    "EDGE::OWE-01::supplies_terms::DER-10552"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The 18 archived rays have components in {-1, 0, 1}, each first nonzero component is +1, and the rays are pairwise distinct. Sorting each of the 9 earlier bases agrees with the later bases under the index map 0, 1, 3, 5, 2, 7, 4, 6, 8. Distinct rays inside each earlier basis are orthogonal, and those 9 bases contribute 54 ordered pairs. Each ray meets exactly two later contexts, and those contexts are the archived endpoints. The matching 1, 11, 7, 12 with extra ray 16 has hit sum 9, extra hit 1, and four mutual hits of 2. The matching 1, 7, 9, 14 with extra ray 17 has the same hit pattern. Every local selection on the 4-vertex 6-edge graph has defect sum 4. Of the 4096 endpoint masks, 2401 are feasible, and 7*7*7*7 = 2401. The triple normals of the 18 rays produce 96 distinct support masks, the three generating rays are orthogonal to each normal, and the largest off-support count is 7. The first four dots with (0, 0, 1, 0) are 1, 0, 0, and 0. These are finite identities in CognitiveWarfare.ProbabilisticGluing. Report-only acceptance stays at DER-153.",
+  "statement_sha256": "2d892a0ee7fcae536a289169d39ab8f84c8b5ea04b559acfde0d36a23b274e92",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "eighteen-ray-nine-context-incidence-and-orthogonality-controls",
+      "role": "primary",
+      "statement_sha256": "2d892a0ee7fcae536a289169d39ab8f84c8b5ea04b559acfde0d36a23b274e92",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "eighteen-ray-nine-context-incidence-and-orthogonality-controls",
+      "role": "secondary",
+      "statement_sha256": "2d892a0ee7fcae536a289169d39ab8f84c8b5ea04b559acfde0d36a23b274e92",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "eighteen-ray-nine-context-incidence-and-orthogonality-controls",
+      "role": "secondary",
+      "statement_sha256": "2d892a0ee7fcae536a289169d39ab8f84c8b5ea04b559acfde0d36a23b274e92",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The archived ray and basis orderings align under the stated map. The finite pairs, context incidences and endpoint masks carry the stated counts.",
+    "reviewed_statement_sha256": "2d892a0ee7fcae536a289169d39ab8f84c8b5ea04b559acfde0d36a23b274e92",
+    "slug": "eighteen-ray-nine-context-incidence-and-orthogonality-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Archived ray table, matchings, and hyperplane masks"
+}

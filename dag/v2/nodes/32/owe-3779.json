@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3779",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3779",
+  "incoming_edge_ids": [
+    "EDGE::DER-197::motivates_bridge::OWE-3779",
+    "EDGE::OWE-3000::supplies_terms::OWE-3779"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): A rational rotation R in SO(3,Q) lifts to a rational unit quaternion iff its spinor norm class (squarefree class of the Rodrigues quaternion's norm) is 1. The lift is then +-q, with rotation_of_quaternion(q) = R. Of the 24 octahedral rotations (signed permutation matrices), exactly the 12 even ones (the tetrahedral subgroup) lift; the 12 odd ones have class 2. The class is multiplicative. The binary tetrahedral cover has order 24 and does not split. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-1.map.json as fermion_lie-1/spinor-norm-rational-lift; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fcfc9c446a7147800a6369af2e62afa00e5a327f90b98a07f90e98b7d4a38e88",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "rational-spinor-norm-and-binary-tetrahedral-cover",
+      "role": "primary",
+      "statement_sha256": "fcfc9c446a7147800a6369af2e62afa00e5a327f90b98a07f90e98b7d4a38e88",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "rational-spinor-norm-and-binary-tetrahedral-cover",
+      "role": "secondary",
+      "statement_sha256": "fcfc9c446a7147800a6369af2e62afa00e5a327f90b98a07f90e98b7d4a38e88",
+      "system": "MSC2020"
+    },
+    {
+      "code": "51",
+      "key": "geometry",
+      "label": "Geometry",
+      "review_slug": "rational-spinor-norm-and-binary-tetrahedral-cover",
+      "role": "secondary",
+      "statement_sha256": "fcfc9c446a7147800a6369af2e62afa00e5a327f90b98a07f90e98b7d4a38e88",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The spinor square class governs rational unit quaternion lifting. The binary tetrahedral cover and its nonsplitting are additional finite-group terms.",
+    "reviewed_statement_sha256": "fcfc9c446a7147800a6369af2e62afa00e5a327f90b98a07f90e98b7d4a38e88",
+    "slug": "rational-spinor-norm-and-binary-tetrahedral-cover",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A rational rotation R in SO(3,Q) lifts to a rational unit quaternion iff its spinor norm class (squarefree …"
+}

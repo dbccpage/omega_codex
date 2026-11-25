@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0617::derives::DER-15021",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0617",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.FiniteHermitianization for exact rational Q coverage and drift non-decay inequalities.",
+  "note_sha256": "ac8244761b045b0b3d8690308ea8828c188f09b7ca8bf9db83c0acdb53556670",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15021"
+}

@@ -1,0 +1,126 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/RetentionAndRefusal.lean",
+      "kind": "lean_decl",
+      "module": "RetentionAndRefusal",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "theorems": [
+        "transpose_self_left",
+        "transpose_involutive",
+        "closure_failure_iff_internal_symmetry_break",
+        "common_refinement_closes_current_obstruction",
+        "oq08_refinement_commutes_at_zero_adm_ret_cost",
+        "oq08_trace_commutes_at_zero_adm_ret_cost",
+        "oq08_five_gate_strictly_finer_when_adm_priced",
+        "rt12_guarded_refinement_commutes_at_zero_adm_ret_cost"
+      ]
+    },
+    {
+      "bound_sha256": "233f3b3d3c5d932c3c06ec1c1b8a4ad6a3111c1dff063d01d3e714eb774426eb",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_owe12_cost_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_owe12_cost_replay"
+    },
+    {
+      "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c5457874dbda003d1ce9f778d981922aa84275f57c53d28ad2de001acb6c7fe2",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_12_rt_06_oq_08_rt_12_closure_duality_and_horizon_morphism.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S4_retention_state_bit",
+    "S5_additive_cost_target",
+    "wdp_ch01_d03_full_represented_world_bridge_terms"
+  ],
+  "id": "DER-12",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::derives::DER-12",
+    "EDGE::DER-09::derives::DER-12",
+    "EDGE::OWE-01::supplies_terms::DER-12",
+    "EDGE::OWE-03::supplies_terms::DER-12",
+    "EDGE::OWE-12::supplies_terms::DER-12"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-12::extends_to::DER-128",
+    "EDGE::DER-12::extends_to::IMG-02",
+    "EDGE::DER-12::motivates_bridge::OWE-3326",
+    "EDGE::DER-12::motivates_bridge::OWE-3327",
+    "EDGE::DER-12::motivates_bridge::OWE-4333",
+    "EDGE::DER-12::motivates_bridge::OWE-6324"
+  ],
+  "research_map_refs": [
+    "N18",
+    "N32",
+    "OQ-08",
+    "RT-06",
+    "RT-12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In a simplified horizon model (WDPWorld / HWorld) that omits Represented.World guard conditions, guarded refinement steps commute with projection at c_adm = c_ret = 0 (rt12_guarded_refinement_commutes_at_zero_adm_ret_cost); DER-19 and DER-28 establish the 4 concrete guard-discrepancy regressions, adapted 5-gate FullWDPWorld single-step and multi-step replay commutation, and exact singleton-view HWorld-to-Represented guard equivalence (embedHWorld_addView_accepted_iff), while non-singleton multi-locus prose WDP-CH01-D03 alignment remains OWED (OWE-12).",
+  "statement_sha256": "fbe787f62c9ca62a4766b93c3fba2ed02625d48f845622c191821ca8b8d6e474",
+  "status_detail": "DERIVED_CONDITIONALLY",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "simplified-guarded-refinement-at-zero-cost",
+      "role": "primary",
+      "statement_sha256": "fbe787f62c9ca62a4766b93c3fba2ed02625d48f845622c191821ca8b8d6e474",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "simplified-guarded-refinement-at-zero-cost",
+      "role": "secondary",
+      "statement_sha256": "fbe787f62c9ca62a4766b93c3fba2ed02625d48f845622c191821ca8b8d6e474",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The simplified projection commutes with the declared refinement at zero prices. The full-world alignment needs its separately stated guards.",
+    "reviewed_statement_sha256": "fbe787f62c9ca62a4766b93c3fba2ed02625d48f845622c191821ca8b8d6e474",
+    "slug": "simplified-guarded-refinement-at-zero-cost",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Simplified-Model WDPWorld / HWorld Guarded Commutation at Zero Admission/Retention Cost (OQ-08)"
+}

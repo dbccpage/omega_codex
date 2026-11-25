@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-124",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The statements work over contexts of Regime4 and over lists of regimes compared by raw or supplied indices.",
+  "note_sha256": "4bd96b7c769bc98ea2f4b316c7038d2955238aee9d0679cb98a7ef1a6a5bc89a",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M2_indexed_context_family"
+  ],
+  "to_id": "DER-124"
+}

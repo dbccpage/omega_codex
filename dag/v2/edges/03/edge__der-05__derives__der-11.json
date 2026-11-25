@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-05::derives::DER-11",
+  "edge_terms_docs": [],
+  "from_id": "DER-05",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Choice-free report factorization decodeFin refines quotient factorization on Fin n.",
+  "note_sha256": "63f6722a4512322f60dca93c2d3f4a7f359c4f4e2801bfee8681f2f9af01487a",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-262::derives::DER-9823",
+  "edge_terms_docs": [],
+  "from_id": "DER-262",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "CheapPhases.EighthTurnBoundary imports WitnessedDifference.DropOneImports.",
+  "note_sha256": "ccbdb8fd6c938964998853b939ede92e727cf5635e6c4067e5a8030720cb5c0b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9823"
+}

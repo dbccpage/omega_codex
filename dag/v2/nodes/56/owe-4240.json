@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "26edd4e39d5e428af1a39c03a984dc4da7bd454a54046531a51a717a0ec2b446",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/HARDWARE.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4240",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4240",
+  "incoming_edge_ids": [
+    "EDGE::DER-31730::extends_to::OWE-4240",
+    "EDGE::DER-342::motivates_bridge::OWE-4240",
+    "EDGE::OWE-3000::supplies_terms::OWE-4240"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31730 (uart_time). Recovered claim (low value): UART 3,316 bytes at stated baud is about 288 ms Read in dag/derivations/integration/omega_products_2026-11-13/HARDWARE.md (sha256 26edd4e39d5e), budget. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d46586750a984e3035feb13caaed3cc964d2b9efecffea3cc6461e773fc478cf",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "uart-serialization-time-for-3316-bytes",
+      "role": "primary",
+      "statement_sha256": "d46586750a984e3035feb13caaed3cc964d2b9efecffea3cc6461e773fc478cf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "uart-serialization-time-for-3316-bytes",
+      "role": "secondary",
+      "statement_sha256": "d46586750a984e3035feb13caaed3cc964d2b9efecffea3cc6461e773fc478cf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "uart-serialization-time-for-3316-bytes",
+      "role": "secondary",
+      "statement_sha256": "d46586750a984e3035feb13caaed3cc964d2b9efecffea3cc6461e773fc478cf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "At ten transmitted bits per byte and the stated baud the payload serialization takes about 288 milliseconds. The registered calculation uses those quantities.",
+    "reviewed_statement_sha256": "d46586750a984e3035feb13caaed3cc964d2b9efecffea3cc6461e773fc478cf",
+    "slug": "uart-serialization-time-for-3316-bytes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "UART 3,316 bytes at stated baud is about 288 ms"
+}

@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f6f8eaaab2c78f8850ffb3b7b56c3451bec47c739a371984dd622a05a62025a5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_06.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3468",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3468",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3468"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-3468::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Exact MUBs for d=2 and d=4 over Q(zeta_24): five d=4 Pauli lines partition the 15 non-identity Paulis (agrees with ERRATA Mub4 correction) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_06.md (sha256 f6f8eaaab2c7), row mub/char_two.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e0baa562412e9f56ebbf8537346b2730ca2cd83bc26acbe8d89f58b6e8f14acd",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P55",
+      "key": "quantum-bases",
+      "label": "Special bases (entangled, mutual unbiased, etc.)",
+      "review_slug": "dimension-two-and-four-characteristic-two-mub-checks",
+      "role": "primary",
+      "statement_sha256": "e0baa562412e9f56ebbf8537346b2730ca2cd83bc26acbe8d89f58b6e8f14acd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "dimension-two-and-four-characteristic-two-mub-checks",
+      "role": "secondary",
+      "statement_sha256": "e0baa562412e9f56ebbf8537346b2730ca2cd83bc26acbe8d89f58b6e8f14acd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "dimension-two-and-four-characteristic-two-mub-checks",
+      "role": "secondary",
+      "statement_sha256": "e0baa562412e9f56ebbf8537346b2730ca2cd83bc26acbe8d89f58b6e8f14acd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The cited exact projector checks cover dimensions two and four. The five dimension-four commuting Pauli lines partition the fifteen nonidentity Paulis.",
+    "reviewed_statement_sha256": "e0baa562412e9f56ebbf8537346b2730ca2cd83bc26acbe8d89f58b6e8f14acd",
+    "slug": "dimension-two-and-four-characteristic-two-mub-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Exact MUBs for d=2 and d=4 over Q(zeta_24): five d=4 Pauli lines partition the 15 non-identity Paulis …"
+}

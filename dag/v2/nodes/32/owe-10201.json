@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ac6bc716d7c7aee93c66ae1948f734ad1ac84afae9168cb6e076f1b59a503dfc",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/maps_test/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "508b2ce0adb71608fe39f83ee1669ccf32dc1ac90d888815139ba7c3586cd7f0",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/maps_test/evidence/zmod_run_002.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "MAPS-TEST-ZMOD-EXISTENCE-OFF-TERMS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10201",
+  "incoming_edge_ids": [
+    "EDGE::DER-12200::motivates_bridge::OWE-10201",
+    "EDGE::DER-12202::extends_to::OWE-10201",
+    "EDGE::OWE-01::supplies_terms::OWE-10201"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N14"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-12202. compression_exists_iff in DER-12200 needs m | N and d | N. Run 002 searched every carrier map for n <= 12 and all 1 <= m, d <= n off those terms and found a compression (Z/N, step, mod d) -> (Z/m, step, mod d) only for the identity at m = N (43 cases, 484 refuted). DER-12202 checks, for all N, m, d, the statement conjectured from that finite run: a compression exists iff m | N and (d | m or m = N). Finite runs are evidence for the cases run only.",
+  "statement_sha256": "6dafba843eaf7f605a8fc35470a5aff142eaaf1c8782ae6c7e6df66d0e436f8f",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "cyclic-compression-existence-off-the-original-divisibility-terms",
+      "role": "primary",
+      "statement_sha256": "6dafba843eaf7f605a8fc35470a5aff142eaaf1c8782ae6c7e6df66d0e436f8f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "cyclic-compression-existence-off-the-original-divisibility-terms",
+      "role": "secondary",
+      "statement_sha256": "6dafba843eaf7f605a8fc35470a5aff142eaaf1c8782ae6c7e6df66d0e436f8f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-12202",
+      "edge_note_sha256": "5adb57e2fb3d02260669e913254326697702ab7e2835d2b30403e3ee3b77b646",
+      "statement_sha256": "e897cc74123ac01855f01dd1ac0908ba56f9b8dbafb7d08d840f3097ffd4b13b"
+    },
+    "rationale": "The documented general criterion uses m dividing N and either d dividing m or m equal to N.",
+    "reviewed_statement_sha256": "6dafba843eaf7f605a8fc35470a5aff142eaaf1c8782ae6c7e6df66d0e436f8f",
+    "slug": "cyclic-compression-existence-off-the-original-divisibility-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Existence of a compression of the cyclic presentation without the divisibility terms"
+}

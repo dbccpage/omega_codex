@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteFixturesB.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteFixturesB",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesB.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "88362f6efd98037fe8675ebb95f9ed2514cf46661a1b3fc80d95d7757772891b",
+      "theorems": [
+        "OrderedLogVerdicts"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "08fdf7723808608765aceba2d4ec9fea69161d5d4cb7b085df5448d9d1b31f5e",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/OrderedLog.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4526",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24526",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24526"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24526::extends_to::OWE-4526"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Parents occur earlier, clocks strictly rise along causal edges and per-node order holds; a future parent is rejected.",
+  "statement_sha256": "c36b3ef0fea890995a3effba6b11639cead844a4d8b43634cceff476238f1d74",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "event-parent-order-and-clocks",
+      "role": "primary",
+      "statement_sha256": "c36b3ef0fea890995a3effba6b11639cead844a4d8b43634cceff476238f1d74",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "event-parent-order-and-clocks",
+      "role": "secondary",
+      "statement_sha256": "c36b3ef0fea890995a3effba6b11639cead844a4d8b43634cceff476238f1d74",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The event trace requires earlier parents, strictly increasing clocks along parent edges and the declared per-node order.",
+    "reviewed_statement_sha256": "c36b3ef0fea890995a3effba6b11639cead844a4d8b43634cceff476238f1d74",
+    "slug": "event-parent-order-and-clocks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Parents occur earlier, clocks strictly rise along causal edges and per-node order holds; a future parent is rejected"
+}

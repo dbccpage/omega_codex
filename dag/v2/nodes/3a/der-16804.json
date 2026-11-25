@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ShadowAugmentation.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ShadowAugmentation",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/ShadowAugmentation.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ade046d71ca3ffca081333825af3a845197a6f9eb8134c3d05ddcb6522a781aa",
+      "theorems": [
+        "extra_separates",
+        "derived_extra_fails",
+        "successful_extra_is_independent"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "AUGMENTED-SHADOW-PAIR",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16804",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16804"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16804::extends_to::OWE-3336",
+    "EDGE::DER-16804::extends_to::OWE-3338"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Whenever a predictor on the augmented report recovers the target, its extra coordinate separates each colliding pair with different targets. No extra coordinate computed from the original report can do this on that pair.",
+  "statement_sha256": "f7e22904a390a8a8c14eb658b4a9b1615bf78d0c27793c0512109db0396ac8de",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "successful-extra-readout-separates-each-target-collision",
+      "role": "primary",
+      "statement_sha256": "f7e22904a390a8a8c14eb658b4a9b1615bf78d0c27793c0512109db0396ac8de",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "successful-extra-readout-separates-each-target-collision",
+      "role": "secondary",
+      "statement_sha256": "f7e22904a390a8a8c14eb658b4a9b1615bf78d0c27793c0512109db0396ac8de",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A predictor of the target on the augmented report requires the new coordinate to distinguish each target collision. A function of the original report cannot do so.",
+    "reviewed_statement_sha256": "f7e22904a390a8a8c14eb658b4a9b1615bf78d0c27793c0512109db0396ac8de",
+    "slug": "successful-extra-readout-separates-each-target-collision",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A successful extra coordinate separates a target collision"
+}

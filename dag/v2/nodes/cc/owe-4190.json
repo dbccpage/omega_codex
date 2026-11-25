@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3cc2e5ab4a50afe96e1183ec0f527e60a3955890a805915bd649102bdc41dbdb",
+      "kind": "local_disk",
+      "path": "dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4190",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4190",
+  "incoming_edge_ids": [
+    "EDGE::DER-31730::extends_to::OWE-4190",
+    "EDGE::DER-384::motivates_bridge::OWE-4190",
+    "EDGE::OWE-3000::supplies_terms::OWE-4190"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31730 (sign_tails). Recovered claim (low value): Sign-test arithmetic: 5/5 agreement p=1/32, 6/7 gives 1/16, 7/8 gives 9/256 Read in dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md (sha256 3cc2e5ab4a50), audit of earlier review. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "65ed6d7bf8871c22a3afcb00da4487a387c02919a411b211a7508d837b6b7c0f",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "one-sided-exact-sign-test-binomial-tails",
+      "role": "primary",
+      "statement_sha256": "65ed6d7bf8871c22a3afcb00da4487a387c02919a411b211a7508d837b6b7c0f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "one-sided-exact-sign-test-binomial-tails",
+      "role": "secondary",
+      "statement_sha256": "65ed6d7bf8871c22a3afcb00da4487a387c02919a411b211a7508d837b6b7c0f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded probabilities are the upper binomial tails under independent fair signs for the stated three agreement counts.",
+    "reviewed_statement_sha256": "65ed6d7bf8871c22a3afcb00da4487a387c02919a411b211a7508d837b6b7c0f",
+    "slug": "one-sided-exact-sign-test-binomial-tails",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sign-test arithmetic: 5/5 agreement p=1/32, 6/7 gives 1/16, 7/8 gives 9/256"
+}

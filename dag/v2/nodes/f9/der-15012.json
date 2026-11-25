@@ -1,0 +1,177 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CurvatureRefinement.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CurvatureRefinement",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_curvature_refinement_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900",
+      "theorems": [
+        "q_le_refl",
+        "q_le_trans",
+        "q_le_of_lt",
+        "q_lt_of_le_of_lt",
+        "q_lt_of_lt_of_le",
+        "q_add_le_add",
+        "q_sub_le_sub_right",
+        "q_sub_le_sub_left",
+        "q_mul_le_mul_of_nonneg_left",
+        "q_mul_le_mul_of_nonneg_right",
+        "q_mul_le_mul",
+        "q_div_le_div_of_le_left",
+        "q_div_le_div_of_le_right",
+        "q_div_le_iff",
+        "q_le_div_iff",
+        "q_div_lt_iff",
+        "q_natToQ_pos",
+        "q_natToQ_nonneg",
+        "q_natToQ_le",
+        "q_natToQ_add",
+        "q_natToQ_mul",
+        "q_intToQ_le",
+        "q_le_nat_exists",
+        "lifted_triangle_complex_identity",
+        "closed_surface_gauss_bonnet_full_turn",
+        "tetrahedron_gauss_bonnet_two_full_turns",
+        "torus_cap_intrinsic_data_in_quadExt3",
+        "torus_cap_global_deficit_zero",
+        "torus_cap_apex_curvature_blowup",
+        "torus_cap_blowup_unbounded",
+        "torus_cap_distance_distortion_le",
+        "one_add_sq_pos",
+        "stereoNorth_on_sphere",
+        "stereoSouth_on_sphere",
+        "eqParam_on_sphere",
+        "rotQuad_preserves_norm_and_z",
+        "hemiEqSite_on_sphere",
+        "sqDist3_expand",
+        "stereo_chord_sq_eq",
+        "eqParam_chord_sq_eq",
+        "eqParam_step_bounds",
+        "north_grid_min_z",
+        "supporting_normal_eq_zone_upper",
+        "convex_face_link_sq_le",
+        "convex_face_sin_sq_ge",
+        "eq_zone_lower_voronoi_dominance",
+        "symmetric_hemisphere_deficit_split",
+        "hemisphere_two_sided_discrepancy",
+        "hemisphere_refutes_quadratic_rate",
+        "q_div_cancel_den",
+        "schwarzLantern_corner_den_pos",
+        "schwarzLantern_corner_sites_eq",
+        "schwarzLantern_corner_chord_sq_eq",
+        "schwarzLantern_max_link_sq_le",
+        "triangle_3d_area_sq_ge_xy_proj",
+        "schwarzLantern_xy_area_interior_ge",
+        "schwarzLantern_corner_area_eq",
+        "schwarzLantern_corner_area_bound",
+        "schwarzLantern_xy_area_corner_ge",
+        "schwarzLantern_area_ge_quarter_N",
+        "schwarzLantern_excess_over_two_pi",
+        "regular_schwarzLantern_interior_deficit_zero"
+      ]
+    },
+    {
+      "bound_sha256": "06a82040094fe4e1b1c0e6f2b9ad46fdaa03b57167d0320e73c2b88a563480a2",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cayley_menger_schlafli"
+    },
+    {
+      "bound_sha256": "79707a3c931f266ebc4c1e830d825df37e38dec9e6bc0568f1161df3390fe120",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cayley_menger_schlafli_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_cayley_menger_schlafli_mutations"
+    },
+    {
+      "content_sha256": "935f16830b096d3e3413236df277ec52d4e15cef4f1a21b886bd7e95aa2a4a01",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/cayley_menger_schlafli.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "5d783957f5f24f25bccea2da49ab606c3e2f185d9d2dc507e936b7b347d97022",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_15012_curvature_refinement_lantern.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "HYPOTHESIS-H-T1B-CURVATURE-REFINEMENT-LANTERN",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-15012",
+  "incoming_edge_ids": [
+    "EDGE::DER-15010::derives::DER-15012",
+    "EDGE::DER-15011::derives::DER-15012",
+    "EDGE::OWE-01::supplies_terms::DER-15012",
+    "EDGE::TFQ-0617::derives::DER-15012"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays zero-float outward-dyadic interval Gauss-Bonnet on tetrahedron and octahedron (refusing duplicate-face 4-face input and unused vertices), flat-torus cap blowup + BFS distortion at N in {3, 4, 6}, 365-site 680-face N = 12 Delaunay hemisphere net full-weight discrepancy in [1/48, 1/2], N = 64 Schwarz lantern divergence vs convergent m = N control, and semantic mutations."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-15012::derives::DER-16578"
+  ],
+  "research_map_refs": [
+    "N28",
+    "N30"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/CurvatureRefinement.lean (Wave 1 Test 1b, claim_version v1, full-turn units; imports WitnessedDifference.FiniteHermitianization and WitnessedDifference.CayleyMengerSchlafli; dependencies within propext and Quot.sound): separates three 2-surface refinement readouts constructively over Q. Readout 1 certifies per-face lifted complex triangle angle sum 1/2 full turn without a shared radical extension and exact 0-error closed-surface Gauss-Bonnet sum_v delta_v = V - L + F = chi (2 full turns on the tetrahedron, separating chi = 2 from 2 chi = 4: lifted_triangle_complex_identity, closed_surface_gauss_bonnet_full_turn, tetrahedron_gauss_bonnet_two_full_turns). Readout 2 contrasts a flat equilateral torus with single-face 3-triangle cap (unconditional global deficit 0 and apex blowup (delta_P / A*(P))^2 = 4 N^4 / 3: torus_cap_apex_curvature_blowup, torus_cap_blowup_unbounded, plus conditional torus_cap_distance_distortion_le taking both 4/N rerouting bounds as inputs) against the frozen symmetric rational stereographic hemisphere coordinate/zone/covering helper lemmas for N >= 12 (stereoNorth_on_sphere, north_grid_min_z, supporting_normal_eq_zone_upper, convex_face_sin_sq_ge, eq_zone_lower_voronoi_dominance) and the conditional reflection-split inequality (symmetric_hemisphere_deficit_split, hemisphere_two_sided_discrepancy) taking D_pos = D_neg, D_pos + D_neg + D_eq = 2, and 1/(4N) <= D_eq/2 <= 6/N as inputs, plus arithmetic C/N^2 < 1/(4N) refutation (hemisphere_refutes_quadratic_rate); Lean does not yet assemble the all-N cap path-rerouting bounds or Delaunay mesh deficit readouts D_pos, D_neg, D_eq and zone-measure identification, which remain explicitly recorded open geometric assembly steps checked only on finite Rust fixtures (N in {3, 4, 6} BFS torus cap and N = 12 365-site 680-face Delaunay hemisphere net). Readout 3 certifies the rational alternating-ring Schwarz lantern per-triangle Area_xy >= 1/(16 N^3), max link <= 2/N -> 0, and area-sum consequence A_lateral >= N/4, A_lateral - 2 pi >= N/8 for N >= 64 despite vanishing regular-lantern interior deficits (schwarzLantern_max_link_sq_le, schwarzLantern_xy_area_interior_ge, schwarzLantern_xy_area_corner_ge, schwarzLantern_area_ge_quarter_N, schwarzLantern_excess_over_two_pi, regular_schwarzLantern_interior_deficit_zero). Zero-float Rust outward-dyadic interval replay hardens audit_closed_surface_gauss_bonnet against duplicate faces, non-2 link incidence, non-cycle vertex links, and unused vertices, confirms all three finite fixtures, and checks semantic mutations.",
+  "statement_sha256": "5393955b9362f434f13c0cab94c5cc9caa71eda5a306e423763c91c6dde8977e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "52",
+      "key": "combinatorial-geometry",
+      "label": "Convex and discrete geometry",
+      "review_slug": "curvature-refinement-controls",
+      "role": "primary",
+      "statement_sha256": "5393955b9362f434f13c0cab94c5cc9caa71eda5a306e423763c91c6dde8977e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "53",
+      "key": "differential-geometry",
+      "label": "Differential geometry",
+      "review_slug": "curvature-refinement-controls",
+      "role": "secondary",
+      "statement_sha256": "5393955b9362f434f13c0cab94c5cc9caa71eda5a306e423763c91c6dde8977e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "curvature-refinement-controls",
+      "role": "secondary",
+      "statement_sha256": "5393955b9362f434f13c0cab94c5cc9caa71eda5a306e423763c91c6dde8977e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The controls distinguish finite angular deficit, scale behavior, and extrinsic area. The Schwarz lantern demonstrates a failure of area convergence on the specified refinement.",
+    "reviewed_statement_sha256": "5393955b9362f434f13c0cab94c5cc9caa71eda5a306e423763c91c6dde8977e",
+    "slug": "curvature-refinement-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Three discrete-geometry refinement readouts: closed-surface Gauss-Bonnet, torus-cap blowup vs hemisphere boundary law, and extrinsic Schwarz lantern"
+}

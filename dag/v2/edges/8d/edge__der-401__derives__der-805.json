@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-401::derives::DER-805",
+  "edge_terms_docs": [],
+  "from_id": "DER-401",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The construction uses the Unit/Empty distinction from the existing host supply comparison.",
+  "note_sha256": "65ca9e6f30ad752d1f5d2a6ba1d7e8bb16ec1c03eabdaba37dfc9ae5d2e738dc",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-805"
+}

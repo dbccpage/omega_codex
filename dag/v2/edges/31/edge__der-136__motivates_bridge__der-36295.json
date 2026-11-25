@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-136::motivates_bridge::DER-36295",
+  "edge_terms_docs": [],
+  "from_id": "DER-136",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-6295 cites DER-136.",
+  "note_sha256": "c0f858f6aa23d18d3c15394ccd51360105e68521e252d9afff28f629a8c7b71f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-36295"
+}

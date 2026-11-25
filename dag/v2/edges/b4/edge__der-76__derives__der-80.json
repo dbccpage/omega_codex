@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-76::derives::DER-80",
+  "edge_terms_docs": [],
+  "from_id": "DER-76",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Declared-window sector totals from DER-76 contrast with quartic and Z[sqrt(2)] readouts in DER-80.",
+  "note_sha256": "d148fe13300836a5fa6d62b041ffa55f4ba9c04c2cc0b37d5bf8fae7ebd382e4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-80"
+}

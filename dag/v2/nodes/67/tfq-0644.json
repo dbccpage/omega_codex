@@ -1,0 +1,126 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ProtectedCharacterQuotient.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ProtectedCharacterQuotient",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_protected_character_quotient_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "9952a3a03a3d5a97bc4e07c261754100cd9f7958e23ba64aacb44a9b95968186",
+      "theorems": [
+        "subgroup_le_doubleAnnihilator",
+        "character_vanishes_closure_iff"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "a72b6037cf2933cb7dd7410fa63b77bbef5adb8bb3cd83e488737e8cc8ae12aa",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/completions/protected.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "73adbe03f27a2f52c4b5e51dc7205839300aa4d0768748cb77f4647c29934987",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0644_wdp_gb19_protected_character_quotient_annihilator_closure.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "093c8f7a34c48beffb330305c2e969f968d65fd8075268d9f00ea1b6b90c0d33",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/character_quotient.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-GB19-CHARACTER-QUOTIENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0644",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0644",
+    "EDGE::TFQ-0643::derives::TFQ-0644"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0645"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0643"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/character_quotient.rs",
+    "stage": "06_wdp",
+    "uuid": "315ded07-99a0-52b5-b6bb-d51e50ba804f"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0644::derives::TFQ-0645"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb19 protected character quotient annihilator closure formalizes exact relations verified by Lean theorems subgroup_le_doubleAnnihilator, character_vanishes_closure_iff over declared finite carriers.",
+  "statement_sha256": "4470bdd30fa05ab680d96d6084aa5f7c0c2156b86295b2d5839aa987fcb508be",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "rational-character-vanishing-on-double-annihilator-closure",
+      "role": "primary",
+      "statement_sha256": "4470bdd30fa05ab680d96d6084aa5f7c0c2156b86295b2d5839aa987fcb508be",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "rational-character-vanishing-on-double-annihilator-closure",
+      "role": "secondary",
+      "statement_sha256": "4470bdd30fa05ab680d96d6084aa5f7c0c2156b86295b2d5839aa987fcb508be",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Every original element lies in the character closure. A supplied character vanishes there exactly when it vanishes on the original predicate.",
+    "reviewed_statement_sha256": "4470bdd30fa05ab680d96d6084aa5f7c0c2156b86295b2d5839aa987fcb508be",
+    "slug": "rational-character-vanishing-on-double-annihilator-closure",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb19 Protected Character Quotient Annihilator Closure"
+}

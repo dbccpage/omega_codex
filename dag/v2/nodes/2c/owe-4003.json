@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "990b7a822be8d7503590434e2a5560d8a1da5eeb5d6119e1e548505327257396",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4003",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4003",
+  "incoming_edge_ids": [
+    "EDGE::DER-31806::extends_to::OWE-4003",
+    "EDGE::DER-9159::motivates_bridge::OWE-4003",
+    "EDGE::OWE-3000::supplies_terms::OWE-4003"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31806 (signed_laplacian). Recovered claim (low value): PSD Laplacian with a negative weight (w02=-1/2) and positive-edge connectivity can have nonconstant kernel (3,2,1). Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md (sha256 1115f0d818ad), A2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0a7912749291985d6d12583a5adf0454c6878e9cafa33eeeb59a407e2d6820be",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "positive-semidefinite-signed-laplacian-with-nonconstant-kernel",
+      "role": "primary",
+      "statement_sha256": "0a7912749291985d6d12583a5adf0454c6878e9cafa33eeeb59a407e2d6820be",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "positive-semidefinite-signed-laplacian-with-nonconstant-kernel",
+      "role": "secondary",
+      "statement_sha256": "0a7912749291985d6d12583a5adf0454c6878e9cafa33eeeb59a407e2d6820be",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The scaled matrix is a rank-one Gram matrix and annihilates the displayed nonconstant vector despite positive-edge connectivity.",
+    "reviewed_statement_sha256": "0a7912749291985d6d12583a5adf0454c6878e9cafa33eeeb59a407e2d6820be",
+    "slug": "positive-semidefinite-signed-laplacian-with-nonconstant-kernel",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "PSD Laplacian with a negative weight (w02=-1/2) and positive-edge connectivity can have nonconstant kernel …"
+}

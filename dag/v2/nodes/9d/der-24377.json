@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/FiniteNormalFormObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.FiniteNormalFormObligations",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteNormalFormObligations.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ad99e41a47b950af82957d409828e46eb37011434645b49a8cf9ad8957607d3b",
+      "theorems": [
+        "chase_partition_refinement_preserves_distinguished_row",
+        "chase_monotonicity_distinguished_row_exists"
+      ]
+    },
+    {
+      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/NormalFormsCore.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4377",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24377",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24377"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24377::extends_to::OWE-4377"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "If every old tableau equivalence implies the new one, a row distinguished in every column stays distinguished, and existence of such a row is preserved.",
+  "statement_sha256": "99c63cc7b75cede770df21bfc5302910be888ed7adf8ee457b6eef85d7379a1d",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "tableau-refinement-preserves-distinguished-row",
+      "role": "primary",
+      "statement_sha256": "99c63cc7b75cede770df21bfc5302910be888ed7adf8ee457b6eef85d7379a1d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "tableau-refinement-preserves-distinguished-row",
+      "role": "secondary",
+      "statement_sha256": "99c63cc7b75cede770df21bfc5302910be888ed7adf8ee457b6eef85d7379a1d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A row whose entries are equivalent to the distinguished symbols stays distinguished under the supplied equivalence inclusion. The statement concerns preservation of such a row.",
+    "reviewed_statement_sha256": "99c63cc7b75cede770df21bfc5302910be888ed7adf8ee457b6eef85d7379a1d",
+    "slug": "tableau-refinement-preserves-distinguished-row",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Distinguished rows under tableau refinement"
+}

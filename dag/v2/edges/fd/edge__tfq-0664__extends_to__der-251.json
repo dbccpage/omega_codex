@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0664::extends_to::DER-251",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0664",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "the depth-2 clip and removal answers of NativeFutureCompression extend to the depth-r counter (r+1 classes, separator min(a,b)+1); cited, not imported.",
+  "note_sha256": "d60afff6dfeed815935420afdfa70c909ad5d9a1cfa5485414cfec7f6713501d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-251"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6149",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6149",
+  "incoming_edge_ids": [
+    "EDGE::DER-204::motivates_bridge::OWE-6149",
+    "EDGE::OWE-3000::supplies_terms::OWE-6149"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): On the 6-corner 10-patch closed surface over F2 the square of a test 1-cocycle has representative-independent class, is natural under a declared self-map, and is not a coboundary. Legacy source: pfp/infrastructure/tower_research/level_engine/payload/class_operations/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-35.map.json as PFP-35/cup-square-rp2; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "98e3d39a9b591207cf24b8249ed7a9b30ed861e683ac6b04888731169321fef1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "binary-projective-plane-cup-square-class-naturality",
+      "role": "primary",
+      "statement_sha256": "98e3d39a9b591207cf24b8249ed7a9b30ed861e683ac6b04888731169321fef1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "binary-projective-plane-cup-square-class-naturality",
+      "role": "secondary",
+      "statement_sha256": "98e3d39a9b591207cf24b8249ed7a9b30ed861e683ac6b04888731169321fef1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified surface and cochain produce a nonzero square class. The comparison tests changes of representative and a declared self-map.",
+    "reviewed_statement_sha256": "98e3d39a9b591207cf24b8249ed7a9b30ed861e683ac6b04888731169321fef1",
+    "slug": "binary-projective-plane-cup-square-class-naturality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On the 6-corner 10-patch closed surface over F2 the square of a test 1-cocycle has …"
+}

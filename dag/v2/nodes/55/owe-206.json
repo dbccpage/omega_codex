@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/codex_spine.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c91fb62613d210d88a3a9971c9f25982b1297f2fb9a134f5dbcc98f6cb3a5330",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c578058d9c0e23e7327c43067b46d59d2be2d74bfabe39d7de2c5f9c1c942084",
+      "kind": "local_disk",
+      "path": "experiments/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SPINE-R1-TWONESS-HOST-ENVIRONMENT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-206",
+  "incoming_edge_ids": [
+    "EDGE::DER-14101::motivates_bridge::OWE-206",
+    "EDGE::DER-16100::extends_to::OWE-206",
+    "EDGE::OWE-01::supplies_terms::OWE-206"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16100 on the stated terms. For each data-valued inductive family in any well-formed extension, its case eliminator defines a constructor tag. At a fixed index two distinct values are equivalent to two inhabited distinct tags or two distinct values in one tag fibre. The external proof schema and the constructive uniform theorem cover empty, indexed and dependent constructor arguments. Historical obligation: OWED: DER-14101 checks OneClosed closure, the four choice-free entry readings, the DNE price of the image-subtype reading, and the three dropped side conditions. DER-14200 internalizes that closure inside the reflected universe U F. Still open: an external metatheoretic or parametricity statement quantifying over arbitrary user-declared multi-constructor inductive types added to an open Lean 4 environment. Two-ness stays borrowed from the host (OWE-01, OWE-02, OWE-203) on rung 1 of the spine.",
+  "statement_sha256": "ce0cfa374a321d24f928ebf4132c01216e4504add73b89f631badb7cb1a6b279",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "two-point-entry-by-constructor-tags-or-fibre-distinction",
+      "role": "primary",
+      "statement_sha256": "ce0cfa374a321d24f928ebf4132c01216e4504add73b89f631badb7cb1a6b279",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "two-point-entry-by-constructor-tags-or-fibre-distinction",
+      "role": "secondary",
+      "statement_sha256": "ce0cfa374a321d24f928ebf4132c01216e4504add73b89f631badb7cb1a6b279",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The scoped discharge combines the uniform tag-fibre theorem with a case-eliminator schema for well-formed extensions.",
+    "reviewed_statement_sha256": "ce0cfa374a321d24f928ebf4132c01216e4504add73b89f631badb7cb1a6b279",
+    "slug": "two-point-entry-by-constructor-tags-or-fibre-distinction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "External quantification of two-ness over user-declared inductives in an open Lean 4 environment"
+}

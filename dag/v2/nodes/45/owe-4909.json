@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c4000f393255337cb4680b700daa9f369c13204d4b44f50b79f67bbf6f4a5ab",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4909",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4909",
+  "incoming_edge_ids": [
+    "EDGE::DER-189::motivates_bridge::OWE-4909",
+    "EDGE::OWE-3000::supplies_terms::OWE-4909"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Two-value toy context grammar: under sound transfer of every valid trace, accepted contexts equal replayed state; truncated and full histories give different answers. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row PregenesisContextFidelity. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8a0bb389f9ada1ae56b09d3b24584f34ff5cb4776708e7e997d5b450231df53e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "toy-context-fidelity-under-sound-transfer-of-valid-replay-traces",
+      "role": "primary",
+      "statement_sha256": "8a0bb389f9ada1ae56b09d3b24584f34ff5cb4776708e7e997d5b450231df53e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "toy-context-fidelity-under-sound-transfer-of-valid-replay-traces",
+      "role": "secondary",
+      "statement_sha256": "8a0bb389f9ada1ae56b09d3b24584f34ff5cb4776708e7e997d5b450231df53e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "toy-context-fidelity-under-sound-transfer-of-valid-replay-traces",
+      "role": "secondary",
+      "statement_sha256": "8a0bb389f9ada1ae56b09d3b24584f34ff5cb4776708e7e997d5b450231df53e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the two-value grammar, sound transfer of the full valid trace fixes the accepted reading. Truncating the history changes the output in the supplied case.",
+    "reviewed_statement_sha256": "8a0bb389f9ada1ae56b09d3b24584f34ff5cb4776708e7e997d5b450231df53e",
+    "slug": "toy-context-fidelity-under-sound-transfer-of-valid-replay-traces",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two-value toy context grammar: under sound transfer of every valid trace, accepted contexts equal replayed …"
+}

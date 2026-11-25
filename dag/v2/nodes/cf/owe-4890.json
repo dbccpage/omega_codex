@@ -1,0 +1,68 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4890",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4890",
+  "incoming_edge_ids": [
+    "EDGE::DER-24890::extends_to::OWE-4890",
+    "EDGE::OWE-07::motivates_bridge::OWE-4890",
+    "EDGE::OWE-3000::supplies_terms::OWE-4890"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Independent result at DER-24890. On the supplied QOne quotient, group laws, layer coverage and a nonzero half of order two replay independently of the priced acquisition step. Recovered claim (low value): 19L57G1 legacy result not carried: QOne receiver group laws. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b806ee419ae997f1091c125f46be2bf9a5eb568946e07d0117831e41f0084f4c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "native-qone-receiver-group-laws-layers-and-half-class",
+      "role": "primary",
+      "statement_sha256": "b806ee419ae997f1091c125f46be2bf9a5eb568946e07d0117831e41f0084f4c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "native-qone-receiver-group-laws-layers-and-half-class",
+      "role": "secondary",
+      "statement_sha256": "b806ee419ae997f1091c125f46be2bf9a5eb568946e07d0117831e41f0084f4c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The receiver is a supplied quotient of rational classes modulo one. The replay supplies algebraic laws there, while the priced receipt acquisition step still requires input.",
+    "reviewed_statement_sha256": "b806ee419ae997f1091c125f46be2bf9a5eb568946e07d0117831e41f0084f4c",
+    "slug": "native-qone-receiver-group-laws-layers-and-half-class",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: QOne receiver group laws."
+}

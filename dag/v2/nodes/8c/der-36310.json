@@ -1,0 +1,91 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/EndpointCoverage.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.EndpointCoverage",
+      "receipt_path": "dag/derivations/integration/grade_two_nine_row_follow_up/interval/EndpointCoverage.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c2e5e480f486fe9ee6da6f653dc131b0c9e471d578963e6955d1b2d274ac2098",
+      "theorems": [
+        "bracket_or_endpoint",
+        "midpoint_inside",
+        "matched_gap_membership",
+        "nonempty_signature_representative"
+      ]
+    },
+    {
+      "content_sha256": "aabf7ad0cf84bda0c7e138579da79b62a730ae7fc81ca57c0333cca4eda9ec36",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_nine_row_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "representation",
+  "code": "GRADE-TWO-NINE-ROW-4710",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36310",
+  "incoming_edge_ids": [
+    "EDGE::DER-36210::derives::DER-36310",
+    "EDGE::OWE-01::supplies_terms::DER-36310"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36310::derives::DER-36410",
+    "EDGE::DER-36310::extends_to::OWE-4710"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In the listed strictly sorted endpoints, any rational reading with nonempty support has the same interval membership at a listed endpoint or at the midpoint of two adjacent endpoints.",
+  "statement_sha256": "62d1d0760f0ced5e11bdc5e91d611eb6a9c1030e439c6a0634a2f49379d0e6d7",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "interval-signature-representatives",
+      "role": "primary",
+      "statement_sha256": "62d1d0760f0ced5e11bdc5e91d611eb6a9c1030e439c6a0634a2f49379d0e6d7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "interval-signature-representatives",
+      "role": "secondary",
+      "statement_sha256": "62d1d0760f0ced5e11bdc5e91d611eb6a9c1030e439c6a0634a2f49379d0e6d7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "interval-signature-representatives",
+      "role": "secondary",
+      "statement_sha256": "62d1d0760f0ced5e11bdc5e91d611eb6a9c1030e439c6a0634a2f49379d0e6d7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the supplied sorted endpoints a nonempty membership signature has an endpoint or gap-midpoint representative.",
+    "reviewed_statement_sha256": "62d1d0760f0ced5e11bdc5e91d611eb6a9c1030e439c6a0634a2f49379d0e6d7",
+    "slug": "interval-signature-representatives",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Representative for every nonempty interval report signature"
+}

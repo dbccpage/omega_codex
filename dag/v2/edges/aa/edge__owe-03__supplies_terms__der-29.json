@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-29",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses S2 symmetric closure on Bool x Bool to quotient diagonal/off-diagonal C2 orbits onto Fin 3",
+  "note_sha256": "baf9498de97a496d966a8c08fb0e0833321b48a7d56d752da931ec55ae9957ae",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S2_symmetric_closure"
+  ],
+  "to_id": "DER-29"
+}

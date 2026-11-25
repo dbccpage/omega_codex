@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-153::extends_to::DER-10598",
+  "edge_terms_docs": [],
+  "from_id": "DER-153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the whole-fibre theorems beside report-only acceptance at DER-153.",
+  "note_sha256": "d1828e61cd8e3f0a93f9b85b1d52b858bdbb70edda95d26226a5740efda9e21d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10598"
+}

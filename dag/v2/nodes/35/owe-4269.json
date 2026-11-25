@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "edbd95c0c2eda4a3def0aaa8c10a5da4868996d8d4538ba30ee3cd9665a7de57",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/00_general_theory_uros_mssn_math.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4269",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4269",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4269",
+    "EDGE::OWE-3000::supplies_terms::OWE-4269"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Higher-arity residual tau_k nonzero and outside the primitive span with a context witness implies S(n+1) > S(n) Read in dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/00_general_theory_uros_mssn_math.md (sha256 edbd95c0c2ed), Section 12. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "826b8c675706808bf63fcd757bef5c6c3e53c50bfa5507203915773f5dc4f1cb",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "higher-arity-context-residual-and-generator-rank-growth",
+      "role": "primary",
+      "statement_sha256": "826b8c675706808bf63fcd757bef5c6c3e53c50bfa5507203915773f5dc4f1cb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "higher-arity-context-residual-and-generator-rank-growth",
+      "role": "secondary",
+      "statement_sha256": "826b8c675706808bf63fcd757bef5c6c3e53c50bfa5507203915773f5dc4f1cb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "higher-arity-context-residual-and-generator-rank-growth",
+      "role": "secondary",
+      "statement_sha256": "826b8c675706808bf63fcd757bef5c6c3e53c50bfa5507203915773f5dc4f1cb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source posits a witnessed higher-arity residual outside the lower primitive span. The rank conclusion requires the proposed lifting terms to preserve that separation.",
+    "reviewed_statement_sha256": "826b8c675706808bf63fcd757bef5c6c3e53c50bfa5507203915773f5dc4f1cb",
+    "slug": "higher-arity-context-residual-and-generator-rank-growth",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Higher-arity residual tau_k nonzero and outside the primitive span with a context witness implies S(n+1) > …"
+}

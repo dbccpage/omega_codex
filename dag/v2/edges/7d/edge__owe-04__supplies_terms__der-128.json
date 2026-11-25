@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-04::supplies_terms::DER-128",
+  "edge_terms_docs": [],
+  "from_id": "OWE-04",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "The adapter works over step histories (words of events with an Option-valued step), as the parent node does.",
+  "note_sha256": "a131abe753ca8eac89f6d1119b8eb64484662eef5449deb99534000ebb2c16b8",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "M3_step_history_dynamics"
+  ],
+  "to_id": "DER-128"
+}

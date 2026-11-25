@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6abff226d3a09901bb196ac9edd55913ab5027c9714d806fd5a01599882ee22a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3543",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3543",
+  "incoming_edge_ids": [
+    "EDGE::DER-16604::extends_to::OWE-3543",
+    "EDGE::DER-189::motivates_bridge::OWE-3543",
+    "EDGE::OWE-3000::supplies_terms::OWE-3543"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16604. Recovered claim (medium value): Higher-arity residual: if singletons are exact the sum is exact. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1bfa1ae5e9ead52789f0fdc11c4cd4473cae0b2dca426ad341851c88a8ebc608",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "exactness-of-finite-sums-of-exact-elements",
+      "role": "primary",
+      "statement_sha256": "1bfa1ae5e9ead52789f0fdc11c4cd4473cae0b2dca426ad341851c88a8ebc608",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "exactness-of-finite-sums-of-exact-elements",
+      "role": "secondary",
+      "statement_sha256": "1bfa1ae5e9ead52789f0fdc11c4cd4473cae0b2dca426ad341851c88a8ebc608",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16604",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "156ca7cf0418aeb18629f8acc6fa953d4622bfdd99a239f9f68b48caf43c58a3"
+    },
+    "rationale": "Preserving zero and addition makes the image close under the defined finite right-associated sum.",
+    "reviewed_statement_sha256": "1bfa1ae5e9ead52789f0fdc11c4cd4473cae0b2dca426ad341851c88a8ebc608",
+    "slug": "exactness-of-finite-sums-of-exact-elements",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Higher-arity residual: if singletons are exact the sum is exact."
+}

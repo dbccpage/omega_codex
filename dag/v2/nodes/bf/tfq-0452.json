@@ -1,0 +1,147 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch7.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch7",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch7_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "325cb7b3dd05bf6b4c4f5081935af36bbddc9493b7404f2bb3cce46bc0e32fc5",
+      "theorems": [
+        "closure_round_bound_allPairs",
+        "closure_fixpoint_no_unresolved_demand",
+        "collapsed_pair_needs_external_policy_or_supply",
+        "identity_is_index_not_profile_u0f",
+        "distinct_indices_can_share_profile",
+        "no_hom_from_self_loop_to_strict_clock",
+        "stuttered_adequate_process_not_state_minimal",
+        "sealed_terminal_clauses_a_to_f_bundle",
+        "sn4_terminal_demand_empty_with_retained_history",
+        "complete_graph_cycle_rank_identity"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/distinction.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_distinction"
+    },
+    {
+      "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/distinction.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "647c3a9194feea1405ccd039f02f2a642259ef0be11d83de99ee24a5bdbcb14a",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0452_identity_is_index_not_profile.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a873603f0b0c3ee749ac94020c59476f3d2e6e0aca6e429a65c55d938a50e16d",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/genesis_and_sn.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "PGW-IDENTITY-IS-INDEX-NOT-PROFILE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0452",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0452",
+    "EDGE::TFQ-0451::derives::TFQ-0452"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0453"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0451"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/genesis_and_sn.rs",
+    "stage": "06_wdp",
+    "uuid": "3faf6bec-8e88-51ff-a142-ac2a9644aba1"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0452::derives::TFQ-0453"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Token identity in discrete substrates is maintained by an underlying index rather than behavioral observation profiles. Token identity is an index; distinct tokens can share identical observation profiles.",
+  "statement_sha256": "451ee93f6feae4832ea25c94255bc53ee40b347685c9fd65aaa854d6bf8d575e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "distinct-token-indices-and-equal-profiles",
+      "role": "primary",
+      "statement_sha256": "451ee93f6feae4832ea25c94255bc53ee40b347685c9fd65aaa854d6bf8d575e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "distinct-token-indices-and-equal-profiles",
+      "role": "secondary",
+      "statement_sha256": "451ee93f6feae4832ea25c94255bc53ee40b347685c9fd65aaa854d6bf8d575e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0451",
+      "statement_sha256": "c5a4bae5c26187fa13a0a440ff9bdafb5321d3efef176e72b5462a239ba1c18e"
+    },
+    "rationale": "Different token indices can have the same report profile on the supplied presentation carrier.",
+    "reviewed_statement_sha256": "451ee93f6feae4832ea25c94255bc53ee40b347685c9fd65aaa854d6bf8d575e",
+    "slug": "distinct-token-indices-and-equal-profiles",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Identity Is Index Not Profile"
+}

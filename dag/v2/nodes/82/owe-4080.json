@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d4bcaee18327ac00bcdc6ec2faac94b5ae516568baee4e1c7c63ab5dc3eb08d2",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/owe_36_leftover_classification_totality.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4080",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4080",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4080",
+    "EDGE::OWE-36::motivates_bridge::OWE-4080"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For identification of distinct in-range terms, totality follows from deciding Bare G u or Bare G v (remark of the paper, not carried). Read in dag/derivations/08_succession/owe_36_leftover_classification_totality.md (sha256 97529e9bd8f5), §3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c0da5ed56a90d061393dae7c9b30f02b0b354130cf08f28e01ee190ad0fe5fd0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "leftover-classification-totality-from-bare-disjunction",
+      "role": "primary",
+      "statement_sha256": "c0da5ed56a90d061393dae7c9b30f02b0b354130cf08f28e01ee190ad0fe5fd0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "leftover-classification-totality-from-bare-disjunction",
+      "role": "secondary",
+      "statement_sha256": "c0da5ed56a90d061393dae7c9b30f02b0b354130cf08f28e01ee190ad0fe5fd0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "leftover-classification-totality-from-bare-disjunction",
+      "role": "secondary",
+      "statement_sha256": "c0da5ed56a90d061393dae7c9b30f02b0b354130cf08f28e01ee190ad0fe5fd0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "For distinct in-range identifications the recorded split uses decidability of the disjunction of the two Bare membership predicates.",
+    "reviewed_statement_sha256": "c0da5ed56a90d061393dae7c9b30f02b0b354130cf08f28e01ee190ad0fe5fd0",
+    "slug": "leftover-classification-totality-from-bare-disjunction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For identification of distinct in-range terms, totality follows from deciding Bare G u or Bare G v (remark …"
+}

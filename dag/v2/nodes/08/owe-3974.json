@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3974",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3974",
+  "incoming_edge_ids": [
+    "EDGE::DER-09::motivates_bridge::OWE-3974",
+    "EDGE::OWE-3000::supplies_terms::OWE-3974"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): nonreify_carrier_bound (legacy Refusal.lean:142). Read in dag/derivations/01_pregenesis/foundation_notes/research_map.md (sha256 e605078eb974), Refusal section. The reader could not decide whether a node carries it (possibly DER-09 nonreify_data_preserved_on_dup). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "3360ff1b3474660f169431449022f4fa0ace8e24a3f536b4e27983828b1bc363",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "legacy-nonreifying-same-token-carrier-bound",
+      "role": "primary",
+      "statement_sha256": "3360ff1b3474660f169431449022f4fa0ace8e24a3f536b4e27983828b1bc363",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "legacy-nonreifying-same-token-carrier-bound",
+      "role": "secondary",
+      "statement_sha256": "3360ff1b3474660f169431449022f4fa0ace8e24a3f536b4e27983828b1bc363",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "legacy-nonreifying-same-token-carrier-bound",
+      "role": "secondary",
+      "statement_sha256": "3360ff1b3474660f169431449022f4fa0ace8e24a3f536b4e27983828b1bc363",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source preserves the at-most-one-token condition in the three declared modes when every token event uses the named token.",
+    "reviewed_statement_sha256": "3360ff1b3474660f169431449022f4fa0ace8e24a3f536b4e27983828b1bc363",
+    "slug": "legacy-nonreifying-same-token-carrier-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "nonreify_carrier_bound (legacy Refusal.lean:142)."
+}

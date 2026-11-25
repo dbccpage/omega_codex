@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0549::derives::DER-204",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0549",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports WdpBatch2 and uses rp2Delta1Table, rp2DoubleRightInvTable and matEntry for the RP^2 instance; generalizes rp2_single_triangle_not_integer_coboundary to every odd-total cochain and adds the converse on the table.",
+  "note_sha256": "428ab6fd22391e1391a5fdeeb85a2c226210240877d6e55d85025cf463e4d6c4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-204"
+}

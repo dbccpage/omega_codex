@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6249",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6249",
+  "incoming_edge_ids": [
+    "EDGE::DER-250::motivates_bridge::OWE-6249",
+    "EDGE::OWE-3000::supplies_terms::OWE-6249"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Named space (carrier<=3, <=3 directed edges, 6 laws): un-oriented min bill 7, oriented min 8; oriented minimum retains two classes (irreflexive, asymmetric). Legacy source: research/priced_admissions/priced.py:orientation_report,_minimum; receipts/priced_admissions.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-16.map.json as L57-research-16/pa-orientation-minimum; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "bf17d912c13e9ff89c068e95e815dd95a95cc533d7e3007b87953833e187fd26",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "bounded-oriented-and-unoriented-law-bill-minima",
+      "role": "primary",
+      "statement_sha256": "bf17d912c13e9ff89c068e95e815dd95a95cc533d7e3007b87953833e187fd26",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "bounded-oriented-and-unoriented-law-bill-minima",
+      "role": "secondary",
+      "statement_sha256": "bf17d912c13e9ff89c068e95e815dd95a95cc533d7e3007b87953833e187fd26",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-oriented-and-unoriented-law-bill-minima",
+      "role": "secondary",
+      "statement_sha256": "bf17d912c13e9ff89c068e95e815dd95a95cc533d7e3007b87953833e187fd26",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the comparison with at most three points and three edges, the two families have different minimum bills. The oriented minimum still has two types.",
+    "reviewed_statement_sha256": "bf17d912c13e9ff89c068e95e815dd95a95cc533d7e3007b87953833e187fd26",
+    "slug": "bounded-oriented-and-unoriented-law-bill-minima",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Named space (carrier<=3, <=3 directed edges, 6 laws): un-oriented min bill 7, oriented min 8; oriented …"
+}

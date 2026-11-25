@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent3/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6343",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6343",
+  "incoming_edge_ids": [
+    "EDGE::DER-33017::extends_to::OWE-6343",
+    "EDGE::OWE-3000::supplies_terms::OWE-6343"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-33017. Historical intake. Recovered claim (low value): Spec promises Bouchet/Van den Nest F2 linear-system certificates; code has only cut-rank, BFS orbit exhaustion (<=25000 states) or UNKNOWN. All 14 hidden non-equivalent cases are cut-rank separated. Legacy source: workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/CHALLENGE.md:26,63; reference_solver/orbit_search.py:decide_local_equivalence; judge_packet/checkers/independent_checker.py. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c024-bouchet-certificate-missing; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a5c0422c99f478847164eed2b12c9ed1c4bafe6b30718d6570b92e2a5805025a",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "local-complementation-fixture-coverage-and-general-certificate-gap",
+      "role": "primary",
+      "statement_sha256": "a5c0422c99f478847164eed2b12c9ed1c4bafe6b30718d6570b92e2a5805025a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "local-complementation-fixture-coverage-and-general-certificate-gap",
+      "role": "secondary",
+      "statement_sha256": "a5c0422c99f478847164eed2b12c9ed1c4bafe6b30718d6570b92e2a5805025a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "local-complementation-fixture-coverage-and-general-certificate-gap",
+      "role": "secondary",
+      "statement_sha256": "a5c0422c99f478847164eed2b12c9ed1c4bafe6b30718d6570b92e2a5805025a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-33017",
+      "edge_note_sha256": "09cd3e62eee0788dcd43f2e52412150e7ac5a84d2ecf9633c92bf833d1344614",
+      "statement_sha256": "09cd3e62eee0788dcd43f2e52412150e7ac5a84d2ecf9633c92bf833d1344614"
+    },
+    "rationale": "The pinned negative cases all have unequal cut rank. The recorded implementation supports bounded orbit and replay checks, while the promised general linear-system certificate is a separate claim.",
+    "reviewed_statement_sha256": "a5c0422c99f478847164eed2b12c9ed1c4bafe6b30718d6570b92e2a5805025a",
+    "slug": "local-complementation-fixture-coverage-and-general-certificate-gap",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Spec promises Bouchet/Van den Nest F2 linear-system certificates; code has only cut-rank, BFS orbit …"
+}

@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/IntegerDifferences.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.IntegerDifferences",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/IntegerDifferences.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1716742c2a2fa1931f34b81ea97eb8313610a53adfbaf96b71f35c3808894261",
+      "theorems": [
+        "localGreenGlobalRed_context_obstruction_of_witness"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f59243d870e042b6c44b46de65f54cca9f78edad19cb527e333a76b32cdc6dc4",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/PrimitiveDifference.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+      "kind": "local_disk",
+      "path": "lean4/LGGR/PrimitiveDifference.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-4679",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24679",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24679"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24679::extends_to::OWE-4679"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Context obstruction from a local-green/global-red witness.",
+  "statement_sha256": "da50fd0e2c7b5302322b31224fc312a26ab7aa391b622e9f04ad3aca485de133",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "local-pass-global-failure-obstructs-context",
+      "role": "primary",
+      "statement_sha256": "da50fd0e2c7b5302322b31224fc312a26ab7aa391b622e9f04ad3aca485de133",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "local-pass-global-failure-obstructs-context",
+      "role": "secondary",
+      "statement_sha256": "da50fd0e2c7b5302322b31224fc312a26ab7aa391b622e9f04ad3aca485de133",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A supplied local-pass and global-failure witness yields the stated context obstruction.",
+    "reviewed_statement_sha256": "da50fd0e2c7b5302322b31224fc312a26ab7aa391b622e9f04ad3aca485de133",
+    "slug": "local-pass-global-failure-obstructs-context",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Context obstruction from a local-green/global-red witness"
+}

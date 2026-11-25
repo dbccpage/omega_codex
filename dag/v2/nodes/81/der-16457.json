@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ExactMeasurementTables.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ExactMeasurementTables",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ExactMeasurementTables.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028",
+      "theorems": [
+        "closed_faces_pos_walks_ok",
+        "closed_faces_pos_faces_match",
+        "closed_faces_pos_closed",
+        "closed_faces_own_neg_closed"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "QUEUE-PROOF-3375",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16457",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16457"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16457::extends_to::OWE-3375"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In the tetrahedral S₃ fixture the ordered face holonomies with their tails multiply to the identity. The altered control fails closure.",
+  "statement_sha256": "5810243d01dfaefe513f65c09a4b0587dd57fceea2821da23b5210a757462549",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "ordered-tetrahedral-face-holonomy",
+      "role": "primary",
+      "statement_sha256": "5810243d01dfaefe513f65c09a4b0587dd57fceea2821da23b5210a757462549",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "ordered-tetrahedral-face-holonomy",
+      "role": "secondary",
+      "statement_sha256": "5810243d01dfaefe513f65c09a4b0587dd57fceea2821da23b5210a757462549",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified S3 tetrahedral holonomies close while the altered control fails.",
+    "reviewed_statement_sha256": "5810243d01dfaefe513f65c09a4b0587dd57fceea2821da23b5210a757462549",
+    "slug": "ordered-tetrahedral-face-holonomy",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ordered face holonomies on a tetrahedron"
+}

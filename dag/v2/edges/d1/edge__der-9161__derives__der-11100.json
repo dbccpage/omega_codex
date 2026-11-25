@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9161::derives::DER-11100",
+  "edge_terms_docs": [],
+  "from_id": "DER-9161",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Same isotropic report, contexts and sign convention; the two-run cap is strictly above the single-run boundary and strictly below 2p^2 <= d^2.",
+  "note_sha256": "fd3fc28b6f35a9819ed5a9b7002a2e2a231f5d78ee36d44ede65cfeafd4173a3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11100"
+}

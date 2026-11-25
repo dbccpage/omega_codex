@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6151",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6151",
+  "incoming_edge_ids": [
+    "EDGE::DER-26151::extends_to::OWE-6151",
+    "EDGE::OWE-3000::supplies_terms::OWE-6151"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-26151. Recovered claim (low value): Claimed isolating intervals of a rational polynomial's real roots are checked by Sturm sign-change counts and square-freeness. Legacy source: pfp/infrastructure/tower_research/level_engine/payload/isolated_roots/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-35.map.json as PFP-35/isolated-roots-sturm; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e5817b0f13806536bb366a9342cefa653671e282ee7ad923aefe083827ab9235",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "65",
+      "key": "numerical-analysis",
+      "label": "Numerical analysis",
+      "review_slug": "sturm-sign-variation-root-interval-certificate-fixtures",
+      "role": "primary",
+      "statement_sha256": "e5817b0f13806536bb366a9342cefa653671e282ee7ad923aefe083827ab9235",
+      "system": "MSC2020"
+    },
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "sturm-sign-variation-root-interval-certificate-fixtures",
+      "role": "secondary",
+      "statement_sha256": "e5817b0f13806536bb366a9342cefa653671e282ee7ad923aefe083827ab9235",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-26151",
+      "edge_note_sha256": "4f3c33d7681b458a49536f50ca07f6441888f27cf1c5c13d74ef86daf0299c5a",
+      "statement_sha256": "c3006a9dffe988ccb047e18a628a4f27c2b71c8c6c52cc106e913a8c0946df89"
+    },
+    "rationale": "The rational fixtures trace the Sturm sequence, nonzero endpoint signs and squarefreeness. The accepted interval has variation drop one.",
+    "reviewed_statement_sha256": "e5817b0f13806536bb366a9342cefa653671e282ee7ad923aefe083827ab9235",
+    "slug": "sturm-sign-variation-root-interval-certificate-fixtures",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Claimed isolating intervals of a rational polynomial's real roots are checked by Sturm sign-change counts …"
+}

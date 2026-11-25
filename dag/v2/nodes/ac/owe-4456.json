@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4456",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4456",
+  "incoming_edge_ids": [
+    "EDGE::DER-24456::extends_to::OWE-4456",
+    "EDGE::DER-263::motivates_bridge::OWE-4456",
+    "EDGE::OWE-3000::supplies_terms::OWE-4456"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-24456. Recovered claim (low value): Sector conditioning is idempotent and project-then-mix differs from mix-then-project on (1,0,1) (qm021_idempotent_conditioning_and_order_sensitivity) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.399. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "af84c32fb6cedf4bf2dc047ac12f6c37d13307712e8f2af3b3d19de6578a37c8",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P47",
+      "key": "quantum-channels",
+      "label": "Quantum channels, fidelity",
+      "review_slug": "idempotent-sector-conditioning-can-fail-to-commute-with-mixing",
+      "role": "primary",
+      "statement_sha256": "af84c32fb6cedf4bf2dc047ac12f6c37d13307712e8f2af3b3d19de6578a37c8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "idempotent-sector-conditioning-can-fail-to-commute-with-mixing",
+      "role": "secondary",
+      "statement_sha256": "af84c32fb6cedf4bf2dc047ac12f6c37d13307712e8f2af3b3d19de6578a37c8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-24456",
+      "edge_note_sha256": "884442c936cd4c4d5dbc8d4692610abc7ab773cf6870d34e070297b9c7b124a2",
+      "statement_sha256": "3b82c82c7c352e73980463517cab5e47091102200d96d7c1542f71bbad30672b"
+    },
+    "rationale": "The supplied projection is idempotent. Conditioning and the equally weighted swap mixture in opposite orders differ at the displayed input.",
+    "reviewed_statement_sha256": "af84c32fb6cedf4bf2dc047ac12f6c37d13307712e8f2af3b3d19de6578a37c8",
+    "slug": "idempotent-sector-conditioning-can-fail-to-commute-with-mixing",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Sector conditioning is idempotent and project-then-mix differs from mix-then-project on (1,0,1) …"
+}

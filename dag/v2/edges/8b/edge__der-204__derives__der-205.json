@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-204::derives::DER-205",
+  "edge_terms_docs": [],
+  "from_id": "DER-204",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports WitnessedDifference.TorsionPairingCertificate (DER-204, same wave) and builds on its statements.",
+  "note_sha256": "1a34e4d56b9c7f83c322e69e9da5bd19916447f78d8bf4a3d2103c270a112626",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-205"
+}

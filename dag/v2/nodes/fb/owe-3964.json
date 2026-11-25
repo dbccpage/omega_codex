@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "37c7ed86ae0ed902af7f2ff68427d1142fb7f6457851b93db5214e12549328de",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4ae941492256d3a389702d7e033987c7d1e4d2fdb5749a4d1e7ddfe47d717119",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_receipts/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3964",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3964",
+  "incoming_edge_ids": [
+    "EDGE::DER-16789::extends_to::OWE-3964",
+    "EDGE::DER-20::motivates_bridge::OWE-3964",
+    "EDGE::OWE-3000::supplies_terms::OWE-3964"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16789. Recovered claim (low value): Deletion countermodels for each of d(a)=0, d(p)=1, 0!=1 (Python check). Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py (sha256 37c7ed86ae0e), main. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "9611d15b58d4febf908b51727c05b08f8f5d4e8084f29a103f4921ce2ae4cdc5",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "three-deletion-controls-for-distinct-endpoint-outputs",
+      "role": "primary",
+      "statement_sha256": "9611d15b58d4febf908b51727c05b08f8f5d4e8084f29a103f4921ce2ae4cdc5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "three-deletion-controls-for-distinct-endpoint-outputs",
+      "role": "secondary",
+      "statement_sha256": "9611d15b58d4febf908b51727c05b08f8f5d4e8084f29a103f4921ce2ae4cdc5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16789",
+      "edge_note_sha256": "0fa8af08cdfcbb18a801b1800e8d7a78eefdba6a0684671e33d9b5454109a4fd",
+      "statement_sha256": "d81fbbb1808857769fd2967ba9c18410d1be96c509d93f9c285bf47881b4dc97"
+    },
+    "rationale": "For each deleted endpoint equation or output inequality, a one-point input and collapsed endpoints satisfy the other two terms.",
+    "reviewed_statement_sha256": "9611d15b58d4febf908b51727c05b08f8f5d4e8084f29a103f4921ce2ae4cdc5",
+    "slug": "three-deletion-controls-for-distinct-endpoint-outputs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Deletion countermodels for each of d(a)=0, d(p)=1, 0!=1 (Python check)."
+}

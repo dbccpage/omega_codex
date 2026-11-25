@@ -1,0 +1,157 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/FiniteWindowObstruction.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.FiniteWindowObstruction",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_window_obstruction_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "0f64cbcb0ef2b7a73a9952340d1997916dd6bcc0fcc4f3aaa0b5fa6b169cdf20",
+      "theorems": [
+        "add_zero",
+        "neg_add",
+        "closure_repair_invariant",
+        "exact_implies_closed",
+        "exact_not_active",
+        "sector_trichotomy",
+        "active_closure_survives_every_repair",
+        "kappa_descends_iff",
+        "kappa_mk",
+        "kappa_eq_zero_iff",
+        "kappa_not_defined_instance",
+        "representatives_disagree_instance",
+        "isPhi_shift",
+        "isPhi_unique",
+        "isPhi_zero_iff",
+        "isPhi_nonneg",
+        "diag_unique",
+        "diag_eq_exact_iff",
+        "diag_eq_closed_iff",
+        "diag_eq_active_iff",
+        "ne_zero_iff_pos",
+        "ratio_class",
+        "tri_phi",
+        "tri_gamma2"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "6103907743991083ecb9edcd31383ea7e1bb8e3fc978d86e3e3e807f03d877bd",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_layer6_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_layer6_suites"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5ebdf3580c7ddf8c84db1688b9a7123930c7f1488cf36c96f8d52dab2a0e30c2",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_54_wdp_finite_window_obstruction_and_diagnostic_trichotomy.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-FINITE-WINDOW-OBSTRUCTION-AND-DIAGNOSTIC-TRICHOTOMY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target",
+    "M1_carrier_multiplicity"
+  ],
+  "id": "DER-54",
+  "incoming_edge_ids": [
+    "EDGE::DER-13::derives::DER-54",
+    "EDGE::DER-38::derives::DER-54",
+    "EDGE::DER-51::derives::DER-54",
+    "EDGE::OWE-01::supplies_terms::DER-54",
+    "EDGE::OWE-03::supplies_terms::DER-54",
+    "EDGE::OWE-04::supplies_terms::DER-54"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-54::derives::DER-254",
+    "EDGE::DER-54::derives::DER-73",
+    "EDGE::DER-54::extends_to::DER-255",
+    "EDGE::DER-54::motivates_bridge::DER-34993",
+    "EDGE::DER-54::motivates_bridge::OWE-3445",
+    "EDGE::DER-54::motivates_bridge::OWE-3446",
+    "EDGE::DER-54::motivates_bridge::OWE-4267",
+    "EDGE::DER-54::motivates_bridge::OWE-4993",
+    "EDGE::DER-54::motivates_bridge::OWE-6008",
+    "EDGE::DER-54::motivates_bridge::OWE-6383"
+  ],
+  "research_map_refs": [
+    "N26",
+    "N27",
+    "N28",
+    "N29",
+    "N30",
+    "OQ-02"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/FiniteWindowObstruction.lean, constructs the Classical.choice-free Lean-core port of CochainWindow and WdpDegree1Window: establishes repair invariance of closure, exactness-implies-closure, constructive three-sector trichotomy (Exact, ActiveClosureFailure, ClosedResidual), and survival of active closure failure across all 0-cochain repairs (add_zero, neg_add, closure_repair_invariant, exact_implies_closed, exact_not_active, sector_trichotomy, active_closure_survives_every_repair), characterizes degree-1 quotient descent of d1 to Q1Int iff forall a, d1 (d0 a) = 0 with explicit countermodels when d1 o d0 != 0 (kappa_descends_iff, kappa_mk, kappa_eq_zero_iff, kappa_not_defined_instance, representatives_disagree_instance), verifies quotient-defect IsPhi shift invariance, uniqueness, zero-characterization, and nonnegativity (isPhi_shift, isPhi_unique, isPhi_zero_iff, isPhi_nonneg), and establishes unique three-class diagnostic classification Diag from (phi, gam) together with the filled-triangle witness Phi1 = 2, Gamma2 = 2 (diag_unique, diag_eq_exact_iff, diag_eq_closed_iff, diag_eq_active_iff, ne_zero_iff_pos, ratio_class, tri_phi, tri_gamma2).",
+  "statement_sha256": "9ecc839d3acdddd8b7e5c168fa67a6b4bd1ed203f17e9d3544d99114979efe20",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cochain-trichotomy-and-degree-one-descent",
+      "role": "primary",
+      "statement_sha256": "9ecc839d3acdddd8b7e5c168fa67a6b4bd1ed203f17e9d3544d99114979efe20",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "cochain-trichotomy-and-degree-one-descent",
+      "role": "secondary",
+      "statement_sha256": "9ecc839d3acdddd8b7e5c168fa67a6b4bd1ed203f17e9d3544d99114979efe20",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Exact, closed residual and active closure failure are distinct on the given window. Degree-one boundary descent holds precisely when consecutive maps compose to zero.",
+    "reviewed_statement_sha256": "9ecc839d3acdddd8b7e5c168fa67a6b4bd1ed203f17e9d3544d99114979efe20",
+    "slug": "cochain-trichotomy-and-degree-one-descent",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Abstract Cochain Window Trichotomy, Degree-1 Quotient Descent iff d1 o d0 = 0, and Three-Class Diagnostic Classifier"
+}

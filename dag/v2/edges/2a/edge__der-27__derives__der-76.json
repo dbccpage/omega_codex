@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-27::derives::DER-76",
+  "edge_terms_docs": [],
+  "from_id": "DER-27",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Orbit-decomposed sector weights in DER-27 feed weighted counting cost in DER-76.",
+  "note_sha256": "01b86630ad99264fff0aa300635eeb9b5787d68383d745464806cfd10c579f42",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-76"
+}

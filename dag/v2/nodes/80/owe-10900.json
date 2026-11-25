@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b4016c455c012b6c5f41b8af9ac9326b458ab14a21895e0f5ec11828a55bd85c",
+      "kind": "local_disk",
+      "path": "dag/derivations/29_computation/der_12902_counted_np_verifier.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "SHORT-CERTIFICATE-LENGTH-FOR-REACH",
+  "defines_terms": [
+    "short_certificate_length_for_reach"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "short_certificate_length_for_reach"
+  ],
+  "id": "OWE-10900",
+  "incoming_edge_ids": [
+    "EDGE::DER-12902::motivates_bridge::OWE-10900",
+    "EDGE::DER-16202::extends_to::OWE-10900"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: DER-12902 checks that, on one declared cost model, the counted certificate check of DER-12900 is a polynomial verifier, and that a language is in NP of that model when each accepted instance has a witness inside the cubic checking budget. What is not shown is a polynomial bound, in the length of the instance, on the bit length of some certificate for every reachable target. Owed: such a bound for the reach language of a declared rule list, or a recorded reason the bound does not hold for some rule lists. Until then unbounded reach is not placed in NP of this model. Whether P and NP agree stays open (OWE-51). Reconstruction: DER-16202 checks the following result. For the fixed zero-deletion rule in arbitrary word contexts, every reachable pair has a checked certificate of bit length at most (encoded instance length+2)^2.",
+  "statement_sha256": "8376187311e2a312fe313c880aab38bebb458e1abb86fe6a1fc7ecdb437f1c6b",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "polynomial-reach-certificate-length-on-fixed-zero-deletion-rule",
+      "role": "primary",
+      "statement_sha256": "8376187311e2a312fe313c880aab38bebb458e1abb86fe6a1fc7ecdb437f1c6b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "polynomial-reach-certificate-length-on-fixed-zero-deletion-rule",
+      "role": "secondary",
+      "statement_sha256": "8376187311e2a312fe313c880aab38bebb458e1abb86fe6a1fc7ecdb437f1c6b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "polynomial-reach-certificate-length-on-fixed-zero-deletion-rule",
+      "role": "secondary",
+      "statement_sha256": "8376187311e2a312fe313c880aab38bebb458e1abb86fe6a1fc7ecdb437f1c6b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The registered quadratic witness applies to the fixed zero-deletion rule in arbitrary word contexts. Arbitrary rule lists have their own certificate-length question.",
+    "reviewed_statement_sha256": "8376187311e2a312fe313c880aab38bebb458e1abb86fe6a1fc7ecdb437f1c6b",
+    "slug": "polynomial-reach-certificate-length-on-fixed-zero-deletion-rule",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A polynomial bound on certificate bit length for every reachable target"
+}

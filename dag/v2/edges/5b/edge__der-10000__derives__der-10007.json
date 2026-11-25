@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10000::derives::DER-10007",
+  "edge_terms_docs": [],
+  "from_id": "DER-10000",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The repair laws use the residual of DER-10000.",
+  "note_sha256": "b797230fecf011301fdaf3f71a290d423b990539787d3d46e1b084648bffec71",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10007"
+}

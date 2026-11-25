@@ -1,0 +1,124 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CountingFailure.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CountingFailure",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2762d26882831501f3c1c3f4ab2cbdfb17a5f441a121be31a801172757ca5c92",
+      "theorems": [
+        "independent_of_probe",
+        "independence_not_symmetric"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_one_way_of_seeing"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/counting_account.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fe81b03afb680ab17c40dbcba8773803f7072b055678101c08ffc7faae1d2699",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_78_wdp_counting_cost_one_way_independence.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "WDP-COUNTING-COST-ONE-WAY-INDEPENDENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-78",
+  "incoming_edge_ids": [
+    "EDGE::DER-76::derives::DER-78",
+    "EDGE::OWE-01::supplies_terms::DER-78",
+    "EDGE::OWE-03::supplies_terms::DER-78"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-78::derives::DER-82"
+  ],
+  "research_map_refs": [
+    "N20",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingFailure (Slice S3, 2 theorems, zero placeholders, zero Classical.choice): shows that under the two-sector counting cost, presentation [1,0] is independent of probe [1,-1] across all rational scalings p/q with q > 0 (independent_of_probe), whereas [1,-1] fails reverse independence at t = -1 (independence_not_symmetric).",
+  "statement_sha256": "bb2929337a57fd83238dafbfc28dadaa2476d8ad380aec16a37d3a8cc9b4839d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "asymmetric-probe-independence-under-counting",
+      "role": "primary",
+      "statement_sha256": "bb2929337a57fd83238dafbfc28dadaa2476d8ad380aec16a37d3a8cc9b4839d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "asymmetric-probe-independence-under-counting",
+      "role": "secondary",
+      "statement_sha256": "bb2929337a57fd83238dafbfc28dadaa2476d8ad380aec16a37d3a8cc9b4839d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied pair meets one directional independence condition for every rational scaling but the reversed pair fails at the stated scaling.",
+    "reviewed_statement_sha256": "bb2929337a57fd83238dafbfc28dadaa2476d8ad380aec16a37d3a8cc9b4839d",
+    "slug": "asymmetric-probe-independence-under-counting",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Asymmetry of Probe Independence Under Two-Sector Counting Cost"
+}

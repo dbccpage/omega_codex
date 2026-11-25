@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12305::motivates_bridge::OWE-10306",
+  "edge_terms_docs": [],
+  "from_id": "DER-12305",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Coprime counting fixes w = 1; the count itself is a chosen term.",
+  "note_sha256": "a21f4acf68f82a3f634ff4a9ee7a37f5ff00828c15e453db2160e366ec9279af",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10306"
+}

@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "f5d324ffbd44db599de5a7da67fb9e9182bf1d107e94b80e9129df9d2efdb5a7",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "eb1b671560ebe9b0f377a858ad0da1d524043741f218e27c3b4018a5fb33030e",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/algebra.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "FTC-PRIMITIVE-DYADIC-ROOT-TOWER",
+  "defines_terms": [
+    "primitive_dyadic_root_tower_terms"
+  ],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "primitive_dyadic_root_tower_terms"
+  ],
+  "id": "OWE-49",
+  "incoming_edge_ids": [
+    "EDGE::DER-16216::extends_to::OWE-49",
+    "EDGE::DER-176::motivates_bridge::OWE-49",
+    "EDGE::DER-343::motivates_bridge::OWE-49",
+    "EDGE::DER-344::motivates_bridge::OWE-49",
+    "EDGE::DER-347::motivates_bridge::OWE-49"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-49::motivates_bridge::OWE-48",
+    "EDGE::OWE-49::motivates_bridge::OWE-6204"
+  ],
+  "research_map_refs": [
+    "N23",
+    "OQ-05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: DER-176 takes a primitive 2^n-th root at each level as a hypothesis, and over the integers no level n >= 2 has one (no_integer_dyadic_root). Owed: one exact scalar ring without zero divisors carrying a compatible family zeta_n with zeta_(n+1)^2 = zeta_n, primitive at every level. A constructive route: the cyclotomic quotients Z[x]/(x^(2^(n-1)) + 1) with x as zeta_n, and their direct limit, with the absence of zero divisors shown for each quotient. Discharge: a core-only Lean construction meeting the PrimitiveRoot structure of DER-176 at every n. Admission: primitive_dyadic_root_tower_terms. Reconstruction: The derivation records the mathematical argument, its domain, and the remaining formal requirements. Reconstruction: DER-16216 checks the following result. Starting in the five-element field, adjoining successive square roots of an anisotropic parameter doubles the order at each stage. The constructive direct limit of the injective extensions is one commutative scalar domain and satisfies the PrimitiveRoot and DyadicRoots interfaces of DER-176 at every level.",
+  "statement_sha256": "104e7366b8ed8cf3c7188cd0815e238cd8a3d034c95b427fa2478d3d6bfce55d",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "compatible-dyadic-roots",
+      "role": "primary",
+      "statement_sha256": "104e7366b8ed8cf3c7188cd0815e238cd8a3d034c95b427fa2478d3d6bfce55d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "compatible-dyadic-roots",
+      "role": "secondary",
+      "statement_sha256": "104e7366b8ed8cf3c7188cd0815e238cd8a3d034c95b427fa2478d3d6bfce55d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "compatible-dyadic-roots",
+      "role": "secondary",
+      "statement_sha256": "104e7366b8ed8cf3c7188cd0815e238cd8a3d034c95b427fa2478d3d6bfce55d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The recorded discharge constructs a scalar domain using a direct limit of injective finite extensions. The application is uniform dyadic character sums.",
+    "reviewed_statement_sha256": "104e7366b8ed8cf3c7188cd0815e238cd8a3d034c95b427fa2478d3d6bfce55d",
+    "slug": "compatible-dyadic-roots",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A Scalar Ring with a Primitive 2^n-th Root of Unity for Every n"
+}

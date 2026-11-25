@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9344::motivates_bridge::OWE-5021",
+  "edge_terms_docs": [],
+  "from_id": "DER-9344",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The module H3AccountTwentyfourth bears on the twentyfourth seed; its open remainder stays OWE-5021.",
+  "note_sha256": "e17c5830a9e7df6186ad4110ec8c967a144e3f860d313a3c3fb49fc4ff5cb753",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-5021"
+}

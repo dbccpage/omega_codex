@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6339",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6339",
+  "incoming_edge_ids": [
+    "EDGE::DER-36339::extends_to::OWE-6339",
+    "EDGE::DER-38::motivates_bridge::OWE-6339",
+    "EDGE::OWE-3000::supplies_terms::OWE-6339"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36339. Recovered claim (low value): Over Q, d0(t)=(t,0), d1(a,b)=b: id ~ 0 via H1(a,b)=a, H2(t)=(0,t) (d0H1+H2d1=id), yet id and 0 send (0,1) to different classes in C1/im d0. Legacy source: wiki/Rewriting-WDP-Examples.md:Example 3. Listed in the legacy claim map legacy_2026-11-10/PFP-57.map.json as PFP-57/homotopy-not-raw-class; main carries only a special case or weaker form (DER-38). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2084977ab65166a39104417fdc7fdd4224a7a0b1586cf388f768ad500a8c0bdf",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "homotopic-maps-can-differ-on-unreduced-quotient",
+      "role": "primary",
+      "statement_sha256": "2084977ab65166a39104417fdc7fdd4224a7a0b1586cf388f768ad500a8c0bdf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "homotopic-maps-can-differ-on-unreduced-quotient",
+      "role": "secondary",
+      "statement_sha256": "2084977ab65166a39104417fdc7fdd4224a7a0b1586cf388f768ad500a8c0bdf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36339",
+      "edge_note_sha256": "e8ad9e9652e62ee6c3a364a114b03a3e6274068255fa9f941b2bae1d901ab2ef",
+      "statement_sha256": "a0fb1685df979b103b1096327702413f5b3fb9312ce871ac81d415186c7f6383"
+    },
+    "rationale": "The displayed homotopy connects identity and zero. The vector outside the boundary image still gives distinct classes in the quotient by that image alone.",
+    "reviewed_statement_sha256": "2084977ab65166a39104417fdc7fdd4224a7a0b1586cf388f768ad500a8c0bdf",
+    "slug": "homotopic-maps-can-differ-on-unreduced-quotient",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Over Q, d0(t)=(t,0), d1(a,b)=b: id ~ 0 via H1(a,b)=a, H2(t)=(0,t) (d0H1+H2d1=id), yet id and 0 send (0,1) …"
+}

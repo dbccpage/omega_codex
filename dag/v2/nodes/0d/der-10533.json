@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/ResearchDossiers.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.ResearchDossiers",
+      "receipt_path": "dag/derivations/cw_migration/evidence/research_dossiers_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c512783a7d8adf4f97cb53b7ab160604bb79adb5ef85b0800711a36f0570f62b",
+      "theorems": [
+        "run_program",
+        "program_shapes",
+        "own_two_taps",
+        "own_one_tap",
+        "own_stop",
+        "shared_output",
+        "extra_tap_adds_one",
+        "cards_through_eight"
+      ]
+    },
+    {
+      "bound_sha256": "e4353e7490f11a01d6a7061516df6472cf8fb96ac3e204d0c4c7296c7893c9e2",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_research_dossiers.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_research_dossiers"
+    },
+    {
+      "content_sha256": "fa1b00953fa2e5818d6d4dbc110b54bed5f0a987936dfe8e1623f673f20a0258",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10531_research_dossiers.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "CW-M07-CARD",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10533",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::extends_to::DER-10533",
+    "EDGE::OWE-01::supplies_terms::DER-10533"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A card is a list of tap and stop instructions. Running a stop returns the card with its first tap removed and costs 1. Running a tap adds one to the cost of the rest. The program of n taps followed by one stop returns that deleted card and costs n + 1. On its own card, two taps then stop costs 3 and returns one tap then stop; one tap then stop costs 2 and returns stop; stop costs 1 and returns stop. The output card of these three programs agrees on every input card, and each extra tap adds one to the cost. The number of cards of length at most 8 on this two-letter alphabet, counted by summing powers of two from 0 through 8, is 511. These are finite identities in CognitiveWarfare.ResearchDossiers. The query budget stays at DER-152. Measured rates and office narratives stay at OWE-8020.",
+  "statement_sha256": "f8e66f807d2974e829588aae85f3d9e3f94bbe0d4f4f9ba6964c4d17ac9d0e1f",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "tap-stop-card-programs-agree-on-output-with-distinct-costs",
+      "role": "primary",
+      "statement_sha256": "f8e66f807d2974e829588aae85f3d9e3f94bbe0d4f4f9ba6964c4d17ac9d0e1f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "tap-stop-card-programs-agree-on-output-with-distinct-costs",
+      "role": "secondary",
+      "statement_sha256": "f8e66f807d2974e829588aae85f3d9e3f94bbe0d4f4f9ba6964c4d17ac9d0e1f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each tap before the stop increases cost while the returned card loses its first tap. The binary-word count gives the supplied finite card band.",
+    "reviewed_statement_sha256": "f8e66f807d2974e829588aae85f3d9e3f94bbe0d4f4f9ba6964c4d17ac9d0e1f",
+    "slug": "tap-stop-card-programs-agree-on-output-with-distinct-costs",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A tap card reaches a stop fixed point"
+}

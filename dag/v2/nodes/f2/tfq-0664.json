@@ -1,0 +1,172 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/NativeFutureCompression.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.NativeFutureCompression",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_native_future_compression_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c58fab03c2f6e34b1eca0bbb97376276eeb5ac27c7b5e24072dbac4ac1963988",
+      "theorems": [
+        "sumOn_add",
+        "sumOn_sub",
+        "sumOn_zero",
+        "sumOn_swap",
+        "normalization_preserves_signed_sum",
+        "sumOn_permutation",
+        "square_sum_permutation",
+        "clipped_eq_self_of_sum_le_two",
+        "min2_eq_of_lt2",
+        "min2_ge2_of_not_lt2",
+        "signedSum_tail_eq",
+        "signedSum_head_eq",
+        "sum_tail_le_four",
+        "sum_tail_le_two",
+        "clipped_signed_counts_unique",
+        "two_removal_answers_determine_clip",
+        "removal_answers_determine_clips",
+        "count_report_injective",
+        "unequal_counts_have_separating_observation",
+        "adequate_report_is_injective",
+        "bound_five_clipped_collision",
+        "priceAdd_zero",
+        "zero_priceAdd",
+        "priceAdd_assoc",
+        "step_projection",
+        "step_reflection",
+        "layer_path_length",
+        "fine_path_append",
+        "fine_path_deterministic",
+        "layer_path_append",
+        "project_fine_path",
+        "lift_layer_path",
+        "lifted_empty_path_is_identity",
+        "zero_price_step_retains_occurrence",
+        "occurrence_count_composes",
+        "horizon_two_composition_bound"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/histories.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3b2c3ab72d8189139e35d592f05e3b89a6ef62c9eeeb7ed16583a05a6b56dc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0664_wdp_sc17_native_future_compression_automata_quotient.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "774fa6cb7cfd325f85a621969ab7843bd5e11c3aa24c7e2b0d08efe90eb06ee6",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/observer_future_compression.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC17-FUTURE-COMPRESS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0664",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0664",
+    "EDGE::TFQ-0663::derives::TFQ-0664"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0665"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0663"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/observer_future_compression.rs",
+    "stage": "06_wdp",
+    "uuid": "809f7794-8c76-5e5e-b568-d21112d6d2a3"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0664::derives::TFQ-0665",
+    "EDGE::TFQ-0664::extends_to::DER-251",
+    "EDGE::TFQ-0664::motivates_bridge::OWE-3545",
+    "EDGE::TFQ-0664::motivates_bridge::OWE-4817"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc17 native future compression automata quotient formalizes exact relations verified by Lean theorems sumOn_add, sumOn_sub over declared finite carriers.",
+  "statement_sha256": "9f2404c9ac77732f2f19a5d9ae4c3d1d6986e244b9266c25eceae04fff77a06c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "future-compression-clipped-count-and-signed-sum-controls",
+      "role": "primary",
+      "statement_sha256": "9f2404c9ac77732f2f19a5d9ae4c3d1d6986e244b9266c25eceae04fff77a06c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "future-compression-clipped-count-and-signed-sum-controls",
+      "role": "secondary",
+      "statement_sha256": "9f2404c9ac77732f2f19a5d9ae4c3d1d6986e244b9266c25eceae04fff77a06c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "future-compression-clipped-count-and-signed-sum-controls",
+      "role": "secondary",
+      "statement_sha256": "9f2404c9ac77732f2f19a5d9ae4c3d1d6986e244b9266c25eceae04fff77a06c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite sums commute with the stated updates. Clipping and a signed total recover counts in the declared small-mass range, feeding the finite continuation quotient.",
+    "reviewed_statement_sha256": "9f2404c9ac77732f2f19a5d9ae4c3d1d6986e244b9266c25eceae04fff77a06c",
+    "slug": "future-compression-clipped-count-and-signed-sum-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc17 Native Future Compression Automata Quotient"
+}

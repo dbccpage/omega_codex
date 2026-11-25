@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-346",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Lean core supplies equality and quotients. The incidence model, declared links and locality constraint are inputs.",
+  "note_sha256": "06b382e2d3ae1632521434f1b8efb2c72ea9adf578be3e2dc9b8425b778a61e2",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-346"
+}

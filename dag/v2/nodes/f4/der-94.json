@@ -1,0 +1,160 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CabelloParity.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CabelloParity",
+      "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_cabello_parity_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f39890a149eb1ec31858dda55558d484663441693d60c8c9da2162b26bd62741",
+      "theorems": [
+        "contexts_distinct",
+        "all_contexts_orthogonal",
+        "all_rays_degree_two",
+        "finSum_congr",
+        "finSum_add",
+        "finSum_mul_left",
+        "finSum_zero",
+        "finSum_single",
+        "tetrad_sum_eq",
+        "double_count",
+        "total_eq_twice_ray_sum",
+        "cabello_valuation_obstruction",
+        "dropped_context_breaks_degree",
+        "dropped_context_valuation",
+        "h020_reconciliation",
+        "h020Index_injective"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "11650ea7e6c14a8d3c8b76c80d346880be561732f17f2f4f51feab68e9b91145",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/test_cabello_parity_mutations.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cabello_parity_mutations"
+    },
+    {
+      "bound_sha256": "2026d95bfb24963a78d54827b3373c66074e2143d26dc4ed4c28b4a535ce1db6",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/src/bin/check_cf_negative_mass.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_cf_negative_mass"
+    },
+    {
+      "bound_sha256": "75dbcd447936a4e0c808f1b629e8a5a368c5062a5a530522e00e78361fb41785",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_cf_negative_mass.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cf_negative_mass"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "L57-CABELLO-18-RAY-PARITY-OBSTRUCTION",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-94",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-94",
+    "EDGE::TFQ-0596::extends_to::DER-94"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-94::extends_to::DER-116",
+    "EDGE::DER-94::extends_to::DER-164",
+    "EDGE::DER-94::extends_to::IMG-04",
+    "EDGE::DER-94::motivates_bridge::DER-17113",
+    "EDGE::DER-94::motivates_bridge::OWE-3063",
+    "EDGE::DER-94::motivates_bridge::OWE-3089",
+    "EDGE::DER-94::motivates_bridge::OWE-3143",
+    "EDGE::DER-94::motivates_bridge::OWE-3149",
+    "EDGE::DER-94::motivates_bridge::OWE-3155",
+    "EDGE::DER-94::motivates_bridge::OWE-3161",
+    "EDGE::DER-94::motivates_bridge::OWE-3162",
+    "EDGE::DER-94::motivates_bridge::OWE-3164",
+    "EDGE::DER-94::motivates_bridge::OWE-3165",
+    "EDGE::DER-94::motivates_bridge::OWE-3166",
+    "EDGE::DER-94::motivates_bridge::OWE-3170",
+    "EDGE::DER-94::motivates_bridge::OWE-3172",
+    "EDGE::DER-94::motivates_bridge::OWE-3174",
+    "EDGE::DER-94::motivates_bridge::OWE-3175",
+    "EDGE::DER-94::motivates_bridge::OWE-3501",
+    "EDGE::DER-94::motivates_bridge::OWE-3509",
+    "EDGE::DER-94::motivates_bridge::OWE-3882",
+    "EDGE::DER-94::motivates_bridge::OWE-3887",
+    "EDGE::DER-94::motivates_bridge::OWE-3889",
+    "EDGE::DER-94::motivates_bridge::OWE-3895",
+    "EDGE::DER-94::motivates_bridge::OWE-3896",
+    "EDGE::DER-94::motivates_bridge::OWE-4455",
+    "EDGE::DER-94::motivates_bridge::OWE-4691",
+    "EDGE::DER-94::motivates_bridge::OWE-4940"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/CabelloParity.lean (core-only reconstruction of 19L57G1@217130a:research/p208b_contextuality_nonlocality/lean/ContextualityNonlocality.lean; structural obstruction over the class of Nat valuations, finite combinatorics only, not a Born-rule or Gleason result): on one supplied table of 18 rays in {-1,0,1}^4 and 9 contexts, every context is four distinct pairwise orthogonal rays under the integer dot product and every ray lies in exactly two contexts (contexts_distinct, all_contexts_orthogonal, all_rays_degree_two, decided); a double-counting identity for any context table (double_count) with degree two gives total context sum = 2 * ray sum (total_eq_twice_ray_sum), so no v : Fin 18 -> Nat gives every context the sum 1 (cabello_valuation_obstruction). The parity step reads the same table the orthogonality and degree checks read, which the source did not. Negative fixtures, decided: deleting context 8 leaves ray 6 at degree 1 (dropped_context_breaks_degree) and admits an explicit valuation with all eight remaining context sums 1 (dropped_context_valuation). Ray indices are reconciled with atlas WDP quantum.py:H020 by the coordinate map (x,y,z,w) -> (w,y,x,z) up to sign (h020_reconciliation, h020Index_injective).",
+  "statement_sha256": "86c1f477d1250939cd2f43a16c658481bbf7b7dd708d1804bbf25e7962230bfb",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "cabello-eighteen-ray-parity-obstruction",
+      "role": "primary",
+      "statement_sha256": "86c1f477d1250939cd2f43a16c658481bbf7b7dd708d1804bbf25e7962230bfb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "cabello-eighteen-ray-parity-obstruction",
+      "role": "secondary",
+      "statement_sha256": "86c1f477d1250939cd2f43a16c658481bbf7b7dd708d1804bbf25e7962230bfb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "cabello-eighteen-ray-parity-obstruction",
+      "role": "secondary",
+      "statement_sha256": "86c1f477d1250939cd2f43a16c658481bbf7b7dd708d1804bbf25e7962230bfb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Nine contexts would require an odd total under a one-per-context valuation. Each ray occurs twice, forcing an even sum in the declared natural-valued model.",
+    "reviewed_statement_sha256": "86c1f477d1250939cd2f43a16c658481bbf7b7dd708d1804bbf25e7962230bfb",
+    "slug": "cabello-eighteen-ray-parity-obstruction",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Cabello 18-Ray Parity Obstruction on One Shared Table"
+}

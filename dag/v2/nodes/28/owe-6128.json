@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6128",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6128",
+  "incoming_edge_ids": [
+    "EDGE::DER-26128::extends_to::OWE-6128",
+    "EDGE::OWE-3000::supplies_terms::OWE-6128"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-26128. A profitable unilateral change contradicts the requirement that every deviation have nonpositive gain. At (a,x) the first player can change to b for payoff 5 instead of 3. Recovered claim (low value): A claimed stable joint move is refuted by one profitable unilateral change; in the prisoner's-dilemma table, (a,x) is refuted since player 1 gets 5>3 by moving to b. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/stable_profiles/lean/StableProfiles.lean:own_neg_no_gain. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/stable-profiles-deviation; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/stable_profiles/spec.py; pfp/infrastructure/tower_research/level_engine/payload/stable_profiles/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c916e92c589d216ff026145e22d803f4c1951d568e60defa31dcf13336582145",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "91A",
+      "key": "game-theory",
+      "label": "Game theory",
+      "review_slug": "profitable-unilateral-deviation-defeats-stable-move",
+      "role": "primary",
+      "statement_sha256": "c916e92c589d216ff026145e22d803f4c1951d568e60defa31dcf13336582145",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-26128",
+    "rationale": "Inherited subject classification from discharged source DER-26128.",
+    "reviewed_statement_sha256": "c916e92c589d216ff026145e22d803f4c1951d568e60defa31dcf13336582145",
+    "slug": "profitable-unilateral-deviation-defeats-stable-move",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "A claimed stable joint move is refuted by one profitable unilateral change; in the prisoner's-dilemma …"
+}

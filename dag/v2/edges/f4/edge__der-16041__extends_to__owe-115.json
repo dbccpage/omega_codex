@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16041::extends_to::OWE-115",
+  "edge_terms_docs": [],
+  "from_id": "DER-16041",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The exact reciprocal-radius score lies between n/(n−1) and n. A connected maximizer exists for every n≥6 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path.",
+  "note_sha256": "299612f72c3293d5bedadefdc17023be1b72a4bb0a344da37041ef67af14aac0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-115"
+}

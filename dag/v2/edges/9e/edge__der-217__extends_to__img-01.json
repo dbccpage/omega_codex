@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-217::extends_to::IMG-01",
+  "edge_terms_docs": [],
+  "from_id": "DER-217",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "carries one higher k-simplex carrier, the boundary of Delta^5, with explicit degree-3 and degree-4 coboundaries; arbitrary k-simplex complexes and presheaf cohomology stay open, nothing is discharged.",
+  "note_sha256": "ad0d2a7bad0fba0fb948c3f29a923904ff2a0fac8e28e1862df76754d41e3b4c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-01"
+}

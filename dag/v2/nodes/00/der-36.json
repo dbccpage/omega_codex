@@ -1,0 +1,161 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RetentionChoices.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RetentionChoices",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_retention_choices_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3d3c1590856e6da728104dafa8978fbcf9b57c4ffad8aad1bc48010e361b72b4",
+      "theorems": [
+        "every_packet_reassembles",
+        "independently_combined_projections",
+        "word_compatible_is_forward_compatible",
+        "greatest_forward_relation",
+        "word_compatible_reflexive",
+        "word_compatible_symmetric",
+        "comparison_transitive_implies_word_compatible_transitive",
+        "word_compatible_equivalence_iff_transitive",
+        "raw_readout_descends_iff",
+        "fixed_point_free_output_symmetry_refutes_readout",
+        "word_compatible_below_every_approximation",
+        "approximation_respects_reports",
+        "stabilized_approximation_iff_word_compatible",
+        "run_identity",
+        "identity_updates_word_compatible_iff",
+        "declared_tolerance_reflexive_symmetric",
+        "static_tolerance_nontransitive_countermodel"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_admission_replay"
+    },
+    {
+      "bound_sha256": "1d756e26afef1fefb17c0d3d0c4c524ad6b4c254e3b2fef20a1809c3c2ade8f4",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_wdp_earlier_layers_suites"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "b1b3383e89d3d3c76e26b0b1eb0736ba39ed903c6c0f07e0194eb12cf9e8350f",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/retention_choices.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "13705c727780b44088f91c237be8c2d5e0a2e54023a92fecd967e45bc6457686",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/der_36_wdp_retention_choices_and_nontransitive_tolerance.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "WDP-RETENTION-CHOICES-AND-NONTRANSITIVE-TOLERANCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S4_retention_state_bit",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-36",
+  "incoming_edge_ids": [
+    "EDGE::DER-01::derives::DER-36",
+    "EDGE::DER-09::derives::DER-36",
+    "EDGE::DER-10::derives::DER-36",
+    "EDGE::DER-35::derives::DER-36",
+    "EDGE::OWE-01::supplies_terms::DER-36",
+    "EDGE::OWE-03::supplies_terms::DER-36",
+    "EDGE::OWE-04::supplies_terms::DER-36"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N09",
+    "N15",
+    "N16",
+    "OQ-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/RetentionChoices.lean, establishes Cartesian independence of retention packet fields (every_packet_reassembles, independently_combined_projections), all-word forward compatibility as the greatest forward-compatible relation (word_compatible_is_forward_compatible, greatest_forward_relation, word_compatible_reflexive, word_compatible_symmetric, comparison_transitive_implies_word_compatible_transitive), the exact transitivity criterion for equivalence quotient formation (word_compatible_equivalence_iff_transitive), necessary and sufficient constant-on-classes condition for raw readout descent (raw_readout_descends_iff), fixed-point-free output symmetry refutation of invariant readouts (fixed_point_free_output_symmetry_refutes_readout), forward approximation stabilization (word_compatible_below_every_approximation, approximation_respects_reports, stabilized_approximation_iff_word_compatible), and the 3-report nontransitive tolerance countermodel under identity updates (run_identity, identity_updates_word_compatible_iff, declared_tolerance_reflexive_symmetric, static_tolerance_nontransitive_countermodel).",
+  "statement_sha256": "a8cd8afbb3449cb9c006b74caa5e8d93fbe054e92cc486997b6936a062469f3d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "word-compatible-retention-and-readout-descent",
+      "role": "primary",
+      "statement_sha256": "a8cd8afbb3449cb9c006b74caa5e8d93fbe054e92cc486997b6936a062469f3d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "word-compatible-retention-and-readout-descent",
+      "role": "secondary",
+      "statement_sha256": "a8cd8afbb3449cb9c006b74caa5e8d93fbe054e92cc486997b6936a062469f3d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "word-compatible-retention-and-readout-descent",
+      "role": "secondary",
+      "statement_sha256": "a8cd8afbb3449cb9c006b74caa5e8d93fbe054e92cc486997b6936a062469f3d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The greatest forward-compatible relation is given by all-word comparison. Its transitivity controls equivalence quotient formation and constancy controls readout descent. A supplied nontransitive tolerance witnesses a failure.",
+    "reviewed_statement_sha256": "a8cd8afbb3449cb9c006b74caa5e8d93fbe054e92cc486997b6936a062469f3d",
+    "slug": "word-compatible-retention-and-readout-descent",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witnessed-Difference Structural Retention Packets, All-Word Tolerance Compatibility, Readout Descent, and Nontransitive Tolerance Countermodel"
+}

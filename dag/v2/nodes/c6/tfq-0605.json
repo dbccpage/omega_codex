@@ -1,0 +1,135 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/OperatorNorm/SchattenOrthogonal.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.OperatorNorm.SchattenOrthogonal",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_operator_norm_schatten_orthogonal_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b251e896e5e4e492f841b9f82f76754694e74599b08603d094a27e28f1084bbe",
+      "theorems": [
+        "foldr_add",
+        "schatten1_orthogonal_additive",
+        "foldr_scale",
+        "schatten1_homogeneous",
+        "foldr_sq_add",
+        "schatten2_sq_orthogonal_additive",
+        "schatten2_not_additive",
+        "schattenInf_not_additive",
+        "blocks_orthogonal",
+        "blocks_schatten1_additive",
+        "sq_cross",
+        "blocks_schatten2_cross_defect",
+        "schatten2_orthogonal_defect_nonzero",
+        "schattenInf_orthogonal_defect_nonzero"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f12304871a1144187769428e7c1025ffe1cdab714b67c050b52bf82af2ebad0b",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0605_gs003_vector_and_quantum_observer_geometries.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d05a74f2cffcf5a36b46e445d5ee9ff844b23827ea8e117e970644711e13a07c",
+      "kind": "local_disk",
+      "path": "code/rust/src/gauge_selection/gs003_observer_geometries.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-GS-003-OBSERVER-GEOMETRIES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0605",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0605",
+    "EDGE::TFQ-0604::derives::TFQ-0605"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0608"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0604"
+    ],
+    "primary_rust_module": "code/rust/src/gauge_selection/gs003_observer_geometries.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "6925731d-797e-5550-a82b-a5d736b64281"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0605::derives::TFQ-0608",
+    "EDGE::TFQ-0605::motivates_bridge::OWE-3056",
+    "EDGE::TFQ-0605::motivates_bridge::OWE-3145",
+    "EDGE::TFQ-0605::motivates_bridge::OWE-4709"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The Schatten 1-norm (trace norm) is strictly additive on orthogonal operators, whereas Schatten 2 and infinity norms fail orthogonal additivity.",
+  "statement_sha256": "451d74d32dbfe650cef88742b7fa9ebc13fa63b9e37e285a0abf8198f7bedf99",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "47",
+      "key": "operator-theory",
+      "label": "Operator theory",
+      "review_slug": "orthogonal-schattens-and-finite-block-additivity",
+      "role": "primary",
+      "statement_sha256": "451d74d32dbfe650cef88742b7fa9ebc13fa63b9e37e285a0abf8198f7bedf99",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "orthogonal-schattens-and-finite-block-additivity",
+      "role": "secondary",
+      "statement_sha256": "451d74d32dbfe650cef88742b7fa9ebc13fa63b9e37e285a0abf8198f7bedf99",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated orthogonal sums give trace-norm additivity. The square-sum formula and two explicit failures distinguish the other registered norms.",
+    "reviewed_statement_sha256": "451d74d32dbfe650cef88742b7fa9ebc13fa63b9e37e285a0abf8198f7bedf99",
+    "slug": "orthogonal-schattens-and-finite-block-additivity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Gs003 Vector And Quantum Observer Geometries"
+}

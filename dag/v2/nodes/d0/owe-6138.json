@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6138",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6138",
+  "incoming_edge_ids": [
+    "EDGE::DER-72::motivates_bridge::OWE-6138",
+    "EDGE::OWE-3000::supplies_terms::OWE-6138"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): With the harness's partial restriction (identity on lifted image, NON_DESCENT otherwise) in place of the carrier's down map, both steps pass all 16 conditions (diagnostic depth 2); not the carrier's map, so no verdict. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/tests/test_ladder.py:test_a_partial_carrier_map_would_give_depth_two. Listed in the legacy claim map legacy_2026-11-10/PFP-32.map.json as PFP-32/partial-restriction-diagnostic; main carries only a special case or weaker form (code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "de23acca33a3b8984c27fb7716ff7226bccec4200c38a490c4d49ea9cddc6a5a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "image-partial-restriction-substitute-and-carrier-scope",
+      "role": "primary",
+      "statement_sha256": "de23acca33a3b8984c27fb7716ff7226bccec4200c38a490c4d49ea9cddc6a5a",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "image-partial-restriction-substitute-and-carrier-scope",
+      "role": "secondary",
+      "statement_sha256": "de23acca33a3b8984c27fb7716ff7226bccec4200c38a490c4d49ea9cddc6a5a",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The trial uses the partial identity on the lifted image and passes the stated tests. The carrier down-map question remains open.",
+    "reviewed_statement_sha256": "de23acca33a3b8984c27fb7716ff7226bccec4200c38a490c4d49ea9cddc6a5a",
+    "slug": "image-partial-restriction-substitute-and-carrier-scope",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "With the harness's partial restriction (identity on lifted image, NON_DESCENT otherwise) in place of the …"
+}

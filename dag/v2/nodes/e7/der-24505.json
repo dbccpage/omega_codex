@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/CategoricalConstructions.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.CategoricalConstructions",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/CategoricalConstructions.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "eaa633208fee319ae366b672daa89a69d0a5102ea65bffc91c03f7bfca2647b7",
+      "theorems": [
+        "unary_operad_category"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3d3f19d8d9295fa59e89481ca295dfee5c084067083a6d9859717d4a35aec8b0",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/OperadicNerve.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "INTAKE-RESULT-4505",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24505",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24505"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24505::extends_to::OWE-4505"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Unary operations of a coloured operad form a category (ColouredOperad.toCategory).",
+  "statement_sha256": "d39169f061854e075cce6e1b9d31c9d21a321c0abeff96253db6661c65f2edba",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18M60",
+      "key": "operads",
+      "label": "Operads (general)",
+      "review_slug": "unary-operad-category",
+      "role": "primary",
+      "statement_sha256": "d39169f061854e075cce6e1b9d31c9d21a321c0abeff96253db6661c65f2edba",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "unary-operad-category",
+      "role": "secondary",
+      "statement_sha256": "d39169f061854e075cce6e1b9d31c9d21a321c0abeff96253db6661c65f2edba",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The unary operations give identities and compositions of a category.",
+    "reviewed_statement_sha256": "d39169f061854e075cce6e1b9d31c9d21a321c0abeff96253db6661c65f2edba",
+    "slug": "unary-operad-category",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Unary operations of a coloured operad form a category (ColouredOperad.toCategory)"
+}

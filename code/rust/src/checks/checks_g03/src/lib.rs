@@ -20,6 +20,7 @@ pub mod migrate_rust_checks;
 pub mod next_owed;
 pub mod terms_ledger;
 pub mod claim_terms;
+pub mod dag_v2;
 
 /// Lower-case hex SHA-256 of raw bytes. Integration tests use this so they do not
 /// take a direct dependency on the hash crate.

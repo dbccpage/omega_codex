@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-14501::derives::DER-16576",
+  "edge_terms_docs": [],
+  "from_id": "DER-14501",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses CechContextCohomology Z2 H1Z2 obstruction and parity functionals.",
+  "note_sha256": "e114199b0794329ce43fc79c428b74b2210ec9fd033bbef970a35f604eeaa51b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16576"
+}

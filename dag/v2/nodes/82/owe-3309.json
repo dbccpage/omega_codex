@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b5511fceeb179ba1c3161a7c20babff031d42fb459592baed57f9ed9dfc2afa6",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/omega_products_2026-11-13/s3/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3309",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3309",
+  "incoming_edge_ids": [
+    "EDGE::DER-16827::extends_to::OWE-3309",
+    "EDGE::DER-342::motivates_bridge::OWE-3309",
+    "EDGE::OWE-3000::supplies_terms::OWE-3309"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16827. Recovered claim (medium value): preparation_preserves, evidence_binding, finite_repair_correct, accepted_repair_bound_and_minimum: board/offers/budget preserved; accepted evidence requires matching context, offered price and ledger membership; accepted repair is a C5 minimum edit Read in dag/derivations/integration/omega_products_2026-11-13/s3/README.md (sha256 b5511fceeb17), Actual proof boundary. A check exists (lean4/AutoP/AutoPFinite/Boundary.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7addf043d77556852ade64fa157e48c6e283053b9467db18698728957524f283",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "accepted-c5-repair-evidence-and-minimum-edit-cost",
+      "role": "primary",
+      "statement_sha256": "7addf043d77556852ade64fa157e48c6e283053b9467db18698728957524f283",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "accepted-c5-repair-evidence-and-minimum-edit-cost",
+      "role": "secondary",
+      "statement_sha256": "7addf043d77556852ade64fa157e48c6e283053b9467db18698728957524f283",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "accepted-c5-repair-evidence-and-minimum-edit-cost",
+      "role": "secondary",
+      "statement_sha256": "7addf043d77556852ade64fa157e48c6e283053b9467db18698728957524f283",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16827",
+      "edge_note_sha256": "413b78bb059a02795e62f6d834c2f3df34319dd18955ea7c40e2ccd1fc696655",
+      "statement_sha256": "413b78bb059a02795e62f6d834c2f3df34319dd18955ea7c40e2ccd1fc696655"
+    },
+    "rationale": "Preparation preserves the board, offers and budget. Acceptance binds the edit to the context, offer and ledger and gives minimum cardinality in the feasible C5 class.",
+    "reviewed_statement_sha256": "7addf043d77556852ade64fa157e48c6e283053b9467db18698728957524f283",
+    "slug": "accepted-c5-repair-evidence-and-minimum-edit-cost",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "preparation_preserves, evidence_binding, finite_repair_correct, accepted_repair_bound_and_minimum: …"
+}

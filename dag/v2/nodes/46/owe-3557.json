@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3557",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3557",
+  "incoming_edge_ids": [
+    "EDGE::DER-132::motivates_bridge::OWE-3557",
+    "EDGE::OWE-3000::supplies_terms::OWE-3557"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): 19L57G1 legacy result not carried: weighted-layer: weighted sums do not detect the class. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "92cdfc67383d3fa120779d031144175c3c1b597d974899b1758a610af0265917",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "weighted-walk-sum-can-hide-exchange-class",
+      "role": "primary",
+      "statement_sha256": "92cdfc67383d3fa120779d031144175c3c1b597d974899b1758a610af0265917",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "weighted-walk-sum-can-hide-exchange-class",
+      "role": "secondary",
+      "statement_sha256": "92cdfc67383d3fa120779d031144175c3c1b597d974899b1758a610af0265917",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "weighted-walk-sum-can-hide-exchange-class",
+      "role": "secondary",
+      "statement_sha256": "92cdfc67383d3fa120779d031144175c3c1b597d974899b1758a610af0265917",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied weighted observations can agree across the obstructed and unobstructed fixtures. The unit-weight counting criterion has a separate premise.",
+    "reviewed_statement_sha256": "92cdfc67383d3fa120779d031144175c3c1b597d974899b1758a610af0265917",
+    "slug": "weighted-walk-sum-can-hide-exchange-class",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: weighted-layer: weighted sums do not detect the class."
+}

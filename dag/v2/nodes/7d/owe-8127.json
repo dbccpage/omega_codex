@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6daac7378944ef8ba813fc0584f39394a9c60312c8523f5cd31a3dc020ee2b7e",
+      "kind": "local_disk",
+      "path": "atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "catalogue-record",
+  "code": "LGGR-PAPER-019",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8127",
+  "incoming_edge_ids": [
+    "EDGE::DER-16001::extends_to::OWE-8127",
+    "EDGE::OWE-01::supplies_terms::OWE-8127"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-P019"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Preserved byte-locked archive package for Paper 019 (140_observer_robust_control_of_obstruction_diagnostics), containing 78 files and 13 source claims retained as unverified historical source records.",
+  "statement_sha256": "9a1e2c40b7843083e2b25dacf3b3a897eb533a08d765a46791579dfc2672f70f",
+  "status_detail": "ARCHIVED_UNREPLAYED_PAPER",
+  "subjects": [],
+  "taxonomy_review": {
+    "rationale": "The node registers a byte-preserved paper package containing historical source claims. The subjects of particular claims belong to their own records.",
+    "reviewed_statement_sha256": "9a1e2c40b7843083e2b25dacf3b3a897eb533a08d765a46791579dfc2672f70f",
+    "slug": "observer-robust-control-of-obstruction-diagnostics",
+    "status": "CURRENT",
+    "topic_review": "reviewed-catalogue-record"
+  },
+  "title": "Archived Paper Package 019: 140_observer_robust_control_of_obstruction_diagnostics"
+}

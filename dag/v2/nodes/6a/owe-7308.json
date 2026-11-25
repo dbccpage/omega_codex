@@ -1,0 +1,75 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "97bc141fc485a6cc256b812c76d4f8a3ea7bbaf2c6b80db3bfd5439801eaf966",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m5"
+    },
+    {
+      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M5-SQL-TOTALITY",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7308",
+  "incoming_edge_ids": [
+    "EDGE::DER-10051::motivates_bridge::OWE-7308",
+    "EDGE::OWE-7999::supplies_terms::OWE-7308"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.operational.schema-totality declares this proof obligation, whitespace collapsed: id sql_totality.semantic_nf4_nf5_nf6, status open, statement Declare complete semantic domains, MVDs, and JDs before stronger normalization certification.. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "b91d06ed01f3001089b3311dff34f7674bd83317e976470bef0bedac33e8c4e6",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68P15",
+      "key": "databases",
+      "label": "Database theory",
+      "review_slug": "semantic-domain-and-dependency-coverage-for-normalization",
+      "role": "primary",
+      "statement_sha256": "b91d06ed01f3001089b3311dff34f7674bd83317e976470bef0bedac33e8c4e6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "semantic-domain-and-dependency-coverage-for-normalization",
+      "role": "secondary",
+      "statement_sha256": "b91d06ed01f3001089b3311dff34f7674bd83317e976470bef0bedac33e8c4e6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stronger schema checks require full declared domains and multivalued and join dependencies.",
+    "reviewed_statement_sha256": "b91d06ed01f3001089b3311dff34f7674bd83317e976470bef0bedac33e8c4e6",
+    "slug": "semantic-domain-and-dependency-coverage-for-normalization",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open schema-totality obligation on semantic fourth through sixth forms"
+}

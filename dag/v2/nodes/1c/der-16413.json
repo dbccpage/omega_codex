@@ -1,0 +1,79 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/PresentationObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.PresentationObligations",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/PresentationObligations.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6b6c4713f09717f311678d30337c6a7fcad95bb6b024a55330cd012816f1ce14",
+      "theorems": [
+        "holonomy_residual_refuses_faithful_network_descent",
+        "class_eq_iff_coherent_path",
+        "label_descends_iff_fidelity_invariant"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "SHORTLIST-3571",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16413",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16413"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16413::extends_to::OWE-3571"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In the translation network, two classes agree exactly when a coherent fidelity path exists. A moving holonomy residual precludes faithful network descent. A label descends exactly when it is invariant under fidelity.",
+  "statement_sha256": "ede269cd20d74ccb8f7e9d37cd10186e5f92aea7a02771ede3e7195821683796",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "translation-fidelity-and-holonomy",
+      "role": "primary",
+      "statement_sha256": "ede269cd20d74ccb8f7e9d37cd10186e5f92aea7a02771ede3e7195821683796",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "translation-fidelity-and-holonomy",
+      "role": "secondary",
+      "statement_sha256": "ede269cd20d74ccb8f7e9d37cd10186e5f92aea7a02771ede3e7195821683796",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Class agreement and faithful descent depend on coherent fidelity paths and moving holonomy.",
+    "reviewed_statement_sha256": "ede269cd20d74ccb8f7e9d37cd10186e5f92aea7a02771ede3e7195821683796",
+    "slug": "translation-fidelity-and-holonomy",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Fidelity paths, holonomy and label descent"
+}

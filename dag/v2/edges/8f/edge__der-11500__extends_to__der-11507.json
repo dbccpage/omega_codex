@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11500::extends_to::DER-11507",
+  "edge_terms_docs": [],
+  "from_id": "DER-11500",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "DER-11500 keeps mass for the shift-invariant quadratic kernel; DER-11507 keeps it for the Cayley step of any self-adjoint generator and shows the Euler step does not.",
+  "note_sha256": "523a25af0d6ae9aac65bab6e8cd958b695b1888c405f911c22e42e9607f226e6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11507"
+}

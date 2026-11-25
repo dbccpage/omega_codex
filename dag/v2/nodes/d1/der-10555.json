@@ -1,0 +1,106 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/CochainBoundary.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.CochainBoundary",
+      "receipt_path": "dag/derivations/cw_migration/evidence/cochain_boundary_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee",
+      "theorems": [
+        "feasible_count",
+        "cycle_minimum",
+        "pair_agreements",
+        "local_admission",
+        "shared_mismatch",
+        "consistent_global",
+        "join_certificate",
+        "chain_global"
+      ]
+    },
+    {
+      "bound_sha256": "1d5ba08d4d580b67b0b2d0e10bdbf46d6997e6709b28a17412edaa43ff33ffde",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/cw_cochain_boundary.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:cw_cochain_boundary"
+    },
+    {
+      "content_sha256": "1ee838346e347878468f10892a49383adc72fed8f818fe1e6bc23502f68cab7f",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "CW-M13-SUPPORT",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10555",
+  "incoming_edge_ids": [
+    "EDGE::DER-201::extends_to::DER-10555",
+    "EDGE::OWE-01::supplies_terms::DER-10555"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Of the 4096 masks on three blocks of 4 bits, 3375 have every block nonzero, and 15 * 15 * 15 = 3375. On the three binary contexts whose rows are (0, 0) and (1, 1), closed by (0, 1) and (1, 0), the least overlap defect is 1 and no choice has defect 0. The pairs (0, 0) with (0, 0), (0, 0) with (0, 1), and (1, 0) with (0, 0) agree on the shared coordinate. Every singleton measurement-outcome on that cover is locally admitted, and none of the 8 full assignments is admitted. The four-context overlap count is 2. The consistent values are 1 at 300, 0 at 42, and 9 at 7, with those three keys distinct. The first child row that matches parent values 30 and 10 is index 1, the other row has 11 rather than 10, and the join assigns 7 measurements. One binary chain on measurements 0, 1, 2, and 3 has overlap defect 0, and 2^12 = 4096. These are finite identities in CognitiveWarfare.CochainBoundary. The contextual-fraction checks stay at DER-201.",
+  "statement_sha256": "ef9ae30564ae728f872fea7c626b53620c2319dd653b8af8699b33229ef0070e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "three-context-supports-have-positive-minimum-overlap-defect",
+      "role": "primary",
+      "statement_sha256": "ef9ae30564ae728f872fea7c626b53620c2319dd653b8af8699b33229ef0070e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "three-context-supports-have-positive-minimum-overlap-defect",
+      "role": "secondary",
+      "statement_sha256": "ef9ae30564ae728f872fea7c626b53620c2319dd653b8af8699b33229ef0070e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "three-context-supports-have-positive-minimum-overlap-defect",
+      "role": "secondary",
+      "statement_sha256": "ef9ae30564ae728f872fea7c626b53620c2319dd653b8af8699b33229ef0070e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The local binary contexts have nonempty supports and the named compatible restrictions. Every full selection has positive defect and one attains one.",
+    "reviewed_statement_sha256": "ef9ae30564ae728f872fea7c626b53620c2319dd653b8af8699b33229ef0070e",
+    "slug": "three-context-supports-have-positive-minimum-overlap-defect",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Support-overlap counts and the join certificate"
+}

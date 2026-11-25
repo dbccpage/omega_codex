@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-10051::motivates_bridge::OWE-7326",
+  "edge_terms_docs": [],
+  "from_id": "DER-10051",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The contract evaluator replays the BQNF incremental repair of nf.change.bqnf against pinned Python outputs; this does not discharge the obligation.",
+  "note_sha256": "94db1a82c14b2399640a899f2276dd9ce605caf75a4b41587dc63f9f37ab56a5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-7326"
+}

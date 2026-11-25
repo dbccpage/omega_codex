@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/PresentationObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.PresentationObligations",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/PresentationObligations.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6b6c4713f09717f311678d30337c6a7fcad95bb6b024a55330cd012816f1ce14",
+      "theorems": [
+        "protSep_trace_stable",
+        "halted_stable_not_protected",
+        "unfunded_restricted_stable_not_protected",
+        "quiescent_iff_protected_separated",
+        "funded_trace_breaks_unprotected"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SHORTLIST-3581",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16420",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16420"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16420::derives::DER-16617",
+    "EDGE::DER-16420::extends_to::OWE-3581"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Protected separation persists on every trace. A halted state separates stably without protection on all traces, while the live unfunded example gives stability only for restricted traces. On a declared observation, quiescence is equivalent to separation of all protected witnessed pairs. Funding the live example and protecting (1,2) gives an explicit six-event trace that destroys separation of (0,1).",
+  "statement_sha256": "3bc2f10bebce585e13068abd600c19faa1885cbb320fb0b279d41d8a7197f199",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "trace-separation-and-protection",
+      "role": "primary",
+      "statement_sha256": "3bc2f10bebce585e13068abd600c19faa1885cbb320fb0b279d41d8a7197f199",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "trace-separation-and-protection",
+      "role": "secondary",
+      "statement_sha256": "3bc2f10bebce585e13068abd600c19faa1885cbb320fb0b279d41d8a7197f199",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Protection implies stable separation. The halted and live examples distinguish the converse.",
+    "reviewed_statement_sha256": "3bc2f10bebce585e13068abd600c19faa1885cbb320fb0b279d41d8a7197f199",
+    "slug": "trace-separation-and-protection",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Protection and the scope of trace stability"
+}

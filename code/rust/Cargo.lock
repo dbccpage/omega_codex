@@ -314,12 +314,17 @@ name = "checks_g03"
 version = "0.1.0"
 dependencies = [
  "codex_check_common",
+ "hex",
  "num-bigint",
  "num-integer",
  "num-rational",
  "num-traits",
  "omega_codex_kernels",
+ "regex",
+ "serde",
+ "serde_json",
  "sha2",
+ "thiserror",
 ]
 
 [[package]]

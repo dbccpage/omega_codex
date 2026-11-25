@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "481501b8585b59b95303edc8d9263d12b5fc1c8632310456a17c3a2415bfa148",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4000",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4000",
+  "incoming_edge_ids": [
+    "EDGE::DER-31997::extends_to::OWE-4000",
+    "EDGE::DER-9160::motivates_bridge::OWE-4000",
+    "EDGE::OWE-3000::supplies_terms::OWE-4000"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31997 (negative_free_coordinate). Recovered claim (low value): Complex Hermitian freedom cannot repair the qubit (1,1) report: det = -1/4 - t^2 < 0. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md (sha256 481501b8585b), B4 section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "146d9d7866db7535ea66c564fd1a50b527191ea7cb2a49c6011df1d6cd2bd229",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "qubit-determinant-stays-negative-with-a-free-imaginary-entry",
+      "role": "primary",
+      "statement_sha256": "146d9d7866db7535ea66c564fd1a50b527191ea7cb2a49c6011df1d6cd2bd229",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "qubit-determinant-stays-negative-with-a-free-imaginary-entry",
+      "role": "secondary",
+      "statement_sha256": "146d9d7866db7535ea66c564fd1a50b527191ea7cb2a49c6011df1d6cd2bd229",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "qubit-determinant-stays-negative-with-a-free-imaginary-entry",
+      "role": "secondary",
+      "statement_sha256": "146d9d7866db7535ea66c564fd1a50b527191ea7cb2a49c6011df1d6cd2bd229",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The determinant drops by the square of the free coordinate from a strictly negative baseline.",
+    "reviewed_statement_sha256": "146d9d7866db7535ea66c564fd1a50b527191ea7cb2a49c6011df1d6cd2bd229",
+    "slug": "qubit-determinant-stays-negative-with-a-free-imaginary-entry",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Complex Hermitian freedom cannot repair the qubit (1,1) report: det = -1/4 - t^2 < 0."
+}

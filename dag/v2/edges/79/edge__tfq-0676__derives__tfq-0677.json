@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0676::derives::TFQ-0677",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0676",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Canonical progression derives TFQ-0677 from TFQ-0676.",
+  "note_sha256": "4b845927d436214278b30acce40fad7304f627a931faed1ddcda1d2889dd2e44",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "TFQ-0677"
+}

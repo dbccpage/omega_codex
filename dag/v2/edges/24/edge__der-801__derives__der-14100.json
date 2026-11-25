@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-801::derives::DER-14100",
+  "edge_terms_docs": [],
+  "from_id": "DER-801",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Provides involution elimination on free single-orbit swap maps for u0FieldEliminated in C_left_tail.",
+  "note_sha256": "2b2d9f8406e9fec310d2c8d38fffce8054245248af7b6181a821da5f580108de",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14100"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9111::derives::DER-9114",
+  "edge_terms_docs": [],
+  "from_id": "DER-9111",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Constructive EGD decomposition and ZDR complement for the unchanged source proofs.",
+  "note_sha256": "e757399f0276dcf3c1f39e707c1f97e915ceb9451eb13b37fab381038b531365",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9114"
+}

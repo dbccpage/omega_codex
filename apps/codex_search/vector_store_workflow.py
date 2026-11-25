@@ -579,6 +579,7 @@ def cmd_sync(_args: argparse.Namespace) -> int:
 
     queue: list[CorpusItem] = []
     skipped_existing_ana = 0
+    skipped_existing_repo = 0
     refreshed_count = 0
     stale_links: dict[str, list[tuple[str, str]]] = {}
     for corpus, items in (("ana", ana_items), ("repo", repo_items)):

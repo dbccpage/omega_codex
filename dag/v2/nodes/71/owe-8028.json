@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1ee838346e347878468f10892a49383adc72fed8f818fe1e6bc23502f68cab7f",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M13-PROSE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8028",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::motivates_bridge::OWE-8028",
+    "EDGE::OWE-01::supplies_terms::OWE-8028"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Named error enumerations, the exponential choice search, and the archived amplitude comparison are not finite Bool or Int identities in CognitiveWarfare.CochainBoundary. They stay owed. Coboundary numerals are DER-10553. Boundary residuals are DER-10554. Support-overlap numerals are DER-10555. Report-only acceptance stays at DER-153.",
+  "statement_sha256": "30e538ff7600194d6f3394952aa69afedfea50b58e2156901fded9ae160686d1",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "cochain-choice-search-and-amplitude-comparison-port",
+      "role": "primary",
+      "statement_sha256": "30e538ff7600194d6f3394952aa69afedfea50b58e2156901fded9ae160686d1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "cochain-choice-search-and-amplitude-comparison-port",
+      "role": "secondary",
+      "statement_sha256": "30e538ff7600194d6f3394952aa69afedfea50b58e2156901fded9ae160686d1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81P13",
+      "key": "contextuality",
+      "label": "Contextuality in quantum theory",
+      "review_slug": "cochain-choice-search-and-amplitude-comparison-port",
+      "role": "secondary",
+      "statement_sha256": "30e538ff7600194d6f3394952aa69afedfea50b58e2156901fded9ae160686d1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The archived search and amplitude comparison remain owed beyond the coboundary, boundary residual and support fixtures.",
+    "reviewed_statement_sha256": "30e538ff7600194d6f3394952aa69afedfea50b58e2156901fded9ae160686d1",
+    "slug": "cochain-choice-search-and-amplitude-comparison-port",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Named errors and the amplitude comparison stay unformalized"
+}

@@ -1,0 +1,86 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/PresentationObligations.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.PresentationObligations",
+      "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/PresentationObligations.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6b6c4713f09717f311678d30337c6a7fcad95bb6b024a55330cd012816f1ce14",
+      "theorems": [
+        "common_refinement_strictly_splits_left_face"
+      ]
+    },
+    {
+      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "SHORTLIST-3327",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16406",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16406"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16406::extends_to::OWE-3327"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the supplied internal symmetry break on D, every r through which both readings factor separates a pair merged by p, giving classCount(D,[p]) < classCount(D,[r]).",
+  "statement_sha256": "68e29a408f90b983b02937247ccdab40668d96552905fbbbb88a3ea490d36df2",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "strict-refinement-class-increase",
+      "role": "primary",
+      "statement_sha256": "68e29a408f90b983b02937247ccdab40668d96552905fbbbb88a3ea490d36df2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "strict-refinement-class-increase",
+      "role": "secondary",
+      "statement_sha256": "68e29a408f90b983b02937247ccdab40668d96552905fbbbb88a3ea490d36df2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "strict-refinement-class-increase",
+      "role": "secondary",
+      "statement_sha256": "68e29a408f90b983b02937247ccdab40668d96552905fbbbb88a3ea490d36df2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The common factorization separates a previously merged pair and strictly increases the finite class count.",
+    "reviewed_statement_sha256": "68e29a408f90b983b02937247ccdab40668d96552905fbbbb88a3ea490d36df2",
+    "slug": "strict-refinement-class-increase",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Common refinement strictly increases class count"
+}

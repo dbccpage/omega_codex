@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-11500::extends_to::DER-11502",
+  "edge_terms_docs": [],
+  "from_id": "DER-11500",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The plane-wave eigenphase of DER-11500 is the input of the cycle period.",
+  "note_sha256": "a3a3bda4d5ccd8ced15893a6fea4c3452067e6eb36ebf03da2fda8e09fbd85f5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11502"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-144::derives::DER-145",
+  "edge_terms_docs": [],
+  "from_id": "DER-144",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports WitnessedDifference.FeedbackRecordCost (same wave) and builds on its declarations",
+  "note_sha256": "0f7ae4d61b88ce1054deaa5c8d48bc34dae9b9e73c136307436dcb900bd24e37",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-145"
+}

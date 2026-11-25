@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6181",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6181",
+  "incoming_edge_ids": [
+    "EDGE::DER-70::motivates_bridge::OWE-6181",
+    "EDGE::OWE-3000::supplies_terms::OWE-6181"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For HypTree and id k, pruneSubtree k t returns survivor and reclaimed with budget(survivor)+reclaimed = budget t; positive reclaim shrinks; k absent afterwards; absent k leaves t unchanged. Legacy source: research/endogenous_continuum/lean/HypothesisTree.lean:prune_split,prune_conserves_total,prune_shrinks_of_pos,prune_success,prune_absent_unchanged. Listed in the legacy claim map legacy_2026-11-09/L57-research-05.map.json as L57-research-05/hypothesis-tree-prune; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "81481705173ec681c86ec56011ef7c0c7f4200fd3c32bc9377964e4d237e0c4d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "hypothesis-subtree-pruning-budget-accounting",
+      "role": "primary",
+      "statement_sha256": "81481705173ec681c86ec56011ef7c0c7f4200fd3c32bc9377964e4d237e0c4d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "hypothesis-subtree-pruning-budget-accounting",
+      "role": "secondary",
+      "statement_sha256": "81481705173ec681c86ec56011ef7c0c7f4200fd3c32bc9377964e4d237e0c4d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "hypothesis-subtree-pruning-budget-accounting",
+      "role": "secondary",
+      "statement_sha256": "81481705173ec681c86ec56011ef7c0c7f4200fd3c32bc9377964e4d237e0c4d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The pruned tree accounts for its reclaimed budget. Positive reclaim lowers the survivor budget, and an absent target gives the unchanged case.",
+    "reviewed_statement_sha256": "81481705173ec681c86ec56011ef7c0c7f4200fd3c32bc9377964e4d237e0c4d",
+    "slug": "hypothesis-subtree-pruning-budget-accounting",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For HypTree and id k, pruneSubtree k t returns survivor and reclaimed with budget(survivor)+reclaimed = …"
+}

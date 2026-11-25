@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6100",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6100",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::motivates_bridge::OWE-6100",
+    "EDGE::OWE-3000::supplies_terms::OWE-6100"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): ActiveObstruction_r(p) iff p is a retained pre-observer difference, the observer profiles of p agree (ZeroRel_r: empty symmetric difference), and p is protected by policy (explicit pairs, or all pairs). Collapse alone never creates a demand. Legacy source: pfp/infrastructure/adapters/retained_profile_cec_bridge.py:active_obstruction_of_components,declared_protected_pairs,zero_rel_r. Listed in the legacy claim map legacy_2026-11-10/PFP-39.map.json as PFP-39/cec-active-obstruction; main carries only a special case or weaker form (DER-05). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b29cde2735e0a3351cb8edaf350d90da30fc78d53ccf34f69785a7f47dba28a7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "protected-retained-difference-observer-collision-criterion",
+      "role": "primary",
+      "statement_sha256": "b29cde2735e0a3351cb8edaf350d90da30fc78d53ccf34f69785a7f47dba28a7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "protected-retained-difference-observer-collision-criterion",
+      "role": "secondary",
+      "statement_sha256": "b29cde2735e0a3351cb8edaf350d90da30fc78d53ccf34f69785a7f47dba28a7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "protected-retained-difference-observer-collision-criterion",
+      "role": "secondary",
+      "statement_sha256": "b29cde2735e0a3351cb8edaf350d90da30fc78d53ccf34f69785a7f47dba28a7",
+      "system": "PhilPapers"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The protected pair must be retained and its report profiles must agree. The policy condition controls which collisions create a demand.",
+    "reviewed_statement_sha256": "b29cde2735e0a3351cb8edaf350d90da30fc78d53ccf34f69785a7f47dba28a7",
+    "slug": "protected-retained-difference-observer-collision-criterion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "ActiveObstruction_r(p) iff p is a retained pre-observer difference, the observer profiles of p agree …"
+}

@@ -1,0 +1,126 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/PresentationDuality.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.PresentationDuality",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_presentation_duality_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "209a8517bf649b9c4797039688ebb653c5c24d66705c99ac47c916b879f912a7",
+      "theorems": [
+        "character_pc_of_lipschitz",
+        "unique_character_extension_to_completion"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "a72b6037cf2933cb7dd7410fa63b77bbef5adb8bb3cd83e488737e8cc8ae12aa",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/completions/protected.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "800b7c5103de275e4bdd7b4451ba4ceebf066d89436856b01339a6941a9de784",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0643_wdp_gb18_presentation_duality_character_lipschitz_extension.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2012826518bb4de951c8cbc225435b6136f4ee4f1dfa7e25512b4e1b2a2fbad4",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_genesis_bridges/presentation_duality.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-GB18-PRESENTATION-DUALITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0643",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0643",
+    "EDGE::TFQ-0642::derives::TFQ-0643"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0644"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0642"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/presentation_duality.rs",
+    "stage": "06_wdp",
+    "uuid": "0caa8f03-fa82-5717-ad91-2218e78e380a"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0643::derives::TFQ-0644"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp gb18 presentation duality character lipschitz extension formalizes exact relations verified by Lean theorems character_pc_of_lipschitz, unique_character_extension_to_completion over declared finite carriers.",
+  "statement_sha256": "76fc3b36107aebc079ac7895429b7e12c31114d8aa1980eac66098324a01560e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "integer-valued-character-uniqueness-on-attained-image",
+      "role": "primary",
+      "statement_sha256": "76fc3b36107aebc079ac7895429b7e12c31114d8aa1980eac66098324a01560e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "integer-valued-character-uniqueness-on-attained-image",
+      "role": "secondary",
+      "statement_sha256": "76fc3b36107aebc079ac7895429b7e12c31114d8aa1980eac66098324a01560e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The Lipschitz term supplies the stated local character condition. The uniqueness theorem compares two supplied functions on the inhabited image of the presentation.",
+    "reviewed_statement_sha256": "76fc3b36107aebc079ac7895429b7e12c31114d8aa1980eac66098324a01560e",
+    "slug": "integer-valued-character-uniqueness-on-attained-image",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Gb18 Presentation Duality Character Lipschitz Extension"
+}

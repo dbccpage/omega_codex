@@ -1,0 +1,89 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b695953653bc0a78a29aef901143abc270503e1b0d94771f4fd339c6d7cade66",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_final/pfp-sources.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5f159d4d2c84ce3f132df09851e361d19dcd9eb2737b7757b17cbfed902e665c",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6362",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6362",
+  "incoming_edge_ids": [
+    "EDGE::DER-26362::extends_to::OWE-6362",
+    "EDGE::OWE-3000::supplies_terms::OWE-6362"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "DER-26362. The verifier enforces nonzero bounded entries, primitive gcd, both zero sums and chirality. The lexicographic minimum of the sorted multiset and its sorted negation is invariant under every permutation and global sign. Recovered claim (low value): Chiral U(1) assignment: primitive multiset of nonzero ints, |q|<=Q, sum q = 0 and sum q^3 = 0, not equal to its negation; canonical rep = lexmin(sort q, sort -q). Legacy source: workflows/tasks/certified_challenges/c031_anomaly_free_u1_charges/reference_solver/diophantine_u1.py. Listed in the legacy claim map legacy_2026-11-10/PFP-47.map.json as PFP-47/u1-anomaly-conditions; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7a7e696ed9ed93ecfb05bb86b1dc17d704f1a0972239576841110b833c4c3c0c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "bounded-chiral-charge-check-and-sign-permutation-normal-form",
+      "role": "primary",
+      "statement_sha256": "7a7e696ed9ed93ecfb05bb86b1dc17d704f1a0972239576841110b833c4c3c0c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "bounded-chiral-charge-check-and-sign-permutation-normal-form",
+      "role": "secondary",
+      "statement_sha256": "7a7e696ed9ed93ecfb05bb86b1dc17d704f1a0972239576841110b833c4c3c0c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "bounded-chiral-charge-check-and-sign-permutation-normal-form",
+      "role": "secondary",
+      "statement_sha256": "7a7e696ed9ed93ecfb05bb86b1dc17d704f1a0972239576841110b833c4c3c0c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-26362",
+    "rationale": "Inherited subject classification from discharged source DER-26362.",
+    "reviewed_statement_sha256": "7a7e696ed9ed93ecfb05bb86b1dc17d704f1a0972239576841110b833c4c3c0c",
+    "slug": "bounded-chiral-charge-check-and-sign-permutation-normal-form",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Chiral U(1) assignment: primitive multiset of nonzero ints, |q|<=Q, sum q = 0 and sum q^3 = 0, not equal …"
+}

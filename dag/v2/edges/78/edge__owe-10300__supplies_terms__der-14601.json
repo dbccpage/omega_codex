@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10300::supplies_terms::DER-14601",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10300",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Supplies mixing_weight_keeping_terms (MixLaw _ 2 1) in the Born readout characterization.",
+  "note_sha256": "cbfc16e443acd5b3f07ca90fe365b26c2508bc497261a5eaba1762259efe6ee7",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "mixing_weight_keeping_terms"
+  ],
+  "to_id": "DER-14601"
+}

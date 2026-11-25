@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-153::extends_to::DER-10559",
+  "edge_terms_docs": [],
+  "from_id": "DER-153",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the archive numerals beside report-only acceptance at DER-153.",
+  "note_sha256": "0edc7174d0c06c7459d962517ae8a9ba191e1b08fd5be5a06965a0673d82265c",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10559"
+}

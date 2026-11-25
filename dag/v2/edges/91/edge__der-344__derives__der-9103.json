@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-344::derives::DER-9103",
+  "edge_terms_docs": [],
+  "from_id": "DER-344",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Generic finite sum map/add lemmas; no fixed-transition amplitude model is assumed.",
+  "note_sha256": "12f89e10935de07432d2548d46acb095c6d0dac114c4784f448fbbf101afc62d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9103"
+}

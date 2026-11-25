@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6060",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6060",
+  "incoming_edge_ids": [
+    "EDGE::DER-20::motivates_bridge::OWE-6060",
+    "EDGE::DER-36060::extends_to::OWE-6060",
+    "EDGE::OWE-3000::supplies_terms::OWE-6060"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36060. Recovered claim (low value): demo_meron_2d_benchmark 24/24 wire/opcode/exact-match rates come from generate_mock_model_response copying the expected wire, constant latencies; not a model measurement. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/paper.md:Higher-dimensional meron cluster demonstrations; paper_change_log.md:0.2.0. Listed in the legacy claim map legacy_2026-11-10/PFP-22.map.json as PFP-22/meron-benchmark-offline-mock; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "fb7d5bec5622e55b4485e337338b5a3cb5993025b856c4bdedb87767d4db8fce",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "offline-expected-wire-control-counts-and-fixed-latencies",
+      "role": "primary",
+      "statement_sha256": "fb7d5bec5622e55b4485e337338b5a3cb5993025b856c4bdedb87767d4db8fce",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "offline-expected-wire-control-counts-and-fixed-latencies",
+      "role": "secondary",
+      "statement_sha256": "fb7d5bec5622e55b4485e337338b5a3cb5993025b856c4bdedb87767d4db8fce",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36060",
+      "edge_note_sha256": "105b9eb507d82847ccf3adb47eb2c8004d29e7de936ac7e26f162dc4f6a4c603",
+      "statement_sha256": "80a0967f53661e2c30646b89df3ebc1c3650f6a0d722a9bcbf285f474f2f39c8"
+    },
+    "rationale": "The offline report has 24 matches from the expected-wire mock and eight samples at each prescribed latency.",
+    "reviewed_statement_sha256": "fb7d5bec5622e55b4485e337338b5a3cb5993025b856c4bdedb87767d4db8fce",
+    "slug": "offline-expected-wire-control-counts-and-fixed-latencies",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "demo_meron_2d_benchmark 24/24 wire/opcode/exact-match rates come from generate_mock_model_response copying …"
+}

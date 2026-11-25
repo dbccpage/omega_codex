@@ -1,0 +1,157 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/MinimalSeparation.lean",
+      "kind": "lean_decl",
+      "module": "MinimalSeparation",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
+      "theorems": [
+        "mem_foldr_append_iff",
+        "mem_allSlotOptions4_iff",
+        "mem_allSlotLists4_iff",
+        "mem_allWfCtxs4_iff",
+        "list_all_eq_true_iff4",
+        "list_all_eq_false_iff4",
+        "derivable4Bool_beq_eq_true_iff",
+        "derivable4Bool_beq_eq_false_iff",
+        "collapsed4_iff_collapsed4Bool",
+        "separable4_iff_collapsed4Bool_false",
+        "hasEarlierEquiv4_iff",
+        "hasEarlierEquiv4_eq_false_iff",
+        "isRep4_iff",
+        "isRep4_eq_false_iff",
+        "classCount4_le",
+        "classCount4_pos_of_pos",
+        "classCount4_mono_of_imp",
+        "classCount4_strict_mono_of_witness",
+        "collapsed4Bool_boolEquivOn4",
+        "exists_rep_of_equiv4_aux",
+        "exists_rep_of_equiv4",
+        "isRep4_imp_of_refines",
+        "exists_new_rep_of_strictRefinementOn4",
+        "strict_refinement_classCount4_inc",
+        "regimeClassCount4_le",
+        "regimeClassCount4_pos",
+        "strictRegimeTransition4_to_strictRefinementOn4",
+        "regime4_strict_class_count_growth",
+        "getD_append_last4",
+        "mem_insertNew4_iff",
+        "applyDelta4_freshUnaryDelta4",
+        "stepFreshUnary4_strict_transition",
+        "stepFreshUnary4_class_count_growth",
+        "regimeRefinementRun4_to_quotRefRun",
+        "regimeRefinementRun4_round_bound",
+        "rt09_class_count_comparison"
+      ]
+    },
+    {
+      "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8ba04ee4e6a978ea1d2f3c4dd57702d7beb009d0a00b92cfa444fe7e6a127de1",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_24_oq_05_regime4_transition_to_class_count_bridge.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "OQ-05-REGIME4-TRANSITION-TO-CLASS-COUNT-BRIDGE",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "M2_indexed_context_family",
+    "M3_step_history_dynamics"
+  ],
+  "id": "DER-24",
+  "incoming_edge_ids": [
+    "EDGE::DER-06::derives::DER-24",
+    "EDGE::OWE-01::supplies_terms::DER-24",
+    "EDGE::OWE-04::supplies_terms::DER-24"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24::derives::DER-08",
+    "EDGE::DER-24::derives::DER-101",
+    "EDGE::DER-24::derives::DER-33",
+    "EDGE::DER-24::extends_to::DER-209",
+    "EDGE::DER-24::extends_to::DER-31772",
+    "EDGE::DER-24::motivates_bridge::OWE-3941",
+    "EDGE::DER-24::motivates_bridge::OWE-3942"
+  ],
+  "research_map_refs": [
+    "N16",
+    "OQ-05",
+    "RT-09"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharges the general Regime4 transition-to-class-count growth bridge (formerly OWE-11) in Lean 4.33.0 across all five components: (1) finite-carrier context enumeration (allSlotOptions4, allSlotLists4, allWfCtxs4, mem_allWfCtxs4_iff) and constructive boolean equivalence collapsed4Bool (collapsed4_iff_collapsed4Bool, separable4_iff_collapsed4Bool_false); (2) canonical least-element class representative counting on {0, ..., n - 1} (hasEarlierEquiv4, isRep4, classCount4, regimeClassCount4, classCount4_strict_mono_of_witness); (3) constructive canonical representative extraction (BoolEquivOn4, exists_rep_of_equiv4, StrictRefinementOn4, exists_new_rep_of_strictRefinementOn4, strict_refinement_classCount4_inc); (4) general StrictRegimeTransition4 class-count growth (regime4_strict_class_count_growth) and concrete fresh-unary form transitions (freshUnaryDelta4, stepFreshUnary4, applyDelta4_freshUnaryDelta4, stepFreshUnary4_strict_transition, stepFreshUnary4_class_count_growth); and (5) functorial bridge from m-step RegimeRefinementRun4 sequences to QuotRefRun (regimeRefinementRun4_to_quotRefRun, regimeRefinementRun4_round_bound m <= r.data - 1) and the RT-09 class-count comparison (rt09_class_count_comparison).",
+  "statement_sha256": "f9030c32434d7bc405ab33121ef22bc053c7071d3b47419be73f5d4c9baa99d5",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "class-count-growth-and-fresh-unary-refinement",
+      "role": "primary",
+      "statement_sha256": "f9030c32434d7bc405ab33121ef22bc053c7071d3b47419be73f5d4c9baa99d5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "class-count-growth-and-fresh-unary-refinement",
+      "role": "secondary",
+      "statement_sha256": "f9030c32434d7bc405ab33121ef22bc053c7071d3b47419be73f5d4c9baa99d5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "class-count-growth-and-fresh-unary-refinement",
+      "role": "secondary",
+      "statement_sha256": "f9030c32434d7bc405ab33121ef22bc053c7071d3b47419be73f5d4c9baa99d5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Canonical finite representatives count classes. The precise transition terms force strict class growth, with examples for when a fresh unary form makes the required refinement.",
+    "reviewed_statement_sha256": "f9030c32434d7bc405ab33121ef22bc053c7071d3b47419be73f5d4c9baa99d5",
+    "slug": "class-count-growth-and-fresh-unary-refinement",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "General Regime4 Transition-to-Class-Count Growth Bridge and Fresh-Unary Refinement Bound (OQ-05 / RT-09)"
+}

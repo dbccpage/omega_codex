@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-37::extends_to::DER-88",
+  "edge_terms_docs": [],
+  "from_id": "DER-37",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Seed-25 pair transport along term identifications is extended by the seed-22 cost, which counts an identification as one of the four changes priced by phi.",
+  "note_sha256": "0e9fbe7447865a4c05a803649cab6aef39c681680cfa0e3540bd16843735c8c4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-88"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-103::derives::DER-331",
+  "edge_terms_docs": [],
+  "from_id": "DER-103",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports NineReadings and uses Setting, the readings W, A and D, D_iff_ne and the fixture d2Bare: the rebuilt, unshared-ends and half-occurrence settings are Settings and the statements are about reading A",
+  "note_sha256": "da57715d6c80c341b8ac31ff38fdbe900fdc5d6ae03d18aff307326e35e3370b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-331"
+}

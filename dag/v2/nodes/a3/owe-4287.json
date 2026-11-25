@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "aecac57e222eba29987161af83c973d5b8a427759a7cefdfc33a165eadb18fab",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/mssn_infinity_and_riemann_shadow.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4287",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4287",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4287",
+    "EDGE::OWE-3000::supplies_terms::OWE-4287"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Shared claims with root copy (survivor Euler product abscissa, 2x2/kxk transfer determinant roots, primitive decomposition) Read in dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/mssn_infinity_and_riemann_shadow.md (sha256 aecac57e222e), body. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "727ea7159e06ee5bd097fbbc0196f97bf59100257b1a33b1c1e38800800e73c2",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "local-riemann-shadow-primitive-and-transfer-source-comparison",
+      "role": "primary",
+      "statement_sha256": "727ea7159e06ee5bd097fbbc0196f97bf59100257b1a33b1c1e38800800e73c2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "local-riemann-shadow-primitive-and-transfer-source-comparison",
+      "role": "secondary",
+      "statement_sha256": "727ea7159e06ee5bd097fbbc0196f97bf59100257b1a33b1c1e38800800e73c2",
+      "system": "MSC2020"
+    },
+    {
+      "code": "37",
+      "key": "dynamical-systems",
+      "label": "Dynamical systems and ergodic theory",
+      "review_slug": "local-riemann-shadow-primitive-and-transfer-source-comparison",
+      "role": "secondary",
+      "statement_sha256": "727ea7159e06ee5bd097fbbc0196f97bf59100257b1a33b1c1e38800800e73c2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The local copy groups the product abscissa, finite transfer roots and conditional primitive decomposition. Those claims have separate cost, operator and freeness terms.",
+    "reviewed_statement_sha256": "727ea7159e06ee5bd097fbbc0196f97bf59100257b1a33b1c1e38800800e73c2",
+    "slug": "local-riemann-shadow-primitive-and-transfer-source-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Shared claims with root copy (survivor Euler product abscissa, 2x2/kxk transfer determinant roots, …"
+}

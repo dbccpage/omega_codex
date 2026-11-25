@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13002::derives::DER-16577",
+  "edge_terms_docs": [],
+  "from_id": "DER-13002",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses ReportDescent Descends and fin_injective_le 2-bit lower bound.",
+  "note_sha256": "4a820f53a13c68d47767635928eb07c1f6ec020c970d31b1bd5d3311baeddb3e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-16577"
+}

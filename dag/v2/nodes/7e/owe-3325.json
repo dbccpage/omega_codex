@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b164133df00cf331130fe078556134c096979e567c90ead7e9364cc568bcd6aa",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/IsoCanon.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3325",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3325",
+  "incoming_edge_ids": [
+    "EDGE::DER-105::motivates_bridge::OWE-3325",
+    "EDGE::DER-16427::extends_to::OWE-3325",
+    "EDGE::OWE-3000::supplies_terms::OWE-3325"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16427. Recovered claim (medium value): iso_of_relabel_eq: two regimes with ordered reqs whose relabellings coincide as regimes are Iso (canonical-key soundness kernel). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/IsoCanon.lean (sha256 b164133df00c), line 225. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/IsoCanon.lean:iso_of_relabel_eq) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5488454a9b5bcc425df7f0d7f13476551b3c6c8f12bd9958720ea08002845dd1",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "isomorphism-from-coincident-renamings",
+      "role": "primary",
+      "statement_sha256": "5488454a9b5bcc425df7f0d7f13476551b3c6c8f12bd9958720ea08002845dd1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "isomorphism-from-coincident-renamings",
+      "role": "secondary",
+      "statement_sha256": "5488454a9b5bcc425df7f0d7f13476551b3c6c8f12bd9958720ea08002845dd1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16427",
+      "edge_note_sha256": "0ce2c69ceb8df92f71496e1cfc3a8f514c1cf9449c8dcd0fe99659e55366c839",
+      "statement_sha256": "e58e7363ec401924cb19cfe7b025c285176f0fae151b3efaa1f30030c5df0bcc"
+    },
+    "rationale": "The original obligation and its recorded result both concern isomorphism from coincident renamings.",
+    "reviewed_statement_sha256": "5488454a9b5bcc425df7f0d7f13476551b3c6c8f12bd9958720ea08002845dd1",
+    "slug": "isomorphism-from-coincident-renamings",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "iso_of_relabel_eq: two regimes with ordered reqs whose relabellings coincide as regimes are Iso …"
+}

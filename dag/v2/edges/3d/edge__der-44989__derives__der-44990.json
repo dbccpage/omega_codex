@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44989::derives::DER-44990",
+  "edge_terms_docs": [],
+  "from_id": "DER-44989",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "establishes expanderG t has numComponents = 1 and exact model count 2 beside its 2^Omega(N_t) ContractionDeriv lower bound.",
+  "note_sha256": "dc21564e6950d3b16aa20733960bf57a2790fa97dfa556a6e5a859d94e81f381",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44990"
+}

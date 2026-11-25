@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44980::derives::DER-44991",
+  "edge_terms_docs": [],
+  "from_id": "DER-44980",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "uses global pole-flip involution parity to normalize pinned vs unpinned monotone counts.",
+  "note_sha256": "1d90494cd451a7d72097686b78da1b910675d9797c9f73b62031cef1edcaed33",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44991"
+}

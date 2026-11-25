@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-174::derives::DER-330",
+  "edge_terms_docs": [],
+  "from_id": "DER-174",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports FiniteToContinuum.FiniteCyclicDuality and uses Character, ofIndex and character_is_index at N = 2 (der174_character_has_exchange_character)",
+  "note_sha256": "78732ac2e9c812dcb7c379a401597723ae2c6079cce0df29c8a0be9ebfd9180b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-330"
+}

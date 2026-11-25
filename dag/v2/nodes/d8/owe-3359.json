@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3359",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3359",
+  "incoming_edge_ids": [
+    "EDGE::DER-16444::extends_to::OWE-3359",
+    "EDGE::DER-263::motivates_bridge::OWE-3359",
+    "EDGE::OWE-3000::supplies_terms::OWE-3359"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16444. Recovered claim (medium value): QM020 thm4/6/7: diagonal vs rank-1 purity redundancy, p=2 vs p=4 separation on (1,1), +/- coherent states separated only by off-diagonal (qm020_thm4_hilbert_lift_redundancy, qm020_thm6_p1_scope_fence, qm020_thm7_representation_capacity) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.202-250. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "27d64a1d152198738b5e834b996c4426a4d7b6c6e41651ff34c38202870d2efd",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "three-finite-purity-and-coherence-controls",
+      "role": "primary",
+      "statement_sha256": "27d64a1d152198738b5e834b996c4426a4d7b6c6e41651ff34c38202870d2efd",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "three-finite-purity-and-coherence-controls",
+      "role": "secondary",
+      "statement_sha256": "27d64a1d152198738b5e834b996c4426a4d7b6c6e41651ff34c38202870d2efd",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16444",
+      "edge_note_sha256": "0ce2c69ceb8df92f71496e1cfc3a8f514c1cf9449c8dcd0fe99659e55366c839",
+      "statement_sha256": "472250203f28ef70d59ef9ea7fed941f2961fb874bae11b2f32c0c404a7ce175"
+    },
+    "rationale": "The original obligation and its recorded result both concern three finite purity and coherence controls.",
+    "reviewed_statement_sha256": "27d64a1d152198738b5e834b996c4426a4d7b6c6e41651ff34c38202870d2efd",
+    "slug": "three-finite-purity-and-coherence-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "QM020 thm4/6/7: diagonal vs rank-1 purity redundancy, p=2 vs p=4 separation on (1,1), +/- coherent states …"
+}

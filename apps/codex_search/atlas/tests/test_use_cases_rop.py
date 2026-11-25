@@ -174,6 +174,21 @@ class FakeOpenAIPort:
         self.called = True
         return []
 
+    def upload_and_attach_batch(self, api_key: str, store_id: str, items):
+        del api_key
+        self.called = True
+        file_ids = [f"file_fake_{i}" for i in range(len(items))]
+        return Ok(
+            {
+                "status": "SYNCED",
+                "store_id": store_id,
+                "batch_id": "vsfb_fake",
+                "file_ids": file_ids,
+                "synced_count": len(file_ids),
+                "file_counts": {"completed": len(file_ids), "failed": 0},
+            }
+        )
+
 
 def _sample_card(rid: str, status: str = "OPEN", bucket: str = "OWED") -> dict:
     return {

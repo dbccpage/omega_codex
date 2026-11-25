@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44991::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44991",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Establishes O(|V| + sum |c|) symmetry-normalized #P counting compilation without settling OWE-51.",
+  "note_sha256": "c1b6566d6c1f67fb36c0da6f5f56b81677865a3d98b3f279437a3bf589e19caa",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

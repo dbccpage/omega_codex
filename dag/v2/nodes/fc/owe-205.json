@@ -1,0 +1,64 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "588346150b71757269685212b48f0068c43a56356aa000cff505ea0c2ecb0c06",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "LGGR-F4-REAL-GIBBS-WEIGHT",
+  "defines_terms": [
+    "f4_real_gibbs_weight_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "real_analysis_host_terms"
+  ],
+  "id": "OWE-205",
+  "incoming_edge_ids": [
+    "EDGE::OWE-46::supplies_terms::OWE-205"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-205::supplies_terms::DER-9128"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Construct the source-compatible real carrier and exponential used by the paper, establish exp(0)=1, positivity and exp(a+b)=exp(a)*exp(b), and instantiate the F4 GibbsWeight with exp(-J). DER-9128 supplies the finite normalization theorem and the algebra conditional on that weight law, plus a nonconstant dyadic natural-energy instance; it does not identify that instance with the real exponential. Source floating-point checks are finite execution evidence rather than the missing analytic realization. Full F4 migration remains open.",
+  "statement_sha256": "ed8afb338d43a13b3831e51c6248028a996d7863b7161d76a742ae61f3a8507f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "real-exponential-gibbs-weight",
+      "role": "primary",
+      "statement_sha256": "ed8afb338d43a13b3831e51c6248028a996d7863b7161d76a742ae61f3a8507f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "82",
+      "key": "statistical-mechanics",
+      "label": "Statistical mechanics, structure of matter",
+      "review_slug": "real-exponential-gibbs-weight",
+      "role": "secondary",
+      "statement_sha256": "ed8afb338d43a13b3831e51c6248028a996d7863b7161d76a742ae61f3a8507f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source-compatible exponential and its additive law are needed for the Gibbs instantiation. The finite normalization argument holds under the weight law.",
+    "reviewed_statement_sha256": "ed8afb338d43a13b3831e51c6248028a996d7863b7161d76a742ae61f3a8507f",
+    "slug": "real-exponential-gibbs-weight",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR F4: real exponential realization of the Gibbs weight"
+}

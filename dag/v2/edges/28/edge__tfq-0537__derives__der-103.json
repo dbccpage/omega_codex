@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0537::derives::DER-103",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0537",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "NineReadings extends the pointed relation countermodels on Fin 1 and Fin 2 to a nine-reading implication matrix.",
+  "note_sha256": "b484ae0b1bf7104195c7a312869c015003f3dd27af372949f42108937d25f771",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-103"
+}

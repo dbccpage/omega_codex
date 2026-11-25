@@ -1,0 +1,88 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "84ca7ed285fa089a35c0cdab869712c4da3b293dbe0b1b0847d38f8192a62c56",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_grade_two_receiver.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_grade_two_receiver"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "741d8008efeede38887f5380dc1353f5b9a729295f2427357db1946aa9065d62",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/GradeTwo/ReceiverReplay.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ddc55ca39b2bdc5d802f14d3b75f3cc6bf3651f5f844ffc5e6e31b70cd74ef8b",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/receiver_sources.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "INTAKE-RESULT-4891",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24891",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24891"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24891::extends_to::OWE-4891"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The supplied quotient has unique fresh representatives. The divisor recurrence identifies Möbius μ and the coprime residue count identifies Euler φ on positive integers, preserving the historical classical nonclaim.",
+  "statement_sha256": "50152f5d3be4d73662382f5d7880832db98b234177accd0c819be8161b5a1853",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "qone-fresh-representatives-moebius-euler-balance",
+      "role": "primary",
+      "statement_sha256": "50152f5d3be4d73662382f5d7880832db98b234177accd0c819be8161b5a1853",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "qone-fresh-representatives-moebius-euler-balance",
+      "role": "secondary",
+      "statement_sha256": "50152f5d3be4d73662382f5d7880832db98b234177accd0c819be8161b5a1853",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The original Lean statements give unique coprime layer representatives. The fresh counts identify Euler phi and the divisor recurrence identifies Möbius mu on positive integers.",
+    "reviewed_statement_sha256": "50152f5d3be4d73662382f5d7880832db98b234177accd0c819be8161b5a1853",
+    "slug": "qone-fresh-representatives-moebius-euler-balance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: fresh-rep balance (Moebius, phi), ruled classical."
+}

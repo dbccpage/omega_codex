@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteCochainNorms",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694",
+      "theorems": [
+        "phi_p_3_nonneg"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ae451509bf440bc42bacb8ae9ffbed80becfc05862f8e1addfd86113ed25bb72",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpCochains.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "INTAKE-RESULT-4607",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24607",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24607"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24607::extends_to::OWE-4607"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "phi_p on the 3-cycle is nonnegative.",
+  "statement_sha256": "a2606ea3d390351bdbbedd70b7abe89a70f7cf40bfdbc2b9e02fd188fc24d2ea",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "three-cycle-defect-nonnegativity",
+      "role": "primary",
+      "statement_sha256": "a2606ea3d390351bdbbedd70b7abe89a70f7cf40bfdbc2b9e02fd188fc24d2ea",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "three-cycle-defect-nonnegativity",
+      "role": "secondary",
+      "statement_sha256": "a2606ea3d390351bdbbedd70b7abe89a70f7cf40bfdbc2b9e02fd188fc24d2ea",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named three-cycle defect functional is bounded below by zero.",
+    "reviewed_statement_sha256": "a2606ea3d390351bdbbedd70b7abe89a70f7cf40bfdbc2b9e02fd188fc24d2ea",
+    "slug": "three-cycle-defect-nonnegativity",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "phi_p on the 3-cycle is nonnegative"
+}

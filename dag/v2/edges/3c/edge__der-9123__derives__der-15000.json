@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9123::derives::DER-15000",
+  "edge_terms_docs": [],
+  "from_id": "DER-9123",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.ConstructiveOrderedField for ordered-field algebraic infrastructure.",
+  "note_sha256": "0bc2eaef70414df3e0bfdc9e53d8a481fc01b5bfb0e3fa509b30f3a645f57ee7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15000"
+}

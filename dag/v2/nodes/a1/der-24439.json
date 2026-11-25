@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.QuantumReadouts",
+      "receipt_path": "dag/derivations/integration/grade2_agent4/QuantumReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59",
+      "theorems": [
+        "extended_registry_minimum"
+      ]
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "INTAKE-RESULT-4439",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24439",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24439"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24439::extends_to::OWE-4439"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Only row 6 of the seven-row capability registry admits all four predicates. The unsealed extension changes the minimum from seven to five.",
+  "statement_sha256": "f63b789c6a80eb378e782da1b655fa1c6a91aa2a0b1da3a8a21ddb9740d01ee5",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "capability-registry-minimum-depends-on-sealed-comparison-class",
+      "role": "primary",
+      "statement_sha256": "f63b789c6a80eb378e782da1b655fa1c6a91aa2a0b1da3a8a21ddb9740d01ee5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "capability-registry-minimum-depends-on-sealed-comparison-class",
+      "role": "secondary",
+      "statement_sha256": "f63b789c6a80eb378e782da1b655fa1c6a91aa2a0b1da3a8a21ddb9740d01ee5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "capability-registry-minimum-depends-on-sealed-comparison-class",
+      "role": "secondary",
+      "statement_sha256": "f63b789c6a80eb378e782da1b655fa1c6a91aa2a0b1da3a8a21ddb9740d01ee5",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Only row six satisfies all four predicates in the seven-row registry. Adding the unsealed row changes the minimum weight from seven to five.",
+    "reviewed_statement_sha256": "f63b789c6a80eb378e782da1b655fa1c6a91aa2a0b1da3a8a21ddb9740d01ee5",
+    "slug": "capability-registry-minimum-depends-on-sealed-comparison-class",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "O022 seven-row capability registry: only row 6 (complex Hilbert CPTP) admits all 4 columns; unsealed"
+}

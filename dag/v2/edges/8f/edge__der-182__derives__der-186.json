@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-182::derives::DER-186",
+  "edge_terms_docs": [],
+  "from_id": "DER-182",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports Computation.Rewriting and uses Step, Reach and Irreducible.",
+  "note_sha256": "1c720c1161c282be4ae0ca11690796c6688b5d53f7b9211d1918c2102662219f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-186"
+}

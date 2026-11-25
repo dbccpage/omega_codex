@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-06::derives::TFQ-0537",
+  "edge_terms_docs": [],
+  "from_id": "DER-06",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Pointed relation apartness extends minimal separation regime.",
+  "note_sha256": "a5b5edcc9cc7cfa9da0f10512b1f2b748d73a722fe4e44e6cf85310559d47def",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "TFQ-0537"
+}

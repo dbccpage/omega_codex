@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-85::extends_to::IMG-04",
+  "edge_terms_docs": [],
+  "from_id": "DER-85",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Mass partition and bit clause as finite shadows.",
+  "note_sha256": "3d99d318fd5bdb0daf15f67e758cd28727f27cd85bbf3f3ef551d7fc84614332",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-04"
+}

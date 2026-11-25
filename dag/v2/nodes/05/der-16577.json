@@ -1,0 +1,132 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/DyadicEncounterHandover.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.DyadicEncounterHandover",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3af2f307f595b4830d69b7660a1451cd9300e53565559adf3fbd371802e9e0ef",
+      "theorems": [
+        "dyadic_public_insufficiency",
+        "dyadic_sealed_descends_and_needs_two_bits",
+        "dyadic_handover_coord_vs_stalk",
+        "hostile_drop_survives_nt_bijection",
+        "hostile_drop_all_null_quantified",
+        "hostile_drop_shared_sheet_terms",
+        "hostile_drop_no_signalling",
+        "hostile_drop_verdict_certificate_dark_twin"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_chalmers_paths3_to_5_mainline"
+    },
+    {
+      "bound_sha256": "1c3770e20bc28fccb899220d95996eb6a6318a45f52ba72aebd6285539aaed47",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/information.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_information"
+    },
+    {
+      "content_sha256": "21d406e04adf6901899dfa3e66647be51a5f5d68dfb0644794f8bcb251181c74",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/dyadic_encounter_handover.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "1bd805408159b8ae93d1545cb9b44a59a57884b1818ca1338c9f99f4235350c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f259a9a09dead035e0208c050f226dd2788961c4fe6d1d0c8de1f93e467ee460",
+      "kind": "local_disk",
+      "path": "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CHALMERS-PATH4-DYADIC-HANDOVER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16577",
+  "incoming_edge_ids": [
+    "EDGE::DER-12611::derives::DER-16577",
+    "EDGE::DER-13002::derives::DER-16577",
+    "EDGE::DER-15022::derives::DER-16577",
+    "EDGE::DER-16571::derives::DER-16577",
+    "EDGE::DER-16575::derives::DER-16577",
+    "EDGE::OWE-01::supplies_terms::DER-16577"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Separates intersubjective O_coord from public packets (0/16), establishes 16/16 descent on sealed testimony with a k >= 4 (2-bit) extra-symbol lower bound on deterministic q_pub x Fin k decoders, preserves dark-copy non-factoring across 64 Prop. 2 states, and isolates 5 hostile mimics on S0_lean_core_host.",
+  "statement_sha256": "6f70b5a02118e9d89873d8ebdfd1b1bda416486bc5dcd0a910a1b1243745d227",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "dyadic-sealed-testimony-two-bit-bound",
+      "role": "primary",
+      "statement_sha256": "6f70b5a02118e9d89873d8ebdfd1b1bda416486bc5dcd0a910a1b1243745d227",
+      "system": "MSC2020"
+    },
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "dyadic-sealed-testimony-two-bit-bound",
+      "role": "secondary",
+      "statement_sha256": "6f70b5a02118e9d89873d8ebdfd1b1bda416486bc5dcd0a910a1b1243745d227",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "dyadic-sealed-testimony-two-bit-bound",
+      "role": "secondary",
+      "statement_sha256": "6f70b5a02118e9d89873d8ebdfd1b1bda416486bc5dcd0a910a1b1243745d227",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Establishes a two-bit extra-symbol lower bound on deterministic public-packet decoders for sixteen-state dyadic handover and checks dark-copy non-factoring across sixty-four states.",
+    "reviewed_statement_sha256": "6f70b5a02118e9d89873d8ebdfd1b1bda416486bc5dcd0a910a1b1243745d227",
+    "slug": "dyadic-sealed-testimony-two-bit-bound",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Dyadic encounter handover, 2-bit sealed testimony lower bound, and Prop. 2 dark-copy persistence"
+}

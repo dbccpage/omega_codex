@@ -1,0 +1,148 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ComponentReports.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ComponentReports",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_component_reports_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2",
+      "theorems": [
+        "decoder_exists_iff_fiber_constant",
+        "decoder_unique",
+        "not_fiber_constant_iff_collision",
+        "decoder_xor_collision",
+        "empty_source_has_decoder",
+        "refinement_transfers",
+        "refinement_converse_fails",
+        "fixture_code_fiber_constant",
+        "fixture_factorable",
+        "constant_report_collides",
+        "decoder_off_image_not_unique",
+        "glue_exists_unique",
+        "compatible_of_restricts",
+        "not_compatible_iff_witness",
+        "empty_cover_glues",
+        "CoverPresheaf.restriction_matches",
+        "existence_failure_zero_extensions",
+        "uniqueness_failure_two_extensions",
+        "CoverPresheaf.every_matching_extends_iff",
+        "Pseudometric.zero_equivalence",
+        "Pseudometric.descends_of_zero",
+        "Pseudometric.well_defined_iff",
+        "Pseudometric.quotDist_mk",
+        "Pseudometric.separated_iff",
+        "indiscrete_quotient_singleton",
+        "fiber_diameter_le",
+        "strict_gap_forces_equivalence",
+        "equality_threshold_countermodel",
+        "worked_example_distances"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "bc2c846e80a6db6ba04de75e833f9043bcd71b31b1932fed753ada7bee80aaaf",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0660_wdp_sc13_component_reports_decoder_presheaf_gluing.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PGW-WDP-SC13-COMP-REPORTS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0660",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0660",
+    "EDGE::TFQ-0659::derives::TFQ-0660"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0661"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0659"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+    "stage": "06_wdp",
+    "uuid": "968eaa5d-d669-5fcc-8313-61a44c7131ec"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0660::derives::DER-153",
+    "EDGE::TFQ-0660::derives::DER-16601",
+    "EDGE::TFQ-0660::derives::DER-208",
+    "EDGE::TFQ-0660::derives::DER-219",
+    "EDGE::TFQ-0660::derives::TFQ-0661",
+    "EDGE::TFQ-0660::extends_to::DER-118",
+    "EDGE::TFQ-0660::motivates_bridge::OWE-3230",
+    "EDGE::TFQ-0660::motivates_bridge::OWE-3992",
+    "EDGE::TFQ-0660::motivates_bridge::OWE-3998",
+    "EDGE::TFQ-0660::motivates_bridge::OWE-4001",
+    "EDGE::TFQ-0660::motivates_bridge::OWE-4011"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc13 component reports decoder presheaf gluing formalizes exact relations verified by Lean theorems decoder_exists_iff_fiber_constant, decoder_unique over declared finite carriers.",
+  "statement_sha256": "08b7fa599e9ff9c86fcb16ee980aea0ab300940548684657f3d263be424c69af",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "component-report-decoder-existence-and-image-uniqueness",
+      "role": "primary",
+      "statement_sha256": "08b7fa599e9ff9c86fcb16ee980aea0ab300940548684657f3d263be424c69af",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A decoder exists exactly for fibre-constant answers. Surjectivity or restriction to the attained image gives uniqueness, with explicit collision and empty-source controls.",
+    "reviewed_statement_sha256": "08b7fa599e9ff9c86fcb16ee980aea0ab300940548684657f3d263be424c69af",
+    "slug": "component-report-decoder-existence-and-image-uniqueness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc13 Component Reports Decoder Presheaf Gluing"
+}

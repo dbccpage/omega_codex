@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "98bfbce363b7394a5b7393c3274d4f580bf97bcbd663bbbcf07a232c1c06de55",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-review-progress.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4936",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4936",
+  "incoming_edge_ids": [
+    "EDGE::DER-189::motivates_bridge::OWE-4936",
+    "EDGE::OWE-3000::supplies_terms::OWE-4936"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Twentythird stage Fewest.lean has a four-term counterexample to a proposed local minimum-assertion method. Read in dag/derivations/integration/source_reviews/tfqm-review-progress.md (sha256 98bfbce363b7), Genesis ongoing stages. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "d3585728be9a1397ad7eca794b800f040c2ef680991736080a4ecef38c281460",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "local-minimum-assertion-method-four-term-counterexample",
+      "role": "primary",
+      "statement_sha256": "d3585728be9a1397ad7eca794b800f040c2ef680991736080a4ecef38c281460",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "local-minimum-assertion-method-four-term-counterexample",
+      "role": "secondary",
+      "statement_sha256": "d3585728be9a1397ad7eca794b800f040c2ef680991736080a4ecef38c281460",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four-term fixture refutes the proposed local method for the stage's minimum-assertion task.",
+    "reviewed_statement_sha256": "d3585728be9a1397ad7eca794b800f040c2ef680991736080a4ecef38c281460",
+    "slug": "local-minimum-assertion-method-four-term-counterexample",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Twentythird stage Fewest.lean has a four-term counterexample to a proposed local minimum-assertion method."
+}

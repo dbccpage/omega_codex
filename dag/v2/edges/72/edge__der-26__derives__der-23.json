@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-26::derives::DER-23",
+  "edge_terms_docs": [],
+  "from_id": "DER-26",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Exact n <= 2 * d + 2 separation threshold and adaptiveRadius complement the fixed-radius collision theorems in DER-23.",
+  "note_sha256": "6e54f1e3629110c8ca2ae60e99505ed34bb4757b92012c8784e5805000c03a48",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-23"
+}

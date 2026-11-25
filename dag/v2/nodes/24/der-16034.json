@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "bb9089dba9154eb350382071f69eb83f9b5d225b8d8abf9bc13c31b9efb9f46c",
+      "crate": "lggr_derivations",
+      "file": "code/rust/tests/lggr/archive_review.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:archive_review"
+    },
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "LGGR-C34-THE-LGGR-SELECTOR-QUANTITY-VANISHES-EXAC",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16034",
+  "incoming_edge_ids": [
+    "EDGE::DER-16032::derives::DER-16034",
+    "EDGE::OWE-01::supplies_terms::DER-16034"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16034::extends_to::OWE-8101"
+  ],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-C34"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The number of surviving accept/reject hypothesis pairs is zero if and only if the host rule is resolved (all survivors agree).",
+  "statement_sha256": "5f9e671f4087b875726c84671dc4e1a424ea6e1f8d88b7d08d52f19f8ec25b5b",
+  "status_detail": "RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03C",
+      "key": "model-theory",
+      "label": "Model theory",
+      "review_slug": "nonempty-survivor-unanimity-pair-count",
+      "role": "primary",
+      "statement_sha256": "5f9e671f4087b875726c84671dc4e1a424ea6e1f8d88b7d08d52f19f8ec25b5b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "nonempty-survivor-unanimity-pair-count",
+      "role": "secondary",
+      "statement_sha256": "5f9e671f4087b875726c84671dc4e1a424ea6e1f8d88b7d08d52f19f8ec25b5b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The test enumerates nonempty survivor sets, where zero opposite-verdict pairs characterizes unanimity. The implementation returns ModelMismatch on an empty set even though its pair count is zero.",
+    "reviewed_statement_sha256": "5f9e671f4087b875726c84671dc4e1a424ea6e1f8d88b7d08d52f19f8ec25b5b",
+    "slug": "nonempty-survivor-unanimity-pair-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR The LGGR selector quantity vanishes exactly at resolution"
+}

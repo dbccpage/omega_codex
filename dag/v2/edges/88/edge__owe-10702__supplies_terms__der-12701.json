@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-10702::supplies_terms::DER-12701",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10702",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-12701 is booked against the spin ladder terms.",
+  "note_sha256": "650c9c15d0889554c1107f9b3033dff5b22ca8c602459e8c56f3d20b58d63782",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "su2_ladder_terms"
+  ],
+  "to_id": "DER-12701"
+}

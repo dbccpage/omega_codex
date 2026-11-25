@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-47::motivates_bridge::OWE-10",
+  "edge_terms_docs": [],
+  "from_id": "OWE-47",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "integer selection on the dyadic dual is one face of the continuum completion admission",
+  "note_sha256": "651e272884bd04e230194b3211062cdfd545de69be55899bff07d32b69f0ced0",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10"
+}

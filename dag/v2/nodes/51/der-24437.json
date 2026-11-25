@@ -1,0 +1,113 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.QuantumReadouts",
+      "receipt_path": "dag/derivations/integration/grade2_agent4/QuantumReadouts.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59",
+      "theorems": [
+        "minkowski_trace_and_reported_counts",
+        "sqrt_two_bounded_denominator"
+      ]
+    },
+    {
+      "bound_sha256": "3eb96b89d91e630d46f6a5d328560978bef4780fee52ff981e6d209d31a3b4e7",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:grade_two_fixtures"
+    },
+    {
+      "content_sha256": "38cb9edfc6b9f0daab15e96615388c5726e3b33de6be97593a93dea3ccb826ee",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+      "kind": "local_disk",
+      "path": "lean4/DerivationDagQMClosure.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1b40cc706ad6aa3c69187957d8a80ca0afe42dec379c0c4fd3614a5bdce8356b",
+      "kind": "local_disk",
+      "path": "code/rust/src/quantum_physics/examples/grade_two_readouts.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4437",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24437",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24437"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24437::extends_to::OWE-4437"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Every signed numerator is excluded for 0<q<20 in p²=2q². Positive-input Minkowski, trace partition and the 48-row recount hold. Historical custody coverage remains unresolved.",
+  "statement_sha256": "09fb102cdb598122ba071b6b8217559a1b68223c0e2ff4b88f3a6123ae3d84a6",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "bounded-square-root-exclusion-and-trace-custody-checks",
+      "role": "primary",
+      "statement_sha256": "09fb102cdb598122ba071b6b8217559a1b68223c0e2ff4b88f3a6123ae3d84a6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "bounded-square-root-exclusion-and-trace-custody-checks",
+      "role": "secondary",
+      "statement_sha256": "09fb102cdb598122ba071b6b8217559a1b68223c0e2ff4b88f3a6123ae3d84a6",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "bounded-square-root-exclusion-and-trace-custody-checks",
+      "role": "secondary",
+      "statement_sha256": "09fb102cdb598122ba071b6b8217559a1b68223c0e2ff4b88f3a6123ae3d84a6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The sqrt-two check restricts positive denominators below twenty and ranges over all signed numerators. The bundle also contains a trace partition and recount. The common custody scope is open.",
+    "reviewed_statement_sha256": "09fb102cdb598122ba071b6b8217559a1b68223c0e2ff4b88f3a6123ae3d84a6",
+    "slug": "bounded-square-root-exclusion-and-trace-custody-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Minkowski 2ab>0 strict subadditivity, sqrt2 irrational for q<20, decoherence trace partition, custody"
+}

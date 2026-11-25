@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3928",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3928",
+  "incoming_edge_ids": [
+    "EDGE::DER-340::motivates_bridge::OWE-3928",
+    "EDGE::OWE-3000::supplies_terms::OWE-3928"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): OBS-MENU: on 4 states, the queries A = 0011, B = 0101, C = 1000, D = 0100, E = 0010 are pairwise non-derivable (20 ordered checks), and the inclusion-minimal sufficient subsets of the 32-subset shelf are {A,B} (size 2) and {C,D,E} (size 3). So pairwise non-derivability does not force equal-size minimal separators. OBS-BITS: an auxiliary bit can reuse its codes across report fibers. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/observation-menu-minimal-separators; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a14211762e7fe975263c72c70ec0d64357e269d624e8f933467b1715e000fc10",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "unequal-minimal-separators-on-pairwise-nonderivable-query-menu",
+      "role": "primary",
+      "statement_sha256": "a14211762e7fe975263c72c70ec0d64357e269d624e8f933467b1715e000fc10",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "unequal-minimal-separators-on-pairwise-nonderivable-query-menu",
+      "role": "secondary",
+      "statement_sha256": "a14211762e7fe975263c72c70ec0d64357e269d624e8f933467b1715e000fc10",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "unequal-minimal-separators-on-pairwise-nonderivable-query-menu",
+      "role": "secondary",
+      "statement_sha256": "a14211762e7fe975263c72c70ec0d64357e269d624e8f933467b1715e000fc10",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The five-query menu has two inclusion-minimal sufficient subsets of different sizes. Along each fibre, the auxiliary bit can recycle codes.",
+    "reviewed_statement_sha256": "a14211762e7fe975263c72c70ec0d64357e269d624e8f933467b1715e000fc10",
+    "slug": "unequal-minimal-separators-on-pairwise-nonderivable-query-menu",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "OBS-MENU: on 4 states, the queries A = 0011, B = 0101, C = 1000, D = 0100, E = 0010 are pairwise …"
+}

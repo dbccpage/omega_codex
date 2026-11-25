@@ -1,0 +1,121 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean",
+      "kind": "lean_decl",
+      "module": "ProjectionObstruction.Presheaf.PrimeTriadRouter",
+      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_presheaf_prime_triad_router_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "91b5f4f41f7d37f511843c2225001128fd5717432a0fac608556e5d67a57defd",
+      "theorems": [
+        "flat_chain_zero_curvature",
+        "curvature_accumulation_monotone",
+        "early_halting_soundness"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a8f5744c2f9a56abdf11e14b434006d8362133a9eba69337e041ce1cbb62f96d",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/tfq_0614_po001_coboundary_curvature_duality_prime_triad.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "77a0bee5e5325feb75256f45f9af6e9887dd990bde6cb328d9348b00502f478b",
+      "kind": "local_disk",
+      "path": "code/rust/src/po/dual_certifier.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-PO-001-PRIME-TRIAD-DUALITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0614",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0614",
+    "EDGE::TFQ-0601::derives::TFQ-0614"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0615"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0601"
+    ],
+    "primary_rust_module": "code/rust/src/po/dual_certifier.rs",
+    "stage": "03_finite_obstruction",
+    "uuid": "304b3958-9bb0-5f99-98c8-f54609eada8e"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0614::derives::TFQ-0615"
+  ],
+  "research_map_refs": [
+    "N08",
+    "RT-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Curvature accumulation along chains is monotonic under extension; if a chain prefix breaches budget B, the full chain exceeds B (early halting soundness).",
+  "statement_sha256": "cb36883e43c80f6cdb7065609f13a4778b138001e731680dc1457baf20a27e62",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "monotone-prefix-curvature-accumulation-and-budget-refusal",
+      "role": "primary",
+      "statement_sha256": "cb36883e43c80f6cdb7065609f13a4778b138001e731680dc1457baf20a27e62",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "monotone-prefix-curvature-accumulation-and-budget-refusal",
+      "role": "secondary",
+      "statement_sha256": "cb36883e43c80f6cdb7065609f13a4778b138001e731680dc1457baf20a27e62",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Under the stated nonnegative accumulation, chain extension cannot reduce the accumulated quantity, so a breached prefix forces a full breach.",
+    "reviewed_statement_sha256": "cb36883e43c80f6cdb7065609f13a4778b138001e731680dc1457baf20a27e62",
+    "slug": "monotone-prefix-curvature-accumulation-and-budget-refusal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Po001 Coboundary Curvature Duality Prime Triad"
+}

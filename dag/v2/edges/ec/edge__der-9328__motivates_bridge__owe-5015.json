@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9328::motivates_bridge::OWE-5015",
+  "edge_terms_docs": [],
+  "from_id": "DER-9328",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The module H3AccountEighteenth bears on the eighteenth seed; its open remainder stays OWE-5015.",
+  "note_sha256": "fbdfba285f05280ebdf8c91f85be7b3f82b257a592d1f47332f11f4aad1513f6",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-5015"
+}

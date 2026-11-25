@@ -1,0 +1,135 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "file": "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ConstructiveRationalHost",
+      "receipt_path": "dag/derivations/09_information/der_9124/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+      "theorems": [
+        "ofInt_add",
+        "ofInt_neg",
+        "zero_ne_one",
+        "inv_ne_zero",
+        "inv_inv",
+        "zpow_neg",
+        "le_refl",
+        "le_antisymm",
+        "le_total",
+        "le_trans",
+        "lt_iff_sub_pos"
+      ]
+    },
+    {
+      "bound_sha256": "8b3f6ba37beefb29973eba1496aa4c836a5185f18dc4c204dbcb0469a8cdae18",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_constructive_rational_host.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_constructive_rational_host"
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "content_sha256": "3b871215d031354b072529923df9725d0c2f7c130e23a2d5714fcec5c2ec4353",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9124_constructive_rational_host.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c1aac957a5b8f20a01b85a42df00b19f3e21f4413f293bf01044a1c56d8dac01",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9124/evidence/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2a4dff535b7e060d6c4d0ef7a1565f512e434d66a9a4247c4c43d98481679db5",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/der_9124/evidence/validation.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "69c79f6c63e08ce31c57604470c9c1950e446c807521202647b5bc2c632a8c28",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/Der9124/Evidence/RationalHostOracle.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "CONSTRUCTIVE-RATIONAL-ORDERED-FIELD-HOST",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9124",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9124",
+    "EDGE::TFQ-0617::derives::DER-9124"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9124::derives::DER-115",
+    "EDGE::DER-9124::derives::DER-12306",
+    "EDGE::DER-9124::derives::DER-15000",
+    "EDGE::DER-9124::derives::DER-15001",
+    "EDGE::DER-9124::derives::DER-15002",
+    "EDGE::DER-9124::derives::DER-16204",
+    "EDGE::DER-9124::derives::DER-219",
+    "EDGE::DER-9124::derives::DER-9126",
+    "EDGE::DER-9124::derives::DER-9127",
+    "EDGE::DER-9124::derives::DER-9128",
+    "EDGE::DER-9124::derives::DER-9129",
+    "EDGE::DER-9124::derives::DER-9136",
+    "EDGE::DER-9124::derives::DER-9154",
+    "EDGE::DER-9124::derives::DER-9700"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The existing constructive rational quotient Q of positive-denominator integer pairs carries Lean core Field, lawful linear order, ordered addition and OrderedRing instances, with an explicit decidable non-strict order. Eleven new theorems and six named instances reuse the unchanged arithmetic, inverse, quotient and order proofs from FiniteHermitianization. All 17 declarations use only propext and Quot.sound, with no Classical.choice or sorryAx. Rust and executable Lean agree on 805 ordered rows: 21 raw rational inputs, 42 scaled representatives, 441 pairs, 343 triples, 105 natural powers and 147 integer powers. Nineteen corrupted tables are rejected; seventeen altered proofs or instance operations fail Lean elaboration with a compiling original. Exact arithmetic checks include zero inverse, negative powers, noncanonical representatives, casts and signed scalar action. This constructs an inhabited rational ordered-field host for the later F2 analysis, not the real numbers, real completeness, a derivative or an extremum theorem. Standard field totalization sets the inverse of zero to zero; no nonzero cancellation is asserted there. Published LGGR sources remain intact and complete F2 import and deletion eligibility remain false.",
+  "statement_sha256": "304a43e77aa494d6005cd03d12d4039d5c8d26e88b0c542a446b93a8158e5fdc",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "existing-rational-quotient-as-a-decidable-ordered-field",
+      "role": "primary",
+      "statement_sha256": "304a43e77aa494d6005cd03d12d4039d5c8d26e88b0c542a446b93a8158e5fdc",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11A",
+      "key": "elementary-number-theory",
+      "label": "Elementary number theory",
+      "review_slug": "existing-rational-quotient-as-a-decidable-ordered-field",
+      "role": "secondary",
+      "statement_sha256": "304a43e77aa494d6005cd03d12d4039d5c8d26e88b0c542a446b93a8158e5fdc",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The constructive rational quotient of positive-denominator pairs is equipped with Lean core field and order operations and explicit comparison.",
+    "reviewed_statement_sha256": "304a43e77aa494d6005cd03d12d4039d5c8d26e88b0c542a446b93a8158e5fdc",
+    "slug": "existing-rational-quotient-as-a-decidable-ordered-field",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Constructive rational host: existing quotient with checked field and order instances"
+}

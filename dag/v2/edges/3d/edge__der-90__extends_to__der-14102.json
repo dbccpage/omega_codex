@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-90::extends_to::DER-14102",
+  "edge_terms_docs": [],
+  "from_id": "DER-90",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Combines WLEM and DNE observer-apartness schema prices with EM pricing of unrestricted RelUndone totality.",
+  "note_sha256": "5f9a89b4cc7000f084efb49c5fde4f0b30c869b88d89fff4df935c340a016a51",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14102"
+}

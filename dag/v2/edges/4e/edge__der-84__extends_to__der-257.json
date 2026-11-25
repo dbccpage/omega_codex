@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-84::extends_to::DER-257",
+  "edge_terms_docs": [],
+  "from_id": "DER-84",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "chsh_sq_le_eight_of_bitClause gives S^2 <= 8 from a bit clause on four integers; quad_tsirelson is the same (p + q)^2 <= 2 (p^2 + q^2) step with the parallelogram relation of an inner product in place of the clause, and tsirelson_state_value gives the bound for operator models. Cited, not imported.",
+  "note_sha256": "6cf70df5393a4c6f1e9f2ae209c8fe7d4979282e07175f26224424a02ea0d340",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-257"
+}

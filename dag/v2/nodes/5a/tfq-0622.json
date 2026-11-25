@@ -1,0 +1,140 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ToricSyndromeCorrespondence",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_toric_syndrome_correspondence_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8c9a7c8116b7e82dd92bc4405174fcca9e6abda05c6f1b4188848615715a65ff",
+      "theorems": [
+        "commutation_quotient_dimension",
+        "quotient_at_L3",
+        "face_rank",
+        "star_rank",
+        "logical_z1_in_face_kernel",
+        "logical_z1_not_in_star_span",
+        "logical_z1_weight",
+        "row_flux_of_logical",
+        "stars_have_zero_row_flux"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3b12cf97211d08fcac7ae8eb235e0452eabfe6eea45b458009bd25a1983540f2",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0622_wdp_qs08_toric_syndrome_uncertainty_correspondence.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5df85f126a1a140fb105c8a71cb5e66ade9edf2b5675a7a2b70f7cabd1f6f725",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_quantum_supplements/toric_syndrome.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-QS08-TORIC-SYNDROME",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0622",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0622",
+    "EDGE::TFQ-0621::derives::TFQ-0622"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0623"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0621"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_quantum_supplements/toric_syndrome.rs",
+    "stage": "06_wdp",
+    "uuid": "24e60adf-1b22-5381-9eae-5c6575d3487e"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0622::derives::DER-205",
+    "EDGE::TFQ-0622::derives::TFQ-0623",
+    "EDGE::TFQ-0622::extends_to::DER-161",
+    "EDGE::TFQ-0622::extends_to::DER-254",
+    "EDGE::TFQ-0622::motivates_bridge::OWE-3466"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp qs08 toric syndrome uncertainty correspondence formalizes exact relations verified by Lean theorems commutation_quotient_dimension, quotient_at_L3 over declared finite carriers.",
+  "statement_sha256": "e05415707295d9cef6f4b3dcfee4990d7fb27de4569dc79d2062376ea99aef5c",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "toric-syndrome-quotient-and-logical-cycle-witness",
+      "role": "primary",
+      "statement_sha256": "e05415707295d9cef6f4b3dcfee4990d7fb27de4569dc79d2062376ea99aef5c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "toric-syndrome-quotient-and-logical-cycle-witness",
+      "role": "secondary",
+      "statement_sha256": "e05415707295d9cef6f4b3dcfee4990d7fb27de4569dc79d2062376ea99aef5c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "01f70d47-cbac-4b5a-8ff9-0768e722511b",
+      "key": "quantum-formalism",
+      "label": "Quantum correlations, foundations & formalism",
+      "review_slug": "toric-syndrome-quotient-and-logical-cycle-witness",
+      "role": "secondary",
+      "statement_sha256": "e05415707295d9cef6f4b3dcfee4990d7fb27de4569dc79d2062376ea99aef5c",
+      "system": "PhySH"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The finite toric computation gives star and face ranks, a quotient dimension and the stated logical cycle outside the star span.",
+    "reviewed_statement_sha256": "e05415707295d9cef6f4b3dcfee4990d7fb27de4569dc79d2062376ea99aef5c",
+    "slug": "toric-syndrome-quotient-and-logical-cycle-witness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Qs08 Toric Syndrome Uncertainty Correspondence"
+}

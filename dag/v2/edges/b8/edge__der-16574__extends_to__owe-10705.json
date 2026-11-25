@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16574::extends_to::OWE-10705",
+  "edge_terms_docs": [],
+  "from_id": "DER-16574",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Supplies metric-induced SO(4) star holonomy bridge; OWE-10705 remains OWED for full 3+1D dynamics.",
+  "note_sha256": "e8bedd360a16f0d35469f61683a5ec053c10b25d713d5e02f87daa739b3c6254",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10705"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3792",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3792",
+  "incoming_edge_ids": [
+    "EDGE::DER-206::motivates_bridge::OWE-3792",
+    "EDGE::OWE-3000::supplies_terms::OWE-3792"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Pinned F and R data satisfy the pentagon and both hexagons exactly.\n- Ising over Q(zeta16): F^{sss}_s = (1/sqrt2)[[1,1],[1,-1]], R^{ss}_1 = zeta16^-1, R^{ss}_psi = zeta16^3, R^{s psi}_s = -i, R^{psi psi}_1 = -1.\n- Fibonacci over Q(zeta10), in the algebraic gauge F^{ttt}_t = [[phi^-1, 1], [phi^-1, -phi^-1]]: R^{tt}_1 = zeta10^-4, R^{tt}_t = zeta10^3.\n- Semion: F = -1, R = i.\n- Pointed braided from a bicharacter: toric code c = (-1)^{x1y2}, three-fermion (-1)^{x1y1+x2y2+x1y2}, D(Z3), and cyclic Z_n. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-0.map.json as gauge_field-0/pinned-fibonacci-ising-toric-semion-pentagon-hexagon; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "dfdd95b65968cd93de1189b475f6c6bd1a38d704dd4d0698752816e7bd87dbb7",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18M15",
+      "key": "ribbon-categories",
+      "label": "Braided monoidal categories and ribbon categories",
+      "review_slug": "pinned-braided-category-pentagon-hexagon-tables",
+      "role": "primary",
+      "statement_sha256": "dfdd95b65968cd93de1189b475f6c6bd1a38d704dd4d0698752816e7bd87dbb7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18M05",
+      "key": "monoidal-categories",
+      "label": "Monoidal categories, symmetric monoidal categories",
+      "review_slug": "pinned-braided-category-pentagon-hexagon-tables",
+      "role": "secondary",
+      "statement_sha256": "dfdd95b65968cd93de1189b475f6c6bd1a38d704dd4d0698752816e7bd87dbb7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "pinned-braided-category-pentagon-hexagon-tables",
+      "role": "secondary",
+      "statement_sha256": "dfdd95b65968cd93de1189b475f6c6bd1a38d704dd4d0698752816e7bd87dbb7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated Ising, Fibonacci, semion and pointed data are checked over their coefficient fields against the pentagon and both hexagons.",
+    "reviewed_statement_sha256": "dfdd95b65968cd93de1189b475f6c6bd1a38d704dd4d0698752816e7bd87dbb7",
+    "slug": "pinned-braided-category-pentagon-hexagon-tables",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Pinned F and R data satisfy the pentagon and both hexagons exactly.\n- Ising over Q(zeta16): F^{sss}_s = …"
+}

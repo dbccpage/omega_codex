@@ -1,0 +1,134 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Computation/SATGraphGadgets.lean",
+      "kind": "lean_decl",
+      "module": "Computation.SATGraphGadgets",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/SATGraphGadgets.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+      "theorems": [
+        "or_gate",
+        "propagate_bit",
+        "cnf_to_nae",
+        "chain_size",
+        "clause_count",
+        "six_bits",
+        "block_cut",
+        "score_append",
+        "cut_upper",
+        "cut_top",
+        "agrees",
+        "nae_to_cut",
+        "decode_pair",
+        "decode_nae",
+        "filler_valid",
+        "nae_to_colour",
+        "sat_to_three_colour",
+        "sat_to_maxcut",
+        "output_size",
+        "tableau_sat",
+        "machine_to_graphs"
+      ]
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "content_sha256": "1de32e6ba1a57c4a45c6bb8597e95885844a866fb0ac0b41916de0011b1d86e9",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/sat_graph_gadgets.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2d93b411559395e159ab99da606b0f021e216d5375157a25d8460a3932eaf2d8",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16210_sat_graph_gadgets.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8c7b9cad366f7731eb7fbda9f0db872419afd9ca664cf218faeacd475ee10ddc",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/atlas_summaries/der_16210_sat_graph_gadgets.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "SATGRAPHGADGETS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16210",
+  "incoming_edge_ids": [
+    "EDGE::DER-16200::derives::DER-16210",
+    "EDGE::OWE-01::supplies_terms::DER-16210"
+  ],
+  "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16210::derives::DER-44977",
+    "EDGE::DER-16210::extends_to::OWE-53"
+  ],
+  "research_map_refs": [
+    "N07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A CNF instance reduces to one not-all-equal triple per clause and literal occurrence. Exactly 15 graph edges per triple suffice for 3-colouring and six edges per triple for MAX-CUT with threshold five per triple. Both equivalences compose with DER-16200. The Rust census, on atoms {0, 1}, checks each formula of 0 through 2 clauses whose clauses have 0 through 2 literals (463 formulas), where the colour-block edge count is 15 times the triple count and the cut-block edge count is 6 times the triple count, and checks every ordered triple of those four literals under every Boolean assignment of the two atoms (256 rows), where the cut score is at most 5 and equals 5 exactly when the good/NAE condition holds; that census does not claim every CNF, leaves the general 3-colouring bijection in Lean, and does not re-check the DER-16200 composition for every machine.",
+  "statement_sha256": "1312fa7f20329de49ec8d5bf17114fd879c4f8bb2a04cea56a28528aa8a23f77",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q25",
+      "key": "computational-complexity",
+      "label": "Analysis of algorithms and problem complexity",
+      "review_slug": "cnf-to-not-all-equal-three-colouring-and-max-cut",
+      "role": "primary",
+      "statement_sha256": "1312fa7f20329de49ec8d5bf17114fd879c4f8bb2a04cea56a28528aa8a23f77",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "cnf-to-not-all-equal-three-colouring-and-max-cut",
+      "role": "secondary",
+      "statement_sha256": "1312fa7f20329de49ec8d5bf17114fd879c4f8bb2a04cea56a28528aa8a23f77",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "cnf-to-not-all-equal-three-colouring-and-max-cut",
+      "role": "secondary",
+      "statement_sha256": "1312fa7f20329de49ec8d5bf17114fd879c4f8bb2a04cea56a28528aa8a23f77",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each generated triple contributes the stated number of edges. The colour and cut constructions transfer satisfiability with the stated threshold.",
+    "reviewed_statement_sha256": "1312fa7f20329de49ec8d5bf17114fd879c4f8bb2a04cea56a28528aa8a23f77",
+    "slug": "cnf-to-not-all-equal-three-colouring-and-max-cut",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "CNF and the clocked tableau reduce to 3-colouring and MAX-CUT"
+}

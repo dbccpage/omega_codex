@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44979::derives::DER-44988",
+  "edge_terms_docs": [],
+  "from_id": "DER-44979",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ag23TenPatch from DER-44979 to verify exhaustive interior connectivity and chain upper bounds.",
+  "note_sha256": "6b715d3bd961c7e6b7be3319b3c0fae0aa1b3a5ec18e053c86ec6e9c55086899",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-44988"
+}

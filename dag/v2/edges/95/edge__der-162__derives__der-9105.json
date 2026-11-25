@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-162::derives::DER-9105",
+  "edge_terms_docs": [],
+  "from_id": "DER-162",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Existing class-partition, EGD-count and signed-count identities.",
+  "note_sha256": "4793611b997b5a8c39a386afcc95d9e9de992d99a5fd3413269f61d66661656f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9105"
+}

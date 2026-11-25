@@ -1,0 +1,282 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.PrefixEndpointAdmissibility",
+      "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c",
+      "theorems": [
+        "endpoint_mem",
+        "prefix_implies_endpoint",
+        "endpoint_not_implies_prefix",
+        "endpoint_take_mem",
+        "mem_endpoint_take",
+        "prefixBounded_iff_every_prefix_endpoint",
+        "prefix_breach_persists",
+        "endpoint_breach_not_persistent",
+        "steps_endpoint_bound",
+        "steps_not_endpoint",
+        "ramp_steps_endpoint",
+        "steps_endpoint_bound_attained",
+        "endpoint_splice",
+        "splice_endpoint_add",
+        "splice_breach",
+        "unsigned_report_collision",
+        "unsigned_report_not_fiber_constant",
+        "sum_signedSteps",
+        "signed_report_fiber_constant",
+        "signed_report_negative_budget",
+        "stateAt_mem_or_default",
+        "mem_stateAt",
+        "prefix_implies_checkpoint",
+        "checkpoint_cover_implies_prefix",
+        "coarsened_stage_masks_breach",
+        "regrouping_prefix_scope",
+        "triExact_iff",
+        "chainExact_all",
+        "chord_drop_masks",
+        "chord_drop_exactness_collision",
+        "chord_drop_no_left_inverse"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "c2e87b20dcc193f558e57b5a1422f093c91c44e73f312b646271eaa07c6487d5",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_prefix_endpoint_admissibility_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_prefix_endpoint_admissibility_mutations"
+    },
+    {
+      "bound_sha256": "a0e7db6b0fcf3e6ca96e23a6ed17af2a2e8bbacd4a778f4120cd71b17b2da936",
+      "crate": "omega_codex_kernels",
+      "file": "code/rust/tests/spine/succession.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:spine_succession"
+    },
+    {
+      "bound_sha256": "957a46999fe1e791928a72e8f5eebeac2ce187cf2f82e885807eafc090c1dedd",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_history_recovery.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lggr_history_recovery"
+    },
+    {
+      "bound_sha256": "735b96bd57df81dc03a4ce1b835efcb42b4e81a2a5c94af8bb916c055f078576",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_lggr_transport_recovery"
+    },
+    {
+      "content_sha256": "da647e27b38df8937d1187e8e6b33783b057f6dd2c7fa92e68ac91ada52342fa",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/prefix_endpoint.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "f59613b175740a2e76ac5b33870976d6f80fe72f4240163df1575521efd9b7c9",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/succession/lggr_history.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "620968a705ff0309aa40dcc98460ca04412368e9975a2f0c2e6168404c5335ae",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "47799560969a3491c81714c74f6344dab66808808456d5c88009df672c90ab56",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "91518a1b5847b427043506bd9cd0d29f0d920c620df843208c5b8ab9b62e24f1",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/recovery.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5148b9c3882425165ca5c969e6bd0640cd9c9fff7c2f2de9b307c3e661a9a185",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a0224e2c3c26e941d95f5bfeed1abd9b672c4a1a1a332804e6bb1cc1de8f741d",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N08Succession/LggrHistoryRecovery/HistoryRecovery.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0b161f2dfb327f3f7babde3556498f18815b040f1c56c8657b04fe25a8aa6b67",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N08Succession/LggrHistoryRecovery/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7d9452e85b3936bff0d9dbabd35b821a8c97a6e83892cb44a5deb13a8208caa7",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N08Succession/LggrHistoryRecovery/Oracle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "62368d41bb4e56966ebd592fb91710413606cdc1f0f48fb880cd5f081e74e848",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/inputs.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e15bf8993b5ebc6d744845937d2e4307cbeb3d4cf51728124176016200b8328e",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_succession/lggr_history_recovery/execution/summary.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a4b46ce73a1d00c3a676ef5a9c6a0ed99d9654c8d5bde8435ecb4f9b61685e9c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9d250075d2a1a17b9c6e558c36497784f01c44de046c65b6fd61d3fd16d018ff",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/recovery.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c85b766e0e01caaf64405f05fedebf5def7420e1f77223f7f9684aff04d6f124",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/source_claims.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8c51260ed751e5cb75dc002e8e06dd585fcde14bbc057b12e55fae43bce23180",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/source_custody.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d17a12fcec95282938d87f1103381ae2d66991396949d4f50b75d33b357b717e",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrTransportRecovery/TransportRecovery.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6c1a6fba8a6a30fc13f3b648234896f572f361744989b6b2c92ea59be54c6d40",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrTransportRecovery/Statements.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9de1b507152997bb541b94e6a31d0d42f4ca49ebc19639b2e1515701ab2ed579",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N06Wdp/LggrTransportRecovery/Oracle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b08b62fb8181367e107abc737399f571a7745148dbeb0574db6d3dc88a9403f6",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/inputs.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5daab31fd4b29b2dd0643561b38d39469b8877b7f30bf3dd3c14633f39aa49e7",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "WDP-PREFIX-ENDPOINT-ADMISSIBILITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-208",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::extends_to::DER-208",
+    "EDGE::DER-38::extends_to::DER-208",
+    "EDGE::DER-57::extends_to::DER-208",
+    "EDGE::OWE-01::supplies_terms::DER-208",
+    "EDGE::TFQ-0641::extends_to::DER-208",
+    "EDGE::TFQ-0660::derives::DER-208"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-208::derives::DER-114",
+    "EDGE::DER-208::derives::DER-9715",
+    "EDGE::DER-208::motivates_bridge::OWE-3842",
+    "EDGE::DER-208::motivates_bridge::OWE-6160"
+  ],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean (core-only reconstruction of LGGR@0b026fa:lean4/LggrVIII.lean and lean4/LggrVII.lean, history and report sections; layer formal distinction with structural obstruction, no physical or institutional reading): on Int histories as List Int, prefix admissibility (every visited state within B of the start) implies endpoint admissibility for every B and history (prefix_implies_endpoint) and is endpoint admissibility of every prefix (prefixBounded_iff_every_prefix_endpoint); the converse fails on [0,1,2,1] with B = 1 (endpoint_not_implies_prefix). A prefix breach persists under every extension H ++ H', so early stopping on a prefix breach is sound (prefix_breach_persists), while an endpoint breach does not persist ([0,2] then [0,2,1], endpoint_breach_not_persistent). Step bounds give the endpoint bound (number of steps) * B (steps_endpoint_bound), attained at every length by the unit ramp 0, 1, ..., n (steps_endpoint_bound_attained), and not the bound B ([0,1,2], B = 1, drift 2, steps_not_endpoint); endpoint budgets add under splicing (splice_endpoint_add) and a common budget is not kept ([0,2] and [2,4] with B = 3, splice_breach). The unsigned step report collides on [0,1,0] and [0,1,2] (report [1,1], endpoint verdicts at B = 1 differ), so the verdict is not fibre-constant over it (unsigned_report_collision, unsigned_report_not_fiber_constant); the signed step report decides the verdict for every B >= 0 by telescoping (sum_signedSteps, signed_report_fiber_constant) and B >= 0 is needed under the empty-history convention, the countermodels being [] against any singleton [k] when B < 0 (signed_report_negative_budget checks k = 0). A checkpoint audit over a supplied index list follows from prefix admissibility (prefix_implies_checkpoint) and gives it back when the indices cover every position (checkpoint_cover_implies_prefix); coarsening masks the interior breach of [0,1,3,1] at B = 2 (coarsened_stage_masks_breach), and the deltas 2, 2, -2 show a prefix-scope effect of regrouping, not a failure of associativity (regrouping_prefix_scope). A triangle cochain is exact iff h01 + h12 = h02 (triExact_iff); dropping the chord sends the non-exact (1,1,1) to the exact chain (1,1), collides it with the exact (1,1,2), and has no left inverse (chord_drop_masks, chord_drop_exactness_collision, chord_drop_no_left_inverse). Bound: steps_endpoint_bound, TASK bound the endpoint drift from per-step bounds, COMPARISON CLASS every Int history with all steps of magnitude at most B, COST MEASURE |x_end - x0|, attained with B = 1 at every length by the ramp 0, 1, ..., n. Differences from the source: three- and four-state predicates restated on lists of any length; the splice deltas restated as stage histories; the legacy non-associativity reading of 2, 2, -2 restated as a prefix-scope effect, the legacy right grouping (whose inner check |d2 + d3| is relative to x1) being modelled as the checkpoint audit at indices 1, 3; the coarsened macro step generalised to checkpoint audits; collisions stated with ComponentReports.Collision and FiberConstant; exactness of a triangle cochain stated as existence of a potential. Not carried: the two-point fiber minimax and its online monotonicity (on main in FiberMinimaxAcceptor and ComponentReports.fiber_diameter_le), the cycle L1 residual theorems, the generic non-injective left-inverse lemma, other LggrVIII sections. Integer data only; no real-valued claim. Admissions: Lean core host, chosen carrier (List Int histories, Int triples for triangle cochains), supplied budget, index list and reports, qabs as absolute value, Decidable instances and DecidableEq on Int and List Int for decided fixtures, the empty-history convention. The content planned for a separate HistoryAudit module (coarsening, chord-drop masking, two-point minimax) is merged here. OPEN/OWED: attainment of the step bound for budgets other than 1, real-valued histories. Exact LGGR C06-C10 correspondence at ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c is recorded in dag/derivations/08_succession/lggr_history_recovery/recovery.json: eleven source-typed recovery statements apply the existing canonical results, retaining both conjuncts of the tuple/list prefix separation and the signed-report separation. The checked i64 adapter reuses prefix_endpoint kernels; source-runtime parity, native Lean comparison and original JSON fixtures have separate executable checks. Full history predicates include the baseline; the post-step streaming monitor omits it at construction, so agreement requires a nonnegative budget. Arbitrary Int mathematics does not certify all i64 inputs; unsafe arithmetic is refused. No new node or dependency edge, full witness-audit API, physical assertion or LGGR retirement is introduced. The C19/C20 source-typed recovery in dag/derivations/06_wdp/lggr_transport_recovery/recovery.json now covers the previously excluded generic non-injective left-inverse lemma by unchanged source-proof reuse and the generic retraction law by application of DER-38. It retains the exact/nonexact chord-drop witness and both streaming source conjuncts. This does not promote noninjectivity alone to a failure of exactness reflection.",
+  "statement_sha256": "7fb8e81858ec87c3ae3e51b5cba71152fe6a91432c58950d385eb55eed3d32a1",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "prefix-and-endpoint-admissibility-have-different-persistence",
+      "role": "primary",
+      "statement_sha256": "7fb8e81858ec87c3ae3e51b5cba71152fe6a91432c58950d385eb55eed3d32a1",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "prefix-and-endpoint-admissibility-have-different-persistence",
+      "role": "secondary",
+      "statement_sha256": "7fb8e81858ec87c3ae3e51b5cba71152fe6a91432c58950d385eb55eed3d32a1",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A prefix breach survives extension, while an endpoint breach can disappear. Endpoint admissibility of all prefixes equals prefix admissibility.",
+    "reviewed_statement_sha256": "7fb8e81858ec87c3ae3e51b5cba71152fe6a91432c58950d385eb55eed3d32a1",
+    "slug": "prefix-and-endpoint-admissibility-have-different-persistence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Prefix versus Endpoint Admissibility of Int Histories: Breach Persistence, Step and Unsigned-Report Collisions, Checkpoint and Chord-Drop Masking"
+}

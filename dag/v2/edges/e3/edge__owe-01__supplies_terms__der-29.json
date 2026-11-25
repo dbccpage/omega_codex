@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-29",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Uses Lean 4 core Bool x Bool and Fin 3 types for endogenous pair-quotient multiplicity",
+  "note_sha256": "c41a1d34182bffee9df115f39ea9a0e8bcc7146c9dbcb80d31f4b4d25d1c5f2f",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-29"
+}

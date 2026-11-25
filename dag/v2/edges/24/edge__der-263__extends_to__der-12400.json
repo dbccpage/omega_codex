@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-263::extends_to::DER-12400",
+  "edge_terms_docs": [],
+  "from_id": "DER-263",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The phase sum of DER-263 (phase_average_dephases) becomes the count times the diagonal map; the retraction and conditional-expectation laws listed there as not carried are checked here.",
+  "note_sha256": "f40dc3bc5921ff41872e66028a9b67988ae5f16e6e70247f238105d552e0bcd8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-12400"
+}

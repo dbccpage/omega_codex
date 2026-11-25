@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3669",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3669",
+  "incoming_edge_ids": [
+    "EDGE::DER-205::motivates_bridge::OWE-3669",
+    "EDGE::DER-33669::extends_to::OWE-3669",
+    "EDGE::OWE-3000::supplies_terms::OWE-3669"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-33669. On the declared six-corner, ten-face F2 complex the mask 4262 is a cocycle whose front/back-edge cup square is outside the coboundary span. DER-16456 supplies the existing representative-change and naturality results. Recovered claim (medium value): On the 6-corner 10-patch closed surface over F2, the front/back-edge square of a test 1-cocycle has class independent of representative, is natural under a declared self-map, and is not a coboundary. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/class_operations/lean/ClassOperations.lean:pos_test_cocycles,pos_class_kept,pos_natural. Listed in the legacy claim map legacy_2026-11-10/PFP-30.map.json as PFP-30/cup-square-rp2; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0deb977615b9a286b9c0a0577298df55b8f5edfebfed770143f0772a06d8c2be",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "binary-cup-square-class-and-representative-naturality",
+      "role": "primary",
+      "statement_sha256": "0deb977615b9a286b9c0a0577298df55b8f5edfebfed770143f0772a06d8c2be",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "binary-cup-square-class-and-representative-naturality",
+      "role": "secondary",
+      "statement_sha256": "0deb977615b9a286b9c0a0577298df55b8f5edfebfed770143f0772a06d8c2be",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-33669",
+      "edge_note_sha256": "79d0c8908d31e09423780122591f743dc923a4ce0d6066a97b0db940024f9633",
+      "statement_sha256": "79d0c8908d31e09423780122591f743dc923a4ce0d6066a97b0db940024f9633"
+    },
+    "rationale": "The six-corner witness shows the square is non-exact. The cited representative-change and naturality proofs come from the earlier result.",
+    "reviewed_statement_sha256": "0deb977615b9a286b9c0a0577298df55b8f5edfebfed770143f0772a06d8c2be",
+    "slug": "binary-cup-square-class-and-representative-naturality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "On the 6-corner 10-patch closed surface over F2, the front/back-edge square of a test 1-cocycle has class …"
+}

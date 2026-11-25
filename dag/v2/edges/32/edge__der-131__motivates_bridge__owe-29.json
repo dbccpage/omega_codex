@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-131::motivates_bridge::OWE-29",
+  "edge_terms_docs": [],
+  "from_id": "DER-131",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The embedding results use one carrier for every object and state nothing for an instance with two carrier types.",
+  "note_sha256": "28433673de090704f9c0771538d3c49936796932e143b7965d58c60a926dafd4",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-29"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-50::extends_to::DER-159",
+  "edge_terms_docs": [],
+  "from_id": "DER-50",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "sits beside the Batch 9 primal-dual repair statements without importing them; adds a closed, non-exact cochain with a certified repair cost on a 12-edge complex",
+  "note_sha256": "a176b4c31194943eabc59dd20c006f7756913cc4f9ca1f91be5eb65c0efb9bfa",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-159"
+}

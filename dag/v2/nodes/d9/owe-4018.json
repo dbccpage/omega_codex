@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "462e418db9cc22291ee5e1ec1b9d83c414a9bae0691d7f7dbb97c40aba9dc181",
+      "kind": "local_disk",
+      "path": "dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4018",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4018",
+  "incoming_edge_ids": [
+    "EDGE::DER-9159::motivates_bridge::OWE-4018",
+    "EDGE::OWE-3000::supplies_terms::OWE-4018"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): psi = x+iy solves the free equation off the axis but has no single-valued W (winding 2 pi i). Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/tfqm_review_expanded.md (sha256 462e418db9cc), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "5c05df66c97de259a1385d710a9fd2948aa4183377e2e3db5f0b2adc7cdb5f79",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "free-wave-winding-obstructs-single-valued-complex-action",
+      "role": "primary",
+      "statement_sha256": "5c05df66c97de259a1385d710a9fd2948aa4183377e2e3db5f0b2adc7cdb5f79",
+      "system": "MSC2020"
+    },
+    {
+      "code": "645b6143-f550-4fbd-9800-3a1da372088f",
+      "key": "schrodinger-equation",
+      "label": "Schroedinger equation",
+      "review_slug": "free-wave-winding-obstructs-single-valued-complex-action",
+      "role": "secondary",
+      "statement_sha256": "5c05df66c97de259a1385d710a9fd2948aa4183377e2e3db5f0b2adc7cdb5f79",
+      "system": "PhySH"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "free-wave-winding-obstructs-single-valued-complex-action",
+      "role": "secondary",
+      "statement_sha256": "5c05df66c97de259a1385d710a9fd2948aa4183377e2e3db5f0b2adc7cdb5f79",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stationary wave x plus i y satisfies the free equation off the axis. Its logarithmic derivative has a nonzero period around the missing axis.",
+    "reviewed_statement_sha256": "5c05df66c97de259a1385d710a9fd2948aa4183377e2e3db5f0b2adc7cdb5f79",
+    "slug": "free-wave-winding-obstructs-single-valued-complex-action",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "psi = x+iy solves the free equation off the axis but has no single-valued W (winding 2 pi i)."
+}

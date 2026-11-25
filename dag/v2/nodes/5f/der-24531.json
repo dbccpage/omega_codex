@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/FiniteFixturesB.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.FiniteFixturesB",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesB.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "88362f6efd98037fe8675ebb95f9ed2514cf46661a1b3fc80d95d7757772891b",
+      "theorems": [
+        "RimCochainsVerdicts"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4531",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24531",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24531"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24531::extends_to::OWE-4531"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For the square with a diagonal (4 vertices, 5 edges, 2 faces): d1 d0 = 0, incidences exact, rim = 4 outer edges, relative interior = the diagonal.",
+  "statement_sha256": "f5ed89f8ca8a34da37b7ea5b2ed3f8abfec19d0ff50f3e0828d6745f8ef11263",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "coboundary-and-boundary-of-triangulated-square",
+      "role": "primary",
+      "statement_sha256": "f5ed89f8ca8a34da37b7ea5b2ed3f8abfec19d0ff50f3e0828d6745f8ef11263",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "coboundary-and-boundary-of-triangulated-square",
+      "role": "secondary",
+      "statement_sha256": "f5ed89f8ca8a34da37b7ea5b2ed3f8abfec19d0ff50f3e0828d6745f8ef11263",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The oriented incidences for a square with one diagonal give zero composite and identify the diagonal as the relative interior edge.",
+    "reviewed_statement_sha256": "f5ed89f8ca8a34da37b7ea5b2ed3f8abfec19d0ff50f3e0828d6745f8ef11263",
+    "slug": "coboundary-and-boundary-of-triangulated-square",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For the square with a diagonal"
+}

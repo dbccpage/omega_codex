@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0553::derives::DER-362",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0553",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses the constructive finite pigeonhole theorem for the clique lower bound.",
+  "note_sha256": "a87f095654617e9b1dfa9d0165c7f1e2b201d5d970a064c39b5fdd9b75e6ae9d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-362"
+}

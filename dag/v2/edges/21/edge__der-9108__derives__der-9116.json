@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9108::derives::DER-9116",
+  "edge_terms_docs": [],
+  "from_id": "DER-9108",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Exact source primitive difference kernel, local-only quotient and inverse carrier maps.",
+  "note_sha256": "777e20436295ca55d02a8229f633c3f2be6fd75e11f89221fad5e23b437073b8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9116"
+}

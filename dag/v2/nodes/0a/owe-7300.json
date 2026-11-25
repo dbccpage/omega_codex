@@ -1,0 +1,75 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "97bc141fc485a6cc256b812c76d4f8a3ea7bbaf2c6b80db3bfd5439801eaf966",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m5"
+    },
+    {
+      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M5-GBQNF-STOKES",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7300",
+  "incoming_edge_ids": [
+    "EDGE::DER-91::motivates_bridge::OWE-7300",
+    "EDGE::OWE-7999::supplies_terms::OWE-7300"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.coda.gbqnf declares this proof obligation, whitespace collapsed: id gbqnf.stokes_nilpotence_identity, status upstream_theorem, ref 19L57G1, section lean4/Derivation/BoundaryCancellation.lean. The declaration does not discharge the obligation. DER-91 states the list-cell form of boundary-of-boundary cancellation in lean4/WitnessedDifference/GeneralBoundaryCancellation.lean; the contract statement stays open here until it is matched to that theorem.",
+  "statement_sha256": "f432d9e1bab1060032ac0e9e4d722d1320a028d42b00f120ba756caefe85fe79",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "nilpotence-of-the-signed-boundary-in-gbqnf",
+      "role": "primary",
+      "statement_sha256": "f432d9e1bab1060032ac0e9e4d722d1320a028d42b00f120ba756caefe85fe79",
+      "system": "MSC2020"
+    },
+    {
+      "code": "55",
+      "key": "algebraic-topology",
+      "label": "Algebraic topology",
+      "review_slug": "nilpotence-of-the-signed-boundary-in-gbqnf",
+      "role": "secondary",
+      "statement_sha256": "f432d9e1bab1060032ac0e9e4d722d1320a028d42b00f120ba756caefe85fe79",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The contract requests the boundary-composition identity. The DAG points to a list-cell theorem whose correspondence is still an open step.",
+    "reviewed_statement_sha256": "f432d9e1bab1060032ac0e9e4d722d1320a028d42b00f120ba756caefe85fe79",
+    "slug": "nilpotence-of-the-signed-boundary-in-gbqnf",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open GBQNF obligation on the Stokes nilpotence identity"
+}

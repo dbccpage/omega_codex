@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3187",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3187",
+  "incoming_edge_ids": [
+    "EDGE::DER-15::motivates_bridge::OWE-3187",
+    "EDGE::DER-16801::extends_to::OWE-3187",
+    "EDGE::OWE-3000::supplies_terms::OWE-3187"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16801. Recovered claim (medium value): convention_price: on odd triangle 8/8 vertex relabelings preserve holonomy 1 (pointwise_parity_blind) while 32/64 half-edge slot relabelings flip parity (slot_toggles_parity) Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md (sha256 71b6b8059a7d), 2.5 item 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "f4f1bd0195785461d65314996ed45ddd4364a7f122711c293ba1568d1f7cb462",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "odd-triangle-holonomy-preservation-and-slot-flip-counts",
+      "role": "primary",
+      "statement_sha256": "f4f1bd0195785461d65314996ed45ddd4364a7f122711c293ba1568d1f7cb462",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "odd-triangle-holonomy-preservation-and-slot-flip-counts",
+      "role": "secondary",
+      "statement_sha256": "f4f1bd0195785461d65314996ed45ddd4364a7f122711c293ba1568d1f7cb462",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "odd-triangle-holonomy-preservation-and-slot-flip-counts",
+      "role": "secondary",
+      "statement_sha256": "f4f1bd0195785461d65314996ed45ddd4364a7f122711c293ba1568d1f7cb462",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16801",
+      "edge_note_sha256": "bdbb35633091f536387b89217a8b27175f2432aa2e4bda719fb5c4ad177c9fbd",
+      "statement_sha256": "bdbb35633091f536387b89217a8b27175f2432aa2e4bda719fb5c4ad177c9fbd"
+    },
+    "rationale": "The archived convention comparison distinguishes eight unchanged vertex choices from 32 parity flips under independent slot choices.",
+    "reviewed_statement_sha256": "f4f1bd0195785461d65314996ed45ddd4364a7f122711c293ba1568d1f7cb462",
+    "slug": "odd-triangle-holonomy-preservation-and-slot-flip-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "convention_price: on odd triangle 8/8 vertex relabelings preserve holonomy 1 (pointwise_parity_blind) …"
+}

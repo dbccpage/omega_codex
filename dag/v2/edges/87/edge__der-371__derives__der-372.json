@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-371::derives::DER-372",
+  "edge_terms_docs": [],
+  "from_id": "DER-371",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Refines the selected verdict model with the exact field order and the optional source rules.",
+  "note_sha256": "da81af279f0800e8745b211c037686f17354bc9d755fe78e78e7c7e82157ecc2",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-372"
+}

@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6244",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6244",
+  "incoming_edge_ids": [
+    "EDGE::DER-217::motivates_bridge::OWE-6244",
+    "EDGE::OWE-3000::supplies_terms::OWE-6244"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): For k >= 3 paths, I_k(sigma) = sum over tau subset sigma of (-1)^{|sigma|-|tau|} P(tau) vanishes when P is quadratic in path indicators (degree-2 finite difference). Legacy source: research/p208a_path_interference/tests/test_interference.py:test_higher_order_path_interference_discrete_difference,test_bilinear_structure_algebraic_proof. Listed in the legacy claim map legacy_2026-11-09/L57-research-14.map.json as L57-research-14/p208a-Ik-zero-general; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e61468394603d97ea0b0acd690a031d82c388a653c0580f1677a172afaee50ed",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "higher-subset-alternating-sum-vanishes-for-quadratic-readout",
+      "role": "primary",
+      "statement_sha256": "e61468394603d97ea0b0acd690a031d82c388a653c0580f1677a172afaee50ed",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "higher-subset-alternating-sum-vanishes-for-quadratic-readout",
+      "role": "secondary",
+      "statement_sha256": "e61468394603d97ea0b0acd690a031d82c388a653c0580f1677a172afaee50ed",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "higher-subset-alternating-sum-vanishes-for-quadratic-readout",
+      "role": "secondary",
+      "statement_sha256": "e61468394603d97ea0b0acd690a031d82c388a653c0580f1677a172afaee50ed",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The alternating subset sum kills terms depending on fewer than k path indicators. Quadratic degree gives that condition at every k at least three.",
+    "reviewed_statement_sha256": "e61468394603d97ea0b0acd690a031d82c388a653c0580f1677a172afaee50ed",
+    "slug": "higher-subset-alternating-sum-vanishes-for-quadratic-readout",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For k >= 3 paths, I_k(sigma) = sum over tau subset sigma of (-1)^{|sigma|-|tau|} P(tau) vanishes when P is …"
+}

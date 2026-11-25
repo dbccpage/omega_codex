@@ -1,0 +1,137 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/InternalMetatheory.lean",
+      "kind": "lean_decl",
+      "module": "InternalMetatheory",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da",
+      "theorems": [
+        "oq08_full_guard_trace_commutes_at_zero_adm_ret_cost",
+        "singleton_view_bounded_eq",
+        "singleton_view_mem_map_iff",
+        "embedHWorld_commutes_admit_require_budget",
+        "embedHWorld_addView_commutes_of_novel_separating_licensed",
+        "embedHWorld_addView_accepted_iff"
+      ]
+    },
+    {
+      "bound_sha256": "094948846a9808f299f32995f2b6f4e17246e355ac7bfa60206933479a3f64ed",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_orbit_decomposed_l1_weights"
+    },
+    {
+      "bound_sha256": "233f3b3d3c5d932c3c06ec1c1b8a4ad6a3111c1dff063d01d3e714eb774426eb",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_owe12_cost_replay.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_owe12_cost_replay"
+    },
+    {
+      "content_sha256": "2de09c9daf6d3a9c9416d9201ffc00341f20caaacf738e674b983532f33a4234",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c",
+      "kind": "local_disk",
+      "path": "dag/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "af3944c9b935fcaf8e67d94ec5f87d925dadcc4191854c5ae26daa173283c3af",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_28_slice_xiii_singleton_view_embedding_and_full_replay_bridge.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6b34681e89924a11aaa68efd4da2bb0dc094c9c666aa738a3f72dcd9792dd421",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "SLICE-XIII-SINGLETON-VIEW-EMBEDDING-AND-FULL-REPLAY-BRIDGE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S4_retention_state_bit",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-28",
+  "incoming_edge_ids": [
+    "EDGE::DER-09::derives::DER-28",
+    "EDGE::DER-19::derives::DER-28",
+    "EDGE::OWE-01::supplies_terms::DER-28",
+    "EDGE::OWE-03::supplies_terms::DER-28"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-28::derives::DER-56",
+    "EDGE::DER-28::motivates_bridge::OWE-12",
+    "EDGE::DER-28::motivates_bridge::OWE-6336"
+  ],
+  "research_map_refs": [
+    "N17",
+    "OQ-08",
+    "RT-12"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Establishes multi-step trace commutation between FullWDPWorld and pinned legacy Represented.World replay at zero admission/retention cost (oq08_full_guard_trace_commutes_at_zero_adm_ret_cost), constructs the singleton-view embedding embedHWorld : HWorld -> Bool -> World and event map embedHEv : HEv -> Event (singleton_view_bounded_eq, singleton_view_mem_map_iff), shows unconditional commutation on admitTok, require, and setBudget events (embedHWorld_commutes_admit_require_budget), and characterizes exact addView step agreement iff v notin hw.views, increaseB (embedHWorld hw licensed) [v] = true, and licensed = true (embedHWorld_addView_commutes_of_novel_separating_licensed, embedHWorld_addView_accepted_iff), narrowing OWE-12 to non-singleton multi-locus views and prose-level cost-accounting reconciliation.",
+  "statement_sha256": "67ea51489f18cbfd9646556b70be95c52c73e1e5ce2ea718d9e16c240279ca13",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "multi-step-replay-and-singleton-view-guard",
+      "role": "primary",
+      "statement_sha256": "67ea51489f18cbfd9646556b70be95c52c73e1e5ce2ea718d9e16c240279ca13",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "multi-step-replay-and-singleton-view-guard",
+      "role": "secondary",
+      "statement_sha256": "67ea51489f18cbfd9646556b70be95c52c73e1e5ce2ea718d9e16c240279ca13",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The adapted full world commutes with the pinned replay at the declared zero prices. Singleton viewing has the exact extra acceptance tests listed in the registration.",
+    "reviewed_statement_sha256": "67ea51489f18cbfd9646556b70be95c52c73e1e5ce2ea718d9e16c240279ca13",
+    "slug": "multi-step-replay-and-singleton-view-guard",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "FullWDPWorld Multi-Step Trace Replay Commutation and Exact Singleton-View HWorld-to-Represented Guard Equivalence"
+}

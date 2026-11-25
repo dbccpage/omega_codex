@@ -1,0 +1,160 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/WdpBatch2.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.WdpBatch2",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch2_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2c291ea48df4038b73d765c15f365134c753e8fcd507ab37bd727b0853f4f248",
+      "theorems": [
+        "failed_sameness_not_interchangeable",
+        "failed_sameness_is_local",
+        "failed_sameness_supplies_no_order",
+        "algebraic_difference_separation",
+        "active_closure_forces_positive_phi",
+        "diagnostic_trichotomy_exclusive_exhaustive",
+        "no_reverse_bound_when_h1_nontrivial",
+        "gamma2_quotient_norm_laws",
+        "irrational_weight_accumulation_violates_trichotomy",
+        "tetrahedron_d2_d1_zero",
+        "degree_k_window_exact_and_bounded",
+        "sumOverQ_add",
+        "finite_graph_divergence_sum_zero",
+        "gauss_law_necessary_zero_sum",
+        "cycle_pairing_gauge_invariant",
+        "rp2_delta1_delta0_zero",
+        "rp2_delta1_double_right_inverse",
+        "rp2_column_sum_even",
+        "rp2_no_integral_repair_for_single_triangle",
+        "raw_completion_lower_bound",
+        "quotient_completion_lower_bound",
+        "sharp_joint_completion_lower_bound",
+        "sharp_joint_gap_identity",
+        "sharp_observer_completion_formula_gen_wdp_70",
+        "equal_image_regime_reduction",
+        "native_repair_realization_iff_preimage"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09",
+      "kind": "local_disk",
+      "path": "code/rust/src/presentation/observers/histories.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "de53faa90d6546fae29789487e8ebc37ca5a4e1b5efec4e7e333ccc08628c9c7",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0571_wdp_out_1_sharp_observer_completion.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "15aba8624a7c5fd037f577ff074e5c093df00806f3ed33e3efd46cdd1f009a37",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp/observer_completion.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION",
+  "defines_terms": [],
+  "discrepancy_record": {
+    "finding": "The previous statement's formula dim(R + B_1) - dim((R cap B_1) cap ker O_0) is not the conclusion of any cited theorem. sharp_observer_completion_formula_gen_wdp_70 is about dim(R cap B_1) - dim((R cap B_1) cap ker O_0) and assumes attainment (hAttained). The joint lower bound is sharp_joint_completion_lower_bound. The previous formula is kept here as an unsupported claim.",
+    "previous_statement": "Observer completion measures the dimensional expansion required when an observer must simultaneously reconstruct realization states and quotient repair classes. Joint completion dimension equals $\\dim(R + B_1) - \\dim((R \\cap B_1) \\cap \\ker O_0)$.",
+    "recorded": "2026-11-13"
+  },
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0571",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0571",
+    "EDGE::TFQ-0549::derives::TFQ-0571"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0572"
+    ],
+    "claim_type": "PROVED_LEAN",
+    "parents": [
+      "TFQ-0549"
+    ],
+    "primary_rust_module": "code/rust/src/wdp/observer_completion.rs",
+    "stage": "06_wdp",
+    "uuid": "0442f530-cf75-5f3b-b45a-d96d89376edc"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0571::derives::TFQ-0572"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/WdpBatch2.lean, observer completion is stated over a supplied package of natural-number dimensions (CompletionDimensionPackage: dimK, dimKB, dimRK, dimRKB, dimKL, dimRKL and row count m, with inclusion hypotheses and the rank bounds dimRK - dimRKL <= m and dimK - dimKL <= m); no subspace is constructed. Under those hypotheses: raw soundness dimRKL = 0 gives dimRK <= m (raw_completion_lower_bound); quotient soundness dimKL <= dimKB gives dimK - dimKB <= m (quotient_completion_lower_bound); dimKL + dimRKB <= dimKB gives the joint lower bound dimK - dimKB + dimRKB <= m (sharp_joint_completion_lower_bound); and sharp_joint_gap_identity computes the gap between the separate and joint bounds. For an observer O_0 on R cap B_1, sharp_observer_completion_formula_gen_wdp_70 takes dimRB1K <= dimRB1, the rank bound dimRB1 - dimRB1K <= m and the attainment hypothesis m = dimRB1 - dimRB1K, and returns m = dim(R cap B_1) - dim((R cap B_1) cap ker O_0); it assumes attainment and does not establish that an optimal completion exists. The earlier formula dim(R + B_1) - dim((R cap B_1) cap ker O_0) is unsupported (discrepancy_record).",
+  "statement_sha256": "bce52738a08fa751f6151e730b31d937e67416962a2cdadaf77efbf80c15be8d",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "conditional-observer-row-count",
+      "role": "primary",
+      "statement_sha256": "bce52738a08fa751f6151e730b31d937e67416962a2cdadaf77efbf80c15be8d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "conditional-observer-row-count",
+      "role": "secondary",
+      "statement_sha256": "bce52738a08fa751f6151e730b31d937e67416962a2cdadaf77efbf80c15be8d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "shared-lean-declarations",
+      "dag_id": "TFQ-0547",
+      "statement_sha256": "5a3fe47c92ee4e6d5e437cf422c3b8a5188439d0fad014e9f2461ad292831020"
+    },
+    "rationale": "The named results manipulate supplied dimensions and rank inequalities for raw, quotient and joint completion. The sharp formula assumes an attaining row count and supplies no construction attaining it.",
+    "reviewed_statement_sha256": "bce52738a08fa751f6151e730b31d937e67416962a2cdadaf77efbf80c15be8d",
+    "slug": "conditional-observer-row-count",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Out 1 Sharp Observer Completion"
+}

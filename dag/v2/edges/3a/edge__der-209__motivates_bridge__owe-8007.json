@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-209::motivates_bridge::OWE-8007",
+  "edge_terms_docs": [],
+  "from_id": "DER-209",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Deposit logs sit beside the checked finite bound at DER-209 and stay owed.",
+  "note_sha256": "3931cb72277dcc6d4fdb26d6c567c29c5ac5a022e06423f044a1e96ec0b80238",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-8007"
+}

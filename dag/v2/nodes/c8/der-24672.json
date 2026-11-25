@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/BoundaryRoles.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.BoundaryRoles",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/BoundaryRoles.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "8991dba3febceec717e9ffc845f2c5a8a386735bdff83b55be1ff735b35cdfa1",
+      "theorems": [
+        "exact_closed_vanishes_laws"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "INTAKE-RESULT-4672",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24672",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24672"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24672::extends_to::OWE-4672"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Classification, role and lift-authorization fixtures evaluate as stated.",
+  "statement_sha256": "506b07da4f5af8667505695fceffdc7c605658f0ae638dc676f789f0676ba566",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "boundary-classification-role-and-lift-controls",
+      "role": "primary",
+      "statement_sha256": "506b07da4f5af8667505695fceffdc7c605658f0ae638dc676f789f0676ba566",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "boundary-classification-role-and-lift-controls",
+      "role": "secondary",
+      "statement_sha256": "506b07da4f5af8667505695fceffdc7c605658f0ae638dc676f789f0676ba566",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The named package bundles closed and exactness classifications with rules for requests and authorization on its encoded boundary.",
+    "reviewed_statement_sha256": "506b07da4f5af8667505695fceffdc7c605658f0ae638dc676f789f0676ba566",
+    "slug": "boundary-classification-role-and-lift-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Classification, role and lift-authorization fixtures evaluate as stated"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0645::motivates_bridge::OWE-3576",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0645",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Recovered claim that belongs next to TFQ-0645.",
+  "note_sha256": "038b0e318960e98c9d1ba061b4cebb9c56d49af71467f7153f90ce3d0d59a780",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3576"
+}

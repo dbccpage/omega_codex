@@ -19,6 +19,11 @@ html[data-theme="light"] {
   --status-open-bg: #fdeceb;
   --status-planned: #4b5563;
   --status-planned-bg: #eef2f5;
+  --card: var(--panel);
+  --foreground: var(--ink);
+  --muted-foreground: var(--muted);
+  --card-border: var(--border);
+  --primary: var(--accent);
   --font-ui: "DM Sans", "Segoe UI Variable", system-ui, sans-serif;
   --font-serif: "Baskervville", Georgia, "Palatino Linotype", serif;
   --font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
@@ -42,6 +47,11 @@ html[data-theme="medium"] {
   --status-open-bg: #f7e4df;
   --status-planned: #5c6b66;
   --status-planned-bg: #e7e3d8;
+  --card: var(--panel);
+  --foreground: var(--ink);
+  --muted-foreground: var(--muted);
+  --card-border: var(--border);
+  --primary: var(--accent);
 }
 
 html[data-theme="dark"] {
@@ -62,6 +72,11 @@ html[data-theme="dark"] {
   --status-open-bg: rgba(239, 68, 68, 0.16);
   --status-planned: #94a3b8;
   --status-planned-bg: rgba(148, 163, 184, 0.16);
+  --card: var(--panel);
+  --foreground: var(--ink);
+  --muted-foreground: var(--muted);
+  --card-border: var(--border);
+  --primary: var(--accent);
 }
 
 * {
@@ -147,4 +162,24 @@ body {
   outline: none;
   border-color: var(--accent);
   box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.algebrica-bridge-edge {
+  stroke-dasharray: 6 4;
+  opacity: 0.72;
+}
+
+.algebrica-deductive-edge {
+  opacity: 0.92;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

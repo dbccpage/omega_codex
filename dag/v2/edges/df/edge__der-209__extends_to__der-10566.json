@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-209::extends_to::DER-10566",
+  "edge_terms_docs": [],
+  "from_id": "DER-209",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Records the reserve-pair numerals beside the institutional reading at DER-209.",
+  "note_sha256": "942f5b6058700a63c7ab73fde519f726bb0dd80b194530917b88c3cd0d116456",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-10566"
+}

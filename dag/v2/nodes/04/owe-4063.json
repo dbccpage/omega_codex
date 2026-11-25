@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "27829c7fdacdf60674884597490063d3828910525f11f380b995edab38e78a70",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4063",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4063",
+  "incoming_edge_ids": [
+    "EDGE::DER-173::motivates_bridge::OWE-4063",
+    "EDGE::DER-31746::extends_to::OWE-4063",
+    "EDGE::OWE-3000::supplies_terms::OWE-4063"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-31746 (no_common_scalar). Recovered claim (low value): The two phase-blind witnesses (1,1) and (1,-1) are not related by a single Gaussian-integer scalar (TFQM PhaseFiber.lean:61) Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), section 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b1202b7ad1d5005828ae87f74c7ad304ea33f00c5f5920b7c686eec6f0a972f7",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "gaussian-common-scalar-cannot-match-opposite-relative-sign",
+      "role": "primary",
+      "statement_sha256": "b1202b7ad1d5005828ae87f74c7ad304ea33f00c5f5920b7c686eec6f0a972f7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "gaussian-common-scalar-cannot-match-opposite-relative-sign",
+      "role": "secondary",
+      "statement_sha256": "b1202b7ad1d5005828ae87f74c7ad304ea33f00c5f5920b7c686eec6f0a972f7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "gaussian-common-scalar-cannot-match-opposite-relative-sign",
+      "role": "secondary",
+      "statement_sha256": "b1202b7ad1d5005828ae87f74c7ad304ea33f00c5f5920b7c686eec6f0a972f7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "A single Gaussian integer multiplying the identical two initial entries cannot send them to one and minus one respectively.",
+    "reviewed_statement_sha256": "b1202b7ad1d5005828ae87f74c7ad304ea33f00c5f5920b7c686eec6f0a972f7",
+    "slug": "gaussian-common-scalar-cannot-match-opposite-relative-sign",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The two phase-blind witnesses (1,1) and (1,-1) are not related by a single Gaussian-integer scalar (TFQM …"
+}

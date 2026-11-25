@@ -1,0 +1,144 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.ReportGroundedRanking",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/report_grounded_ranking_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a",
+      "theorems": [
+        "collision_excludes_dominance",
+        "adjacent_implies_pairwise",
+        "grounded_trace_distinct",
+        "distinct_reports_have_index_rank",
+        "trace_rank_iff_distinct",
+        "grounded_trace_carrier_bound",
+        "report_order_agrees",
+        "grounding_iff_report_factor",
+        "report_factor_unique_on_image",
+        "report_order_strict",
+        "failed_step_before_capacity",
+        "step_into_repeat_can_improve",
+        "admitted_prefix_budget",
+        "admission_fails_by_budget",
+        "admission_fails_by_combined_bound",
+        "combined_admission_bound_attained",
+        "mixed_prefix_budget",
+        "charged_count_within_budget",
+        "mixed_admission_fails_by_budget",
+        "mixed_admission_combined_bound",
+        "uncharged_chain_bypasses_budget",
+        "mixed_admission_bound_attained",
+        "decision_tick_bound",
+        "hold_sync_first_refusal_bound",
+        "hold_sync_bound_attained",
+        "hold_sync_refusal_can_be_fresh",
+        "untimed_admission_can_wait",
+        "covered_uniform_sync_repeats",
+        "uniform_sync_first_failure",
+        "uniform_sync_skip_bound_attained",
+        "uniform_sync_clipped_first_failure",
+        "uniform_sync_refusal_routes",
+        "uniform_sync_order_can_fail_before_lag",
+        "all_or_fail",
+        "first_fail",
+        "list_pigeonhole",
+        "nodup_length_le",
+        "split_members",
+        "test_fails_before_capacity",
+        "uncharged_after"
+      ]
+    },
+    {
+      "bound_sha256": "81fcf0a4bc31f4c2f7f188b5beae4b9a1e8260e0ef0a0c41dc563e3485ee9650",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/report_grounded_ranking.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:report_grounded_ranking"
+    },
+    {
+      "content_sha256": "a6913a77c36e8897a2c750234cdb5c94591736d4a8ecbc44b933cfe42bac9f92",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/report_grounded_ranking.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "CW-M28-GROUNDED-RANKING",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10596",
+  "incoming_edge_ids": [
+    "EDGE::DER-154::extends_to::DER-10596",
+    "EDGE::OWE-01::supplies_terms::DER-10596"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.ReportGroundedRanking, 33 theorems check the following. A report collision excludes dominance, adjacent improvement gives pairwise improvement under transitivity, and a grounded trace has distinct reports, so a rank on reports exists exactly when the trace reports are distinct and the trace length is bounded by the carrier. Grounding is equivalent to factoring through an order on reports, unique on the image. Admission under a strictly charged budget fails within the initial budget, and with uncharged steps the combined bound of budget and carrier holds and is attained. Decision ticks with a stride stay within (n + 1) times the stride. Hold-sync and uniform-sync refusals occur within their stated bounds, which are attained, and the refusal routes, a fresh hold-sync refusal, and a uniform-sync order that fails before the lag are recorded. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/report_grounded_ranking.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/report_grounded_ranking.rs (10 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "3075198881836b1d318b94180371dbecf6aadbd10ded7b42f0fff846339b6654",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "report-grounded-ranks-and-charged-trace-length-bounds",
+      "role": "primary",
+      "statement_sha256": "3075198881836b1d318b94180371dbecf6aadbd10ded7b42f0fff846339b6654",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "report-grounded-ranks-and-charged-trace-length-bounds",
+      "role": "secondary",
+      "statement_sha256": "3075198881836b1d318b94180371dbecf6aadbd10ded7b42f0fff846339b6654",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "report-grounded-ranks-and-charged-trace-length-bounds",
+      "role": "secondary",
+      "statement_sha256": "3075198881836b1d318b94180371dbecf6aadbd10ded7b42f0fff846339b6654",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Grounding factors through an order on reports and requires distinct reports along a strict trace. The declared charged and uncharged cases give their respective bounds.",
+    "reviewed_statement_sha256": "3075198881836b1d318b94180371dbecf6aadbd10ded7b42f0fff846339b6654",
+    "slug": "report-grounded-ranks-and-charged-trace-length-bounds",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Report-grounded ranking, admission budgets, and sync horizons"
+}

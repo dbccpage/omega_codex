@@ -1,0 +1,84 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeTwo/Transport.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeTwo.Transport",
+      "receipt_path": "dag/derivations/integration/grade_two_agent_5/Transport.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "328549b86da54e8adbe409b9f79b2865a15f27d4ed54644eaa8990fab9b42798",
+      "theorems": [
+        "cancel_faces",
+        "residual_zero"
+      ]
+    },
+    {
+      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_two_agent_5/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a24959ada58dcd1745b874ebc802cd731153a51139bbc40b7d2857e28d9aa679",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivation.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "INTAKE-RESULT-4624",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24624",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24624"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24624::extends_to::OWE-4624"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For upper-to-lower restrictions on a four-vertex chain, δ₂δ₁t − [K,t] vanishes on every input. Expand the four signed faces and cancel eight pairs using additivity and subtraction preservation at BA.",
+  "statement_sha256": "b5bc12542018d86fe7d39ba06cafccf72ed508c6c989e2d417254063b0cadae7",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "four-vertex-transport-residual-cancels-by-face-expansion",
+      "role": "primary",
+      "statement_sha256": "b5bc12542018d86fe7d39ba06cafccf72ed508c6c989e2d417254063b0cadae7",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "four-vertex-transport-residual-cancels-by-face-expansion",
+      "role": "secondary",
+      "statement_sha256": "b5bc12542018d86fe7d39ba06cafccf72ed508c6c989e2d417254063b0cadae7",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Expanding the four signed faces yields cancellation in eight pairs using the stated restrictions and their additivity.",
+    "reviewed_statement_sha256": "b5bc12542018d86fe7d39ba06cafccf72ed508c6c989e2d417254063b0cadae7",
+    "slug": "four-vertex-transport-residual-cancels-by-face-expansion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "For upper-to-lower restrictions on a four-vertex chain, δ₂δ₁t − [K,t] vanishes on every input"
+}

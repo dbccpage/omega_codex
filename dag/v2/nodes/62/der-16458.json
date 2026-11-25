@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ExactMeasurementTables.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ExactMeasurementTables",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ExactMeasurementTables.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028",
+      "theorems": [
+        "commuting_checks_pos_checks_commute",
+        "commuting_checks_pos_readings_exact",
+        "commuting_checks_pos_readings_distinct",
+        "commuting_checks_near_anti_checks_commute"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "QUEUE-PROOF-3376",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16458",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16458"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16458::extends_to::OWE-3376"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The stabilizers ZZI and IZZ commute. The three single-qubit X errors give distinct nonzero syndromes. The anticommuting control fails.",
+  "statement_sha256": "24a48a7fe2d6eaa01e70ceb29451cd8fd62425d7e002fd1621410fef08bf05e5",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "94B",
+      "key": "codes",
+      "label": "Theory of error-correcting codes and error-detecting codes",
+      "review_slug": "three-qubit-repetition-syndromes",
+      "role": "primary",
+      "statement_sha256": "24a48a7fe2d6eaa01e70ceb29451cd8fd62425d7e002fd1621410fef08bf05e5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15A66",
+      "key": "clifford-algebra",
+      "label": "Clifford algebras, spinors",
+      "review_slug": "three-qubit-repetition-syndromes",
+      "role": "secondary",
+      "statement_sha256": "24a48a7fe2d6eaa01e70ceb29451cd8fd62425d7e002fd1621410fef08bf05e5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The specified stabilizers commute and single-qubit X errors have distinct nonzero syndromes.",
+    "reviewed_statement_sha256": "24a48a7fe2d6eaa01e70ceb29451cd8fd62425d7e002fd1621410fef08bf05e5",
+    "slug": "three-qubit-repetition-syndromes",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Commuting parity checks distinguish three single-qubit errors"
+}

@@ -8,7 +8,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from omega_engine_research_papers.domain.workbench.models import DemoRun
+from apps.codex_papers.domain.workbench.models import DemoRun
 
 
 class FilesystemReceiptStore:

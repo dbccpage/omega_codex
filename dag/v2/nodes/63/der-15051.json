@@ -1,0 +1,126 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/EngineCertificateBoundary.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.EngineCertificateBoundary",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_engine_certificate_boundary_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "aa39c6b5a6741e19e21ecc016a3d528d23e5d0e693e164101528309e1ead2f05",
+      "theorems": [
+        "rowsValid_to_factor",
+        "factor_to_rowsValid",
+        "checkFactorRows_iff",
+        "checkFactorRows_over_capacity",
+        "checkFactorRows_certificate_over_capacity",
+        "checkMinResidue_sound",
+        "checkMinResidue_complete",
+        "checkMinResidue_over_capacity",
+        "accepted_certificates_exclusive"
+      ]
+    },
+    {
+      "bound_sha256": "96984439f892170cdd90108ff56e631a26876e433aeeece386ec40b6eef7be77",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_engine_obstruction_gate"
+    },
+    {
+      "bound_sha256": "f899890d86723286b648875aa0c96d910fefefffb493f7c25ad6254eae83791a",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_engine_certificate_boundary.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_engine_certificate_boundary.json",
+      "role": "rust_check",
+      "target": "test:test_engine_certificate_boundary"
+    },
+    {
+      "content_sha256": "a4def0979d0824a59a267d3a1da4f900402b2b38b25d67a0b28dce60a1e204a1",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/engine_obstruction_gate.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "823e95afa6a42525a1b20770e5d3032d375e536c0330266e914e3da9013aa84a",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_15051_engine_certificate_boundary.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "01f5cff09867ab2b407eae8c32777c7e2b25f2065001d366d96e99e0158f41c0",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/hypothesis_h_review/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "HYPOTHESIS-H-CERTIFICATE-BOUNDARY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-15051",
+  "incoming_edge_ids": [
+    "EDGE::DER-15050::derives::DER-15051",
+    "EDGE::OWE-01::supplies_terms::DER-15051"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "legacy_source_record": {
+    "rust_correspondence": "Bounded independent certificate verification, over-capacity refusal regressions, 341 finite Lean/Rust table comparisons and capacity-guard mutations. Capacity is a resource policy, and foreign metadata comparisons are not independent execution evidence."
+  },
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N18",
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On a supplied finite table with decidable equality and an explicit resource capacity, checkFactorRows accepts exactly bounded rows realizing an image-scoped Factor; checkMinResidue soundly and completely checks the lex-first MinResidue within capacity. Both reject over-capacity tables, and the factor checker also rejects over-capacity certificates. Accepted positive and negative certificates are mutually exclusive. The Rust independent verifiers enforce the same 4096-record policy as decide_table. This does not authenticate external provenance counters, validate Stage A inputs, establish runtime activation, or close any OWE node. See the separate Hypothesis H review for source pins, finite comparison and remaining questions.",
+  "statement_sha256": "e2d7dd255b82dcb8c02988bdf27081ed894ed584db58b6cb6f3ee9cd9efcd329",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "bounded-factor-residue-certificates",
+      "role": "primary",
+      "statement_sha256": "e2d7dd255b82dcb8c02988bdf27081ed894ed584db58b6cb6f3ee9cd9efcd329",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "bounded-factor-residue-certificates",
+      "role": "secondary",
+      "statement_sha256": "e2d7dd255b82dcb8c02988bdf27081ed894ed584db58b6cb6f3ee9cd9efcd329",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q",
+      "key": "automata-and-languages",
+      "label": "Theory of computing",
+      "review_slug": "bounded-factor-residue-certificates",
+      "role": "secondary",
+      "statement_sha256": "e2d7dd255b82dcb8c02988bdf27081ed894ed584db58b6cb6f3ee9cd9efcd329",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "An independent bounded finite verifier checks two certificate families. Runtime activation and origin of incoming tables are separate.",
+    "reviewed_statement_sha256": "e2d7dd255b82dcb8c02988bdf27081ed894ed584db58b6cb6f3ee9cd9efcd329",
+    "slug": "bounded-factor-residue-certificates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Bounded independent Factor and MinResidue certificate validation (Hypothesis H review)"
+}

@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "88f052be9e540b5369a20ebc06b2e5d3200ca22fb77e265e1b2f988e3fbc0727",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_50/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3054",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3054",
+  "incoming_edge_ids": [
+    "EDGE::DER-120::motivates_bridge::OWE-3054",
+    "EDGE::DER-16340::extends_to::OWE-3054",
+    "EDGE::OWE-3000::supplies_terms::OWE-3054"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Original-host proof registered at DER-16340. Native Lean discharge remains open. Recovered claim (high value): Covariant square law D^2 = [F,-] for heterogeneous cochains Read in lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean (sha256 e14cd93b886e), covariant_square. A check exists (papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean:covariant_square) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "85872b8f5b446032e382bff62cd51e7bac6a9899a5cfabbd281d3f316a423c7b",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "native-endpoint-hom-covariant-square-via-block-embedding",
+      "role": "primary",
+      "statement_sha256": "85872b8f5b446032e382bff62cd51e7bac6a9899a5cfabbd281d3f316a423c7b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "native-endpoint-hom-covariant-square-via-block-embedding",
+      "role": "secondary",
+      "statement_sha256": "85872b8f5b446032e382bff62cd51e7bac6a9899a5cfabbd281d3f316a423c7b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "original-host-replay",
+      "dag_id": "DER-16340",
+      "statement_sha256": "8e627ad912b93ccc49027970bec7af034fab5215230cf1552f70d62a6b3f7bf9"
+    },
+    "rationale": "The recovered curvature relation is for heterogeneous cochains, with the endpoint types part of the target.",
+    "reviewed_statement_sha256": "85872b8f5b446032e382bff62cd51e7bac6a9899a5cfabbd281d3f316a423c7b",
+    "slug": "native-endpoint-hom-covariant-square-via-block-embedding",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Covariant square law D^2 = [F,-] for heterogeneous cochains"
+}

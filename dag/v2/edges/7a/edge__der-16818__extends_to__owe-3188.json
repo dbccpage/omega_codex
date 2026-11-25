@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16818::extends_to::OWE-3188",
+  "edge_terms_docs": [],
+  "from_id": "DER-16818",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "On any carrier where permutations exchange each distinct ordered pair, invariance reverses every strict comparison, contradicting transitivity and irreflexivity. For decidable equality the proof constructs the required permutation.",
+  "note_sha256": "a6f5d83b20f3bf9f399004b0663a8446b977bae54fb13f7136945bded53a90e8",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-3188"
+}

@@ -1,0 +1,94 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeThree/Identification.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeThree.Identification",
+      "receipt_path": "dag/derivations/integration/grade_three_identification/Identification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550",
+      "theorems": [
+        "preserved_separations",
+        "g05_two_insertions"
+      ]
+    },
+    {
+      "content_sha256": "6c8583d363b173fd6e3d390d9623723dc7d9627fd81b0a1fbd8f1eb34b66a07f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2ccec99e85d7fe5e826bb7194d3b594179eac6d55e4992da67f0764b846f064a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_three_identification/replay.py",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "INTAKE-RESULT-6213",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-26213",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-26213"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-26213::extends_to::OWE-4883",
+    "EDGE::DER-26213::extends_to::OWE-6213"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "All 38 P trees refuse at the root. Seven genesis states have a never-required pair that refuses within two items under each measure. On g05, two binary-cell insertions cannot identify 0 and 1, and flooding the original form loses the standing separations.",
+  "statement_sha256": "da706a2076847d4e043948d875192e1e31da17f9147810dd4cd28fe25ccefccb",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "persistent-separation-refusals-and-the-g05-insertion-control",
+      "role": "primary",
+      "statement_sha256": "da706a2076847d4e043948d875192e1e31da17f9147810dd4cd28fe25ccefccb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "persistent-separation-refusals-and-the-g05-insertion-control",
+      "role": "secondary",
+      "statement_sha256": "da706a2076847d4e043948d875192e1e31da17f9147810dd4cd28fe25ccefccb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "persistent-separation-refusals-and-the-g05-insertion-control",
+      "role": "secondary",
+      "statement_sha256": "da706a2076847d4e043948d875192e1e31da17f9147810dd4cd28fe25ccefccb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The pinned reading-P trees refuse at the root. The separate g05 enumeration tests two cell insertions against the equality of the named pair.",
+    "reviewed_statement_sha256": "da706a2076847d4e043948d875192e1e31da17f9147810dd4cd28fe25ccefccb",
+    "slug": "persistent-separation-refusals-and-the-g05-insertion-control",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Standing separations and binary refusal"
+}

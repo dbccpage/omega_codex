@@ -6,6 +6,11 @@ import { ReaderContext } from "../presentation/context/ReaderContext";
 import { AuthGate } from "../presentation/layout/AuthGate";
 import { AppShell } from "../presentation/layout/AppShell";
 import { HomeQueuePage } from "../presentation/pages/HomeQueuePage";
+import { ExplorePage } from "../presentation/pages/ExplorePage";
+import { GapsPage } from "../presentation/pages/GapsPage";
+import { StudioPaperPage } from "../presentation/pages/StudioPaperPage";
+import { StudioIngestPage } from "../presentation/pages/StudioIngestPage";
+import { GenerativeUiPage } from "../presentation/pages/GenerativeUiPage";
 import { ClaimPage } from "../presentation/pages/ClaimPage";
 import { ObligationsPage } from "../presentation/pages/ObligationsPage";
 import { SearchPage } from "../presentation/pages/SearchPage";
@@ -85,8 +90,13 @@ export function App() {
       <BrowserRouter>
         <AuthGate>
           <Routes>
+            <Route path="/generative_ui" element={<GenerativeUiPage />} />
             <Route element={<AppShell />}>
               <Route path="/" element={<HomeQueuePage />} />
+              <Route path="/explore" element={<ExplorePage />} />
+              <Route path="/gaps" element={<GapsPage />} />
+              <Route path="/studio/paper" element={<StudioPaperPage />} />
+              <Route path="/studio/ingest" element={<StudioIngestPage />} />
               <Route path="/claims/:id" element={<ClaimPage />} />
               <Route path="/claims/:id/obligations" element={<ObligationsPage />} />
               <Route path="/search" element={<SearchPage />} />

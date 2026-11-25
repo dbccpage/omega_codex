@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c4000f393255337cb4680b700daa9f369c13204d4b44f50b79f67bbf6f4a5ab",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4912",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4912",
+  "incoming_edge_ids": [
+    "EDGE::DER-17103::extends_to::OWE-4912",
+    "EDGE::OWE-3000::supplies_terms::OWE-4912",
+    "EDGE::TFQ-0543::motivates_bridge::OWE-4912"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-17103. Recovered claim (low value): Integer triangle, cochain (1,1,0): a linear pairing gives L1 residual lower bound 2 for every integer potential, attained by (0,1,0); simultaneous coboundary shifts preserve the residual. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row PregenesisWdpPhiWellDefinedL1Duality. The reader could not decide whether a node carries it (TFQ-0543 (triangle gauge transport of L1 quotient costs; the specific bound-2 duality not located)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c0b6abef8b49da8b53aa1db8ce1b3ee387b911fdc1604c12e384a9411d2249ab",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C",
+      "key": "optimization",
+      "label": "Mathematical programming",
+      "review_slug": "integer-triangle-minimum-two-and-simultaneous-coboundary-shift",
+      "role": "primary",
+      "statement_sha256": "c0b6abef8b49da8b53aa1db8ce1b3ee387b911fdc1604c12e384a9411d2249ab",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "integer-triangle-minimum-two-and-simultaneous-coboundary-shift",
+      "role": "secondary",
+      "statement_sha256": "c0b6abef8b49da8b53aa1db8ce1b3ee387b911fdc1604c12e384a9411d2249ab",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "integer-triangle-minimum-two-and-simultaneous-coboundary-shift",
+      "role": "secondary",
+      "statement_sha256": "c0b6abef8b49da8b53aa1db8ce1b3ee387b911fdc1604c12e384a9411d2249ab",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "DER-17103 gives the face pairing lower bound and attaining potential for the named cochain. It also checks invariance under the matched shifts.",
+    "reviewed_statement_sha256": "c0b6abef8b49da8b53aa1db8ce1b3ee387b911fdc1604c12e384a9411d2249ab",
+    "slug": "integer-triangle-minimum-two-and-simultaneous-coboundary-shift",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Integer triangle, cochain (1,1,0): a linear pairing gives L1 residual lower bound 2 for every integer …"
+}

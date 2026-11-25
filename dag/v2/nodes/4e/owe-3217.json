@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "66f4c7706c62550471a3424582ce439ac4671671b33a238617a8cf6c73140969",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/ready_intake_100/results.json",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3217",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3217",
+  "incoming_edge_ids": [
+    "EDGE::DER-9149::motivates_bridge::OWE-3217",
+    "EDGE::OWE-3000::supplies_terms::OWE-3217"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Omega_r necessity: observation forces TwoPt iff w in {FT, TF}. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md (sha256 66f4c7706c62), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "dba7239e19f050576a5fd9dee922833ca6eea2aeb5902e7efe174e3bd9fe8fa0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "two-point-carrier-forced-by-covered-opposite-boolean-rows",
+      "role": "primary",
+      "statement_sha256": "dba7239e19f050576a5fd9dee922833ca6eea2aeb5902e7efe174e3bd9fe8fa0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "two-point-carrier-forced-by-covered-opposite-boolean-rows",
+      "role": "secondary",
+      "statement_sha256": "dba7239e19f050576a5fd9dee922833ca6eea2aeb5902e7efe174e3bd9fe8fa0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "two-point-carrier-forced-by-covered-opposite-boolean-rows",
+      "role": "secondary",
+      "statement_sha256": "dba7239e19f050576a5fd9dee922833ca6eea2aeb5902e7efe174e3bd9fe8fa0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "In the declared observation class, exactly the two opposite-bit words of length two force the two-point proposition. The covering enumeration and total readout supply the proof.",
+    "reviewed_statement_sha256": "dba7239e19f050576a5fd9dee922833ca6eea2aeb5902e7efe174e3bd9fe8fa0",
+    "slug": "two-point-carrier-forced-by-covered-opposite-boolean-rows",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Omega_r necessity: observation forces TwoPt iff w in {FT, TF}."
+}

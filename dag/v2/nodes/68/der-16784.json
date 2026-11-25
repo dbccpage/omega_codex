@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/IncidenceCountermodels.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.IncidenceCountermodels",
+      "receipt_path": "dag/derivations/integration/grade_one_receipts/IncidenceCountermodels.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5eac48e064f20db67dd7f8a79ef584b51e139231dfafdb82643af485e67d1b70",
+      "theorems": [
+        "section_round_trip"
+      ]
+    },
+    {
+      "content_sha256": "4ae941492256d3a389702d7e033987c7d1e4d2fdb5749a4d1e7ddfe47d717119",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_receipts/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "GRADE-ONE-3820",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16784",
+  "incoming_edge_ids": [
+    "EDGE::DER-52::extends_to::DER-16784",
+    "EDGE::OWE-01::supplies_terms::DER-16784"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16784::extends_to::OWE-3820"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "A section of a quotient onto its image gives an idempotent round trip fixing the chosen representatives. That round trip fixes all inputs exactly when every fibre is a singleton.",
+  "statement_sha256": "c0b3015f97ae6300ec9cf0bbc7696a8ec30a9b7eea4db70865b409056be58fa0",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "section-round-trip-and-singleton-fibres",
+      "role": "primary",
+      "statement_sha256": "c0b3015f97ae6300ec9cf0bbc7696a8ec30a9b7eea4db70865b409056be58fa0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The section law fixes each chosen representative and makes the round trip idempotent. Fixing every input is equivalent to singleton fibres.",
+    "reviewed_statement_sha256": "c0b3015f97ae6300ec9cf0bbc7696a8ec30a9b7eea4db70865b409056be58fa0",
+    "slug": "section-round-trip-and-singleton-fibres",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Section round trips and singleton fibres"
+}

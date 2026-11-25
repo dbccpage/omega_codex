@@ -1,0 +1,109 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/CognitiveWarfare/Source/CertifiedGuardedTransitionPlanner.lean",
+      "kind": "lean_decl",
+      "module": "CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/certified_guarded_transition_planner_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "4e95b3748236571ffabde8347ff38c898d730dc0a536c96b5280a8d89ab6d6e1",
+      "theorems": [
+        "guardedRun_safe",
+        "spent_within_budget",
+        "accepted_contract",
+        "refusal_preserves_state",
+        "guarded_policy_reaches_goal"
+      ]
+    },
+    {
+      "bound_sha256": "29326b40cc93fab12d31716848f89bc139e20a7a7454311bbc91a8ff962ed153",
+      "crate": "inquiry-boundary",
+      "file": "code/rust/src/cognitive_warfare/tests/certified_guarded_transition_planner.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:certified_guarded_transition_planner"
+    },
+    {
+      "content_sha256": "859aaf5cae54b687c17fb660059c904affff4e9ae2f1ce778303bc2894c6bd50",
+      "kind": "local_disk",
+      "path": "code/rust/src/cognitive_warfare/src/certified_guarded_transition_planner.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "CW-M24-GUARDED-PLANNER",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-10588",
+  "incoming_edge_ids": [
+    "EDGE::DER-10556::extends_to::DER-10588",
+    "EDGE::OWE-01::supplies_terms::DER-10588"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N15"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In CognitiveWarfare.Source.CertifiedGuardedTransitionPlanner, 5 theorems check the following. A guarded run from a safe state stays safe. A budgeted word spends at most its budget. An accepted certificate records the initial state, a safe final state, the goal, and the budget. A refusal returns the initial state. Bellman rows with strictly positive charges reach the goal under guarded execution. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/certified_guarded_transition_planner.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/certified_guarded_transition_planner.rs (5 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement_sha256": "de378ad30d2021488701f5d12ae00552f62a2b56a4982ca7bc636a9364be028e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "guarded-transition-planner-safety-budget-and-certificate-laws",
+      "role": "primary",
+      "statement_sha256": "de378ad30d2021488701f5d12ae00552f62a2b56a4982ca7bc636a9364be028e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "guarded-transition-planner-safety-budget-and-certificate-laws",
+      "role": "secondary",
+      "statement_sha256": "de378ad30d2021488701f5d12ae00552f62a2b56a4982ca7bc636a9364be028e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "guarded-transition-planner-safety-budget-and-certificate-laws",
+      "role": "secondary",
+      "statement_sha256": "de378ad30d2021488701f5d12ae00552f62a2b56a4982ca7bc636a9364be028e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Accepted plans end safely within budget and meet the goal. Refusal returns the initial state, and the positive-charge Bellman rows provide the stated reachability condition.",
+    "reviewed_statement_sha256": "de378ad30d2021488701f5d12ae00552f62a2b56a4982ca7bc636a9364be028e",
+    "slug": "guarded-transition-planner-safety-budget-and-certificate-laws",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Certified guarded transition planner"
+}

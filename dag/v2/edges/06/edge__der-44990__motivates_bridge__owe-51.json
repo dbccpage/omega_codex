@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-44990::motivates_bridge::OWE-51",
+  "edge_terms_docs": [],
+  "from_id": "DER-44990",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Separates representation-specific lower bounds from relation shortcuts and bounds r-erased-mark solving without settling OWE-51.",
+  "note_sha256": "d87a4a80139d9ade688ae961cda0b2fcc2b932d5bf8e7ab52e1e77457ad4c7ee",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-51"
+}

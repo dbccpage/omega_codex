@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0639::extends_to::DER-204",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0639",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "Cochain.nonzero_pairing_not_boundary is the exact case with chain and cochain exchanged; here any modulus on incidence tables. Cited, not imported.",
+  "note_sha256": "d33974b43d5036feec1d751576afaa4719db776275eadac348e165a06f43b0a5",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-204"
+}

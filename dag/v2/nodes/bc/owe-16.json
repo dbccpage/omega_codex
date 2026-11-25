@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_one_way_of_seeing"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "WDP-SQRT2-SCALAR-ACTION-ADMISSION-BRIDGE",
+  "defines_terms": [
+    "sqrt2_scalar_action_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "sqrt2_scalar_action_terms"
+  ],
+  "id": "OWE-16",
+  "incoming_edge_ids": [],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-16::motivates_bridge::OWE-3497",
+    "EDGE::OWE-16::supplies_terms::DER-82"
+  ],
+  "research_map_refs": [
+    "N29",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: Because 2 * a^2 != b^2 over nonzero integers (DER-62: int_two_mul_sq_ne_sq), normalized two-sector comparison requires quadratic-surd scalars in Z[sqrt(2)], where Galois conjugation produces a distinct normalized nonnegative readout (DER-80: qs2_both_readouts_normalise, qs2_readouts_diverge, qs2_order_reversal) and integer homogeneity (DER-82: polar_int_homogeneous) does not automatically select an embedding. Admitting a fixed real-embedded sqrt(2) scalar action prices the passage from integer polarization to IMG-03.",
+  "statement_sha256": "22daceb3e8f5f9d9529124c15bedfbb261b78f71a4bfdb23f980579eb94d185e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "quadratic-surd-readout-embedding",
+      "role": "primary",
+      "statement_sha256": "22daceb3e8f5f9d9529124c15bedfbb261b78f71a4bfdb23f980579eb94d185e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "16",
+      "key": "rings-and-algebras",
+      "label": "Associative rings and algebras",
+      "review_slug": "quadratic-surd-readout-embedding",
+      "role": "secondary",
+      "statement_sha256": "22daceb3e8f5f9d9529124c15bedfbb261b78f71a4bfdb23f980579eb94d185e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26",
+      "key": "real-analysis",
+      "label": "Real functions",
+      "review_slug": "quadratic-surd-readout-embedding",
+      "role": "secondary",
+      "statement_sha256": "22daceb3e8f5f9d9529124c15bedfbb261b78f71a4bfdb23f980579eb94d185e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two conjugate normalized readings show that the quadratic scalar action needs an embedding choice.",
+    "reviewed_statement_sha256": "22daceb3e8f5f9d9529124c15bedfbb261b78f71a4bfdb23f980579eb94d185e",
+    "slug": "quadratic-surd-readout-embedding",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Quadratic-Surd Scalar Action and Fixed Real Embedding Admission Bridge"
+}

@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-4167",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4167",
+  "incoming_edge_ids": [
+    "EDGE::DER-153::motivates_bridge::OWE-4167",
+    "EDGE::DER-16768::extends_to::OWE-4167",
+    "EDGE::OWE-3000::supplies_terms::OWE-4167"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16768. Recovered claim (low value): subgradient_pivot_codebase_weight_sensitivity_and_bottleneck_audit: Post-perturbation bottleneck L1 duality, subgradient excess cost & surcharge floor law: - On a 3-edge settlement cycle with cycle holonomy discrepancy `d = 4` and post-perturbation edge weights `w = (5, 4, 2)` (after edge `e_0` shif Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L5600. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.subgradient_pivot_codebase_weight_sensitivity_and_bottleneck_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "7e449095d1054e5abebcfc9a6a71125e0ecf403987881604949843b222691f2c",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "lightest-edge-pivot-and-weighted-excess",
+      "role": "primary",
+      "statement_sha256": "7e449095d1054e5abebcfc9a6a71125e0ecf403987881604949843b222691f2c",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "lightest-edge-pivot-and-weighted-excess",
+      "role": "secondary",
+      "statement_sha256": "7e449095d1054e5abebcfc9a6a71125e0ecf403987881604949843b222691f2c",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16768",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "7a1c1d5014e8948d246814e6eb2c3c7758e4e0349720d286ad67c85f3c671544"
+    },
+    "rationale": "Residual mass four with weights five, four and two makes the excess above eight equal to three times the first mass plus twice the second.",
+    "reviewed_statement_sha256": "7e449095d1054e5abebcfc9a6a71125e0ecf403987881604949843b222691f2c",
+    "slug": "lightest-edge-pivot-and-weighted-excess",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "subgradient_pivot_codebase_weight_sensitivity_and_bottleneck_audit: Post-perturbation bottleneck L1 …"
+}

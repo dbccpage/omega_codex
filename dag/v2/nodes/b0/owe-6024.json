@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6024",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6024",
+  "incoming_edge_ids": [
+    "EDGE::DER-215::motivates_bridge::OWE-6024",
+    "EDGE::DER-36024::extends_to::OWE-6024",
+    "EDGE::OWE-3000::supplies_terms::OWE-6024"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36024. Recovered claim (low value): R_eps policy: Phi<=eps and Gamma<=eps gives ratio 0; at Phi=1/4000, Gamma=1/2000, eps=1/1000 the policy ratio is 0 while the exact Gamma/Phi=2, so passing a policy ceiling <2 gives no exact ceiling. Legacy source: papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:sec 3; papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/observer_control.md:sec 3. Listed in the legacy claim map legacy_2026-11-10/PFP-14.map.json as PFP-14/tolerance-ratio-policy-gap; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c5541ee7624703986c6dbfd1a69d5e14a2fa2e29df4075f76cd9f4cf6b68d9cf",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "12J15",
+      "key": "ordered-fields",
+      "label": "Ordered fields",
+      "review_slug": "epsilon-policy-ratio-can-hide-a-positive-exact-ratio",
+      "role": "primary",
+      "statement_sha256": "c5541ee7624703986c6dbfd1a69d5e14a2fa2e29df4075f76cd9f4cf6b68d9cf",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "epsilon-policy-ratio-can-hide-a-positive-exact-ratio",
+      "role": "secondary",
+      "statement_sha256": "c5541ee7624703986c6dbfd1a69d5e14a2fa2e29df4075f76cd9f4cf6b68d9cf",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36024",
+      "edge_note_sha256": "0b4da0cdd80025267d8655d4276651ea8515bc4d11dd01ef182b336a0827bc9b",
+      "statement_sha256": "983f43325d06be07e69a3005f6156e234f69ddd2e381e0455d01fbeaff79d2a5"
+    },
+    "rationale": "Both inputs are within the epsilon cutoff, so the policy reports zero. The exact ratio is two and exceeds the ceiling one.",
+    "reviewed_statement_sha256": "c5541ee7624703986c6dbfd1a69d5e14a2fa2e29df4075f76cd9f4cf6b68d9cf",
+    "slug": "epsilon-policy-ratio-can-hide-a-positive-exact-ratio",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "R_eps policy: Phi<=eps and Gamma<=eps gives ratio 0; at Phi=1/4000, Gamma=1/2000, eps=1/1000 the policy …"
+}

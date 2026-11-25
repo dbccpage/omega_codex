@@ -1,0 +1,143 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/BeliefGameQuotient.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.BeliefGameQuotient",
+      "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_belief_game_quotient_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "a594fac26786dd42f97a08f446fb38e80daf40d846db56dabca18a84de60c9a2",
+      "theorems": [
+        "reach_transport",
+        "winning_transport",
+        "budget_transport",
+        "achievable_budgets_equal",
+        "optional_actions_preserve_budget",
+        "compatible_mono",
+        "mem_refinePairs",
+        "strict_refinement_decreases_length",
+        "stabilized_subset",
+        "stabilization_is_fixed",
+        "stable_refinement_retained",
+        "coarsest_stable_relation",
+        "compatible_reflexive",
+        "compatible_converse",
+        "compatible_composition",
+        "stable_seed_equivalence"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_wave2_and_po"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "5a8c596db91cfa52d57b9cf6cba1f258ee93cb1b5dda9da994f45ce1a184e329",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/tfq_0653_wdp_sc06_belief_game_quotient_budget_transport.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
+      "kind": "local_disk",
+      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+      "role": "tfq_primary_rust_module"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "PGW-WDP-SC06-BELIEF-GAME",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "TFQ-0653",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::TFQ-0653",
+    "EDGE::TFQ-0652::derives::TFQ-0653"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "legacy_source_record": {
+    "children": [
+      "TFQ-0654"
+    ],
+    "claim_type": "SOURCE_RECORD",
+    "parents": [
+      "TFQ-0652"
+    ],
+    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/calculi.rs",
+    "stage": "06_wdp",
+    "uuid": "10e5309d-7396-57b6-a092-7891a5d6e695"
+  },
+  "outgoing_edge_ids": [
+    "EDGE::TFQ-0653::derives::TFQ-0654"
+  ],
+  "research_map_refs": [
+    "N14",
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discrete wdp sc06 belief game quotient budget transport formalizes exact relations verified by Lean theorems reach_transport, budget_transport over declared finite carriers.",
+  "statement_sha256": "c046c1db8ab0028acee3510a741f76ee5075183a8432c1cb3a7f16ef99ef0f0e",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "91A",
+      "key": "game-theory",
+      "label": "Game theory",
+      "review_slug": "belief-game-quotient-transports-winning-budgets",
+      "role": "primary",
+      "statement_sha256": "c046c1db8ab0028acee3510a741f76ee5075183a8432c1cb3a7f16ef99ef0f0e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "belief-game-quotient-transports-winning-budgets",
+      "role": "secondary",
+      "statement_sha256": "c046c1db8ab0028acee3510a741f76ee5075183a8432c1cb3a7f16ef99ef0f0e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "belief-game-quotient-transports-winning-budgets",
+      "role": "secondary",
+      "statement_sha256": "c046c1db8ab0028acee3510a741f76ee5075183a8432c1cb3a7f16ef99ef0f0e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared quotient transfers reachability and budgets. A separate finite refinement computes a stable relation.",
+    "reviewed_statement_sha256": "c046c1db8ab0028acee3510a741f76ee5075183a8432c1cb3a7f16ef99ef0f0e",
+    "slug": "belief-game-quotient-transports-winning-budgets",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Wdp Sc06 Belief Game Quotient Budget Transport"
+}

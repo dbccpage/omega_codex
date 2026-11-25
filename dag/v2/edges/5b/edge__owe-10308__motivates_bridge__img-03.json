@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::OWE-10308::motivates_bridge::IMG-03",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10308",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "An L2 reading that leaves the weight free holds on ratio_only_observation_terms.",
+  "note_sha256": "d24736dce581c62d43ac4009b5ce6b868f114f156bd8e7be187b70fb09f81c9d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-03"
+}

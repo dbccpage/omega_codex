@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3853",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3853",
+  "incoming_edge_ids": [
+    "EDGE::DER-255::motivates_bridge::OWE-3853",
+    "EDGE::OWE-3000::supplies_terms::OWE-3853"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Theorem 11.6 (No Free Decrease): a lawful DDC step that lowers Phi1 or Gamma2 has letter D (descent) or Lambda (lift). Theorem 11.7: from Gamma2 > 0 and a non-terminal control, a tape with no D and no Lambda keeps Gamma2 > 0 and never terminalizes. Listed in the legacy claim map tfqm_pfprust_2026-11-11/pfp_contracts-0.map.json as pfp_contracts-0/ddc-no-free-decrease; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "313262a63c14e41680eec6fecfe588dde39ddd37a4ad95cf60e22caf2e79b929",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "ddc-decrease-requires-descent-or-lift-letter",
+      "role": "primary",
+      "statement_sha256": "313262a63c14e41680eec6fecfe588dde39ddd37a4ad95cf60e22caf2e79b929",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "ddc-decrease-requires-descent-or-lift-letter",
+      "role": "secondary",
+      "statement_sha256": "313262a63c14e41680eec6fecfe588dde39ddd37a4ad95cf60e22caf2e79b929",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The stated lawful steps restrict letters at a decrease. A tape omitting both named letters preserves positive obstruction and nonterminality on the stipulated run.",
+    "reviewed_statement_sha256": "313262a63c14e41680eec6fecfe588dde39ddd37a4ad95cf60e22caf2e79b929",
+    "slug": "ddc-decrease-requires-descent-or-lift-letter",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Theorem 11.6 (No Free Decrease): a lawful DDC step that lowers Phi1 or Gamma2 has letter D (descent) or …"
+}

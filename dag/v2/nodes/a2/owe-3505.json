@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "e587d6c68a972ae59bb68f6fc7af50c32b3c5fd91baac44f5017bc9924f36346",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_18.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3505",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3505",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-3505",
+    "EDGE::OWE-60::motivates_bridge::OWE-3505"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Inner-product uniqueness: a symmetric, sector-additive form invariant under the transitive group is G=G00*I Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_18.md (sha256 e587d6c68a97), ip row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "cdc1e7468adb8e4b49de53006a4e1ffd2f1d064150d3925901329cdda68c7f2f",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "sector-additivity-and-transitive-invariance-force-scalar-form",
+      "role": "primary",
+      "statement_sha256": "cdc1e7468adb8e4b49de53006a4e1ffd2f1d064150d3925901329cdda68c7f2f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "sector-additivity-and-transitive-invariance-force-scalar-form",
+      "role": "secondary",
+      "statement_sha256": "cdc1e7468adb8e4b49de53006a4e1ffd2f1d064150d3925901329cdda68c7f2f",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81",
+      "key": "quantum-theory",
+      "label": "Quantum theory",
+      "review_slug": "sector-additivity-and-transitive-invariance-force-scalar-form",
+      "role": "secondary",
+      "statement_sha256": "cdc1e7468adb8e4b49de53006a4e1ffd2f1d064150d3925901329cdda68c7f2f",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Symmetry and sector additivity remove off-diagonal entries. Invariance under generators with one orbit makes the diagonal constant.",
+    "reviewed_statement_sha256": "cdc1e7468adb8e4b49de53006a4e1ffd2f1d064150d3925901329cdda68c7f2f",
+    "slug": "sector-additivity-and-transitive-invariance-force-scalar-form",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Inner-product uniqueness: a symmetric, sector-additive form invariant under the transitive group is G=G00*I"
+}

@@ -1,0 +1,98 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "propext"
+      ],
+      "file": "lean4/TorsorAndOperations.lean",
+      "kind": "lean_decl",
+      "module": "TorsorAndOperations",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+      "theorems": [
+        "offdiag_nonempty_iff"
+      ]
+    },
+    {
+      "content_sha256": "9ab54ec9a3d7ca68f7928b4939da036f6ab5ea4a6c213c0e855091e11180705d",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7fb55c20bcba7c2ec39c87b5d2ef8ad90e17cd1c36c550b4dc0e2e8ed9603049",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f3ef18676c9dcf18f4138cef47398ecd9d1d8bf7727b7811d475384780e60861",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py",
+      "role": "legacy_audit_script_archived"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "supplied-terms",
+  "code": "S1-INHABITED-OFFDIAGONAL-PAIR",
+  "defines_terms": [
+    "S1_off_diagonal_pair_witness"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S1_off_diagonal_pair_witness"
+  ],
+  "id": "OWE-02",
+  "incoming_edge_ids": [],
+  "layer": "0_HOST_AND_ADMISSIONS",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-02::motivates_bridge::OWE-05",
+    "EDGE::OWE-02::supplies_terms::DER-01",
+    "EDGE::OWE-02::supplies_terms::DER-02",
+    "EDGE::OWE-02::supplies_terms::DER-16",
+    "EDGE::OWE-02::supplies_terms::DER-250",
+    "EDGE::OWE-02::supplies_terms::DER-401",
+    "EDGE::OWE-02::supplies_terms::DER-45",
+    "EDGE::OWE-02::supplies_terms::DER-86",
+    "EDGE::OWE-02::supplies_terms::DER-92"
+  ],
+  "research_map_refs": [
+    "N00",
+    "N03",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The original oriented construction from the inscription '<>' supplies a type alpha, a relation R and an off-diagonal related witness (a, b) with a != b. An empty or singleton carrier admits no such witness. The oriented comparison applies after selection in the U0 route (OWE-203, DER-802).",
+  "statement_sha256": "0c9b1e7c59b3618f82586764d286c988827a47d1e1a239b27ea1edda55a0ea69",
+  "status_detail": "SUPPLIED_HOST_TERMS",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "oriented-off-diagonal-witness",
+      "role": "primary",
+      "statement_sha256": "0c9b1e7c59b3618f82586764d286c988827a47d1e1a239b27ea1edda55a0ea69",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "oriented-off-diagonal-witness",
+      "role": "secondary",
+      "statement_sha256": "0c9b1e7c59b3618f82586764d286c988827a47d1e1a239b27ea1edda55a0ea69",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The directed route supplies a related pair of distinct positions and a carrier. The U0 route reaches the oriented comparison after selection.",
+    "reviewed_statement_sha256": "0c9b1e7c59b3618f82586764d286c988827a47d1e1a239b27ea1edda55a0ea69",
+    "slug": "oriented-off-diagonal-witness",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Oriented Off-Diagonal Mark Witness (S1)"
+}

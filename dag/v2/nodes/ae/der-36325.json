@@ -1,0 +1,103 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Aliases.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Aliases",
+      "receipt_path": "dag/derivations/integration/agent4_final_grade_one/Aliases.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "b5fb8eb5d395395a789018dd7b12516eabe9545c728e096ee22d0032ab654bc3",
+      "theorems": [
+        "direct_beq",
+        "beq_dependency_comparison"
+      ]
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad8aefa663a44761068864baa7d465c4fd3af39679c2163957c4eaa03a91d2bc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
+      "kind": "local_disk",
+      "path": "lean4/Reasoning/AgentFour/FiniteReaders.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9d6bef9bc388ea9f292191e8faed778784dfb5a166fea18a8bd06316b8d3b122",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "da6e8b70ef01232d4d0acc39fd8931d9fe08105b87dc2140e90745e68b47a394",
+      "kind": "local_disk",
+      "path": "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "A4-FINAL-6325",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36325",
+  "incoming_edge_ids": [
+    "EDGE::DER-86::motivates_bridge::DER-36325",
+    "EDGE::OWE-01::supplies_terms::DER-36325"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36325::extends_to::OWE-6325"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "On pinned Lean 4.33.0, the standard BEq proof for n==n uses Classical.choice. A proof of the same statement using decidable reflexivity has an empty dependency set.",
+  "statement_sha256": "7afa1118074ee35e85a685383a839801e4c42957cff69dff7d382fffd690ab73",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "same-boolean-equality-with-different-proof-dependencies",
+      "role": "primary",
+      "statement_sha256": "7afa1118074ee35e85a685383a839801e4c42957cff69dff7d382fffd690ab73",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "same-boolean-equality-with-different-proof-dependencies",
+      "role": "secondary",
+      "statement_sha256": "7afa1118074ee35e85a685383a839801e4c42957cff69dff7d382fffd690ab73",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The pinned reports record choice in the standard reflexivity proof and no dependencies in the direct decidable proof of the same statement.",
+    "reviewed_statement_sha256": "7afa1118074ee35e85a685383a839801e4c42957cff69dff7d382fffd690ab73",
+    "slug": "same-boolean-equality-with-different-proof-dependencies",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two proofs of the same equality have different dependencies"
+}

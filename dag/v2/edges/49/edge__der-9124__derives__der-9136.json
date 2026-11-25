@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9124::derives::DER-9136",
+  "edge_terms_docs": [],
+  "from_id": "DER-9124",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses the constructive rational quotient and checked integer embedding.",
+  "note_sha256": "67e9b51a8ba481a68dac52f2bad0d505f7154c6241a83f251b1dcbb42c122269",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9136"
+}

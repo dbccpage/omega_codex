@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-20::motivates_bridge::DER-34994",
+  "edge_terms_docs": [],
+  "from_id": "DER-20",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The recovered source for OWE-4994 cites DER-20.",
+  "note_sha256": "c5608483feff244a028a9fa9a9db54661aad8e676e14b92c95fddacf42e86fcf",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-34994"
+}

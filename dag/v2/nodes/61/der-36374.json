@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/AgentFour/Remainder.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.AgentFour.Remainder",
+      "receipt_path": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d",
+      "theorems": [
+        "left_projection_counterexample"
+      ]
+    },
+    {
+      "content_sha256": "0f9bcc5054719a028f0a162c08007a24745da6c5e3f63e3866c8f939b967686a",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "42090bd41137012364b21ba29fc3e40a547a0c2c07c2c2b2e11f5d501e838fba",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_grade_one_remainder/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "A4-REMAINDER-6374",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-36374",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-36374"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-36374::extends_to::OWE-6374"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Left projection on Bool satisfies m(x,x)=x for every x. The two off-diagonal products differ, refuting commutativity.",
+  "statement_sha256": "93089eeab6df65d5b06c822f2a0ccc643a2f4a8cd3ff0623f21765dae28baece",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "boolean-left-projection-is-idempotent-and-noncommutative",
+      "role": "primary",
+      "statement_sha256": "93089eeab6df65d5b06c822f2a0ccc643a2f4a8cd3ff0623f21765dae28baece",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "boolean-left-projection-is-idempotent-and-noncommutative",
+      "role": "secondary",
+      "statement_sha256": "93089eeab6df65d5b06c822f2a0ccc643a2f4a8cd3ff0623f21765dae28baece",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The left projection satisfies idempotence, while its two off-diagonal values are distinct.",
+    "reviewed_statement_sha256": "93089eeab6df65d5b06c822f2a0ccc643a2f4a8cd3ff0623f21765dae28baece",
+    "slug": "boolean-left-projection-is-idempotent-and-noncommutative",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "An idempotent noncommutative Boolean operation"
+}

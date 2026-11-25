@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "051258a23fd26f57d1ed90e0371c73d0a0b4a250b5bcf444db441f9b02b5fd83",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/PrimitiveDifference.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3460",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3460",
+  "incoming_edge_ids": [
+    "EDGE::DER-05::motivates_bridge::OWE-3460",
+    "EDGE::DER-16400::extends_to::OWE-3460",
+    "EDGE::OWE-3000::supplies_terms::OWE-3460"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16400. Recovered claim (medium value): Setoid-modulo delta descent (duplicate of current file) Read in lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/PrimitiveDifference.lean (sha256 051258a23fd2), deltaFactorMod_exists_iff_deltaCongruentMod. A check exists (tfqm/legacy/PrimitiveDifference.lean:deltaFactorMod_exists_iff_deltaCongruentMod) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "2fe3dd6ebf7cff621931055880d98b28ce5fce057e03674a93ebae81e77fefcb",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03E",
+      "key": "sets-and-relations",
+      "label": "Set theory",
+      "review_slug": "delta-descent-modulo-a-setoid",
+      "role": "primary",
+      "statement_sha256": "2fe3dd6ebf7cff621931055880d98b28ce5fce057e03674a93ebae81e77fefcb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "delta-descent-modulo-a-setoid",
+      "role": "secondary",
+      "statement_sha256": "2fe3dd6ebf7cff621931055880d98b28ce5fce057e03674a93ebae81e77fefcb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16400",
+      "edge_note_sha256": "0ce2c69ceb8df92f71496e1cfc3a8f514c1cf9449c8dcd0fe99659e55366c839",
+      "statement_sha256": "39db748f18044aa6844c1c81555508d9b32c1cccf9b5d79a5bc5d045d075daf8"
+    },
+    "rationale": "The difference on two residual classes factors with output modulo the supplied setoid precisely when the difference is congruent modulo it. A pair violating congruence blocks the factor.",
+    "reviewed_statement_sha256": "2fe3dd6ebf7cff621931055880d98b28ce5fce057e03674a93ebae81e77fefcb",
+    "slug": "delta-descent-modulo-a-setoid",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Setoid-modulo delta descent (duplicate of current file)"
+}

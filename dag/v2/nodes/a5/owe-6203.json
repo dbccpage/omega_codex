@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6203",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6203",
+  "incoming_edge_ids": [
+    "EDGE::DER-195::motivates_bridge::OWE-6203",
+    "EDGE::OWE-3000::supplies_terms::OWE-6203"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Divisor sum over d|n of fresh totals is n at step 0 and 0 otherwise (to 16), and totals depend on step only via gcd(step,n) (to 20), kernel-decided. Legacy source: research/fresh_characters/lean/FreshCharacters/FreshPart.lean:divisor_recursion_to_16,total_depends_on_shared_divisor_to_20. Listed in the legacy claim map legacy_2026-11-09/L57-research-07.map.json as L57-research-07/fc-divisor-recursion-gcd; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b501737685607ddef3bda7116f63565298fb23ac43a0a92ace31e5e7afa350bb",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "bounded-fresh-total-divisor-sum-and-gcd-dependence",
+      "role": "primary",
+      "statement_sha256": "b501737685607ddef3bda7116f63565298fb23ac43a0a92ace31e5e7afa350bb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "43",
+      "key": "harmonic-analysis",
+      "label": "Abstract harmonic analysis",
+      "review_slug": "bounded-fresh-total-divisor-sum-and-gcd-dependence",
+      "role": "secondary",
+      "statement_sha256": "b501737685607ddef3bda7116f63565298fb23ac43a0a92ace31e5e7afa350bb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-fresh-total-divisor-sum-and-gcd-dependence",
+      "role": "secondary",
+      "statement_sha256": "b501737685607ddef3bda7116f63565298fb23ac43a0a92ace31e5e7afa350bb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The divisor-sum check runs through sixteen. The gcd-dependence check uses the separate bound twenty.",
+    "reviewed_statement_sha256": "b501737685607ddef3bda7116f63565298fb23ac43a0a92ace31e5e7afa350bb",
+    "slug": "bounded-fresh-total-divisor-sum-and-gcd-dependence",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Divisor sum over d|n of fresh totals is n at step 0 and 0 otherwise (to 16), and totals depend on step …"
+}

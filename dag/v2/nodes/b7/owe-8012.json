@@ -1,0 +1,67 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "ead8cd2eb43c4a7e667849cbaf2159599e0651d7ac37951c52d494c4a016c8ab",
+      "kind": "local_disk",
+      "path": "dag/derivations/cw_migration/der_10521_papers004to008.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b507b8b4ada8d513ec5a98d69769997d0b7acd2792bfd2cd820879576b643ecc",
+      "kind": "local_disk",
+      "path": "atlas/atlas_claim_ledger.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "CW-M05-PROSE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8012",
+  "incoming_edge_ids": [
+    "EDGE::DER-209::motivates_bridge::OWE-8012",
+    "EDGE::OWE-01::supplies_terms::OWE-8012"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "RT-07"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Campaign notes, dating-message drafts, institutional proposals, and warfare catalogues in papers 004 and 005 are social, pedagogical, or normative claims rather than finite-carrier statements. They stay owed because those claims are not finite Bool or Int identities. The integer sum split is DER-10521. The fixed-bit side bound stays at DER-209.",
+  "statement_sha256": "7de0ffd222f7a49eb0481465d79ce4e2137e71f456bdab3639729704aa3f46a2",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "epistemology",
+      "key": "epistemology",
+      "label": "Epistemology",
+      "review_slug": "social-and-pedagogical-claims-in-papers-four-and-five",
+      "role": "primary",
+      "statement_sha256": "7de0ffd222f7a49eb0481465d79ce4e2137e71f456bdab3639729704aa3f46a2",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "social-and-pedagogical-claims-in-papers-four-and-five",
+      "role": "secondary",
+      "statement_sha256": "7de0ffd222f7a49eb0481465d79ce4e2137e71f456bdab3639729704aa3f46a2",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The proposals and teaching notes require their own social or normative terms. The migrated integer split and fixed-bit bound concern narrower comparisons.",
+    "reviewed_statement_sha256": "7de0ffd222f7a49eb0481465d79ce4e2137e71f456bdab3639729704aa3f46a2",
+    "slug": "social-and-pedagogical-claims-in-papers-four-and-five",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Campaign, dating, and institutional prose stay unformalized"
+}

@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-09",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node DER-09 requires explicit admission(s) provided by OWE-03.",
+  "note_sha256": "85095c72d1c0fdbe0a96d70b7ee797a58d0ec07ba90ba0a5813add0c3e09c15b",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S4_retention_state_bit"
+  ],
+  "to_id": "DER-09"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-51::extends_to::DER-202",
+  "edge_terms_docs": [],
+  "from_id": "DER-51",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "dual certificate lower bound and matching-certificate optimality for the L1-Linfinity pairing, here for linear objectives with Ax <= b, x >= 0; cited, not imported.",
+  "note_sha256": "d4553a61d49f27dec483393c42cc6d9ef6cd061e25de7a65e20fdaf78b1cd816",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-202"
+}

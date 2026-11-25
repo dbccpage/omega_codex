@@ -1,0 +1,112 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Research/UnnamedStructure/C1/Yardstick.lean",
+      "kind": "lean_decl",
+      "module": "Research.UnnamedStructure.C1.Yardstick",
+      "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C1_Yardstick.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08",
+      "theorems": [
+        "local_iff_initial",
+        "arbitrary_collapse",
+        "interpretation_preorder",
+        "build_invariants",
+        "grammar_does_not_collapse",
+        "oneOcc_nontrivial",
+        "oneOcc_not_atom",
+        "spareBill_rehousing",
+        "oneOcc_no_container",
+        "injection_adds_unoccupied",
+        "oneOcc_local",
+        "beginningBill_not_local",
+        "oneOcc_not_noOrder",
+        "oneOcc_reflective_bool",
+        "u0_scope"
+      ]
+    },
+    {
+      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4d2e524e4fb4d2f2a41bef8816e02649b15dea6ab499e3ef7c9304651d91c43f",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C1/REPORT.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "U0-YARDSTICK",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "U0_free_single_orbit"
+  ],
+  "id": "DER-804",
+  "incoming_edge_ids": [
+    "EDGE::DER-800::derives::DER-804",
+    "EDGE::OWE-01::supplies_terms::DER-804",
+    "EDGE::OWE-203::supplies_terms::DER-804"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-804::derives::DER-802",
+    "EDGE::DER-804::extends_to::DER-14100"
+  ],
+  "research_map_refs": [
+    "N03",
+    "N04",
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The eight-production Build grammar gives a non-collapsing interpretation preorder. In the comparison class of all predicates on PtdRel, the spare-place counterbill refutes atomhood for both tested oriented bills. A Boolean readout is part of the local bill equivalent to pointed initiality. Full support survives bijective re-housing, and injective enlargement can add an unoccupied place. A common grammar for comparing bills across signatures remains open.",
+  "statement_sha256": "08c3a9101d5ed185c70d308716145e79e74ddc02c8dedfc0940a53f542b85bea",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "pointed-interpretation-preorder-and-atom-test",
+      "role": "primary",
+      "statement_sha256": "08c3a9101d5ed185c70d308716145e79e74ddc02c8dedfc0940a53f542b85bea",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "pointed-interpretation-preorder-and-atom-test",
+      "role": "secondary",
+      "statement_sha256": "08c3a9101d5ed185c70d308716145e79e74ddc02c8dedfc0940a53f542b85bea",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "pointed-interpretation-preorder-and-atom-test",
+      "role": "secondary",
+      "statement_sha256": "08c3a9101d5ed185c70d308716145e79e74ddc02c8dedfc0940a53f542b85bea",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared grammar has a non-collapsing interpretation preorder. Enlarging the carrier by an unoccupied place supplies the predicate-level control against atomhood.",
+    "reviewed_statement_sha256": "08c3a9101d5ed185c70d308716145e79e74ddc02c8dedfc0940a53f542b85bea",
+    "slug": "pointed-interpretation-preorder-and-atom-test",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The Oriented Atom Test in the Declared Build Grammar"
+}

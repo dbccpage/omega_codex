@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-191::derives::DER-9710",
+  "edge_terms_docs": [],
+  "from_id": "DER-191",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "The declared cost model and the classes InP and NP are imported.",
+  "note_sha256": "fb341920298955eebf4affd1a9777a163ed422215db6ffb12438cb51e9f68f64",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9710"
+}

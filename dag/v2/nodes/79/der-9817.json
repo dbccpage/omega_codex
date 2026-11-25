@@ -1,0 +1,134 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/BookedPhase/Unitarity.lean",
+      "kind": "lean_decl",
+      "module": "BookedPhase.Unitarity",
+      "receipt_path": "dag/derivations/10_finite_qm_core/booked_phase_registered/unitarity/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "3b824ffcedc84d882e93674a93f1ed71b1431ca819af9a1188c72fd56fc72294",
+      "theorems": [
+        "isum_append",
+        "isum_map",
+        "isum_add",
+        "isum_neg",
+        "isum_comm",
+        "count_one",
+        "delta_isum",
+        "reindex",
+        "invol_sum",
+        "getB_eq",
+        "set_self",
+        "getB_set_same",
+        "gn_ipow",
+        "norm_phase",
+        "norm_cx",
+        "gn_pm",
+        "count_set",
+        "set_sum",
+        "norm_h",
+        "run_norm",
+        "isum_const",
+        "basis_norm",
+        "isum_flat",
+        "choi_norm",
+        "equivOne_correct",
+        "one_ccz_sq",
+        "one_ccz_not_id",
+        "one_hh",
+        "one_sh3",
+        "one_s_not_id",
+        "one_toffoli_sq"
+      ]
+    },
+    {
+      "bound_sha256": "c971f7223ec37681a667e52f7cc3218eeb0078ea3c9fd114676777332a1b6554",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_booked_phase.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_booked_phase"
+    },
+    {
+      "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_booked_phase_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_booked_phase_mutations"
+    },
+    {
+      "content_sha256": "e0f1849a685b0f460f5e8dadeb9e24c0c1ee37ded1b226a4c73a98ffa7d1cea3",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase_registered/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ea41fa70c284094efe0488ee451664206b6b36ed23962d19272de3a1ab07f43a",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/booked_phase/llm.txt",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "BOOKED-PHASE-SCALED-UNITARITY",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9817",
+  "incoming_edge_ids": [
+    "EDGE::DER-9816::derives::DER-9817",
+    "EDGE::OWE-01::supplies_terms::DER-9817"
+  ],
+  "layer": "9_COMPUTATION_AND_COMPLEXITY",
+  "legacy_source_record": {
+    "rust_correspondence": "Replays run_norm on sampled circuits and states."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9817::derives::DER-9818"
+  ],
+  "research_map_refs": [
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/BookedPhase/Unitarity.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Unitarity.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.ChoiCCZ (DER-9816).) Each unnormalised Hadamard doubles the squared norm, so a run scales it by 2^#H (run_norm) and the Choi matrix has norm 2^q * 2^#H (choi_norm); with this, one evaluation decides proportionality with matching normalisation (equivOne_correct). The procedures assume well-formed circuits; DER-9818 adds the checked wrappers. Unitarity of the gate set is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
+  "statement_sha256": "eecce8b3a7173de6634a1935ed8459d325f97d2d3f1ff0aa6b5529fce278e6fe",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "81P65",
+      "key": "quantum-circuits",
+      "label": "Quantum gates",
+      "review_slug": "hadamard-norm-scaling-and-one-evaluation-normalized-comparison",
+      "role": "primary",
+      "statement_sha256": "eecce8b3a7173de6634a1935ed8459d325f97d2d3f1ff0aa6b5529fce278e6fe",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "hadamard-norm-scaling-and-one-evaluation-normalized-comparison",
+      "role": "secondary",
+      "statement_sha256": "eecce8b3a7173de6634a1935ed8459d325f97d2d3f1ff0aa6b5529fce278e6fe",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Each unnormalized Hadamard doubles squared norm. The count supplies overall and Choi scales for the comparison of well-formed circuits.",
+    "reviewed_statement_sha256": "eecce8b3a7173de6634a1935ed8459d325f97d2d3f1ff0aa6b5529fce278e6fe",
+    "slug": "hadamard-norm-scaling-and-one-evaluation-normalized-comparison",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Scaled unitarity of unnormalised Clifford+CCZ runs and a one-evaluation equivalence test"
+}

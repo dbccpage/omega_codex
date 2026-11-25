@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "58373d52ca29176fc602a0e3b72fde9c5dbc1a009fd1cb590342727da385c7be",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_03.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4737",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4737",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4737",
+    "EDGE::OWE-38::motivates_bridge::OWE-4737"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): All k-cliques and maximum clique size of a graph on <=128 vertices (lower-bound side of the split number), checked against brute force. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_03.md (sha256 58373d52ca29), finite_cliques.rs row. The reader could not decide whether a node carries it (OWE-38). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0efb8b87b080558729900e5d9ffcb94da28a426a0bfefc983f033ef9aad05593",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "bounded-clique-enumeration-and-maximum-size",
+      "role": "primary",
+      "statement_sha256": "0efb8b87b080558729900e5d9ffcb94da28a426a0bfefc983f033ef9aad05593",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "bounded-clique-enumeration-and-maximum-size",
+      "role": "secondary",
+      "statement_sha256": "0efb8b87b080558729900e5d9ffcb94da28a426a0bfefc983f033ef9aad05593",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-clique-enumeration-and-maximum-size",
+      "role": "secondary",
+      "statement_sha256": "0efb8b87b080558729900e5d9ffcb94da28a426a0bfefc983f033ef9aad05593",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The bounded graph routine enumerates cliques and maximizes their size. The brute-force cross-check concerns its small specified fixture.",
+    "reviewed_statement_sha256": "0efb8b87b080558729900e5d9ffcb94da28a426a0bfefc983f033ef9aad05593",
+    "slug": "bounded-clique-enumeration-and-maximum-size",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "All k-cliques and maximum clique size of a graph on <=128 vertices (lower-bound side of the split number), …"
+}

@@ -1,0 +1,101 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/TapeAndProbeEvidence.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.TapeAndProbeEvidence",
+      "receipt_path": "dag/derivations/integration/agent2_grade_one_remaining/TapeAndProbeEvidence.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "e35c9d50c1741d807e6f174accc46a435123d74af2a1381db54a9b0acff6095a",
+      "theorems": [
+        "functional2_of_functional1",
+        "twist_not_functional1",
+        "twist_functional2",
+        "twist2_not_functional2",
+        "common_implies_individual",
+        "individual_without_common",
+        "countdown_horizon_countermodel",
+        "bounded_step_shift",
+        "run_chain"
+      ]
+    },
+    {
+      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "GRADE1-AGENT2-3701",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-31701",
+  "incoming_edge_ids": [
+    "EDGE::DER-101::extends_to::DER-31701",
+    "EDGE::DER-126::extends_to::DER-31701",
+    "EDGE::DER-26::extends_to::DER-31701",
+    "EDGE::DER-34::extends_to::DER-31701",
+    "EDGE::OWE-01::supplies_terms::DER-31701"
+  ],
+  "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+  "outgoing_edge_ids": [
+    "EDGE::DER-31701::extends_to::OWE-3701",
+    "EDGE::DER-31701::extends_to::OWE-3702",
+    "EDGE::DER-31701::extends_to::OWE-3736",
+    "EDGE::DER-31701::extends_to::OWE-3737"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Deterministic tapes, countdown horizon and probe scopes. Checked declarations and their per-target source terms are listed in the linked results table.",
+  "statement_sha256": "e1a45487add4b1c138944e2a9921b1e224b79fa7cfe3986551ab7c5200ceddd5",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "deterministic-tape-coherence-and-probe-quantifier-controls",
+      "role": "primary",
+      "statement_sha256": "e1a45487add4b1c138944e2a9921b1e224b79fa7cfe3986551ab7c5200ceddd5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "deterministic-tape-coherence-and-probe-quantifier-controls",
+      "role": "secondary",
+      "statement_sha256": "e1a45487add4b1c138944e2a9921b1e224b79fa7cfe3986551ab7c5200ceddd5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "deterministic-tape-coherence-and-probe-quantifier-controls",
+      "role": "secondary",
+      "statement_sha256": "e1a45487add4b1c138944e2a9921b1e224b79fa7cfe3986551ab7c5200ceddd5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "This bundle includes adjacent-step coherence, a finite countdown horizon obstruction and a counterexample to exchanging pairwise and common probe quantifiers.",
+    "reviewed_statement_sha256": "e1a45487add4b1c138944e2a9921b1e224b79fa7cfe3986551ab7c5200ceddd5",
+    "slug": "deterministic-tape-coherence-and-probe-quantifier-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Deterministic tapes, countdown horizon and probe scopes"
+}

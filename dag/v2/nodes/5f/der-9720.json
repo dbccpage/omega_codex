@@ -1,0 +1,97 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Handoffs/InvolutionPrimitive/PostMergeReviewChecks.lean",
+      "kind": "lean_decl",
+      "module": "Handoffs.InvolutionPrimitive.PostMergeReviewChecks",
+      "receipt_path": "dag/derivations/11_registered_modules/post_merge_review_checks/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "eaa7a9a459529d809b101614f652e694e56c93a435817a0e9863fa2780d4c158",
+      "theorems": [
+        "not_not_bool",
+        "not_ne_bool",
+        "flip_invol",
+        "flip_exchanges",
+        "const_ne",
+        "flip_fixed_point_free",
+        "involution_without_decidable_eq"
+      ]
+    },
+    {
+      "content_sha256": "a9e2f1d3d12e8850c93737c187685536120d2e57222dc1e7fcd93d627338b3fa",
+      "kind": "local_disk",
+      "path": "dag/derivations/11_registered_modules/post_merge_review_checks/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d23934eb61bbc5ce4d5495044592c5717345d9b749fe5ef9ca8db2c03dbe25ed",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/involution_primitive/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "construction",
+  "code": "WIR-INVOLUTION-POST-MERGE-REVIEW",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9720",
+  "incoming_edge_ids": [
+    "EDGE::DER-9719::motivates_bridge::DER-9720",
+    "EDGE::OWE-01::supplies_terms::DER-9720"
+  ],
+  "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N05"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/Handoffs/InvolutionPrimitive/PostMergeReviewChecks.lean (post-merge review of the involution record; no imports). Boolean negation is an involution with no fixed point (not_not_bool, not_ne_bool); pointwise negation flip on Nat -> Bool is an involution (flip_invol) that exchanges the two constant sequences (flip_exchanges, const_ne) and has no fixed point (flip_fixed_point_free); so a non-identity involution exists on Nat -> Bool without any DecidableEq instance (involution_without_decidable_eq). This corrects the sentence of the earlier findings that the swap cannot be defined without decidable equality: decidable equality gives the transposition uniformly in the carrier, and is not needed for every carrier. That core Lean has no DecidableEq instance for Nat -> Bool is metatheory and is not stated.",
+  "statement_sha256": "7a512aa1f7913c70a49b4ac8366c477201df079d900edc3f7cd894ec8043c1eb",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "fixed-point-free-involution-by-pointwise-boolean-negation",
+      "role": "primary",
+      "statement_sha256": "7a512aa1f7913c70a49b4ac8366c477201df079d900edc3f7cd894ec8043c1eb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "fixed-point-free-involution-by-pointwise-boolean-negation",
+      "role": "secondary",
+      "statement_sha256": "7a512aa1f7913c70a49b4ac8366c477201df079d900edc3f7cd894ec8043c1eb",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "fixed-point-free-involution-by-pointwise-boolean-negation",
+      "role": "secondary",
+      "statement_sha256": "7a512aa1f7913c70a49b4ac8366c477201df079d900edc3f7cd894ec8043c1eb",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Pointwise negation on Boolean sequences squares to identity and moves every sequence under the stated construction.",
+    "reviewed_statement_sha256": "7a512aa1f7913c70a49b4ac8366c477201df079d900edc3f7cd894ec8043c1eb",
+    "slug": "fixed-point-free-involution-by-pointwise-boolean-negation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A fixed-point-free involution on Boolean sequences without decidable equality"
+}

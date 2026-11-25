@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3626",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3626",
+  "incoming_edge_ids": [
+    "EDGE::DER-152::motivates_bridge::OWE-3626",
+    "EDGE::OWE-3000::supplies_terms::OWE-3626"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): finite_limits.optimal_queries computes an optimal adaptive query tree under tolerance and verify_query_tree replays it. Legacy source: papers/001_contextual_prediction_and_self_certification/code/finite_limits.py:optimal_queries, verify_query_tree. Listed in the legacy claim map legacy_2026-11-10/CW-02.map.json as CW-02/query-tree-optimizer; main carries only a special case or weaker form (DER-152). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "52edb325ccc8a110445c5453f9be50ba1b15b88b2454f4bc28686cadbc2afc6e",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "adaptive-query-tree-under-declared-tolerance",
+      "role": "primary",
+      "statement_sha256": "52edb325ccc8a110445c5453f9be50ba1b15b88b2454f4bc28686cadbc2afc6e",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "adaptive-query-tree-under-declared-tolerance",
+      "role": "secondary",
+      "statement_sha256": "52edb325ccc8a110445c5453f9be50ba1b15b88b2454f4bc28686cadbc2afc6e",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The target concerns minimum query cost under the declared tolerance and independent replay of the selected tree.",
+    "reviewed_statement_sha256": "52edb325ccc8a110445c5453f9be50ba1b15b88b2454f4bc28686cadbc2afc6e",
+    "slug": "adaptive-query-tree-under-declared-tolerance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "finite_limits.optimal_queries computes an optimal adaptive query tree under tolerance and …"
+}

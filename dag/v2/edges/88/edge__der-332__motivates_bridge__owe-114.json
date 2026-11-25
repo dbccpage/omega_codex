@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-332::motivates_bridge::OWE-114",
+  "edge_terms_docs": [],
+  "from_id": "DER-332",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "the behavioural-quotient reading is computed for two readings and not stated in Lean.",
+  "note_sha256": "18f5bbcfe3a9bd9bc600496c187dea3678250a256c780e5ae8d8ff321ee2d285",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-114"
+}

@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/JointErrorLineage.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.JointErrorLineage",
+      "receipt_path": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_joint_error_lineage_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5d92fb92a3ff624f389835ba7b88818ac89bd4acdcb96669a666d9063c82d22a",
+      "theorems": [
+        "honest_relay_matches_custody",
+        "source_dropping_relay_caught"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "29bb227247f2cc949f9102613329a64c5a0b1124f03e2149c1b38538c4e3ded0",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_reasoning_m10_gates.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_reasoning_m10_gates"
+    },
+    {
+      "content_sha256": "a9e1ff06928aad62eb379d65d7fcce3dc7aaf5889dd745c4fce4ac56569ae7be",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/omega_solvers_terms_gate_bench.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "6274ba5a18bae755585d19311dba7d74d09f8921d6c4c9268a7167351dc793c9",
+      "kind": "local_disk",
+      "path": "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "REASONING-OMEGA-SOLVERS-NONLYING-TERMS-GATE-BENCHMARK",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-13013",
+  "incoming_edge_ids": [
+    "EDGE::DER-13010::derives::DER-13013",
+    "EDGE::DER-13011::derives::DER-13013",
+    "EDGE::DER-13012::derives::DER-13013",
+    "EDGE::OWE-01::supplies_terms::DER-13013"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-13013::extends_to::OWE-11000",
+    "EDGE::DER-13013::extends_to::OWE-11002"
+  ],
+  "research_map_refs": [
+    "N32",
+    "N33"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Ports DER-13000 through DER-13012 into anomalon omega_engine/crates_rs/omega_solvers/src/cert_claim_terms_gate.rs (mirrored in omega_codex_kernels::spine::information::omega_solvers_terms_gate_bench) with custody-lineage theorems honest_relay_matches_custody and source_dropping_relay_caught, benchmarking honest claims against seven dishonest/lossy failure modes with zero false accepts and zero floating point. Live end-to-end Woland bout transcripts remain scoped in OWE-11000.",
+  "statement_sha256": "55c16b6a856d5007ff58a0021d8663e7b559db9f6e646bbc2d1c0119ad15e906",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "local-claim-terms-gate-port-and-benchmark",
+      "role": "primary",
+      "statement_sha256": "55c16b6a856d5007ff58a0021d8663e7b559db9f6e646bbc2d1c0119ad15e906",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B35",
+      "key": "mechanized-proof",
+      "label": "Mechanization of proofs and logical operations",
+      "review_slug": "local-claim-terms-gate-port-and-benchmark",
+      "role": "secondary",
+      "statement_sha256": "55c16b6a856d5007ff58a0021d8663e7b559db9f6e646bbc2d1c0119ad15e906",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The port and fixture benchmark concern claim, receipt, summary and custody checks. Actual engine outputs remain owed.",
+    "reviewed_statement_sha256": "55c16b6a856d5007ff58a0021d8663e7b559db9f6e646bbc2d1c0119ad15e906",
+    "slug": "local-claim-terms-gate-port-and-benchmark",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Zero-Float Claim/Terms/Receipt, Sufficiency, Context, and Custody Gate Ported to Omega Solvers and Benchmarked Locally"
+}

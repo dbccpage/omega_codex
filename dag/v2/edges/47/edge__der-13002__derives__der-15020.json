@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13002::derives::DER-15020",
+  "edge_terms_docs": [],
+  "from_id": "DER-13002",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Reasoning.ReportDescent for finite fibre-constancy and pigeonhole memory lower bounds.",
+  "note_sha256": "135aae1b1966a942048f15b8e2a41edf32ad5e1f99fb71a1c240de59b8b88191",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15020"
+}

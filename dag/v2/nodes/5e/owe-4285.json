@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "aecac57e222eba29987161af83c973d5b8a427759a7cefdfc33a165eadb18fab",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/mssn_infinity_and_riemann_shadow.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4285",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4285",
+  "incoming_edge_ids": [
+    "EDGE::DER-51::motivates_bridge::OWE-4285",
+    "EDGE::OWE-3000::supplies_terms::OWE-4285"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Category I theorem: infinitely many independent witnesses force unbounded generator rank (pigeonhole) Read in dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/mssn_infinity_and_riemann_shadow.md (sha256 aecac57e222e), Section 8. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1e9194bcc15b1884ced2e705842664420695dc27bd8034d4acf9ba2e7cebf0df",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08",
+      "key": "universal-algebra",
+      "label": "General algebraic systems",
+      "review_slug": "independent-context-witnesses-and-unbounded-generator-rank-terms",
+      "role": "primary",
+      "statement_sha256": "1e9194bcc15b1884ced2e705842664420695dc27bd8034d4acf9ba2e7cebf0df",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "independent-context-witnesses-and-unbounded-generator-rank-terms",
+      "role": "secondary",
+      "statement_sha256": "1e9194bcc15b1884ced2e705842664420695dc27bd8034d4acf9ba2e7cebf0df",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "independent-context-witnesses-and-unbounded-generator-rank-terms",
+      "role": "secondary",
+      "statement_sha256": "1e9194bcc15b1884ced2e705842664420695dc27bd8034d4acf9ba2e7cebf0df",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The source pigeonhole argument needs independent witnesses to force distinct surviving contributions. The meaning and persistence of independence govern the rank step.",
+    "reviewed_statement_sha256": "1e9194bcc15b1884ced2e705842664420695dc27bd8034d4acf9ba2e7cebf0df",
+    "slug": "independent-context-witnesses-and-unbounded-generator-rank-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Category I theorem: infinitely many independent witnesses force unbounded generator rank (pigeonhole)"
+}

@@ -1,0 +1,85 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOneFinite.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOneFinite",
+      "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneFinite.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "5681b9b96bc485807060c46057b05afcd7ef8809f827fab8a3e908f9ecd94bc6",
+      "theorems": [
+        "expected_switch_saving"
+      ]
+    },
+    {
+      "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
+      "crate": "checks_g05",
+      "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_grade_one_pairs"
+    },
+    {
+      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "A1-OWE-3296-PAIRED",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16824",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16824"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16824::extends_to::OWE-3296"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For rational switch probability q/n, positive n and 0 ≤ q ≤ n, retention costs 2 and reacquisition costs 8 on a switch. Net expected saving is 8q/n−2, positive exactly above 1/4.",
+  "statement_sha256": "61fc4e62f58ed45e2272477b13c91908fd3a21b12c367854dfac7b043069bd76",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "60",
+      "key": "probability",
+      "label": "Probability theory and stochastic processes",
+      "review_slug": "task-switch-expected-saving-threshold",
+      "role": "primary",
+      "statement_sha256": "61fc4e62f58ed45e2272477b13c91908fd3a21b12c367854dfac7b043069bd76",
+      "system": "MSC2020"
+    },
+    {
+      "code": "26D",
+      "key": "inequalities",
+      "label": "Inequalities in real analysis",
+      "review_slug": "task-switch-expected-saving-threshold",
+      "role": "secondary",
+      "statement_sha256": "61fc4e62f58ed45e2272477b13c91908fd3a21b12c367854dfac7b043069bd76",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "On the stipulated costs and rational switch probability, expected saving is 8q/n minus two and is positive exactly above probability one quarter.",
+    "reviewed_statement_sha256": "61fc4e62f58ed45e2272477b13c91908fd3a21b12c367854dfac7b043069bd76",
+    "slug": "task-switch-expected-saving-threshold",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Net saving for a stipulated task switch"
+}

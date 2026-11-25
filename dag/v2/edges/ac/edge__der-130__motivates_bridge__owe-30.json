@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-130::motivates_bridge::OWE-30",
+  "edge_terms_docs": [],
+  "from_id": "DER-130",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "The closure laws are carried on the transported pair map and equality of the isomorphism records is listed as open.",
+  "note_sha256": "869c735a144a4bd3fe541a58d74d47727d650e74c4ee52ae51f0a5c72dd29047",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-30"
+}

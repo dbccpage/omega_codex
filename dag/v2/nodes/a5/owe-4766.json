@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d420865fda68a669c0662db93e16e9df6084bb017b4697d7aa75940ee61156a5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4766",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4766",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4766"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4766::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Dimension deficits for d, d^2, d(d+1)/2, d(2d-1) parameter counts: 0,0,-1,8 at (2,2) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md (sha256 d420865fda68), deficit row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "062f74b75f61743a33d0612b79faaa85f2787fb66d9b2d448d5e2513808b5ee5",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "81P15",
+      "key": "quantum-measurement",
+      "label": "Quantum measurement theory, state operations, state preparations",
+      "review_slug": "two-by-two-state-parameter-composition-deficits",
+      "role": "primary",
+      "statement_sha256": "062f74b75f61743a33d0612b79faaa85f2787fb66d9b2d448d5e2513808b5ee5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-by-two-state-parameter-composition-deficits",
+      "role": "secondary",
+      "statement_sha256": "062f74b75f61743a33d0612b79faaa85f2787fb66d9b2d448d5e2513808b5ee5",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "two-by-two-state-parameter-composition-deficits",
+      "role": "secondary",
+      "statement_sha256": "062f74b75f61743a33d0612b79faaa85f2787fb66d9b2d448d5e2513808b5ee5",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four counts compare composite dimension with the product of the two local dimensions for the specified state-space models.",
+    "reviewed_statement_sha256": "062f74b75f61743a33d0612b79faaa85f2787fb66d9b2d448d5e2513808b5ee5",
+    "slug": "two-by-two-state-parameter-composition-deficits",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Dimension deficits for d, d^2, d(d+1)/2, d(2d-1) parameter counts: 0,0,-1,8 at (2,2)"
+}

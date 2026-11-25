@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-03::supplies_terms::DER-96",
+  "edge_terms_docs": [],
+  "from_id": "OWE-03",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "ObstructionProtocolWitnesses requires the retention admission S4_retention_state_bit: a result carries the list of the changes refused there.",
+  "note_sha256": "afdd04b9c558d1b9d4e3c1eb81e72893e47e3ba874dec11e0478938a9feddeee",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S4_retention_state_bit"
+  ],
+  "to_id": "DER-96"
+}

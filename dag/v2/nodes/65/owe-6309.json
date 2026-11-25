@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6309",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6309",
+  "incoming_edge_ids": [
+    "EDGE::OWE-10::motivates_bridge::OWE-6309",
+    "EDGE::OWE-3000::supplies_terms::OWE-6309"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): OPEN: quotient connectedness, Hausdorff separation, general operational lower bound over batching/sharing strategies. Legacy source: research/twin_pricing/FINDINGS.md:R1.11a, R1.13a, R2.16. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/tw-open-topology; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c3c5d4147619ce178639a807663b1e7a71a3ec55667fe80142d5098051a03a91",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "54",
+      "key": "topology",
+      "label": "General topology",
+      "review_slug": "twin-quotient-separation-and-operational-cost-questions",
+      "role": "primary",
+      "statement_sha256": "c3c5d4147619ce178639a807663b1e7a71a3ec55667fe80142d5098051a03a91",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "twin-quotient-separation-and-operational-cost-questions",
+      "role": "secondary",
+      "statement_sha256": "c3c5d4147619ce178639a807663b1e7a71a3ec55667fe80142d5098051a03a91",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "twin-quotient-separation-and-operational-cost-questions",
+      "role": "secondary",
+      "statement_sha256": "c3c5d4147619ce178639a807663b1e7a71a3ec55667fe80142d5098051a03a91",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Connectedness and Hausdorff separation concern the quotient topology. The lower bound ranges over the stated batching and sharing strategies.",
+    "reviewed_statement_sha256": "c3c5d4147619ce178639a807663b1e7a71a3ec55667fe80142d5098051a03a91",
+    "slug": "twin-quotient-separation-and-operational-cost-questions",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "OPEN: quotient connectedness, Hausdorff separation, general operational lower bound over batching/sharing …"
+}

@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GuardedReadouts.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GuardedReadouts",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/GuardedReadouts.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "1144a7dc886bdeb4dc8ef57ca66ca9ab62579940067bff764f9222545dc9cafa",
+      "theorems": [
+        "step_r_orig_branch1",
+        "step_r_orig_branch2",
+        "cc_is_nf_orig",
+        "aa_is_nf_orig",
+        "r_orig_not_joinable"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "countermodel",
+  "code": "QUEUE-PROOF-3331",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16428",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16428"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16428::extends_to::OWE-3331"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Under the two rules ab → c and bc → a, abc reaches both cc and aa. Both words are distinct normal forms, so the peak has no join.",
+  "statement_sha256": "a9370bf285a1712bb87ba03afe72b7eb6429feec6d35e6a30ead14632169f573",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "finite-word-peak-without-join",
+      "role": "primary",
+      "statement_sha256": "a9370bf285a1712bb87ba03afe72b7eb6429feec6d35e6a30ead14632169f573",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "finite-word-peak-without-join",
+      "role": "secondary",
+      "statement_sha256": "a9370bf285a1712bb87ba03afe72b7eb6429feec6d35e6a30ead14632169f573",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two reachable normal words are distinct, so the specified peak has no join.",
+    "reviewed_statement_sha256": "a9370bf285a1712bb87ba03afe72b7eb6429feec6d35e6a30ead14632169f573",
+    "slug": "finite-word-peak-without-join",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Two unjoinable terminal words under overlapping rewrites"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9808::extends_to::DER-11000",
+  "edge_terms_docs": [],
+  "from_id": "DER-9808",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "The third difference of DER-9808 is the motivating form; peeling finds the booked forms one row at a time.",
+  "note_sha256": "681944b2a5c0383aad12a5f90eb200168b32c495a4b200e7b8aaf2d74c84ae15",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-11000"
+}

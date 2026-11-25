@@ -1,0 +1,69 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "6e30bc08f85d49319bb0503fd679a2af26e78c503e67b89c4517cd116e23b561",
+      "kind": "local_disk",
+      "path": "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "kind": "local_disk",
+      "path": "atlas/archive/100_lggr/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "empirical-workflow",
+  "code": "LGGR-E03-EVERY-FALSE-ACCEPT-CAME-FROM-AN-OUT-OF-M",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-8103",
+  "incoming_edge_ids": [
+    "EDGE::DER-16032::extends_to::OWE-8103",
+    "EDGE::DER-16033::extends_to::OWE-8103",
+    "EDGE::OWE-01::supplies_terms::OWE-8103"
+  ],
+  "layer": "9_INFORMATION_EVALUATOR_DEFECTS",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "LGGR",
+    "LGGR-E03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Agent false accepts: L-0 16, L-B 42, L-C 46; host-rule false accepts on the same evidence: 16 / 42 / 45; none on clean or malformed-evidence instances.",
+  "statement_sha256": "4b44c0b2cf8bafd3963fe05367d90eea49b851816737ef94fd2c2a2cfbfd6588",
+  "status_detail": "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW",
+  "subjects": [
+    {
+      "code": "62",
+      "key": "statistics",
+      "label": "Statistics",
+      "review_slug": "false-accept-counts-by-control-class",
+      "role": "primary",
+      "statement_sha256": "4b44c0b2cf8bafd3963fe05367d90eea49b851816737ef94fd2c2a2cfbfd6588",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "false-accept-counts-by-control-class",
+      "role": "secondary",
+      "statement_sha256": "4b44c0b2cf8bafd3963fe05367d90eea49b851816737ef94fd2c2a2cfbfd6588",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The archived arms locate the recorded false accepts in the out-of-model controls. The comparison retains the separate agent and host counts.",
+    "reviewed_statement_sha256": "4b44c0b2cf8bafd3963fe05367d90eea49b851816737ef94fd2c2a2cfbfd6588",
+    "slug": "false-accept-counts-by-control-class",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "LGGR Every false accept came from an out-of-model control"
+}

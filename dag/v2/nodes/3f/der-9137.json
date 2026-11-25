@@ -1,0 +1,113 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/CycleRepairWeightBlocks.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.CycleRepairWeightBlocks",
+      "receipt_path": "dag/derivations/06_wdp/cycle_repair_weight_blocks/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463",
+      "theorems": [
+        "WitnessedDifference.CycleRepairWeightBlocks.common_potential_attains_each",
+        "WitnessedDifference.CycleRepairWeightBlocks.simultaneous_minimum",
+        "WitnessedDifference.CycleRepairWeightBlocks.weights_gauge_invariant",
+        "WitnessedDifference.CycleRepairWeightBlocks.lift_realizes_joint_minimum",
+        "WitnessedDifference.CycleRepairWeightBlocks.two_shared_vertices_can_raise_the_minimum"
+      ]
+    },
+    {
+      "bound_sha256": "77f7b42c50c520bf6d96a68c22dada8726f7559fde94e350335e8214f5656b4d",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_cycle_repair_weight_blocks.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_cycle_repair_weight_blocks"
+    },
+    {
+      "content_sha256": "851d8bce050cdb69053295897295d84e840847287750a25ea349871e6aa3a69c",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/cycle_repair_weight_blocks/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "WEIGHTED-CYCLE-REPAIR-MINIMA-TO-RATIONAL-BLOCKS",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host",
+    "S5_additive_cost_target"
+  ],
+  "id": "DER-9137",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::derives::DER-9137",
+    "EDGE::DER-9136::derives::DER-9137",
+    "EDGE::OWE-01::supplies_terms::DER-9137",
+    "EDGE::OWE-03::supplies_terms::DER-9137"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "outgoing_edge_ids": [
+    "EDGE::DER-9137::derives::DER-16609",
+    "EDGE::DER-9137::derives::DER-9138",
+    "EDGE::DER-9137::derives::DER-9139",
+    "EDGE::DER-9137::derives::DER-9144",
+    "EDGE::DER-9137::derives::DER-9152",
+    "EDGE::DER-9137::derives::DER-9154",
+    "EDGE::DER-9137::derives::DER-9202",
+    "EDGE::DER-9137::derives::DER-9203",
+    "EDGE::DER-9137::extends_to::DER-31997",
+    "EDGE::DER-9137::motivates_bridge::IMG-03",
+    "EDGE::DER-9137::motivates_bridge::OWE-4022",
+    "EDGE::DER-9137::motivates_bridge::OWE-4023"
+  ],
+  "research_map_refs": [
+    "N29"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "For a supplied finite family of cycles sharing only vertex zero, with natural edge prices and a supplied lightest edge in each cycle, one common integer potential attains all sector minima m_i = w_min,i * |h_i| and minimizes the sum of weighted absolute residual costs. Each m_i is invariant under gauge shift. If their total N is positive, DER-9136 realizes square masses m_i/N on N*N rational coordinates with unit square mass. A pair of two-edge cycles sharing both vertices can have separate minimum sum 1 and common minimum 2. Cycle incidence, price selection (OWE-09), phase, and the inner-product bridge remain open.",
+  "statement_sha256": "9a3119e5807f7c7389a3131b171d6087f62780b4a58e4236d78eab9a8b57b109",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "shared-root-cycle-minima-and-normalized-rational-square-mass-blocks",
+      "role": "primary",
+      "statement_sha256": "9a3119e5807f7c7389a3131b171d6087f62780b4a58e4236d78eab9a8b57b109",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "shared-root-cycle-minima-and-normalized-rational-square-mass-blocks",
+      "role": "secondary",
+      "statement_sha256": "9a3119e5807f7c7389a3131b171d6087f62780b4a58e4236d78eab9a8b57b109",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "shared-root-cycle-minima-and-normalized-rational-square-mass-blocks",
+      "role": "secondary",
+      "statement_sha256": "9a3119e5807f7c7389a3131b171d6087f62780b4a58e4236d78eab9a8b57b109",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied shared-root carrier admits one potential attaining all local minima. A positive total and the declared rational construction give the normalized blocks.",
+    "reviewed_statement_sha256": "9a3119e5807f7c7389a3131b171d6087f62780b4a58e4236d78eab9a8b57b109",
+    "slug": "shared-root-cycle-minima-and-normalized-rational-square-mass-blocks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A shared-root potential realizes cycle repair weights as rational blocks"
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-6130",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6130",
+  "incoming_edge_ids": [
+    "EDGE::DER-49::motivates_bridge::OWE-6130",
+    "EDGE::OWE-3000::supplies_terms::OWE-6130"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): A root claimed with no table is refused: root 2 of x^2+1 has nothing to be a root of; with a table, the polynomial must be det(xI-A) and roots must vanish. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/table_roots/lean/TableRoots.lean:pos_polynomial,mut_roots_vanish. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/table-roots-need-table; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/table_roots/spec.py; pfp/infrastructure/tower_research/level_engine/payload/table_roots/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "e3bf1267b29a392703427c7eb49fd5ef582d466aaf60ec12c82b960ee0b3b9f0",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "finite-table-characteristic-polynomial-root-claim-binding",
+      "role": "primary",
+      "statement_sha256": "e3bf1267b29a392703427c7eb49fd5ef582d466aaf60ec12c82b960ee0b3b9f0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "finite-table-characteristic-polynomial-root-claim-binding",
+      "role": "secondary",
+      "statement_sha256": "e3bf1267b29a392703427c7eb49fd5ef582d466aaf60ec12c82b960ee0b3b9f0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied table determines the characteristic polynomial. A root receipt needs that table and a vanishing evaluation of its polynomial.",
+    "reviewed_statement_sha256": "e3bf1267b29a392703427c7eb49fd5ef582d466aaf60ec12c82b960ee0b3b9f0",
+    "slug": "finite-table-characteristic-polynomial-root-claim-binding",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "A root claimed with no table is refused: root 2 of x^2+1 has nothing to be a root of; with a table, the …"
+}

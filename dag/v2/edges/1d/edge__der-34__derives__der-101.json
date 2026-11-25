@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-34::derives::DER-101",
+  "edge_terms_docs": [],
+  "from_id": "DER-34",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "FamilyKnowledge states that adjoining a known member leaves the signature count fixed, the stationary-step reading beside the stabilization bound in DER-34; the chain corollary is not restated here.",
+  "note_sha256": "6b2ba5908e33821868efbcf670f61a581433213201f7fc4dea2a8fe463fe80ac",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-101"
+}

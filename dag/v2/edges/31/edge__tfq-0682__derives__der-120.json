@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::TFQ-0682::derives::DER-120",
+  "edge_terms_docs": [],
+  "from_id": "TFQ-0682",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ReggeBianchi and instantiates regge_bianchi_identity_unconditional to obtain delta2 K = 0 in operator form",
+  "note_sha256": "0f353929d50eb49c0f716f5a3bd3c22f2cf85886d3428d43d6d1d0cbf826b42e",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-120"
+}

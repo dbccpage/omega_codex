@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::DER-100",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "LocalStrategyCapacity requires the Lean core host S0_lean_core_host.",
+  "note_sha256": "4ea3c9fb856fbb5b7502dace4e0b37dfdc1fe70e8f535b087992e590bf0d3689",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "DER-100"
+}

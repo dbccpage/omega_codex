@@ -1,0 +1,113 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/PhaseKernels/PlaceQuadraticCalculus.lean",
+      "kind": "lean_decl",
+      "module": "PhaseKernels.PlaceQuadraticCalculus",
+      "receipt_path": "dag/derivations/10_finite_qm_core/phase_kernels/place_quadratic_calculus/evidence/lean.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "579f19b17f9ac661721501449badca7c59b1d98c321d12dc8c13acccd682318a",
+      "theorems": [
+        "quad2_row_diff",
+        "quad2_mass_keeping_iff",
+        "quad2_compose_exponent",
+        "dense_compose_dense",
+        "gauss_scalar_ne_zero",
+        "dense_compose_degenerate",
+        "degenerate_not_all_entry_phase",
+        "p7_witness_first_square",
+        "p7_witness_second_square_7J",
+        "plaq2_gauge_invariant",
+        "plaq2_quad2",
+        "sympMat_det_mod_p",
+        "p5_480_orbit_census"
+      ]
+    },
+    {
+      "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
+      "crate": "checks_g02",
+      "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_primitive_difference"
+    },
+    {
+      "bound_sha256": "63693cc1067414a1a42625aa2def8140d9ac61af5610a6ad2751c94a3eb76fa9",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_phase_kernels_m5_extensions"
+    },
+    {
+      "content_sha256": "e33367c9200cd0decb2d4dd3c472e2e0c32e0bdd77e57eb0263d39972dc3e820",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/phase_kernels/place_quadratic_calculus.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "bfe4560aea2eb163f0cd3cad92a0a115951f68ce2128d426dbdbbd536e31c42c",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "PHASE-KERNELS-PLACE-QUADRATIC-MASS-KEEPING-ALL-ODD-PRIMES",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-11511",
+  "incoming_edge_ids": [
+    "EDGE::DER-11506::derives::DER-11511",
+    "EDGE::OWE-01::supplies_terms::DER-11511"
+  ],
+  "layer": "6_WDP_CANONICAL_CHAPTER",
+  "outgoing_edge_ids": [
+    "EDGE::DER-11511::extends_to::OWE-9502"
+  ],
+  "research_map_refs": [
+    "N20",
+    "N23"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/PhaseKernels/PlaceQuadraticCalculus.lean, classifies mass-keeping for general degree-two place-indexed exponents e(y, x) = alpha(y) x^2 + beta(y) x y + gamma(y) y^2 + delta(y) x + eps(y) y + zeta(y) - v(x) over Z/p at every odd prime p: distinct rows pair to zero iff alpha(y) == alpha(0) mod p and y -> beta(y) y + delta(y) mod p is a bijection of Z/p, admitting non-uniform cross-couplings such as beta = [0, 1, 1] at p = 3. Self-composition iterates and the Lean p = 5 census remain open in OWE-9502.",
+  "statement_sha256": "2332ff4b5fe67d7e5297371b5c520510151791563845d43abdc133764362f82b",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "degree-two-place-indexed-phase-kernel-orthogonality",
+      "role": "primary",
+      "statement_sha256": "2332ff4b5fe67d7e5297371b5c520510151791563845d43abdc133764362f82b",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "degree-two-place-indexed-phase-kernel-orthogonality",
+      "role": "secondary",
+      "statement_sha256": "2332ff4b5fe67d7e5297371b5c520510151791563845d43abdc133764362f82b",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Common quadratic coefficient and bijective effective cross-term drift characterize orthogonal rows. The source also gives composition formulas on the stated family.",
+    "reviewed_statement_sha256": "2332ff4b5fe67d7e5297371b5c520510151791563845d43abdc133764362f82b",
+    "slug": "degree-two-place-indexed-phase-kernel-orthogonality",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Place-Indexed Degree-Two Phase Exponents on Z/p Keep Mass Iff Leading Coefficient Is Uniform and Coupling-Plus-Drift Is Bijective"
+}

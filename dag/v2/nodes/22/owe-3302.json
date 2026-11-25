@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d5db5dfdb6b00a2279ab97d03e67a9bdf9e16dd4a476edbc05b202148513ce62",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3302",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3302",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-3302",
+    "EDGE::OWE-3000::supplies_terms::OWE-3302"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Stoquastic diagonal sign reduction Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "550f19a4bdd42dd0526eb09eb3185ec4e9cde7142be007b9913921ccdedc1e07",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "diagonal-sign-stoquasticity-reduces-to-signed-graph-balance",
+      "role": "primary",
+      "statement_sha256": "550f19a4bdd42dd0526eb09eb3185ec4e9cde7142be007b9913921ccdedc1e07",
+      "system": "MSC2020"
+    },
+    {
+      "code": "82",
+      "key": "statistical-mechanics",
+      "label": "Statistical mechanics, structure of matter",
+      "review_slug": "diagonal-sign-stoquasticity-reduces-to-signed-graph-balance",
+      "role": "secondary",
+      "statement_sha256": "550f19a4bdd42dd0526eb09eb3185ec4e9cde7142be007b9913921ccdedc1e07",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "diagonal-sign-stoquasticity-reduces-to-signed-graph-balance",
+      "role": "secondary",
+      "statement_sha256": "550f19a4bdd42dd0526eb09eb3185ec4e9cde7142be007b9913921ccdedc1e07",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The diagonal sign choice acts on off-diagonal signs by vertex switching. The source test uses the stated carrier and input restrictions.",
+    "reviewed_statement_sha256": "550f19a4bdd42dd0526eb09eb3185ec4e9cde7142be007b9913921ccdedc1e07",
+    "slug": "diagonal-sign-stoquasticity-reduces-to-signed-graph-balance",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Stoquastic diagonal sign reduction"
+}

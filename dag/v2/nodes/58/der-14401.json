@@ -1,0 +1,144 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/RelatedFamily2Groupoid.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.RelatedFamily2Groupoid",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_related_family_2groupoid_verification.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "19627b8675f1c8c9c414af9847e86c29f0fcd70b3502385ea59bdf7929ad2d36",
+      "theorems": [
+        "congruence_whiskerL",
+        "congruence_whiskerR",
+        "congruence_hcomp",
+        "relatedWalk_whiskerL",
+        "relatedWalk_whiskerR",
+        "relatedWalk_interchange",
+        "walkWPath_mapPair",
+        "walkWPath_single_fwd",
+        "walkWPath_append_eq",
+        "symm_trans_rev",
+        "walkWPath_reverse_eq",
+        "respectsEquations_iff_wpath2",
+        "congruence_walkIso_eq",
+        "relation_descent_iff_wpath2",
+        "freeClosure_natural_and_loops",
+        "relatedClosure_iso_mk_mapPair",
+        "relatedClosure_hom_loop_actions_iff",
+        "relatedClosure_walk_to_base",
+        "relatedClosure_closed_walk_actions_iff",
+        "walkIso_xorIdArrowWalk",
+        "walkIso_xorNegArrowWalk",
+        "not_respectsEquations_xorCollapseEq",
+        "xorCollapseEq_no_wpath2_and_no_descent",
+        "respectsEquations_xorDoubleFlipEq",
+        "xorNegPath_moves_pair",
+        "xorDoubleFlip_relatedClosure_no_section"
+      ]
+    },
+    {
+      "bound_sha256": "f2b64a1218e3331fa16bcbfab273f583e48e0e66c44b668b88fa4874c8ecc4c5",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_higher_categories_stage4.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_higher_categories_stage4"
+    },
+    {
+      "bound_sha256": "ddd8980fa8282b7e875614619ea7bfe3b84209160fe4398d594b070026fc6a08",
+      "crate": "checks_g09",
+      "file": "code/rust/src/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs",
+      "kind": "rust_check",
+      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_higher_categories_stage4_mutations.json",
+      "role": "rust_check",
+      "target": "test:test_higher_categories_stage4_mutations"
+    },
+    {
+      "content_sha256": "78b8e8aed1101f8eee73e27527ef8e00a892ca00ae8bdc22bdebac13e4674f87",
+      "kind": "local_disk",
+      "path": "code/rust/src/spine/information/higher_categories_stage4.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "ae1d070fc61122e2e503262ec3d4658119a2566fcd4ef9db646faa9588ecc039",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14400_higher_categories_stage4.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "theorem",
+  "code": "IDENTITY-STAGE4-RELATED-FAMILY-2GROUPOID-CLOSURE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-14401",
+  "incoming_edge_ids": [
+    "EDGE::DER-14300::derives::DER-14401",
+    "EDGE::DER-14400::derives::DER-14401",
+    "EDGE::DER-360::derives::DER-14401",
+    "EDGE::OWE-01::supplies_terms::DER-14401"
+  ],
+  "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust module replays a consistent 4-object Bool/Fin 2 diamond (28 bounded walks collapsing to 18 RelatedWalk classes, preserving 2 natural sections and closed-walk NonZeroPair actions), the sound xor_obs double-flip loop (15 walks -> 2 classes), explicit CarrierWitnessMismatch and ReadoutWitnessMismatch refusals on frustrated parallel arrows, and all 58 two-object Bool -> Fin 2 crossing equations of walk length <= 2 (30 sound + 28 refused)."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-14401::derives::DER-14502",
+    "EDGE::DER-14401::extends_to::OWE-31",
+    "EDGE::DER-14401::extends_to::OWE-32"
+  ],
+  "research_map_refs": [
+    "N11",
+    "N17",
+    "N18"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "In lean4/WitnessedDifference/RelatedFamily2Groupoid.lean (formal distinction and structural obstruction; imports FamilyRelations, WitnessedIdentityGroupoid, and CoherentPresentation2Groupoid; dependencies within propext and Quot.sound): lifts heterogeneous families D : HFamily and walk equations E : Equations D to a non-strict syntactic path 2-groupoid familyPath2Groupoid D E : Coherent2Groupoid with whiskering and horizontal-vertical interchange on Congruence E and RelatedWalk E (congruence_whiskerL, congruence_whiskerR, congruence_hcomp, relatedWalk_whiskerL, relatedWalk_whiskerR, relatedWalk_interchange). Embeds walks into bundled WPath via walkWPath (walkWPath_mapPair, walkWPath_single_fwd, walkWPath_append_eq, symm_trans_rev, walkWPath_reverse_eq), characterizes RespectsEquations E and PresIso quotient descent via witnessed 2-paths WPath2 (walkWPath u) (walkWPath v) (respectsEquations_iff_wpath2, congruence_walkIso_eq, relation_descent_iff_wpath2), and shows both freeClosure D and relatedClosure D E sound preserve natural sections and closed-walk NonZeroPair actions (freeClosure_natural_and_loops, relatedClosure_iso_mk_mapPair, relatedClosure_hom_loop_actions_iff, relatedClosure_walk_to_base, relatedClosure_closed_walk_actions_iff), retiring family_arrow_relations_terms on OWE-31 and heterogeneous_family_closure_terms on OWE-32 as DISCHARGED_BY DER-14401. Exhibits frustrated parallel-arrow collapse on xorObs where negIso ~ refl violates RespectsEquations and blocks WPath2 and descent (walkIso_xorIdArrowWalk, walkIso_xorNegArrowWalk, not_respectsEquations_xorCollapseEq, xorCollapseEq_no_wpath2_and_no_descent) alongside sound double-flip loop descent retaining the negIso section obstruction (respectsEquations_xorDoubleFlipEq, xorNegPath_moves_pair, xorDoubleFlip_relatedClosure_no_section). Integer-only Rust replay checks a 4-object Bool/Fin 2 diamond (28 sampled walks -> 16 certified classes across 4 x 4 object pairs, 2 natural sections), sound xor_obs double-flip loop (15 walks -> 2 classes), typed CarrierWitnessMismatch and ReadoutWitnessMismatch refusals, and a 58-candidate two-object parallel-crossing equation census (30 sound + 28 refused).",
+  "statement_sha256": "d1f1a83b5ffd8ac1d4a3ae9167037818c8a7e1af82dccff66a48f2a2b7dafa53",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "18N",
+      "key": "higher-categories",
+      "label": "Higher categories and homotopical algebra",
+      "review_slug": "family-path-two-groupoid-and-sound-equation-closure",
+      "role": "primary",
+      "statement_sha256": "d1f1a83b5ffd8ac1d4a3ae9167037818c8a7e1af82dccff66a48f2a2b7dafa53",
+      "system": "MSC2020"
+    },
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "family-path-two-groupoid-and-sound-equation-closure",
+      "role": "secondary",
+      "statement_sha256": "d1f1a83b5ffd8ac1d4a3ae9167037818c8a7e1af82dccff66a48f2a2b7dafa53",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "family-path-two-groupoid-and-sound-equation-closure",
+      "role": "secondary",
+      "statement_sha256": "d1f1a83b5ffd8ac1d4a3ae9167037818c8a7e1af82dccff66a48f2a2b7dafa53",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied equations descend through witnessed two-paths when interpreted soundly. The named closure constructions preserve sections and closed-loop actions under their terms.",
+    "reviewed_statement_sha256": "d1f1a83b5ffd8ac1d4a3ae9167037818c8a7e1af82dccff66a48f2a2b7dafa53",
+    "slug": "family-path-two-groupoid-and-sound-equation-closure",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Heterogeneous family path 2-groupoids, WPath2 equation soundness, closure section and loop-action preservation, and frustrated xorObs arrow relations"
+}

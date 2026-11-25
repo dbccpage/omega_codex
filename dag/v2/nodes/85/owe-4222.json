@@ -1,0 +1,61 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d5db5dfdb6b00a2279ab97d03e67a9bdf9e16dd4a476edbc05b202148513ce62",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4222",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4222",
+  "incoming_edge_ids": [
+    "EDGE::DER-114::motivates_bridge::OWE-4222",
+    "EDGE::OWE-3000::supplies_terms::OWE-4222"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Scalar max non-descent Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "cf368b5411030ff7e41581e4166408e95f560564be3a5207c8760aa4abaad189",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "scalar-maximum-report-fails-descent-under-deletion",
+      "role": "primary",
+      "statement_sha256": "cf368b5411030ff7e41581e4166408e95f560564be3a5207c8760aa4abaad189",
+      "system": "MSC2020"
+    },
+    {
+      "code": "06",
+      "key": "order-theory",
+      "label": "Order, lattices, ordered algebraic structures",
+      "review_slug": "scalar-maximum-report-fails-descent-under-deletion",
+      "role": "secondary",
+      "statement_sha256": "cf368b5411030ff7e41581e4166408e95f560564be3a5207c8760aa4abaad189",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The lists have equal maxima ten. After maximum deletion their maxima are nine and two.",
+    "reviewed_statement_sha256": "cf368b5411030ff7e41581e4166408e95f560564be3a5207c8760aa4abaad189",
+    "slug": "scalar-maximum-report-fails-descent-under-deletion",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Scalar max non-descent"
+}

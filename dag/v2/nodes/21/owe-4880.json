@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4880",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4880",
+  "incoming_edge_ids": [
+    "EDGE::OWE-07::motivates_bridge::OWE-4880",
+    "EDGE::OWE-3000::supplies_terms::OWE-4880"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: fcd-engine-count: 5 F classes and 3 L classes; catalog completeness owed. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "0d30eb9c64395a8d8da1420aa53df79f8f7e5b2e5171b4857e8f6f5dcd867ef8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "five-reading-f-and-three-reading-l-response-class-counts",
+      "role": "primary",
+      "statement_sha256": "0d30eb9c64395a8d8da1420aa53df79f8f7e5b2e5171b4857e8f6f5dcd867ef8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "five-reading-f-and-three-reading-l-response-class-counts",
+      "role": "secondary",
+      "statement_sha256": "0d30eb9c64395a8d8da1420aa53df79f8f7e5b2e5171b4857e8f6f5dcd867ef8",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "five-reading-f-and-three-reading-l-response-class-counts",
+      "role": "secondary",
+      "statement_sha256": "0d30eb9c64395a8d8da1420aa53df79f8f7e5b2e5171b4857e8f6f5dcd867ef8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The legacy engine census reports the two class counts. The general catalogue coverage question has its own quantifier.",
+    "reviewed_statement_sha256": "0d30eb9c64395a8d8da1420aa53df79f8f7e5b2e5171b4857e8f6f5dcd867ef8",
+    "slug": "five-reading-f-and-three-reading-l-response-class-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "19L57G1 legacy result not carried: fcd-engine-count: 5 F classes and 3 L classes; catalog completeness owed."
+}

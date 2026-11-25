@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "97bc141fc485a6cc256b812c76d4f8a3ea7bbaf2c6b80db3bfd5439801eaf966",
+      "crate": "checks_g03",
+      "file": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_snf_retirement_m5"
+    },
+    {
+      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "28b36aab9faf7fb9d511057986bd09ff8a6c791adc6796761a7833334f7bf36f",
+      "kind": "local_disk",
+      "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "SNF-M5-MSSN-VOID",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "snf_retirement_intake_2026_11_17"
+  ],
+  "id": "OWE-7317",
+  "incoming_edge_ids": [
+    "EDGE::OWE-7999::supplies_terms::OWE-7317"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.radical_void_container_refusal, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 1 (input distinctions; no object-level void-generation theorem). The declaration does not discharge the obligation. No Lean module in this repo states it.",
+  "statement_sha256": "0ed454f99c573f5cba569617941652eb151542a37dac323c9ec7d224431a2bd8",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "philosophy-of-mathematics",
+      "key": "philosophy-of-mathematics",
+      "label": "Philosophy of Mathematics",
+      "review_slug": "scope-of-the-empty-input-designation",
+      "role": "primary",
+      "statement_sha256": "0ed454f99c573f5cba569617941652eb151542a37dac323c9ec7d224431a2bd8",
+      "system": "PhilPapers"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "scope-of-the-empty-input-designation",
+      "role": "secondary",
+      "statement_sha256": "0ed454f99c573f5cba569617941652eb151542a37dac323c9ec7d224431a2bd8",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The contract concerns the role of an excluded container in specifying primitive input distinctions. Its source limits the claim to those input terms.",
+    "reviewed_statement_sha256": "0ed454f99c573f5cba569617941652eb151542a37dac323c9ec7d224431a2bd8",
+    "slug": "scope-of-the-empty-input-designation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Open MSSN obligation on radical-void container refusal"
+}

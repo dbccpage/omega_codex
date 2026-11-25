@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-500::derives::DER-14201",
+  "edge_terms_docs": [],
+  "from_id": "DER-500",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports WitnessedDifference.SuccessionNaturals to compare NCode, stepRec, and addC against IsSuccession, Plus, and cyclic step structures.",
+  "note_sha256": "8f3df6b25dc5ad77ac9426ef29fabf9ad89b8deab1db23c1bd43c268b025fbc1",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-14201"
+}

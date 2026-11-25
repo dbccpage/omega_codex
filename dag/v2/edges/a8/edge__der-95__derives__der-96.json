@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-95::derives::DER-96",
+  "edge_terms_docs": [],
+  "from_id": "DER-95",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "ObstructionProtocolWitnesses imports ObstructionReadings: its St, changes, LoopFree, HasXrx, givenA, oneLoop, Step17, Reach17 and ReachAll carry the refusal-memory part, with hasXrx_identify_iff, loopFree_iff_not_hasXrx, no_xrx_unobstructed, perform_first_givenA, given_fixture, adding_xrx_obstructed and ReachAll.nodup in the arguments.",
+  "note_sha256": "4b7850e2e75d8c20c6b442fbf45332fc8d7a5b11e2f65f8bc112ac043148c6f3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-96"
+}

@@ -1,0 +1,90 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "LOCATEDNESS-CELLS-INTO-BL-OF-NINE-READINGS",
+  "defines_terms": [
+    "located_relation_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "located_relation_terms"
+  ],
+  "id": "OWE-44",
+  "incoming_edge_ids": [
+    "EDGE::DER-103::motivates_bridge::OWE-44",
+    "EDGE::DER-400::motivates_bridge::OWE-44",
+    "EDGE::DER-90::motivates_bridge::OWE-44"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "price_evidence": {
+    "derivation": "DER-400",
+    "lean_theorems": [
+      "cell_a_bl_iff",
+      "cell_bs_bl_iff",
+      "cell_bc_bl_iff",
+      "cell_f_bl_iff",
+      "boolComp_iff"
+    ]
+  },
+  "research_map_refs": [
+    "N03",
+    "N04"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Each of the four locatedness implications is equivalent to BoolComp, in turn equivalent to EM together with UniqueChoiceBool. The host-level strength is OWE-200. Historical obligation: OWED: For the Setting of WitnessedDifference.NineReadings, decide in core Lean without excluded middle each of the four implications A S -> Bl S, Bs S -> Bl S, Bc S -> Bl S and F S -> Bl S for every Setting S, where Bl S is A S together with Located S.r (a Boolean function realizes the relation). Carried today in WitnessedDifference.NineReadings (DER-103): bl_iff_a_of_decidable and no_dec_cm_a_bl, no_dec_cm_bs_bl, no_dec_cm_bc_bl, no_dec_cm_f_bl (no setting with a decidable relation is a countermodel), and in WitnessedDifference.ApartnessSchemaPrices (DER-90): located_of_decidable and located_schema_implies_wlem (the schema over all observer apartnesses). The four cells are neither claimed as implications nor as non-implications, and are not labelled refuted, independent or closed. Source: 19L57G1@217130a textbook/units/51_nine_readings_of_one_difference.md (the four cells listed as OPEN_LOCATED); the WitnessedDifference.NineReadings docstring; dag/derivations/integration/legacy_2026-11-09/PLAN.md section 4, which rules that the cells must not be relabelled. Admission: a locating Boolean function for the relation of the setting, supplied per use (such a function gives excluded middle at each pair; the converse is not stated). Discharge: for each cell, either a core-only Lean derivation of the implication, or a core-only Lean theorem relating the cell to a named logical principle whose status is itself carried, or a carried countermodel; any of these settles the cell. Reduction recorded 2026-11-12 (DER-400, WitnessedDifference.LocatedCellPrices): each of the four cells is equivalent to BoolComp, which is equivalent to EM together with UniqueChoiceBool (cell_a_bl_iff, cell_bs_bl_iff, cell_bc_bl_iff, cell_f_bl_iff, boolComp_iff, open_cells_priced). The cells are therefore priced, not derived free and not refuted; whether the principle is provable in the host is OWE-200. The status of this node is left OPEN_PROOF_OBLIGATION until the DAG has a status for a priced obligation.",
+  "statement_sha256": "27e91312d18b40478226d1de7596e89257c7a493d228a860a5149d67659a585d",
+  "status_detail": "PRICED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "locatedness-cells-boolean-comprehension-terms",
+      "role": "primary",
+      "statement_sha256": "27e91312d18b40478226d1de7596e89257c7a493d228a860a5149d67659a585d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B38",
+      "key": "type-theory",
+      "label": "Type theory",
+      "review_slug": "locatedness-cells-boolean-comprehension-terms",
+      "role": "secondary",
+      "statement_sha256": "27e91312d18b40478226d1de7596e89257c7a493d228a860a5149d67659a585d",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03F",
+      "key": "proof-theory",
+      "label": "Proof theory and constructive mathematics",
+      "review_slug": "locatedness-cells-boolean-comprehension-terms",
+      "role": "secondary",
+      "statement_sha256": "27e91312d18b40478226d1de7596e89257c7a493d228a860a5149d67659a585d",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The four universal implications into locatedness each characterize Boolean comprehension. Excluded middle together with unique Boolean choice characterizes the same schema. The host question is OWE-200.",
+    "reviewed_statement_sha256": "27e91312d18b40478226d1de7596e89257c7a493d228a860a5149d67659a585d",
+    "slug": "locatedness-cells-boolean-comprehension-terms",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "The four implications into the located reading Bl of the nine readings, in core logic"
+}

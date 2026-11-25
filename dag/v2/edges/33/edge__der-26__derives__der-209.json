@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-26::derives::DER-209",
+  "edge_terms_docs": [],
+  "from_id": "DER-26",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "imports ProfilePreorderAndGenerator and uses pigeonhole_inj_le for the per-fibre counting floor (length_le_of_cover).",
+  "note_sha256": "7ea13e860653b1922510f5e91ddf4bd22847bf95775aba2f672eaf6db22d17ae",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-209"
+}

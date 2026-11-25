@@ -1,0 +1,95 @@
+{
+  "artifacts": [
+    {
+      "bound_sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739",
+      "crate": "checks_g08",
+      "file": "code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "bin:check_one_way_of_seeing"
+    },
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "628158985ed90f017f74a08782fc41c90649c5c24483a3fed0683ee9e6a9ebc0",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_14600_quantum_stage6.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "WDP-CAPACITY-CONSERVATION-ADMISSION-BRIDGE",
+  "defines_terms": [
+    "capacity_conservation_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "capacity_conservation_terms"
+  ],
+  "id": "OWE-15",
+  "incoming_edge_ids": [
+    "EDGE::DER-84::motivates_bridge::OWE-15",
+    "EDGE::DER-85::motivates_bridge::OWE-15",
+    "EDGE::DER-9202::motivates_bridge::OWE-15"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-15::extends_to::IMG-03",
+    "EDGE::OWE-15::extends_to::IMG-04",
+    "EDGE::OWE-15::supplies_terms::DER-82"
+  ],
+  "price_evidence": {
+    "derivation": "DER-14600",
+    "lean_theorems": [
+      "not_l1Pair_capacityConservation"
+    ]
+  },
+  "research_map_refs": [
+    "N20",
+    "RT-11"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The 18-field comparison on integer pairs fails the proposed conservation equation at two basis vectors. Conservation costs an additional term. Historical obligation: OWED: Priced as NEEDED by DER-14600 on base TwoMoves.Comparison. Bare counting cost exhibits a +4 two-sector quadratic capacity defect (DER-77: counting_defect_two_sector), allows a four-probe table reaching score 4 that violates quadratic capacity 8 > 4 (DER-79: ceiling_table_violates_capacity), and DER-14600 (WitnessedDifference.InnerSeparabilityCountermodel) instantiates l1PairComparison : TwoMoves.Comparison on Int x Int satisfying all 18 base Comparison fields while refuting CapacityConservation at u = (1, 0), w = (0, 1) with 8 != 4 (not_l1Pair_capacityConservation; 240/625 pairs on [-2, 2]^2), retiring capacity_conservation_terms as NEEDED DER-14600. Supplying witness capacity conservation under two-sector re-presentation (CapacityConservation and UpperCapacity in WitnessedDifference.TwoMoves) prices the quadratic conservation law.",
+  "statement_sha256": "8f4aa5daac76fa44c457fcceba3109196165095f84dcf6bd8774225ff5098997",
+  "status_detail": "PRICED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "46",
+      "key": "functional-analysis",
+      "label": "Functional analysis",
+      "review_slug": "two-sector-quadratic-conservation",
+      "role": "primary",
+      "statement_sha256": "8f4aa5daac76fa44c457fcceba3109196165095f84dcf6bd8774225ff5098997",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "two-sector-quadratic-conservation",
+      "role": "secondary",
+      "statement_sha256": "8f4aa5daac76fa44c457fcceba3109196165095f84dcf6bd8774225ff5098997",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied counting comparison admits a quadratic capacity defect. The proposed conserved weight is independent of the bare comparison.",
+    "reviewed_statement_sha256": "8f4aa5daac76fa44c457fcceba3109196165095f84dcf6bd8774225ff5098997",
+    "slug": "two-sector-quadratic-conservation",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Witness Capacity Conservation Admission Bridge (Move 2)"
+}

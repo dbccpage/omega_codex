@@ -1,0 +1,107 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/H3SeedTwentysecond.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.H3SeedTwentysecond",
+      "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_twentysecond.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "20e0107026d851f5cdabdb78e14585e4b7149b2faef2b47fee75a2d36ab5d62e",
+      "theorems": [
+        "glue_zero",
+        "glue_one",
+        "merge_loses",
+        "two_additions_return_iff",
+        "identify_takes",
+        "plain_loops_one",
+        "carried_additions_merge",
+        "s_of_none",
+        "length_ge_one",
+        "readBack_none_phi",
+        "ofR_same_iff"
+      ]
+    },
+    {
+      "bound_sha256": "75608d2d4256229176ba3e6a8dd6afa2ad45f360aeaaefcf408ee0b5abc893f9",
+      "crate": "checks_g10",
+      "file": "code/rust/src/checks/checks_g10/tests/h3_seed_twentysecond.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:h3_seed_twentysecond"
+    },
+    {
+      "content_sha256": "eb863f8b0b61dead17b5278198d9d967852fbfd4dd830a98f29e29e337aa5130",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "bound",
+  "code": "H3-SEED-TWENTYSECOND-MODULE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9354",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-9354"
+  ],
+  "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+  "legacy_source_record": {
+    "rust_correspondence": "The Rust tests read this module path and check the finite values it states."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9354::motivates_bridge::OWE-5019"
+  ],
+  "research_map_refs": [
+    "N16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Task: a state whose plain part is not a seventh state, and a partner pair that leaves the plain part. Comparison class: atom lists on which a partner pair cancels, including the spread of width c before one identification, and states whose atoms lie strictly below n. Cost measure: phi = n + plain length. On that class, a missing seventh read-back costs at least 2. The grid-sum identity is not this gap. Lean module WitnessedDifference.H3SeedTwentysecond at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentysecond seed (DER-9323; row partial). It does not change any seed row.",
+  "statement_sha256": "2a3c617b5fb5f21cc83279d802c574450ce91f01707cc5fbb13d9997e0f07413",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "68Q42",
+      "key": "rewriting",
+      "label": "Grammars and rewriting systems",
+      "review_slug": "partner-cancellation-and-missing-seventh-readback-cost-floor",
+      "role": "primary",
+      "statement_sha256": "2a3c617b5fb5f21cc83279d802c574450ce91f01707cc5fbb13d9997e0f07413",
+      "system": "MSC2020"
+    },
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "partner-cancellation-and-missing-seventh-readback-cost-floor",
+      "role": "secondary",
+      "statement_sha256": "2a3c617b5fb5f21cc83279d802c574450ce91f01707cc5fbb13d9997e0f07413",
+      "system": "MSC2020"
+    },
+    {
+      "code": "90C27",
+      "key": "discrete-optimization",
+      "label": "Combinatorial optimization",
+      "review_slug": "partner-cancellation-and-missing-seventh-readback-cost-floor",
+      "role": "secondary",
+      "statement_sha256": "2a3c617b5fb5f21cc83279d802c574450ce91f01707cc5fbb13d9997e0f07413",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The declared plain part cancels partners. A state with entries in the required range and missing seventh read-back has the stated cost floor.",
+    "reviewed_statement_sha256": "2a3c617b5fb5f21cc83279d802c574450ce91f01707cc5fbb13d9997e0f07413",
+    "slug": "partner-cancellation-and-missing-seventh-readback-cost-floor",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Twenty-second seed: merge, undo, record, and the seventh read-back"
+}

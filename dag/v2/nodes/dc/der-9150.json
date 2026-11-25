@@ -1,0 +1,127 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/WitnessedDifference/ReceiptPartnerIncidence.lean",
+      "kind": "lean_decl",
+      "module": "WitnessedDifference.ReceiptPartnerIncidence",
+      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_partner_incidence_verification.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "f3bc52582847ae0b70f411b798d256ead8c17473b1cb0511bab5092bc809ca16",
+      "theorems": [
+        "report_injective",
+        "endpoint_report",
+        "partner_report",
+        "partner_involutive",
+        "partner_free",
+        "partner_unique",
+        "complement_partner",
+        "complement_occurrence",
+        "pole_of_endpoint",
+        "endpoint_of_pole",
+        "endpoints_locally_distinct",
+        "endpoint_completion_iff_no_local_collapse"
+      ]
+    },
+    {
+      "bound_sha256": "f805f690491f5b616d12f4065f2b3d3b2dd9ec5e52231e2030469dacab984265",
+      "crate": "checks_g07",
+      "file": "code/rust/src/checks/checks_g07/tests/test_receipt_partner_incidence.rs",
+      "kind": "rust_check",
+      "role": "rust_check",
+      "target": "test:test_receipt_partner_incidence"
+    },
+    {
+      "content_sha256": "52d338cc7b2e00a274e8178f40ab38cde6f75fdcd86a8a4cc78f1fcfcbcb5ea9",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "characterization",
+  "code": "RECEIPT-PARTNER-INCIDENCE",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-9150",
+  "incoming_edge_ids": [
+    "EDGE::DER-9140::derives::DER-9150",
+    "EDGE::DER-9149::derives::DER-9150",
+    "EDGE::OWE-01::supplies_terms::DER-9150"
+  ],
+  "layer": "1_MINIMAL_CHAIN_CORE",
+  "legacy_source_record": {
+    "rust_correspondence": "Compares every report orientation in the declared three-site example, with an independent search over tag fillings for all eight link subsets."
+  },
+  "outgoing_edge_ids": [
+    "EDGE::DER-9150::extends_to::DER-16785",
+    "EDGE::DER-9150::extends_to::DER-16786",
+    "EDGE::DER-9150::motivates_bridge::DER-9151",
+    "EDGE::DER-9150::motivates_bridge::DER-9152",
+    "EDGE::DER-9150::motivates_bridge::OWE-05",
+    "EDGE::DER-9150::motivates_bridge::OWE-3218",
+    "EDGE::DER-9150::motivates_bridge::OWE-3219",
+    "EDGE::DER-9150::motivates_bridge::OWE-3220",
+    "EDGE::DER-9150::motivates_bridge::OWE-3979",
+    "EDGE::DER-9150::motivates_bridge::OWE-3980",
+    "EDGE::DER-9150::motivates_bridge::OWE-3981",
+    "EDGE::DER-9150::motivates_bridge::OWE-3982",
+    "EDGE::DER-9150::motivates_bridge::OWE-3983",
+    "EDGE::DER-9150::motivates_bridge::OWE-3984",
+    "EDGE::DER-9150::motivates_bridge::OWE-3985",
+    "EDGE::DER-9150::motivates_bridge::OWE-3986",
+    "EDGE::DER-9150::motivates_bridge::OWE-3987"
+  ],
+  "research_map_refs": [
+    "N00",
+    "N03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "With a supplied endpoint function for both report values, a licensed receipt determines one partner on its supplied carrier. Complementing the report and endpoint labels preserves the partner and the unordered occurrence. For a supplied family of sites and declared links, locally distinct completion on tagged endpoints is equivalent to no local collapse on transported poles. Rust and Lean compare 48 endpoint checks and 64 gluing cases. The source of the sites and their links remains supplied, and OWE-05 remains open.",
+  "statement_sha256": "e8b3df7699408dfe76c2eb2807ff4249365d8d0e8d9983b4d596a06bcb5b91d0",
+  "status_detail": "LEAN4_AND_RUST_VERIFIED",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "partner-transport-and-incidence-noncollapse-under-supplied-endpoints",
+      "role": "primary",
+      "statement_sha256": "e8b3df7699408dfe76c2eb2807ff4249365d8d0e8d9983b4d596a06bcb5b91d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "partner-transport-and-incidence-noncollapse-under-supplied-endpoints",
+      "role": "secondary",
+      "statement_sha256": "e8b3df7699408dfe76c2eb2807ff4249365d8d0e8d9983b4d596a06bcb5b91d0",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "partner-transport-and-incidence-noncollapse-under-supplied-endpoints",
+      "role": "secondary",
+      "statement_sha256": "e8b3df7699408dfe76c2eb2807ff4249365d8d0e8d9983b4d596a06bcb5b91d0",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The supplied endpoint function gives the partner and survives label complement. For the declared links the two completion readings have the same noncollapse condition.",
+    "reviewed_statement_sha256": "e8b3df7699408dfe76c2eb2807ff4249365d8d0e8d9983b4d596a06bcb5b91d0",
+    "slug": "partner-transport-and-incidence-noncollapse-under-supplied-endpoints",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Receipt-certified partners and incidence links"
+}

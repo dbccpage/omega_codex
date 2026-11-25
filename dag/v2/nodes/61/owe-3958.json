@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "faa407fdd61203394bb3dab4d9e33f18aa07d12cd415d9c76a995329f3629484",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N9Oq01ToOq04.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_thousand/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3958",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3958",
+  "incoming_edge_ids": [
+    "EDGE::DER-03::motivates_bridge::OWE-3958",
+    "EDGE::DER-16605::extends_to::OWE-3958",
+    "EDGE::OWE-3000::supplies_terms::OWE-3958"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-16605. Recovered claim (low value): list_expansion_requires_target_ne: R a b with a,b in F x0 gives a != b (lean4 has list_expansion_requires_length_two instead) Read in lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N9Oq01ToOq04.lean (sha256 faa407fdd612), OQ-01. A check exists (9_oq01_to_oq04.lean:list_expansion_requires_target_ne) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "53ac8e03bb10bf9ff32833e9707465185f8285f6f20211d08957be743a626556",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "08A02",
+      "key": "relational-structures",
+      "label": "Relational systems, laws of composition",
+      "review_slug": "irreflexive-related-expansion-members-cannot-be-equal",
+      "role": "primary",
+      "statement_sha256": "53ac8e03bb10bf9ff32833e9707465185f8285f6f20211d08957be743a626556",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "irreflexive-related-expansion-members-cannot-be-equal",
+      "role": "secondary",
+      "statement_sha256": "53ac8e03bb10bf9ff32833e9707465185f8285f6f20211d08957be743a626556",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-16605",
+      "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
+      "statement_sha256": "b23a4d4fc3897e8455f129de8bd8bc160e521409ea399a0b84b9498bfabd208f"
+    },
+    "rationale": "The supplied relation on the two list members and irreflexivity force different targets.",
+    "reviewed_statement_sha256": "53ac8e03bb10bf9ff32833e9707465185f8285f6f20211d08957be743a626556",
+    "slug": "irreflexive-related-expansion-members-cannot-be-equal",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "list_expansion_requires_target_ne: R a b with a,b in F x0 gives a != b (lean4 has …"
+}

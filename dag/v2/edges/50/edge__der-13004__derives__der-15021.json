@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-13004::derives::DER-15021",
+  "edge_terms_docs": [],
+  "from_id": "DER-13004",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Imports Reasoning.ReportClosure for row-preserving record growth and duplicate-channel stalls.",
+  "note_sha256": "b648b4e9b7789e9bf04edbeebef7e0881e025c2f39720d36781c2e6f713652ca",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-15021"
+}

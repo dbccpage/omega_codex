@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "d753924747df4cf9d0f3a89d12fe6b686f4f296587f78f3d6ada8c1b20359bfc",
+      "kind": "local_disk",
+      "path": "dag/derivations/06_wdp/notes/wdp_path_sum_extensions.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4050",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4050",
+  "incoming_edge_ids": [
+    "EDGE::DER-345::motivates_bridge::OWE-4050",
+    "EDGE::OWE-3000::supplies_terms::OWE-4050"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Rust: exact phase-exponent counts for every odd period through 37 over all signed endpoint pairs in [-N,N); all 16 two-state sign kernels for permutation/relabelling/gauge Read in dag/derivations/06_wdp/notes/wdp_path_sum_extensions.md (sha256 dbe2943b74d8), last paragraph. The reader could not decide whether a node carries it (DER-345 (statement does not mention the period-37 sweep)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "1ee3271fb3350d0aca4cb7de4f5214fa0c2ab69783754c1e0aa04b91d8d3d9ab",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "11",
+      "key": "number-theory",
+      "label": "Number theory",
+      "review_slug": "bounded-odd-period-phase-count-and-sign-kernel-checks",
+      "role": "primary",
+      "statement_sha256": "1ee3271fb3350d0aca4cb7de4f5214fa0c2ab69783754c1e0aa04b91d8d3d9ab",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "bounded-odd-period-phase-count-and-sign-kernel-checks",
+      "role": "secondary",
+      "statement_sha256": "1ee3271fb3350d0aca4cb7de4f5214fa0c2ab69783754c1e0aa04b91d8d3d9ab",
+      "system": "MSC2020"
+    },
+    {
+      "code": "20",
+      "key": "group-theory",
+      "label": "Group theory and generalizations",
+      "review_slug": "bounded-odd-period-phase-count-and-sign-kernel-checks",
+      "role": "secondary",
+      "statement_sha256": "1ee3271fb3350d0aca4cb7de4f5214fa0c2ab69783754c1e0aa04b91d8d3d9ab",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The reported exact replay covers odd periods through thirty-seven and the stated signed endpoint range. It separately checks all sixteen two-state kernels.",
+    "reviewed_statement_sha256": "1ee3271fb3350d0aca4cb7de4f5214fa0c2ab69783754c1e0aa04b91d8d3d9ab",
+    "slug": "bounded-odd-period-phase-count-and-sign-kernel-checks",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Rust: exact phase-exponent counts for every odd period through 37 over all signed endpoint pairs in …"
+}

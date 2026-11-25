@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9132::derives::DER-9130",
+  "edge_terms_docs": [],
+  "from_id": "DER-9132",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Reuses the separately validated activation numerical helper with the two exact P2 parameter sets; does not invoke a continuous optimizer.",
+  "note_sha256": "b8feec3cf0257618e92d1bb0ee971eb492dad7f2c6b6bd761e86edb18eb20f78",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9130"
+}

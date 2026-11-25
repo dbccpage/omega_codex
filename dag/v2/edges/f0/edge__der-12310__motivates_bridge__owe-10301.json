@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-12310::motivates_bridge::OWE-10301",
+  "edge_terms_docs": [],
+  "from_id": "DER-12310",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "Sylvester mixing admits every rational PSD binary quadratic form; quarter-turn invariance OWE-10301 is an explicit term.",
+  "note_sha256": "5f725bb8b11501f87e266a01dd7e36333ea91a1a72c82f03ff0c00a4247f447d",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10301"
+}

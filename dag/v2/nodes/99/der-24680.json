@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/GradeOne/DiagonalObstructions.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.GradeOne.DiagonalObstructions",
+      "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/DiagonalObstructions.replay-2026-11-24.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "cd9f8d1e54aa952b6710806ddfe31d215db53551bd7e24810561c23bc60c6abb",
+      "theorems": [
+        "boolean_diagonal_obstruction"
+      ]
+    },
+    {
+      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20",
+      "kind": "local_disk",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/Level20AutopoieticCohomology.lean",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "impossibility",
+  "code": "INTAKE-RESULT-4680",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-24680",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-24680"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-24680::extends_to::OWE-4680"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "No Bool b equals !b at the diagonal.",
+  "statement_sha256": "682b9ebcac0808eec364a130ed59688043f90e384bcde1e6f622e356157811d6",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "boolean-negation-has-no-fixed-point",
+      "role": "primary",
+      "statement_sha256": "682b9ebcac0808eec364a130ed59688043f90e384bcde1e6f622e356157811d6",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Either Boolean value differs from its negation.",
+    "reviewed_statement_sha256": "682b9ebcac0808eec364a130ed59688043f90e384bcde1e6f622e356157811d6",
+    "slug": "boolean-negation-has-no-fixed-point",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "No Bool b equals !b at the diagonal"
+}

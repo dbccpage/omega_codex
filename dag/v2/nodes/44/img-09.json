@@ -1,0 +1,83 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "192c2d2cbac79aab2530b4ebe09090af8b923b0a65d5344d03cef677d3407907",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "IMAGINED",
+  "claim_role": "planned-target",
+  "code": "STAGE-12-CONSTRUCTOR-THEORY-AND-THERMODYNAMICS",
+  "defines_terms": [
+    "bath_partition_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "bath_partition_terms"
+  ],
+  "id": "IMG-09",
+  "incoming_edge_ids": [
+    "EDGE::DER-10::extends_to::IMG-09",
+    "EDGE::DER-18::extends_to::IMG-09",
+    "EDGE::DER-62::extends_to::IMG-09",
+    "EDGE::DER-75::extends_to::IMG-09",
+    "EDGE::DER-95::extends_to::IMG-09"
+  ],
+  "layer": "7_IMAGINED_COSMOS_EXTENSION",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N16",
+    "N18",
+    "OQ-03"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Connect the 16/1024 memory retention laws, merger erasure (merger_erases), and strict measure monotonicity (strict_measure_no_return) to finite constructor tasks, admissible vs obstructed transformations, and thermodynamic erasure bounds.",
+  "statement_sha256": "e117d0d0ac802b3ad8e12eea3cd9f67a3c478db1bd1671345765e827a5a40f72",
+  "status_detail": "PLANNED_STAGE",
+  "subjects": [
+    {
+      "code": "82",
+      "key": "statistical-mechanics",
+      "label": "Statistical mechanics, structure of matter",
+      "review_slug": "irreversibility-and-erasure-cost",
+      "role": "primary",
+      "statement_sha256": "e117d0d0ac802b3ad8e12eea3cd9f67a3c478db1bd1671345765e827a5a40f72",
+      "system": "MSC2020"
+    },
+    {
+      "code": "94A",
+      "key": "information-theory",
+      "label": "Communication, information",
+      "review_slug": "irreversibility-and-erasure-cost",
+      "role": "secondary",
+      "statement_sha256": "e117d0d0ac802b3ad8e12eea3cd9f67a3c478db1bd1671345765e827a5a40f72",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68Q45",
+      "key": "finite-state-behavior",
+      "label": "Formal languages and automata",
+      "review_slug": "irreversibility-and-erasure-cost",
+      "role": "secondary",
+      "statement_sha256": "e117d0d0ac802b3ad8e12eea3cd9f67a3c478db1bd1671345765e827a5a40f72",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "Finite retention and merging are intended inputs to an eventual physical erasure bound.",
+    "reviewed_statement_sha256": "e117d0d0ac802b3ad8e12eea3cd9f67a3c478db1bd1671345765e827a5a40f72",
+    "slug": "irreversibility-and-erasure-cost",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Finite Constructor Theory, Irreversibility, and Landauer Erasure Cost"
+}

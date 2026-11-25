@@ -1,0 +1,78 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-3685",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3685",
+  "incoming_edge_ids": [
+    "EDGE::DER-198::motivates_bridge::OWE-3685",
+    "EDGE::DER-33685::extends_to::OWE-3685",
+    "EDGE::OWE-3000::supplies_terms::OWE-3685"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Resolved by DER-33685. The checked closed path of two occupied sites of the square transports the two labels by exchange and forbids any natural section. Two copies with weights +1 and -1 have equal plain and twisted totals for any multiplier on that exchange. Recovered claim (medium value): Countermodel: a declared signed walk list has twisted total equal to plain total at an obstructed member, so equality of totals does not imply a section. Legacy source: research/sign_slice/test_sign_slice.py:test_negative_twisted_equals_total_is_not_sufficient. Listed in the legacy claim map legacy_2026-11-09/L57-research-22.map.json as L57-research-22/ss-sum-blindness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "8cf1c34a3a8fdd631d6e7dbe10b1ae4a779357476ef8795da818fc8d14eb1efe",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18",
+      "key": "category-theory",
+      "label": "Category theory; homological algebra",
+      "review_slug": "signed-walk-total-equality-does-not-supply-natural-section",
+      "role": "primary",
+      "statement_sha256": "8cf1c34a3a8fdd631d6e7dbe10b1ae4a779357476ef8795da818fc8d14eb1efe",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "signed-walk-total-equality-does-not-supply-natural-section",
+      "role": "secondary",
+      "statement_sha256": "8cf1c34a3a8fdd631d6e7dbe10b1ae4a779357476ef8795da818fc8d14eb1efe",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "signed-walk-total-equality-does-not-supply-natural-section",
+      "role": "secondary",
+      "statement_sha256": "8cf1c34a3a8fdd631d6e7dbe10b1ae4a779357476ef8795da818fc8d14eb1efe",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "matching_source": "DER-33685",
+    "rationale": "Inherited subject classification from discharged source DER-33685.",
+    "reviewed_statement_sha256": "8cf1c34a3a8fdd631d6e7dbe10b1ae4a779357476ef8795da818fc8d14eb1efe",
+    "slug": "signed-walk-total-equality-does-not-supply-natural-section",
+    "status": "CURRENT",
+    "topic_review": "identical-claim-text"
+  },
+  "title": "Countermodel: a declared signed walk list has twisted total equal to plain total at an obstructed member, …"
+}

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-118::extends_to::DER-153",
+  "edge_terms_docs": [],
+  "from_id": "DER-118",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "extends_to",
+  "note": "whole-fiber acceptance is the all-along acceptance of the image-descent module on another carrier; cited, not imported",
+  "note_sha256": "764d61cf42067a1ca57d53592fbe43c3aa1ca5cf898fd597e481ab455088597b",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-153"
+}

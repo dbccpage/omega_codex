@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-84::derives::DER-9145",
+  "edge_terms_docs": [],
+  "from_id": "DER-84",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Uses integer capacity conservation and integer polarization.",
+  "note_sha256": "e70aabe75c9c971d47de978a89bba4a12bbc4ff8379102a312dd7334675131f3",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9145"
+}

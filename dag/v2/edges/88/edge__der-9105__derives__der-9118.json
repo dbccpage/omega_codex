@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-9105::derives::DER-9118",
+  "edge_terms_docs": [],
+  "from_id": "DER-9105",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "derives",
+  "note": "Exact source carrier, metric classifiers and source/Omega adapter.",
+  "note_sha256": "eeb1cd9e97a3bf9d5a5be5cf33ab4ab1d52ada5ac6216874772fc37c97fd0271",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "DER-9118"
+}

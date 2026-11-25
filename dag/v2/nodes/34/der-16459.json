@@ -1,0 +1,81 @@
+{
+  "artifacts": [
+    {
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "file": "lean4/Reasoning/ExactMeasurementTables.lean",
+      "kind": "lean_decl",
+      "module": "Reasoning.ExactMeasurementTables",
+      "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ExactMeasurementTables.json",
+      "role": "primary_lean_proof",
+      "source_sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028",
+      "theorems": [
+        "distance_form_pos_form_positive",
+        "distance_form_pos_first_nonpositive",
+        "distance_form_own_neg_first_nonpositive",
+        "distance_form_near_degenerate_first_nonpositive",
+        "distance_form_mut_first_nonpositive"
+      ]
+    },
+    {
+      "content_sha256": "fa3683a9ab2dc09108495c27b95c2676787e9beabdac596f6f4b0ab95d3f7dd0",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/next_50_easy/results.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "DERIVED",
+  "claim_role": "verification",
+  "code": "QUEUE-PROOF-3377",
+  "defines_terms": [],
+  "gate_status": "APPROVED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "DER-16459",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::DER-16459"
+  ],
+  "layer": "5_INTERNAL_METATHEORY",
+  "outgoing_edge_ids": [
+    "EDGE::DER-16459::extends_to::OWE-3377"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "The regular tetrahedron has positive leading Gram minors. The three altered distance tables first fail at minors 2, 3 and 2.",
+  "statement_sha256": "15fe35137bdf3817a1c0de68b9f7f53c187e68393eabd3de73bb91b6250eddf9",
+  "status_detail": "LEAN4_VERIFIED",
+  "subjects": [
+    {
+      "code": "52",
+      "key": "combinatorial-geometry",
+      "label": "Convex and discrete geometry",
+      "review_slug": "tetrahedron-gram-minors-and-controls",
+      "role": "primary",
+      "statement_sha256": "15fe35137bdf3817a1c0de68b9f7f53c187e68393eabd3de73bb91b6250eddf9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "tetrahedron-gram-minors-and-controls",
+      "role": "secondary",
+      "statement_sha256": "15fe35137bdf3817a1c0de68b9f7f53c187e68393eabd3de73bb91b6250eddf9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The tetrahedron and three altered distance tables give the stated leading-minor outcomes.",
+    "reviewed_statement_sha256": "15fe35137bdf3817a1c0de68b9f7f53c187e68393eabd3de73bb91b6250eddf9",
+    "slug": "tetrahedron-gram-minors-and-controls",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Leading Gram minors distinguish the tetrahedral distance fixtures"
+}

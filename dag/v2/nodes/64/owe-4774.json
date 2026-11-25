@@ -1,0 +1,71 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "da3018651c5fa46723651009f3c41fcf7167e1f7554682599db7cb1f7a4f4060",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_16.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-4774",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-4774",
+  "incoming_edge_ids": [
+    "EDGE::OWE-3000::supplies_terms::OWE-4774"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-4774::motivates_bridge::IMG-05"
+  ],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (low value): Ravera counts 2n-1 and (n-1)^2 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_16.md (sha256 da3018651c5f), ravera row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "b1c20ee0aad068bb0425f2132e52a305680c9ab003f5f50fa67c242f2a8a4ad9",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "05C",
+      "key": "graph-theory",
+      "label": "Graph theory",
+      "review_slug": "complete-bipartite-tree-and-cycle-phase-counts",
+      "role": "primary",
+      "statement_sha256": "b1c20ee0aad068bb0425f2132e52a305680c9ab003f5f50fa67c242f2a8a4ad9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "81T13",
+      "key": "gauge-field-theory",
+      "label": "Yang-Mills and other gauge theories in quantum field theory",
+      "review_slug": "complete-bipartite-tree-and-cycle-phase-counts",
+      "role": "secondary",
+      "statement_sha256": "b1c20ee0aad068bb0425f2132e52a305680c9ab003f5f50fa67c242f2a8a4ad9",
+      "system": "MSC2020"
+    },
+    {
+      "code": "05A",
+      "key": "enumeration",
+      "label": "Enumerative combinatorics",
+      "review_slug": "complete-bipartite-tree-and-cycle-phase-counts",
+      "role": "secondary",
+      "statement_sha256": "b1c20ee0aad068bb0425f2132e52a305680c9ab003f5f50fa67c242f2a8a4ad9",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The complete bipartite carrier has 2n vertices and n squared edges. Its tree and independent-cycle counts give the two tested phase formulas.",
+    "reviewed_statement_sha256": "b1c20ee0aad068bb0425f2132e52a305680c9ab003f5f50fa67c242f2a8a4ad9",
+    "slug": "complete-bipartite-tree-and-cycle-phase-counts",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Ravera counts 2n-1 and (n-1)^2"
+}

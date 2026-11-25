@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "15beb4fb1e20b08d6bd11bd3465f6a236ae0c583c1aa1e56b203485a14c8e4e9",
+      "kind": "local_disk",
+      "path": "dag/derivations/FILE_RECEIPTS.tsv",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "78bb299a7fac79a689cd4629dba5da539f894cb00252c65b3e95fede45e1cc79",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_final_grade_one/results.tsv",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "obligation-record",
+  "code": "INTAKE-6396",
+  "defines_terms": [],
+  "gate_status": "LEGACY_UNATTESTED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-6396",
+  "incoming_edge_ids": [
+    "EDGE::DER-36396::extends_to::OWE-6396",
+    "EDGE::OWE-3000::supplies_terms::OWE-6396",
+    "EDGE::TFQ-0608::motivates_bridge::OWE-6396"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Discharged by DER-36396. Recovered claim (low value): T=(2,3,5), s=(1,2,4): composite T12*T01=6 vs direct T02=5, covariant deltas (0,-2,-1), D1D0 s = -1; identity transport deltas (1,2,3) repaired exactly by alpha = -s. Legacy source: workflows/wf20_derivation_loop_with_lift_grants/pilots/relational_spacetime/finite_checks.py:spine. Listed in the legacy claim map legacy_2026-11-10/PFP-55.map.json as PFP-55/po035-spine-fixture; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "c9c7fe60863c43a2cc0ac4c1f8ba7e2a8762331a3a881385fcffe15b522369ce",
+  "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "18G35",
+      "key": "chain-complexes",
+      "label": "Chain complexes (category-theoretic aspects), dg categories",
+      "review_slug": "noncomposing-triangle-transport-and-identity-repair",
+      "role": "primary",
+      "statement_sha256": "c9c7fe60863c43a2cc0ac4c1f8ba7e2a8762331a3a881385fcffe15b522369ce",
+      "system": "MSC2020"
+    },
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "noncomposing-triangle-transport-and-identity-repair",
+      "role": "secondary",
+      "statement_sha256": "c9c7fe60863c43a2cc0ac4c1f8ba7e2a8762331a3a881385fcffe15b522369ce",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "comparison": {
+      "basis": "recorded-discharge",
+      "dag_id": "DER-36396",
+      "edge_note_sha256": "6f9bba8f8598ad773a8feaf71449122878211693bc331b7bcb41c60895a7ef52",
+      "statement_sha256": "0d0008ab408cdd8b7ee1648166ac93012a64d54a81bc2102a08e50bbc6a69fbd"
+    },
+    "rationale": "The given transport has composite coefficient six and direct coefficient five. Its composite differential is minus one on the displayed section. Identity transport makes the repair by the negative section exact.",
+    "reviewed_statement_sha256": "c9c7fe60863c43a2cc0ac4c1f8ba7e2a8762331a3a881385fcffe15b522369ce",
+    "slug": "noncomposing-triangle-transport-and-identity-repair",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "T=(2,3,5), s=(1,2,4): composite T12*T01=6 vs direct T02=5, covariant deltas (0,-2,-1), D1D0 s = -1; …"
+}

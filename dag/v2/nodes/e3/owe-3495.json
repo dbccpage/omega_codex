@@ -1,0 +1,70 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "a5ddf0f51df7eeb7b9729f399596645cef723d15a3ee56fbc0c5f45435180c09",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_09.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "INTAKE-3495",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "recovered_claim_intake_2026_11_16"
+  ],
+  "id": "OWE-3495",
+  "incoming_edge_ids": [
+    "EDGE::DER-202::motivates_bridge::OWE-3495",
+    "EDGE::OWE-3000::supplies_terms::OWE-3495"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "INTAKE-2026-11-16"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "Recovered claim (medium value): Row-implication two-sided certificate over Q (Fredholm alternative: either row in span with coefficients or separating vector) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_09.md (sha256 a5ddf0f51df7), row implication row. The reader could not decide whether a node carries it (DER-202). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement_sha256": "a2692fecc4f7f953b9160680dd6ce93a4fb5b03d3d735c41d68fcaff513b2e42",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [
+    {
+      "code": "15",
+      "key": "linear-algebra",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "review_slug": "rational-row-implication-certificates",
+      "role": "primary",
+      "statement_sha256": "a2692fecc4f7f953b9160680dd6ce93a4fb5b03d3d735c41d68fcaff513b2e42",
+      "system": "MSC2020"
+    },
+    {
+      "code": "03B",
+      "key": "logic",
+      "label": "General logic",
+      "review_slug": "rational-row-implication-certificates",
+      "role": "secondary",
+      "statement_sha256": "a2692fecc4f7f953b9160680dd6ce93a4fb5b03d3d735c41d68fcaff513b2e42",
+      "system": "MSC2020"
+    },
+    {
+      "code": "68V",
+      "key": "formal-verification",
+      "label": "Computer science support for mathematical research and practice",
+      "review_slug": "rational-row-implication-certificates",
+      "role": "secondary",
+      "statement_sha256": "a2692fecc4f7f953b9160680dd6ce93a4fb5b03d3d735c41d68fcaff513b2e42",
+      "system": "MSC2020"
+    }
+  ],
+  "taxonomy_review": {
+    "rationale": "The two alternatives certify either membership in the row span or a vector annihilating the rows and separating the target.",
+    "reviewed_statement_sha256": "a2692fecc4f7f953b9160680dd6ce93a4fb5b03d3d735c41d68fcaff513b2e42",
+    "slug": "rational-row-implication-certificates",
+    "status": "CURRENT",
+    "topic_review": "statement-reviewed"
+  },
+  "title": "Row-implication two-sided certificate over Q (Fredholm alternative: either row in span with coefficients …"
+}
