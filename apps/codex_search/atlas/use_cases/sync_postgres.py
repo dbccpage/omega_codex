@@ -38,6 +38,7 @@ class SyncPostgresUseCase:
         *,
         apply_schema: bool = True,
         include_chunks: bool = False,
+        allow_model_switch: bool = False,
     ) -> Result[dict[str, Any], Refusal]:
         bundle_res = self._reader.validate_bundle(export_dir)
         if bundle_res.is_err:
@@ -46,6 +47,7 @@ class SyncPostgresUseCase:
             bundle_res.unwrap(),
             apply_schema=apply_schema,
             include_chunks=include_chunks,
+            allow_model_switch=allow_model_switch,
         )
 
     def execute_validated(
@@ -54,6 +56,7 @@ class SyncPostgresUseCase:
         *,
         apply_schema: bool = True,
         include_chunks: bool = False,
+        allow_model_switch: bool = False,
     ) -> Result[dict[str, Any], Refusal]:
         summary = bundle.summary
         snap = summary.snapshot_revision.value
@@ -146,8 +149,25 @@ class SyncPostgresUseCase:
                     )
                 )
 
+            existing_models_res = self._pg_sync.get_existing_claim_embedding_models()
+            if existing_models_res.is_err:
+                return Err(existing_models_res.unwrap_err())
+            existing_models = sorted(existing_models_res.unwrap())
+            mismatched_models = [m for m in existing_models if m != embedding_model]
+            if mismatched_models and not allow_model_switch:
+                return Err(
+                    Refusal(
+                        AtlasErrorCode.VALIDATION_ERROR,
+                        f"Existing claim embeddings in PostgreSQL were generated with model(s) {mismatched_models!r}, "
+                        f"cannot mix with requested model {embedding_model!r} without allow_model_switch=True",
+                    )
+                )
+
             ordered_hashes = list(text_by_hash.keys())
-            cached_res = self._pg_sync.fetch_cached_claim_embeddings(ordered_hashes)
+            cached_res = self._pg_sync.fetch_cached_claim_embeddings(
+                ordered_hashes,
+                embedding_model=embedding_model,
+            )
             if cached_res.is_err:
                 return Err(cached_res.unwrap_err())
             vectors_by_hash: dict[str, list[float]] = {
@@ -193,7 +213,9 @@ class SyncPostgresUseCase:
             cards=cards,
             content_hashes_by_claim_id=content_hashes_by_id,
             embeddings_by_claim_id=embeddings_by_claim_id,
+            embedding_model=embedding_model if self._embedder is not None else None,
             chunks=chunks,
+            include_chunks=include_chunks,
         )
         if sync_res.is_err:
             return Err(sync_res.unwrap_err())

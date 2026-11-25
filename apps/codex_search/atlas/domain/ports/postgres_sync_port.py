@@ -33,8 +33,16 @@ class PostgresMemorySyncPort(Protocol):
         """Apply idempotent DDL/RLS/HNSW definitions for omega_memory.*."""
         ...
 
-    def fetch_cached_claim_embeddings(self, content_hashes: list[str]) -> Result[dict[str, list[float]], Refusal]:
-        """Look up existing non-null embeddings keyed by content_sha256."""
+    def get_existing_claim_embedding_models(self) -> Result[list[str], Refusal]:
+        """Return distinct embedding_model labels currently stored on non-null claim embeddings."""
+        ...
+
+    def fetch_cached_claim_embeddings(
+        self,
+        content_hashes: list[str],
+        embedding_model: str,
+    ) -> Result[dict[str, list[float]], Refusal]:
+        """Look up existing non-null embeddings matching both content_sha256 and embedding_model."""
         ...
 
     def sync_snapshot(
@@ -43,7 +51,9 @@ class PostgresMemorySyncPort(Protocol):
         cards: list[dict[str, Any]],
         content_hashes_by_claim_id: dict[str, str],
         embeddings_by_claim_id: dict[str, list[float]],
+        embedding_model: str | None = None,
         chunks: list[dict[str, Any]] | None = None,
+        include_chunks: bool = False,
     ) -> Result[dict[str, Any], Refusal]:
-        """Atomically replace one snapshot in PostgreSQL and return measured counts/sizes."""
+        """Atomically upsert one snapshot in PostgreSQL and return measured counts/sizes."""
         ...

@@ -110,6 +110,11 @@ def build_memory_parser(default_db: Path | None = None) -> argparse.ArgumentPars
         help="384-d embedding provider (default: fastembed)",
     )
     p_pg.add_argument("--embedding-model", default=None, help="Override embedding model identifier")
+    p_pg.add_argument(
+        "--allow-model-switch",
+        action="store_true",
+        help="Permit syncing when PostgreSQL claim_versions already stores vectors from a different embedding model",
+    )
     p_pg.add_argument("--include-chunks", action="store_true", help="Also upload retrieval_chunks rows")
     p_pg.add_argument("--no-apply-schema", action="store_true", help="Skip applying supabase_research_memory_schema.sql")
     return parser
@@ -201,6 +206,7 @@ def run_memory_cli(argv: Sequence[str] | None = None, repo_root: Path | None = N
                 Path(args.export_dir).resolve(),
                 apply_schema=not args.no_apply_schema,
                 include_chunks=args.include_chunks,
+                allow_model_switch=args.allow_model_switch,
             )
         )
     else:
