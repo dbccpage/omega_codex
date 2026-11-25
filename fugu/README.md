@@ -35,9 +35,9 @@ py -3.12 fugu/ask_fugu.py --prompt-file fugu/prompts/prompt_3a.md --name prompt_
 py -3.12 fugu/ask_fugu.py --provider sakana --model fugu-max --effort high --prompt-file fugu/prompts/prompt_1a.md --name prompt_1a_fugu_max
 ```
 
-### 3. Combined PFP Markdown Records (`experiments/pfp_data/`)
+### 3. Combined PFP Markdown Records (`experiments/pfp/pfp_data/`)
 
-Both `symbol_game.py` and `ask_fugu.py` also emit a single combined Markdown file under `experiments/pfp_data/<name>.md` containing `generation_id`, `prompt_id`, declared/executed `operads`, prompt, response, and the complete embedded JSON payload. To rebuild all historical records from `fugu/runs/`, `fugu/prompts/`, and `fugu/responses/`:
+Both `symbol_game.py` and `ask_fugu.py` also emit a single combined Markdown file under `experiments/pfp/pfp_data/<name>.md` containing `generation_id`, `prompt_id`, declared/executed `operads`, prompt, response, and the complete embedded JSON payload. To rebuild all historical records from `fugu/runs/`, `fugu/prompts/`, and `fugu/responses/`:
 
 ```powershell
 py -3.12 fugu/pfp_record_builder.py

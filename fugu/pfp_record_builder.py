@@ -1,4 +1,4 @@
-"""Build single combined Markdown records (prompt, response, operads, JSON) in experiments/pfp_data/."""
+"""Build single combined Markdown records (prompt, response, operads, JSON) in experiments/pfp/pfp_data/."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ import yaml
 
 FUGU_DIR = Path(__file__).resolve().parent
 REPO_ROOT = FUGU_DIR.parent
-DEFAULT_PFP_DATA_DIR = REPO_ROOT / "experiments" / "pfp_data"
+DEFAULT_PFP_DATA_DIR = REPO_ROOT / "experiments" / "pfp" / "pfp_data"
 SCHEMA_VERSION = "fugu.pfp-combined-record.v1"
 
 DIRECT_PROMPT_LINEAGE: dict[str, dict[str, Any]] = {
@@ -102,11 +102,11 @@ def _rel_path(path: Path, repo_root: Path) -> str:
 
 
 def load_packet_index(repo_root: Path = REPO_ROOT) -> dict[str, tuple[str, dict[str, Any]]]:
-    """Load YAML packets from fugu/packets, experiments/pfp_data, and experiments/chalmers/packets indexed by packet_id."""
+    """Load YAML packets from fugu/packets, experiments/pfp/pfp_data, and experiments/chalmers/packets indexed by packet_id."""
     index: dict[str, tuple[str, dict[str, Any]]] = {}
     packet_dirs = (
         repo_root / "fugu" / "packets",
-        repo_root / "experiments" / "pfp_data",
+        repo_root / "experiments" / "pfp" / "pfp_data",
         repo_root / "experiments" / "chalmers" / "packets",
     )
     for directory in packet_dirs:
