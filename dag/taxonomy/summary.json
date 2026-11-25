@@ -1,0 +1,43 @@
+{
+  "dag_sha256_lf": "b16cc879eee5e9495fc7b0fb19ff0dfb88fc7d12e0ccb997ab5a517de207d3f1",
+  "canonical_nodes": 4790,
+  "canonical_edges": 11185,
+  "topic_review": {
+    "identical-claim-text": 335,
+    "reviewed-catalogue-record": 34,
+    "statement-reviewed": 4421
+  },
+  "review_comparison": {
+    "original-host-replay": 36,
+    "priced-obligation-counterexample": 12,
+    "recorded-correction": 2,
+    "recorded-discharge": 674,
+    "shared-lean-declarations": 72
+  },
+  "file_index_by_resolution": {
+    "tracked": 4641
+  },
+  "lean_receipt_source_bindings": {
+    "source-path-and-digest-match": 961
+  },
+  "estate_by_registration": {
+    "atlas-archive/direct-reference": 35,
+    "atlas-archive/no-direct-reference": 8322,
+    "derivations/direct-reference": 2196,
+    "derivations/no-direct-reference": 9027,
+    "education/no-direct-reference": 2564,
+    "experiments/direct-reference": 10,
+    "experiments/no-direct-reference": 1305,
+    "lean/direct-reference": 1223,
+    "lean/no-direct-reference": 3815,
+    "normal-forms/no-direct-reference": 369,
+    "rust/direct-reference": 1151,
+    "rust/no-direct-reference": 4563
+  },
+  "embedded_source_stage_context": {
+    "tfqm": 609
+  },
+  "embedded_source_nodes": {
+    "tfqm": 1026
+  }
+}

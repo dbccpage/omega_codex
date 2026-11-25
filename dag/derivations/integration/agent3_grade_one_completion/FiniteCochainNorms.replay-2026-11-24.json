@@ -1,0 +1,73 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/FiniteCochainNorms.lean",
+  "source_sha256": "8aef594135a9cc0b30edb30a8f8eedcdbad485fef93d8c53028972162a96e694",
+  "direct_imports": {
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpCochains.lean": "ae451509bf440bc42bacb8ae9ffbed80becfc05862f8e1addfd86113ed25bb72",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean": "97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean": "efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT02QuotientNorm.lean": "fe147ec793879e0bf097800d07a051cdf11e9e71fe416810963090fad387a978",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT04ComplementarySlackness.lean": "388f5d2d20c056aff3b1c9c0a1247cfefa588cf3b03a715b153ebed441345a56"
+  },
+  "import_closure": {
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cGeneralCertificate.lean": "525ed2de5d841e32e5e68fbeba4aa2449603b60de6c61b7c02bf99472da098fa",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpCochains.lean": "ae451509bf440bc42bacb8ae9ffbed80becfc05862f8e1addfd86113ed25bb72",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpStrictUniqueness.lean": "97a7667d85d4cde79ae8e31201ece26d70708ae40dd902da7e779cec7b71b40b",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT01Attainment.lean": "efdd6ad20d33bd12c0abc981ac2a52f4487a62d7a9e1c5dc57068aafa5019a8f",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT02QuotientNorm.lean": "fe147ec793879e0bf097800d07a051cdf11e9e71fe416810963090fad387a978",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT03WeakDuality.lean": "e224ec2cbb86e04e5273fe4cc0c878ebc318b0f47bbaca9766db3ef79ace78db",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT04ComplementarySlackness.lean": "388f5d2d20c056aff3b1c9c0a1247cfefa588cf3b03a715b153ebed441345a56"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 11,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "lp_defect_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lp_pow_norm_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "phi_p_3_nonneg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l2sq3_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "potential_v1_le_edge0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "potential_v2_le_edge_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle3_d0_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_norm3_positive_definite": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residual3_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_norm3_eq_cast_laws": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pairing_eq_l1_norm_of_cs": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "71a17e63b16a1acb718e5e35a1569760e7df7eec159784b20a8e89417c6880b9"
+}

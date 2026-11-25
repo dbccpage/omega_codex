@@ -428,7 +428,7 @@ mod tests {
             f(&mut v);
             run(&v.to_string(), &sha, &Baseline::default()).unwrap_err()
         };
-        let e = mutate(&|v| v["schema_version"] = "Tfqm.Contract-score.v0".into());
+        let e = mutate(&|v| v["schema_version"] = "tfqm.contract-score.v0".into());
         assert!(matches!(&e, Violation::Schema { field, .. } if field == "schema_version"), "{e}");
         let e = mutate(&|v| {
             v.as_object_mut().unwrap().remove("artifact");

@@ -49,7 +49,7 @@ const PO_RECEIPTS: [(&str, &str); 28] = [
     ("ProjectionObstruction.Curvature.ReggeBianchi", "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_regge_bianchi_verification.json"),
     ("ProjectionObstruction.Curvature.SU2Curvature", "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_su2_curvature_verification.json"),
     ("ProjectionObstruction.Factorization.EvalAuthFactor", "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_eval_auth_factor_verification.json"),
-    ("ProjectionObstruction.HigherCell.Theorem42Isolation", "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.json"),
+    ("ProjectionObstruction.HigherCell.Theorem42Isolation", "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.replay-2026-11-24.json"),
     ("ProjectionObstruction.DualWitness.GeneralCertificate", "dag/derivations/integration/evidence/lean_receipts/po_dual_witness_general_certificate_verification.json"),
     ("ProjectionObstruction.Curvature.CurvatureCochain", "dag/derivations/integration/evidence/lean_receipts/po_curvature_curvature_cochain_verification.json"),
     ("ProjectionObstruction.DualWitness.CertificateCountermodels", "dag/derivations/integration/evidence/lean_receipts/po_dual_witness_certificate_countermodels_verification.json"),

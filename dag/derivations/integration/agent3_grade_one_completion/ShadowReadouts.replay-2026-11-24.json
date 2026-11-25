@@ -1,0 +1,37 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/ShadowReadouts.lean",
+  "source_sha256": "aafbb3f13e8e1b0f14d27f529b7fc8f194010150d1a3b063c06ed8f6522f366e",
+  "direct_imports": {
+    "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213"
+  },
+  "import_closure": {
+    "lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy/PrimitiveDifference.lean": "051258a23fd26f57d1ed90e0371c73d0a0b4a250b5bcf444db441f9b02b5fd83",
+    "lean4/Tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean": "4dd3e19cb7b846eb0546f780d4ac4308b3d3441ea7ca66e59bbe066ef0e93e9a",
+    "lean4/Tfqm/Imported/LegacyTopLevel/SLevel.lean": "c181725f4ed9b6e95c7716fb39453136894aebce1dcab8072b53fb9d7a794bc4",
+    "lean4/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
+    "lean4/Tfqm/Imported/LegacyTopLevel/TowerZeta.lean": "adada9fbaf4cbe435ed59a56bb44d33fce89b0f5db039217d8528dcff6128005"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "fiber_equivalent_shadow_invariant_iff_laws": [
+      "Quot.sound"
+    ],
+    "injective_encoding_implies_target_image_injective_laws": [
+      "Quot.sound"
+    ],
+    "pair_target_image_injective_iff_joint_laws": [],
+    "target_encoding_preserves_shadow_invariant_laws": [
+      "Quot.sound"
+    ],
+    "nonseparating_bridge_cannot_decode_target_laws": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "71a17e63b16a1acb718e5e35a1569760e7df7eec159784b20a8e89417c6880b9"
+}

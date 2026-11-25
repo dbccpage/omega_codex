@@ -1,0 +1,175 @@
+{
+  "tfqm": [
+    {
+      "stage": "COMPUTATION",
+      "topics": [
+        "automata-and-languages",
+        "computability"
+      ],
+      "rationale": "The source groups languages, computation and complexity."
+    },
+    {
+      "stage": "MUTUALLY_UNBIASED_BASES",
+      "topics": [
+        "quantum-bases",
+        "linear-algebra"
+      ],
+      "rationale": "The stage is the source's mutually unbiased bases programme."
+    },
+    {
+      "stage": "FINITE_QM_STRUCTURE",
+      "topics": [
+        "quantum-theory",
+        "linear-algebra"
+      ],
+      "rationale": "The stage concerns structure in finite quantum models."
+    },
+    {
+      "stage": "FINITE_QM_CORE",
+      "topics": [
+        "quantum-theory"
+      ],
+      "rationale": "The stage houses the core of the finite quantum mechanics programme."
+    },
+    {
+      "stage": "FINITE_QM_DYNAMICS",
+      "topics": [
+        "quantum-theory",
+        "operator-theory"
+      ],
+      "rationale": "The stage groups dynamics on finite quantum models."
+    },
+    {
+      "stage": "FINITE_QM_INFORMATION",
+      "topics": [
+        "quantum-theory",
+        "information-theory"
+      ],
+      "rationale": "The stage addresses information in finite quantum models."
+    },
+    {
+      "stage": "FINITE_HILBERT",
+      "topics": [
+        "functional-analysis",
+        "linear-algebra"
+      ],
+      "rationale": "The stage is organized around finite Hilbert models."
+    },
+    {
+      "stage": "FERMION_SIGN",
+      "topics": [
+        "quantum-theory"
+      ],
+      "rationale": "The stage concerns the fermionic sign convention and its finite models."
+    },
+    {
+      "stage": "MAJORANA",
+      "topics": [
+        "quantum-theory",
+        "clifford-algebra"
+      ],
+      "rationale": "The stage groups Majorana constructions and their representation models."
+    },
+    {
+      "stage": "DRESSING_FIELD",
+      "topics": [
+        "quantum-field-theory",
+        "gauge-field-theory",
+        "graph-theory"
+      ],
+      "rationale": "The source groups gauge dressing field topics here."
+    },
+    {
+      "stage": "FINITE_GAUGE",
+      "topics": [
+        "gauge-field-theory"
+      ],
+      "rationale": "The stage concerns finite gauge models."
+    },
+    {
+      "stage": "FINITE_QED",
+      "topics": [
+        "quantum-electrodynamics",
+        "quantum-field-theory"
+      ],
+      "rationale": "The stage groups the electromagnetic sector and finite QED."
+    },
+    {
+      "stage": "FINITE_ELECTROWEAK",
+      "topics": [
+        "gauge-field-theory",
+        "quantum-field-theory"
+      ],
+      "rationale": "The stage groups finite electroweak work."
+    },
+    {
+      "stage": "FINITE_QCD",
+      "topics": [
+        "quantum-chromodynamics",
+        "gauge-field-theory"
+      ],
+      "rationale": "The stage groups finite strong-interaction models."
+    },
+    {
+      "stage": "FINITE_TOPOLOGICAL",
+      "topics": [
+        "topological-field-theory",
+        "algebraic-topology",
+        "ribbon-categories"
+      ],
+      "rationale": "The stage groups finite topological field models."
+    },
+    {
+      "stage": "FINITE_QG",
+      "topics": [
+        "quantum-gravity"
+      ],
+      "rationale": "The source labels this the finite quantum gravity stage."
+    },
+    {
+      "stage": "LOOP_QUANTUM_GRAVITY",
+      "topics": [
+        "quantum-gravity"
+      ],
+      "rationale": "The source labels this the loop quantum gravity stage."
+    },
+    {
+      "stage": "CAUSAL_QFT",
+      "topics": [
+        "quantum-field-theory"
+      ],
+      "rationale": "The stage groups causal quantum field theory."
+    },
+    {
+      "stage": "ADS_CFT",
+      "topics": [
+        "holography",
+        "quantum-field-theory"
+      ],
+      "rationale": "AdS/CFT supplies the topical context for this stage."
+    },
+    {
+      "stage": "OBSERVER_PRESHEAF",
+      "topics": [
+        "category-theory"
+      ],
+      "rationale": "The source organizes the stage around observer presheaves."
+    },
+    {
+      "stage": "TENSOR_COMPOSITION",
+      "topics": [
+        "linear-algebra",
+        "monoidal-categories"
+      ],
+      "rationale": "The stage groups tensor composition and its structural laws."
+    },
+    {
+      "stage": "L1_TO_L2",
+      "topics": [
+        "functional-analysis",
+        "harmonic-analysis"
+      ],
+      "rationale": "The stage compares the L1 and L2 routes, including Fourier models."
+    }
+  ]
+}

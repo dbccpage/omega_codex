@@ -1,0 +1,25 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/CutFactorization.lean",
+  "source_sha256": "af859746404f1e0c88d4a864c87e1ce9793e92be99f478df33c7e0aef88e4514",
+  "direct_imports": {
+    "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02530DiagonalShortcutRefusal.lean": "d576c11933fa90bd6ea4677648973590848d65d4d2482b7ac80af0c6ad58caa4"
+  },
+  "import_closure": {
+    "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02530DiagonalShortcutRefusal.lean": "d576c11933fa90bd6ea4677648973590848d65d4d2482b7ac80af0c6ad58caa4"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "clean_boundary_factorization_requires_declared_cut": [],
+    "diagonal_shortcut_refuses_clean_boundary_factorization_laws": [],
+    "missing_factorization_data_blocks_clean_boundary_laws": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "71a17e63b16a1acb718e5e35a1569760e7df7eec159784b20a8e89417c6880b9"
+}

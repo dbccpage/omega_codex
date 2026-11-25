@@ -1,0 +1,28 @@
+{
+  "verified": true,
+  "source": "lean4/Research/UnnamedStructure/C3/ApartnessFibres.lean",
+  "source_sha256": "2674cf9517f9bff2a39c0c174b7a75f3e9b47971ad0fac6ec0a918a4c089e77b",
+  "direct_imports": {
+    "lean4/Research/UnnamedStructure/C3/ApartFirst.lean": "c071a27b475c98e4d408503ca11e7c4af79e9c7d1dbb566f5c75d2bfd481a67f"
+  },
+  "import_closure": {
+    "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+    "lean4/Research/UnnamedStructure/C3/ApartFirst.lean": "c071a27b475c98e4d408503ca11e7c4af79e9c7d1dbb566f5c75d2bfd481a67f",
+    "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+    "lean4/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+    "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+    "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+    "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+    "lean4/WitnessedDifference/PointingExtraction.lean": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
+    "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+    "lean4/WitnessedDifference/TwonessSupply.lean": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 1,
+  "allowed_axioms": [],
+  "dependencies": {
+    "cotransitive_pair_can_fail_tightness": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

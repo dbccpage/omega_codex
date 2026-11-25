@@ -1,0 +1,110 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+  "source_sha256": "d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f",
+  "direct_imports": {
+    "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+    "lean4/Tfqm/CoupledRelationalProjectors.lean": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60",
+    "lean4/Reasoning/GradeOne/FiniteGraphs.lean": "61ba750b18bdb2c0742f587a9b36f04015897cd65abe5b7b63babde13f8c18b2"
+  },
+  "import_closure": {
+    "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+    "lean4/Reasoning/GradeOne/FiniteGraphs.lean": "61ba750b18bdb2c0742f587a9b36f04015897cd65abe5b7b63babde13f8c18b2",
+    "lean4/Tfqm/CoupledRelationalProjectors.lean": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 28,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "stage1_survivor_tower_and_retraction_eq": [],
+    "stage3_diamond_coboundary_vs_chord_holonomy_eq": [],
+    "pg_root_coproduct_inert_diamond_and_six_operation_separation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pg_to_sn_and_wdp_route_chain_composition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "l1_to_l2_and_cross_fragment_route_composition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure": [],
+    "l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diamond_trees_and_gradients": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tagged_channels_disjoint": [],
+    "complex_commutant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scalar_commutant": [],
+    "four_reset_dilations": [
+      "propext"
+    ],
+    "gaussian_swap_roots": [],
+    "swap_has_no_ordered_square_root": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gaussian_coordinates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coordinate_inverses": [
+      "Quot.sound"
+    ],
+    "graded_paths": [],
+    "swap_pictures": [
+      "propext"
+    ],
+    "pinching_idempotent": [],
+    "channel_shadows": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "14c69c9a86b49266906f1a75f2f6ba727de2c132f28573ed1aeb8fc8e478a4a2"
+}

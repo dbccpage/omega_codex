@@ -35,7 +35,7 @@ const MAP: [(&str, &str); 15] = [
 /// number keeps its title and takes the new number: `003_representation_…`
 /// is `090_representation_…` on disk, not `090_003_representation_…`.
 const LGGR_PAPERS: &[(&str, &str)] = &[
-    ("LggrIEvaluatedPathKernels", "010_lggr_i_evaluated_path_kernels"),
+    ("lggr_i_evaluated_path_kernels", "010_lggr_i_evaluated_path_kernels"),
     ("lggr_ii_organizational_gluing", "020_lggr_ii_organizational_gluing"),
     ("lggr_iii_epk_gtla_overlay", "030_lggr_iii_epk_gtla_overlay"),
     ("lggr_iv_finite_presentations_completion_relative", "040_lggr_iv_finite_presentations_completion_relative"),
@@ -108,6 +108,9 @@ fn unmap_paper(p: &str) -> Option<String> {
 /// Original LGGR path -> Omega Codex path.
 pub fn map(p: &str) -> String {
     if p.ends_with(".lean") {
+        if let Some(tail) = p.strip_prefix("dag/derivations/11_archive_papers/volume_i/") {
+            return format!("lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/{tail}");
+        }
         if let Some(source) = p.strip_prefix("dag/derivations/") {
             return format!("lean4/DerivationSources/Lggr/{source}");
         }
@@ -120,6 +123,9 @@ pub fn map(p: &str) -> String {
 
 /// Omega Codex path -> original LGGR path (longest Omega prefix first).
 pub fn unmap(p: &str) -> String {
+    if let Some(tail) = p.strip_prefix("lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/") {
+        return format!("dag/derivations/11_archive_papers/volume_i/{tail}");
+    }
     if let Some(source) = p.strip_prefix("lean4/DerivationSources/Lggr/") {
         return format!("dag/derivations/{source}");
     }

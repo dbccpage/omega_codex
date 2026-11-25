@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/FiniteAlgebra.lean",
+  "source_sha256": "f51a3d4ad4cc949c50dd8df0e5d0cab52fcfe229cac39151043d848b4dc2dd04",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "pinched_trace": [],
+    "second_order_product": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pauli_ground": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "f1810885b934686f572102009f9075e655eda68de0a1c92ac130e21dbe6a59a0"
+}
