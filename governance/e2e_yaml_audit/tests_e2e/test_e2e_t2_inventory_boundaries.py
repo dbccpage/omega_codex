@@ -87,7 +87,7 @@ def test_t2_f1_live_code_walk_excludes_pycache_matches_git_5919(
     code_git_files: list[str],
 ) -> None:
     rel_files, dir_count = code_walk
-    assert len(rel_files) == 5714
+    assert len(rel_files) == 5720
     assert dir_count == 517
     git_stripped = sorted(p[len("code/") :] for p in code_git_files)
     assert rel_files == git_stripped, "Non-build os.walk(code/) diverged from git ls-files -- code/"

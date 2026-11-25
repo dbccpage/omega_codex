@@ -80,10 +80,10 @@ _DISPOSITION_ALIASES: dict[str, str] = {
 }
 
 EXPECTED_DAG_COUNTS: dict[str, int] = {
-    "nodes": 4790,
-    "edges": 11185,
-    "lean_modules": 961,
-    "lean_theorems": 23391,
+    "nodes": 4796,
+    "edges": 11216,
+    "lean_modules": 967,
+    "lean_theorems": 23520,
     "terms_catalog": 116,
     "codex_spine_rungs": 7,
     "codex_spine_bands": 7,
@@ -490,9 +490,13 @@ def validate_dag_protected_files_intact(repo_root: Path) -> list[str]:
         except UnicodeDecodeError as exc:
             errors.append(f"dag/README.md invalid UTF-8: {exc}")
         else:
+            expected_nodes = EXPECTED_DAG_COUNTS["nodes"]
+            nodes_str = str(expected_nodes)
+            nodes_comma = f"{expected_nodes:,}"
+            nodes_pattern = rf"(?<!\d)(?:{re.escape(nodes_str)}|{re.escape(nodes_comma)})(?!\d)"
             if not readme_text.strip():
                 errors.append("dag/README.md is empty")
-            elif re.search(r"(?<!\d)4,?790(?!\d)", readme_text) is None:
-                errors.append("dag/README.md missing 4,790 node reference")
+            elif re.search(nodes_pattern, readme_text) is None:
+                errors.append(f"dag/README.md missing {nodes_comma} node reference")
 
     return errors
