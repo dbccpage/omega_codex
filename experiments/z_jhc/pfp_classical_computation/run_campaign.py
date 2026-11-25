@@ -4,7 +4,7 @@ Runs Wave 1 (cheap mining on calibration_public + adversarial refusal),
 Wave 2 (Seam 2 logit_bias + WF55 held-out paired baseline vs immunized operad),
 and Wave 3 (Frontier diversity synthesis + Astra P4_CHALLENGE + live Lean synthesis).
 
-AuthorityEffect: None. Hard OpenAI budget cap $4.00 USD (`4_000_000` micro-USD), max_retries=0.
+AuthorityEffect: None. $4.00 USD (`4_000_000` micro-USD) pre-dispatch spending threshold (with reservation bounds where supported), max_retries=0.
 """
 
 from __future__ import annotations
