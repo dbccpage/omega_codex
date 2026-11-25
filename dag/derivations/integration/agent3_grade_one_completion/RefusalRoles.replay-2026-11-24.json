@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/RefusalRoles.lean",
+  "source_sha256": "7d7becebc10f9efea80900345ed32581f4f1f847a671d3fe7bae1060b2497040",
+  "direct_imports": {
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityResidual.lean": "26bcff6ac6fb89fea8200b0e9746dce17916397c06bfe70c6f4fda7499aee278",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/ExceptionPipeline.lean": "cb20e651af664734d842b8b2e2d3ccf543423a96e2efa91cf4bb37c622a9b5e0"
+  },
+  "import_closure": {
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityResidual.lean": "26bcff6ac6fb89fea8200b0e9746dce17916397c06bfe70c6f4fda7499aee278",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/ExceptionPipeline.lean": "cb20e651af664734d842b8b2e2d3ccf543423a96e2efa91cf4bb37c622a9b5e0"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "non_exact_residual_not_resolved_laws": [],
+    "authority_not_residual_laws": [
+      "propext"
+    ],
+    "residual_output_not_auth_laws": [],
+    "unreplayed_token_invalid": [],
+    "bindR_refusal_left_zero": [],
+    "pipeline5_obstruction_refusal_propagates_laws": [],
+    "bind_pure_laws": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "71a17e63b16a1acb718e5e35a1569760e7df7eec159784b20a8e89417c6880b9"
+}

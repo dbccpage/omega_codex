@@ -1,5 +1,7 @@
 # Omega Codex Derivation DAG (`dag/derivation_dag.json`)
 
+The [DAG subject taxonomy](taxonomy/README.md) links canonical IDs with standard subject labels and the registered derivation, Lean, and Rust files.
+
 Find a derivation, its evidence, or an earlier filename in the [DAG file index](../atlas/derivation_files.html). The [relocation table](derivation_layout.tsv) records the original Git blob for each moved file. The [layout notes](evidence_relocation.md) explain how to replay a historical package.
 
 This directory contains the machine-auditable directed acyclic graph ([`derivation_dag.json`](derivation_dag.json)) recording the initial mark `<>` with R1 led by the supplied U0 orbit and the oriented floor kept for comparison. It classifies each derivation step, admission boundary, and downstream target in the `omega_codex` program into three epistemic buckets:

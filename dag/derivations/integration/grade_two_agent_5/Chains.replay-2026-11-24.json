@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeTwo/Chains.lean",
+  "source_sha256": "2f08343670c3177cab05b572a4ecdf96be8c309dc1648ff84bd4b6897fc80562",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "lift_filling": [
+      "propext"
+    ],
+    "obstruction_pairing": [
+      "propext"
+    ],
+    "transport_obstruction": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "282f5440a00b925bf325239ef0666e2e06c56ffa4f39b89d296aa11bd9adccde"
+}

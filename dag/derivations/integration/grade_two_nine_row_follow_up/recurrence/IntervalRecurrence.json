@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
-  "source_sha256": "057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64",
+  "source_sha256": "510a244a1fe8410493c1ee25d9bc9d71be5272344d0264ebcb3c17a67e9e508b",
   "direct_imports": {
     "lean4/Reasoning/GradeTwo/EndpointCoverage.lean": "c2e5e480f486fe9ee6da6f653dc131b0c9e471d578963e6955d1b2d274ac2098"
   },

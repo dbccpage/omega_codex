@@ -1,0 +1,53 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/ConstructiveBounds.lean",
+  "source_sha256": "4a3bd77b33c91d5792f5076044efd6fa2042f9e9fd49af0737eb60df532c5d82",
+  "direct_imports": {
+    "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Level17HodgeDecomposition.lean": "6fe043d3096d4b03b5bcb575feb37dd7cd4d4898f7799d7205bdef1fb7aafcb7",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpDuality.lean": "8d394dec235cb6b21c34720f4422ddd6c4cf95b8d48dbcfdbb49c5c4377a029b"
+  },
+  "import_closure": {
+    "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Level17HodgeDecomposition.lean": "6fe043d3096d4b03b5bcb575feb37dd7cd4d4898f7799d7205bdef1fb7aafcb7",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cGeneralCertificate.lean": "525ed2de5d841e32e5e68fbeba4aa2449603b60de6c61b7c02bf99472da098fa",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpCochains.lean": "ae451509bf440bc42bacb8ae9ffbed80becfc05862f8e1addfd86113ed25bb72",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cLpDuality.lean": "8d394dec235cb6b21c34720f4422ddd6c4cf95b8d48dbcfdbb49c5c4377a029b",
+    "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT03WeakDuality.lean": "e224ec2cbb86e04e5273fe4cc0c878ebc318b0f47bbaca9766db3ef79ace78db"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 7,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "harmonic_coboundary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_slice_gate": [
+      "propext"
+    ],
+    "exchange_and_gate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dirac_and_commutant": [
+      "propext"
+    ],
+    "three_sector_bound": [
+      "propext"
+    ],
+    "edgewise_additivity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "circulation": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "71a17e63b16a1acb718e5e35a1569760e7df7eec159784b20a8e89417c6880b9"
+}

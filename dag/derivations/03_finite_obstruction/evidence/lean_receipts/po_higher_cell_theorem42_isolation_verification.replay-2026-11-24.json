@@ -1,0 +1,29 @@
+{
+  "verified": true,
+  "source": "lean4/ProjectionObstruction/HigherCell/Theorem42Isolation.lean",
+  "source_sha256": "cbef1f6519a69bd15deadbb43288ad33721f5bad26cf91e86619555a86f8982a",
+  "direct_imports": {
+    "lean4/ProjectionObstruction/HigherCell/Core.lean": "c11bec912d9119fa5df15d96159249d1b9fb403885b69a396cf9a02caff5daf4",
+    "lean4/ProjectionObstruction/HigherCell/Theorem41Idempotence.lean": "ca167cf8a07c5785ecb631cd793f90bd642f6bfc32b1cfdfe2a11ef02e0608c5"
+  },
+  "import_closure": {
+    "lean4/ProjectionObstruction/HigherCell/Core.lean": "c11bec912d9119fa5df15d96159249d1b9fb403885b69a396cf9a02caff5daf4",
+    "lean4/ProjectionObstruction/HigherCell/Theorem41Idempotence.lean": "ca167cf8a07c5785ecb631cd793f90bd642f6bfc32b1cfdfe2a11ef02e0608c5"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sumTangent_iota_ge": [],
+    "sumTangent_iota_lt": [],
+    "theorem42_P_sigma_one_local": [],
+    "theorem42_one_local_isolation": [],
+    "theorem42_tangent_isolation": [],
+    "theorem42_tangent_fixed": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

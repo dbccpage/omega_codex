@@ -1,5 +1,5 @@
 //! A typed view of one `*.contract.score.yaml` companion (schema
-//! `Tfqm.Contract-score.v1`, stored as JSON): which bytes it binds, what it
+//! `tfqm.contract-score.v1`, stored as JSON): which bytes it binds, what it
 //! claims, and the current score record.
 //!
 //! Parsing is lenient on purpose: a missing or mistyped field is kept as
@@ -229,7 +229,7 @@ pub(crate) mod tests {
         };
         let (c, s) = (entry(&contract), entry(&score));
         json!({
-            "schema_version": "Tfqm.Contract-score.v1",
+            "schema_version": "tfqm.contract-score.v1",
             "artifact": path,
             "contract": contract,
             "current_contract": c["sha256"],
@@ -286,7 +286,7 @@ pub(crate) mod tests {
 
     #[test]
     fn legacy_subject_layout_and_missing_pieces() {
-        let text = json!({"schema_version": "Tfqm.Contract-score.v1", "contract": {"subject": "lean4/A.lean", "source_sha256": "b", "claim": "urn:c"}}).to_string();
+        let text = json!({"schema_version": "tfqm.contract-score.v1", "contract": {"subject": "lean4/A.lean", "source_sha256": "b", "claim": "urn:c"}}).to_string();
         let d = ContractDescriptor::parse("lean4/A.contract.score.yaml", &text).unwrap();
         assert_eq!(d.artifact_path.as_deref(), Some("lean4/A.lean"));
         assert_eq!(d.artifact_sha256.as_deref(), Some("b"));

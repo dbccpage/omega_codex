@@ -34,7 +34,7 @@ const RAW_PINS:&[(&str,&str)]=&[
     ("atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean","a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811"),
     ("atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean","a5a0df55f51e4886a03d7039a09df6bdd23e756f90f83b8b675069b56d142eb4"),
 ];
-const SOURCE_ORDER:&[&str]=&["01_local_green_counterexample","02_delta_partition","07_dashboard_insufficiency","09_defect_class_normal_forms","10_egd_zero_gate","11_egd_decomposition","12_signed_defect_balance","13_two_rate_dashboard_insufficiency","14_defect_moment_reconstruction","15_ngd_exposure_decomposition","PrimitiveDifference","08_primitive_difference_bridge","16_diagnostic_quotient_sufficiency","17_defect_packet_non_sufficiency","22_detector_adequacy"];
+const SOURCE_ORDER:&[&str]=&["01_local_green_counterexample","02_delta_partition","07_dashboard_insufficiency","09_defect_class_normal_forms","10_egd_zero_gate","11_egd_decomposition","12_signed_defect_balance","13_two_rate_dashboard_insufficiency","14_defect_moment_reconstruction","15_ngd_exposure_decomposition","primitive_difference","08_primitive_difference_bridge","16_diagnostic_quotient_sufficiency","17_defect_packet_non_sufficiency","22_detector_adequacy"];
 fn raw_pins_match_archive() {
     assert_eq!(RAW_PINS.len(), SOURCE_ORDER.len());
     for ((path, _), name) in RAW_PINS.iter().zip(SOURCE_ORDER) {
