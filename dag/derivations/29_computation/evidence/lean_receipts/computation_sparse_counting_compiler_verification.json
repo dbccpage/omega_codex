@@ -1,14 +1,14 @@
 {
   "verified": true,
   "source": "lean4/Computation/SparseCountingCompiler.lean",
-  "source_sha256": "3336ac7ed18c81449f910b9b9f31f988917105dd2b2a2304abc05fa7a42bc683",
+  "source_sha256": "2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8",
   "direct_imports": {
     "lean4/Computation/LinearMachineCompiler.lean": "ee6115cb0c98377da41e78c64851cf686bd3eb5161c353de9eaafc9c96e443d5",
-    "lean4/Computation/ErasureCountingAndBarriers.lean": "7ad595c9da2a07b80d9181aa61c380345493215a934bb95aecbe9e218e490848"
+    "lean4/Computation/ErasureCountingAndBarriers.lean": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee"
   },
   "import_closure": {
     "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
-    "lean4/Computation/ErasureCountingAndBarriers.lean": "7ad595c9da2a07b80d9181aa61c380345493215a934bb95aecbe9e218e490848",
+    "lean4/Computation/ErasureCountingAndBarriers.lean": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee",
     "lean4/Computation/LinearMachineCompiler.lean": "ee6115cb0c98377da41e78c64851cf686bd3eb5161c353de9eaafc9c96e443d5",
     "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
     "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",

@@ -15,8 +15,8 @@ registered under `DER-44991`:
      (`x_or_y_three_models_unpinned_impossible`).
    - Uniform max-width `FinLinWire` (`LinearMachineCompiler`) allocates `M` flags per clause and
      leaves `U = Σ_c (M - |c|)` unconstrained flags on uneven clauses, multiplying satisfiable
-     counts by `2^U` (`finLinWire_unused_flag_doubles_witness`: `(x ∨ y) ∧ x` has `#F = 2`,
-     `4` constrained pole-paired assignments, and `8 = 2^1 · 4` `FinLinWire` models).
+     counts by `2^U` (`finLinWire_unused_flag_doubles_witness`: `(y ∨ ¬x) ∧ x` has `#F = 1`,
+     `2` constrained pole-paired assignments, and `4 = 2^1 · 2` padded `FinLinWire` models).
 2. **Clause-Sized Deterministic Signed NAE-3 Translation (`SparseWire`, `U = 0`):**
    - Dependent wire carrier `SparseWire V f` allocates `.flag cIdx (s : Fin (f.get cIdx).length)`
      (`0` unused flags) and translates each clause via deterministic `relOr3` `detGateClauses`

@@ -8,7 +8,7 @@
   "import_closure": {
     "lean4/Computation/CostModelIndependence.lean": "ad74e7d71fcfef5a54151bce2e4a0f70a1037b8ab5ea52e7285ece9c654576f2",
     "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
-    "lean4/Computation/ErasureCountingAndBarriers.lean": "7ad595c9da2a07b80d9181aa61c380345493215a934bb95aecbe9e218e490848",
+    "lean4/Computation/ErasureCountingAndBarriers.lean": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee",
     "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
     "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
     "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",

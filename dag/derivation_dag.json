@@ -174332,7 +174332,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Global Pole-Flip Involution, Sign Cancellation, and Modular Counting Blindness",
-      "statement": "In lean4/Computation/ErasureCountingAndBarriers.lean (core-only Lean 4.33.0, 17 public theorems, 2 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): global pole negation flipVec is a fixed-point-free involution preserving AllMixed, yielding totalCountHead = 2 * halfCount, vanishing signed sums via DER-12901, mod-2 and sealed-interior mod-5 blindness countermodels, and fano_unsealed_interior_breaks_mod5 showing that touching an interior port breaks mod-5 divisibility (7-report halfCount = 4 and 14-vertex strictly linear halfCount = 1). Scope: finite symmetry/modular barriers without settling OWE-51.",
+      "statement": "In lean4/Computation/ErasureCountingAndBarriers.lean (core-only Lean 4.33.0, 17 public theorems, 2 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): global pole negation flipVec is a fixed-point-free involution preserving AllMixed, yielding totalCountHead = 2 * halfCount, vanishing signed sums via DER-12901, mod-2 and sealed-interior mod-5 blindness countermodels, and fano_unsealed_interior_breaks_mod5 showing that touching an interior port can break mod-5 divisibility (7-report halfCount = 4 and 14-vertex strictly linear halfCount = 1). Scope: finite symmetry/modular barriers without settling OWE-51.",
       "research_map_refs": [
         "N01",
         "N21"

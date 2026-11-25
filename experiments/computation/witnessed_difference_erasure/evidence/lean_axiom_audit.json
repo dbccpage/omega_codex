@@ -222,7 +222,7 @@
     },
     "Computation.ErasureCountingAndBarriers": {
       "source": "lean4/Computation/ErasureCountingAndBarriers.lean",
-      "source_sha256": "7ad595c9da2a07b80d9181aa61c380345493215a934bb95aecbe9e218e490848",
+      "source_sha256": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee",
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_erasure_counting_and_barriers_verification.json",
       "theorems_checked": 17,
       "all_theorems_in_receipt": 21,
@@ -1609,7 +1609,7 @@
     },
     "Computation.SparseCountingCompiler": {
       "source": "lean4/Computation/SparseCountingCompiler.lean",
-      "source_sha256": "3336ac7ed18c81449f910b9b9f31f988917105dd2b2a2304abc05fa7a42bc683",
+      "source_sha256": "2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8",
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_sparse_counting_compiler_verification.json",
       "theorems_checked": 41,
       "all_theorems_in_receipt": 63,

@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/Computation/ErasureCountingAndBarriers.lean",
-  "source_sha256": "7ad595c9da2a07b80d9181aa61c380345493215a934bb95aecbe9e218e490848",
+  "source_sha256": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee",
   "direct_imports": {
     "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
     "lean4/Computation/SignCancellation.lean": "3002ebff591d12a79faa1793434f0e4a9623ebb820b46dde5fe396a174871b6c"
