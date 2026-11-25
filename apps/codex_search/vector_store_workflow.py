@@ -374,7 +374,7 @@ def _discover_account_stores(client: OpenAI, cfg: dict[str, Any]) -> dict[str, A
     remote_stores = list(client.vector_stores.list(limit=50))
     added = False
     for vs in sorted(remote_stores, key=lambda s: s.created_at):
-        if vs.name and vs.name.startswith("anomalon_vec_store_") and vs.id not in known_ids:
+        if vs.name and re.fullmatch(r"anomalon_vec_store_\d+", vs.name) and vs.id not in known_ids:
             cfg["stores"].append({"id": vs.id, "name": vs.name, "role": "overflow"})
             known_ids.add(vs.id)
             added = True
@@ -390,7 +390,12 @@ def _get_store_live_count(client: OpenAI, store_id: str) -> tuple[Any, int]:
 
 
 def _create_next_store(client: OpenAI, cfg: dict[str, Any]) -> str:
-    idx = len(cfg["stores"]) + 1
+    numbered_indices = [
+        int(match.group(1))
+        for s in cfg.get("stores", [])
+        if (match := re.fullmatch(r"anomalon_vec_store_(\d+)", str(s.get("name", ""))))
+    ]
+    idx = max(numbered_indices, default=0) + 1
     name = f"anomalon_vec_store_{idx:03d}"
     vs = _with_retry(lambda: client.vector_stores.create(name=name), f"create store {name}")
     cfg["stores"].append({"id": vs.id, "name": vs.name or name, "role": "overflow"})
@@ -1270,8 +1275,11 @@ def cmd_catalog(_args: argparse.Namespace) -> int:
     for r in rows:
         grouped[(r["store_id"], r["store_name"], r["corpus"], r["section"])].append(r)
 
+    store_label = " + ".join(
+        f"`{st.get('name') or st['id']}`" for st in inv.get("stores", [])
+    ) or "`none`"
     md_lines = [
-        "# OpenAI Vector Store Document Index (`anomalon_vec_store_001` + `anomalon_vec_store_002`)",
+        f"# OpenAI Vector Store Document Index ({store_label})",
         "",
         f"- **Inventory Snapshot:** `{inv.get('generated_at', '')}`",
         f"- **Total Indexed Documents:** `{len(rows)}`",
