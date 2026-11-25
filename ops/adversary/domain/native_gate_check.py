@@ -10,8 +10,6 @@ from __future__ import annotations
 import base64
 import hashlib
 import json
-import math
-from decimal import Decimal
 from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, JsonValue, model_serializer, model_validator
@@ -192,7 +190,7 @@ def _response_status(response: dict) -> str:
 
 
 def decode_native_json(raw):
-    """Reject ambiguous or nonfinite retained native/witness JSON."""
+    """Reject ambiguous retained native JSON, including every non-integer number token."""
     def unique(pairs):
         result = {}
         for key, value in pairs:
@@ -201,15 +199,10 @@ def decode_native_json(raw):
             result[key] = value
         return result
 
-    def finite(value):
-        parsed = float(value)
-        if not math.isfinite(parsed):
-            raise ValueError("NATIVE_GATE_RAW_NONFINITE")
-        if Decimal(value) != Decimal(str(parsed)):
-            raise ValueError("NATIVE_GATE_JSON_DECIMAL_PRECISION_LOSS")
-        return parsed
+    def refuse_non_integer(_value):
+        raise ValueError("NATIVE_GATE_RAW_NON_INTEGER")
 
-    return json.loads(raw, object_pairs_hook=unique, parse_float=finite,
+    return json.loads(raw, object_pairs_hook=unique, parse_float=refuse_non_integer,
         parse_constant=lambda token: (_ for _ in ()).throw(ValueError(token)))
 
 

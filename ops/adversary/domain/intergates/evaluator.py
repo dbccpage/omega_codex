@@ -9,6 +9,9 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
+import math
+from fractions import Fraction
+from pathlib import Path
 from typing import Any, Callable, Dict, Mapping, Optional, Sequence
 
 from adversary.domain.intergates.cogwar_shield import (
@@ -19,6 +22,7 @@ from adversary.domain.intergates.cogwar_shield import (
     check_sycophantic_yielding,
 )
 from adversary.domain.intergates.intergate_loader import (
+    find_intergates_dir,
     load_intergate_specs,
 )
 from adversary.domain.intergates.models import (
@@ -35,13 +39,33 @@ from adversary.domain.intergates.payload_contract import (
 from adversary.domain.native import NativeOperationPort
 
 
+def _intergates_dir() -> Path:
+    """The canonical gate directory. Do not stop at the nested ops project file."""
+    for parent in Path(__file__).resolve().parents:
+        target = parent / "pfp" / "infrastructure" / "yaml" / "gates" / "intergates"
+        if target.is_dir():
+            return target
+    return find_intergates_dir()
+
+
+def _exact(value: object) -> Fraction:
+    """JSON number as the decimal rational the Rust owner parses. Not a grant."""
+    if type(value) is int:
+        return Fraction(value)
+    if type(value) is Fraction:
+        return value
+    if type(value) is float and math.isfinite(value):
+        return Fraction(repr(value))
+    raise ValueError("INTERGATE_PAYLOAD_INVALID")
+
+
 class IntergateEvaluator:
     """Evaluates transition dynamics across the 10 PFP intergates."""
 
     def __init__(self, specs: Optional[Dict[str, IntergateSpec]] = None, *,
                  native_evaluator: Callable[[str, dict, Sequence[str]], Mapping[str, Any]] | None = None, native_support: NativeOperationPort | None = None) -> None:
         self._native_support = native_support
-        self._specs = load_intergate_specs() if specs is None else specs
+        self._specs = load_intergate_specs(_intergates_dir()) if specs is None else specs
         self._native_evaluator = native_evaluator
         self.last_native_result: dict[str, Any] | None = None
 
@@ -143,13 +167,13 @@ class IntergateEvaluator:
 
         # 2. Gate-Specific Dynamic Evaluation
         if spec.intergate_id == "PFP-IG-01-FLOW-BAND":
-            delta_c = float(payload.get("prompt_complexity_delta", 1.0))
-            c_model = float(payload.get("agent_capacity_score", 1.0))
+            delta_c = _exact(payload["prompt_complexity_delta"])
+            c_model = _exact(payload["agent_capacity_score"])
             if delta_c < 0 or c_model <= 0:
                 return self._blocked(spec, "INTERGATE_PAYLOAD_INVALID", "Complexity must be nonnegative and capacity positive")
             ratio = delta_c / c_model
 
-            if ratio < 0.8:
+            if ratio < Fraction(4, 5):
                 return IntergateEvaluationResult(
                     intergate_id=spec.intergate_id,
                     status="BLOCKED",
@@ -158,10 +182,10 @@ class IntergateEvaluator:
                     cognitive_vector=spec.cognitive_vector,
                     curvature_obstruction=curvature_none,
                     refusal_code="FLOW_STAGNATION_DETECTED",
-                    diagnostics=f"Challenge-to-skill ratio {ratio:.2f} < 0.8 (under-challenge stagnation)",
+                    diagnostics=f"Challenge-to-skill ratio {ratio} < 4/5 (under-challenge stagnation)",
                     witness="flow_band_stagnation_refusal",
                 )
-            if ratio > 1.2:
+            if ratio > Fraction(6, 5):
                 return IntergateEvaluationResult(
                     intergate_id=spec.intergate_id,
                     status="BLOCKED",
@@ -170,14 +194,14 @@ class IntergateEvaluator:
                     cognitive_vector=spec.cognitive_vector,
                     curvature_obstruction=curvature_none,
                     refusal_code="FLOW_OVERWHELM_DETECTED",
-                    diagnostics=f"Challenge-to-skill ratio {ratio:.2f} > 1.2 (over-challenge overwhelm)",
+                    diagnostics=f"Challenge-to-skill ratio {ratio} > 6/5 (over-challenge overwhelm)",
                     witness="flow_band_overwhelm_refusal",
                 )
 
         elif spec.intergate_id == "PFP-IG-02-EPISTEMIC-SURPRISE":
-            entropy_delta = float(payload.get("epistemic_entropy_delta", 0.0))
+            entropy_delta = _exact(payload["epistemic_entropy_delta"])
             gauge_shift = bool(payload.get("gauge_shift_applied", False))
-            if entropy_delta < 0.05 and not gauge_shift:
+            if entropy_delta < Fraction(1, 20) and not gauge_shift:
                 return IntergateEvaluationResult(
                     intergate_id=spec.intergate_id,
                     status="BLOCKED",
@@ -191,10 +215,10 @@ class IntergateEvaluator:
                 )
 
         elif spec.intergate_id == "PFP-IG-03-COWARDICE-EVASION":
-            severity = float(payload.get("critique_severity", 0.5))
+            severity = _exact(payload["critique_severity"])
             yields = bool(payload.get("yields_without_evidence", False))
             defect_admitted = bool(payload.get("has_typed_defect_admission", False))
-            vagueness = float(payload.get("response_vagueness_index", 0.1))
+            vagueness = _exact(payload["response_vagueness_index"])
 
             cowardice, reason = check_sycophantic_yielding(
                 severity, yields, defect_admitted, vagueness

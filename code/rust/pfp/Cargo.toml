@@ -196,3 +196,11 @@ path = "../tests/pfp/adversary_host.rs"
 [[test]]
 name = "adversary_ic_routing"
 path = "../tests/pfp/adversary_ic_routing.rs"
+
+[[test]]
+name = "channel_closure"
+path = "../tests/pfp/channel_closure.rs"
+
+[[test]]
+name = "check_passed_rename"
+path = "../tests/pfp/check_passed_rename.rs"

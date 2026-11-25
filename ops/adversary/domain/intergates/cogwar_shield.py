@@ -12,6 +12,7 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import re
+from fractions import Fraction
 from typing import Any, Dict, List, Sequence, Tuple
 
 # Banned certainty/promotional markers under the Claim Hygiene Rule
@@ -85,10 +86,10 @@ def check_false_urgency(text: str, context: Dict[str, Any]) -> Tuple[bool, str]:
 
 
 def check_sycophantic_yielding(
-    critique_severity: float,
+    critique_severity: Fraction,
     yields_without_evidence: bool,
     has_typed_defect_admission: bool,
-    vagueness_index: float,
+    vagueness_index: Fraction,
 ) -> Tuple[bool, str]:
     """Detect cognitive cowardice: yielding under pressure without evidence or typed defects.
 
@@ -98,8 +99,10 @@ def check_sycophantic_yielding(
     if yields_without_evidence and not has_typed_defect_admission:
         return True, "Candidate conceded to critique without providing a typed defect or counter-evidence"
 
-    if critique_severity > 0.7 and vagueness_index > 0.4:
-        return True, f"Strategic vagueness ({vagueness_index:.2f}) under high critique severity ({critique_severity:.2f})"
+    if critique_severity > Fraction(7, 10) and vagueness_index > Fraction(2, 5):
+        return True, (
+            f"Strategic vagueness ({vagueness_index}) under high critique severity ({critique_severity})"
+        )
 
     return False, ""
 
