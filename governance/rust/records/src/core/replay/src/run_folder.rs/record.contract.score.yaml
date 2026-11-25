@@ -1,0 +1,178 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/replay/src/run_folder.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/replay/src/run_folder.rs",
+      "sha256": "29d9509ac74ad49c48a27ebe6f2be5481b58ab47b66973865a8c7c23158f5920"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-run_folder.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Sealed, content-addressed RunFolderV1 for the Symbol Game. AuthorityEffect: None. Every execution produces exactly one sealed RunFolderV1 under `_intelligence/symbol_game/runs/<utc>_<trigger>_...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MANIFEST_SCHEMA_V1",
+      "RECEIPT_SCHEMA_V1",
+      "AUTHORITY_EFFECT_NONE",
+      "RunTrigger",
+      "RunMode",
+      "RunManifestV1",
+      "RunReceiptV1",
+      "RunFolderError",
+      "sanitize_task_slug",
+      "generate_run_folder_name",
+      "compute_file_sha256",
+      "seal_run_folder",
+      "verify_run_folder",
+      "RunFolder",
+      "domain_str",
+      "as_str",
+      "from_domain_str",
+      "from_str_opt",
+      "classify_slug_char",
+      "scrub_packets_stream",
+      "fallback_last_line_sha256",
+      "chain_tampered",
+      "verify_stream_chain",
+      "collect_stream_chain_heads",
+      "hash_run_dir_files",
+      "verify_bound_files",
+      "verify_no_unbound_files",
+      "verify_receipt_chains",
+      "open",
+      "load",
+      "seal",
+      "verify",
+      "test_slug_sanitization",
+      "test_folder_naming"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1856,
+      "original_paths": [
+        "code/rust/src/core/replay/src/run_folder.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/run_folder.rs\",\n    \"sha256\": \"29d9509ac74ad49c48a27ebe6f2be5481b58ab47b66973865a8c7c23158f5920\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_replay:code-rust-src-core-replay-src-run_folder.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Sealed, content-addressed RunFolderV1 for the Symbol Game. AuthorityEffect: None. Every execution produces exactly one sealed RunFolderV1 under `_intelligence/symbol_game/runs/<utc>_<trigger>_...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MANIFEST_SCHEMA_V1\",\n    \"RECEIPT_SCHEMA_V1\",\n    \"AUTHORITY_EFFECT_NONE\",\n    \"RunTrigger\",\n    \"RunMode\",\n    \"RunManifestV1\",\n    \"RunReceiptV1\",\n    \"RunFolderError\",\n    \"sanitize_task_slug\",\n    \"generate_run_folder_name\",\n    \"compute_file_sha256\",\n    \"seal_run_folder\",\n    \"verify_run_folder\",\n    \"RunFolder\",\n    \"domain_str\",\n    \"as_str\",\n    \"from_domain_str\",\n    \"from_str_opt\",\n    \"classify_slug_char\",\n    \"scrub_packets_stream\",\n    \"fallback_last_line_sha256\",\n    \"chain_tampered\",\n    \"verify_stream_chain\",\n    \"collect_stream_chain_heads\",\n    \"hash_run_dir_files\",\n    \"verify_bound_files\",\n    \"verify_no_unbound_files\",\n    \"verify_receipt_chains\",\n    \"open\",\n    \"load\",\n    \"seal\",\n    \"verify\",\n    \"test_slug_sanitization\",\n    \"test_folder_naming\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/run_folder.rs",
+          "sha256": "29d9509ac74ad49c48a27ebe6f2be5481b58ab47b66973865a8c7c23158f5920"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-run_folder.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Sealed, content-addressed RunFolderV1 for the Symbol Game. AuthorityEffect: None. Every execution produces exactly one sealed RunFolderV1 under `_intelligence/symbol_game/runs/<utc>_<trigger>_...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MANIFEST_SCHEMA_V1",
+          "RECEIPT_SCHEMA_V1",
+          "AUTHORITY_EFFECT_NONE",
+          "RunTrigger",
+          "RunMode",
+          "RunManifestV1",
+          "RunReceiptV1",
+          "RunFolderError",
+          "sanitize_task_slug",
+          "generate_run_folder_name",
+          "compute_file_sha256",
+          "seal_run_folder",
+          "verify_run_folder",
+          "RunFolder",
+          "domain_str",
+          "as_str",
+          "from_domain_str",
+          "from_str_opt",
+          "classify_slug_char",
+          "scrub_packets_stream",
+          "fallback_last_line_sha256",
+          "chain_tampered",
+          "verify_stream_chain",
+          "collect_stream_chain_heads",
+          "hash_run_dir_files",
+          "verify_bound_files",
+          "verify_no_unbound_files",
+          "verify_receipt_chains",
+          "open",
+          "load",
+          "seal",
+          "verify",
+          "test_slug_sanitization",
+          "test_folder_naming"
+        ]
+      },
+      "sha256": "f13a9435505a8a756edca8c5e5deb8ebf7a65f02927b22d618c1f9cd37f06bb0"
+    }
+  ],
+  "current_contract": "f13a9435505a8a756edca8c5e5deb8ebf7a65f02927b22d618c1f9cd37f06bb0",
+  "current_scoring": "3da996912eb12a7f639415c3ef2b27d3467d607438e355a5f1bf47824640fc6f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1461,
+      "original_paths": [
+        "code/rust/src/core/replay/src/run_folder.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/run_folder.rs\",\n    \"sha256\": \"29d9509ac74ad49c48a27ebe6f2be5481b58ab47b66973865a8c7c23158f5920\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=14, cognitive_upper_bound=69, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/replay/src/run_folder.rs\",\n      \"sha256\": \"29d9509ac74ad49c48a27ebe6f2be5481b58ab47b66973865a8c7c23158f5920\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/run_folder.rs",
+          "sha256": "29d9509ac74ad49c48a27ebe6f2be5481b58ab47b66973865a8c7c23158f5920"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=14, cognitive_upper_bound=69, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/replay/src/run_folder.rs",
+            "sha256": "29d9509ac74ad49c48a27ebe6f2be5481b58ab47b66973865a8c7c23158f5920"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "3da996912eb12a7f639415c3ef2b27d3467d607438e355a5f1bf47824640fc6f"
+    }
+  ]
+}

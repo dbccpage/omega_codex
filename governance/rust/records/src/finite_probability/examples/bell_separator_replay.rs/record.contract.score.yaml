@@ -3,40 +3,24 @@
   "artifact": "code/rust/src/finite_probability/examples/bell_separator_replay.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/examples/bell_separator_replay.rs",
-      "sha256": "673519e7099fd3399d16bff4e59faf84856ff30b581dc2ee3d51b3da09f12b61"
+      "sha256": "d64ac19ed19454f32b6905701113debcb79e54fef535a170cd2ec98137a94a08"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/examples/bell_separator_replay.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/finite_probability/examples/bell_separator_replay.rs",
-        "sha256": "673519e7099fd3399d16bff4e59faf84856ff30b581dc2ee3d51b3da09f12b61"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:source:src:finite_probability:examples:bell_separator_replay",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Read public pair inputs from stdin TSV; emit actual exact native decisions.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "673519e7099fd3399d16bff4e59faf84856ff30b581dc2ee3d51b3da09f12b61",
-    "subject": "code/rust/src/finite_probability/examples/bell_separator_replay.rs"
+    "symbols": []
   },
   "contract_history": [
     {
@@ -114,10 +98,38 @@
         "subject": "code/rust/src/finite_probability/examples/bell_separator_replay.rs"
       },
       "sha256": "25b559d650d9b188a05bde89d1be1dbd9304415663c7f7970bed51b886a35482"
+    },
+    {
+      "bytes": 948,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/bell_separator_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/bell_separator_replay.rs\",\n    \"sha256\": \"d64ac19ed19454f32b6905701113debcb79e54fef535a170cd2ec98137a94a08\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/examples/bell_separator_replay.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:examples:bell_separator_replay\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Read public pair inputs from stdin TSV; emit actual exact native decisions.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/bell_separator_replay.rs",
+          "sha256": "d64ac19ed19454f32b6905701113debcb79e54fef535a170cd2ec98137a94a08"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/examples/bell_separator_replay.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:examples:bell_separator_replay",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Read public pair inputs from stdin TSV; emit actual exact native decisions.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "f5b2ef16269d48361a5dd8202d6419d3a819110ed18d7f64c1bc9ce9cecda141"
     }
   ],
-  "current_contract": "25b559d650d9b188a05bde89d1be1dbd9304415663c7f7970bed51b886a35482",
-  "current_scoring": "067753532fea34e96aa83925c21adae040857ddd58a87ad13413d12f9e488444",
+  "current_contract": "f5b2ef16269d48361a5dd8202d6419d3a819110ed18d7f64c1bc9ce9cecda141",
+  "current_scoring": "b5589a6c345ebbdeb1e20e421ec8be1fdf6259c7dd7bb7a28e3a26e6c88880a6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/examples/bell_separator_replay.rs.contract.yaml": "da9e99c155de9a2ae192479cd9d6af7c3ce418118b398b4d7e2d68ba20e8b0c6",
@@ -351,6 +363,58 @@
         "score_token": null
       },
       "sha256": "067753532fea34e96aa83925c21adae040857ddd58a87ad13413d12f9e488444"
+    },
+    {
+      "bytes": 1461,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/bell_separator_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/bell_separator_replay.rs\",\n    \"sha256\": \"d64ac19ed19454f32b6905701113debcb79e54fef535a170cd2ec98137a94a08\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=7, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=21, max_nesting=4 -> C.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Standard Rust helper/module (nloc=47, methods=2).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 21,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 47,\n    \"max_nesting\": 4,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/bell_separator_replay.rs",
+          "sha256": "d64ac19ed19454f32b6905701113debcb79e54fef535a170cd2ec98137a94a08"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Reachable production path contains prod_unwrap_count=7, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=21, max_nesting=4 -> C."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "C"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Standard Rust helper/module (nloc=47, methods=2).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 21,
+          "file_max_ccn": 8,
+          "file_nloc": 47,
+          "max_nesting": 4,
+          "own_tests": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "sha256": "b5589a6c345ebbdeb1e20e421ec8be1fdf6259c7dd7bb7a28e3a26e6c88880a6"
     }
   ]
 }

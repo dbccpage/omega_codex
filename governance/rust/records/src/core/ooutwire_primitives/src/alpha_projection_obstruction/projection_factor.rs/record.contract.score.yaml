@@ -1,0 +1,156 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/projection_factor.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/projection_factor.rs",
+      "sha256": "ee02ee2e3ecd511cfe99d11d0f3ea6f4bb2fac91c355ad38e2d3bcdd4b593c74"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-alpha_projection_obstruction-projection_factor.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "§3.4 and Proposition 3.B — projection is not authorization. The counterexample `T_t = [[1, 0], [a(1 − e^{−t}), e^{−t}]]` on the factorised slice `M = {(x, 0)}` with `Π(x, y) = (x, 0)`: the orb...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ResidualTriple",
+      "EngineSlots",
+      "Prop3BWitness",
+      "product_retract",
+      "paper_semigroup",
+      "prop3b_witness",
+      "residual_triple",
+      "slots_from_residual",
+      "collapse_tally_to_auth",
+      "ExperimentResult",
+      "run_experiment",
+      "BoundaryRecordddbd6621",
+      "BoundaryErrorddbd6621",
+      "apply",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "the_orbit_leaves_m_while_the_projected_family_stands_still",
+      "a_positive_tally_is_not_an_authorization",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1804,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/projection_factor.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/projection_factor.rs\",\n    \"sha256\": \"ee02ee2e3ecd511cfe99d11d0f3ea6f4bb2fac91c355ad38e2d3bcdd4b593c74\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-alpha_projection_obstruction-projection_factor.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"§3.4 and Proposition 3.B — projection is not authorization. The counterexample `T_t = [[1, 0], [a(1 − e^{−t}), e^{−t}]]` on the factorised slice `M = {(x, 0)}` with `Π(x, y) = (x, 0)`: the orb...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ResidualTriple\",\n    \"EngineSlots\",\n    \"Prop3BWitness\",\n    \"product_retract\",\n    \"paper_semigroup\",\n    \"prop3b_witness\",\n    \"residual_triple\",\n    \"slots_from_residual\",\n    \"collapse_tally_to_auth\",\n    \"ExperimentResult\",\n    \"run_experiment\",\n    \"BoundaryRecordddbd6621\",\n    \"BoundaryErrorddbd6621\",\n    \"apply\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"the_orbit_leaves_m_while_the_projected_family_stands_still\",\n    \"a_positive_tally_is_not_an_authorization\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/projection_factor.rs",
+          "sha256": "ee02ee2e3ecd511cfe99d11d0f3ea6f4bb2fac91c355ad38e2d3bcdd4b593c74"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-alpha_projection_obstruction-projection_factor.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "§3.4 and Proposition 3.B — projection is not authorization. The counterexample `T_t = [[1, 0], [a(1 − e^{−t}), e^{−t}]]` on the factorised slice `M = {(x, 0)}` with `Π(x, y) = (x, 0)`: the orb...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ResidualTriple",
+          "EngineSlots",
+          "Prop3BWitness",
+          "product_retract",
+          "paper_semigroup",
+          "prop3b_witness",
+          "residual_triple",
+          "slots_from_residual",
+          "collapse_tally_to_auth",
+          "ExperimentResult",
+          "run_experiment",
+          "BoundaryRecordddbd6621",
+          "BoundaryErrorddbd6621",
+          "apply",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "the_orbit_leaves_m_while_the_projected_family_stands_still",
+          "a_positive_tally_is_not_an_authorization",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "a6ae1584b365bcd53f07dfa6a80d3b65b775a80f58332134afbe57680c8beed4"
+    }
+  ],
+  "current_contract": "a6ae1584b365bcd53f07dfa6a80d3b65b775a80f58332134afbe57680c8beed4",
+  "current_scoring": "273696cf52c4ffaf0912fc83c318740713c059bff5e2d22b7d6219cb9212640c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1583,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/projection_factor.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/projection_factor.rs\",\n    \"sha256\": \"ee02ee2e3ecd511cfe99d11d0f3ea6f4bb2fac91c355ad38e2d3bcdd4b593c74\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/projection_factor.rs\",\n      \"sha256\": \"ee02ee2e3ecd511cfe99d11d0f3ea6f4bb2fac91c355ad38e2d3bcdd4b593c74\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/projection_factor.rs",
+          "sha256": "ee02ee2e3ecd511cfe99d11d0f3ea6f4bb2fac91c355ad38e2d3bcdd4b593c74"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/projection_factor.rs",
+            "sha256": "ee02ee2e3ecd511cfe99d11d0f3ea6f4bb2fac91c355ad38e2d3bcdd4b593c74"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "273696cf52c4ffaf0912fc83c318740713c059bff5e2d22b7d6219cb9212640c"
+    }
+  ]
+}

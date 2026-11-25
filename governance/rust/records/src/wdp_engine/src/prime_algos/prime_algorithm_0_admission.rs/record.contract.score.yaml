@@ -1,0 +1,172 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_admission.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_admission.rs",
+      "sha256": "e5985d901fc23b65060fc25d8c81c4613808a73700db97f6b9304eca649a9d45"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-prime_algos-prime_algorithm_0_admission.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Admission gate for Algorithm Prime 000. # Two-Phase Discipline Prime 000 has two distinct phases: 1. **Admission** (7-step declaration): carrier, primitive difference, ZeroRel, cochain justifi...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AdmittedDeclaration",
+      "AdmissionRefusal",
+      "admit",
+      "carrier",
+      "primitive_difference",
+      "zero_rel",
+      "cochain",
+      "observer",
+      "witnesses",
+      "fmt",
+      "to_receipt",
+      "emit_steps_1_to_3",
+      "emit_step_if_reached",
+      "emit_step4_cochain",
+      "refused_cochain_slot",
+      "emit_step7_observer",
+      "emit_step8_witnesses",
+      "format_trace_terminal",
+      "require_non_empty_slot",
+      "admit_cochain_window",
+      "admit_observer_slot",
+      "valid_fill",
+      "valid_window",
+      "valid_declaration_admits",
+      "missing_carrier_refuses_at_step_1",
+      "missing_primitive_difference_refuses_at_step_2",
+      "missing_zero_rel_refuses_at_step_3",
+      "unjustified_cochain_refuses_at_step_4",
+      "non_square_zero_cochain_refuses_at_step_4",
+      "missing_observer_refuses_at_step_7",
+      "empty_witnesses_refuses_at_step_8"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1980,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_admission.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_admission.rs\",\n    \"sha256\": \"e5985d901fc23b65060fc25d8c81c4613808a73700db97f6b9304eca649a9d45\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-prime_algos-prime_algorithm_0_admission.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Admission gate for Algorithm Prime 000. # Two-Phase Discipline Prime 000 has two distinct phases: 1. **Admission** (7-step declaration): carrier, primitive difference, ZeroRel, cochain justifi...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"AdmittedDeclaration\",\n    \"AdmissionRefusal\",\n    \"admit\",\n    \"carrier\",\n    \"primitive_difference\",\n    \"zero_rel\",\n    \"cochain\",\n    \"observer\",\n    \"witnesses\",\n    \"fmt\",\n    \"to_receipt\",\n    \"emit_steps_1_to_3\",\n    \"emit_step_if_reached\",\n    \"emit_step4_cochain\",\n    \"refused_cochain_slot\",\n    \"emit_step7_observer\",\n    \"emit_step8_witnesses\",\n    \"format_trace_terminal\",\n    \"require_non_empty_slot\",\n    \"admit_cochain_window\",\n    \"admit_observer_slot\",\n    \"valid_fill\",\n    \"valid_window\",\n    \"valid_declaration_admits\",\n    \"missing_carrier_refuses_at_step_1\",\n    \"missing_primitive_difference_refuses_at_step_2\",\n    \"missing_zero_rel_refuses_at_step_3\",\n    \"unjustified_cochain_refuses_at_step_4\",\n    \"non_square_zero_cochain_refuses_at_step_4\",\n    \"missing_observer_refuses_at_step_7\",\n    \"empty_witnesses_refuses_at_step_8\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_admission.rs",
+          "sha256": "e5985d901fc23b65060fc25d8c81c4613808a73700db97f6b9304eca649a9d45"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-prime_algos-prime_algorithm_0_admission.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Admission gate for Algorithm Prime 000. # Two-Phase Discipline Prime 000 has two distinct phases: 1. **Admission** (7-step declaration): carrier, primitive difference, ZeroRel, cochain justifi...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AdmittedDeclaration",
+          "AdmissionRefusal",
+          "admit",
+          "carrier",
+          "primitive_difference",
+          "zero_rel",
+          "cochain",
+          "observer",
+          "witnesses",
+          "fmt",
+          "to_receipt",
+          "emit_steps_1_to_3",
+          "emit_step_if_reached",
+          "emit_step4_cochain",
+          "refused_cochain_slot",
+          "emit_step7_observer",
+          "emit_step8_witnesses",
+          "format_trace_terminal",
+          "require_non_empty_slot",
+          "admit_cochain_window",
+          "admit_observer_slot",
+          "valid_fill",
+          "valid_window",
+          "valid_declaration_admits",
+          "missing_carrier_refuses_at_step_1",
+          "missing_primitive_difference_refuses_at_step_2",
+          "missing_zero_rel_refuses_at_step_3",
+          "unjustified_cochain_refuses_at_step_4",
+          "non_square_zero_cochain_refuses_at_step_4",
+          "missing_observer_refuses_at_step_7",
+          "empty_witnesses_refuses_at_step_8"
+        ]
+      },
+      "sha256": "6a8867b7c49d15c3d3b5209dd52aa3e15e54dc97af95f0b370ef62f296437296"
+    }
+  ],
+  "current_contract": "6a8867b7c49d15c3d3b5209dd52aa3e15e54dc97af95f0b370ef62f296437296",
+  "current_scoring": "4d3e394199f18cdf415cc105e303e5d1e4315f9477d02d690879fb7320ce173b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1542,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_admission.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_admission.rs\",\n    \"sha256\": \"e5985d901fc23b65060fc25d8c81c4613808a73700db97f6b9304eca649a9d45\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=8 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=28, max_nesting=2 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_admission.rs\",\n      \"sha256\": \"e5985d901fc23b65060fc25d8c81c4613808a73700db97f6b9304eca649a9d45\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_admission.rs",
+          "sha256": "e5985d901fc23b65060fc25d8c81c4613808a73700db97f6b9304eca649a9d45"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=8 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=28, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_admission.rs",
+            "sha256": "e5985d901fc23b65060fc25d8c81c4613808a73700db97f6b9304eca649a9d45"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "4d3e394199f18cdf415cc105e303e5d1e4315f9477d02d690879fb7320ce173b"
+    }
+  ]
+}

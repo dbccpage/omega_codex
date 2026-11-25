@@ -1,0 +1,260 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+      "sha256": "c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:ReplaySituatedPractice",
+    "symbols": [
+      "suffixes",
+      "dirs",
+      "attempts",
+      "leaves",
+      "filesIn",
+      "manifest",
+      "manifest_partition",
+      "manifest_iff",
+      "Frame",
+      "matched",
+      "cadence_value_square",
+      "hidden_sign",
+      "proxy_exit_blind",
+      "disclosed_sign_control",
+      "Book",
+      "rehearse",
+      "rehearsal_frame",
+      "markQuestion",
+      "context_leak",
+      "shared_question",
+      "Item",
+      "bits",
+      "items",
+      "correctCount",
+      "positional_transfer_control",
+      "Role",
+      "Account",
+      "accountRole",
+      "roleAccount",
+      "account_table",
+      "SingleRole",
+      "singleton_role",
+      "joint_not_single",
+      "removal_iff_private",
+      "JointKernel",
+      "EachKernel",
+      "each_implies_joint",
+      "Point",
+      "view",
+      "triangle_kernel_gap",
+      "SoleSeparator",
+      "nonredundant_pairs",
+      "Box",
+      "pickBit",
+      "detBox",
+      "localZero",
+      "prBox",
+      "alice",
+      "bob",
+      "CompatibleAt",
+      "normalized_overlaps",
+      "twiceCorr",
+      "twiceS",
+      "HasScore",
+      "HasDefect",
+      "deterministic_corners",
+      "chsh_gap",
+      "SectionAt",
+      "support_test",
+      "frictionlessStep",
+      "forcing_control",
+      "resolve",
+      "citations_grounded",
+      "ReceiptLevel",
+      "finite_receipt_not_higher",
+      "Job",
+      "Target",
+      "InScope",
+      "scope_separation"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean at sha256 c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+        "sha256": "c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50"
+      }
+    ]
+  },
+  "current_contract": "b1eec6ca9cbcfc0539f8a3e33c21d9379fca8b738fb9895262f24a83a26b9535",
+  "current_scoring": "a9d8ce6c84f53234cbaa7a55e26969c28e44fe69ab1ffe79fc6cc3b1399bcb1c",
+  "contract_history": [
+    {
+      "sha256": "b1eec6ca9cbcfc0539f8a3e33c21d9379fca8b738fb9895262f24a83a26b9535",
+      "bytes": 2440,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+          "sha256": "c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:ReplaySituatedPractice",
+        "symbols": [
+          "suffixes",
+          "dirs",
+          "attempts",
+          "leaves",
+          "filesIn",
+          "manifest",
+          "manifest_partition",
+          "manifest_iff",
+          "Frame",
+          "matched",
+          "cadence_value_square",
+          "hidden_sign",
+          "proxy_exit_blind",
+          "disclosed_sign_control",
+          "Book",
+          "rehearse",
+          "rehearsal_frame",
+          "markQuestion",
+          "context_leak",
+          "shared_question",
+          "Item",
+          "bits",
+          "items",
+          "correctCount",
+          "positional_transfer_control",
+          "Role",
+          "Account",
+          "accountRole",
+          "roleAccount",
+          "account_table",
+          "SingleRole",
+          "singleton_role",
+          "joint_not_single",
+          "removal_iff_private",
+          "JointKernel",
+          "EachKernel",
+          "each_implies_joint",
+          "Point",
+          "view",
+          "triangle_kernel_gap",
+          "SoleSeparator",
+          "nonredundant_pairs",
+          "Box",
+          "pickBit",
+          "detBox",
+          "localZero",
+          "prBox",
+          "alice",
+          "bob",
+          "CompatibleAt",
+          "normalized_overlaps",
+          "twiceCorr",
+          "twiceS",
+          "HasScore",
+          "HasDefect",
+          "deterministic_corners",
+          "chsh_gap",
+          "SectionAt",
+          "support_test",
+          "frictionlessStep",
+          "forcing_control",
+          "resolve",
+          "citations_grounded",
+          "ReceiptLevel",
+          "finite_receipt_not_higher",
+          "Job",
+          "Target",
+          "InScope",
+          "scope_separation"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean at sha256 c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+            "sha256": "c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean\",\n    \"sha256\": \"c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:Source:ReplaySituatedPractice\",\n  \"symbols\": [\n    \"suffixes\",\n    \"dirs\",\n    \"attempts\",\n    \"leaves\",\n    \"filesIn\",\n    \"manifest\",\n    \"manifest_partition\",\n    \"manifest_iff\",\n    \"Frame\",\n    \"matched\",\n    \"cadence_value_square\",\n    \"hidden_sign\",\n    \"proxy_exit_blind\",\n    \"disclosed_sign_control\",\n    \"Book\",\n    \"rehearse\",\n    \"rehearsal_frame\",\n    \"markQuestion\",\n    \"context_leak\",\n    \"shared_question\",\n    \"Item\",\n    \"bits\",\n    \"items\",\n    \"correctCount\",\n    \"positional_transfer_control\",\n    \"Role\",\n    \"Account\",\n    \"accountRole\",\n    \"roleAccount\",\n    \"account_table\",\n    \"SingleRole\",\n    \"singleton_role\",\n    \"joint_not_single\",\n    \"removal_iff_private\",\n    \"JointKernel\",\n    \"EachKernel\",\n    \"each_implies_joint\",\n    \"Point\",\n    \"view\",\n    \"triangle_kernel_gap\",\n    \"SoleSeparator\",\n    \"nonredundant_pairs\",\n    \"Box\",\n    \"pickBit\",\n    \"detBox\",\n    \"localZero\",\n    \"prBox\",\n    \"alice\",\n    \"bob\",\n    \"CompatibleAt\",\n    \"normalized_overlaps\",\n    \"twiceCorr\",\n    \"twiceS\",\n    \"HasScore\",\n    \"HasDefect\",\n    \"deterministic_corners\",\n    \"chsh_gap\",\n    \"SectionAt\",\n    \"support_test\",\n    \"frictionlessStep\",\n    \"forcing_control\",\n    \"resolve\",\n    \"citations_grounded\",\n    \"ReceiptLevel\",\n    \"finite_receipt_not_higher\",\n    \"Job\",\n    \"Target\",\n    \"InScope\",\n    \"scope_separation\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean at sha256 c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean\",\n      \"sha256\": \"c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "a9d8ce6c84f53234cbaa7a55e26969c28e44fe69ab1ffe79fc6cc3b1399bcb1c",
+      "bytes": 1199,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+          "sha256": "c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 371,
+          "size_bytes": 13174,
+          "theorem_count": 25,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 69
+        },
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+            "sha256": "c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean\",\n    \"sha256\": \"c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 371,\n    \"size_bytes\": 13174,\n    \"theorem_count\": 25,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 69\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean\",\n      \"sha256\": \"c2e4b0f4da7e8b12a5592447726fb843ffcded759ba54d8c1b353f89ab0b0d50\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean"
+      ]
+    }
+  ]
+}

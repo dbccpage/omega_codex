@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/linear_algebra/src/gauge_pair_table.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/linear_algebra/src/gauge_pair_table.rs",
+      "sha256": "e527a2746f03d562fd972bfbc47a836345b0ec1f8b54156a63020a2fb8ae456b"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:linear_algebra:src:linear_algebra:src:gauge_pair_table.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/linear_algebra/src/gauge_pair_table.rs and live SHA-256 e527a2746f03d562fd972bfbc47a836345b0ec1f8b54156a63020a2fb8ae456b.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Exact root-normalized square tables modulo gradients and one shared writing. Every writing is normalized AFTER transport. A diagonal at the root is retained; treating its value as a potential would change the source gauge.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CanonicalGaugeTable",
+      "CanonicalDecoratedGaugeTable",
+      "root_normalized_pair_table",
+      "canonical_gauge_pair_table",
+      "canonical_gauge_pair_table_with_decoration",
+      "align_gauge_pair_tables",
+      "align_gauge_pair_tables_with_decoration",
+      "BoundaryRecord6564d395",
+      "BoundaryError6564d395"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1505,
+      "original_paths": [
+        "code/rust/src/linear_algebra/src/gauge_pair_table.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/linear_algebra/src/gauge_pair_table.rs\",\n    \"sha256\": \"e527a2746f03d562fd972bfbc47a836345b0ec1f8b54156a63020a2fb8ae456b\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:linear_algebra:src:linear_algebra:src:gauge_pair_table.rs\",\n  \"purpose\": \"Exact root-normalized square tables modulo gradients and one shared writing. Every writing is normalized AFTER transport. A diagonal at the root is retained; treating its value as a potential would change the source gauge.\",\n  \"symbols\": [\n    \"CanonicalGaugeTable\",\n    \"CanonicalDecoratedGaugeTable\",\n    \"root_normalized_pair_table\",\n    \"canonical_gauge_pair_table\",\n    \"canonical_gauge_pair_table_with_decoration\",\n    \"align_gauge_pair_tables\",\n    \"align_gauge_pair_tables_with_decoration\",\n    \"BoundaryRecord6564d395\",\n    \"BoundaryError6564d395\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/linear_algebra/src/gauge_pair_table.rs and live SHA-256 e527a2746f03d562fd972bfbc47a836345b0ec1f8b54156a63020a2fb8ae456b.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/linear_algebra/src/gauge_pair_table.rs",
+          "sha256": "e527a2746f03d562fd972bfbc47a836345b0ec1f8b54156a63020a2fb8ae456b"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:linear_algebra:src:linear_algebra:src:gauge_pair_table.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/linear_algebra/src/gauge_pair_table.rs and live SHA-256 e527a2746f03d562fd972bfbc47a836345b0ec1f8b54156a63020a2fb8ae456b.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Exact root-normalized square tables modulo gradients and one shared writing. Every writing is normalized AFTER transport. A diagonal at the root is retained; treating its value as a potential would change the source gauge.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CanonicalGaugeTable",
+          "CanonicalDecoratedGaugeTable",
+          "root_normalized_pair_table",
+          "canonical_gauge_pair_table",
+          "canonical_gauge_pair_table_with_decoration",
+          "align_gauge_pair_tables",
+          "align_gauge_pair_tables_with_decoration",
+          "BoundaryRecord6564d395",
+          "BoundaryError6564d395"
+        ]
+      },
+      "sha256": "5e17b5cf1a5df2da0cd4c9ec90b9a2bc23b4d294c95d28b1721c51f8feaf0ad7"
+    }
+  ],
+  "current_contract": "5e17b5cf1a5df2da0cd4c9ec90b9a2bc23b4d294c95d28b1721c51f8feaf0ad7",
+  "current_scoring": "52b725e8c992413b7e7d933e15c20424703885aa4a7a1e15e0fae0c29d7abe2a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1848,
+      "original_paths": [
+        "code/rust/src/linear_algebra/src/gauge_pair_table.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/linear_algebra/src/gauge_pair_table.rs\",\n    \"sha256\": \"e527a2746f03d562fd972bfbc47a836345b0ec1f8b54156a63020a2fb8ae456b\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:linear_algebra:src:linear_algebra:src:gauge_pair_table.rs, AuthorityEffect=None, and 9 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=19, max_nesting=3 -> B.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 203,\n    \"file_total_ccn\": 40,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 19,\n    \"max_nesting\": 3,\n    \"method_count\": 13\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/linear_algebra/src/gauge_pair_table.rs\",\n      \"sha256\": \"e527a2746f03d562fd972bfbc47a836345b0ec1f8b54156a63020a2fb8ae456b\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/linear_algebra/src/gauge_pair_table.rs",
+          "sha256": "e527a2746f03d562fd972bfbc47a836345b0ec1f8b54156a63020a2fb8ae456b"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:linear_algebra:src:linear_algebra:src:gauge_pair_table.rs, AuthorityEffect=None, and 9 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=19, max_nesting=3 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/linear_algebra/src/gauge_pair_table.rs",
+            "sha256": "e527a2746f03d562fd972bfbc47a836345b0ec1f8b54156a63020a2fb8ae456b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 19,
+          "file_max_ccn": 9,
+          "file_nloc": 203,
+          "file_total_ccn": 40,
+          "max_nesting": 3,
+          "method_count": 13
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "52b725e8c992413b7e7d933e15c20424703885aa4a7a1e15e0fae0c29d7abe2a"
+    }
+  ]
+}

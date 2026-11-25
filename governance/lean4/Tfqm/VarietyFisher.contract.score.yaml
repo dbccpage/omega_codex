@@ -1,0 +1,960 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/VarietyFisher.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/VarietyFisher.lean",
+      "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:VarietyFisher",
+    "symbols": [
+      "derivation_one",
+      "derivation_two",
+      "derivation_inv",
+      "fisherEL",
+      "fisher_el_eq_q",
+      "fisherEL2",
+      "fisherEL3",
+      "fisher_el_eq_q2",
+      "fisher_el_eq_q3",
+      "wave_exact_with_q",
+      "wave_exact_with_q3",
+      "residual_is_minus_q",
+      "residual_is_minus_q3",
+      "fisher_variation_is_bohm_potential"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/VarietyFisher.lean at sha256 61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/VarietyFisher.lean",
+        "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3169,
+      "original_paths": [
+        "lean4/variety_fisher.contract.score.yaml#variety-fisher-2026-11-11-lean-14-declarations"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/variety_fisher.lean\",\n    \"sha256\": \"ee312465f9a3c83eb11180ca6c5fe620e74f8b33aa1e16ff197cfc3753d12660\"\n  },\n  \"boundaries\": [\n    \"Commutative ring, derivations, the laws a*a = rho, rho*rho_i = 1 and D E = (i/hbar)(D S) E are supplied hypotheses; the Euler-Lagrange expression is the formal one and is not derived from a functional derivative; the large-N limit of Smolin 2015 is not touched; no real analysis.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:variety-fisher:lean4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/variety_fisher.lean\",\n      \"sha256\": \"ee312465f9a3c83eb11180ca6c5fe620e74f8b33aa1e16ff197cfc3753d12660\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/axioms.lean\",\n      \"sha256\": \"c3588cf5422a7070fe50043302977f0dee73e07e85d169ab0c16a8788b99125f\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/admissions.json\",\n      \"sha256\": \"575c17abf26489879b3040f6260c4cc4a5a09b9dbb0e7e88b2b132646ec022a4\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m1.lean\",\n      \"sha256\": \"9f4c54667743de9ff0ee30c2b20254531989b8838e400cae57bff964f98a6a9e\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/control.lean\",\n      \"sha256\": \"31b3337490af5529beef48fa9d8a5b5b130a37e0114d8768e8689f1675deeaaa\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Proves that the formal Euler-Lagrange expression of k (D rho)^2 / rho equals -4 k (Lap a)/a in one, two and three dimensions when rho = a*a, a*ai = 1 and k is constant; with 8k = hbar^2/m this is Bohm's quantum potential.\",\n    \"Proves that the doubled Schroedinger residual of a*E vanishes when the Hamilton-Jacobi equation holds with the Q term and continuity holds (d = 1, 3), and equals -2 Q a E under the classical equations (d = 1, 3), by calling ClassicalActionWave.residual_identity.\",\n    \"All 14 audited declarations compile with Lean core only, zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Port the exact SymPy check var-fisher-variation-is-bohm-potential to Lean core: Smolin 2015 eq. 31 Fisher term varies to the quantum potential of eq. 52.\",\n  \"role\": \"Exact kernel-checked Lean 4 theorem module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"ee312465f9a3c83eb11180ca6c5fe620e74f8b33aa1e16ff197cfc3753d12660\",\n  \"subject\": \"lean4/variety_fisher.lean\",\n  \"symbols\": [\n    \"VarietyFisher.derivation_one\",\n    \"VarietyFisher.derivation_two\",\n    \"VarietyFisher.derivation_inv\",\n    \"VarietyFisher.fisherEL\",\n    \"VarietyFisher.fisher_el_eq_q\",\n    \"VarietyFisher.fisherEL2\",\n    \"VarietyFisher.fisherEL3\",\n    \"VarietyFisher.fisher_el_eq_q2\",\n    \"VarietyFisher.fisher_el_eq_q3\",\n    \"VarietyFisher.wave_exact_with_q\",\n    \"VarietyFisher.wave_exact_with_q3\",\n    \"VarietyFisher.residual_is_minus_q\",\n    \"VarietyFisher.residual_is_minus_q3\",\n    \"VarietyFisher.fisher_variation_is_bohm_potential\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/variety_fisher.lean",
+          "sha256": "ee312465f9a3c83eb11180ca6c5fe620e74f8b33aa1e16ff197cfc3753d12660"
+        },
+        "boundaries": [
+          "Commutative ring, derivations, the laws a*a = rho, rho*rho_i = 1 and D E = (i/hbar)(D S) E are supplied hypotheses; the Euler-Lagrange expression is the formal one and is not derived from a functional derivative; the large-N limit of Smolin 2015 is not touched; no real analysis."
+        ],
+        "contract_urn": "urn:tfqm:variety-fisher:lean4",
+        "evidence": [
+          {
+            "path": "lean4/variety_fisher.lean",
+            "sha256": "ee312465f9a3c83eb11180ca6c5fe620e74f8b33aa1e16ff197cfc3753d12660"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/axioms.lean",
+            "sha256": "c3588cf5422a7070fe50043302977f0dee73e07e85d169ab0c16a8788b99125f"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/admissions.json",
+            "sha256": "575c17abf26489879b3040f6260c4cc4a5a09b9dbb0e7e88b2b132646ec022a4"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m1.lean",
+            "sha256": "9f4c54667743de9ff0ee30c2b20254531989b8838e400cae57bff964f98a6a9e"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/control.lean",
+            "sha256": "31b3337490af5529beef48fa9d8a5b5b130a37e0114d8768e8689f1675deeaaa"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Proves that the formal Euler-Lagrange expression of k (D rho)^2 / rho equals -4 k (Lap a)/a in one, two and three dimensions when rho = a*a, a*ai = 1 and k is constant; with 8k = hbar^2/m this is Bohm's quantum potential.",
+          "Proves that the doubled Schroedinger residual of a*E vanishes when the Hamilton-Jacobi equation holds with the Q term and continuity holds (d = 1, 3), and equals -2 Q a E under the classical equations (d = 1, 3), by calling ClassicalActionWave.residual_identity.",
+          "All 14 audited declarations compile with Lean core only, zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Port the exact SymPy check var-fisher-variation-is-bohm-potential to Lean core: Smolin 2015 eq. 31 Fisher term varies to the quantum potential of eq. 52.",
+        "role": "Exact kernel-checked Lean 4 theorem module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "ee312465f9a3c83eb11180ca6c5fe620e74f8b33aa1e16ff197cfc3753d12660",
+        "subject": "lean4/variety_fisher.lean",
+        "symbols": [
+          "VarietyFisher.derivation_one",
+          "VarietyFisher.derivation_two",
+          "VarietyFisher.derivation_inv",
+          "VarietyFisher.fisherEL",
+          "VarietyFisher.fisher_el_eq_q",
+          "VarietyFisher.fisherEL2",
+          "VarietyFisher.fisherEL3",
+          "VarietyFisher.fisher_el_eq_q2",
+          "VarietyFisher.fisher_el_eq_q3",
+          "VarietyFisher.wave_exact_with_q",
+          "VarietyFisher.wave_exact_with_q3",
+          "VarietyFisher.residual_is_minus_q",
+          "VarietyFisher.residual_is_minus_q3",
+          "VarietyFisher.fisher_variation_is_bohm_potential"
+        ]
+      },
+      "sha256": "ec423705d84deb7bb67b2b315b36144e5352e75634754a4ad34c01cd6210bcc6"
+    },
+    {
+      "bytes": 4001,
+      "original_paths": [
+        "lean4/variety_fisher.contract.score.yaml#variety-fisher-2026-11-11-lean-14-declarations"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/variety_fisher.lean\",\n    \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n  },\n  \"boundaries\": [\n    \"Commutative ring, derivations, the laws a*a = rho, rho*rho_i = 1 and D E = (i/hbar)(D S) E are supplied hypotheses; the Euler-Lagrange expression is the formal one and is not derived from a functional derivative; the large-N limit of Smolin 2015 is not touched; no real analysis.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:variety-fisher:lean4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/variety_fisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/axioms.lean\",\n      \"sha256\": \"c3588cf5422a7070fe50043302977f0dee73e07e85d169ab0c16a8788b99125f\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/admissions.json\",\n      \"sha256\": \"f52ac164ce8717fcb4ea2ffdc58ade5801b4f715498e42482395195a160564e7\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/README.md\",\n      \"sha256\": \"14b79a6537a61282d6040e5860f9716dc1a2f7592e39bcf4e2ab678bead2b1c3\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m1.lean\",\n      \"sha256\": \"9f4c54667743de9ff0ee30c2b20254531989b8838e400cae57bff964f98a6a9e\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m2.lean\",\n      \"sha256\": \"3784a207423c4bec73a02dfcc5fe314da066da0a6e965eed5171559c64199c11\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m3.lean\",\n      \"sha256\": \"8b589638406612ed39dea5e224008c08a0ff52e70595e19786939157f2d0a181\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m4.lean\",\n      \"sha256\": \"754d68d279925cb1ea1b935d0a33be6c4b33d336035f1ed9e777ad6d74f1e792\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m5.lean\",\n      \"sha256\": \"0c9ab137cce7576f9dd53b2d4dcd489eb568ea7ad00f78c8abc432e3b9b8b1b2\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/control.lean\",\n      \"sha256\": \"31b3337490af5529beef48fa9d8a5b5b130a37e0114d8768e8689f1675deeaaa\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Proves that the formal Euler-Lagrange expression of k (D rho)^2 / rho equals -4 k (Lap a)/a in one, two and three dimensions when rho = a*a, a*ai = 1 and k is constant; with 8k = hbar^2/m this is Bohm's quantum potential.\",\n    \"Proves that the doubled Schroedinger residual of a*E vanishes when the Hamilton-Jacobi equation holds with the Q term and continuity holds (d = 1, 3), and equals -2 Q a E under the classical equations (d = 1, 3), by calling ClassicalActionWave.residual_identity.\",\n    \"All 14 audited declarations compile with Lean core only, zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Port the exact SymPy check var-fisher-variation-is-bohm-potential to Lean core: Smolin 2015 eq. 31 Fisher term varies to the quantum potential of eq. 52.\",\n  \"role\": \"Exact kernel-checked Lean 4 theorem module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\",\n  \"subject\": \"lean4/variety_fisher.lean\",\n  \"symbols\": [\n    \"VarietyFisher.derivation_one\",\n    \"VarietyFisher.derivation_two\",\n    \"VarietyFisher.derivation_inv\",\n    \"VarietyFisher.fisherEL\",\n    \"VarietyFisher.fisher_el_eq_q\",\n    \"VarietyFisher.fisherEL2\",\n    \"VarietyFisher.fisherEL3\",\n    \"VarietyFisher.fisher_el_eq_q2\",\n    \"VarietyFisher.fisher_el_eq_q3\",\n    \"VarietyFisher.wave_exact_with_q\",\n    \"VarietyFisher.wave_exact_with_q3\",\n    \"VarietyFisher.residual_is_minus_q\",\n    \"VarietyFisher.residual_is_minus_q3\",\n    \"VarietyFisher.fisher_variation_is_bohm_potential\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/variety_fisher.lean",
+          "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+        },
+        "boundaries": [
+          "Commutative ring, derivations, the laws a*a = rho, rho*rho_i = 1 and D E = (i/hbar)(D S) E are supplied hypotheses; the Euler-Lagrange expression is the formal one and is not derived from a functional derivative; the large-N limit of Smolin 2015 is not touched; no real analysis."
+        ],
+        "contract_urn": "urn:tfqm:variety-fisher:lean4",
+        "evidence": [
+          {
+            "path": "lean4/variety_fisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/axioms.lean",
+            "sha256": "c3588cf5422a7070fe50043302977f0dee73e07e85d169ab0c16a8788b99125f"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/admissions.json",
+            "sha256": "f52ac164ce8717fcb4ea2ffdc58ade5801b4f715498e42482395195a160564e7"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/README.md",
+            "sha256": "14b79a6537a61282d6040e5860f9716dc1a2f7592e39bcf4e2ab678bead2b1c3"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m1.lean",
+            "sha256": "9f4c54667743de9ff0ee30c2b20254531989b8838e400cae57bff964f98a6a9e"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m2.lean",
+            "sha256": "3784a207423c4bec73a02dfcc5fe314da066da0a6e965eed5171559c64199c11"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m3.lean",
+            "sha256": "8b589638406612ed39dea5e224008c08a0ff52e70595e19786939157f2d0a181"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m4.lean",
+            "sha256": "754d68d279925cb1ea1b935d0a33be6c4b33d336035f1ed9e777ad6d74f1e792"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m5.lean",
+            "sha256": "0c9ab137cce7576f9dd53b2d4dcd489eb568ea7ad00f78c8abc432e3b9b8b1b2"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/control.lean",
+            "sha256": "31b3337490af5529beef48fa9d8a5b5b130a37e0114d8768e8689f1675deeaaa"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Proves that the formal Euler-Lagrange expression of k (D rho)^2 / rho equals -4 k (Lap a)/a in one, two and three dimensions when rho = a*a, a*ai = 1 and k is constant; with 8k = hbar^2/m this is Bohm's quantum potential.",
+          "Proves that the doubled Schroedinger residual of a*E vanishes when the Hamilton-Jacobi equation holds with the Q term and continuity holds (d = 1, 3), and equals -2 Q a E under the classical equations (d = 1, 3), by calling ClassicalActionWave.residual_identity.",
+          "All 14 audited declarations compile with Lean core only, zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Port the exact SymPy check var-fisher-variation-is-bohm-potential to Lean core: Smolin 2015 eq. 31 Fisher term varies to the quantum potential of eq. 52.",
+        "role": "Exact kernel-checked Lean 4 theorem module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
+        "subject": "lean4/variety_fisher.lean",
+        "symbols": [
+          "VarietyFisher.derivation_one",
+          "VarietyFisher.derivation_two",
+          "VarietyFisher.derivation_inv",
+          "VarietyFisher.fisherEL",
+          "VarietyFisher.fisher_el_eq_q",
+          "VarietyFisher.fisherEL2",
+          "VarietyFisher.fisherEL3",
+          "VarietyFisher.fisher_el_eq_q2",
+          "VarietyFisher.fisher_el_eq_q3",
+          "VarietyFisher.wave_exact_with_q",
+          "VarietyFisher.wave_exact_with_q3",
+          "VarietyFisher.residual_is_minus_q",
+          "VarietyFisher.residual_is_minus_q3",
+          "VarietyFisher.fisher_variation_is_bohm_potential"
+        ]
+      },
+      "sha256": "44ad101f36322e9689c506a8e019806e020e726f9c3929660cf1670e44b5b0b6"
+    },
+    {
+      "bytes": 3998,
+      "original_paths": [
+        "lean4/VarietyFisher.contract.score.yaml#variety-fisher-2026-11-11-lean-14-declarations-renamed-pascalcase"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/VarietyFisher.lean\",\n    \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n  },\n  \"boundaries\": [\n    \"Commutative ring, derivations, the laws a*a = rho, rho*rho_i = 1 and D E = (i/hbar)(D S) E are supplied hypotheses; the Euler-Lagrange expression is the formal one and is not derived from a functional derivative; the large-N limit of Smolin 2015 is not touched; no real analysis.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:variety-fisher:lean4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/axioms.lean\",\n      \"sha256\": \"c3588cf5422a7070fe50043302977f0dee73e07e85d169ab0c16a8788b99125f\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/admissions.json\",\n      \"sha256\": \"f52ac164ce8717fcb4ea2ffdc58ade5801b4f715498e42482395195a160564e7\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/README.md\",\n      \"sha256\": \"14b79a6537a61282d6040e5860f9716dc1a2f7592e39bcf4e2ab678bead2b1c3\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m1.lean\",\n      \"sha256\": \"9f4c54667743de9ff0ee30c2b20254531989b8838e400cae57bff964f98a6a9e\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m2.lean\",\n      \"sha256\": \"3784a207423c4bec73a02dfcc5fe314da066da0a6e965eed5171559c64199c11\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m3.lean\",\n      \"sha256\": \"8b589638406612ed39dea5e224008c08a0ff52e70595e19786939157f2d0a181\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m4.lean\",\n      \"sha256\": \"754d68d279925cb1ea1b935d0a33be6c4b33d336035f1ed9e777ad6d74f1e792\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m5.lean\",\n      \"sha256\": \"0c9ab137cce7576f9dd53b2d4dcd489eb568ea7ad00f78c8abc432e3b9b8b1b2\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/control.lean\",\n      \"sha256\": \"31b3337490af5529beef48fa9d8a5b5b130a37e0114d8768e8689f1675deeaaa\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Proves that the formal Euler-Lagrange expression of k (D rho)^2 / rho equals -4 k (Lap a)/a in one, two and three dimensions when rho = a*a, a*ai = 1 and k is constant; with 8k = hbar^2/m this is Bohm's quantum potential.\",\n    \"Proves that the doubled Schroedinger residual of a*E vanishes when the Hamilton-Jacobi equation holds with the Q term and continuity holds (d = 1, 3), and equals -2 Q a E under the classical equations (d = 1, 3), by calling ClassicalActionWave.residual_identity.\",\n    \"All 14 audited declarations compile with Lean core only, zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Port the exact SymPy check var-fisher-variation-is-bohm-potential to Lean core: Smolin 2015 eq. 31 Fisher term varies to the quantum potential of eq. 52.\",\n  \"role\": \"Exact kernel-checked Lean 4 theorem module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\",\n  \"subject\": \"lean4/VarietyFisher.lean\",\n  \"symbols\": [\n    \"VarietyFisher.derivation_one\",\n    \"VarietyFisher.derivation_two\",\n    \"VarietyFisher.derivation_inv\",\n    \"VarietyFisher.fisherEL\",\n    \"VarietyFisher.fisher_el_eq_q\",\n    \"VarietyFisher.fisherEL2\",\n    \"VarietyFisher.fisherEL3\",\n    \"VarietyFisher.fisher_el_eq_q2\",\n    \"VarietyFisher.fisher_el_eq_q3\",\n    \"VarietyFisher.wave_exact_with_q\",\n    \"VarietyFisher.wave_exact_with_q3\",\n    \"VarietyFisher.residual_is_minus_q\",\n    \"VarietyFisher.residual_is_minus_q3\",\n    \"VarietyFisher.fisher_variation_is_bohm_potential\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/VarietyFisher.lean",
+          "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+        },
+        "boundaries": [
+          "Commutative ring, derivations, the laws a*a = rho, rho*rho_i = 1 and D E = (i/hbar)(D S) E are supplied hypotheses; the Euler-Lagrange expression is the formal one and is not derived from a functional derivative; the large-N limit of Smolin 2015 is not touched; no real analysis."
+        ],
+        "contract_urn": "urn:tfqm:variety-fisher:lean4",
+        "evidence": [
+          {
+            "path": "lean4/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/axioms.lean",
+            "sha256": "c3588cf5422a7070fe50043302977f0dee73e07e85d169ab0c16a8788b99125f"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/admissions.json",
+            "sha256": "f52ac164ce8717fcb4ea2ffdc58ade5801b4f715498e42482395195a160564e7"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/README.md",
+            "sha256": "14b79a6537a61282d6040e5860f9716dc1a2f7592e39bcf4e2ab678bead2b1c3"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m1.lean",
+            "sha256": "9f4c54667743de9ff0ee30c2b20254531989b8838e400cae57bff964f98a6a9e"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m2.lean",
+            "sha256": "3784a207423c4bec73a02dfcc5fe314da066da0a6e965eed5171559c64199c11"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m3.lean",
+            "sha256": "8b589638406612ed39dea5e224008c08a0ff52e70595e19786939157f2d0a181"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m4.lean",
+            "sha256": "754d68d279925cb1ea1b935d0a33be6c4b33d336035f1ed9e777ad6d74f1e792"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m5.lean",
+            "sha256": "0c9ab137cce7576f9dd53b2d4dcd489eb568ea7ad00f78c8abc432e3b9b8b1b2"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/control.lean",
+            "sha256": "31b3337490af5529beef48fa9d8a5b5b130a37e0114d8768e8689f1675deeaaa"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Proves that the formal Euler-Lagrange expression of k (D rho)^2 / rho equals -4 k (Lap a)/a in one, two and three dimensions when rho = a*a, a*ai = 1 and k is constant; with 8k = hbar^2/m this is Bohm's quantum potential.",
+          "Proves that the doubled Schroedinger residual of a*E vanishes when the Hamilton-Jacobi equation holds with the Q term and continuity holds (d = 1, 3), and equals -2 Q a E under the classical equations (d = 1, 3), by calling ClassicalActionWave.residual_identity.",
+          "All 14 audited declarations compile with Lean core only, zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Port the exact SymPy check var-fisher-variation-is-bohm-potential to Lean core: Smolin 2015 eq. 31 Fisher term varies to the quantum potential of eq. 52.",
+        "role": "Exact kernel-checked Lean 4 theorem module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
+        "subject": "lean4/VarietyFisher.lean",
+        "symbols": [
+          "VarietyFisher.derivation_one",
+          "VarietyFisher.derivation_two",
+          "VarietyFisher.derivation_inv",
+          "VarietyFisher.fisherEL",
+          "VarietyFisher.fisher_el_eq_q",
+          "VarietyFisher.fisherEL2",
+          "VarietyFisher.fisherEL3",
+          "VarietyFisher.fisher_el_eq_q2",
+          "VarietyFisher.fisher_el_eq_q3",
+          "VarietyFisher.wave_exact_with_q",
+          "VarietyFisher.wave_exact_with_q3",
+          "VarietyFisher.residual_is_minus_q",
+          "VarietyFisher.residual_is_minus_q3",
+          "VarietyFisher.fisher_variation_is_bohm_potential"
+        ]
+      },
+      "sha256": "6c8c4ac434a628688d7039c49ca177d7ff562fa2e854d0daf8368882bd71090d"
+    },
+    {
+      "bytes": 4166,
+      "original_paths": [
+        "lean4/VarietyFisher.contract.score.yaml#variety-fisher-2026-11-11-lean-14-declarations-six-mutants"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/VarietyFisher.lean\",\n    \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n  },\n  \"boundaries\": [\n    \"Commutative ring, derivations, the laws a*a = rho, rho*rho_i = 1 and D E = (i/hbar)(D S) E are supplied hypotheses; the Euler-Lagrange expression is the formal one and is not derived from a functional derivative; the large-N limit of Smolin 2015 is not touched; no real analysis.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:variety-fisher:lean4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/axioms.lean\",\n      \"sha256\": \"147ec02d99020f1563f88e2650542950bf4dc6565c2fbf432dd55be494433814\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/admissions.json\",\n      \"sha256\": \"f52ac164ce8717fcb4ea2ffdc58ade5801b4f715498e42482395195a160564e7\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/README.md\",\n      \"sha256\": \"de7089d3285e57058664cc4b175c415ca0c140cc39434caf987790527b620618\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m1.lean\",\n      \"sha256\": \"fd07326f48168489b1beffeee3c6cada28ae5119627cca1541e7d03906da1abf\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m2.lean\",\n      \"sha256\": \"066ac2db01799afed9e7a2f2b341eff9857fc1ba8e1182fb322384bd035cf98c\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m3.lean\",\n      \"sha256\": \"7227b8d6cb9c8689b4ec062d2acd579dc4a8becd0e9434d9fca906489f03aeb2\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m4.lean\",\n      \"sha256\": \"0941ad66bfdbf38930dd8db0e06c9a771cb0171e75f9de7ccd67e264e9937f73\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m5.lean\",\n      \"sha256\": \"7d411d59f04cb9736146996a43f1dc146fc667af5e298a3c4f469d9f15357f4a\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m6.lean\",\n      \"sha256\": \"c63ce29ec23a86f30ab485ac8752b0b699f4433d59a694f853a91aa0082e3556\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/control.lean\",\n      \"sha256\": \"1570403330881d04b0f50b2d8240a7f09702e680fa42e38ffbbeee18518e38df\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Proves that the formal Euler-Lagrange expression of k (D rho)^2 / rho equals -4 k (Lap a)/a in one, two and three dimensions when rho = a*a, a*ai = 1 and k is constant; with 8k = hbar^2/m this is Bohm's quantum potential.\",\n    \"Proves that the doubled Schroedinger residual of a*E vanishes when the Hamilton-Jacobi equation holds with the Q term and continuity holds (d = 1, 3), and equals -2 Q a E under the classical equations (d = 1, 3), by calling ClassicalActionWave.residual_identity.\",\n    \"All 14 audited declarations compile with Lean core only, zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Port the exact SymPy check var-fisher-variation-is-bohm-potential to Lean core: Smolin 2015 eq. 31 Fisher term varies to the quantum potential of eq. 52.\",\n  \"role\": \"Exact kernel-checked Lean 4 theorem module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\",\n  \"subject\": \"lean4/VarietyFisher.lean\",\n  \"symbols\": [\n    \"VarietyFisher.derivation_one\",\n    \"VarietyFisher.derivation_two\",\n    \"VarietyFisher.derivation_inv\",\n    \"VarietyFisher.fisherEL\",\n    \"VarietyFisher.fisher_el_eq_q\",\n    \"VarietyFisher.fisherEL2\",\n    \"VarietyFisher.fisherEL3\",\n    \"VarietyFisher.fisher_el_eq_q2\",\n    \"VarietyFisher.fisher_el_eq_q3\",\n    \"VarietyFisher.wave_exact_with_q\",\n    \"VarietyFisher.wave_exact_with_q3\",\n    \"VarietyFisher.residual_is_minus_q\",\n    \"VarietyFisher.residual_is_minus_q3\",\n    \"VarietyFisher.fisher_variation_is_bohm_potential\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/VarietyFisher.lean",
+          "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+        },
+        "boundaries": [
+          "Commutative ring, derivations, the laws a*a = rho, rho*rho_i = 1 and D E = (i/hbar)(D S) E are supplied hypotheses; the Euler-Lagrange expression is the formal one and is not derived from a functional derivative; the large-N limit of Smolin 2015 is not touched; no real analysis."
+        ],
+        "contract_urn": "urn:tfqm:variety-fisher:lean4",
+        "evidence": [
+          {
+            "path": "lean4/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/axioms.lean",
+            "sha256": "147ec02d99020f1563f88e2650542950bf4dc6565c2fbf432dd55be494433814"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/admissions.json",
+            "sha256": "f52ac164ce8717fcb4ea2ffdc58ade5801b4f715498e42482395195a160564e7"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/README.md",
+            "sha256": "de7089d3285e57058664cc4b175c415ca0c140cc39434caf987790527b620618"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m1.lean",
+            "sha256": "fd07326f48168489b1beffeee3c6cada28ae5119627cca1541e7d03906da1abf"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m2.lean",
+            "sha256": "066ac2db01799afed9e7a2f2b341eff9857fc1ba8e1182fb322384bd035cf98c"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m3.lean",
+            "sha256": "7227b8d6cb9c8689b4ec062d2acd579dc4a8becd0e9434d9fca906489f03aeb2"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m4.lean",
+            "sha256": "0941ad66bfdbf38930dd8db0e06c9a771cb0171e75f9de7ccd67e264e9937f73"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m5.lean",
+            "sha256": "7d411d59f04cb9736146996a43f1dc146fc667af5e298a3c4f469d9f15357f4a"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m6.lean",
+            "sha256": "c63ce29ec23a86f30ab485ac8752b0b699f4433d59a694f853a91aa0082e3556"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/control.lean",
+            "sha256": "1570403330881d04b0f50b2d8240a7f09702e680fa42e38ffbbeee18518e38df"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Proves that the formal Euler-Lagrange expression of k (D rho)^2 / rho equals -4 k (Lap a)/a in one, two and three dimensions when rho = a*a, a*ai = 1 and k is constant; with 8k = hbar^2/m this is Bohm's quantum potential.",
+          "Proves that the doubled Schroedinger residual of a*E vanishes when the Hamilton-Jacobi equation holds with the Q term and continuity holds (d = 1, 3), and equals -2 Q a E under the classical equations (d = 1, 3), by calling ClassicalActionWave.residual_identity.",
+          "All 14 audited declarations compile with Lean core only, zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Port the exact SymPy check var-fisher-variation-is-bohm-potential to Lean core: Smolin 2015 eq. 31 Fisher term varies to the quantum potential of eq. 52.",
+        "role": "Exact kernel-checked Lean 4 theorem module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
+        "subject": "lean4/VarietyFisher.lean",
+        "symbols": [
+          "VarietyFisher.derivation_one",
+          "VarietyFisher.derivation_two",
+          "VarietyFisher.derivation_inv",
+          "VarietyFisher.fisherEL",
+          "VarietyFisher.fisher_el_eq_q",
+          "VarietyFisher.fisherEL2",
+          "VarietyFisher.fisherEL3",
+          "VarietyFisher.fisher_el_eq_q2",
+          "VarietyFisher.fisher_el_eq_q3",
+          "VarietyFisher.wave_exact_with_q",
+          "VarietyFisher.wave_exact_with_q3",
+          "VarietyFisher.residual_is_minus_q",
+          "VarietyFisher.residual_is_minus_q3",
+          "VarietyFisher.fisher_variation_is_bohm_potential"
+        ]
+      },
+      "sha256": "47448688dedb3a534f5c60a94ec1f07b5d10c7fe732b0560a3b25418cd6871ce"
+    },
+    {
+      "sha256": "315d839c742c5a104b24723310d2821a07d9174dd8b8248146453a5fa39c2f27",
+      "bytes": 1071,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/VarietyFisher.lean",
+          "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/VarietyFisher",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "derivation_one",
+          "derivation_two",
+          "derivation_inv",
+          "fisherEL",
+          "fisher_el_eq_q",
+          "fisherEL2",
+          "fisherEL3",
+          "fisher_el_eq_q2",
+          "fisher_el_eq_q3",
+          "wave_exact_with_q",
+          "wave_exact_with_q3",
+          "residual_is_minus_q",
+          "residual_is_minus_q3",
+          "fisher_variation_is_bohm_potential"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/VarietyFisher.lean\",\n    \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/VarietyFisher\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"derivation_one\",\n    \"derivation_two\",\n    \"derivation_inv\",\n    \"fisherEL\",\n    \"fisher_el_eq_q\",\n    \"fisherEL2\",\n    \"fisherEL3\",\n    \"fisher_el_eq_q2\",\n    \"fisher_el_eq_q3\",\n    \"wave_exact_with_q\",\n    \"wave_exact_with_q3\",\n    \"residual_is_minus_q\",\n    \"residual_is_minus_q3\",\n    \"fisher_variation_is_bohm_potential\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/VarietyFisher.lean"
+      ]
+    },
+    {
+      "sha256": "e091a037d9177a08a2d9b2b0982611ce19e7b2ec0addb922e1ec367f3b644842",
+      "bytes": 1359,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/VarietyFisher.lean",
+          "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:VarietyFisher",
+        "symbols": [
+          "derivation_one",
+          "derivation_two",
+          "derivation_inv",
+          "fisherEL",
+          "fisher_el_eq_q",
+          "fisherEL2",
+          "fisherEL3",
+          "fisher_el_eq_q2",
+          "fisher_el_eq_q3",
+          "wave_exact_with_q",
+          "wave_exact_with_q3",
+          "residual_is_minus_q",
+          "residual_is_minus_q3",
+          "fisher_variation_is_bohm_potential"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/VarietyFisher.lean at sha256 61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/VarietyFisher.lean\",\n    \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:VarietyFisher\",\n  \"symbols\": [\n    \"derivation_one\",\n    \"derivation_two\",\n    \"derivation_inv\",\n    \"fisherEL\",\n    \"fisher_el_eq_q\",\n    \"fisherEL2\",\n    \"fisherEL3\",\n    \"fisher_el_eq_q2\",\n    \"fisher_el_eq_q3\",\n    \"wave_exact_with_q\",\n    \"wave_exact_with_q3\",\n    \"residual_is_minus_q\",\n    \"residual_is_minus_q3\",\n    \"fisher_variation_is_bohm_potential\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/VarietyFisher.lean at sha256 61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/VarietyFisher.lean"
+      ]
+    }
+  ],
+  "current_contract": "e091a037d9177a08a2d9b2b0982611ce19e7b2ec0addb922e1ec367f3b644842",
+  "current_scoring": "687113175ba1bd712b7a2134e54cc5273d313bc8b049ec0cd2251fab990352e5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2937,
+      "original_paths": [
+        "lean4/variety_fisher.contract.score.yaml#variety-fisher-2026-11-11-lean-14-declarations"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/variety_fisher.lean\",\n    \"sha256\": \"ee312465f9a3c83eb11180ca6c5fe620e74f8b33aa1e16ff197cfc3753d12660\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-lean-14-declarations\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity; every declaration is listed in the contract and maps to a Python check item (ok1, ok2, ok3); AuthorityEffect None.\",\n    \"G2\": \"Ring-identity proofs (Lean core grind) of the same identities as the exact SymPy check checks/independent/var-fisher-variation-is-bohm-potential.py; five false variants fail to compile and a control compiles (evidence/least_action/variety_fisher/mutations).\",\n    \"G3\": \"Direct lean compilation with no errors or warnings; per-declaration #print axioms in evidence/least_action/variety_fisher/axioms.lean admit only propext, Classical.choice and Quot.sound; no sorry.\",\n    \"G4\": \"Axiom file and mutation files are in the evidence directory; no verification script.\",\n    \"G5\": \"About 215-line formalization; supplied laws are named hypotheses and admissions F-EL and F-RING are recorded as OPEN.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T12:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/variety_fisher.lean\",\n      \"sha256\": \"ee312465f9a3c83eb11180ca6c5fe620e74f8b33aa1e16ff197cfc3753d12660\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/axioms.lean\",\n      \"sha256\": \"c3588cf5422a7070fe50043302977f0dee73e07e85d169ab0c16a8788b99125f\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/admissions.json\",\n      \"sha256\": \"575c17abf26489879b3040f6260c4cc4a5a09b9dbb0e7e88b2b132646ec022a4\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m1.lean\",\n      \"sha256\": \"9f4c54667743de9ff0ee30c2b20254531989b8838e400cae57bff964f98a6a9e\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/control.lean\",\n      \"sha256\": \"31b3337490af5529beef48fa9d8a5b5b130a37e0114d8768e8689f1675deeaaa\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Kernel-checked Lean 4 development with per-declaration axiom audit and mutation tests; no verification script.\",\n  \"open_higher_grade_findings\": [\n    \"Euler-Lagrange expression is formal (admission F-EL); sqrt, inverse and exponential enter only as ring elements with supplied laws (admission F-RING); no real-analysis instance.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/variety_fisher.lean",
+          "sha256": "ee312465f9a3c83eb11180ca6c5fe620e74f8b33aa1e16ff197cfc3753d12660"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-lean-14-declarations",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity; every declaration is listed in the contract and maps to a Python check item (ok1, ok2, ok3); AuthorityEffect None.",
+          "G2": "Ring-identity proofs (Lean core grind) of the same identities as the exact SymPy check checks/independent/var-fisher-variation-is-bohm-potential.py; five false variants fail to compile and a control compiles (evidence/least_action/variety_fisher/mutations).",
+          "G3": "Direct lean compilation with no errors or warnings; per-declaration #print axioms in evidence/least_action/variety_fisher/axioms.lean admit only propext, Classical.choice and Quot.sound; no sorry.",
+          "G4": "Axiom file and mutation files are in the evidence directory; no verification script.",
+          "G5": "About 215-line formalization; supplied laws are named hypotheses and admissions F-EL and F-RING are recorded as OPEN."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T12:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/variety_fisher.lean",
+            "sha256": "ee312465f9a3c83eb11180ca6c5fe620e74f8b33aa1e16ff197cfc3753d12660"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/axioms.lean",
+            "sha256": "c3588cf5422a7070fe50043302977f0dee73e07e85d169ab0c16a8788b99125f"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/admissions.json",
+            "sha256": "575c17abf26489879b3040f6260c4cc4a5a09b9dbb0e7e88b2b132646ec022a4"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m1.lean",
+            "sha256": "9f4c54667743de9ff0ee30c2b20254531989b8838e400cae57bff964f98a6a9e"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/control.lean",
+            "sha256": "31b3337490af5529beef48fa9d8a5b5b130a37e0114d8768e8689f1675deeaaa"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Kernel-checked Lean 4 development with per-declaration axiom audit and mutation tests; no verification script.",
+        "open_higher_grade_findings": [
+          "Euler-Lagrange expression is formal (admission F-EL); sqrt, inverse and exponential enter only as ring elements with supplied laws (admission F-RING); no real-analysis instance."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "7104d3149e1b9a305b666419887c8c0d5ee6976cd636981a6ceaf8fa040bd52d"
+    },
+    {
+      "bytes": 3763,
+      "original_paths": [
+        "lean4/variety_fisher.contract.score.yaml#variety-fisher-2026-11-11-lean-14-declarations"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/variety_fisher.lean\",\n    \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-lean-14-declarations\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity; every declaration is listed in the contract and maps to a Python check item (ok1, ok2, ok3); AuthorityEffect None.\",\n    \"G2\": \"Ring-identity proofs (Lean core grind) of the same identities as the exact SymPy check checks/independent/var-fisher-variation-is-bohm-potential.py; five false variants fail to compile and a control compiles (evidence/least_action/variety_fisher/mutations).\",\n    \"G3\": \"Direct lean compilation with no errors or warnings; per-declaration #print axioms in evidence/least_action/variety_fisher/axioms.lean admit only propext, Classical.choice and Quot.sound; no sorry.\",\n    \"G4\": \"Axiom file and mutation files are in the evidence directory; no verification script.\",\n    \"G5\": \"207-line formalization; supplied laws are named hypotheses and admissions F-EL and F-RING are recorded as OPEN.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T12:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/variety_fisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/axioms.lean\",\n      \"sha256\": \"c3588cf5422a7070fe50043302977f0dee73e07e85d169ab0c16a8788b99125f\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/admissions.json\",\n      \"sha256\": \"f52ac164ce8717fcb4ea2ffdc58ade5801b4f715498e42482395195a160564e7\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/README.md\",\n      \"sha256\": \"14b79a6537a61282d6040e5860f9716dc1a2f7592e39bcf4e2ab678bead2b1c3\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m1.lean\",\n      \"sha256\": \"9f4c54667743de9ff0ee30c2b20254531989b8838e400cae57bff964f98a6a9e\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m2.lean\",\n      \"sha256\": \"3784a207423c4bec73a02dfcc5fe314da066da0a6e965eed5171559c64199c11\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m3.lean\",\n      \"sha256\": \"8b589638406612ed39dea5e224008c08a0ff52e70595e19786939157f2d0a181\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m4.lean\",\n      \"sha256\": \"754d68d279925cb1ea1b935d0a33be6c4b33d336035f1ed9e777ad6d74f1e792\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m5.lean\",\n      \"sha256\": \"0c9ab137cce7576f9dd53b2d4dcd489eb568ea7ad00f78c8abc432e3b9b8b1b2\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/control.lean\",\n      \"sha256\": \"31b3337490af5529beef48fa9d8a5b5b130a37e0114d8768e8689f1675deeaaa\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Kernel-checked Lean 4 development with per-declaration axiom audit and mutation tests; no verification script.\",\n  \"open_higher_grade_findings\": [\n    \"Euler-Lagrange expression is formal (admission F-EL); sqrt, inverse and exponential enter only as ring elements with supplied laws (admission F-RING); no real-analysis instance.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/variety_fisher.lean",
+          "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-lean-14-declarations",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity; every declaration is listed in the contract and maps to a Python check item (ok1, ok2, ok3); AuthorityEffect None.",
+          "G2": "Ring-identity proofs (Lean core grind) of the same identities as the exact SymPy check checks/independent/var-fisher-variation-is-bohm-potential.py; five false variants fail to compile and a control compiles (evidence/least_action/variety_fisher/mutations).",
+          "G3": "Direct lean compilation with no errors or warnings; per-declaration #print axioms in evidence/least_action/variety_fisher/axioms.lean admit only propext, Classical.choice and Quot.sound; no sorry.",
+          "G4": "Axiom file and mutation files are in the evidence directory; no verification script.",
+          "G5": "207-line formalization; supplied laws are named hypotheses and admissions F-EL and F-RING are recorded as OPEN."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T12:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/variety_fisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/axioms.lean",
+            "sha256": "c3588cf5422a7070fe50043302977f0dee73e07e85d169ab0c16a8788b99125f"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/admissions.json",
+            "sha256": "f52ac164ce8717fcb4ea2ffdc58ade5801b4f715498e42482395195a160564e7"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/README.md",
+            "sha256": "14b79a6537a61282d6040e5860f9716dc1a2f7592e39bcf4e2ab678bead2b1c3"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m1.lean",
+            "sha256": "9f4c54667743de9ff0ee30c2b20254531989b8838e400cae57bff964f98a6a9e"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m2.lean",
+            "sha256": "3784a207423c4bec73a02dfcc5fe314da066da0a6e965eed5171559c64199c11"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m3.lean",
+            "sha256": "8b589638406612ed39dea5e224008c08a0ff52e70595e19786939157f2d0a181"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m4.lean",
+            "sha256": "754d68d279925cb1ea1b935d0a33be6c4b33d336035f1ed9e777ad6d74f1e792"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m5.lean",
+            "sha256": "0c9ab137cce7576f9dd53b2d4dcd489eb568ea7ad00f78c8abc432e3b9b8b1b2"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/control.lean",
+            "sha256": "31b3337490af5529beef48fa9d8a5b5b130a37e0114d8768e8689f1675deeaaa"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Kernel-checked Lean 4 development with per-declaration axiom audit and mutation tests; no verification script.",
+        "open_higher_grade_findings": [
+          "Euler-Lagrange expression is formal (admission F-EL); sqrt, inverse and exponential enter only as ring elements with supplied laws (admission F-RING); no real-analysis instance."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "38a30550561102bf73a8af354b37fcb063fe19eaac33e0236d3a137bcf8071ef"
+    },
+    {
+      "bytes": 3780,
+      "original_paths": [
+        "lean4/VarietyFisher.contract.score.yaml#variety-fisher-2026-11-11-lean-14-declarations-renamed-pascalcase"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/VarietyFisher.lean\",\n    \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-lean-14-declarations-renamed-pascalcase\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity; every declaration is listed in the contract and maps to a Python check item (ok1, ok2, ok3); AuthorityEffect None.\",\n    \"G2\": \"Ring-identity proofs (Lean core grind) of the same identities as the exact SymPy check checks/independent/var-fisher-variation-is-bohm-potential.py; five false variants fail to compile and a control compiles (evidence/least_action/variety_fisher/mutations).\",\n    \"G3\": \"Direct lean compilation with no errors or warnings; per-declaration #print axioms in evidence/least_action/variety_fisher/axioms.lean admit only propext, Classical.choice and Quot.sound; no sorry.\",\n    \"G4\": \"Axiom file and mutation files are in the evidence directory; no verification script.\",\n    \"G5\": \"207-line formalization; supplied laws are named hypotheses and admissions F-EL and F-RING are recorded as OPEN.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T13:30:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/axioms.lean\",\n      \"sha256\": \"c3588cf5422a7070fe50043302977f0dee73e07e85d169ab0c16a8788b99125f\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/admissions.json\",\n      \"sha256\": \"f52ac164ce8717fcb4ea2ffdc58ade5801b4f715498e42482395195a160564e7\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/README.md\",\n      \"sha256\": \"14b79a6537a61282d6040e5860f9716dc1a2f7592e39bcf4e2ab678bead2b1c3\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m1.lean\",\n      \"sha256\": \"9f4c54667743de9ff0ee30c2b20254531989b8838e400cae57bff964f98a6a9e\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m2.lean\",\n      \"sha256\": \"3784a207423c4bec73a02dfcc5fe314da066da0a6e965eed5171559c64199c11\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m3.lean\",\n      \"sha256\": \"8b589638406612ed39dea5e224008c08a0ff52e70595e19786939157f2d0a181\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m4.lean\",\n      \"sha256\": \"754d68d279925cb1ea1b935d0a33be6c4b33d336035f1ed9e777ad6d74f1e792\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m5.lean\",\n      \"sha256\": \"0c9ab137cce7576f9dd53b2d4dcd489eb568ea7ad00f78c8abc432e3b9b8b1b2\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/control.lean\",\n      \"sha256\": \"31b3337490af5529beef48fa9d8a5b5b130a37e0114d8768e8689f1675deeaaa\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Kernel-checked Lean 4 development with per-declaration axiom audit and mutation tests; no verification script.\",\n  \"open_higher_grade_findings\": [\n    \"Euler-Lagrange expression is formal (admission F-EL); sqrt, inverse and exponential enter only as ring elements with supplied laws (admission F-RING); no real-analysis instance.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/VarietyFisher.lean",
+          "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-lean-14-declarations-renamed-pascalcase",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity; every declaration is listed in the contract and maps to a Python check item (ok1, ok2, ok3); AuthorityEffect None.",
+          "G2": "Ring-identity proofs (Lean core grind) of the same identities as the exact SymPy check checks/independent/var-fisher-variation-is-bohm-potential.py; five false variants fail to compile and a control compiles (evidence/least_action/variety_fisher/mutations).",
+          "G3": "Direct lean compilation with no errors or warnings; per-declaration #print axioms in evidence/least_action/variety_fisher/axioms.lean admit only propext, Classical.choice and Quot.sound; no sorry.",
+          "G4": "Axiom file and mutation files are in the evidence directory; no verification script.",
+          "G5": "207-line formalization; supplied laws are named hypotheses and admissions F-EL and F-RING are recorded as OPEN."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T13:30:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/axioms.lean",
+            "sha256": "c3588cf5422a7070fe50043302977f0dee73e07e85d169ab0c16a8788b99125f"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/admissions.json",
+            "sha256": "f52ac164ce8717fcb4ea2ffdc58ade5801b4f715498e42482395195a160564e7"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/README.md",
+            "sha256": "14b79a6537a61282d6040e5860f9716dc1a2f7592e39bcf4e2ab678bead2b1c3"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m1.lean",
+            "sha256": "9f4c54667743de9ff0ee30c2b20254531989b8838e400cae57bff964f98a6a9e"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m2.lean",
+            "sha256": "3784a207423c4bec73a02dfcc5fe314da066da0a6e965eed5171559c64199c11"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m3.lean",
+            "sha256": "8b589638406612ed39dea5e224008c08a0ff52e70595e19786939157f2d0a181"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m4.lean",
+            "sha256": "754d68d279925cb1ea1b935d0a33be6c4b33d336035f1ed9e777ad6d74f1e792"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m5.lean",
+            "sha256": "0c9ab137cce7576f9dd53b2d4dcd489eb568ea7ad00f78c8abc432e3b9b8b1b2"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/control.lean",
+            "sha256": "31b3337490af5529beef48fa9d8a5b5b130a37e0114d8768e8689f1675deeaaa"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Kernel-checked Lean 4 development with per-declaration axiom audit and mutation tests; no verification script.",
+        "open_higher_grade_findings": [
+          "Euler-Lagrange expression is formal (admission F-EL); sqrt, inverse and exponential enter only as ring elements with supplied laws (admission F-RING); no real-analysis instance."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "11038ed202a8873d0b29692b39c78d3920fee8ca0c2cc1f3ed853d6974cb16d0"
+    },
+    {
+      "bytes": 3941,
+      "original_paths": [
+        "lean4/VarietyFisher.contract.score.yaml#variety-fisher-2026-11-11-lean-14-declarations-six-mutants"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/VarietyFisher.lean\",\n    \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-lean-14-declarations-six-mutants\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity; every declaration is listed in the contract and maps to a Python check item (ok1, ok2, ok3); AuthorityEffect None.\",\n    \"G2\": \"Ring-identity proofs (Lean core grind) of the same identities as the exact SymPy check checks/independent/var-fisher-variation-is-bohm-potential.py; five false variants fail to compile and a control compiles (evidence/least_action/variety_fisher/mutations).\",\n    \"G3\": \"Direct lean compilation with no errors or warnings; per-declaration #print axioms in evidence/least_action/variety_fisher/axioms.lean admit only propext, Classical.choice and Quot.sound; no sorry.\",\n    \"G4\": \"Axiom file and mutation files are in the evidence directory; no verification script.\",\n    \"G5\": \"207-line formalization; supplied laws are named hypotheses and admissions F-EL and F-RING are recorded as OPEN.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T15:00:49+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/axioms.lean\",\n      \"sha256\": \"147ec02d99020f1563f88e2650542950bf4dc6565c2fbf432dd55be494433814\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/admissions.json\",\n      \"sha256\": \"f52ac164ce8717fcb4ea2ffdc58ade5801b4f715498e42482395195a160564e7\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/README.md\",\n      \"sha256\": \"de7089d3285e57058664cc4b175c415ca0c140cc39434caf987790527b620618\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m1.lean\",\n      \"sha256\": \"fd07326f48168489b1beffeee3c6cada28ae5119627cca1541e7d03906da1abf\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m2.lean\",\n      \"sha256\": \"066ac2db01799afed9e7a2f2b341eff9857fc1ba8e1182fb322384bd035cf98c\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m3.lean\",\n      \"sha256\": \"7227b8d6cb9c8689b4ec062d2acd579dc4a8becd0e9434d9fca906489f03aeb2\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m4.lean\",\n      \"sha256\": \"0941ad66bfdbf38930dd8db0e06c9a771cb0171e75f9de7ccd67e264e9937f73\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m5.lean\",\n      \"sha256\": \"7d411d59f04cb9736146996a43f1dc146fc667af5e298a3c4f469d9f15357f4a\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/m6.lean\",\n      \"sha256\": \"c63ce29ec23a86f30ab485ac8752b0b699f4433d59a694f853a91aa0082e3556\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher/mutations/control.lean\",\n      \"sha256\": \"1570403330881d04b0f50b2d8240a7f09702e680fa42e38ffbbeee18518e38df\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Kernel-checked Lean 4 development with per-declaration axiom audit and mutation tests; no verification script.\",\n  \"open_higher_grade_findings\": [\n    \"Euler-Lagrange expression is formal (admission F-EL); sqrt, inverse and exponential enter only as ring elements with supplied laws (admission F-RING); no real-analysis instance.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/VarietyFisher.lean",
+          "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-lean-14-declarations-six-mutants",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity; every declaration is listed in the contract and maps to a Python check item (ok1, ok2, ok3); AuthorityEffect None.",
+          "G2": "Ring-identity proofs (Lean core grind) of the same identities as the exact SymPy check checks/independent/var-fisher-variation-is-bohm-potential.py; five false variants fail to compile and a control compiles (evidence/least_action/variety_fisher/mutations).",
+          "G3": "Direct lean compilation with no errors or warnings; per-declaration #print axioms in evidence/least_action/variety_fisher/axioms.lean admit only propext, Classical.choice and Quot.sound; no sorry.",
+          "G4": "Axiom file and mutation files are in the evidence directory; no verification script.",
+          "G5": "207-line formalization; supplied laws are named hypotheses and admissions F-EL and F-RING are recorded as OPEN."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T15:00:49+00:00",
+        "evidence": [
+          {
+            "path": "lean4/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/axioms.lean",
+            "sha256": "147ec02d99020f1563f88e2650542950bf4dc6565c2fbf432dd55be494433814"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/admissions.json",
+            "sha256": "f52ac164ce8717fcb4ea2ffdc58ade5801b4f715498e42482395195a160564e7"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/README.md",
+            "sha256": "de7089d3285e57058664cc4b175c415ca0c140cc39434caf987790527b620618"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m1.lean",
+            "sha256": "fd07326f48168489b1beffeee3c6cada28ae5119627cca1541e7d03906da1abf"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m2.lean",
+            "sha256": "066ac2db01799afed9e7a2f2b341eff9857fc1ba8e1182fb322384bd035cf98c"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m3.lean",
+            "sha256": "7227b8d6cb9c8689b4ec062d2acd579dc4a8becd0e9434d9fca906489f03aeb2"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m4.lean",
+            "sha256": "0941ad66bfdbf38930dd8db0e06c9a771cb0171e75f9de7ccd67e264e9937f73"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m5.lean",
+            "sha256": "7d411d59f04cb9736146996a43f1dc146fc667af5e298a3c4f469d9f15357f4a"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/m6.lean",
+            "sha256": "c63ce29ec23a86f30ab485ac8752b0b699f4433d59a694f853a91aa0082e3556"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher/mutations/control.lean",
+            "sha256": "1570403330881d04b0f50b2d8240a7f09702e680fa42e38ffbbeee18518e38df"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Kernel-checked Lean 4 development with per-declaration axiom audit and mutation tests; no verification script.",
+        "open_higher_grade_findings": [
+          "Euler-Lagrange expression is formal (admission F-EL); sqrt, inverse and exponential enter only as ring elements with supplied laws (admission F-RING); no real-analysis instance."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "99c62bcb43e6e694398c6a324525f899600775f59ccd0ab06466af94859c1420"
+    },
+    {
+      "sha256": "86dd5ec8392fa03ab29c229b384770b3c04492e9be7c946d3e4ce5a3de933671",
+      "bytes": 979,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/VarietyFisher.lean",
+          "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 207,
+          "size_bytes": 11136,
+          "sorry_count": 0,
+          "theorem_count": 11
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/VarietyFisher.lean\",\n    \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 207,\n    \"size_bytes\": 11136,\n    \"sorry_count\": 0,\n    \"theorem_count\": 11\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/VarietyFisher.lean"
+      ]
+    },
+    {
+      "sha256": "687113175ba1bd712b7a2134e54cc5273d313bc8b049ec0cd2251fab990352e5",
+      "bytes": 1143,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/VarietyFisher.lean",
+          "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 207,
+          "size_bytes": 11136,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 14
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/VarietyFisher.lean\",\n    \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 207,\n    \"size_bytes\": 11136,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 14\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/VarietyFisher.lean"
+      ]
+    }
+  ]
+}

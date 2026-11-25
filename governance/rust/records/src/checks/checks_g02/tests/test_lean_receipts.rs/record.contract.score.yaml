@@ -1,0 +1,264 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+      "sha256": "7c5e16b50f716e156c0cca2bc3942648fd94237289803d74a6e1f0ba88cc406b"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+    "evidence": [
+      {
+        "path": "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+        "sha256": "7c5e16b50f716e156c0cca2bc3942648fd94237289803d74a6e1f0ba88cc406b"
+      }
+    ],
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Reviewed receipt checks, import-closure checks, and real Lean mutations run in a copy of the Lean workspace (ported from tests/test_lean_receipts.py). Three kinds of test: * file-only tests (always run): receipt comparison, stored receipts against current source hashes and import closures, the impor",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": []
+  },
+  "contract_history": [
+    {
+      "bytes": 3409,
+      "original_paths": [
+        "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs\",\n    \"sha256\": \"8c16c8097f1d73e0b5cffe513be59c8ef1f137dae9b65f4cd2b69b7c393008ac\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Reviewed receipt checks, import-closure checks, and real Lean mutations run in a copy of the Lean workspace (ported from tests/test_lean_receipts.py). Three kinds of test: * file-only tests (always run): receipt comparison, stored receipts \",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"reviewed\",\n    \"zero_equivalence\",\n    \"closure_value\",\n    \"test_platform_text_and_dependency_order_do_not_change_contract\",\n    \"test_all_registered_receipts_match_source_hashes_and_schema\",\n    \"test_contract_changes_fail_closed\",\n    \"test_closure_contains_transitive_sources\",\n    \"test_every_receipt_records_its_current_closure\",\n    \"root_with_transitive_edit\",\n    \"test_transitive_change_fails_receipt\",\n    \"dag_text\",\n    \"validate\",\n    \"test_unedited_repository_validates\",\n    \"test_transitive_change_fails_dag_validation\",\n    \"recovered_observer_import_binds_the_original_source_bytes\",\n    \"scoped_project_receipt_binds_its_lake_configuration\",\n    \"recovered_structures_discharge_the_assigned_claims\",\n    \"validate_with_receipt\",\n    \"test_dag_validator_rejects_omission_of_transitive_import\",\n    \"test_dag_validator_rejects_a_source_outside_the_closure\",\n    \"test_validator_parser_follows_every_import_form\",\n    \"quoted_keyword_and_numeric_module_names_bind_transitive_sources\",\n    \"test_checker_and_validator_read_the_same_closure\",\n    \"scratch_root\",\n    \"test_closure_parser_follows_every_import_form\",\n    \"mutation_cases\",\n    \"original_source\",\n    \"mutated_source\",\n    \"stated_count\",\n    \"test_mutation_table_matches_current_sources\",\n    \"scoped_project_checks_lakes_resolved_import_source\",\n    \"lean_mutations_enabled\",\n    \"make_temp_workspace\",\n    \"as_set\",\n    \"run_mutation_cases\",\n    \"test_crlf_source_census_preserves_theorem_dependencies\",\n    \"test_unmutated_census_reproduces_the_reviewed_receipt\",\n    \"test_unused_theorem_removal_and_weakening_are_rejected\",\n    \"test_profile_preorder_der25_theorem_removal_and_weakening_are_rejected\",\n    \"test_local_global_der27_theorem_removal_and_weakening_are_rejected\",\n    \"test_torsor_der29_and_internal_metatheory_der28_mutations_are_rejected\",\n    \"test_wdp_slice_der34_to_der37_theorem_removal_and_weakening_are_rejected\",\n    \"test_layer6_scheduling_and_algebraic_ast_mutations_are_rejected\",\n    \"test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected\",\n    \"test_wave2_and_projection_obstruction_ast_mutations_are_rejected\",\n    \"test_shortened_quadrature_grid_is_rejected\",\n    \"test_restricted_power_rule_is_rejected\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+          "sha256": "8c16c8097f1d73e0b5cffe513be59c8ef1f137dae9b65f4cd2b69b7c393008ac"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Reviewed receipt checks, import-closure checks, and real Lean mutations run in a copy of the Lean workspace (ported from tests/test_lean_receipts.py). Three kinds of test: * file-only tests (always run): receipt comparison, stored receipts ",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "reviewed",
+          "zero_equivalence",
+          "closure_value",
+          "test_platform_text_and_dependency_order_do_not_change_contract",
+          "test_all_registered_receipts_match_source_hashes_and_schema",
+          "test_contract_changes_fail_closed",
+          "test_closure_contains_transitive_sources",
+          "test_every_receipt_records_its_current_closure",
+          "root_with_transitive_edit",
+          "test_transitive_change_fails_receipt",
+          "dag_text",
+          "validate",
+          "test_unedited_repository_validates",
+          "test_transitive_change_fails_dag_validation",
+          "recovered_observer_import_binds_the_original_source_bytes",
+          "scoped_project_receipt_binds_its_lake_configuration",
+          "recovered_structures_discharge_the_assigned_claims",
+          "validate_with_receipt",
+          "test_dag_validator_rejects_omission_of_transitive_import",
+          "test_dag_validator_rejects_a_source_outside_the_closure",
+          "test_validator_parser_follows_every_import_form",
+          "quoted_keyword_and_numeric_module_names_bind_transitive_sources",
+          "test_checker_and_validator_read_the_same_closure",
+          "scratch_root",
+          "test_closure_parser_follows_every_import_form",
+          "mutation_cases",
+          "original_source",
+          "mutated_source",
+          "stated_count",
+          "test_mutation_table_matches_current_sources",
+          "scoped_project_checks_lakes_resolved_import_source",
+          "lean_mutations_enabled",
+          "make_temp_workspace",
+          "as_set",
+          "run_mutation_cases",
+          "test_crlf_source_census_preserves_theorem_dependencies",
+          "test_unmutated_census_reproduces_the_reviewed_receipt",
+          "test_unused_theorem_removal_and_weakening_are_rejected",
+          "test_profile_preorder_der25_theorem_removal_and_weakening_are_rejected",
+          "test_local_global_der27_theorem_removal_and_weakening_are_rejected",
+          "test_torsor_der29_and_internal_metatheory_der28_mutations_are_rejected",
+          "test_wdp_slice_der34_to_der37_theorem_removal_and_weakening_are_rejected",
+          "test_layer6_scheduling_and_algebraic_ast_mutations_are_rejected",
+          "test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected",
+          "test_wave2_and_projection_obstruction_ast_mutations_are_rejected",
+          "test_shortened_quadrature_grid_is_rejected",
+          "test_restricted_power_rule_is_rejected"
+        ]
+      },
+      "sha256": "64b5f34a7c00038cc1d817b57fa873742eeb521acdba5e44eb6f0c7f0dff0137"
+    },
+    {
+      "bytes": 1375,
+      "original_paths": [
+        "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs\",\n    \"sha256\": \"7c5e16b50f716e156c0cca2bc3942648fd94237289803d74a6e1f0ba88cc406b\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs\",\n      \"sha256\": \"7c5e16b50f716e156c0cca2bc3942648fd94237289803d74a6e1f0ba88cc406b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Reviewed receipt checks, import-closure checks, and real Lean mutations run in a copy of the Lean workspace (ported from tests/test_lean_receipts.py). Three kinds of test: * file-only tests (always run): receipt comparison, stored receipts against current source hashes and import closures, the impor\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+          "sha256": "7c5e16b50f716e156c0cca2bc3942648fd94237289803d74a6e1f0ba88cc406b"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+            "sha256": "7c5e16b50f716e156c0cca2bc3942648fd94237289803d74a6e1f0ba88cc406b"
+          }
+        ],
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Reviewed receipt checks, import-closure checks, and real Lean mutations run in a copy of the Lean workspace (ported from tests/test_lean_receipts.py). Three kinds of test: * file-only tests (always run): receipt comparison, stored receipts against current source hashes and import closures, the impor",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "0abdad7949f2ec598a03db8ceb1f6fb350adf71ae3a0594ed6654c3393b87b6b"
+    }
+  ],
+  "current_contract": "0abdad7949f2ec598a03db8ceb1f6fb350adf71ae3a0594ed6654c3393b87b6b",
+  "current_scoring": "48aaf9e71dee980d7d2dbe3fb99d4a9035b3d8eafe560e0cf9a06db5cdaba731",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1481,
+      "original_paths": [
+        "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs\",\n    \"sha256\": \"8c16c8097f1d73e0b5cffe513be59c8ef1f137dae9b65f4cd2b69b7c393008ac\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=31, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=10, cognitive_upper_bound=32, max_nesting=4\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs\",\n      \"sha256\": \"8c16c8097f1d73e0b5cffe513be59c8ef1f137dae9b65f4cd2b69b7c393008ac\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 32,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 541,\n    \"max_nesting\": 4,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 31,\n    \"tests_total\": 31\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+          "sha256": "8c16c8097f1d73e0b5cffe513be59c8ef1f137dae9b65f4cd2b69b7c393008ac"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=31, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=10, cognitive_upper_bound=32, max_nesting=4"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+            "sha256": "8c16c8097f1d73e0b5cffe513be59c8ef1f137dae9b65f4cd2b69b7c393008ac"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 32,
+          "file_max_ccn": 10,
+          "file_nloc": 541,
+          "max_nesting": 4,
+          "tests_attributed_external": 0,
+          "tests_own": 31,
+          "tests_total": 31
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "a6c97889ba7aa48f6e16ccf337e32253760506c3128d10c69a4d9a406888e1ee"
+    },
+    {
+      "bytes": 1612,
+      "original_paths": [
+        "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs\",\n    \"sha256\": \"7c5e16b50f716e156c0cca2bc3942648fd94237289803d74a6e1f0ba88cc406b\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 unsafe, 5 panic!, 101 unwrap/expect -> E.\",\n    \"G4\": \"Attributed tests present (own=31, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, eff_ccn=10, cognitive_upper_bound=9, max_nesting=5 -> A+.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs\",\n      \"sha256\": \"7c5e16b50f716e156c0cca2bc3942648fd94237289803d74a6e1f0ba88cc406b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=541, methods=47, public_symbols=0).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 9,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 541,\n    \"max_nesting\": 5,\n    \"own_tests\": 31\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+          "sha256": "7c5e16b50f716e156c0cca2bc3942648fd94237289803d74a6e1f0ba88cc406b"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 unsafe, 5 panic!, 101 unwrap/expect -> E.",
+          "G4": "Attributed tests present (own=31, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, eff_ccn=10, cognitive_upper_bound=9, max_nesting=5 -> A+."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs",
+            "sha256": "7c5e16b50f716e156c0cca2bc3942648fd94237289803d74a6e1f0ba88cc406b"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=541, methods=47, public_symbols=0).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 9,
+          "file_max_ccn": 10,
+          "file_nloc": 541,
+          "max_nesting": 5,
+          "own_tests": 31
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "48aaf9e71dee980d7d2dbe3fb99d4a9035b3d8eafe560e0cf9a06db5cdaba731"
+    }
+  ]
+}

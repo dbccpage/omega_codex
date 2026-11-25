@@ -1,0 +1,266 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
+      "sha256": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:PhaseKernels:PrimeGaussSignLaw",
+    "symbols": [
+      "mul_eq_zero_of_dvd_strict_lt",
+      "mul_eq_one_of_dvd_between",
+      "sumList_append",
+      "finRange_succ_perm",
+      "sumTo_eq_sumFin",
+      "nodup_length_le_of_subset",
+      "surj_of_inj_fin",
+      "list_map_sum_add",
+      "countEq",
+      "countEq_append",
+      "countEq_perm",
+      "countEq_pos_iff",
+      "countEq_eq_zero_of_not_mem",
+      "sum_countEq_finRange",
+      "all_eq_two_of_le_two_and_sum",
+      "countEq_le_one_of_nodup",
+      "countEq_finRange_eq_one",
+      "perm_of_countEq",
+      "sumFin_bijection_of_inj",
+      "odd_prime_ge_three",
+      "odd_prime_mod4",
+      "mul_mod_inj",
+      "exists_mul_inv",
+      "invFin",
+      "invFin_mul_eq_one",
+      "invFin_ne_zero",
+      "invFin_unique",
+      "invFin_involutive",
+      "invFin_fixed_iff",
+      "prodInt",
+      "prodInt_append",
+      "prodInt_perm",
+      "dvd_prodInt_map_sub",
+      "prodInt_map_mul",
+      "not_dvd_prodInt",
+      "unitsFin",
+      "mem_unitsFin",
+      "unitsFin_nodup",
+      "unitsFin_length",
+      "fermat_little",
+      "neg_one_not_square_of_mod4_eq_three",
+      "prodInt_involution",
+      "pm1_sq_mod",
+      "wilson_units",
+      "neg_one_is_square_of_mod4_eq_one",
+      "gaussSumScaled",
+      "gaussSum",
+      "gaussSumPartner",
+      "gaussSum_mul_partner",
+      "gaussSumScaled_of_isSquare",
+      "quad_fiber_count_le_two",
+      "quad_zero_fiber_count_eq_one",
+      "gaussSumScaled_of_not_isSquare",
+      "prime_gauss_sum_partner_mod4_eq_one",
+      "prime_gauss_sum_partner_mod4_eq_three",
+      "prime_gauss_sum_sq_mod4_eq_one",
+      "prime_gauss_sum_sq_mod4_eq_three",
+      "prime_gauss_sum_sq",
+      "prime_gauss_sum_real_iff",
+      "map_sumTo_hom",
+      "map_pow_hom",
+      "hom_gaussSum_eq_scaled",
+      "prime_gauss_sum_hom_isSquare",
+      "prime_gauss_sum_hom_not_isSquare",
+      "g3_eisenstein_sq_eq_neg_three",
+      "S11",
+      "euclid5",
+      "g5_mod11_sq_eq_five",
+      "gf4Add",
+      "gf4Mul",
+      "SGF4",
+      "char2_gf4_real_iff_countermodel"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/PhaseKernels/PrimeGaussSignLaw.lean at sha256 a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
+        "sha256": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21"
+      }
+    ]
+  },
+  "current_contract": "8c08a97809ff0ff310771cb0d31bad5aa70cc3916529dad8de46ad76a2749f59",
+  "current_scoring": "6dab6d2f5d96b4967b821d8d034cdeea7ab9ac69228becbd63b6f578f4aca6b2",
+  "contract_history": [
+    {
+      "sha256": "8c08a97809ff0ff310771cb0d31bad5aa70cc3916529dad8de46ad76a2749f59",
+      "bytes": 2955,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
+          "sha256": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:PhaseKernels:PrimeGaussSignLaw",
+        "symbols": [
+          "mul_eq_zero_of_dvd_strict_lt",
+          "mul_eq_one_of_dvd_between",
+          "sumList_append",
+          "finRange_succ_perm",
+          "sumTo_eq_sumFin",
+          "nodup_length_le_of_subset",
+          "surj_of_inj_fin",
+          "list_map_sum_add",
+          "countEq",
+          "countEq_append",
+          "countEq_perm",
+          "countEq_pos_iff",
+          "countEq_eq_zero_of_not_mem",
+          "sum_countEq_finRange",
+          "all_eq_two_of_le_two_and_sum",
+          "countEq_le_one_of_nodup",
+          "countEq_finRange_eq_one",
+          "perm_of_countEq",
+          "sumFin_bijection_of_inj",
+          "odd_prime_ge_three",
+          "odd_prime_mod4",
+          "mul_mod_inj",
+          "exists_mul_inv",
+          "invFin",
+          "invFin_mul_eq_one",
+          "invFin_ne_zero",
+          "invFin_unique",
+          "invFin_involutive",
+          "invFin_fixed_iff",
+          "prodInt",
+          "prodInt_append",
+          "prodInt_perm",
+          "dvd_prodInt_map_sub",
+          "prodInt_map_mul",
+          "not_dvd_prodInt",
+          "unitsFin",
+          "mem_unitsFin",
+          "unitsFin_nodup",
+          "unitsFin_length",
+          "fermat_little",
+          "neg_one_not_square_of_mod4_eq_three",
+          "prodInt_involution",
+          "pm1_sq_mod",
+          "wilson_units",
+          "neg_one_is_square_of_mod4_eq_one",
+          "gaussSumScaled",
+          "gaussSum",
+          "gaussSumPartner",
+          "gaussSum_mul_partner",
+          "gaussSumScaled_of_isSquare",
+          "quad_fiber_count_le_two",
+          "quad_zero_fiber_count_eq_one",
+          "gaussSumScaled_of_not_isSquare",
+          "prime_gauss_sum_partner_mod4_eq_one",
+          "prime_gauss_sum_partner_mod4_eq_three",
+          "prime_gauss_sum_sq_mod4_eq_one",
+          "prime_gauss_sum_sq_mod4_eq_three",
+          "prime_gauss_sum_sq",
+          "prime_gauss_sum_real_iff",
+          "map_sumTo_hom",
+          "map_pow_hom",
+          "hom_gaussSum_eq_scaled",
+          "prime_gauss_sum_hom_isSquare",
+          "prime_gauss_sum_hom_not_isSquare",
+          "g3_eisenstein_sq_eq_neg_three",
+          "S11",
+          "euclid5",
+          "g5_mod11_sq_eq_five",
+          "gf4Add",
+          "gf4Mul",
+          "SGF4",
+          "char2_gf4_real_iff_countermodel"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/PhaseKernels/PrimeGaussSignLaw.lean at sha256 a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
+            "sha256": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/PhaseKernels/PrimeGaussSignLaw.lean\",\n    \"sha256\": \"a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:PhaseKernels:PrimeGaussSignLaw\",\n  \"symbols\": [\n    \"mul_eq_zero_of_dvd_strict_lt\",\n    \"mul_eq_one_of_dvd_between\",\n    \"sumList_append\",\n    \"finRange_succ_perm\",\n    \"sumTo_eq_sumFin\",\n    \"nodup_length_le_of_subset\",\n    \"surj_of_inj_fin\",\n    \"list_map_sum_add\",\n    \"countEq\",\n    \"countEq_append\",\n    \"countEq_perm\",\n    \"countEq_pos_iff\",\n    \"countEq_eq_zero_of_not_mem\",\n    \"sum_countEq_finRange\",\n    \"all_eq_two_of_le_two_and_sum\",\n    \"countEq_le_one_of_nodup\",\n    \"countEq_finRange_eq_one\",\n    \"perm_of_countEq\",\n    \"sumFin_bijection_of_inj\",\n    \"odd_prime_ge_three\",\n    \"odd_prime_mod4\",\n    \"mul_mod_inj\",\n    \"exists_mul_inv\",\n    \"invFin\",\n    \"invFin_mul_eq_one\",\n    \"invFin_ne_zero\",\n    \"invFin_unique\",\n    \"invFin_involutive\",\n    \"invFin_fixed_iff\",\n    \"prodInt\",\n    \"prodInt_append\",\n    \"prodInt_perm\",\n    \"dvd_prodInt_map_sub\",\n    \"prodInt_map_mul\",\n    \"not_dvd_prodInt\",\n    \"unitsFin\",\n    \"mem_unitsFin\",\n    \"unitsFin_nodup\",\n    \"unitsFin_length\",\n    \"fermat_little\",\n    \"neg_one_not_square_of_mod4_eq_three\",\n    \"prodInt_involution\",\n    \"pm1_sq_mod\",\n    \"wilson_units\",\n    \"neg_one_is_square_of_mod4_eq_one\",\n    \"gaussSumScaled\",\n    \"gaussSum\",\n    \"gaussSumPartner\",\n    \"gaussSum_mul_partner\",\n    \"gaussSumScaled_of_isSquare\",\n    \"quad_fiber_count_le_two\",\n    \"quad_zero_fiber_count_eq_one\",\n    \"gaussSumScaled_of_not_isSquare\",\n    \"prime_gauss_sum_partner_mod4_eq_one\",\n    \"prime_gauss_sum_partner_mod4_eq_three\",\n    \"prime_gauss_sum_sq_mod4_eq_one\",\n    \"prime_gauss_sum_sq_mod4_eq_three\",\n    \"prime_gauss_sum_sq\",\n    \"prime_gauss_sum_real_iff\",\n    \"map_sumTo_hom\",\n    \"map_pow_hom\",\n    \"hom_gaussSum_eq_scaled\",\n    \"prime_gauss_sum_hom_isSquare\",\n    \"prime_gauss_sum_hom_not_isSquare\",\n    \"g3_eisenstein_sq_eq_neg_three\",\n    \"S11\",\n    \"euclid5\",\n    \"g5_mod11_sq_eq_five\",\n    \"gf4Add\",\n    \"gf4Mul\",\n    \"SGF4\",\n    \"char2_gf4_real_iff_countermodel\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/PhaseKernels/PrimeGaussSignLaw.lean at sha256 a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/PhaseKernels/PrimeGaussSignLaw.lean\",\n      \"sha256\": \"a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/PhaseKernels/PrimeGaussSignLaw.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "6dab6d2f5d96b4967b821d8d034cdeea7ab9ac69228becbd63b6f578f4aca6b2",
+      "bytes": 1168,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
+          "sha256": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1680,
+          "size_bytes": 76958,
+          "theorem_count": 61,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 72
+        },
+        "evidence": [
+          {
+            "path": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
+            "sha256": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/PhaseKernels/PrimeGaussSignLaw.lean\",\n    \"sha256\": \"a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1680,\n    \"size_bytes\": 76958,\n    \"theorem_count\": 61,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 72\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/PhaseKernels/PrimeGaussSignLaw.lean\",\n      \"sha256\": \"a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/PhaseKernels/PrimeGaussSignLaw.lean"
+      ]
+    }
+  ]
+}

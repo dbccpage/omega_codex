@@ -1,0 +1,786 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/lib.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/lib.rs",
+      "sha256": "c5da3424192da9f11afdbc0643bd7a264cf9c645efbf117bf6c31141702de3b7"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-lib.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module lib.rs in crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError_94f3cca7",
+      "BoundaryResult_94f3cca7",
+      "action_observation",
+      "amplitude_bridge",
+      "authority_gap",
+      "bridges",
+      "cochains",
+      "composition",
+      "connection",
+      "covering_edge_descent",
+      "dag_witnesses",
+      "difference",
+      "empirical_adapter",
+      "error",
+      "fenchel_duality",
+      "gauge_classification",
+      "genesis_carrier",
+      "genesis_bell",
+      "genesis_joint_dynamics",
+      "genesis_construction",
+      "genesis_geometry",
+      "genesis_observer",
+      "genesis_passage",
+      "genesis_refusal",
+      "guarded_chain_transport",
+      "institution",
+      "institution_ic",
+      "instrument_adapter",
+      "kan_wdp_bridge",
+      "meron_time_adapter",
+      "test_end_to_end_wdp_foundations",
+      "test_w10_to_w18_atlas_derivations"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1677,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/lib.rs\",\n    \"sha256\": \"c5da3424192da9f11afdbc0643bd7a264cf9c645efbf117bf6c31141702de3b7\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-lib.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module lib.rs in crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryError_94f3cca7\",\n    \"BoundaryResult_94f3cca7\",\n    \"action_observation\",\n    \"amplitude_bridge\",\n    \"authority_gap\",\n    \"bridges\",\n    \"cochains\",\n    \"composition\",\n    \"connection\",\n    \"covering_edge_descent\",\n    \"dag_witnesses\",\n    \"difference\",\n    \"empirical_adapter\",\n    \"error\",\n    \"fenchel_duality\",\n    \"gauge_classification\",\n    \"genesis_carrier\",\n    \"genesis_bell\",\n    \"genesis_joint_dynamics\",\n    \"genesis_construction\",\n    \"genesis_geometry\",\n    \"genesis_observer\",\n    \"genesis_passage\",\n    \"genesis_refusal\",\n    \"guarded_chain_transport\",\n    \"institution\",\n    \"institution_ic\",\n    \"instrument_adapter\",\n    \"kan_wdp_bridge\",\n    \"meron_time_adapter\",\n    \"test_end_to_end_wdp_foundations\",\n    \"test_w10_to_w18_atlas_derivations\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/lib.rs",
+          "sha256": "c5da3424192da9f11afdbc0643bd7a264cf9c645efbf117bf6c31141702de3b7"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-lib.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module lib.rs in crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError_94f3cca7",
+          "BoundaryResult_94f3cca7",
+          "action_observation",
+          "amplitude_bridge",
+          "authority_gap",
+          "bridges",
+          "cochains",
+          "composition",
+          "connection",
+          "covering_edge_descent",
+          "dag_witnesses",
+          "difference",
+          "empirical_adapter",
+          "error",
+          "fenchel_duality",
+          "gauge_classification",
+          "genesis_carrier",
+          "genesis_bell",
+          "genesis_joint_dynamics",
+          "genesis_construction",
+          "genesis_geometry",
+          "genesis_observer",
+          "genesis_passage",
+          "genesis_refusal",
+          "guarded_chain_transport",
+          "institution",
+          "institution_ic",
+          "instrument_adapter",
+          "kan_wdp_bridge",
+          "meron_time_adapter",
+          "test_end_to_end_wdp_foundations",
+          "test_w10_to_w18_atlas_derivations"
+        ]
+      },
+      "sha256": "e0c85de8539c428c4e61b1eaaac4ed763ff761af15afa7e22b995831a27c2909"
+    }
+  ],
+  "current_contract": "e0c85de8539c428c4e61b1eaaac4ed763ff761af15afa7e22b995831a27c2909",
+  "current_scoring": "65150c534ab7c045d3788f339bff0da3ba4a774b620df1036334ae966a920cd7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 29614,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/lib.rs\",\n    \"sha256\": \"c5da3424192da9f11afdbc0643bd7a264cf9c645efbf117bf6c31141702de3b7\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=375; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/lib.rs\",\n      \"sha256\": \"c5da3424192da9f11afdbc0643bd7a264cf9c645efbf117bf6c31141702de3b7\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/bridge_closure_ratio_lower.rs\",\n      \"sha256\": \"1c8d0e24182e70929d56f0ebe2acaac6a3f584a1c6cebc6b16a473e9ba24bc29\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/bridge_mub6_coverage.rs\",\n      \"sha256\": \"a3f9e14767098d05e1652bf08e41950ea9dbbe254c00d85f1cde32a4e6eee4e1\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs\",\n      \"sha256\": \"7ba5327c7798a1d0b90e2cb8bfe0f51febe10938ac7009721d889f9be72b68ca\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/bridge_wsc_nonselection.rs\",\n      \"sha256\": \"40aaa3f23df1a73cc2ee46cf5e007ccbec143a8c96efc46087d4197672e91fbf\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/ch19_o04.rs\",\n      \"sha256\": \"0631c6bf24abf5016c208af1473afe372fe738cf20b6e76304f94e850fa18ec5\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/dec_wdp_repin.rs\",\n      \"sha256\": \"e5262459a77931dc79250bbe62bd0119e89ae1198b21b4c5088fa87f5a2cba98\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/doc_five_4_general.rs\",\n      \"sha256\": \"549f6c16e50c25c7fcd8328303163c9c89f8b1ffe658ab47fcede5a7fa891889\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/doc_msl_g2.rs\",\n      \"sha256\": \"0bd1f9f81b9a5be42d610c2e6501eb5aa10c5abd432f279b9de03f51b70ce4fb\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/doc_msl_g3.rs\",\n      \"sha256\": \"23248d1b0b2b31dbc3e91eb836b6b45ceb90b17f2cd7cfc4baed584bb4dd4481\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/doc_msl_g4.rs\",\n      \"sha256\": \"e2e9ca3d48775bc663f90f71c3679dcec7ec6ea13f816651ab7202b5b174ce67\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/doc_msl_g5.rs\",\n      \"sha256\": \"38cd3598448825e9ef936ba780e5b9b516bc32c99ae5381462048e196e9bcd93\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/doc_msl_spacetime_limit.rs\",\n      \"sha256\": \"2d488ae2507f510332b9485fbefb0d0a088c3ea0fcfcf7a6351bdf977ff3b589\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/gen_wdp_o02.rs\",\n      \"sha256\": \"a67cc170eb48dc32bc40ae3e9f034ae27396771dde8f3e0292937c0e59ad927f\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/gen_wdp_o03.rs\",\n      \"sha256\": \"f510a2eb53bff093dc1f25d9ee3389daad7bfec5128985ae1210fb46576bab48\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/gen_wdp_o04.rs\",\n      \"sha256\": \"da93adb95da995e97771b15c30af365aa00d3896063fd5e079f7834d19458077\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/gen_wdp_o05.rs\",\n      \"sha256\": \"1ad6f3af6101b30805b0817f9c429631f31dfef6aad0a24a47f78f59637e489b\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/mod.rs\",\n      \"sha256\": \"3bbfaa3a1ebfedefb11cafcb90d322a89c51d0cb98375c399f0616a0cbba6603\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/ms_po001_residual.rs\",\n      \"sha256\": \"16eb21a35922be46ba86657e3d846ee796f4b0a79d89c30bad7a89031449e2b1\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/ms_release.rs\",\n      \"sha256\": \"250976ddb94863874a939c91697bad371eba26b2a8da92a6c1911d1fb04a9229\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_csq_character_classification.rs\",\n      \"sha256\": \"19ba4573fde25de7dcd82180fe3b2c8d28fae2891e3d8e164b4768205f731402\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_csq_pontryagin.rs\",\n      \"sha256\": \"af8fd2de16e0c70338f55a7eb98022951f1ff4e049ce7be27c7566372577fc37\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_day_3.rs\",\n      \"sha256\": \"b907021a52bb30f24761725622761e9f9af88a5efb9a8ddb9d09a52ca2ea0fa4\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_day_4.rs\",\n      \"sha256\": \"f5bb0c1c0a43b3f4fd1f8b0938434be8d5cae07f2183555441af800c44af79e2\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_day_5.rs\",\n      \"sha256\": \"ba5b2c4a5218ca1bb2e02448be825d27cdf429d8ce6d7844a53b9d5a6eb1832e\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_day_6.rs\",\n      \"sha256\": \"512f5d5b715d6819be2294af1fa87041ea0232c7c54d6cf620a0375970aea8ab\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_day_7.rs\",\n      \"sha256\": \"97e46b563bdd432f7e22dbd70b548cf688b5bc717e6c24c7ceb11a42ddbf0f16\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_next_2.rs\",\n      \"sha256\": \"8fb5d34e65521acb1c2b10dc71a59998e52534d03f1cf7821ab8eb2b1745d9e9\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_next_3.rs\",\n      \"sha256\": \"5793aa58655e8baa5d85327e3160d5170f0f2e1c257797187725516918b3f3b1\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_pfp25_catalog.rs\",\n      \"sha256\": \"4763cb131ab5816cbf97374f4011dee2cbf2918752cd5fe1a950177d6971a7a4\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_pfp50_catalog.rs\",\n      \"sha256\": \"032157c968fcdfc796fc94ecfe7597b5d516e312edc2f0942732873a9878581c\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_preflight.rs\",\n      \"sha256\": \"8aa08f7539725a1b09047c37536040b08361da9541494095179d35d8f07a15ee\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_sg_catalog.rs\",\n      \"sha256\": \"e5eb358d59df678bfabe3e45989a3d5727e6ca329eb11126958d78f045ffa0ca\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_10_open.rs\",\n      \"sha256\": \"85864093ea016e58c2a698f6a19b293a783a7e18dd7b601ccf1a42f03043a5bc\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_11.rs\",\n      \"sha256\": \"0c4c3d7b72ba56506b5f58e499d849baf0f71c100e36e3a73e6e9125246dfe51\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_14_open.rs\",\n      \"sha256\": \"9c5847def9514e101f77f5b2753b3ad8a8da87fe32325cd3ba2941cb93c5a104\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_17_open.rs\",\n      \"sha256\": \"e818ec9526fde7bade8f9cd52aa4273aae4927a702deb60aa3abfd71a264f890\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_4.rs\",\n      \"sha256\": \"65bac3d25d0037447fa3e28b38ac0461fc8ca17811db1e0029a93cc3cb4fbe42\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_6.rs\",\n      \"sha256\": \"9c6cb2fa12946d49d9101e99fa1c7ceb66d06ceaf0e43678c332a2c28d56747e\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_6_pr426.rs\",\n      \"sha256\": \"4f20c4a8d1c55d0421d5f0d924807df189d39b242e5e3bd059fcab31eab9b2cb\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_9_open.rs\",\n      \"sha256\": \"929679b22aa36639c34db7fc9e748577ad42b565247aab252d25398d905b9fe2\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_coda_prime.rs\",\n      \"sha256\": \"e9505acae49479d2e02c43f4ef1b527c6e40277741fe3eb38824307855dd89d4\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_faithful_open.rs\",\n      \"sha256\": \"bfcc11b13435ff896097ee059d7e912e85642789e0ef7f02c1f4c34f628811a0\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_guarded_open.rs\",\n      \"sha256\": \"70df720b794c4abb73bfdf535e36be6d81600a6c4544a5f05d2006c6d053978d\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_observer_open.rs\",\n      \"sha256\": \"3e6361128caa4d47a4749abf0a905a31214bf8dc4f04bcd30d9d5b48ad2feeb6\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_pfp_interventions.rs\",\n      \"sha256\": \"c470c562f708452387bf0f3c93e8c9510262d527d0b69447dac0dd0f709e02f8\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_progress_open.rs\",\n      \"sha256\": \"8431c29558bf137f212a279778a46cff0c33844677b8b39b5809c09476014d16\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_quotient_open.rs\",\n      \"sha256\": \"3e7ee2888f5dc55b3b9624d7461c823c80c93fb25d6c321aa8a9318cdc2188f1\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_retention_open.rs\",\n      \"sha256\": \"0834b45e653a7764974b309fec91a908306eb9608df64377cb01ae7e74c2eac6\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_reuse_open.rs\",\n      \"sha256\": \"5b39f985a2c4eb88009c44493a28e1db82f0c81fcb3ec60cb81b6117421f3cac\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_1.rs\",\n      \"sha256\": \"b7dfca2689d664fc7e91f0747deed08e8fd1d6837227d47d742e6818829e2c66\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_10.rs\",\n      \"sha256\": \"94e56eccfb7723cfdea5631c25379b1791c79bf2047c178c18e5971c07185ca9\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_2.rs\",\n      \"sha256\": \"3e4448848dadd007a072b56bfe51803e49657816bc25b67396998e031b08b62f\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_3.rs\",\n      \"sha256\": \"9256852b64e8b8004272febac36230874026f6b81ba2f1eb23f18cb8b9747426\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_4.rs\",\n      \"sha256\": \"6028d364d0044f09c092cbb6b49d0d277e6bd3d9910396aca2d35b11165909fc\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_5.rs\",\n      \"sha256\": \"dc16ba1f973d44ab78f5a17c0cf77ddf51a003faded363ddcd1ae4c7d7d7b8e4\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_6.rs\",\n      \"sha256\": \"9e40177803b1bf6537bad951d147cb219820b77b2eb2563823280698a6b2a498\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_7.rs\",\n      \"sha256\": \"f5b5d51be722e14a062840cc819e9cc0ffda904d4a90c8783baf6a9ac51aa688\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_8.rs\",\n      \"sha256\": \"43201767173863e9fd133fd08c296076df626202b5476b60d13dce43772b3b29\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs\",\n      \"sha256\": \"bfbabd8378704adac3dfd1183a4efa627db8e37abf318bd89e429fd5f2923762\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c1.rs\",\n      \"sha256\": \"af66a153d219164b8508407af4f3575b57c540541a5ec0fec77bc60418a3a93b\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c2.rs\",\n      \"sha256\": \"d804b2cdda9110d256c2fffc73fff00e8378bcb951ab7c670f6d855f14e61adb\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c3.rs\",\n      \"sha256\": \"c293718dac9b496c6e201e1060d8905e4a2f6b6c7047b7fb75d75f72b5718670\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c4.rs\",\n      \"sha256\": \"449eb15b7bb0805b35da5d31ac69f713ce0d94619f748b762ea9de147471125e\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c5.rs\",\n      \"sha256\": \"66ac3d5f91e4f61a8f55c0390db0955ebd46547bd22dee07cbfbc63811ee05a2\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c6.rs\",\n      \"sha256\": \"6dbda809fa9b49dce40fd9574f2aa91b7795c1d10309fc7b33abcf7f5a3b3da4\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c7.rs\",\n      \"sha256\": \"09715c3fd95f84d8207a32f63ee1b73645b9c151620379cb7f126bb393004e91\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c8.rs\",\n      \"sha256\": \"d707dd3ede94dab06e3dd40eabcadfa15113292162938fb20783c385c6c872df\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c9.rs\",\n      \"sha256\": \"ac45e038c66331ab936cfb55875c3d7f8247a4baba8e86b06142b5d8659a7796\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_editorial.rs\",\n      \"sha256\": \"2728e14059fb61aed27109664d3691bc3665b2e56ce105c79b60847566eff4d5\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs\",\n      \"sha256\": \"f367e019fc3f2a47afe243cbd22e29b16bcbaea2dedc7c8b65186c9f234071ff\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_release_checks.rs\",\n      \"sha256\": \"e2bc5a51bfb0472cd51a70c89c45982f2ecbfaee33a941f392a3bcf216cf429c\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_review_closeout.rs\",\n      \"sha256\": \"f0522fbd0f39933029839af0d75a62ba795233f0a45b7086157eae22e0d585e5\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/po001_native_transport.rs\",\n      \"sha256\": \"1b41a29c2882666b2dcc80d557b3f4d6dd01fc3c7c0ede6634f25498fd5ccf4f\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_kernel.rs\",\n      \"sha256\": \"7083d16789ff0fd7df0f9c632697757c99485002e6e35591927c2ec8bc686c6b\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_kernel_kill.rs\",\n      \"sha256\": \"ff520a56d808f3862b1fdc58646536ba6bb65de79fbaafee53a62e137b881a34\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_kernel_next_1.rs\",\n      \"sha256\": \"ca6e8a8f18ec9d2d4223ac5fd653d3d6b4d7b7347fad03be8ee8bda824f1cf5b\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_kernel_next_2.rs\",\n      \"sha256\": \"84835c2e3f6a1ef693f46d966268ea23c3da5c7866d267e0f2653e133de83a7c\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_kernel_stub_1.rs\",\n      \"sha256\": \"8461e6258481f98c55f7324de27da8c905947a209c2d93389e6dafc705aca1a5\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p1.rs\",\n      \"sha256\": \"2369243d7e88a0e1251e2478c060879d92826fd74101aecb4b031a03f07373bb\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p1_kill.rs\",\n      \"sha256\": \"22b72a55ee6cf81c26ca9e03257c8f6a9342b8d2b97b80ba59673e17f71dd281\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p1_next_1.rs\",\n      \"sha256\": \"7e77213197562c0c9746df05ea824f534740ce983f857489f2af4e51a2036212\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p1_next_2.rs\",\n      \"sha256\": \"c5cf604c143aeb3e5ac4d3ebca750ab250f634a4be2d43810f938f44ba0e7a18\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p2.rs\",\n      \"sha256\": \"c04f1d7647edca70c2833c1a1cf4a0aa8ba9a295f6800d83004e2367d5d39bc1\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p2_kill.rs\",\n      \"sha256\": \"3e35b73db5db447902bbc504b626d209acfd638db3467225625b8f302ef6c2a1\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p2_next_1.rs\",\n      \"sha256\": \"2d5b90cd95949e1de41322e7399276a8e3e4705bc7f38b087e42a7354c37fbcd\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p2_next_2.rs\",\n      \"sha256\": \"ea0c8102659dfdd68ab825460d9b7a9116a3c2511bc6a4d5ea637c9c2be1cef9\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p3.rs\",\n      \"sha256\": \"87ba801ad36673a7b4ca585f924d2c4fb79c7058a55e1ede982918124c555091\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p3_kill.rs\",\n      \"sha256\": \"f356ee93b2e4ab4e4d41a9197155cedb78dfb8395b01016c8f7ad7af10a00795\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p3_next_1.rs\",\n      \"sha256\": \"18090efcb183ec513b6bc833a71e989ed3212b83e33486101009d044a4259514\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p3_next_2.rs\",\n      \"sha256\": \"b05d86bf34c5b91b663a19d1a0ecda13a873de09d057e1562e2b70d2108a87e7\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p4.rs\",\n      \"sha256\": \"e4f9c06a314e6f44f1cc957c5e702716239cf4ded97000ce6888027cbb3cb33e\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p4_kill.rs\",\n      \"sha256\": \"fab1c68d63362bdfd533dccf6a74caf14a0c110f0d3b5c75418f4f5a227ab47d\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p4_next_1.rs\",\n      \"sha256\": \"c50a0a83fde3598c798153c0de489210f409fcaecf9f35c5cef651f2e74e1da0\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p4_next_2.rs\",\n      \"sha256\": \"260092a60dd712b019d84f41077c1de17635f1d364ca64f94d394ba3aded6090\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p5.rs\",\n      \"sha256\": \"335ca9c4b0d37332d9d30f5f9842319668225316793e756123f6fb55b53aa5f4\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p5_kill.rs\",\n      \"sha256\": \"1eb31f7ae961fbe541afb4d3454075465c06b46e570bc486bc5b88a5ebe984a7\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p5_next_1.rs\",\n      \"sha256\": \"5d5d3b2927bc9ef26c13df30222c90c05728454ac03fe6873b517a5cebeaa60d\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/prod_p5_next_2.rs\",\n      \"sha256\": \"9f00e5e0a29324799aa6aef2df349f530b7afeb97ebd340f12c9e998bcb25195\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p1_loss.rs\",\n      \"sha256\": \"2a45c05e2c245f8e153ece67addf259fa85e20e392244a2e11cec4d78bdf6f50\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p1_quotient.rs\",\n      \"sha256\": \"a3fc6e74c111192e314d374267fa33b09407c5de950a904eea975c5751f0b5e3\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p2_numeral.rs\",\n      \"sha256\": \"578c407460b9f29ba3fa148562d457f4dd0e6ad047a2f15614c368a8cd160c08\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p3_mine.rs\",\n      \"sha256\": \"2deca474fdcb18570de333a7102a94372026ffce80aa95a85e665433d29ed885\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p4_future.rs\",\n      \"sha256\": \"cc35f4677cfe3540e3f891f2d53a616401d321231b6819a19af9539b81d855a0\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/sg_40.rs\",\n      \"sha256\": \"0c4938463f0972b5008871046378c525aa3493eb301b8f20010157bd7a780016\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/sg_48.rs\",\n      \"sha256\": \"46f6ea52862795e729dc4101cd45d3262d18d98189594b4a366c5b15770406ab\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_21_16_fsp.rs\",\n      \"sha256\": \"658563eb5854a29a353ddc2dd9c7a1ed80f446954897a131c323b0ca10bb1bcc\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_21_16_majorana.rs\",\n      \"sha256\": \"ace120762b8b082fbb79f900ab402b9d12be7a2c9185162305074c6e7c53d359\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_21_16_mub6.rs\",\n      \"sha256\": \"6af8525d24ecd8325c25cb6314fb2a20ffda7434451c6747ca408f11bb8defcf\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_21_16_wdp.rs\",\n      \"sha256\": \"7280573f1ef87a17ee2bced494e96a821ba9506d60994d11e3babbc5c30b8445\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_21_8_lean_extension.rs\",\n      \"sha256\": \"16eb83bd714b1b9053b341fe29a2b027718c6919cab756a8b04826ff531255dd\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_field_theory_route.rs\",\n      \"sha256\": \"d111c399c089f168a0af7cf54de7976cf790a317ed995236a5d234f34bba0800\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs\",\n      \"sha256\": \"5b2f5e883514e9717ad309c07769da38330fc75f2c4f5c060da285e8519eaf19\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t1.rs\",\n      \"sha256\": \"21bc351714600abe1ee198f5e92417fb7d3e9917459dea5df04e2be921764f5c\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t2.rs\",\n      \"sha256\": \"839920c7d1f5e320f46e10cc9702de6580338d84c9802d09c1027f5a7eb1cff2\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t3.rs\",\n      \"sha256\": \"5f2da264e613c99e2f039122d47af0340d801e9592fc0f428c7125edb4ee3e10\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t4.rs\",\n      \"sha256\": \"b8005a0c990a2412d5a3c37a032904645e7910dca2f94a5d987b867d24faf74a\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t5.rs\",\n      \"sha256\": \"7014ba78b2f8da82f5bdaf7c4a183bb1203f4b4cb9900b909b5a2e26af83505e\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_all_m_inertia.rs\",\n      \"sha256\": \"1938298df79d659e2082a0f9eb86eaa1a23ec05211afc4d06dcee2b1bca596fe\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_extinction_positivity.rs\",\n      \"sha256\": \"681e69c67e6a703aa01dbfe9a3f39972851bad7deb7427f5fd1f020bbda063f9\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_gaussian_limits.rs\",\n      \"sha256\": \"442f40108827a622911f6c5fc6f1b9a11c2cd3ee37337a41330f70584a3855bf\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_joint_spatial_reconstruction.rs\",\n      \"sha256\": \"20d5261504d109ed369d15493d212e65cc83d3f284463d5713be6d42bba67348\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_native_repair_bindings.rs\",\n      \"sha256\": \"b04504814d49fd1fc3e8864b0225cbac9061f7dea367431cc8c292cbca095d3c\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_uniform_volume.rs\",\n      \"sha256\": \"08ba5b4ad4d5a4d5321d217db98efa56dc4a15fbc5a60628e30917c595ccb21d\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_cost_formalization.rs\",\n      \"sha256\": \"3f98f43a099acfab05a29b62a52d7c8fa3ad91129266acb4da9883198afec4cd\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_joint_support.rs\",\n      \"sha256\": \"9c38a49620c5c2889e637900124d6aebafade61dcb6e569996b5e20f594ace49\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_report_domain.rs\",\n      \"sha256\": \"94499ee8eda735a1f976142a06b432335104739b93061c6d9efce20a2d74c7da\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_ch17_semiring_classification.rs\",\n      \"sha256\": \"351189c306ad4287079d8364b0183d0d5bed7fc530d4cb30ba8156a97a1b5a96\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_ch23_next_test.rs\",\n      \"sha256\": \"44770e5f97b68df2da8d77866688682250053d51786fb405dbce9a5a160f3e7d\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o01.rs\",\n      \"sha256\": \"493407f03c6e55c7ebfee905f60f24973e5965e02989df4cc0636cc071d41a4b\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o02.rs\",\n      \"sha256\": \"7ecd5b5dccb932c462719398e6a58bec507d937ee15f1579957070f68c2762a2\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o03.rs\",\n      \"sha256\": \"3ad9c13eb050fb7d2f7eeeec4ce79409df233e55aeaef677c9da29f0b70a486e\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp1_02_residual.rs\",\n      \"sha256\": \"3907dabcac8e4e52428c4fa0c595b1e354b08ca74e366656540384043041c7cb\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp2_01_residual.rs\",\n      \"sha256\": \"8b31bd8d8e72217c4c15ccd9a5c2f67efdc43caa467922fc29c3264de7d27de1\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp4_02_residual.rs\",\n      \"sha256\": \"7099d174dae2d7c3212c95875dd6c7691522bc7c644174b028f171eb36f2bb2a\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp4_03.rs\",\n      \"sha256\": \"33467c38c9eb50ea9572d8934606898487a5b87a501b93a774a0d57f5063b219\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp6_01_residual.rs\",\n      \"sha256\": \"c520f4ceade0c930119098ee7ef068f1cae1eee790be987fb9f38e2a32d94413\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp7_03.rs\",\n      \"sha256\": \"5c3fd09166760d382886906500391cd890401c1739b6c9c2723ef0787440be15\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp8_01_residual.rs\",\n      \"sha256\": \"0960051b0eb5e52ff1e6597916e3f27cacc520babac5d68e79fb3c0132fd769e\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_joint_continuum.rs\",\n      \"sha256\": \"d3f48a2cd26c7f10ebedcebff2dcad5d7405ad003974252db30d183645e43e5d\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs\",\n      \"sha256\": \"625481deb6ad31dc367e19926e4f59d42ed29862b44b228d23c0b6dd4729772d\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_lean_analytic.rs\",\n      \"sha256\": \"9275b10a323f76cb7b5b52d3d10250fdfcbc59079b4b17c0f04bf68a59148884\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_real_time.rs\",\n      \"sha256\": \"b96461459df654d291a831df70c96d7f5f9cf0ee9c6d7343b17883bf62b15a2b\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_theta_above_1_128.rs\",\n      \"sha256\": \"570333bdd6a444e811bdf5f76a410ec780e4d772d36110a541297761267ae296\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs\",\n      \"sha256\": \"f4b2f00e6489b22b0d473ca68ffc89d92a4f9bec0fa2593b297e7ab855f53100\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_critical_scaling.rs\",\n      \"sha256\": \"58f19c29dd475c8e696f71bb6ded9010656e81b8f147b591bd3ab63198ce940f\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs\",\n      \"sha256\": \"cefbfe342176cfab727e9eb18ed9c16ccb3152477c3b11a8c45796e3ea32058c\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_p2a_residual.rs\",\n      \"sha256\": \"2827fff80b76e8f2aee5cd61fc8d07eab24b559d3cea31cfbd72815d612c11ee\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_repair_policy.rs\",\n      \"sha256\": \"9e96c05b4c40a151b52c3fee4ccae88f544b3f096f09a51569d62ebed640812c\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_hosts.rs\",\n      \"sha256\": \"6560a6b6fbcc49625b0a7c733bcf0d87feb7f287e9ee89b2a78c7f6bc44617a0\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_oeeis.rs\",\n      \"sha256\": \"693cb9e02b845a0098f3790d1a9a4055a2ad6a34bff60d4c0a5fe047059a29a5\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs\",\n      \"sha256\": \"2468104b9b8773c15fd8b39c56ba85cd614014093e39e0d01ce14a495f8649cb\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_runner.rs\",\n      \"sha256\": \"f29fae3e9ba9f30cad94030de138ab5a162e23210f93e59a3df97311049f4c76\"\n    },\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_witness.rs\",\n      \"sha256\": \"c79db1b392a9e3dcb25707f74b0182b5f6e10ce2e4798db1d944c5254fadfe71\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/lib.rs",
+          "sha256": "c5da3424192da9f11afdbc0643bd7a264cf9c645efbf117bf6c31141702de3b7"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=375; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/lib.rs",
+            "sha256": "c5da3424192da9f11afdbc0643bd7a264cf9c645efbf117bf6c31141702de3b7"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_closure_ratio_lower.rs",
+            "sha256": "1c8d0e24182e70929d56f0ebe2acaac6a3f584a1c6cebc6b16a473e9ba24bc29"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_mub6_coverage.rs",
+            "sha256": "a3f9e14767098d05e1652bf08e41950ea9dbbe254c00d85f1cde32a4e6eee4e1"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs",
+            "sha256": "7ba5327c7798a1d0b90e2cb8bfe0f51febe10938ac7009721d889f9be72b68ca"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_wsc_nonselection.rs",
+            "sha256": "40aaa3f23df1a73cc2ee46cf5e007ccbec143a8c96efc46087d4197672e91fbf"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/ch19_o04.rs",
+            "sha256": "0631c6bf24abf5016c208af1473afe372fe738cf20b6e76304f94e850fa18ec5"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/dec_wdp_repin.rs",
+            "sha256": "e5262459a77931dc79250bbe62bd0119e89ae1198b21b4c5088fa87f5a2cba98"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/doc_five_4_general.rs",
+            "sha256": "549f6c16e50c25c7fcd8328303163c9c89f8b1ffe658ab47fcede5a7fa891889"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/doc_msl_g2.rs",
+            "sha256": "0bd1f9f81b9a5be42d610c2e6501eb5aa10c5abd432f279b9de03f51b70ce4fb"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/doc_msl_g3.rs",
+            "sha256": "23248d1b0b2b31dbc3e91eb836b6b45ceb90b17f2cd7cfc4baed584bb4dd4481"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/doc_msl_g4.rs",
+            "sha256": "e2e9ca3d48775bc663f90f71c3679dcec7ec6ea13f816651ab7202b5b174ce67"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/doc_msl_g5.rs",
+            "sha256": "38cd3598448825e9ef936ba780e5b9b516bc32c99ae5381462048e196e9bcd93"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/doc_msl_spacetime_limit.rs",
+            "sha256": "2d488ae2507f510332b9485fbefb0d0a088c3ea0fcfcf7a6351bdf977ff3b589"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/gen_wdp_o02.rs",
+            "sha256": "a67cc170eb48dc32bc40ae3e9f034ae27396771dde8f3e0292937c0e59ad927f"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/gen_wdp_o03.rs",
+            "sha256": "f510a2eb53bff093dc1f25d9ee3389daad7bfec5128985ae1210fb46576bab48"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/gen_wdp_o04.rs",
+            "sha256": "da93adb95da995e97771b15c30af365aa00d3896063fd5e079f7834d19458077"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/gen_wdp_o05.rs",
+            "sha256": "1ad6f3af6101b30805b0817f9c429631f31dfef6aad0a24a47f78f59637e489b"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/mod.rs",
+            "sha256": "3bbfaa3a1ebfedefb11cafcb90d322a89c51d0cb98375c399f0616a0cbba6603"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/ms_po001_residual.rs",
+            "sha256": "16eb21a35922be46ba86657e3d846ee796f4b0a79d89c30bad7a89031449e2b1"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/ms_release.rs",
+            "sha256": "250976ddb94863874a939c91697bad371eba26b2a8da92a6c1911d1fb04a9229"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_csq_character_classification.rs",
+            "sha256": "19ba4573fde25de7dcd82180fe3b2c8d28fae2891e3d8e164b4768205f731402"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_csq_pontryagin.rs",
+            "sha256": "af8fd2de16e0c70338f55a7eb98022951f1ff4e049ce7be27c7566372577fc37"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_day_3.rs",
+            "sha256": "b907021a52bb30f24761725622761e9f9af88a5efb9a8ddb9d09a52ca2ea0fa4"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_day_4.rs",
+            "sha256": "f5bb0c1c0a43b3f4fd1f8b0938434be8d5cae07f2183555441af800c44af79e2"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_day_5.rs",
+            "sha256": "ba5b2c4a5218ca1bb2e02448be825d27cdf429d8ce6d7844a53b9d5a6eb1832e"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_day_6.rs",
+            "sha256": "512f5d5b715d6819be2294af1fa87041ea0232c7c54d6cf620a0375970aea8ab"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_day_7.rs",
+            "sha256": "97e46b563bdd432f7e22dbd70b548cf688b5bc717e6c24c7ceb11a42ddbf0f16"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_next_2.rs",
+            "sha256": "8fb5d34e65521acb1c2b10dc71a59998e52534d03f1cf7821ab8eb2b1745d9e9"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_next_3.rs",
+            "sha256": "5793aa58655e8baa5d85327e3160d5170f0f2e1c257797187725516918b3f3b1"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_pfp25_catalog.rs",
+            "sha256": "4763cb131ab5816cbf97374f4011dee2cbf2918752cd5fe1a950177d6971a7a4"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_pfp50_catalog.rs",
+            "sha256": "032157c968fcdfc796fc94ecfe7597b5d516e312edc2f0942732873a9878581c"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_preflight.rs",
+            "sha256": "8aa08f7539725a1b09047c37536040b08361da9541494095179d35d8f07a15ee"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_sg_catalog.rs",
+            "sha256": "e5eb358d59df678bfabe3e45989a3d5727e6ca329eb11126958d78f045ffa0ca"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_10_open.rs",
+            "sha256": "85864093ea016e58c2a698f6a19b293a783a7e18dd7b601ccf1a42f03043a5bc"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_11.rs",
+            "sha256": "0c4c3d7b72ba56506b5f58e499d849baf0f71c100e36e3a73e6e9125246dfe51"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_14_open.rs",
+            "sha256": "9c5847def9514e101f77f5b2753b3ad8a8da87fe32325cd3ba2941cb93c5a104"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_17_open.rs",
+            "sha256": "e818ec9526fde7bade8f9cd52aa4273aae4927a702deb60aa3abfd71a264f890"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_4.rs",
+            "sha256": "65bac3d25d0037447fa3e28b38ac0461fc8ca17811db1e0029a93cc3cb4fbe42"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_6.rs",
+            "sha256": "9c6cb2fa12946d49d9101e99fa1c7ceb66d06ceaf0e43678c332a2c28d56747e"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_6_pr426.rs",
+            "sha256": "4f20c4a8d1c55d0421d5f0d924807df189d39b242e5e3bd059fcab31eab9b2cb"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_9_open.rs",
+            "sha256": "929679b22aa36639c34db7fc9e748577ad42b565247aab252d25398d905b9fe2"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_coda_prime.rs",
+            "sha256": "e9505acae49479d2e02c43f4ef1b527c6e40277741fe3eb38824307855dd89d4"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_faithful_open.rs",
+            "sha256": "bfcc11b13435ff896097ee059d7e912e85642789e0ef7f02c1f4c34f628811a0"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_guarded_open.rs",
+            "sha256": "70df720b794c4abb73bfdf535e36be6d81600a6c4544a5f05d2006c6d053978d"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_observer_open.rs",
+            "sha256": "3e6361128caa4d47a4749abf0a905a31214bf8dc4f04bcd30d9d5b48ad2feeb6"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_pfp_interventions.rs",
+            "sha256": "c470c562f708452387bf0f3c93e8c9510262d527d0b69447dac0dd0f709e02f8"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_progress_open.rs",
+            "sha256": "8431c29558bf137f212a279778a46cff0c33844677b8b39b5809c09476014d16"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_quotient_open.rs",
+            "sha256": "3e7ee2888f5dc55b3b9624d7461c823c80c93fb25d6c321aa8a9318cdc2188f1"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_retention_open.rs",
+            "sha256": "0834b45e653a7764974b309fec91a908306eb9608df64377cb01ae7e74c2eac6"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_reuse_open.rs",
+            "sha256": "5b39f985a2c4eb88009c44493a28e1db82f0c81fcb3ec60cb81b6117421f3cac"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_1.rs",
+            "sha256": "b7dfca2689d664fc7e91f0747deed08e8fd1d6837227d47d742e6818829e2c66"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_10.rs",
+            "sha256": "94e56eccfb7723cfdea5631c25379b1791c79bf2047c178c18e5971c07185ca9"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_2.rs",
+            "sha256": "3e4448848dadd007a072b56bfe51803e49657816bc25b67396998e031b08b62f"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_3.rs",
+            "sha256": "9256852b64e8b8004272febac36230874026f6b81ba2f1eb23f18cb8b9747426"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_4.rs",
+            "sha256": "6028d364d0044f09c092cbb6b49d0d277e6bd3d9910396aca2d35b11165909fc"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_5.rs",
+            "sha256": "dc16ba1f973d44ab78f5a17c0cf77ddf51a003faded363ddcd1ae4c7d7d7b8e4"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_6.rs",
+            "sha256": "9e40177803b1bf6537bad951d147cb219820b77b2eb2563823280698a6b2a498"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_7.rs",
+            "sha256": "f5b5d51be722e14a062840cc819e9cc0ffda904d4a90c8783baf6a9ac51aa688"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_8.rs",
+            "sha256": "43201767173863e9fd133fd08c296076df626202b5476b60d13dce43772b3b29"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+            "sha256": "bfbabd8378704adac3dfd1183a4efa627db8e37abf318bd89e429fd5f2923762"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c1.rs",
+            "sha256": "af66a153d219164b8508407af4f3575b57c540541a5ec0fec77bc60418a3a93b"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c2.rs",
+            "sha256": "d804b2cdda9110d256c2fffc73fff00e8378bcb951ab7c670f6d855f14e61adb"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c3.rs",
+            "sha256": "c293718dac9b496c6e201e1060d8905e4a2f6b6c7047b7fb75d75f72b5718670"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c4.rs",
+            "sha256": "449eb15b7bb0805b35da5d31ac69f713ce0d94619f748b762ea9de147471125e"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c5.rs",
+            "sha256": "66ac3d5f91e4f61a8f55c0390db0955ebd46547bd22dee07cbfbc63811ee05a2"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c6.rs",
+            "sha256": "6dbda809fa9b49dce40fd9574f2aa91b7795c1d10309fc7b33abcf7f5a3b3da4"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c7.rs",
+            "sha256": "09715c3fd95f84d8207a32f63ee1b73645b9c151620379cb7f126bb393004e91"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c8.rs",
+            "sha256": "d707dd3ede94dab06e3dd40eabcadfa15113292162938fb20783c385c6c872df"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_c9.rs",
+            "sha256": "ac45e038c66331ab936cfb55875c3d7f8247a4baba8e86b06142b5d8659a7796"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_editorial.rs",
+            "sha256": "2728e14059fb61aed27109664d3691bc3665b2e56ce105c79b60847566eff4d5"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+            "sha256": "f367e019fc3f2a47afe243cbd22e29b16bcbaea2dedc7c8b65186c9f234071ff"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_release_checks.rs",
+            "sha256": "e2bc5a51bfb0472cd51a70c89c45982f2ecbfaee33a941f392a3bcf216cf429c"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_review_closeout.rs",
+            "sha256": "f0522fbd0f39933029839af0d75a62ba795233f0a45b7086157eae22e0d585e5"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/po001_native_transport.rs",
+            "sha256": "1b41a29c2882666b2dcc80d557b3f4d6dd01fc3c7c0ede6634f25498fd5ccf4f"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_kernel.rs",
+            "sha256": "7083d16789ff0fd7df0f9c632697757c99485002e6e35591927c2ec8bc686c6b"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_kernel_kill.rs",
+            "sha256": "ff520a56d808f3862b1fdc58646536ba6bb65de79fbaafee53a62e137b881a34"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_kernel_next_1.rs",
+            "sha256": "ca6e8a8f18ec9d2d4223ac5fd653d3d6b4d7b7347fad03be8ee8bda824f1cf5b"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_kernel_next_2.rs",
+            "sha256": "84835c2e3f6a1ef693f46d966268ea23c3da5c7866d267e0f2653e133de83a7c"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_kernel_stub_1.rs",
+            "sha256": "8461e6258481f98c55f7324de27da8c905947a209c2d93389e6dafc705aca1a5"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p1.rs",
+            "sha256": "2369243d7e88a0e1251e2478c060879d92826fd74101aecb4b031a03f07373bb"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p1_kill.rs",
+            "sha256": "22b72a55ee6cf81c26ca9e03257c8f6a9342b8d2b97b80ba59673e17f71dd281"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p1_next_1.rs",
+            "sha256": "7e77213197562c0c9746df05ea824f534740ce983f857489f2af4e51a2036212"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p1_next_2.rs",
+            "sha256": "c5cf604c143aeb3e5ac4d3ebca750ab250f634a4be2d43810f938f44ba0e7a18"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p2.rs",
+            "sha256": "c04f1d7647edca70c2833c1a1cf4a0aa8ba9a295f6800d83004e2367d5d39bc1"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p2_kill.rs",
+            "sha256": "3e35b73db5db447902bbc504b626d209acfd638db3467225625b8f302ef6c2a1"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p2_next_1.rs",
+            "sha256": "2d5b90cd95949e1de41322e7399276a8e3e4705bc7f38b087e42a7354c37fbcd"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p2_next_2.rs",
+            "sha256": "ea0c8102659dfdd68ab825460d9b7a9116a3c2511bc6a4d5ea637c9c2be1cef9"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p3.rs",
+            "sha256": "87ba801ad36673a7b4ca585f924d2c4fb79c7058a55e1ede982918124c555091"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p3_kill.rs",
+            "sha256": "f356ee93b2e4ab4e4d41a9197155cedb78dfb8395b01016c8f7ad7af10a00795"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p3_next_1.rs",
+            "sha256": "18090efcb183ec513b6bc833a71e989ed3212b83e33486101009d044a4259514"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p3_next_2.rs",
+            "sha256": "b05d86bf34c5b91b663a19d1a0ecda13a873de09d057e1562e2b70d2108a87e7"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p4.rs",
+            "sha256": "e4f9c06a314e6f44f1cc957c5e702716239cf4ded97000ce6888027cbb3cb33e"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p4_kill.rs",
+            "sha256": "fab1c68d63362bdfd533dccf6a74caf14a0c110f0d3b5c75418f4f5a227ab47d"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p4_next_1.rs",
+            "sha256": "c50a0a83fde3598c798153c0de489210f409fcaecf9f35c5cef651f2e74e1da0"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p4_next_2.rs",
+            "sha256": "260092a60dd712b019d84f41077c1de17635f1d364ca64f94d394ba3aded6090"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p5.rs",
+            "sha256": "335ca9c4b0d37332d9d30f5f9842319668225316793e756123f6fb55b53aa5f4"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p5_kill.rs",
+            "sha256": "1eb31f7ae961fbe541afb4d3454075465c06b46e570bc486bc5b88a5ebe984a7"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p5_next_1.rs",
+            "sha256": "5d5d3b2927bc9ef26c13df30222c90c05728454ac03fe6873b517a5cebeaa60d"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p5_next_2.rs",
+            "sha256": "9f00e5e0a29324799aa6aef2df349f530b7afeb97ebd340f12c9e998bcb25195"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p1_loss.rs",
+            "sha256": "2a45c05e2c245f8e153ece67addf259fa85e20e392244a2e11cec4d78bdf6f50"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p1_quotient.rs",
+            "sha256": "a3fc6e74c111192e314d374267fa33b09407c5de950a904eea975c5751f0b5e3"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p2_numeral.rs",
+            "sha256": "578c407460b9f29ba3fa148562d457f4dd0e6ad047a2f15614c368a8cd160c08"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p3_mine.rs",
+            "sha256": "2deca474fdcb18570de333a7102a94372026ffce80aa95a85e665433d29ed885"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/rev_smrm_p4_future.rs",
+            "sha256": "cc35f4677cfe3540e3f891f2d53a616401d321231b6819a19af9539b81d855a0"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/sg_40.rs",
+            "sha256": "0c4938463f0972b5008871046378c525aa3493eb301b8f20010157bd7a780016"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/sg_48.rs",
+            "sha256": "46f6ea52862795e729dc4101cd45d3262d18d98189594b4a366c5b15770406ab"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_21_16_fsp.rs",
+            "sha256": "658563eb5854a29a353ddc2dd9c7a1ed80f446954897a131c323b0ca10bb1bcc"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_21_16_majorana.rs",
+            "sha256": "ace120762b8b082fbb79f900ab402b9d12be7a2c9185162305074c6e7c53d359"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_21_16_mub6.rs",
+            "sha256": "6af8525d24ecd8325c25cb6314fb2a20ffda7434451c6747ca408f11bb8defcf"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_21_16_wdp.rs",
+            "sha256": "7280573f1ef87a17ee2bced494e96a821ba9506d60994d11e3babbc5c30b8445"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_21_8_lean_extension.rs",
+            "sha256": "16eb83bd714b1b9053b341fe29a2b027718c6919cab756a8b04826ff531255dd"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_field_theory_route.rs",
+            "sha256": "d111c399c089f168a0af7cf54de7976cf790a317ed995236a5d234f34bba0800"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
+            "sha256": "5b2f5e883514e9717ad309c07769da38330fc75f2c4f5c060da285e8519eaf19"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t1.rs",
+            "sha256": "21bc351714600abe1ee198f5e92417fb7d3e9917459dea5df04e2be921764f5c"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t2.rs",
+            "sha256": "839920c7d1f5e320f46e10cc9702de6580338d84c9802d09c1027f5a7eb1cff2"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t3.rs",
+            "sha256": "5f2da264e613c99e2f039122d47af0340d801e9592fc0f428c7125edb4ee3e10"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t4.rs",
+            "sha256": "b8005a0c990a2412d5a3c37a032904645e7910dca2f94a5d987b867d24faf74a"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t5.rs",
+            "sha256": "7014ba78b2f8da82f5bdaf7c4a183bb1203f4b4cb9900b909b5a2e26af83505e"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_all_m_inertia.rs",
+            "sha256": "1938298df79d659e2082a0f9eb86eaa1a23ec05211afc4d06dcee2b1bca596fe"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_extinction_positivity.rs",
+            "sha256": "681e69c67e6a703aa01dbfe9a3f39972851bad7deb7427f5fd1f020bbda063f9"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_gaussian_limits.rs",
+            "sha256": "442f40108827a622911f6c5fc6f1b9a11c2cd3ee37337a41330f70584a3855bf"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_joint_spatial_reconstruction.rs",
+            "sha256": "20d5261504d109ed369d15493d212e65cc83d3f284463d5713be6d42bba67348"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_native_repair_bindings.rs",
+            "sha256": "b04504814d49fd1fc3e8864b0225cbac9061f7dea367431cc8c292cbca095d3c"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_uniform_volume.rs",
+            "sha256": "08ba5b4ad4d5a4d5321d217db98efa56dc4a15fbc5a60628e30917c595ccb21d"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_cost_formalization.rs",
+            "sha256": "3f98f43a099acfab05a29b62a52d7c8fa3ad91129266acb4da9883198afec4cd"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_joint_support.rs",
+            "sha256": "9c38a49620c5c2889e637900124d6aebafade61dcb6e569996b5e20f594ace49"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_report_domain.rs",
+            "sha256": "94499ee8eda735a1f976142a06b432335104739b93061c6d9efce20a2d74c7da"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_ch17_semiring_classification.rs",
+            "sha256": "351189c306ad4287079d8364b0183d0d5bed7fc530d4cb30ba8156a97a1b5a96"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_ch23_next_test.rs",
+            "sha256": "44770e5f97b68df2da8d77866688682250053d51786fb405dbce9a5a160f3e7d"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o01.rs",
+            "sha256": "493407f03c6e55c7ebfee905f60f24973e5965e02989df4cc0636cc071d41a4b"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o02.rs",
+            "sha256": "7ecd5b5dccb932c462719398e6a58bec507d937ee15f1579957070f68c2762a2"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o03.rs",
+            "sha256": "3ad9c13eb050fb7d2f7eeeec4ce79409df233e55aeaef677c9da29f0b70a486e"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp1_02_residual.rs",
+            "sha256": "3907dabcac8e4e52428c4fa0c595b1e354b08ca74e366656540384043041c7cb"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp2_01_residual.rs",
+            "sha256": "8b31bd8d8e72217c4c15ccd9a5c2f67efdc43caa467922fc29c3264de7d27de1"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp4_02_residual.rs",
+            "sha256": "7099d174dae2d7c3212c95875dd6c7691522bc7c644174b028f171eb36f2bb2a"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp4_03.rs",
+            "sha256": "33467c38c9eb50ea9572d8934606898487a5b87a501b93a774a0d57f5063b219"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp6_01_residual.rs",
+            "sha256": "c520f4ceade0c930119098ee7ef068f1cae1eee790be987fb9f38e2a32d94413"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp7_03.rs",
+            "sha256": "5c3fd09166760d382886906500391cd890401c1739b6c9c2723ef0787440be15"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_dp8_01_residual.rs",
+            "sha256": "0960051b0eb5e52ff1e6597916e3f27cacc520babac5d68e79fb3c0132fd769e"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_joint_continuum.rs",
+            "sha256": "d3f48a2cd26c7f10ebedcebff2dcad5d7405ad003974252db30d183645e43e5d"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs",
+            "sha256": "625481deb6ad31dc367e19926e4f59d42ed29862b44b228d23c0b6dd4729772d"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_lean_analytic.rs",
+            "sha256": "9275b10a323f76cb7b5b52d3d10250fdfcbc59079b4b17c0f04bf68a59148884"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_real_time.rs",
+            "sha256": "b96461459df654d291a831df70c96d7f5f9cf0ee9c6d7343b17883bf62b15a2b"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_theta_above_1_128.rs",
+            "sha256": "570333bdd6a444e811bdf5f76a410ec780e4d772d36110a541297761267ae296"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+            "sha256": "f4b2f00e6489b22b0d473ca68ffc89d92a4f9bec0fa2593b297e7ab855f53100"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_critical_scaling.rs",
+            "sha256": "58f19c29dd475c8e696f71bb6ded9010656e81b8f147b591bd3ab63198ce940f"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
+            "sha256": "cefbfe342176cfab727e9eb18ed9c16ccb3152477c3b11a8c45796e3ea32058c"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_p2a_residual.rs",
+            "sha256": "2827fff80b76e8f2aee5cd61fc8d07eab24b559d3cea31cfbd72815d612c11ee"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_repair_policy.rs",
+            "sha256": "9e96c05b4c40a151b52c3fee4ccae88f544b3f096f09a51569d62ebed640812c"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_hosts.rs",
+            "sha256": "6560a6b6fbcc49625b0a7c733bcf0d87feb7f287e9ee89b2a78c7f6bc44617a0"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_oeeis.rs",
+            "sha256": "693cb9e02b845a0098f3790d1a9a4055a2ad6a34bff60d4c0a5fe047059a29a5"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
+            "sha256": "2468104b9b8773c15fd8b39c56ba85cd614014093e39e0d01ce14a495f8649cb"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_runner.rs",
+            "sha256": "f29fae3e9ba9f30cad94030de138ab5a162e23210f93e59a3df97311049f4c76"
+          },
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_witness.rs",
+            "sha256": "c79db1b392a9e3dcb25707f74b0182b5f6e10ce2e4798db1d944c5254fadfe71"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "65150c534ab7c045d3788f339bff0da3ba4a774b620df1036334ae966a920cd7"
+    }
+  ]
+}

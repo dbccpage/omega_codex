@@ -1,0 +1,186 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs",
+      "sha256": "bcb361f249c330b9eb8e525f50796cc949fbd2d6cc91248969e67aa72e17fc3a"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Executable definitions used by the orbit-decomposed L1 weight tests (DER-27 to DER-30). A port of the functions those tests call from `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`: weighted L1 costs",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "weighted_l1",
+      "swap_edge23",
+      "swap_edge12",
+      "weighted_l1_gen",
+      "unweighted_l1_gen",
+      "unit_cochain",
+      "Pair",
+      "View",
+      "HWorld",
+      "HEv",
+      "RWorld",
+      "FullWorld",
+      "Ev",
+      "step_hworld_guarded",
+      "sep_b",
+      "sat_b",
+      "increase_b",
+      "aug_ok_b",
+      "req_ok_b",
+      "mark_apply_views",
+      "preserves_b",
+      "discharges_some_b",
+      "mark_ok_b",
+      "obstructed_b",
+      "step_represented_world",
+      "replay_represented_world",
+      "proj_to_represented_world",
+      "step_full_wdp_world",
+      "embed_hworld",
+      "embed_hev"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1737,
+      "original_paths": [
+        "code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs\",\n    \"sha256\": \"bcb361f249c330b9eb8e525f50796cc949fbd2d6cc91248969e67aa72e17fc3a\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Executable definitions used by the orbit-decomposed L1 weight tests (DER-27 to DER-30). A port of the functions those tests call from `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`: weighted L1 costs\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"weighted_l1\",\n    \"swap_edge23\",\n    \"swap_edge12\",\n    \"weighted_l1_gen\",\n    \"unweighted_l1_gen\",\n    \"unit_cochain\",\n    \"Pair\",\n    \"View\",\n    \"HWorld\",\n    \"HEv\",\n    \"RWorld\",\n    \"FullWorld\",\n    \"Ev\",\n    \"step_hworld_guarded\",\n    \"sep_b\",\n    \"sat_b\",\n    \"increase_b\",\n    \"aug_ok_b\",\n    \"req_ok_b\",\n    \"mark_apply_views\",\n    \"preserves_b\",\n    \"discharges_some_b\",\n    \"mark_ok_b\",\n    \"obstructed_b\",\n    \"step_represented_world\",\n    \"replay_represented_world\",\n    \"proj_to_represented_world\",\n    \"step_full_wdp_world\",\n    \"embed_hworld\",\n    \"embed_hev\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs",
+          "sha256": "bcb361f249c330b9eb8e525f50796cc949fbd2d6cc91248969e67aa72e17fc3a"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Executable definitions used by the orbit-decomposed L1 weight tests (DER-27 to DER-30). A port of the functions those tests call from `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py`: weighted L1 costs",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "weighted_l1",
+          "swap_edge23",
+          "swap_edge12",
+          "weighted_l1_gen",
+          "unweighted_l1_gen",
+          "unit_cochain",
+          "Pair",
+          "View",
+          "HWorld",
+          "HEv",
+          "RWorld",
+          "FullWorld",
+          "Ev",
+          "step_hworld_guarded",
+          "sep_b",
+          "sat_b",
+          "increase_b",
+          "aug_ok_b",
+          "req_ok_b",
+          "mark_apply_views",
+          "preserves_b",
+          "discharges_some_b",
+          "mark_ok_b",
+          "obstructed_b",
+          "step_represented_world",
+          "replay_represented_world",
+          "proj_to_represented_world",
+          "step_full_wdp_world",
+          "embed_hworld",
+          "embed_hev"
+        ]
+      },
+      "sha256": "5663edff06789625265fc4e7706301ec7762a5e49e6c027a271efb8b4f398443"
+    }
+  ],
+  "current_contract": "5663edff06789625265fc4e7706301ec7762a5e49e6c027a271efb8b4f398443",
+  "current_scoring": "074f338ec9751e4bee0ea99db233082bd1dc673c1a719b4a3c12799f7c1200d3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1649,
+      "original_paths": [
+        "code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs\",\n    \"sha256\": \"bcb361f249c330b9eb8e525f50796cc949fbd2d6cc91248969e67aa72e17fc3a\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=0, attributed_external_tests=5; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=19, cognitive_upper_bound=62, max_nesting=2\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs\",\n      \"sha256\": \"bcb361f249c330b9eb8e525f50796cc949fbd2d6cc91248969e67aa72e17fc3a\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs\",\n      \"sha256\": \"094948846a9808f299f32995f2b6f4e17246e355ac7bfa60206933479a3f64ed\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 62,\n    \"file_max_ccn\": 19,\n    \"file_nloc\": 322,\n    \"max_nesting\": 2,\n    \"tests_attributed_external\": 5,\n    \"tests_own\": 0,\n    \"tests_total\": 5\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs",
+          "sha256": "bcb361f249c330b9eb8e525f50796cc949fbd2d6cc91248969e67aa72e17fc3a"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=0, attributed_external_tests=5; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=19, cognitive_upper_bound=62, max_nesting=2"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g08/src/oq05_to_oq08.rs",
+            "sha256": "bcb361f249c330b9eb8e525f50796cc949fbd2d6cc91248969e67aa72e17fc3a"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g08/tests/test_orbit_decomposed_l1_weights.rs",
+            "sha256": "094948846a9808f299f32995f2b6f4e17246e355ac7bfa60206933479a3f64ed"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 62,
+          "file_max_ccn": 19,
+          "file_nloc": 322,
+          "max_nesting": 2,
+          "tests_attributed_external": 5,
+          "tests_own": 0,
+          "tests_total": 5
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "074f338ec9751e4bee0ea99db233082bd1dc673c1a719b4a3c12799f7c1200d3"
+    }
+  ]
+}

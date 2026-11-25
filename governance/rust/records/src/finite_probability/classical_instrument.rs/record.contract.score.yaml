@@ -3,40 +3,38 @@
   "artifact": "code/rust/src/finite_probability/classical_instrument.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/classical_instrument.rs",
-      "sha256": "e7a3b8de27749e926785d4f24d9c70dfdecf19a9ceb0ab6001698015bd1a5765"
+      "sha256": "cf54ab0303bbfb15379444e52a6d61833d8d15add5a78bb897c2537970ce82d0"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/classical_instrument.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
+    "contract_urn": "urn:tfqm:source:src:finite_probability:classical_instrument",
     "evidence": [
       {
         "path": "code/rust/src/finite_probability/classical_instrument.rs",
-        "sha256": "e7a3b8de27749e926785d4f24d9c70dfdecf19a9ceb0ab6001698015bd1a5765"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        "sha256": "cf54ab0303bbfb15379444e52a6d61833d8d15add5a78bb897c2537970ce82d0"
       }
     ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Finite classical instruments, their composition and coarse-graining, and conditional two-party boxes with the no-signalling and local hidden-variable questions kept apart. A [`ClassicalInstrument`] from `X` to `Y` with outcome set `A` is a family of nonnegative rational matrices `K_a in Q^(Y x X)` (",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "e7a3b8de27749e926785d4f24d9c70dfdecf19a9ceb0ab6001698015bd1a5765",
-    "subject": "code/rust/src/finite_probability/classical_instrument.rs"
+    "symbols": [
+      "ClassicalInstrumentError",
+      "ClassicalInstrument",
+      "second_marginal",
+      "Party",
+      "SignallingWitness",
+      "LocalHiddenVariableTable",
+      "ConditionalBox"
+    ]
   },
   "contract_history": [
     {
@@ -202,10 +200,52 @@
         "subject": "code/rust/src/finite_probability/classical_instrument.rs"
       },
       "sha256": "157db21e39e5ba669696acb20f0cf502e0b3f6929af0800ab578dfab5a9398ea"
+    },
+    {
+      "bytes": 1509,
+      "original_paths": [
+        "code/rust/src/finite_probability/classical_instrument.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/classical_instrument.rs\",\n    \"sha256\": \"cf54ab0303bbfb15379444e52a6d61833d8d15add5a78bb897c2537970ce82d0\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/classical_instrument.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:classical_instrument\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Finite classical instruments, their composition and coarse-graining, and conditional two-party boxes with the no-signalling and local hidden-variable questions kept apart. A [`ClassicalInstrument`] from `X` to `Y` with outcome set `A` is a family of nonnegative rational matrices `K_a in Q^(Y x X)` (\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ClassicalInstrumentError\",\n    \"ClassicalInstrument\",\n    \"second_marginal\",\n    \"Party\",\n    \"SignallingWitness\",\n    \"LocalHiddenVariableTable\",\n    \"ConditionalBox\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/classical_instrument.rs\",\n      \"sha256\": \"cf54ab0303bbfb15379444e52a6d61833d8d15add5a78bb897c2537970ce82d0\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/classical_instrument.rs",
+          "sha256": "cf54ab0303bbfb15379444e52a6d61833d8d15add5a78bb897c2537970ce82d0"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/classical_instrument.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:classical_instrument",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/classical_instrument.rs",
+            "sha256": "cf54ab0303bbfb15379444e52a6d61833d8d15add5a78bb897c2537970ce82d0"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Finite classical instruments, their composition and coarse-graining, and conditional two-party boxes with the no-signalling and local hidden-variable questions kept apart. A [`ClassicalInstrument`] from `X` to `Y` with outcome set `A` is a family of nonnegative rational matrices `K_a in Q^(Y x X)` (",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ClassicalInstrumentError",
+          "ClassicalInstrument",
+          "second_marginal",
+          "Party",
+          "SignallingWitness",
+          "LocalHiddenVariableTable",
+          "ConditionalBox"
+        ]
+      },
+      "sha256": "b9be0110e54d3e9998139a609e27feae585523969c2037a1a7396757bf7c70bd"
     }
   ],
-  "current_contract": "157db21e39e5ba669696acb20f0cf502e0b3f6929af0800ab578dfab5a9398ea",
-  "current_scoring": "76e830df10f5c0dd66574bc834b3892d4e9323e17debe43cf345c220d768372f",
+  "current_contract": "b9be0110e54d3e9998139a609e27feae585523969c2037a1a7396757bf7c70bd",
+  "current_scoring": "ce429ab04f6a382eb9656ec50d124a58f353be79fbabf28e44a43ee0c5d8ac05",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/classical_instrument.rs.contract.yaml": "4e2b5c6adcc3263cbf907dc03c6b6fc1ece0a1c61fbdaa571569b7988db37ae0",
@@ -541,6 +581,63 @@
         "score_token": null
       },
       "sha256": "76e830df10f5c0dd66574bc834b3892d4e9323e17debe43cf345c220d768372f"
+    },
+    {
+      "bytes": 1650,
+      "original_paths": [
+        "code/rust/src/finite_probability/classical_instrument.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/classical_instrument.rs\",\n    \"sha256\": \"cf54ab0303bbfb15379444e52a6d61833d8d15add5a78bb897c2537970ce82d0\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=8, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=146, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/classical_instrument.rs\",\n      \"sha256\": \"cf54ab0303bbfb15379444e52a6d61833d8d15add5a78bb897c2537970ce82d0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=710, methods=41, public_symbols=7).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 146,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 710,\n    \"max_nesting\": 5,\n    \"own_tests\": 8,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/classical_instrument.rs",
+          "sha256": "cf54ab0303bbfb15379444e52a6d61833d8d15add5a78bb897c2537970ce82d0"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=8, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=146, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/classical_instrument.rs",
+            "sha256": "cf54ab0303bbfb15379444e52a6d61833d8d15add5a78bb897c2537970ce82d0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=710, methods=41, public_symbols=7).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 146,
+          "file_max_ccn": 10,
+          "file_nloc": 710,
+          "max_nesting": 5,
+          "own_tests": 8
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "ce429ab04f6a382eb9656ec50d124a58f353be79fbabf28e44a43ee0c5d8ac05"
     }
   ]
 }

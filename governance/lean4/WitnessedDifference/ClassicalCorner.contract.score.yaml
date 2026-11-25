@@ -1,0 +1,224 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ClassicalCorner.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ClassicalCorner.lean",
+      "sha256": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ClassicalCorner.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ClassicalCorner.lean",
+        "sha256": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ClassicalCorner.lean (257 lines, 9622 bytes): 31 theorems/lemmas, 19 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Vec2Q",
+      "Mat2Q",
+      "idMat2Q",
+      "swapMat2Q",
+      "mulVec",
+      "mulMat",
+      "single0",
+      "single1",
+      "IsState",
+      "IsStochastic",
+      "PreservesStates",
+      "mulVec_single_apply",
+      "stochastic_of_preservesStates",
+      "preservesStates_of_stochastic",
+      "preservesStates_iff_stochastic",
+      "column_eq_single_of_pos",
+      "permMatrix",
+      "permMatrix_isStochastic",
+      "perm_of_stochastic_inverse",
+      "reversible_iff_permutation",
+      "nonnegative_weights_force_permutations",
+      "permutation_update_relabels",
+      "l1Int2",
+      "permutation_isometry_int",
+      "signedShear",
+      "signedShearInv",
+      "signed_weights_break_the_corner",
+      "GaussInt",
+      "GaussInt.norm",
+      "GaussInt.conj",
+      "GaussInt.mul",
+      "star_mul_self_eq_norm",
+      "int_sq_nonneg",
+      "gaussian_norm_nonneg",
+      "gaussian_unit_cases",
+      "unitary_column",
+      "gaussian_unitary_is_monomial",
+      "readout2",
+      "readout_of_monomial",
+      "gaussian_unitary_readout",
+      "gaussian_unitary_preserves_readout_fibres",
+      "unitary_package_is_classical",
+      "gaussian_run_readout",
+      "hadamard_similitude",
+      "hadamard_separates_fibre",
+      "hadamard_not_unitary",
+      "pythagoreanRotation",
+      "squareReadout",
+      "pythagorean_rotation_separates_fibre",
+      "half_mixer_separates_fibre",
+      "classical_corner_ends"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2377,
+      "original_paths": [
+        "lean4/WitnessedDifference/ClassicalCorner.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ClassicalCorner.lean\",\n    \"sha256\": \"ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ClassicalCorner.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ClassicalCorner.lean\",\n      \"sha256\": \"ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ClassicalCorner.lean (257 lines, 9622 bytes): 31 theorems/lemmas, 19 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Vec2Q\",\n    \"Mat2Q\",\n    \"idMat2Q\",\n    \"swapMat2Q\",\n    \"mulVec\",\n    \"mulMat\",\n    \"single0\",\n    \"single1\",\n    \"IsState\",\n    \"IsStochastic\",\n    \"PreservesStates\",\n    \"mulVec_single_apply\",\n    \"stochastic_of_preservesStates\",\n    \"preservesStates_of_stochastic\",\n    \"preservesStates_iff_stochastic\",\n    \"column_eq_single_of_pos\",\n    \"permMatrix\",\n    \"permMatrix_isStochastic\",\n    \"perm_of_stochastic_inverse\",\n    \"reversible_iff_permutation\",\n    \"nonnegative_weights_force_permutations\",\n    \"permutation_update_relabels\",\n    \"l1Int2\",\n    \"permutation_isometry_int\",\n    \"signedShear\",\n    \"signedShearInv\",\n    \"signed_weights_break_the_corner\",\n    \"GaussInt\",\n    \"GaussInt.norm\",\n    \"GaussInt.conj\",\n    \"GaussInt.mul\",\n    \"star_mul_self_eq_norm\",\n    \"int_sq_nonneg\",\n    \"gaussian_norm_nonneg\",\n    \"gaussian_unit_cases\",\n    \"unitary_column\",\n    \"gaussian_unitary_is_monomial\",\n    \"readout2\",\n    \"readout_of_monomial\",\n    \"gaussian_unitary_readout\",\n    \"gaussian_unitary_preserves_readout_fibres\",\n    \"unitary_package_is_classical\",\n    \"gaussian_run_readout\",\n    \"hadamard_similitude\",\n    \"hadamard_separates_fibre\",\n    \"hadamard_not_unitary\",\n    \"pythagoreanRotation\",\n    \"squareReadout\",\n    \"pythagorean_rotation_separates_fibre\",\n    \"half_mixer_separates_fibre\",\n    \"classical_corner_ends\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ClassicalCorner.lean",
+          "sha256": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ClassicalCorner.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ClassicalCorner.lean",
+            "sha256": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ClassicalCorner.lean (257 lines, 9622 bytes): 31 theorems/lemmas, 19 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Vec2Q",
+          "Mat2Q",
+          "idMat2Q",
+          "swapMat2Q",
+          "mulVec",
+          "mulMat",
+          "single0",
+          "single1",
+          "IsState",
+          "IsStochastic",
+          "PreservesStates",
+          "mulVec_single_apply",
+          "stochastic_of_preservesStates",
+          "preservesStates_of_stochastic",
+          "preservesStates_iff_stochastic",
+          "column_eq_single_of_pos",
+          "permMatrix",
+          "permMatrix_isStochastic",
+          "perm_of_stochastic_inverse",
+          "reversible_iff_permutation",
+          "nonnegative_weights_force_permutations",
+          "permutation_update_relabels",
+          "l1Int2",
+          "permutation_isometry_int",
+          "signedShear",
+          "signedShearInv",
+          "signed_weights_break_the_corner",
+          "GaussInt",
+          "GaussInt.norm",
+          "GaussInt.conj",
+          "GaussInt.mul",
+          "star_mul_self_eq_norm",
+          "int_sq_nonneg",
+          "gaussian_norm_nonneg",
+          "gaussian_unit_cases",
+          "unitary_column",
+          "gaussian_unitary_is_monomial",
+          "readout2",
+          "readout_of_monomial",
+          "gaussian_unitary_readout",
+          "gaussian_unitary_preserves_readout_fibres",
+          "unitary_package_is_classical",
+          "gaussian_run_readout",
+          "hadamard_similitude",
+          "hadamard_separates_fibre",
+          "hadamard_not_unitary",
+          "pythagoreanRotation",
+          "squareReadout",
+          "pythagorean_rotation_separates_fibre",
+          "half_mixer_separates_fibre",
+          "classical_corner_ends"
+        ]
+      },
+      "sha256": "99e162bd9e4fdef500e738bda7c692cc042edf18cf74af6f4e924d1ae2599136"
+    }
+  ],
+  "current_contract": "99e162bd9e4fdef500e738bda7c692cc042edf18cf74af6f4e924d1ae2599136",
+  "current_scoring": "b6a3d92e0c63cf64b6ba18e39102e7fbbf83de55a4722aea06007e6510f83af3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1031,
+      "original_paths": [
+        "lean4/WitnessedDifference/ClassicalCorner.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ClassicalCorner.lean\",\n    \"sha256\": \"ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ClassicalCorner.lean\",\n      \"sha256\": \"ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 19,\n    \"line_count\": 257,\n    \"size_bytes\": 9622,\n    \"sorry_count\": 0,\n    \"struct_count\": 3,\n    \"theorem_count\": 31\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ClassicalCorner.lean",
+          "sha256": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ClassicalCorner.lean",
+            "sha256": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 19,
+          "line_count": 257,
+          "size_bytes": 9622,
+          "sorry_count": 0,
+          "struct_count": 3,
+          "theorem_count": 31
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "b6a3d92e0c63cf64b6ba18e39102e7fbbf83de55a4722aea06007e6510f83af3"
+    }
+  ]
+}

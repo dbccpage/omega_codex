@@ -3,40 +3,35 @@
   "artifact": "code/rust/src/finite_probability/simplex.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/simplex.rs",
-      "sha256": "d5b934ee3e4b7aa55eadaafce17829232b821a025ae1172c5ed622b17b556e60"
+      "sha256": "d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/simplex.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
+    "contract_urn": "urn:tfqm:source:src:finite_probability:simplex",
     "evidence": [
       {
         "path": "code/rust/src/finite_probability/simplex.rs",
-        "sha256": "d5b934ee3e4b7aa55eadaafce17829232b821a025ae1172c5ed622b17b556e60"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        "sha256": "d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5"
       }
     ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Probability simplices over `Fin n` with exact rational masses. A [`ProbabilitySimplex`] is a vector of nonnegative rationals that sum to exactly one. The fields are private: a value exists only after a constructor has checked non-negativity and the exact sum, so a consumer never re-validates it. Eve",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "d5b934ee3e4b7aa55eadaafce17829232b821a025ae1172c5ed622b17b556e60",
-    "subject": "code/rust/src/finite_probability/simplex.rs"
+    "symbols": [
+      "rational_pow",
+      "ProbabilitySimplex",
+      "BoundaryRecord32a348a6",
+      "BoundaryError32a348a6"
+    ]
   },
   "contract_history": [
     {
@@ -202,10 +197,49 @@
         "subject": "code/rust/src/finite_probability/simplex.rs"
       },
       "sha256": "f1ef48fdc6a1983307c56cc8c4f730067002485ec0e0fb8210eb0d0080763bdd"
+    },
+    {
+      "bytes": 1388,
+      "original_paths": [
+        "code/rust/src/finite_probability/simplex.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/simplex.rs\",\n    \"sha256\": \"d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/simplex.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:simplex\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Probability simplices over `Fin n` with exact rational masses. A [`ProbabilitySimplex`] is a vector of nonnegative rationals that sum to exactly one. The fields are private: a value exists only after a constructor has checked non-negativity and the exact sum, so a consumer never re-validates it. Eve\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rational_pow\",\n    \"ProbabilitySimplex\",\n    \"BoundaryRecord32a348a6\",\n    \"BoundaryError32a348a6\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/simplex.rs\",\n      \"sha256\": \"d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/simplex.rs",
+          "sha256": "d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/simplex.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:simplex",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/simplex.rs",
+            "sha256": "d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Probability simplices over `Fin n` with exact rational masses. A [`ProbabilitySimplex`] is a vector of nonnegative rationals that sum to exactly one. The fields are private: a value exists only after a constructor has checked non-negativity and the exact sum, so a consumer never re-validates it. Eve",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rational_pow",
+          "ProbabilitySimplex",
+          "BoundaryRecord32a348a6",
+          "BoundaryError32a348a6"
+        ]
+      },
+      "sha256": "8474e1c02611a03786c11411bee1ce978e67339411508f881e77255369c0f19f"
     }
   ],
-  "current_contract": "f1ef48fdc6a1983307c56cc8c4f730067002485ec0e0fb8210eb0d0080763bdd",
-  "current_scoring": "4fe51a8ecdf635b6f6f5909ce7926c5b44713d8a592be746e814f846115e8cea",
+  "current_contract": "8474e1c02611a03786c11411bee1ce978e67339411508f881e77255369c0f19f",
+  "current_scoring": "bd4069e3ed5088196e7503041cc9b037c71faa14ae9a3d464c35325894e9a5d9",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/simplex.rs.contract.yaml": "464c6406970aee258f108e48a836a9c1866ca03d66dfdba13d4fb212db2eb905",
@@ -541,6 +575,63 @@
         "score_token": null
       },
       "sha256": "4fe51a8ecdf635b6f6f5909ce7926c5b44713d8a592be746e814f846115e8cea"
+    },
+    {
+      "bytes": 1622,
+      "original_paths": [
+        "code/rust/src/finite_probability/simplex.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/simplex.rs\",\n    \"sha256\": \"d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=19, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=49, max_nesting=2 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/simplex.rs\",\n      \"sha256\": \"d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=647, methods=49, public_symbols=4).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 49,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 647,\n    \"max_nesting\": 2,\n    \"own_tests\": 19,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/simplex.rs",
+          "sha256": "d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=19, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=49, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/simplex.rs",
+            "sha256": "d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=647, methods=49, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 49,
+          "file_max_ccn": 8,
+          "file_nloc": 647,
+          "max_nesting": 2,
+          "own_tests": 19
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "bd4069e3ed5088196e7503041cc9b037c71faa14ae9a3d464c35325894e9a5d9"
     }
   ]
 }

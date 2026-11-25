@@ -1,0 +1,363 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean",
+      "sha256": "b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:N10FiniteQmCore:BookedPhase:Lean:Clifford",
+    "symbols": [
+      "Gate",
+      "applyG",
+      "run",
+      "zeroState",
+      "gateOK",
+      "PS",
+      "weq",
+      "psPhase",
+      "psTerm",
+      "psVal",
+      "shiftF",
+      "newVar",
+      "fval_shift",
+      "fval_newVar",
+      "wire",
+      "psStep",
+      "ps0",
+      "compile",
+      "weq_iff",
+      "getB_set",
+      "wire_set",
+      "wire_map_shift",
+      "linVal_shift",
+      "quadVal_shift",
+      "ipow_add_small",
+      "ipow_add",
+      "psStep_len",
+      "psVal_S",
+      "psVal_CX",
+      "others",
+      "weq_set_b",
+      "weq_H",
+      "gzero_add",
+      "gmul_one_left",
+      "hpoint",
+      "psVal_H",
+      "step_correct",
+      "foldl_correct",
+      "zero_correct",
+      "run_eq_psVal",
+      "queryRows",
+      "toAQ",
+      "rowsOK_query",
+      "psVal_eq_aqAmp",
+      "compile_len",
+      "clifford_amplitude",
+      "bell_00",
+      "bell_01",
+      "bell_11",
+      "hsh_0",
+      "hsh_1",
+      "hsh_semantics"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean at sha256 b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean",
+        "sha256": "b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15"
+      }
+    ]
+  },
+  "current_contract": "a68f8c22f349c52d9c0f38dc47817745650a619d09c9a94477fe405bcbf60120",
+  "current_scoring": "e60a96ab1fc86601ba36caec50c85f163de13efd0059075ad2efe2036a368dcc",
+  "contract_history": [
+    {
+      "sha256": "46c69020d5022cbc3bd8f55cd1c1e49c29d9a8c1f1a9bf1606730306cb35ddec",
+      "bytes": 2048,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Clifford.lean",
+          "sha256": "b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:10_finite_qm_core:booked_phase:lean:Clifford",
+        "symbols": [
+          "Gate",
+          "applyG",
+          "run",
+          "zeroState",
+          "gateOK",
+          "PS",
+          "weq",
+          "psPhase",
+          "psTerm",
+          "psVal",
+          "shiftF",
+          "newVar",
+          "fval_shift",
+          "fval_newVar",
+          "wire",
+          "psStep",
+          "ps0",
+          "compile",
+          "weq_iff",
+          "getB_set",
+          "wire_set",
+          "wire_map_shift",
+          "linVal_shift",
+          "quadVal_shift",
+          "ipow_add_small",
+          "ipow_add",
+          "psStep_len",
+          "psVal_S",
+          "psVal_CX",
+          "others",
+          "weq_set_b",
+          "weq_H",
+          "gzero_add",
+          "gmul_one_left",
+          "hpoint",
+          "psVal_H",
+          "step_correct",
+          "foldl_correct",
+          "zero_correct",
+          "run_eq_psVal",
+          "queryRows",
+          "toAQ",
+          "rowsOK_query",
+          "psVal_eq_aqAmp",
+          "compile_len",
+          "clifford_amplitude",
+          "bell_00",
+          "bell_01",
+          "bell_11",
+          "hsh_0",
+          "hsh_1",
+          "hsh_semantics"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Clifford.lean at sha256 b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Clifford.lean",
+            "sha256": "b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Clifford.lean\",\n    \"sha256\": \"b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:10_finite_qm_core:booked_phase:lean:Clifford\",\n  \"symbols\": [\n    \"Gate\",\n    \"applyG\",\n    \"run\",\n    \"zeroState\",\n    \"gateOK\",\n    \"PS\",\n    \"weq\",\n    \"psPhase\",\n    \"psTerm\",\n    \"psVal\",\n    \"shiftF\",\n    \"newVar\",\n    \"fval_shift\",\n    \"fval_newVar\",\n    \"wire\",\n    \"psStep\",\n    \"ps0\",\n    \"compile\",\n    \"weq_iff\",\n    \"getB_set\",\n    \"wire_set\",\n    \"wire_map_shift\",\n    \"linVal_shift\",\n    \"quadVal_shift\",\n    \"ipow_add_small\",\n    \"ipow_add\",\n    \"psStep_len\",\n    \"psVal_S\",\n    \"psVal_CX\",\n    \"others\",\n    \"weq_set_b\",\n    \"weq_H\",\n    \"gzero_add\",\n    \"gmul_one_left\",\n    \"hpoint\",\n    \"psVal_H\",\n    \"step_correct\",\n    \"foldl_correct\",\n    \"zero_correct\",\n    \"run_eq_psVal\",\n    \"queryRows\",\n    \"toAQ\",\n    \"rowsOK_query\",\n    \"psVal_eq_aqAmp\",\n    \"compile_len\",\n    \"clifford_amplitude\",\n    \"bell_00\",\n    \"bell_01\",\n    \"bell_11\",\n    \"hsh_0\",\n    \"hsh_1\",\n    \"hsh_semantics\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Clifford.lean at sha256 b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Clifford.lean\",\n      \"sha256\": \"b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Clifford.lean"
+      ]
+    },
+    {
+      "sha256": "a68f8c22f349c52d9c0f38dc47817745650a619d09c9a94477fe405bcbf60120",
+      "bytes": 2036,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean",
+          "sha256": "b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N10FiniteQmCore:BookedPhase:Lean:Clifford",
+        "symbols": [
+          "Gate",
+          "applyG",
+          "run",
+          "zeroState",
+          "gateOK",
+          "PS",
+          "weq",
+          "psPhase",
+          "psTerm",
+          "psVal",
+          "shiftF",
+          "newVar",
+          "fval_shift",
+          "fval_newVar",
+          "wire",
+          "psStep",
+          "ps0",
+          "compile",
+          "weq_iff",
+          "getB_set",
+          "wire_set",
+          "wire_map_shift",
+          "linVal_shift",
+          "quadVal_shift",
+          "ipow_add_small",
+          "ipow_add",
+          "psStep_len",
+          "psVal_S",
+          "psVal_CX",
+          "others",
+          "weq_set_b",
+          "weq_H",
+          "gzero_add",
+          "gmul_one_left",
+          "hpoint",
+          "psVal_H",
+          "step_correct",
+          "foldl_correct",
+          "zero_correct",
+          "run_eq_psVal",
+          "queryRows",
+          "toAQ",
+          "rowsOK_query",
+          "psVal_eq_aqAmp",
+          "compile_len",
+          "clifford_amplitude",
+          "bell_00",
+          "bell_01",
+          "bell_11",
+          "hsh_0",
+          "hsh_1",
+          "hsh_semantics"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean at sha256 b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean",
+            "sha256": "b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean\",\n    \"sha256\": \"b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N10FiniteQmCore:BookedPhase:Lean:Clifford\",\n  \"symbols\": [\n    \"Gate\",\n    \"applyG\",\n    \"run\",\n    \"zeroState\",\n    \"gateOK\",\n    \"PS\",\n    \"weq\",\n    \"psPhase\",\n    \"psTerm\",\n    \"psVal\",\n    \"shiftF\",\n    \"newVar\",\n    \"fval_shift\",\n    \"fval_newVar\",\n    \"wire\",\n    \"psStep\",\n    \"ps0\",\n    \"compile\",\n    \"weq_iff\",\n    \"getB_set\",\n    \"wire_set\",\n    \"wire_map_shift\",\n    \"linVal_shift\",\n    \"quadVal_shift\",\n    \"ipow_add_small\",\n    \"ipow_add\",\n    \"psStep_len\",\n    \"psVal_S\",\n    \"psVal_CX\",\n    \"others\",\n    \"weq_set_b\",\n    \"weq_H\",\n    \"gzero_add\",\n    \"gmul_one_left\",\n    \"hpoint\",\n    \"psVal_H\",\n    \"step_correct\",\n    \"foldl_correct\",\n    \"zero_correct\",\n    \"run_eq_psVal\",\n    \"queryRows\",\n    \"toAQ\",\n    \"rowsOK_query\",\n    \"psVal_eq_aqAmp\",\n    \"compile_len\",\n    \"clifford_amplitude\",\n    \"bell_00\",\n    \"bell_01\",\n    \"bell_11\",\n    \"hsh_0\",\n    \"hsh_1\",\n    \"hsh_semantics\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean at sha256 b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean\",\n      \"sha256\": \"b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "1974ea1c1c436fdb5bc7ec03f771dcccd7db13d0e383ed9c96594cfffa264429",
+      "bytes": 1231,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Clifford.lean",
+          "sha256": "b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 447,
+          "size_bytes": 18103,
+          "theorem_count": 33,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 52
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Clifford.lean",
+            "sha256": "b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Clifford.lean\",\n    \"sha256\": \"b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 447,\n    \"size_bytes\": 18103,\n    \"theorem_count\": 33,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 52\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Clifford.lean\",\n      \"sha256\": \"b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/Clifford.lean"
+      ]
+    },
+    {
+      "sha256": "e60a96ab1fc86601ba36caec50c85f163de13efd0059075ad2efe2036a368dcc",
+      "bytes": 1225,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean",
+          "sha256": "b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 447,
+          "size_bytes": 18103,
+          "theorem_count": 33,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 52
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean",
+            "sha256": "b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean\",\n    \"sha256\": \"b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 447,\n    \"size_bytes\": 18103,\n    \"theorem_count\": 33,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 52\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean\",\n      \"sha256\": \"b21abbc39559c2c2204d2be631a2f29a6b8fa10ccd0c7eab95f37ffe5746bf15\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Clifford.lean"
+      ]
+    }
+  ]
+}

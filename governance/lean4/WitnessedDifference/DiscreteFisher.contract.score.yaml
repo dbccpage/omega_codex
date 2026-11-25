@@ -1,0 +1,192 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/DiscreteFisher.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/DiscreteFisher.lean",
+      "sha256": "881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DiscreteFisher.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/DiscreteFisher.lean",
+        "sha256": "881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/DiscreteFisher.lean (287 lines, 14456 bytes): 32 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "two_mul_sum",
+      "three_mul_sum",
+      "four_mul_sum",
+      "mul_two_sum",
+      "mul_three_sum",
+      "mul_four_sum",
+      "sq_nonneg",
+      "sq_pos",
+      "pair",
+      "amp_step",
+      "first_order_zero_iff",
+      "amp_step_min",
+      "amp_step_min_strict",
+      "amp_step_not_flat",
+      "rho_step",
+      "density_coeff_cross",
+      "density_coeff_all_moves",
+      "density_coeff_unique",
+      "density_coeff_zero_iff",
+      "density_coeff_unique_needs_nonzero",
+      "density_coeff_not_integral",
+      "energy",
+      "bump",
+      "bump_at",
+      "bump_off",
+      "energy_bump_before",
+      "energy_bump_at",
+      "energy_bump_after",
+      "energy_bump",
+      "mid_exact",
+      "forward_split",
+      "forward_defect_positive",
+      "forward_defect_negative",
+      "mean_split",
+      "mean_le"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1803,
+      "original_paths": [
+        "lean4/WitnessedDifference/DiscreteFisher.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/DiscreteFisher.lean\",\n    \"sha256\": \"881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/DiscreteFisher.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/DiscreteFisher.lean\",\n      \"sha256\": \"881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/DiscreteFisher.lean (287 lines, 14456 bytes): 32 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"two_mul_sum\",\n    \"three_mul_sum\",\n    \"four_mul_sum\",\n    \"mul_two_sum\",\n    \"mul_three_sum\",\n    \"mul_four_sum\",\n    \"sq_nonneg\",\n    \"sq_pos\",\n    \"pair\",\n    \"amp_step\",\n    \"first_order_zero_iff\",\n    \"amp_step_min\",\n    \"amp_step_min_strict\",\n    \"amp_step_not_flat\",\n    \"rho_step\",\n    \"density_coeff_cross\",\n    \"density_coeff_all_moves\",\n    \"density_coeff_unique\",\n    \"density_coeff_zero_iff\",\n    \"density_coeff_unique_needs_nonzero\",\n    \"density_coeff_not_integral\",\n    \"energy\",\n    \"bump\",\n    \"bump_at\",\n    \"bump_off\",\n    \"energy_bump_before\",\n    \"energy_bump_at\",\n    \"energy_bump_after\",\n    \"energy_bump\",\n    \"mid_exact\",\n    \"forward_split\",\n    \"forward_defect_positive\",\n    \"forward_defect_negative\",\n    \"mean_split\",\n    \"mean_le\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/DiscreteFisher.lean",
+          "sha256": "881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DiscreteFisher.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/DiscreteFisher.lean",
+            "sha256": "881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/DiscreteFisher.lean (287 lines, 14456 bytes): 32 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "two_mul_sum",
+          "three_mul_sum",
+          "four_mul_sum",
+          "mul_two_sum",
+          "mul_three_sum",
+          "mul_four_sum",
+          "sq_nonneg",
+          "sq_pos",
+          "pair",
+          "amp_step",
+          "first_order_zero_iff",
+          "amp_step_min",
+          "amp_step_min_strict",
+          "amp_step_not_flat",
+          "rho_step",
+          "density_coeff_cross",
+          "density_coeff_all_moves",
+          "density_coeff_unique",
+          "density_coeff_zero_iff",
+          "density_coeff_unique_needs_nonzero",
+          "density_coeff_not_integral",
+          "energy",
+          "bump",
+          "bump_at",
+          "bump_off",
+          "energy_bump_before",
+          "energy_bump_at",
+          "energy_bump_after",
+          "energy_bump",
+          "mid_exact",
+          "forward_split",
+          "forward_defect_positive",
+          "forward_defect_negative",
+          "mean_split",
+          "mean_le"
+        ]
+      },
+      "sha256": "2183710b90f9f82659cd64ab78d8faae6cdd15c9644e85cc53ea7d5f8dfa528c"
+    }
+  ],
+  "current_contract": "2183710b90f9f82659cd64ab78d8faae6cdd15c9644e85cc53ea7d5f8dfa528c",
+  "current_scoring": "dcb7093a7f4b40ae353e3a14e3210837aafe51ec2ddba288b1b7876960a0102e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1029,
+      "original_paths": [
+        "lean4/WitnessedDifference/DiscreteFisher.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/DiscreteFisher.lean\",\n    \"sha256\": \"881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/DiscreteFisher.lean\",\n      \"sha256\": \"881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 3,\n    \"line_count\": 287,\n    \"size_bytes\": 14456,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 32\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/DiscreteFisher.lean",
+          "sha256": "881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/DiscreteFisher.lean",
+            "sha256": "881142e75e999b853b4e92f78ee5b0cd5f5d0a00f03b819cb01058683a9bddd8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 3,
+          "line_count": 287,
+          "size_bytes": 14456,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 32
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "dcb7093a7f4b40ae353e3a14e3210837aafe51ec2ddba288b1b7876960a0102e"
+    }
+  ]
+}

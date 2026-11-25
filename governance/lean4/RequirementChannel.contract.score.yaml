@@ -1,0 +1,146 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/RequirementChannel.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/RequirementChannel.lean",
+      "sha256": "7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:RequirementChannel",
+    "symbols": [
+      "SuccessfulRequire",
+      "step_reqs_of_not_require",
+      "step_require_fails_keeps",
+      "step_require_appends_iff",
+      "step_reqs_mem",
+      "replay_reqs_mem_from",
+      "replay_reqs_iff_successful_require",
+      "replay_reqs_of_no_require",
+      "reqs_cannot_grow_without_require",
+      "fixtureWorld",
+      "failed_guard_leaves_reqs",
+      "occurrence_without_guard_not_required"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/RequirementChannel.lean at sha256 7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/RequirementChannel.lean",
+        "sha256": "7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7"
+      }
+    ]
+  },
+  "current_contract": "98f3f3691bb03c3986a3949d5786af860a67cb43cd5477858edb2dd4b1ed3ff2",
+  "current_scoring": "35ce1dae4b6d9e3d5fa11e448964ad9afe62eb58ce6facdcc374c9b8b1864511",
+  "contract_history": [
+    {
+      "sha256": "98f3f3691bb03c3986a3949d5786af860a67cb43cd5477858edb2dd4b1ed3ff2",
+      "bytes": 1409,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/RequirementChannel.lean",
+          "sha256": "7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:RequirementChannel",
+        "symbols": [
+          "SuccessfulRequire",
+          "step_reqs_of_not_require",
+          "step_require_fails_keeps",
+          "step_require_appends_iff",
+          "step_reqs_mem",
+          "replay_reqs_mem_from",
+          "replay_reqs_iff_successful_require",
+          "replay_reqs_of_no_require",
+          "reqs_cannot_grow_without_require",
+          "fixtureWorld",
+          "failed_guard_leaves_reqs",
+          "occurrence_without_guard_not_required"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/RequirementChannel.lean at sha256 7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/RequirementChannel.lean",
+            "sha256": "7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/RequirementChannel.lean\",\n    \"sha256\": \"7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:RequirementChannel\",\n  \"symbols\": [\n    \"SuccessfulRequire\",\n    \"step_reqs_of_not_require\",\n    \"step_require_fails_keeps\",\n    \"step_require_appends_iff\",\n    \"step_reqs_mem\",\n    \"replay_reqs_mem_from\",\n    \"replay_reqs_iff_successful_require\",\n    \"replay_reqs_of_no_require\",\n    \"reqs_cannot_grow_without_require\",\n    \"fixtureWorld\",\n    \"failed_guard_leaves_reqs\",\n    \"occurrence_without_guard_not_required\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/RequirementChannel.lean at sha256 7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/RequirementChannel.lean\",\n      \"sha256\": \"7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/RequirementChannel.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "35ce1dae4b6d9e3d5fa11e448964ad9afe62eb58ce6facdcc374c9b8b1864511",
+      "bytes": 1142,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/RequirementChannel.lean",
+          "sha256": "7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 243,
+          "size_bytes": 9792,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 12
+        },
+        "evidence": [
+          {
+            "path": "lean4/RequirementChannel.lean",
+            "sha256": "7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/RequirementChannel.lean\",\n    \"sha256\": \"7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 243,\n    \"size_bytes\": 9792,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 12\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/RequirementChannel.lean\",\n      \"sha256\": \"7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/RequirementChannel.lean"
+      ]
+    }
+  ]
+}

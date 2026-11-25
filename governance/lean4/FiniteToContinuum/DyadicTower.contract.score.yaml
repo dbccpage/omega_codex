@@ -1,0 +1,278 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/FiniteToContinuum/DyadicTower.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/FiniteToContinuum/DyadicTower.lean",
+      "sha256": "f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:FiniteToContinuum:DyadicTower",
+    "symbols": [
+      "Quad",
+      "qpow",
+      "same",
+      "add_a",
+      "add_b",
+      "mul_a",
+      "mul_b",
+      "neg_a",
+      "neg_b",
+      "scalar_a",
+      "scalar_b",
+      "embed",
+      "root",
+      "conj",
+      "norm",
+      "shuffle",
+      "embed_inj",
+      "embed_zero",
+      "embed_one",
+      "embed_add",
+      "embed_neg",
+      "embed_mul",
+      "root_sq",
+      "conj_mul",
+      "norm_prod",
+      "norm_mul",
+      "norm_zero",
+      "norm_root",
+      "Anis",
+      "Domain",
+      "norm_detects",
+      "domain_step",
+      "anis_step",
+      "Stage",
+      "first",
+      "next",
+      "stage",
+      "A",
+      "up",
+      "up_inj",
+      "up_zero",
+      "up_one",
+      "up_add",
+      "up_mul",
+      "up_neg",
+      "Tail",
+      "EqTail",
+      "Limit",
+      "mk",
+      "bin",
+      "lifted",
+      "negT",
+      "negL",
+      "oneT",
+      "zeroT",
+      "addL",
+      "mulL",
+      "eq_all",
+      "scalars",
+      "persist",
+      "no_zero_divisors",
+      "entry",
+      "entry_at",
+      "entry_after",
+      "tailOf",
+      "inc",
+      "inc_inj",
+      "inc_mul",
+      "inc_one",
+      "inc_up",
+      "zeta",
+      "compatible",
+      "twice",
+      "double_order",
+      "one_root",
+      "minus_root",
+      "primitive",
+      "exact_tower"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/FiniteToContinuum/DyadicTower.lean at sha256 f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/FiniteToContinuum/DyadicTower.lean",
+        "sha256": "f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0"
+      }
+    ]
+  },
+  "current_contract": "64721c9ef5b0b5a01562b7ecb37bf2116a589556eb8de72a7d26bfe4dfb347ea",
+  "current_scoring": "b3ac7397e94700521526e4bb770e768bb79bf283f6fa5577508177503879403e",
+  "contract_history": [
+    {
+      "sha256": "64721c9ef5b0b5a01562b7ecb37bf2116a589556eb8de72a7d26bfe4dfb347ea",
+      "bytes": 2199,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/FiniteToContinuum/DyadicTower.lean",
+          "sha256": "f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:FiniteToContinuum:DyadicTower",
+        "symbols": [
+          "Quad",
+          "qpow",
+          "same",
+          "add_a",
+          "add_b",
+          "mul_a",
+          "mul_b",
+          "neg_a",
+          "neg_b",
+          "scalar_a",
+          "scalar_b",
+          "embed",
+          "root",
+          "conj",
+          "norm",
+          "shuffle",
+          "embed_inj",
+          "embed_zero",
+          "embed_one",
+          "embed_add",
+          "embed_neg",
+          "embed_mul",
+          "root_sq",
+          "conj_mul",
+          "norm_prod",
+          "norm_mul",
+          "norm_zero",
+          "norm_root",
+          "Anis",
+          "Domain",
+          "norm_detects",
+          "domain_step",
+          "anis_step",
+          "Stage",
+          "first",
+          "next",
+          "stage",
+          "A",
+          "up",
+          "up_inj",
+          "up_zero",
+          "up_one",
+          "up_add",
+          "up_mul",
+          "up_neg",
+          "Tail",
+          "EqTail",
+          "Limit",
+          "mk",
+          "bin",
+          "lifted",
+          "negT",
+          "negL",
+          "oneT",
+          "zeroT",
+          "addL",
+          "mulL",
+          "eq_all",
+          "scalars",
+          "persist",
+          "no_zero_divisors",
+          "entry",
+          "entry_at",
+          "entry_after",
+          "tailOf",
+          "inc",
+          "inc_inj",
+          "inc_mul",
+          "inc_one",
+          "inc_up",
+          "zeta",
+          "compatible",
+          "twice",
+          "double_order",
+          "one_root",
+          "minus_root",
+          "primitive",
+          "exact_tower"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/FiniteToContinuum/DyadicTower.lean at sha256 f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/FiniteToContinuum/DyadicTower.lean",
+            "sha256": "f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/FiniteToContinuum/DyadicTower.lean\",\n    \"sha256\": \"f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:FiniteToContinuum:DyadicTower\",\n  \"symbols\": [\n    \"Quad\",\n    \"qpow\",\n    \"same\",\n    \"add_a\",\n    \"add_b\",\n    \"mul_a\",\n    \"mul_b\",\n    \"neg_a\",\n    \"neg_b\",\n    \"scalar_a\",\n    \"scalar_b\",\n    \"embed\",\n    \"root\",\n    \"conj\",\n    \"norm\",\n    \"shuffle\",\n    \"embed_inj\",\n    \"embed_zero\",\n    \"embed_one\",\n    \"embed_add\",\n    \"embed_neg\",\n    \"embed_mul\",\n    \"root_sq\",\n    \"conj_mul\",\n    \"norm_prod\",\n    \"norm_mul\",\n    \"norm_zero\",\n    \"norm_root\",\n    \"Anis\",\n    \"Domain\",\n    \"norm_detects\",\n    \"domain_step\",\n    \"anis_step\",\n    \"Stage\",\n    \"first\",\n    \"next\",\n    \"stage\",\n    \"A\",\n    \"up\",\n    \"up_inj\",\n    \"up_zero\",\n    \"up_one\",\n    \"up_add\",\n    \"up_mul\",\n    \"up_neg\",\n    \"Tail\",\n    \"EqTail\",\n    \"Limit\",\n    \"mk\",\n    \"bin\",\n    \"lifted\",\n    \"negT\",\n    \"negL\",\n    \"oneT\",\n    \"zeroT\",\n    \"addL\",\n    \"mulL\",\n    \"eq_all\",\n    \"scalars\",\n    \"persist\",\n    \"no_zero_divisors\",\n    \"entry\",\n    \"entry_at\",\n    \"entry_after\",\n    \"tailOf\",\n    \"inc\",\n    \"inc_inj\",\n    \"inc_mul\",\n    \"inc_one\",\n    \"inc_up\",\n    \"zeta\",\n    \"compatible\",\n    \"twice\",\n    \"double_order\",\n    \"one_root\",\n    \"minus_root\",\n    \"primitive\",\n    \"exact_tower\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/FiniteToContinuum/DyadicTower.lean at sha256 f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/FiniteToContinuum/DyadicTower.lean\",\n      \"sha256\": \"f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/FiniteToContinuum/DyadicTower.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "b3ac7397e94700521526e4bb770e768bb79bf283f6fa5577508177503879403e",
+      "bytes": 1165,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/FiniteToContinuum/DyadicTower.lean",
+          "sha256": "f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 392,
+          "size_bytes": 16965,
+          "theorem_count": 47,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 78
+        },
+        "evidence": [
+          {
+            "path": "lean4/FiniteToContinuum/DyadicTower.lean",
+            "sha256": "f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/FiniteToContinuum/DyadicTower.lean\",\n    \"sha256\": \"f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 392,\n    \"size_bytes\": 16965,\n    \"theorem_count\": 47,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 78\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/FiniteToContinuum/DyadicTower.lean\",\n      \"sha256\": \"f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/FiniteToContinuum/DyadicTower.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/category_theory/src/lawvere.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/category_theory/src/lawvere.rs",
+      "sha256": "550ac75c3d8b49649500c8b555d3b1633253eb5a8546d5ce2aa221a6ffecb467"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:lawvere.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/category_theory/src/lawvere.rs and live SHA-256 550ac75c3d8b49649500c8b555d3b1633253eb5a8546d5ce2aa221a6ffecb467.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Lawvere Theory — Spec Section 25. A Lawvere theory is a Cauchy-complete monoid in Prof. Operations are profunctor elements, substitution is composition, and equations are 2-cells.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "OperationDecl",
+      "EquationDecl",
+      "TheoryCauchyStatus",
+      "LawvereTheory",
+      "check_substitution_associativity",
+      "check_theory_cauchy",
+      "BoundaryRecordac71ac53",
+      "BoundaryErrorac71ac53"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1344,
+      "original_paths": [
+        "code/rust/src/category_theory/src/lawvere.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/lawvere.rs\",\n    \"sha256\": \"550ac75c3d8b49649500c8b555d3b1633253eb5a8546d5ce2aa221a6ffecb467\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_category_theory:src:category_theory:src:lawvere.rs\",\n  \"purpose\": \"Lawvere Theory — Spec Section 25. A Lawvere theory is a Cauchy-complete monoid in Prof. Operations are profunctor elements, substitution is composition, and equations are 2-cells.\",\n  \"symbols\": [\n    \"OperationDecl\",\n    \"EquationDecl\",\n    \"TheoryCauchyStatus\",\n    \"LawvereTheory\",\n    \"check_substitution_associativity\",\n    \"check_theory_cauchy\",\n    \"BoundaryRecordac71ac53\",\n    \"BoundaryErrorac71ac53\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/category_theory/src/lawvere.rs and live SHA-256 550ac75c3d8b49649500c8b555d3b1633253eb5a8546d5ce2aa221a6ffecb467.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/lawvere.rs",
+          "sha256": "550ac75c3d8b49649500c8b555d3b1633253eb5a8546d5ce2aa221a6ffecb467"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:lawvere.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/category_theory/src/lawvere.rs and live SHA-256 550ac75c3d8b49649500c8b555d3b1633253eb5a8546d5ce2aa221a6ffecb467.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Lawvere Theory — Spec Section 25. A Lawvere theory is a Cauchy-complete monoid in Prof. Operations are profunctor elements, substitution is composition, and equations are 2-cells.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "OperationDecl",
+          "EquationDecl",
+          "TheoryCauchyStatus",
+          "LawvereTheory",
+          "check_substitution_associativity",
+          "check_theory_cauchy",
+          "BoundaryRecordac71ac53",
+          "BoundaryErrorac71ac53"
+        ]
+      },
+      "sha256": "65c2c2c88e06478e9e39ffc155cd516dd5914faab2f14f6f36f6c4aaa8e800f1"
+    }
+  ],
+  "current_contract": "65c2c2c88e06478e9e39ffc155cd516dd5914faab2f14f6f36f6c4aaa8e800f1",
+  "current_scoring": "5e9dd35d2a75c3523252712790abb772cfd24da832caf16d638cf9d70361b669",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1832,
+      "original_paths": [
+        "code/rust/src/category_theory/src/lawvere.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/lawvere.rs\",\n    \"sha256\": \"550ac75c3d8b49649500c8b555d3b1633253eb5a8546d5ce2aa221a6ffecb467\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:lawvere.rs, AuthorityEffect=None, and 8 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=24, max_nesting=5 -> C.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 275,\n    \"file_total_ccn\": 36,\n    \"file_max_ccn\": 8,\n    \"cognitive_upper_bound\": 24,\n    \"max_nesting\": 5,\n    \"method_count\": 22\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/category_theory/src/lawvere.rs\",\n      \"sha256\": \"550ac75c3d8b49649500c8b555d3b1633253eb5a8546d5ce2aa221a6ffecb467\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/lawvere.rs",
+          "sha256": "550ac75c3d8b49649500c8b555d3b1633253eb5a8546d5ce2aa221a6ffecb467"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:lawvere.rs, AuthorityEffect=None, and 8 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=24, max_nesting=5 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/category_theory/src/lawvere.rs",
+            "sha256": "550ac75c3d8b49649500c8b555d3b1633253eb5a8546d5ce2aa221a6ffecb467"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 24,
+          "file_max_ccn": 8,
+          "file_nloc": 275,
+          "file_total_ccn": 36,
+          "max_nesting": 5,
+          "method_count": 22
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "5e9dd35d2a75c3523252712790abb772cfd24da832caf16d638cf9d70361b669"
+    }
+  ]
+}

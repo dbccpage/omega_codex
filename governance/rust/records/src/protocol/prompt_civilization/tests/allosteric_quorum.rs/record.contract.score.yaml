@@ -1,0 +1,141 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/prompt_civilization/tests/allosteric_quorum.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/prompt_civilization/tests/allosteric_quorum.rs",
+      "sha256": "def9c1f450feb393949ee451ea3f2a4862e1c15568d6eb0fba3e4c9144b7540d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-tests-allosteric_quorum.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Allosteric Quorum and Exact Hill-Cooperative Gate Tests (U20). AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryRecord33292108",
+      "BoundaryError33292108",
+      "test_exact_allosteric_quorum_witness_table",
+      "test_exact_monotonicity_of_hill_cooperative_response",
+      "test_mutation_kill_gate_premature_activation",
+      "test_exact_host_check_overrules_quorum",
+      "decide",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "l4_boundary_admits_and_refuses_33292108"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1473,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/tests/allosteric_quorum.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/tests/allosteric_quorum.rs\",\n    \"sha256\": \"def9c1f450feb393949ee451ea3f2a4862e1c15568d6eb0fba3e4c9144b7540d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-tests-allosteric_quorum.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Allosteric Quorum and Exact Hill-Cooperative Gate Tests (U20). AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryRecord33292108\",\n    \"BoundaryError33292108\",\n    \"test_exact_allosteric_quorum_witness_table\",\n    \"test_exact_monotonicity_of_hill_cooperative_response\",\n    \"test_mutation_kill_gate_premature_activation\",\n    \"test_exact_host_check_overrules_quorum\",\n    \"decide\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"l4_boundary_admits_and_refuses_33292108\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/tests/allosteric_quorum.rs",
+          "sha256": "def9c1f450feb393949ee451ea3f2a4862e1c15568d6eb0fba3e4c9144b7540d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-tests-allosteric_quorum.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Allosteric Quorum and Exact Hill-Cooperative Gate Tests (U20). AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryRecord33292108",
+          "BoundaryError33292108",
+          "test_exact_allosteric_quorum_witness_table",
+          "test_exact_monotonicity_of_hill_cooperative_response",
+          "test_mutation_kill_gate_premature_activation",
+          "test_exact_host_check_overrules_quorum",
+          "decide",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "l4_boundary_admits_and_refuses_33292108"
+        ]
+      },
+      "sha256": "0f564e2f5fdcdc7e95dccdda2ddfdc3a9dd294979bf55fca5af5c72aa3cf01c6"
+    }
+  ],
+  "current_contract": "0f564e2f5fdcdc7e95dccdda2ddfdc3a9dd294979bf55fca5af5c72aa3cf01c6",
+  "current_scoring": "f29c142ffbd979f1b91be905011ad1cee22e8180b0739e4bed1a429872edc2bc",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1561,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/tests/allosteric_quorum.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/tests/allosteric_quorum.rs\",\n    \"sha256\": \"def9c1f450feb393949ee451ea3f2a4862e1c15568d6eb0fba3e4c9144b7540d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/tests/allosteric_quorum.rs\",\n      \"sha256\": \"def9c1f450feb393949ee451ea3f2a4862e1c15568d6eb0fba3e4c9144b7540d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 5\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/tests/allosteric_quorum.rs",
+          "sha256": "def9c1f450feb393949ee451ea3f2a4862e1c15568d6eb0fba3e4c9144b7540d"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/tests/allosteric_quorum.rs",
+            "sha256": "def9c1f450feb393949ee451ea3f2a4862e1c15568d6eb0fba3e4c9144b7540d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 5
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "f29c142ffbd979f1b91be905011ad1cee22e8180b0739e4bed1a429872edc2bc"
+    }
+  ]
+}

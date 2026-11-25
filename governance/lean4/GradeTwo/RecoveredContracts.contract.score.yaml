@@ -1,0 +1,216 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/GradeTwo/RecoveredContracts.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/GradeTwo/RecoveredContracts.lean",
+      "sha256": "5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:GradeTwo:RecoveredContracts",
+    "symbols": [
+      "Outcome",
+      "terminal",
+      "proposal_iff",
+      "controller_priority",
+      "Fraction",
+      "sumFraction",
+      "Call",
+      "Result",
+      "insertNat",
+      "sortNats",
+      "countOccurrences",
+      "runCall",
+      "callAccepts",
+      "call_replay_iff",
+      "guesses_refused",
+      "pinned_tool_controls",
+      "draw",
+      "entries",
+      "generate",
+      "neighbors",
+      "failed",
+      "shrinkReplay",
+      "seedless_refused",
+      "seeded_minimum",
+      "Reach",
+      "receipt_order_excludes_cycles",
+      "replayReceipts",
+      "wrong_parent_refuses",
+      "Action",
+      "Op",
+      "touches",
+      "strictSchedule",
+      "isWrite",
+      "respectsSchedule",
+      "Store",
+      "applyWrites",
+      "serialAccepts",
+      "open_writer_blocks",
+      "receipt_replay_example",
+      "pinnedKey",
+      "Key",
+      "verifies",
+      "chainValid",
+      "signed",
+      "checksum_alone_refused",
+      "supplied_root_refused",
+      "query_type_counterexample"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/GradeTwo/RecoveredContracts.lean at sha256 5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/GradeTwo/RecoveredContracts.lean",
+        "sha256": "5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61"
+      }
+    ]
+  },
+  "current_contract": "434b481fff7e480e846fb286d285c79a667bee5de46af6b1ca01b3f269af480d",
+  "current_scoring": "0324566d68aa6b5fe0502ce9e33fb22b8468b8c82f054f829f7dea3a31bedcc5",
+  "contract_history": [
+    {
+      "sha256": "434b481fff7e480e846fb286d285c79a667bee5de46af6b1ca01b3f269af480d",
+      "bytes": 1984,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/GradeTwo/RecoveredContracts.lean",
+          "sha256": "5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:GradeTwo:RecoveredContracts",
+        "symbols": [
+          "Outcome",
+          "terminal",
+          "proposal_iff",
+          "controller_priority",
+          "Fraction",
+          "sumFraction",
+          "Call",
+          "Result",
+          "insertNat",
+          "sortNats",
+          "countOccurrences",
+          "runCall",
+          "callAccepts",
+          "call_replay_iff",
+          "guesses_refused",
+          "pinned_tool_controls",
+          "draw",
+          "entries",
+          "generate",
+          "neighbors",
+          "failed",
+          "shrinkReplay",
+          "seedless_refused",
+          "seeded_minimum",
+          "Reach",
+          "receipt_order_excludes_cycles",
+          "replayReceipts",
+          "wrong_parent_refuses",
+          "Action",
+          "Op",
+          "touches",
+          "strictSchedule",
+          "isWrite",
+          "respectsSchedule",
+          "Store",
+          "applyWrites",
+          "serialAccepts",
+          "open_writer_blocks",
+          "receipt_replay_example",
+          "pinnedKey",
+          "Key",
+          "verifies",
+          "chainValid",
+          "signed",
+          "checksum_alone_refused",
+          "supplied_root_refused",
+          "query_type_counterexample"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/GradeTwo/RecoveredContracts.lean at sha256 5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/GradeTwo/RecoveredContracts.lean",
+            "sha256": "5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/GradeTwo/RecoveredContracts.lean\",\n    \"sha256\": \"5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:GradeTwo:RecoveredContracts\",\n  \"symbols\": [\n    \"Outcome\",\n    \"terminal\",\n    \"proposal_iff\",\n    \"controller_priority\",\n    \"Fraction\",\n    \"sumFraction\",\n    \"Call\",\n    \"Result\",\n    \"insertNat\",\n    \"sortNats\",\n    \"countOccurrences\",\n    \"runCall\",\n    \"callAccepts\",\n    \"call_replay_iff\",\n    \"guesses_refused\",\n    \"pinned_tool_controls\",\n    \"draw\",\n    \"entries\",\n    \"generate\",\n    \"neighbors\",\n    \"failed\",\n    \"shrinkReplay\",\n    \"seedless_refused\",\n    \"seeded_minimum\",\n    \"Reach\",\n    \"receipt_order_excludes_cycles\",\n    \"replayReceipts\",\n    \"wrong_parent_refuses\",\n    \"Action\",\n    \"Op\",\n    \"touches\",\n    \"strictSchedule\",\n    \"isWrite\",\n    \"respectsSchedule\",\n    \"Store\",\n    \"applyWrites\",\n    \"serialAccepts\",\n    \"open_writer_blocks\",\n    \"receipt_replay_example\",\n    \"pinnedKey\",\n    \"Key\",\n    \"verifies\",\n    \"chainValid\",\n    \"signed\",\n    \"checksum_alone_refused\",\n    \"supplied_root_refused\",\n    \"query_type_counterexample\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/GradeTwo/RecoveredContracts.lean at sha256 5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GradeTwo/RecoveredContracts.lean\",\n      \"sha256\": \"5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/GradeTwo/RecoveredContracts.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "0324566d68aa6b5fe0502ce9e33fb22b8468b8c82f054f829f7dea3a31bedcc5",
+      "bytes": 1161,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/GradeTwo/RecoveredContracts.lean",
+          "sha256": "5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 255,
+          "size_bytes": 11505,
+          "theorem_count": 14,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 47
+        },
+        "evidence": [
+          {
+            "path": "lean4/GradeTwo/RecoveredContracts.lean",
+            "sha256": "5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/GradeTwo/RecoveredContracts.lean\",\n    \"sha256\": \"5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 255,\n    \"size_bytes\": 11505,\n    \"theorem_count\": 14,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 47\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GradeTwo/RecoveredContracts.lean\",\n      \"sha256\": \"5d190b842d34a50636715f3d112b5a6c37c964a06f4e1a3ca4eded4ecc0f3a61\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/GradeTwo/RecoveredContracts.lean"
+      ]
+    }
+  ]
+}

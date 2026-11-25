@@ -1,0 +1,238 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs",
+      "sha256": "5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lorentz_sprinkling_obstruction.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-15030, DER-15031, DER-15032, and DER-15033. Exact finite Rust replay for Lorentz boost-closure obstruction, ray-dependent box escape and exact `2^(m+1)` reduced denominator law, uniform `A...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_GRID_TUPLES",
+      "MAX_GRID_SAMPLE_N",
+      "MAX_GRID_PAIR_WORK",
+      "MAX_RANDOM_2D_N",
+      "MAX_BOOST_ITER_M",
+      "Refused",
+      "ck_add_i128",
+      "ck_sub_i128",
+      "ck_mul_i128",
+      "ck_div_i128",
+      "ck_neg_i128",
+      "ck_abs_i128",
+      "ck_add_usize",
+      "ck_sub_usize",
+      "ck_mul_usize",
+      "ck_i128_from_usize",
+      "ck_usize_from_i128",
+      "ck_pow_usize",
+      "ck_pow2_i128",
+      "ck_gcd_i128",
+      "CheckedRat",
+      "EventTx",
+      "is_normalized_boost",
+      "doppler",
+      "boost_event",
+      "iter_boost",
+      "escape_step_bound",
+      "FiniteBoostOrbitReport",
+      "audit_finite_boost_orbit",
+      "EscapeAndLatticeReport",
+      "new",
+      "from_i128",
+      "from_usize",
+      "zero",
+      "one",
+      "num",
+      "den",
+      "is_zero",
+      "is_positive",
+      "abs",
+      "neg",
+      "add",
+      "sub",
+      "mul",
+      "div",
+      "cmp_checked",
+      "le_checked",
+      "lt_checked",
+      "min_checked",
+      "floor_nat",
+      "origin",
+      "u_coord",
+      "v_coord",
+      "from_null",
+      "l1_norm",
+      "audit_escape_and_lattice",
+      "site_comparable",
+      "p_grid_closed",
+      "gamma_grid_closed",
+      "var_grid_closed",
+      "var_grid_dropped_overlap_mutant",
+      "rect_grid_order_frac",
+      "boosted_a",
+      "boosted_b"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2336,
+      "original_paths": [
+        "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs\",\n    \"sha256\": \"5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-lorentz_sprinkling_obstruction.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-15030, DER-15031, DER-15032, and DER-15033. Exact finite Rust replay for Lorentz boost-closure obstruction, ray-dependent box escape and exact `2^(m+1)` reduced denominator law, uniform `A...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_GRID_TUPLES\",\n    \"MAX_GRID_SAMPLE_N\",\n    \"MAX_GRID_PAIR_WORK\",\n    \"MAX_RANDOM_2D_N\",\n    \"MAX_BOOST_ITER_M\",\n    \"Refused\",\n    \"ck_add_i128\",\n    \"ck_sub_i128\",\n    \"ck_mul_i128\",\n    \"ck_div_i128\",\n    \"ck_neg_i128\",\n    \"ck_abs_i128\",\n    \"ck_add_usize\",\n    \"ck_sub_usize\",\n    \"ck_mul_usize\",\n    \"ck_i128_from_usize\",\n    \"ck_usize_from_i128\",\n    \"ck_pow_usize\",\n    \"ck_pow2_i128\",\n    \"ck_gcd_i128\",\n    \"CheckedRat\",\n    \"EventTx\",\n    \"is_normalized_boost\",\n    \"doppler\",\n    \"boost_event\",\n    \"iter_boost\",\n    \"escape_step_bound\",\n    \"FiniteBoostOrbitReport\",\n    \"audit_finite_boost_orbit\",\n    \"EscapeAndLatticeReport\",\n    \"new\",\n    \"from_i128\",\n    \"from_usize\",\n    \"zero\",\n    \"one\",\n    \"num\",\n    \"den\",\n    \"is_zero\",\n    \"is_positive\",\n    \"abs\",\n    \"neg\",\n    \"add\",\n    \"sub\",\n    \"mul\",\n    \"div\",\n    \"cmp_checked\",\n    \"le_checked\",\n    \"lt_checked\",\n    \"min_checked\",\n    \"floor_nat\",\n    \"origin\",\n    \"u_coord\",\n    \"v_coord\",\n    \"from_null\",\n    \"l1_norm\",\n    \"audit_escape_and_lattice\",\n    \"site_comparable\",\n    \"p_grid_closed\",\n    \"gamma_grid_closed\",\n    \"var_grid_closed\",\n    \"var_grid_dropped_overlap_mutant\",\n    \"rect_grid_order_frac\",\n    \"boosted_a\",\n    \"boosted_b\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs",
+          "sha256": "5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lorentz_sprinkling_obstruction.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-15030, DER-15031, DER-15032, and DER-15033. Exact finite Rust replay for Lorentz boost-closure obstruction, ray-dependent box escape and exact `2^(m+1)` reduced denominator law, uniform `A...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_GRID_TUPLES",
+          "MAX_GRID_SAMPLE_N",
+          "MAX_GRID_PAIR_WORK",
+          "MAX_RANDOM_2D_N",
+          "MAX_BOOST_ITER_M",
+          "Refused",
+          "ck_add_i128",
+          "ck_sub_i128",
+          "ck_mul_i128",
+          "ck_div_i128",
+          "ck_neg_i128",
+          "ck_abs_i128",
+          "ck_add_usize",
+          "ck_sub_usize",
+          "ck_mul_usize",
+          "ck_i128_from_usize",
+          "ck_usize_from_i128",
+          "ck_pow_usize",
+          "ck_pow2_i128",
+          "ck_gcd_i128",
+          "CheckedRat",
+          "EventTx",
+          "is_normalized_boost",
+          "doppler",
+          "boost_event",
+          "iter_boost",
+          "escape_step_bound",
+          "FiniteBoostOrbitReport",
+          "audit_finite_boost_orbit",
+          "EscapeAndLatticeReport",
+          "new",
+          "from_i128",
+          "from_usize",
+          "zero",
+          "one",
+          "num",
+          "den",
+          "is_zero",
+          "is_positive",
+          "abs",
+          "neg",
+          "add",
+          "sub",
+          "mul",
+          "div",
+          "cmp_checked",
+          "le_checked",
+          "lt_checked",
+          "min_checked",
+          "floor_nat",
+          "origin",
+          "u_coord",
+          "v_coord",
+          "from_null",
+          "l1_norm",
+          "audit_escape_and_lattice",
+          "site_comparable",
+          "p_grid_closed",
+          "gamma_grid_closed",
+          "var_grid_closed",
+          "var_grid_dropped_overlap_mutant",
+          "rect_grid_order_frac",
+          "boosted_a",
+          "boosted_b"
+        ]
+      },
+      "sha256": "8818be9be826f87748aa93eb159fcff4a9357f9f15af6a5eeeb1869735a910b1"
+    }
+  ],
+  "current_contract": "8818be9be826f87748aa93eb159fcff4a9357f9f15af6a5eeeb1869735a910b1",
+  "current_scoring": "db5b11a28ccfe15fffdc90f63845085b20ec7aff50eaac15c957cb510738d25f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1543,
+      "original_paths": [
+        "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs\",\n    \"sha256\": \"5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=5; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=79, cognitive_upper_bound=254, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs\",\n      \"sha256\": \"b83a7cb76d237d227b97a860c1a10991c33513f39fa7d3eaa484eb680216a8e9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs",
+          "sha256": "5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=5; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=79, cognitive_upper_bound=254, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
+            "sha256": "b83a7cb76d237d227b97a860c1a10991c33513f39fa7d3eaa484eb680216a8e9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "db5b11a28ccfe15fffdc90f63845085b20ec7aff50eaac15c957cb510738d25f"
+    }
+  ]
+}

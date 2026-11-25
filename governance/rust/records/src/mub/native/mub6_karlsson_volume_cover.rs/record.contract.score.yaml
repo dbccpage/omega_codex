@@ -3,40 +3,35 @@
   "artifact": "code/rust/src/mub/native/mub6_karlsson_volume_cover.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/native/mub6_karlsson_volume_cover.rs",
-      "sha256": "124cbb8b900895ce3d015602a20331d2be51009703728e9cc9d9e7834799bb99"
+      "sha256": "f2173aaf5dbeef041855ee289b57b7eae14ee8c8c1512fa9e388d4e20c14371b"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/native/mub6_karlsson_volume_cover.rs",
-        "sha256": "124cbb8b900895ce3d015602a20331d2be51009703728e9cc9d9e7834799bb99"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_karlsson_volume_cover.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/native/mub6_karlsson_volume_cover.rs and live SHA-256 f2173aaf5dbeef041855ee289b57b7eae14ee8c8c1512fa9e388d4e20c14371b.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/native/mub6_karlsson_volume_cover.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "124cbb8b900895ce3d015602a20331d2be51009703728e9cc9d9e7834799bb99",
-    "subject": "code/rust/src/mub/native/mub6_karlsson_volume_cover.rs"
+    "symbols": [
+      "KarlssonVolumeParameterBox",
+      "circle_touches",
+      "box_touches_parameter_torus",
+      "overlap_abs_sq",
+      "TaoSeedCoordinates",
+      "KarlssonVolumeContext",
+      "CertifiedKarlssonVolumeBox",
+      "KarlssonVolumeCoverReport",
+      "canonical_candidate_basis_box",
+      "solve_karlsson_volume_cover"
+    ]
   },
   "contract_history": [
     {
@@ -380,10 +375,49 @@
         "subject": "code/rust/src/mub/native/mub6_karlsson_volume_cover.rs"
       },
       "sha256": "263b946a94d5279e047f22b89919178d56590fe6a65a902c2970c66270ed5da7"
+    },
+    {
+      "bytes": 1366,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_karlsson_volume_cover.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_karlsson_volume_cover.rs\",\n    \"sha256\": \"f2173aaf5dbeef041855ee289b57b7eae14ee8c8c1512fa9e388d4e20c14371b\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:native:mub6_karlsson_volume_cover.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/native/mub6_karlsson_volume_cover.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"KarlssonVolumeParameterBox\",\n    \"circle_touches\",\n    \"box_touches_parameter_torus\",\n    \"overlap_abs_sq\",\n    \"TaoSeedCoordinates\",\n    \"KarlssonVolumeContext\",\n    \"CertifiedKarlssonVolumeBox\",\n    \"KarlssonVolumeCoverReport\",\n    \"canonical_candidate_basis_box\",\n    \"solve_karlsson_volume_cover\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/native/mub6_karlsson_volume_cover.rs and live SHA-256 f2173aaf5dbeef041855ee289b57b7eae14ee8c8c1512fa9e388d4e20c14371b.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_karlsson_volume_cover.rs",
+          "sha256": "f2173aaf5dbeef041855ee289b57b7eae14ee8c8c1512fa9e388d4e20c14371b"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_karlsson_volume_cover.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/native/mub6_karlsson_volume_cover.rs and live SHA-256 f2173aaf5dbeef041855ee289b57b7eae14ee8c8c1512fa9e388d4e20c14371b.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/native/mub6_karlsson_volume_cover.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "KarlssonVolumeParameterBox",
+          "circle_touches",
+          "box_touches_parameter_torus",
+          "overlap_abs_sq",
+          "TaoSeedCoordinates",
+          "KarlssonVolumeContext",
+          "CertifiedKarlssonVolumeBox",
+          "KarlssonVolumeCoverReport",
+          "canonical_candidate_basis_box",
+          "solve_karlsson_volume_cover"
+        ]
+      },
+      "sha256": "a3cab2f3519ed2bd3b2c2979fd18bdad270261f23115075014380ece23326b19"
     }
   ],
-  "current_contract": "263b946a94d5279e047f22b89919178d56590fe6a65a902c2970c66270ed5da7",
-  "current_scoring": "a1f76cdb6f66749b4721c5ecb9cda19309ae1c38691703985f208376cb4f78f6",
+  "current_contract": "a3cab2f3519ed2bd3b2c2979fd18bdad270261f23115075014380ece23326b19",
+  "current_scoring": "4d1661a7f194751b244918bfb4c03bbb1bd98850c98fed1f571c53a45389dbb3",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/omega_native/mub6_karlsson_volume_cover.rs.contract.yaml": "52934467eab43d42a0426714a9f77cbbaece001a7ebc7654f58e2b9c1ab2faed",
@@ -1778,6 +1812,58 @@
         "score_token": null
       },
       "sha256": "a1f76cdb6f66749b4721c5ecb9cda19309ae1c38691703985f208376cb4f78f6"
+    },
+    {
+      "bytes": 1623,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_karlsson_volume_cover.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_karlsson_volume_cover.rs\",\n    \"sha256\": \"f2173aaf5dbeef041855ee289b57b7eae14ee8c8c1512fa9e388d4e20c14371b\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_karlsson_volume_cover.rs, AuthorityEffect=None, and 10 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Reachable production panic risk detected by static scan: prod_unwrap_count=0, prod_panic_count=2.\",\n    \"G4\": \"No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=98, max_nesting=3 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 785,\n    \"file_total_ccn\": 108,\n    \"file_max_ccn\": 8,\n    \"cognitive_upper_bound\": 98,\n    \"max_nesting\": 3,\n    \"method_count\": 36\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_karlsson_volume_cover.rs",
+          "sha256": "f2173aaf5dbeef041855ee289b57b7eae14ee8c8c1512fa9e388d4e20c14371b"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_karlsson_volume_cover.rs, AuthorityEffect=None, and 10 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Reachable production panic risk detected by static scan: prod_unwrap_count=0, prod_panic_count=2.",
+          "G4": "No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=98, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 98,
+          "file_max_ccn": 8,
+          "file_nloc": 785,
+          "file_total_ccn": 108,
+          "max_nesting": 3,
+          "method_count": 36
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "4d1661a7f194751b244918bfb4c03bbb1bd98850c98fed1f571c53a45389dbb3"
     }
   ]
 }

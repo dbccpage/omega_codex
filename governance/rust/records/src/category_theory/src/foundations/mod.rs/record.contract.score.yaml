@@ -1,0 +1,136 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/category_theory/src/foundations/mod.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/category_theory/src/foundations/mod.rs",
+      "sha256": "ef5b6f4a50f38432d2fd4c555037dd27c3979b954d9d617312e690a12efbe612"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:foundations:mod.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/category_theory/src/foundations/mod.rs and live SHA-256 ef5b6f4a50f38432d2fd4c555037dd27c3979b954d9d617312e690a12efbe612.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Foundations shells for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "finite_set",
+      "function",
+      "hlevel",
+      "set",
+      "truncation",
+      "universe",
+      "CumulativeHLevelWitness",
+      "HLevelWitnessError"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1218,
+      "original_paths": [
+        "code/rust/src/category_theory/src/foundations/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/foundations/mod.rs\",\n    \"sha256\": \"ef5b6f4a50f38432d2fd4c555037dd27c3979b954d9d617312e690a12efbe612\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_category_theory:src:category_theory:src:foundations:mod.rs\",\n  \"purpose\": \"Foundations shells for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen.\",\n  \"symbols\": [\n    \"finite_set\",\n    \"function\",\n    \"hlevel\",\n    \"set\",\n    \"truncation\",\n    \"universe\",\n    \"CumulativeHLevelWitness\",\n    \"HLevelWitnessError\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/category_theory/src/foundations/mod.rs and live SHA-256 ef5b6f4a50f38432d2fd4c555037dd27c3979b954d9d617312e690a12efbe612.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/foundations/mod.rs",
+          "sha256": "ef5b6f4a50f38432d2fd4c555037dd27c3979b954d9d617312e690a12efbe612"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:foundations:mod.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/category_theory/src/foundations/mod.rs and live SHA-256 ef5b6f4a50f38432d2fd4c555037dd27c3979b954d9d617312e690a12efbe612.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Foundations shells for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "finite_set",
+          "function",
+          "hlevel",
+          "set",
+          "truncation",
+          "universe",
+          "CumulativeHLevelWitness",
+          "HLevelWitnessError"
+        ]
+      },
+      "sha256": "4c5471245432d9e9f2c358f89a6232ff39ab2634a3f441326af18c1e16e3732c"
+    }
+  ],
+  "current_contract": "4c5471245432d9e9f2c358f89a6232ff39ab2634a3f441326af18c1e16e3732c",
+  "current_scoring": "5f28713e17e81e47458fc2425b7f34ac8803645411608438a520c0e5a615d5ce",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1851,
+      "original_paths": [
+        "code/rust/src/category_theory/src/foundations/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/foundations/mod.rs\",\n    \"sha256\": \"ef5b6f4a50f38432d2fd4c555037dd27c3979b954d9d617312e690a12efbe612\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:foundations:mod.rs, AuthorityEffect=None, and 8 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=4, cognitive_upper_bound=3, max_nesting=1 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 54,\n    \"file_total_ccn\": 6,\n    \"file_max_ccn\": 4,\n    \"cognitive_upper_bound\": 3,\n    \"max_nesting\": 1,\n    \"method_count\": 5\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/category_theory/src/foundations/mod.rs\",\n      \"sha256\": \"ef5b6f4a50f38432d2fd4c555037dd27c3979b954d9d617312e690a12efbe612\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/foundations/mod.rs",
+          "sha256": "ef5b6f4a50f38432d2fd4c555037dd27c3979b954d9d617312e690a12efbe612"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:foundations:mod.rs, AuthorityEffect=None, and 8 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=4, cognitive_upper_bound=3, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/category_theory/src/foundations/mod.rs",
+            "sha256": "ef5b6f4a50f38432d2fd4c555037dd27c3979b954d9d617312e690a12efbe612"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 3,
+          "file_max_ccn": 4,
+          "file_nloc": 54,
+          "file_total_ccn": 6,
+          "max_nesting": 1,
+          "method_count": 5
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "5f28713e17e81e47458fc2425b7f34ac8803645411608438a520c0e5a615d5ce"
+    }
+  ]
+}

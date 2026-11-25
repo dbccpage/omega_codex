@@ -1,0 +1,241 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_repair_policy.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_repair_policy.rs",
+      "sha256": "9e96c05b4c40a151b52c3fee4ccae88f544b3f096f09a51569d62ebed640812c"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_repair_policy.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Finite refutation of the Phi_1-decreasing repair policy on two windows. One-cell: C0 = 0, C1 = Q e, C2 = Q s, d0 = 0, d1 = id, J = absolute value, h_n = 2^{-n}. Filled triangle: delta_n = 2^{-...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Diagnostic",
+      "Step",
+      "Witness",
+      "one_cell",
+      "one_cell_zero",
+      "triangle",
+      "triangle_cochain",
+      "triangle_repair",
+      "vertex_coboundary",
+      "closure_value",
+      "difference_is_exact",
+      "vertex_coboundary_is_exact",
+      "one_cell_step_accepted",
+      "triangle_step_accepted",
+      "witness",
+      "refuse_coboundary_edit",
+      "refuse_one_cell_as_triangle",
+      "refuse_claimed_triangle_phi",
+      "refuse_uniform_decrement",
+      "refuse_ratio_at_exact_class",
+      "BoundaryRecordf63096e9",
+      "BoundaryErrorf63096e9",
+      "iabs",
+      "gcd",
+      "reduced",
+      "new",
+      "integer",
+      "zero",
+      "one",
+      "two_pow",
+      "add",
+      "neg",
+      "sub",
+      "mul",
+      "div",
+      "abs",
+      "is_zero",
+      "is_positive",
+      "partial_cmp",
+      "cmp",
+      "parts",
+      "parts3",
+      "in_range",
+      "to_step",
+      "classify",
+      "std_basis",
+      "add3",
+      "sub3",
+      "l1",
+      "dot",
+      "d0",
+      "d1",
+      "column_sum_norm",
+      "one_cell_norm",
+      "triangle_norm",
+      "one_cell_composition_is_zero",
+      "composition_zero",
+      "circulation",
+      "circulation_ok",
+      "is_exact",
+      "certify",
+      "scaled_delta",
+      "scaled_repair",
+      "eval_one"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2315,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_repair_policy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_repair_policy.rs\",\n    \"sha256\": \"9e96c05b4c40a151b52c3fee4ccae88f544b3f096f09a51569d62ebed640812c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_repair_policy.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Finite refutation of the Phi_1-decreasing repair policy on two windows. One-cell: C0 = 0, C1 = Q e, C2 = Q s, d0 = 0, d1 = id, J = absolute value, h_n = 2^{-n}. Filled triangle: delta_n = 2^{-...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Diagnostic\",\n    \"Step\",\n    \"Witness\",\n    \"one_cell\",\n    \"one_cell_zero\",\n    \"triangle\",\n    \"triangle_cochain\",\n    \"triangle_repair\",\n    \"vertex_coboundary\",\n    \"closure_value\",\n    \"difference_is_exact\",\n    \"vertex_coboundary_is_exact\",\n    \"one_cell_step_accepted\",\n    \"triangle_step_accepted\",\n    \"witness\",\n    \"refuse_coboundary_edit\",\n    \"refuse_one_cell_as_triangle\",\n    \"refuse_claimed_triangle_phi\",\n    \"refuse_uniform_decrement\",\n    \"refuse_ratio_at_exact_class\",\n    \"BoundaryRecordf63096e9\",\n    \"BoundaryErrorf63096e9\",\n    \"iabs\",\n    \"gcd\",\n    \"reduced\",\n    \"new\",\n    \"integer\",\n    \"zero\",\n    \"one\",\n    \"two_pow\",\n    \"add\",\n    \"neg\",\n    \"sub\",\n    \"mul\",\n    \"div\",\n    \"abs\",\n    \"is_zero\",\n    \"is_positive\",\n    \"partial_cmp\",\n    \"cmp\",\n    \"parts\",\n    \"parts3\",\n    \"in_range\",\n    \"to_step\",\n    \"classify\",\n    \"std_basis\",\n    \"add3\",\n    \"sub3\",\n    \"l1\",\n    \"dot\",\n    \"d0\",\n    \"d1\",\n    \"column_sum_norm\",\n    \"one_cell_norm\",\n    \"triangle_norm\",\n    \"one_cell_composition_is_zero\",\n    \"composition_zero\",\n    \"circulation\",\n    \"circulation_ok\",\n    \"is_exact\",\n    \"certify\",\n    \"scaled_delta\",\n    \"scaled_repair\",\n    \"eval_one\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_repair_policy.rs",
+          "sha256": "9e96c05b4c40a151b52c3fee4ccae88f544b3f096f09a51569d62ebed640812c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_repair_policy.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Finite refutation of the Phi_1-decreasing repair policy on two windows. One-cell: C0 = 0, C1 = Q e, C2 = Q s, d0 = 0, d1 = id, J = absolute value, h_n = 2^{-n}. Filled triangle: delta_n = 2^{-...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Diagnostic",
+          "Step",
+          "Witness",
+          "one_cell",
+          "one_cell_zero",
+          "triangle",
+          "triangle_cochain",
+          "triangle_repair",
+          "vertex_coboundary",
+          "closure_value",
+          "difference_is_exact",
+          "vertex_coboundary_is_exact",
+          "one_cell_step_accepted",
+          "triangle_step_accepted",
+          "witness",
+          "refuse_coboundary_edit",
+          "refuse_one_cell_as_triangle",
+          "refuse_claimed_triangle_phi",
+          "refuse_uniform_decrement",
+          "refuse_ratio_at_exact_class",
+          "BoundaryRecordf63096e9",
+          "BoundaryErrorf63096e9",
+          "iabs",
+          "gcd",
+          "reduced",
+          "new",
+          "integer",
+          "zero",
+          "one",
+          "two_pow",
+          "add",
+          "neg",
+          "sub",
+          "mul",
+          "div",
+          "abs",
+          "is_zero",
+          "is_positive",
+          "partial_cmp",
+          "cmp",
+          "parts",
+          "parts3",
+          "in_range",
+          "to_step",
+          "classify",
+          "std_basis",
+          "add3",
+          "sub3",
+          "l1",
+          "dot",
+          "d0",
+          "d1",
+          "column_sum_norm",
+          "one_cell_norm",
+          "triangle_norm",
+          "one_cell_composition_is_zero",
+          "composition_zero",
+          "circulation",
+          "circulation_ok",
+          "is_exact",
+          "certify",
+          "scaled_delta",
+          "scaled_repair",
+          "eval_one"
+        ]
+      },
+      "sha256": "eafdbf6f78529c074be14cad4cdae05886ad6483ce1f57f539c9e4296156a9b1"
+    }
+  ],
+  "current_contract": "eafdbf6f78529c074be14cad4cdae05886ad6483ce1f57f539c9e4296156a9b1",
+  "current_scoring": "22d7a1eb8d50efcfd8899a70855978b911eed318c46aea999afcfb7744cf7073",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1566,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_repair_policy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_repair_policy.rs\",\n    \"sha256\": \"9e96c05b4c40a151b52c3fee4ccae88f544b3f096f09a51569d62ebed640812c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=63, max_nesting=2 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_repair_policy.rs\",\n      \"sha256\": \"9e96c05b4c40a151b52c3fee4ccae88f544b3f096f09a51569d62ebed640812c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 8\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_repair_policy.rs",
+          "sha256": "9e96c05b4c40a151b52c3fee4ccae88f544b3f096f09a51569d62ebed640812c"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=63, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_repair_policy.rs",
+            "sha256": "9e96c05b4c40a151b52c3fee4ccae88f544b3f096f09a51569d62ebed640812c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 8
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "22d7a1eb8d50efcfd8899a70855978b911eed318c46aea999afcfb7744cf7073"
+    }
+  ]
+}

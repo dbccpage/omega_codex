@@ -1,0 +1,125 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/phi_one_dichotomy_fixtures.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/phi_one_dichotomy_fixtures.rs",
+      "sha256": "255158127800e3c540d80ebc8295b8e5f9e50fe18655f837cc330982bafdc704"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phi_one_dichotomy_fixtures.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Phi_1 coefficient-basis dichotomy fixtures and certificate-check vs brute-search gap (`DER-12910`). Mirrors `lean4/Computation/PhiOneDichotomyFixtures.lean` (partial finite evidence toward `OW...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "rat_i64",
+      "rat_frac",
+      "l1_norm_rat",
+      "coboundary_residual",
+      "check_zero_gap_certificate",
+      "k4_reduced_coboundary",
+      "det3_i64",
+      "check_k4_totally_unimodular_3x3",
+      "brute_force_k4_integer_potential",
+      "folded_non_unimodular_gap"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1363,
+      "original_paths": [
+        "code/rust/src/spine/information/phi_one_dichotomy_fixtures.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phi_one_dichotomy_fixtures.rs\",\n    \"sha256\": \"255158127800e3c540d80ebc8295b8e5f9e50fe18655f837cc330982bafdc704\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-phi_one_dichotomy_fixtures.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Phi_1 coefficient-basis dichotomy fixtures and certificate-check vs brute-search gap (`DER-12910`). Mirrors `lean4/Computation/PhiOneDichotomyFixtures.lean` (partial finite evidence toward `OW...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rat_i64\",\n    \"rat_frac\",\n    \"l1_norm_rat\",\n    \"coboundary_residual\",\n    \"check_zero_gap_certificate\",\n    \"k4_reduced_coboundary\",\n    \"det3_i64\",\n    \"check_k4_totally_unimodular_3x3\",\n    \"brute_force_k4_integer_potential\",\n    \"folded_non_unimodular_gap\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phi_one_dichotomy_fixtures.rs",
+          "sha256": "255158127800e3c540d80ebc8295b8e5f9e50fe18655f837cc330982bafdc704"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phi_one_dichotomy_fixtures.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Phi_1 coefficient-basis dichotomy fixtures and certificate-check vs brute-search gap (`DER-12910`). Mirrors `lean4/Computation/PhiOneDichotomyFixtures.lean` (partial finite evidence toward `OW...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rat_i64",
+          "rat_frac",
+          "l1_norm_rat",
+          "coboundary_residual",
+          "check_zero_gap_certificate",
+          "k4_reduced_coboundary",
+          "det3_i64",
+          "check_k4_totally_unimodular_3x3",
+          "brute_force_k4_integer_potential",
+          "folded_non_unimodular_gap"
+        ]
+      },
+      "sha256": "eb276de6f82b2611f5fb28d7881519e838e2b4528820786dd1b972addd86a912"
+    }
+  ],
+  "current_contract": "eb276de6f82b2611f5fb28d7881519e838e2b4528820786dd1b972addd86a912",
+  "current_scoring": "e92bdfc0b36d565df051cc12efae5742739b7ac623482f74a77dcc11b57e5700",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1288,
+      "original_paths": [
+        "code/rust/src/spine/information/phi_one_dichotomy_fixtures.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phi_one_dichotomy_fixtures.rs\",\n    \"sha256\": \"255158127800e3c540d80ebc8295b8e5f9e50fe18655f837cc330982bafdc704\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Non-test Rust source contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md s3.3 E).\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=37, max_nesting=5 -> D.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phi_one_dichotomy_fixtures.rs",
+          "sha256": "255158127800e3c540d80ebc8295b8e5f9e50fe18655f837cc330982bafdc704"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Non-test Rust source contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md s3.3 E).",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=37, max_nesting=5 -> D."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "E",
+          "G5": "D"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "e92bdfc0b36d565df051cc12efae5742739b7ac623482f74a77dcc11b57e5700"
+    }
+  ]
+}

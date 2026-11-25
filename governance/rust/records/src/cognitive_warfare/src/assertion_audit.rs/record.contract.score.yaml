@@ -1,0 +1,140 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/assertion_audit.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/assertion_audit.rs",
+      "sha256": "35b9184321c81700131a1c2a65c0d36e39b40e408bf9a82e4f19fccc28f3e337"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/assertion_audit.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:assertion_audit",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Symmetric outbound and incoming assertion audit (Paper 009 `assertion_audit`). One audit specification covers outgoing assertions and incoming source claims: bound execution receipts, four evidential outcomes, claim hygiene, the non-identifiability discipline and the `authority_effect: none` firewal",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ATTRIBUTION_CLASSES",
+      "FORBIDDEN_HYPE_TOKENS",
+      "make_execution_receipt",
+      "verify_execution_receipt",
+      "evaluate_compatible_family",
+      "evaluate_compatible_family_with",
+      "classify_emission_mechanism",
+      "AuditContext",
+      "audit_assertion",
+      "audit_summary_transport",
+      "invalidate_on_target_change",
+      "AppendOnlyAssertionLedger"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1507,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/assertion_audit.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/assertion_audit.rs\",\n    \"sha256\": \"35b9184321c81700131a1c2a65c0d36e39b40e408bf9a82e4f19fccc28f3e337\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/assertion_audit.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:assertion_audit\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Symmetric outbound and incoming assertion audit (Paper 009 `assertion_audit`). One audit specification covers outgoing assertions and incoming source claims: bound execution receipts, four evidential outcomes, claim hygiene, the non-identifiability discipline and the `authority_effect: none` firewal\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ATTRIBUTION_CLASSES\",\n    \"FORBIDDEN_HYPE_TOKENS\",\n    \"make_execution_receipt\",\n    \"verify_execution_receipt\",\n    \"evaluate_compatible_family\",\n    \"evaluate_compatible_family_with\",\n    \"classify_emission_mechanism\",\n    \"AuditContext\",\n    \"audit_assertion\",\n    \"audit_summary_transport\",\n    \"invalidate_on_target_change\",\n    \"AppendOnlyAssertionLedger\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/assertion_audit.rs",
+          "sha256": "35b9184321c81700131a1c2a65c0d36e39b40e408bf9a82e4f19fccc28f3e337"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/assertion_audit.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:assertion_audit",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Symmetric outbound and incoming assertion audit (Paper 009 `assertion_audit`). One audit specification covers outgoing assertions and incoming source claims: bound execution receipts, four evidential outcomes, claim hygiene, the non-identifiability discipline and the `authority_effect: none` firewal",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ATTRIBUTION_CLASSES",
+          "FORBIDDEN_HYPE_TOKENS",
+          "make_execution_receipt",
+          "verify_execution_receipt",
+          "evaluate_compatible_family",
+          "evaluate_compatible_family_with",
+          "classify_emission_mechanism",
+          "AuditContext",
+          "audit_assertion",
+          "audit_summary_transport",
+          "invalidate_on_target_change",
+          "AppendOnlyAssertionLedger"
+        ]
+      },
+      "sha256": "92b9b2da9ccb94043a9db7543b6badc62f5b4bee38d42d127bd2b8b46fec0534"
+    }
+  ],
+  "current_contract": "92b9b2da9ccb94043a9db7543b6badc62f5b4bee38d42d127bd2b8b46fec0534",
+  "current_scoring": "cc69033b1150bfb60ab3685f030caf60e11ba6de4ccfbd1b8659f222bf1f3f83",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1466,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/assertion_audit.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/assertion_audit.rs\",\n    \"sha256\": \"35b9184321c81700131a1c2a65c0d36e39b40e408bf9a82e4f19fccc28f3e337\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=109, cognitive_upper_bound=227, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=955, methods=24, public_symbols=12).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 227,\n    \"file_max_ccn\": 109,\n    \"file_nloc\": 955,\n    \"max_nesting\": 5,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/assertion_audit.rs",
+          "sha256": "35b9184321c81700131a1c2a65c0d36e39b40e408bf9a82e4f19fccc28f3e337"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=109, cognitive_upper_bound=227, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=955, methods=24, public_symbols=12).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 227,
+          "file_max_ccn": 109,
+          "file_nloc": 955,
+          "max_nesting": 5,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "cc69033b1150bfb60ab3685f030caf60e11ba6de4ccfbd1b8659f222bf1f3f83"
+    }
+  ]
+}

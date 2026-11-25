@@ -1,0 +1,198 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+      "sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/GenerativeHistoryCompression.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+        "sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/GenerativeHistoryCompression.lean (336 lines, 14838 bytes): 21 theorems/lemmas, 13 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Signature",
+      "GeneratedPath",
+      "Path",
+      "Path.comp",
+      "Path.nil_comp",
+      "Path.comp_nil",
+      "Path.comp_assoc",
+      "replay",
+      "transitionSignature",
+      "transitionEvents",
+      "replay_transitionEvents",
+      "transitionEvents_comp",
+      "Interpretation",
+      "Path.fold",
+      "Path.fold_comp",
+      "Path.fold_unique",
+      "QuestionTheory",
+      "ContextEq",
+      "contextEq_refl",
+      "contextEq_symm",
+      "contextEq_trans",
+      "contextEq_preserves_question",
+      "contextEq_prefix",
+      "contextEq_suffix",
+      "greatest_question_preserving_congruence",
+      "contextSetoid",
+      "Compressed",
+      "compressedId",
+      "compressedComp",
+      "compressed_left_identity",
+      "compressed_right_identity",
+      "compressed_associative",
+      "contextEq_iff_equal_compressed_classes",
+      "compressedAsk",
+      "compressedAsk_mk",
+      "Path.vertexBoundary",
+      "Path.vertexBoundary_telescopes",
+      "parallel_comparison_boundary_zero"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2043,
+      "original_paths": [
+        "lean4/WitnessedDifference/GenerativeHistoryCompression.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/GenerativeHistoryCompression.lean\",\n    \"sha256\": \"9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/GenerativeHistoryCompression.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/GenerativeHistoryCompression.lean\",\n      \"sha256\": \"9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/GenerativeHistoryCompression.lean (336 lines, 14838 bytes): 21 theorems/lemmas, 13 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Signature\",\n    \"GeneratedPath\",\n    \"Path\",\n    \"Path.comp\",\n    \"Path.nil_comp\",\n    \"Path.comp_nil\",\n    \"Path.comp_assoc\",\n    \"replay\",\n    \"transitionSignature\",\n    \"transitionEvents\",\n    \"replay_transitionEvents\",\n    \"transitionEvents_comp\",\n    \"Interpretation\",\n    \"Path.fold\",\n    \"Path.fold_comp\",\n    \"Path.fold_unique\",\n    \"QuestionTheory\",\n    \"ContextEq\",\n    \"contextEq_refl\",\n    \"contextEq_symm\",\n    \"contextEq_trans\",\n    \"contextEq_preserves_question\",\n    \"contextEq_prefix\",\n    \"contextEq_suffix\",\n    \"greatest_question_preserving_congruence\",\n    \"contextSetoid\",\n    \"Compressed\",\n    \"compressedId\",\n    \"compressedComp\",\n    \"compressed_left_identity\",\n    \"compressed_right_identity\",\n    \"compressed_associative\",\n    \"contextEq_iff_equal_compressed_classes\",\n    \"compressedAsk\",\n    \"compressedAsk_mk\",\n    \"Path.vertexBoundary\",\n    \"Path.vertexBoundary_telescopes\",\n    \"parallel_comparison_boundary_zero\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+          "sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/GenerativeHistoryCompression.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+            "sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/GenerativeHistoryCompression.lean (336 lines, 14838 bytes): 21 theorems/lemmas, 13 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Signature",
+          "GeneratedPath",
+          "Path",
+          "Path.comp",
+          "Path.nil_comp",
+          "Path.comp_nil",
+          "Path.comp_assoc",
+          "replay",
+          "transitionSignature",
+          "transitionEvents",
+          "replay_transitionEvents",
+          "transitionEvents_comp",
+          "Interpretation",
+          "Path.fold",
+          "Path.fold_comp",
+          "Path.fold_unique",
+          "QuestionTheory",
+          "ContextEq",
+          "contextEq_refl",
+          "contextEq_symm",
+          "contextEq_trans",
+          "contextEq_preserves_question",
+          "contextEq_prefix",
+          "contextEq_suffix",
+          "greatest_question_preserving_congruence",
+          "contextSetoid",
+          "Compressed",
+          "compressedId",
+          "compressedComp",
+          "compressed_left_identity",
+          "compressed_right_identity",
+          "compressed_associative",
+          "contextEq_iff_equal_compressed_classes",
+          "compressedAsk",
+          "compressedAsk_mk",
+          "Path.vertexBoundary",
+          "Path.vertexBoundary_telescopes",
+          "parallel_comparison_boundary_zero"
+        ]
+      },
+      "sha256": "634d3270810069fcd4b68ee9ac7fe0760f740dc27c68d17445fb522d24a519b5"
+    }
+  ],
+  "current_contract": "634d3270810069fcd4b68ee9ac7fe0760f740dc27c68d17445fb522d24a519b5",
+  "current_scoring": "4c747a95ef12b84bd2400e890fbc6afc512379317fd62cdb6844993a60eac2ec",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1058,
+      "original_paths": [
+        "lean4/WitnessedDifference/GenerativeHistoryCompression.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/GenerativeHistoryCompression.lean\",\n    \"sha256\": \"9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/GenerativeHistoryCompression.lean\",\n      \"sha256\": \"9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 13,\n    \"line_count\": 336,\n    \"size_bytes\": 14838,\n    \"sorry_count\": 0,\n    \"struct_count\": 4,\n    \"theorem_count\": 21\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+          "sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/GenerativeHistoryCompression.lean",
+            "sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 13,
+          "line_count": 336,
+          "size_bytes": 14838,
+          "sorry_count": 0,
+          "struct_count": 4,
+          "theorem_count": 21
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "4c747a95ef12b84bd2400e890fbc6afc512379317fd62cdb6844993a60eac2ec"
+    }
+  ]
+}

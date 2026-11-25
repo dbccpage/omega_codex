@@ -1,0 +1,395 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean",
+      "sha256": "e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:ForcedDifferences",
+    "symbols": [
+      "Model",
+      "parentsOf",
+      "orderF",
+      "order",
+      "acyclic",
+      "lookup",
+      "world",
+      "worlds",
+      "rate",
+      "observed",
+      "forced",
+      "observedExact",
+      "notRelabelled",
+      "forcedExact",
+      "model_pos",
+      "x_pos",
+      "y_pos",
+      "obs_pos",
+      "forc_pos",
+      "model_own_neg",
+      "x_own_neg",
+      "y_own_neg",
+      "obs_own_neg",
+      "forc_own_neg",
+      "model_near_observed",
+      "x_near_observed",
+      "y_near_observed",
+      "obs_near_observed",
+      "forc_near_observed",
+      "model_near_forced",
+      "x_near_forced",
+      "y_near_forced",
+      "obs_near_forced",
+      "forc_near_forced",
+      "model_near_cycle",
+      "x_near_cycle",
+      "y_near_cycle",
+      "obs_near_cycle",
+      "forc_near_cycle",
+      "model_mut",
+      "x_mut",
+      "y_mut",
+      "obs_mut",
+      "forc_mut",
+      "pos_acyclic",
+      "pos_observed_exact",
+      "pos_not_relabelled",
+      "pos_forced_exact",
+      "own_neg_acyclic",
+      "own_neg_observed_exact",
+      "own_neg_not_relabelled",
+      "own_neg_forced_exact",
+      "near_observed_acyclic",
+      "near_observed_observed_exact",
+      "near_observed_not_relabelled",
+      "near_observed_forced_exact",
+      "near_forced_acyclic",
+      "near_forced_observed_exact",
+      "near_forced_not_relabelled",
+      "near_forced_forced_exact"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean at sha256 e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean",
+        "sha256": "e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f"
+      }
+    ]
+  },
+  "current_contract": "da6acb63cdb7d73c8c79afeac80d75d962c9dca8afdb3379788f80b90bfdd330",
+  "current_scoring": "cb6fd70cd7535dc28c08f9d80c8064f8d9b2ca05eb8932de941ddf840c6ef669",
+  "contract_history": [
+    {
+      "sha256": "307d0f371e4ea7b8a3e04b8b8c65c3c1cc4c508240b2a2085f65366565652849",
+      "bytes": 2958,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean",
+          "sha256": "e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:level_engine:ForcedDifferences",
+        "symbols": [
+          "Model",
+          "parentsOf",
+          "orderF",
+          "order",
+          "acyclic",
+          "lookup",
+          "world",
+          "worlds",
+          "rate",
+          "observed",
+          "forced",
+          "observedExact",
+          "notRelabelled",
+          "forcedExact",
+          "model_pos",
+          "x_pos",
+          "y_pos",
+          "obs_pos",
+          "forc_pos",
+          "model_own_neg",
+          "x_own_neg",
+          "y_own_neg",
+          "obs_own_neg",
+          "forc_own_neg",
+          "model_near_observed",
+          "x_near_observed",
+          "y_near_observed",
+          "obs_near_observed",
+          "forc_near_observed",
+          "model_near_forced",
+          "x_near_forced",
+          "y_near_forced",
+          "obs_near_forced",
+          "forc_near_forced",
+          "model_near_cycle",
+          "x_near_cycle",
+          "y_near_cycle",
+          "obs_near_cycle",
+          "forc_near_cycle",
+          "model_mut",
+          "x_mut",
+          "y_mut",
+          "obs_mut",
+          "forc_mut",
+          "pos_acyclic",
+          "pos_observed_exact",
+          "pos_not_relabelled",
+          "pos_forced_exact",
+          "own_neg_acyclic",
+          "own_neg_observed_exact",
+          "own_neg_not_relabelled",
+          "own_neg_forced_exact",
+          "near_observed_acyclic",
+          "near_observed_observed_exact",
+          "near_observed_not_relabelled",
+          "near_observed_forced_exact",
+          "near_forced_acyclic",
+          "near_forced_observed_exact",
+          "near_forced_not_relabelled",
+          "near_forced_forced_exact",
+          "near_cycle_acyclic",
+          "near_cycle_observed_exact",
+          "near_cycle_not_relabelled",
+          "near_cycle_forced_exact",
+          "mut_acyclic",
+          "mut_observed_exact",
+          "mut_not_relabelled",
+          "mut_forced_exact"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean at sha256 e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean",
+            "sha256": "e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean\",\n    \"sha256\": \"e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:level_engine:ForcedDifferences\",\n  \"symbols\": [\n    \"Model\",\n    \"parentsOf\",\n    \"orderF\",\n    \"order\",\n    \"acyclic\",\n    \"lookup\",\n    \"world\",\n    \"worlds\",\n    \"rate\",\n    \"observed\",\n    \"forced\",\n    \"observedExact\",\n    \"notRelabelled\",\n    \"forcedExact\",\n    \"model_pos\",\n    \"x_pos\",\n    \"y_pos\",\n    \"obs_pos\",\n    \"forc_pos\",\n    \"model_own_neg\",\n    \"x_own_neg\",\n    \"y_own_neg\",\n    \"obs_own_neg\",\n    \"forc_own_neg\",\n    \"model_near_observed\",\n    \"x_near_observed\",\n    \"y_near_observed\",\n    \"obs_near_observed\",\n    \"forc_near_observed\",\n    \"model_near_forced\",\n    \"x_near_forced\",\n    \"y_near_forced\",\n    \"obs_near_forced\",\n    \"forc_near_forced\",\n    \"model_near_cycle\",\n    \"x_near_cycle\",\n    \"y_near_cycle\",\n    \"obs_near_cycle\",\n    \"forc_near_cycle\",\n    \"model_mut\",\n    \"x_mut\",\n    \"y_mut\",\n    \"obs_mut\",\n    \"forc_mut\",\n    \"pos_acyclic\",\n    \"pos_observed_exact\",\n    \"pos_not_relabelled\",\n    \"pos_forced_exact\",\n    \"own_neg_acyclic\",\n    \"own_neg_observed_exact\",\n    \"own_neg_not_relabelled\",\n    \"own_neg_forced_exact\",\n    \"near_observed_acyclic\",\n    \"near_observed_observed_exact\",\n    \"near_observed_not_relabelled\",\n    \"near_observed_forced_exact\",\n    \"near_forced_acyclic\",\n    \"near_forced_observed_exact\",\n    \"near_forced_not_relabelled\",\n    \"near_forced_forced_exact\",\n    \"near_cycle_acyclic\",\n    \"near_cycle_observed_exact\",\n    \"near_cycle_not_relabelled\",\n    \"near_cycle_forced_exact\",\n    \"mut_acyclic\",\n    \"mut_observed_exact\",\n    \"mut_not_relabelled\",\n    \"mut_forced_exact\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean at sha256 e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean\",\n      \"sha256\": \"e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean"
+      ]
+    },
+    {
+      "sha256": "da6acb63cdb7d73c8c79afeac80d75d962c9dca8afdb3379788f80b90bfdd330",
+      "bytes": 2724,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean",
+          "sha256": "e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:ForcedDifferences",
+        "symbols": [
+          "Model",
+          "parentsOf",
+          "orderF",
+          "order",
+          "acyclic",
+          "lookup",
+          "world",
+          "worlds",
+          "rate",
+          "observed",
+          "forced",
+          "observedExact",
+          "notRelabelled",
+          "forcedExact",
+          "model_pos",
+          "x_pos",
+          "y_pos",
+          "obs_pos",
+          "forc_pos",
+          "model_own_neg",
+          "x_own_neg",
+          "y_own_neg",
+          "obs_own_neg",
+          "forc_own_neg",
+          "model_near_observed",
+          "x_near_observed",
+          "y_near_observed",
+          "obs_near_observed",
+          "forc_near_observed",
+          "model_near_forced",
+          "x_near_forced",
+          "y_near_forced",
+          "obs_near_forced",
+          "forc_near_forced",
+          "model_near_cycle",
+          "x_near_cycle",
+          "y_near_cycle",
+          "obs_near_cycle",
+          "forc_near_cycle",
+          "model_mut",
+          "x_mut",
+          "y_mut",
+          "obs_mut",
+          "forc_mut",
+          "pos_acyclic",
+          "pos_observed_exact",
+          "pos_not_relabelled",
+          "pos_forced_exact",
+          "own_neg_acyclic",
+          "own_neg_observed_exact",
+          "own_neg_not_relabelled",
+          "own_neg_forced_exact",
+          "near_observed_acyclic",
+          "near_observed_observed_exact",
+          "near_observed_not_relabelled",
+          "near_observed_forced_exact",
+          "near_forced_acyclic",
+          "near_forced_observed_exact",
+          "near_forced_not_relabelled",
+          "near_forced_forced_exact"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean at sha256 e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean",
+            "sha256": "e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean\",\n    \"sha256\": \"e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:ForcedDifferences\",\n  \"symbols\": [\n    \"Model\",\n    \"parentsOf\",\n    \"orderF\",\n    \"order\",\n    \"acyclic\",\n    \"lookup\",\n    \"world\",\n    \"worlds\",\n    \"rate\",\n    \"observed\",\n    \"forced\",\n    \"observedExact\",\n    \"notRelabelled\",\n    \"forcedExact\",\n    \"model_pos\",\n    \"x_pos\",\n    \"y_pos\",\n    \"obs_pos\",\n    \"forc_pos\",\n    \"model_own_neg\",\n    \"x_own_neg\",\n    \"y_own_neg\",\n    \"obs_own_neg\",\n    \"forc_own_neg\",\n    \"model_near_observed\",\n    \"x_near_observed\",\n    \"y_near_observed\",\n    \"obs_near_observed\",\n    \"forc_near_observed\",\n    \"model_near_forced\",\n    \"x_near_forced\",\n    \"y_near_forced\",\n    \"obs_near_forced\",\n    \"forc_near_forced\",\n    \"model_near_cycle\",\n    \"x_near_cycle\",\n    \"y_near_cycle\",\n    \"obs_near_cycle\",\n    \"forc_near_cycle\",\n    \"model_mut\",\n    \"x_mut\",\n    \"y_mut\",\n    \"obs_mut\",\n    \"forc_mut\",\n    \"pos_acyclic\",\n    \"pos_observed_exact\",\n    \"pos_not_relabelled\",\n    \"pos_forced_exact\",\n    \"own_neg_acyclic\",\n    \"own_neg_observed_exact\",\n    \"own_neg_not_relabelled\",\n    \"own_neg_forced_exact\",\n    \"near_observed_acyclic\",\n    \"near_observed_observed_exact\",\n    \"near_observed_not_relabelled\",\n    \"near_observed_forced_exact\",\n    \"near_forced_acyclic\",\n    \"near_forced_observed_exact\",\n    \"near_forced_not_relabelled\",\n    \"near_forced_forced_exact\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean at sha256 e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean\",\n      \"sha256\": \"e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "dd46265753bf6e698b6632856e008d3c6255c4e33af265cca6a41d9be4f131e1",
+      "bytes": 1362,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean",
+          "sha256": "e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 217,
+          "size_bytes": 7492,
+          "theorem_count": 24,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 68
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean",
+            "sha256": "e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean\",\n    \"sha256\": \"e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 217,\n    \"size_bytes\": 7492,\n    \"theorem_count\": 24,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 68\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean\",\n      \"sha256\": \"e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean"
+      ]
+    },
+    {
+      "sha256": "cb6fd70cd7535dc28c08f9d80c8064f8d9b2ca05eb8932de941ddf840c6ef669",
+      "bytes": 1354,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean",
+          "sha256": "e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 217,
+          "size_bytes": 7492,
+          "theorem_count": 24,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 68
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean",
+            "sha256": "e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean\",\n    \"sha256\": \"e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 217,\n    \"size_bytes\": 7492,\n    \"theorem_count\": 24,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 68\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean\",\n      \"sha256\": \"e92e39fd798f6f7b33a9dc655b7acf84c2eb2d221a3b89c87ee486d41a35228f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean"
+      ]
+    }
+  ]
+}

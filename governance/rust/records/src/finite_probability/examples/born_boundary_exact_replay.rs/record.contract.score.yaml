@@ -3,40 +3,24 @@
   "artifact": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
-      "sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33"
+      "sha256": "6ba52eb1104589c72a3a05c9e91cd16001ac0605ab6ddd7b52c39251b02336cd"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
-        "sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:source:src:finite_probability:examples:born_boundary_exact_replay",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Source module code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs in crate engine_finite_probability.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33",
-    "subject": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs"
+    "symbols": []
   },
   "contract_history": [
     {
@@ -109,10 +93,38 @@
         "subject": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs"
       },
       "sha256": "8e1a9fe247ea7ac590bc8be4cf3dc262d2f78766355fa7d3e54ae2da175a8f3a"
+    },
+    {
+      "bytes": 1009,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs\",\n    \"sha256\": \"6ba52eb1104589c72a3a05c9e91cd16001ac0605ab6ddd7b52c39251b02336cd\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:examples:born_boundary_exact_replay\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs in crate engine_finite_probability.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
+          "sha256": "6ba52eb1104589c72a3a05c9e91cd16001ac0605ab6ddd7b52c39251b02336cd"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:examples:born_boundary_exact_replay",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs in crate engine_finite_probability.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "146866b49c421105f0ba065137ece4deea4f56266ac224af11709212127d223f"
     }
   ],
-  "current_contract": "8e1a9fe247ea7ac590bc8be4cf3dc262d2f78766355fa7d3e54ae2da175a8f3a",
-  "current_scoring": "ac9a3046488e1854558d1145ea8279ef42379526d045cab47820548b1bfd59d4",
+  "current_contract": "146866b49c421105f0ba065137ece4deea4f56266ac224af11709212127d223f",
+  "current_scoring": "b1a556da4de8de4049c353e1ed40e6ed1b10d26c86a70faf1d7de6ebbf5c36bb",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs.contract.yaml": "f52a477ba7badcf13644b296991d4bf75ea4e38017e42f981ee9ef77ca5479f8",
@@ -379,6 +391,58 @@
         "score_token": null
       },
       "sha256": "ac9a3046488e1854558d1145ea8279ef42379526d045cab47820548b1bfd59d4"
+    },
+    {
+      "bytes": 1475,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs\",\n    \"sha256\": \"6ba52eb1104589c72a3a05c9e91cd16001ac0605ab6ddd7b52c39251b02336cd\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=2, cognitive_upper_bound=1, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"level_basis\": \"Minimal module/re-export utility (nloc=11, methods=1).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 1,\n    \"file_max_ccn\": 2,\n    \"file_nloc\": 11,\n    \"max_nesting\": 1,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
+          "sha256": "6ba52eb1104589c72a3a05c9e91cd16001ac0605ab6ddd7b52c39251b02336cd"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Reachable production path contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=2, cognitive_upper_bound=1, max_nesting=1 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "level_basis": "Minimal module/re-export utility (nloc=11, methods=1).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 1,
+          "file_max_ccn": 2,
+          "file_nloc": 11,
+          "max_nesting": 1,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "b1a556da4de8de4049c353e1ed40e6ed1b10d26c86a70faf1d7de6ebbf5c36bb"
     }
   ]
 }

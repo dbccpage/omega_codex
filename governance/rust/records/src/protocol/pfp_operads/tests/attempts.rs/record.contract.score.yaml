@@ -1,0 +1,137 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/attempts.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/attempts.rs",
+      "sha256": "8bee6f78fe191a046b058b879dfcddf68aa67c830c77f4cd1f768369e42ab7e5"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-attempts.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "What the repair loops share: the attempt limit, a trail row, the residual line of a prompt, and the fuel counter. AuthorityEffect: None. Contract: urn:pfp-operads:families-attempts-tests:v1",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "datum",
+      "stated",
+      "a_task_that_names_no_limit_gets_the_default",
+      "a_stated_limit_from_one_to_the_ceiling_is_taken",
+      "a_stated_limit_outside_the_range_is_refused_with_the_range",
+      "a_stated_limit_that_is_not_an_exact_integer_is_refused",
+      "an_unread_reply_has_its_reason_as_residual_and_no_measure",
+      "a_trail_row_is_the_attempt_its_measure_and_its_residual",
+      "the_residual_goes_under_the_prompt_as_canonical_json",
+      "fuel_goes_down_by_one_each_draw_and_keeps_its_trace",
+      "spent_fuel_gives_nothing_and_records_nothing",
+      "fuel_is_not_bounded_by_the_machine_word"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1684,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/attempts.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/attempts.rs\",\n    \"sha256\": \"8bee6f78fe191a046b058b879dfcddf68aa67c830c77f4cd1f768369e42ab7e5\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-attempts.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"What the repair loops share: the attempt limit, a trail row, the residual line of a prompt, and the fuel counter. AuthorityEffect: None. Contract: urn:pfp-operads:families-attempts-tests:v1\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"datum\",\n    \"stated\",\n    \"a_task_that_names_no_limit_gets_the_default\",\n    \"a_stated_limit_from_one_to_the_ceiling_is_taken\",\n    \"a_stated_limit_outside_the_range_is_refused_with_the_range\",\n    \"a_stated_limit_that_is_not_an_exact_integer_is_refused\",\n    \"an_unread_reply_has_its_reason_as_residual_and_no_measure\",\n    \"a_trail_row_is_the_attempt_its_measure_and_its_residual\",\n    \"the_residual_goes_under_the_prompt_as_canonical_json\",\n    \"fuel_goes_down_by_one_each_draw_and_keeps_its_trace\",\n    \"spent_fuel_gives_nothing_and_records_nothing\",\n    \"fuel_is_not_bounded_by_the_machine_word\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/attempts.rs",
+          "sha256": "8bee6f78fe191a046b058b879dfcddf68aa67c830c77f4cd1f768369e42ab7e5"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-attempts.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "What the repair loops share: the attempt limit, a trail row, the residual line of a prompt, and the fuel counter. AuthorityEffect: None. Contract: urn:pfp-operads:families-attempts-tests:v1",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "datum",
+          "stated",
+          "a_task_that_names_no_limit_gets_the_default",
+          "a_stated_limit_from_one_to_the_ceiling_is_taken",
+          "a_stated_limit_outside_the_range_is_refused_with_the_range",
+          "a_stated_limit_that_is_not_an_exact_integer_is_refused",
+          "an_unread_reply_has_its_reason_as_residual_and_no_measure",
+          "a_trail_row_is_the_attempt_its_measure_and_its_residual",
+          "the_residual_goes_under_the_prompt_as_canonical_json",
+          "fuel_goes_down_by_one_each_draw_and_keeps_its_trace",
+          "spent_fuel_gives_nothing_and_records_nothing",
+          "fuel_is_not_bounded_by_the_machine_word"
+        ]
+      },
+      "sha256": "b31749ffd2e1dac8c6b755d973f600fe7aabef942c37eb79ea1ae9cdd567ad96"
+    }
+  ],
+  "current_contract": "b31749ffd2e1dac8c6b755d973f600fe7aabef942c37eb79ea1ae9cdd567ad96",
+  "current_scoring": "cfdb9f4d88412ec1af81d05f381bd21e847f69386ffbb1324078e4263d17a4d1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1528,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/attempts.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/attempts.rs\",\n    \"sha256\": \"8bee6f78fe191a046b058b879dfcddf68aa67c830c77f4cd1f768369e42ab7e5\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/attempts.rs\",\n      \"sha256\": \"8bee6f78fe191a046b058b879dfcddf68aa67c830c77f4cd1f768369e42ab7e5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 1\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/attempts.rs",
+          "sha256": "8bee6f78fe191a046b058b879dfcddf68aa67c830c77f4cd1f768369e42ab7e5"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/attempts.rs",
+            "sha256": "8bee6f78fe191a046b058b879dfcddf68aa67c830c77f4cd1f768369e42ab7e5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "cfdb9f4d88412ec1af81d05f381bd21e847f69386ffbb1324078e4263d17a4d1"
+    }
+  ]
+}

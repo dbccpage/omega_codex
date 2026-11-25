@@ -1,0 +1,142 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
+      "sha256": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:DualWitness:ZeroGap",
+    "symbols": [
+      "zero_gap_identity",
+      "certificate_optimality",
+      "triangleCoboundary",
+      "triangleSystem",
+      "triangleWitnessY",
+      "triangleGammaStar",
+      "triangle_witness_is_cocycle",
+      "triangle_weak_duality",
+      "triangleCertificate",
+      "triangle_certificate_optimal"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/ProjectionObstruction/DualWitness/ZeroGap.lean at sha256 442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
+        "sha256": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c"
+      }
+    ]
+  },
+  "current_contract": "7d018c3b9c7872f120200715de7022f03265271fc130894ba1de189ca29d8876",
+  "current_scoring": "9fed62259ed6b1cd19c6aa7c70858ebdf53f0e1461337fe75a00a62f0f1a0148",
+  "contract_history": [
+    {
+      "sha256": "7d018c3b9c7872f120200715de7022f03265271fc130894ba1de189ca29d8876",
+      "bytes": 1398,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
+          "sha256": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:DualWitness:ZeroGap",
+        "symbols": [
+          "zero_gap_identity",
+          "certificate_optimality",
+          "triangleCoboundary",
+          "triangleSystem",
+          "triangleWitnessY",
+          "triangleGammaStar",
+          "triangle_witness_is_cocycle",
+          "triangle_weak_duality",
+          "triangleCertificate",
+          "triangle_certificate_optimal"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/ProjectionObstruction/DualWitness/ZeroGap.lean at sha256 442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
+            "sha256": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/DualWitness/ZeroGap.lean\",\n    \"sha256\": \"442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ProjectionObstruction:DualWitness:ZeroGap\",\n  \"symbols\": [\n    \"zero_gap_identity\",\n    \"certificate_optimality\",\n    \"triangleCoboundary\",\n    \"triangleSystem\",\n    \"triangleWitnessY\",\n    \"triangleGammaStar\",\n    \"triangle_witness_is_cocycle\",\n    \"triangle_weak_duality\",\n    \"triangleCertificate\",\n    \"triangle_certificate_optimal\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/ProjectionObstruction/DualWitness/ZeroGap.lean at sha256 442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/DualWitness/ZeroGap.lean\",\n      \"sha256\": \"442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "9fed62259ed6b1cd19c6aa7c70858ebdf53f0e1461337fe75a00a62f0f1a0148",
+      "bytes": 1187,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
+          "sha256": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 105,
+          "size_bytes": 4807,
+          "theorem_count": 5,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 10
+        },
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean",
+            "sha256": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/DualWitness/ZeroGap.lean\",\n    \"sha256\": \"442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 105,\n    \"size_bytes\": 4807,\n    \"theorem_count\": 5,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 10\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/DualWitness/ZeroGap.lean\",\n      \"sha256\": \"442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/DualWitness/ZeroGap.lean"
+      ]
+    }
+  ]
+}

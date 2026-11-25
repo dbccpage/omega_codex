@@ -3,40 +3,42 @@
   "artifact": "code/rust/src/mub/native/mub6_nerve_chaining.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/native/mub6_nerve_chaining.rs",
-      "sha256": "ffbe88fb948add5fd843f08ba86d50a5c4e88c671382b7cb3afd5d5964a2646d"
+      "sha256": "db926776a3fcfad070b8692810d08a240941416ba21178338c75b8e7c38b0935"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/native/mub6_nerve_chaining.rs",
-        "sha256": "ffbe88fb948add5fd843f08ba86d50a5c4e88c671382b7cb3afd5d5964a2646d"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_nerve_chaining.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/native/mub6_nerve_chaining.rs and live SHA-256 db926776a3fcfad070b8692810d08a240941416ba21178338c75b8e7c38b0935.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/native/mub6_nerve_chaining.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "ffbe88fb948add5fd843f08ba86d50a5c4e88c671382b7cb3afd5d5964a2646d",
-    "subject": "code/rust/src/mub/native/mub6_nerve_chaining.rs"
+    "symbols": [
+      "SCOPE",
+      "DIM_2D",
+      "INTEGER_SCALE",
+      "SCALED_GAMMA_THRESHOLD",
+      "NerveChainingError",
+      "CollarBox2D",
+      "build_canonical_collar_grid",
+      "BoundaryNerveTriangle",
+      "CollarNerveInterfaceType",
+      "CollarBoxNerveBinding",
+      "connect_collar_box_to_nerve",
+      "CollarNerveChaining",
+      "TriangularCirculationReport",
+      "solve_triangular_circulation",
+      "verify_gauge_invariance",
+      "NerveChainingMasterReport",
+      "evaluate_nerve_chaining"
+    ]
   },
   "contract_history": [
     {
@@ -404,10 +406,56 @@
         "subject": "code/rust/src/mub/native/mub6_nerve_chaining.rs"
       },
       "sha256": "3cd3cdbeeb5542c060099bd84cb4c4474b1ec023149b8e967a547997cd345287"
+    },
+    {
+      "bytes": 1507,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_nerve_chaining.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_nerve_chaining.rs\",\n    \"sha256\": \"db926776a3fcfad070b8692810d08a240941416ba21178338c75b8e7c38b0935\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:native:mub6_nerve_chaining.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/native/mub6_nerve_chaining.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"SCOPE\",\n    \"DIM_2D\",\n    \"INTEGER_SCALE\",\n    \"SCALED_GAMMA_THRESHOLD\",\n    \"NerveChainingError\",\n    \"CollarBox2D\",\n    \"build_canonical_collar_grid\",\n    \"BoundaryNerveTriangle\",\n    \"CollarNerveInterfaceType\",\n    \"CollarBoxNerveBinding\",\n    \"connect_collar_box_to_nerve\",\n    \"CollarNerveChaining\",\n    \"TriangularCirculationReport\",\n    \"solve_triangular_circulation\",\n    \"verify_gauge_invariance\",\n    \"NerveChainingMasterReport\",\n    \"evaluate_nerve_chaining\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/native/mub6_nerve_chaining.rs and live SHA-256 db926776a3fcfad070b8692810d08a240941416ba21178338c75b8e7c38b0935.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_nerve_chaining.rs",
+          "sha256": "db926776a3fcfad070b8692810d08a240941416ba21178338c75b8e7c38b0935"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_nerve_chaining.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/native/mub6_nerve_chaining.rs and live SHA-256 db926776a3fcfad070b8692810d08a240941416ba21178338c75b8e7c38b0935.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/native/mub6_nerve_chaining.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SCOPE",
+          "DIM_2D",
+          "INTEGER_SCALE",
+          "SCALED_GAMMA_THRESHOLD",
+          "NerveChainingError",
+          "CollarBox2D",
+          "build_canonical_collar_grid",
+          "BoundaryNerveTriangle",
+          "CollarNerveInterfaceType",
+          "CollarBoxNerveBinding",
+          "connect_collar_box_to_nerve",
+          "CollarNerveChaining",
+          "TriangularCirculationReport",
+          "solve_triangular_circulation",
+          "verify_gauge_invariance",
+          "NerveChainingMasterReport",
+          "evaluate_nerve_chaining"
+        ]
+      },
+      "sha256": "56a057b0610b08aaef9083139cf3c3819fc1fbe450f32173221f64e44d294746"
     }
   ],
-  "current_contract": "3cd3cdbeeb5542c060099bd84cb4c4474b1ec023149b8e967a547997cd345287",
-  "current_scoring": "03f33646821194087eeb4553789316c553aef68ec46a6da8a118ad5d62bf8ac1",
+  "current_contract": "56a057b0610b08aaef9083139cf3c3819fc1fbe450f32173221f64e44d294746",
+  "current_scoring": "7ba4c9bae9390fdac8d36399c030e5b2d5d5440d877d866ff56bcc12b7b646e9",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/omega_native/mub6_nerve_chaining.rs.contract.yaml": "65cbf95442872c9e2091fa65a5a5d285a5c058f0ab55ea4f8323b84097c15ac5",
@@ -1562,6 +1610,58 @@
         "score_token": null
       },
       "sha256": "03f33646821194087eeb4553789316c553aef68ec46a6da8a118ad5d62bf8ac1"
+    },
+    {
+      "bytes": 1607,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_nerve_chaining.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_nerve_chaining.rs\",\n    \"sha256\": \"db926776a3fcfad070b8692810d08a240941416ba21178338c75b8e7c38b0935\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_nerve_chaining.rs, AuthorityEffect=None, and 17 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=46, max_nesting=2 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 594,\n    \"file_total_ccn\": 99,\n    \"file_max_ccn\": 8,\n    \"cognitive_upper_bound\": 46,\n    \"max_nesting\": 2,\n    \"method_count\": 27\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_nerve_chaining.rs",
+          "sha256": "db926776a3fcfad070b8692810d08a240941416ba21178338c75b8e7c38b0935"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_nerve_chaining.rs, AuthorityEffect=None, and 17 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=46, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 46,
+          "file_max_ccn": 8,
+          "file_nloc": 594,
+          "file_total_ccn": 99,
+          "max_nesting": 2,
+          "method_count": 27
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "7ba4c9bae9390fdac8d36399c030e5b2d5d5440d877d866ff56bcc12b7b646e9"
     }
   ]
 }

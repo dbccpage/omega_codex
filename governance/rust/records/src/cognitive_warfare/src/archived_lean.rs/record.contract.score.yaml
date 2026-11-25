@@ -1,0 +1,161 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/archived_lean.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/archived_lean.rs",
+      "sha256": "31079e1da00b22dace33c2e8e2a550e0ab3c1fe5370b5665cd3717434ea510cc"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/archived_lean.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:archived_lean",
+    "evidence": [
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/papers_009_011.rs",
+        "sha256": "dcbad36277b5a308f6914a0443f92319bbce7ba8098b0ea8aeca7ca383ca2841"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Lean process, scratch-directory and axiom-report helpers shared by the archived-paper replay binaries.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DEFAULT_LEAN",
+      "PROCESS_TIMEOUT",
+      "lean_command",
+      "Scratch",
+      "Completed",
+      "execute",
+      "run_checked",
+      "axioms_single_line",
+      "axioms_multi_line",
+      "has_forbidden_keyword",
+      "strip_flat_block_comments",
+      "strip_lean_comments",
+      "split_lines",
+      "repository_root"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1435,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/archived_lean.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/archived_lean.rs\",\n    \"sha256\": \"31079e1da00b22dace33c2e8e2a550e0ab3c1fe5370b5665cd3717434ea510cc\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/archived_lean.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:archived_lean\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Lean process, scratch-directory and axiom-report helpers shared by the archived-paper replay binaries.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DEFAULT_LEAN\",\n    \"PROCESS_TIMEOUT\",\n    \"lean_command\",\n    \"Scratch\",\n    \"Completed\",\n    \"execute\",\n    \"run_checked\",\n    \"axioms_single_line\",\n    \"axioms_multi_line\",\n    \"has_forbidden_keyword\",\n    \"strip_flat_block_comments\",\n    \"strip_lean_comments\",\n    \"split_lines\",\n    \"repository_root\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/papers_009_011.rs\",\n      \"sha256\": \"dcbad36277b5a308f6914a0443f92319bbce7ba8098b0ea8aeca7ca383ca2841\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/archived_lean.rs",
+          "sha256": "31079e1da00b22dace33c2e8e2a550e0ab3c1fe5370b5665cd3717434ea510cc"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/archived_lean.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:archived_lean",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/papers_009_011.rs",
+            "sha256": "dcbad36277b5a308f6914a0443f92319bbce7ba8098b0ea8aeca7ca383ca2841"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Lean process, scratch-directory and axiom-report helpers shared by the archived-paper replay binaries.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DEFAULT_LEAN",
+          "PROCESS_TIMEOUT",
+          "lean_command",
+          "Scratch",
+          "Completed",
+          "execute",
+          "run_checked",
+          "axioms_single_line",
+          "axioms_multi_line",
+          "has_forbidden_keyword",
+          "strip_flat_block_comments",
+          "strip_lean_comments",
+          "split_lines",
+          "repository_root"
+        ]
+      },
+      "sha256": "a28befbb29ca82fa2f5cf6d04e2ba066c52ee876c0c1044c120fbc1c39eeaf7c"
+    }
+  ],
+  "current_contract": "a28befbb29ca82fa2f5cf6d04e2ba066c52ee876c0c1044c120fbc1c39eeaf7c",
+  "current_scoring": "341dda1826df411cf04eb77f1f6d6b1796f8ea8c4a858c58ab9d9b01b5eca7de",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1646,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/archived_lean.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/archived_lean.rs\",\n    \"sha256\": \"31079e1da00b22dace33c2e8e2a550e0ab3c1fe5370b5665cd3717434ea510cc\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=0, external=23) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=19, cognitive_upper_bound=69, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/papers_009_011.rs\",\n      \"sha256\": \"dcbad36277b5a308f6914a0443f92319bbce7ba8098b0ea8aeca7ca383ca2841\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=241, methods=13, public_symbols=14).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 69,\n    \"file_max_ccn\": 19,\n    \"file_nloc\": 241,\n    \"max_nesting\": 4,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 23\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/archived_lean.rs",
+          "sha256": "31079e1da00b22dace33c2e8e2a550e0ab3c1fe5370b5665cd3717434ea510cc"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=0, external=23) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=19, cognitive_upper_bound=69, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/papers_009_011.rs",
+            "sha256": "dcbad36277b5a308f6914a0443f92319bbce7ba8098b0ea8aeca7ca383ca2841"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=241, methods=13, public_symbols=14).",
+        "metrics": {
+          "attributed_external_tests": 23,
+          "cognitive_upper_bound": 69,
+          "file_max_ccn": 19,
+          "file_nloc": 241,
+          "max_nesting": 4,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "341dda1826df411cf04eb77f1f6d6b1796f8ea8c4a858c58ab9d9b01b5eca7de"
+    }
+  ]
+}

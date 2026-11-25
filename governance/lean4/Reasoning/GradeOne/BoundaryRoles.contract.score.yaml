@@ -1,0 +1,124 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeOne/BoundaryRoles.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/GradeOne/BoundaryRoles.lean",
+      "sha256": "8991dba3febceec717e9ffc845f2c5a8a386735bdff83b55be1ff735b35cdfa1"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/BoundaryRoles.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeOne/BoundaryRoles.lean",
+        "sha256": "8991dba3febceec717e9ffc845f2c5a8a386735bdff83b55be1ff735b35cdfa1"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/GradeOne/BoundaryRoles.lean (30 lines, 1390 bytes): 1 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "exact_closed_vanishes_laws"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1057,
+      "original_paths": [
+        "lean4/Reasoning/GradeOne/BoundaryRoles.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeOne/BoundaryRoles.lean\",\n    \"sha256\": \"8991dba3febceec717e9ffc845f2c5a8a386735bdff83b55be1ff735b35cdfa1\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeOne/BoundaryRoles.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOne/BoundaryRoles.lean\",\n      \"sha256\": \"8991dba3febceec717e9ffc845f2c5a8a386735bdff83b55be1ff735b35cdfa1\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeOne/BoundaryRoles.lean (30 lines, 1390 bytes): 1 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"exact_closed_vanishes_laws\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeOne/BoundaryRoles.lean",
+          "sha256": "8991dba3febceec717e9ffc845f2c5a8a386735bdff83b55be1ff735b35cdfa1"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/BoundaryRoles.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOne/BoundaryRoles.lean",
+            "sha256": "8991dba3febceec717e9ffc845f2c5a8a386735bdff83b55be1ff735b35cdfa1"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeOne/BoundaryRoles.lean (30 lines, 1390 bytes): 1 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "exact_closed_vanishes_laws"
+        ]
+      },
+      "sha256": "84fdc427641f423dd19a261e583207ef553b6c59d040a49d25b0a7ed98813ab3"
+    }
+  ],
+  "current_contract": "84fdc427641f423dd19a261e583207ef553b6c59d040a49d25b0a7ed98813ab3",
+  "current_scoring": "335a6b43d3cf586f2bf06decf7b9f12a65c820ecfbae4d31dd74b6e81fc682cc",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1022,
+      "original_paths": [
+        "lean4/Reasoning/GradeOne/BoundaryRoles.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeOne/BoundaryRoles.lean\",\n    \"sha256\": \"8991dba3febceec717e9ffc845f2c5a8a386735bdff83b55be1ff735b35cdfa1\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOne/BoundaryRoles.lean\",\n      \"sha256\": \"8991dba3febceec717e9ffc845f2c5a8a386735bdff83b55be1ff735b35cdfa1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 30,\n    \"size_bytes\": 1390,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 1\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeOne/BoundaryRoles.lean",
+          "sha256": "8991dba3febceec717e9ffc845f2c5a8a386735bdff83b55be1ff735b35cdfa1"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOne/BoundaryRoles.lean",
+            "sha256": "8991dba3febceec717e9ffc845f2c5a8a386735bdff83b55be1ff735b35cdfa1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L1",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 30,
+          "size_bytes": 1390,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 1
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "335a6b43d3cf586f2bf06decf7b9f12a65c820ecfbae4d31dd74b6e81fc682cc"
+    }
+  ]
+}

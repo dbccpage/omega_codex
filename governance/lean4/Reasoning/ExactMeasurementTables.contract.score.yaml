@@ -1,0 +1,222 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/ExactMeasurementTables.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/ExactMeasurementTables.lean",
+      "sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/ExactMeasurementTables.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/ExactMeasurementTables.lean (191 lines, 6514 bytes): 50 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "class_operations_pos_natural",
+      "class_operations_near_natural_natural",
+      "class_operations_pos_test_cocycles",
+      "class_operations_pos_class_kept",
+      "closed_faces_pos_walks_ok",
+      "closed_faces_pos_faces_match",
+      "closed_faces_pos_closed",
+      "closed_faces_own_neg_closed",
+      "commuting_checks_pos_checks_commute",
+      "commuting_checks_pos_readings_exact",
+      "commuting_checks_pos_readings_distinct",
+      "commuting_checks_near_anti_checks_commute",
+      "distance_form_pos_form_positive",
+      "distance_form_pos_first_nonpositive",
+      "distance_form_own_neg_first_nonpositive",
+      "distance_form_near_degenerate_first_nonpositive",
+      "distance_form_mut_first_nonpositive",
+      "far_blind_pos_splits_valid",
+      "far_blind_pos_table_exact",
+      "far_blind_pos_far_choice_blind",
+      "filtered_pages_pos_steps_recomputed",
+      "filtered_pages_pos_pages_recomputed",
+      "filtered_pages_pos_square_zero",
+      "forced_differences_pos_acyclic",
+      "forced_differences_pos_observed_exact",
+      "forced_differences_pos_forced_exact",
+      "forced_differences_near_cycle_acyclic",
+      "joint_rank_pos_unit_size",
+      "joint_rank_pos_rank_exact",
+      "joint_rank_own_neg_unit_size",
+      "joint_rank_own_neg_rank_exact",
+      "product_table_rank_one",
+      "ordered_splits_pos_unit_size",
+      "ordered_splits_pos_splits_valid",
+      "ordered_splits_pos_sequential_exact",
+      "ordered_splits_pos_reverse_exact",
+      "ordered_splits_pos_conditionals_exact",
+      "side_reduction_pos_reduced_exact",
+      "side_reduction_pos_trace_one",
+      "side_reduction_pos_nonnegative",
+      "split_weights_pos_unit_size",
+      "split_weights_pos_split_members",
+      "split_weights_pos_complete",
+      "split_weights_pos_weights_exact",
+      "square_one_pos_self_mirrored",
+      "square_one_pos_square_one",
+      "square_one_pos_split_members",
+      "square_one_pos_complete",
+      "square_one_pos_spectral",
+      "square_one_own_neg_real_split"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2966,
+      "original_paths": [
+        "lean4/Reasoning/ExactMeasurementTables.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/ExactMeasurementTables.lean\",\n    \"sha256\": \"6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/ExactMeasurementTables.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/ExactMeasurementTables.lean\",\n      \"sha256\": \"6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/ExactMeasurementTables.lean (191 lines, 6514 bytes): 50 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"class_operations_pos_natural\",\n    \"class_operations_near_natural_natural\",\n    \"class_operations_pos_test_cocycles\",\n    \"class_operations_pos_class_kept\",\n    \"closed_faces_pos_walks_ok\",\n    \"closed_faces_pos_faces_match\",\n    \"closed_faces_pos_closed\",\n    \"closed_faces_own_neg_closed\",\n    \"commuting_checks_pos_checks_commute\",\n    \"commuting_checks_pos_readings_exact\",\n    \"commuting_checks_pos_readings_distinct\",\n    \"commuting_checks_near_anti_checks_commute\",\n    \"distance_form_pos_form_positive\",\n    \"distance_form_pos_first_nonpositive\",\n    \"distance_form_own_neg_first_nonpositive\",\n    \"distance_form_near_degenerate_first_nonpositive\",\n    \"distance_form_mut_first_nonpositive\",\n    \"far_blind_pos_splits_valid\",\n    \"far_blind_pos_table_exact\",\n    \"far_blind_pos_far_choice_blind\",\n    \"filtered_pages_pos_steps_recomputed\",\n    \"filtered_pages_pos_pages_recomputed\",\n    \"filtered_pages_pos_square_zero\",\n    \"forced_differences_pos_acyclic\",\n    \"forced_differences_pos_observed_exact\",\n    \"forced_differences_pos_forced_exact\",\n    \"forced_differences_near_cycle_acyclic\",\n    \"joint_rank_pos_unit_size\",\n    \"joint_rank_pos_rank_exact\",\n    \"joint_rank_own_neg_unit_size\",\n    \"joint_rank_own_neg_rank_exact\",\n    \"product_table_rank_one\",\n    \"ordered_splits_pos_unit_size\",\n    \"ordered_splits_pos_splits_valid\",\n    \"ordered_splits_pos_sequential_exact\",\n    \"ordered_splits_pos_reverse_exact\",\n    \"ordered_splits_pos_conditionals_exact\",\n    \"side_reduction_pos_reduced_exact\",\n    \"side_reduction_pos_trace_one\",\n    \"side_reduction_pos_nonnegative\",\n    \"split_weights_pos_unit_size\",\n    \"split_weights_pos_split_members\",\n    \"split_weights_pos_complete\",\n    \"split_weights_pos_weights_exact\",\n    \"square_one_pos_self_mirrored\",\n    \"square_one_pos_square_one\",\n    \"square_one_pos_split_members\",\n    \"square_one_pos_complete\",\n    \"square_one_pos_spectral\",\n    \"square_one_own_neg_real_split\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/ExactMeasurementTables.lean",
+          "sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/ExactMeasurementTables.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/ExactMeasurementTables.lean",
+            "sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/ExactMeasurementTables.lean (191 lines, 6514 bytes): 50 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "class_operations_pos_natural",
+          "class_operations_near_natural_natural",
+          "class_operations_pos_test_cocycles",
+          "class_operations_pos_class_kept",
+          "closed_faces_pos_walks_ok",
+          "closed_faces_pos_faces_match",
+          "closed_faces_pos_closed",
+          "closed_faces_own_neg_closed",
+          "commuting_checks_pos_checks_commute",
+          "commuting_checks_pos_readings_exact",
+          "commuting_checks_pos_readings_distinct",
+          "commuting_checks_near_anti_checks_commute",
+          "distance_form_pos_form_positive",
+          "distance_form_pos_first_nonpositive",
+          "distance_form_own_neg_first_nonpositive",
+          "distance_form_near_degenerate_first_nonpositive",
+          "distance_form_mut_first_nonpositive",
+          "far_blind_pos_splits_valid",
+          "far_blind_pos_table_exact",
+          "far_blind_pos_far_choice_blind",
+          "filtered_pages_pos_steps_recomputed",
+          "filtered_pages_pos_pages_recomputed",
+          "filtered_pages_pos_square_zero",
+          "forced_differences_pos_acyclic",
+          "forced_differences_pos_observed_exact",
+          "forced_differences_pos_forced_exact",
+          "forced_differences_near_cycle_acyclic",
+          "joint_rank_pos_unit_size",
+          "joint_rank_pos_rank_exact",
+          "joint_rank_own_neg_unit_size",
+          "joint_rank_own_neg_rank_exact",
+          "product_table_rank_one",
+          "ordered_splits_pos_unit_size",
+          "ordered_splits_pos_splits_valid",
+          "ordered_splits_pos_sequential_exact",
+          "ordered_splits_pos_reverse_exact",
+          "ordered_splits_pos_conditionals_exact",
+          "side_reduction_pos_reduced_exact",
+          "side_reduction_pos_trace_one",
+          "side_reduction_pos_nonnegative",
+          "split_weights_pos_unit_size",
+          "split_weights_pos_split_members",
+          "split_weights_pos_complete",
+          "split_weights_pos_weights_exact",
+          "square_one_pos_self_mirrored",
+          "square_one_pos_square_one",
+          "square_one_pos_split_members",
+          "square_one_pos_complete",
+          "square_one_pos_spectral",
+          "square_one_own_neg_real_split"
+        ]
+      },
+      "sha256": "14a5ae9984698d445959eec56d1af02fce0c6d58c0f45525eaa2f875d8c7ef05"
+    }
+  ],
+  "current_contract": "14a5ae9984698d445959eec56d1af02fce0c6d58c0f45525eaa2f875d8c7ef05",
+  "current_scoring": "e8b81ebd4419cbf78258dcdb73028270bf6798d0e66d1f681c2be57cb4646b7d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1024,
+      "original_paths": [
+        "lean4/Reasoning/ExactMeasurementTables.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/ExactMeasurementTables.lean\",\n    \"sha256\": \"6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/ExactMeasurementTables.lean\",\n      \"sha256\": \"6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 191,\n    \"size_bytes\": 6514,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 50\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/ExactMeasurementTables.lean",
+          "sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/ExactMeasurementTables.lean",
+            "sha256": "6d3d8d0e798d2a73d0dfdef404fd2efc692f336ebf123ddf44fdb5e6d5687028"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 191,
+          "size_bytes": 6514,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 50
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "e8b81ebd4419cbf78258dcdb73028270bf6798d0e66d1f681c2be57cb4646b7d"
+    }
+  ]
+}

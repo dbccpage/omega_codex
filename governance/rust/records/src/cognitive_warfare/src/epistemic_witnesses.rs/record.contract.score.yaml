@@ -1,0 +1,134 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs",
+      "sha256": "821f2b5628991b86ee7dc86b8268416db035aae9821438001d897aae324a84fc"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:epistemic_witnesses",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Exhaustive finite epistemic witnesses over small carriers (Paper 009 `epistemic_witnesses`), cross-checked against the crate's finite oracles.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Result",
+      "binary_maps",
+      "status",
+      "generic_factors",
+      "fiber_warrant_holds",
+      "greatest_sound_acceptor",
+      "exhaustive_carrier_checks",
+      "finite_witness_suite",
+      "run_all_witnesses"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1207,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs\",\n    \"sha256\": \"821f2b5628991b86ee7dc86b8268416db035aae9821438001d897aae324a84fc\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:epistemic_witnesses\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exhaustive finite epistemic witnesses over small carriers (Paper 009 `epistemic_witnesses`), cross-checked against the crate's finite oracles.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Result\",\n    \"binary_maps\",\n    \"status\",\n    \"generic_factors\",\n    \"fiber_warrant_holds\",\n    \"greatest_sound_acceptor\",\n    \"exhaustive_carrier_checks\",\n    \"finite_witness_suite\",\n    \"run_all_witnesses\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs",
+          "sha256": "821f2b5628991b86ee7dc86b8268416db035aae9821438001d897aae324a84fc"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:epistemic_witnesses",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exhaustive finite epistemic witnesses over small carriers (Paper 009 `epistemic_witnesses`), cross-checked against the crate's finite oracles.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Result",
+          "binary_maps",
+          "status",
+          "generic_factors",
+          "fiber_warrant_holds",
+          "greatest_sound_acceptor",
+          "exhaustive_carrier_checks",
+          "finite_witness_suite",
+          "run_all_witnesses"
+        ]
+      },
+      "sha256": "651d1d8224da9465bcbbdd3ea46c7b3a06bc2088b4f70056ca1fe8e5870597c4"
+    }
+  ],
+  "current_contract": "651d1d8224da9465bcbbdd3ea46c7b3a06bc2088b4f70056ca1fe8e5870597c4",
+  "current_scoring": "d3a23ce8555cafb8cf355f950ba416d397b725240f23e0bbcca297c785f46c8c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1464,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs\",\n    \"sha256\": \"821f2b5628991b86ee7dc86b8268416db035aae9821438001d897aae324a84fc\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=25, cognitive_upper_bound=57, max_nesting=7 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=294, methods=9, public_symbols=9).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 57,\n    \"file_max_ccn\": 25,\n    \"file_nloc\": 294,\n    \"max_nesting\": 7,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/epistemic_witnesses.rs",
+          "sha256": "821f2b5628991b86ee7dc86b8268416db035aae9821438001d897aae324a84fc"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=25, cognitive_upper_bound=57, max_nesting=7 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=294, methods=9, public_symbols=9).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 57,
+          "file_max_ccn": 25,
+          "file_nloc": 294,
+          "max_nesting": 7,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "d3a23ce8555cafb8cf355f950ba416d397b725240f23e0bbcca297c785f46c8c"
+    }
+  ]
+}

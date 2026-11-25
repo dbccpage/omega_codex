@@ -3,22 +3,29 @@
   "artifact": "code/rust/src/finite_probability/pfp_sn_off_image.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/pfp_sn_off_image.rs",
+      "sha256": "653b1e3b1e0db3497684fc7209c005f9ea82ec7df2d0e60077e54bcb5c43f96a"
+    },
     "boundaries": [
       "No full refined-carrier operad or blanket original-target closure.",
       "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
     ],
     "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:e7671d25f9a419544892",
     "evidence": [
-      "dag/results/batches/20261021T175809Z_prompts_165_177/README.md"
+      {
+        "path": "code/rust/src/finite_probability/pfp_sn_off_image.rs",
+        "sha256": "653b1e3b1e0db3497684fc7209c005f9ea82ec7df2d0e60077e54bcb5c43f96a"
+      }
     ],
     "owned_invariants": [
       "Only the literal definitions and declared bounded replay contract of this source are claimed.",
       "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "653b1e3b1e0db3497684fc7209c005f9ea82ec7df2d0e60077e54bcb5c43f96a",
-    "subject": "code/rust/src/finite_probability/pfp_sn_off_image.rs",
+    "purpose": "Off-image refusal of the pinned S(n) retraction on explicit universes of presentations. Exact integer replay of `code/python/src/qm/pfp_sn_off_image.py` for PFP batch 01, node PG-SN-OFF-IMAGE-REFUSAL. The model is the pinned SnCarrier with the glyph alphabet abstracted to `g` glyphs; the pinned sect",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "offimage_line",
       "toy_line",
@@ -56,10 +63,48 @@
         ]
       },
       "sha256": "c396b14331afff0168136066ca11ea7ddcd07f278d20f0fe2c0170493940435c"
+    },
+    {
+      "bytes": 1418,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_sn_off_image.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_sn_off_image.rs\",\n    \"sha256\": \"653b1e3b1e0db3497684fc7209c005f9ea82ec7df2d0e60077e54bcb5c43f96a\"\n  },\n  \"boundaries\": [\n    \"No full refined-carrier operad or blanket original-target closure.\",\n    \"No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:e7671d25f9a419544892\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_sn_off_image.rs\",\n      \"sha256\": \"653b1e3b1e0db3497684fc7209c005f9ea82ec7df2d0e60077e54bcb5c43f96a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and declared bounded replay contract of this source are claimed.\",\n    \"Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target.\"\n  ],\n  \"purpose\": \"Off-image refusal of the pinned S(n) retraction on explicit universes of presentations. Exact integer replay of `code/python/src/qm/pfp_sn_off_image.py` for PFP batch 01, node PG-SN-OFF-IMAGE-REFUSAL. The model is the pinned SnCarrier with the glyph alphabet abstracted to `g` glyphs; the pinned sect\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"offimage_line\",\n    \"toy_line\",\n    \"replay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_sn_off_image.rs",
+          "sha256": "653b1e3b1e0db3497684fc7209c005f9ea82ec7df2d0e60077e54bcb5c43f96a"
+        },
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:e7671d25f9a419544892",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_sn_off_image.rs",
+            "sha256": "653b1e3b1e0db3497684fc7209c005f9ea82ec7df2d0e60077e54bcb5c43f96a"
+          }
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "purpose": "Off-image refusal of the pinned S(n) retraction on explicit universes of presentations. Exact integer replay of `code/python/src/qm/pfp_sn_off_image.py` for PFP batch 01, node PG-SN-OFF-IMAGE-REFUSAL. The model is the pinned SnCarrier with the glyph alphabet abstracted to `g` glyphs; the pinned sect",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "offimage_line",
+          "toy_line",
+          "replay"
+        ]
+      },
+      "sha256": "e158d554f5120657e8b101199c3c929dcbc23c05fa815a7c13995833042c0da4"
     }
   ],
-  "current_contract": "c396b14331afff0168136066ca11ea7ddcd07f278d20f0fe2c0170493940435c",
-  "current_scoring": "60f2285941f00e1fb649ad82b60fea5ac8987a204bc92588346ca3968c450d4e",
+  "current_contract": "e158d554f5120657e8b101199c3c929dcbc23c05fa815a7c13995833042c0da4",
+  "current_scoring": "04557c496c28b1bc65236c28ecb6e76cc221d477f1ffcc403c1995f160724b24",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/pfp_sn_off_image.rs.contract.yaml": "c396b14331afff0168136066ca11ea7ddcd07f278d20f0fe2c0170493940435c",
@@ -165,6 +210,63 @@
         "score_token": null
       },
       "sha256": "60f2285941f00e1fb649ad82b60fea5ac8987a204bc92588346ca3968c450d4e"
+    },
+    {
+      "bytes": 1651,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_sn_off_image.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_sn_off_image.rs\",\n    \"sha256\": \"653b1e3b1e0db3497684fc7209c005f9ea82ec7df2d0e60077e54bcb5c43f96a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=24, eff_ccn=24, cognitive_upper_bound=22, max_nesting=7 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_sn_off_image.rs\",\n      \"sha256\": \"653b1e3b1e0db3497684fc7209c005f9ea82ec7df2d0e60077e54bcb5c43f96a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=300, methods=15, public_symbols=3).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 22,\n    \"file_max_ccn\": 24,\n    \"file_nloc\": 300,\n    \"max_nesting\": 7,\n    \"own_tests\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_sn_off_image.rs",
+          "sha256": "653b1e3b1e0db3497684fc7209c005f9ea82ec7df2d0e60077e54bcb5c43f96a"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=24, eff_ccn=24, cognitive_upper_bound=22, max_nesting=7 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_sn_off_image.rs",
+            "sha256": "653b1e3b1e0db3497684fc7209c005f9ea82ec7df2d0e60077e54bcb5c43f96a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=300, methods=15, public_symbols=3).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 22,
+          "file_max_ccn": 24,
+          "file_nloc": 300,
+          "max_nesting": 7,
+          "own_tests": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "04557c496c28b1bc65236c28ecb6e76cc221d477f1ffcc403c1995f160724b24"
     }
   ]
 }

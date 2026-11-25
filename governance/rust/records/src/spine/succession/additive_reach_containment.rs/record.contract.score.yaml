@@ -1,0 +1,182 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/additive_reach_containment.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/additive_reach_containment.rs",
+      "sha256": "d8c8bd1938fcafe44610bff7aff0e3daa8d40123b29d2ad4932625fe92887a90"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-additive_reach_containment.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-149 (H3V-ADDITIVE-REACH-CONTAINMENT). Lean module mirrored on finite instances: `lean4/WitnessedDifference/AdditiveReachContainment.lean` (`step_size`, `reach_size`, `reach_length_unique`,...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "GRID",
+      "St",
+      "MSt",
+      "reach_exact",
+      "reach4_exact",
+      "reachable",
+      "reachable4",
+      "new",
+      "size",
+      "contains",
+      "legal",
+      "closed",
+      "wf",
+      "steps",
+      "size4",
+      "restricted_size",
+      "contains4",
+      "legal4",
+      "closed4",
+      "wf4",
+      "simple",
+      "supp",
+      "add_term",
+      "steps4",
+      "level",
+      "s0",
+      "g0",
+      "m0",
+      "m1",
+      "n0",
+      "third_example",
+      "counted_example_and_not_simple_length_differs",
+      "loop_and_dangling_are_contained_and_unreachable",
+      "source_simple_needed_and_big_term_and_restricted_size_jump",
+      "reach_is_containment_with_unique_length_on_bound_three",
+      "counted_reach_matches_support_reach_on_simple_states"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1818,
+      "original_paths": [
+        "code/rust/src/spine/succession/additive_reach_containment.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/additive_reach_containment.rs\",\n    \"sha256\": \"d8c8bd1938fcafe44610bff7aff0e3daa8d40123b29d2ad4932625fe92887a90\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-additive_reach_containment.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-149 (H3V-ADDITIVE-REACH-CONTAINMENT). Lean module mirrored on finite instances: `lean4/WitnessedDifference/AdditiveReachContainment.lean` (`step_size`, `reach_size`, `reach_length_unique`,...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"GRID\",\n    \"St\",\n    \"MSt\",\n    \"reach_exact\",\n    \"reach4_exact\",\n    \"reachable\",\n    \"reachable4\",\n    \"new\",\n    \"size\",\n    \"contains\",\n    \"legal\",\n    \"closed\",\n    \"wf\",\n    \"steps\",\n    \"size4\",\n    \"restricted_size\",\n    \"contains4\",\n    \"legal4\",\n    \"closed4\",\n    \"wf4\",\n    \"simple\",\n    \"supp\",\n    \"add_term\",\n    \"steps4\",\n    \"level\",\n    \"s0\",\n    \"g0\",\n    \"m0\",\n    \"m1\",\n    \"n0\",\n    \"third_example\",\n    \"counted_example_and_not_simple_length_differs\",\n    \"loop_and_dangling_are_contained_and_unreachable\",\n    \"source_simple_needed_and_big_term_and_restricted_size_jump\",\n    \"reach_is_containment_with_unique_length_on_bound_three\",\n    \"counted_reach_matches_support_reach_on_simple_states\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/additive_reach_containment.rs",
+          "sha256": "d8c8bd1938fcafe44610bff7aff0e3daa8d40123b29d2ad4932625fe92887a90"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-additive_reach_containment.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-149 (H3V-ADDITIVE-REACH-CONTAINMENT). Lean module mirrored on finite instances: `lean4/WitnessedDifference/AdditiveReachContainment.lean` (`step_size`, `reach_size`, `reach_length_unique`,...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GRID",
+          "St",
+          "MSt",
+          "reach_exact",
+          "reach4_exact",
+          "reachable",
+          "reachable4",
+          "new",
+          "size",
+          "contains",
+          "legal",
+          "closed",
+          "wf",
+          "steps",
+          "size4",
+          "restricted_size",
+          "contains4",
+          "legal4",
+          "closed4",
+          "wf4",
+          "simple",
+          "supp",
+          "add_term",
+          "steps4",
+          "level",
+          "s0",
+          "g0",
+          "m0",
+          "m1",
+          "n0",
+          "third_example",
+          "counted_example_and_not_simple_length_differs",
+          "loop_and_dangling_are_contained_and_unreachable",
+          "source_simple_needed_and_big_term_and_restricted_size_jump",
+          "reach_is_containment_with_unique_length_on_bound_three",
+          "counted_reach_matches_support_reach_on_simple_states"
+        ]
+      },
+      "sha256": "020e913341e48a79704adcd840b68722b08b11a7d600f1c57da89895dc26b3a9"
+    }
+  ],
+  "current_contract": "020e913341e48a79704adcd840b68722b08b11a7d600f1c57da89895dc26b3a9",
+  "current_scoring": "7e4982be0873af69d7dca46aedde87d2ff37e1a956ff8a2daede8298fcd0cb6a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/spine/succession/additive_reach_containment.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/additive_reach_containment.rs\",\n    \"sha256\": \"d8c8bd1938fcafe44610bff7aff0e3daa8d40123b29d2ad4932625fe92887a90\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=53, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/additive_reach_containment.rs\",\n      \"sha256\": \"d8c8bd1938fcafe44610bff7aff0e3daa8d40123b29d2ad4932625fe92887a90\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/additive_reach_containment.rs",
+          "sha256": "d8c8bd1938fcafe44610bff7aff0e3daa8d40123b29d2ad4932625fe92887a90"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=53, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/additive_reach_containment.rs",
+            "sha256": "d8c8bd1938fcafe44610bff7aff0e3daa8d40123b29d2ad4932625fe92887a90"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "7e4982be0873af69d7dca46aedde87d2ff37e1a956ff8a2daede8298fcd0cb6a"
+    }
+  ]
+}

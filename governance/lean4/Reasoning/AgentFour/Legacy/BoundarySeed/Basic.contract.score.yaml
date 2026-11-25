@@ -1,0 +1,198 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean",
+      "sha256": "8cdbd4218168bbdcd7e5964fa1874b9e83022cf3fd6b110534b441139139aa4d"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean",
+        "sha256": "8cdbd4218168bbdcd7e5964fa1874b9e83022cf3fd6b110534b441139139aa4d"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean (202 lines, 6855 bytes): 20 theorems/lemmas, 11 defs/abbrevs, 7 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Reading",
+      "OpaqueDatum",
+      "Regime",
+      "genesis",
+      "Event",
+      "step",
+      "replay",
+      "EventFollows",
+      "contents",
+      "onSide",
+      "Name",
+      "name",
+      "Judgment",
+      "holds",
+      "SideProfile",
+      "sideProfile",
+      "reflectionPermitted",
+      "reflect",
+      "supply_no_op",
+      "step_changes_only_by_place",
+      "genesis_initial_datum",
+      "genesis_placement_nil",
+      "no_observation_at_genesis",
+      "O_name_judgment_at_genesis",
+      "U_no_name_judgment_at_genesis",
+      "contents_genesis",
+      "sides_collapsed_at_genesis_U",
+      "sides_distinct_at_genesis_O",
+      "side_names_distinct",
+      "map_not_not",
+      "reflect_reflect",
+      "reflect_genesis",
+      "reflection_permitted_U",
+      "reflection_not_permitted_O",
+      "reflect_moves_a_mark",
+      "replay_deterministic",
+      "replay_supply_inert",
+      "no_event_follows"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1937,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean\",\n    \"sha256\": \"8cdbd4218168bbdcd7e5964fa1874b9e83022cf3fd6b110534b441139139aa4d\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean\",\n      \"sha256\": \"8cdbd4218168bbdcd7e5964fa1874b9e83022cf3fd6b110534b441139139aa4d\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean (202 lines, 6855 bytes): 20 theorems/lemmas, 11 defs/abbrevs, 7 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Reading\",\n    \"OpaqueDatum\",\n    \"Regime\",\n    \"genesis\",\n    \"Event\",\n    \"step\",\n    \"replay\",\n    \"EventFollows\",\n    \"contents\",\n    \"onSide\",\n    \"Name\",\n    \"name\",\n    \"Judgment\",\n    \"holds\",\n    \"SideProfile\",\n    \"sideProfile\",\n    \"reflectionPermitted\",\n    \"reflect\",\n    \"supply_no_op\",\n    \"step_changes_only_by_place\",\n    \"genesis_initial_datum\",\n    \"genesis_placement_nil\",\n    \"no_observation_at_genesis\",\n    \"O_name_judgment_at_genesis\",\n    \"U_no_name_judgment_at_genesis\",\n    \"contents_genesis\",\n    \"sides_collapsed_at_genesis_U\",\n    \"sides_distinct_at_genesis_O\",\n    \"side_names_distinct\",\n    \"map_not_not\",\n    \"reflect_reflect\",\n    \"reflect_genesis\",\n    \"reflection_permitted_U\",\n    \"reflection_not_permitted_O\",\n    \"reflect_moves_a_mark\",\n    \"replay_deterministic\",\n    \"replay_supply_inert\",\n    \"no_event_follows\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean",
+          "sha256": "8cdbd4218168bbdcd7e5964fa1874b9e83022cf3fd6b110534b441139139aa4d"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean",
+            "sha256": "8cdbd4218168bbdcd7e5964fa1874b9e83022cf3fd6b110534b441139139aa4d"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean (202 lines, 6855 bytes): 20 theorems/lemmas, 11 defs/abbrevs, 7 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Reading",
+          "OpaqueDatum",
+          "Regime",
+          "genesis",
+          "Event",
+          "step",
+          "replay",
+          "EventFollows",
+          "contents",
+          "onSide",
+          "Name",
+          "name",
+          "Judgment",
+          "holds",
+          "SideProfile",
+          "sideProfile",
+          "reflectionPermitted",
+          "reflect",
+          "supply_no_op",
+          "step_changes_only_by_place",
+          "genesis_initial_datum",
+          "genesis_placement_nil",
+          "no_observation_at_genesis",
+          "O_name_judgment_at_genesis",
+          "U_no_name_judgment_at_genesis",
+          "contents_genesis",
+          "sides_collapsed_at_genesis_U",
+          "sides_distinct_at_genesis_O",
+          "side_names_distinct",
+          "map_not_not",
+          "reflect_reflect",
+          "reflect_genesis",
+          "reflection_permitted_U",
+          "reflection_not_permitted_O",
+          "reflect_moves_a_mark",
+          "replay_deterministic",
+          "replay_supply_inert",
+          "no_event_follows"
+        ]
+      },
+      "sha256": "f724468eafd68c7e783942acfb8eaead2f7e59c10e9009e2da651ea6ca24f745"
+    }
+  ],
+  "current_contract": "f724468eafd68c7e783942acfb8eaead2f7e59c10e9009e2da651ea6ca24f745",
+  "current_scoring": "a291e2c6d9b63f26aae50df8e4fbf996040079600213983ad2bec62bb9d626dc",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1051,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean\",\n    \"sha256\": \"8cdbd4218168bbdcd7e5964fa1874b9e83022cf3fd6b110534b441139139aa4d\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean\",\n      \"sha256\": \"8cdbd4218168bbdcd7e5964fa1874b9e83022cf3fd6b110534b441139139aa4d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 11,\n    \"line_count\": 202,\n    \"size_bytes\": 6855,\n    \"sorry_count\": 0,\n    \"struct_count\": 7,\n    \"theorem_count\": 20\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean",
+          "sha256": "8cdbd4218168bbdcd7e5964fa1874b9e83022cf3fd6b110534b441139139aa4d"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/BoundarySeed/Basic.lean",
+            "sha256": "8cdbd4218168bbdcd7e5964fa1874b9e83022cf3fd6b110534b441139139aa4d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 11,
+          "line_count": 202,
+          "size_bytes": 6855,
+          "sorry_count": 0,
+          "struct_count": 7,
+          "theorem_count": 20
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a291e2c6d9b63f26aae50df8e4fbf996040079600213983ad2bec62bb9d626dc"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/quantum_stage6.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/quantum_stage6.rs",
+      "sha256": "749c1ede311af7ebabf5b99c9679540b66b56275aa21d6f560fb371c8c9611f5"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-quantum_stage6.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-14600, DER-14601, DER-14602, and DER-14603. Stage 6 finite checks for inner-separability and `TwoMoves` countermodels (`DER-14600`, retiring `OWE-10304`, `OWE-15`, and `OWE-14` via `NEEDED...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_QUAD_COEFF_BOUND",
+      "MAX_GRID_EVAL_BOUND",
+      "MAX_GAUSS_MAT_DIM",
+      "MAX_SLICE_STATES",
+      "MAX_SLICE_STEPS",
+      "MAX_EXHAUSTIVE_RETRACT_CTXS",
+      "Refused",
+      "ck_add",
+      "ck_sub",
+      "ck_mul",
+      "ck_div",
+      "ck_rem",
+      "ck_shl_usize",
+      "ck_shr_usize",
+      "ck_u32",
+      "ck_u8_from_usize",
+      "ck_usize_from_u8",
+      "ck_i64_from_usize",
+      "ck_usize_from_i64",
+      "ck_i128_from_usize",
+      "ck_i128_from_i64",
+      "ck_i64_from_i128",
+      "ck_usize_from_i128",
+      "ck_add_i64",
+      "ck_sub_i64",
+      "ck_mul_i64",
+      "ck_div_i64",
+      "ck_rem_i64",
+      "ck_neg_i64",
+      "ck_abs_i64",
+      "from",
+      "ck_gcd_i64",
+      "ck_add_i128",
+      "ck_sub_i128",
+      "ck_mul_i128",
+      "ck_div_i128",
+      "ck_rem_i128",
+      "ck_rem_euclid_i128",
+      "ck_neg_i128",
+      "ck_abs_i128",
+      "checked_sym_range_i64",
+      "slice_ref",
+      "slice_copy",
+      "set_slot",
+      "mat_get",
+      "mat_set",
+      "eval",
+      "outer_eval",
+      "four_ac_minus_d_sq",
+      "is_psd",
+      "is_strictly_pd",
+      "has_mlaw",
+      "has_unit_atom",
+      "has_coprime_count",
+      "is_split_diagonal",
+      "is_isotropic_split",
+      "q_coupled_form",
+      "verify_q_coupled_sq_completion",
+      "run_quad_form_729_census",
+      "verify_observation_identity_vs_mixing",
+      "l1_pair_cost",
+      "l1_pair_sq_cost",
+      "pair_add",
+      "pair_neg"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2412,
+      "original_paths": [
+        "code/rust/src/spine/information/quantum_stage6.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/quantum_stage6.rs\",\n    \"sha256\": \"749c1ede311af7ebabf5b99c9679540b66b56275aa21d6f560fb371c8c9611f5\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-quantum_stage6.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-14600, DER-14601, DER-14602, and DER-14603. Stage 6 finite checks for inner-separability and `TwoMoves` countermodels (`DER-14600`, retiring `OWE-10304`, `OWE-15`, and `OWE-14` via `NEEDED...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_QUAD_COEFF_BOUND\",\n    \"MAX_GRID_EVAL_BOUND\",\n    \"MAX_GAUSS_MAT_DIM\",\n    \"MAX_SLICE_STATES\",\n    \"MAX_SLICE_STEPS\",\n    \"MAX_EXHAUSTIVE_RETRACT_CTXS\",\n    \"Refused\",\n    \"ck_add\",\n    \"ck_sub\",\n    \"ck_mul\",\n    \"ck_div\",\n    \"ck_rem\",\n    \"ck_shl_usize\",\n    \"ck_shr_usize\",\n    \"ck_u32\",\n    \"ck_u8_from_usize\",\n    \"ck_usize_from_u8\",\n    \"ck_i64_from_usize\",\n    \"ck_usize_from_i64\",\n    \"ck_i128_from_usize\",\n    \"ck_i128_from_i64\",\n    \"ck_i64_from_i128\",\n    \"ck_usize_from_i128\",\n    \"ck_add_i64\",\n    \"ck_sub_i64\",\n    \"ck_mul_i64\",\n    \"ck_div_i64\",\n    \"ck_rem_i64\",\n    \"ck_neg_i64\",\n    \"ck_abs_i64\",\n    \"from\",\n    \"ck_gcd_i64\",\n    \"ck_add_i128\",\n    \"ck_sub_i128\",\n    \"ck_mul_i128\",\n    \"ck_div_i128\",\n    \"ck_rem_i128\",\n    \"ck_rem_euclid_i128\",\n    \"ck_neg_i128\",\n    \"ck_abs_i128\",\n    \"checked_sym_range_i64\",\n    \"slice_ref\",\n    \"slice_copy\",\n    \"set_slot\",\n    \"mat_get\",\n    \"mat_set\",\n    \"eval\",\n    \"outer_eval\",\n    \"four_ac_minus_d_sq\",\n    \"is_psd\",\n    \"is_strictly_pd\",\n    \"has_mlaw\",\n    \"has_unit_atom\",\n    \"has_coprime_count\",\n    \"is_split_diagonal\",\n    \"is_isotropic_split\",\n    \"q_coupled_form\",\n    \"verify_q_coupled_sq_completion\",\n    \"run_quad_form_729_census\",\n    \"verify_observation_identity_vs_mixing\",\n    \"l1_pair_cost\",\n    \"l1_pair_sq_cost\",\n    \"pair_add\",\n    \"pair_neg\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/quantum_stage6.rs",
+          "sha256": "749c1ede311af7ebabf5b99c9679540b66b56275aa21d6f560fb371c8c9611f5"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-quantum_stage6.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-14600, DER-14601, DER-14602, and DER-14603. Stage 6 finite checks for inner-separability and `TwoMoves` countermodels (`DER-14600`, retiring `OWE-10304`, `OWE-15`, and `OWE-14` via `NEEDED...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_QUAD_COEFF_BOUND",
+          "MAX_GRID_EVAL_BOUND",
+          "MAX_GAUSS_MAT_DIM",
+          "MAX_SLICE_STATES",
+          "MAX_SLICE_STEPS",
+          "MAX_EXHAUSTIVE_RETRACT_CTXS",
+          "Refused",
+          "ck_add",
+          "ck_sub",
+          "ck_mul",
+          "ck_div",
+          "ck_rem",
+          "ck_shl_usize",
+          "ck_shr_usize",
+          "ck_u32",
+          "ck_u8_from_usize",
+          "ck_usize_from_u8",
+          "ck_i64_from_usize",
+          "ck_usize_from_i64",
+          "ck_i128_from_usize",
+          "ck_i128_from_i64",
+          "ck_i64_from_i128",
+          "ck_usize_from_i128",
+          "ck_add_i64",
+          "ck_sub_i64",
+          "ck_mul_i64",
+          "ck_div_i64",
+          "ck_rem_i64",
+          "ck_neg_i64",
+          "ck_abs_i64",
+          "from",
+          "ck_gcd_i64",
+          "ck_add_i128",
+          "ck_sub_i128",
+          "ck_mul_i128",
+          "ck_div_i128",
+          "ck_rem_i128",
+          "ck_rem_euclid_i128",
+          "ck_neg_i128",
+          "ck_abs_i128",
+          "checked_sym_range_i64",
+          "slice_ref",
+          "slice_copy",
+          "set_slot",
+          "mat_get",
+          "mat_set",
+          "eval",
+          "outer_eval",
+          "four_ac_minus_d_sq",
+          "is_psd",
+          "is_strictly_pd",
+          "has_mlaw",
+          "has_unit_atom",
+          "has_coprime_count",
+          "is_split_diagonal",
+          "is_isotropic_split",
+          "q_coupled_form",
+          "verify_q_coupled_sq_completion",
+          "run_quad_form_729_census",
+          "verify_observation_identity_vs_mixing",
+          "l1_pair_cost",
+          "l1_pair_sq_cost",
+          "pair_add",
+          "pair_neg"
+        ]
+      },
+      "sha256": "57ed7fa465903618e3d47bba45e24d86510ab4aee7e8c0b9124f702340b1f0fa"
+    }
+  ],
+  "current_contract": "57ed7fa465903618e3d47bba45e24d86510ab4aee7e8c0b9124f702340b1f0fa",
+  "current_scoring": "1c0081f00b0f5af4cf5c78a4ad5ce34637b62db5168e70e4c56def6773daa937",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1276,
+      "original_paths": [
+        "code/rust/src/spine/information/quantum_stage6.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/quantum_stage6.rs\",\n    \"sha256\": \"749c1ede311af7ebabf5b99c9679540b66b56275aa21d6f560fb371c8c9611f5\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=160, cognitive_upper_bound=650, max_nesting=9 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/quantum_stage6.rs",
+          "sha256": "749c1ede311af7ebabf5b99c9679540b66b56275aa21d6f560fb371c8c9611f5"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=160, cognitive_upper_bound=650, max_nesting=9 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "1c0081f00b0f5af4cf5c78a4ad5ce34637b62db5168e70e4c56def6773daa937"
+    }
+  ]
+}

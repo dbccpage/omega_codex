@@ -1,0 +1,219 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean",
+      "sha256": "53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:Archive:NativeHott:PrimitiveDifference",
+    "symbols": [
+      "CarrierId",
+      "ZeroRelWitness",
+      "FinitePrimitiveDifferenceShell",
+      "FinitePrimitiveDifferenceShell.zeroLawsOk"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean at sha256 53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean",
+        "sha256": "53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f"
+      }
+    ]
+  },
+  "current_contract": "ec076ef585e03379d8a70e51d18848711a0e177bc818b9aa53dfd185e4e8bfdc",
+  "current_scoring": "be80cadc81ad46914c01e23863eeaac6f0503b9c21a3f5d66bb605b3919bc15b",
+  "contract_history": [
+    {
+      "sha256": "4dbd0ea01c62e8ab4b7c71e2ef6f7313b144fa72c1bcdc123a12bd480c6292a8",
+      "bytes": 1429,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/archive/native_hott/PrimitiveDifference.lean",
+          "sha256": "53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:archive:native_hott:PrimitiveDifference",
+        "symbols": [
+          "CarrierId",
+          "ZeroRelWitness",
+          "FinitePrimitiveDifferenceShell",
+          "FinitePrimitiveDifferenceShell.zeroLawsOk"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/archive/native_hott/PrimitiveDifference.lean at sha256 53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/archive/native_hott/PrimitiveDifference.lean",
+            "sha256": "53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/archive/native_hott/PrimitiveDifference.lean\",\n    \"sha256\": \"53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:archive:native_hott:PrimitiveDifference\",\n  \"symbols\": [\n    \"CarrierId\",\n    \"ZeroRelWitness\",\n    \"FinitePrimitiveDifferenceShell\",\n    \"FinitePrimitiveDifferenceShell.zeroLawsOk\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/archive/native_hott/PrimitiveDifference.lean at sha256 53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/archive/native_hott/PrimitiveDifference.lean\",\n      \"sha256\": \"53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/archive/native_hott/PrimitiveDifference.lean"
+      ]
+    },
+    {
+      "sha256": "ec076ef585e03379d8a70e51d18848711a0e177bc818b9aa53dfd185e4e8bfdc",
+      "bytes": 1421,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean",
+          "sha256": "53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:Archive:NativeHott:PrimitiveDifference",
+        "symbols": [
+          "CarrierId",
+          "ZeroRelWitness",
+          "FinitePrimitiveDifferenceShell",
+          "FinitePrimitiveDifferenceShell.zeroLawsOk"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean at sha256 53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean",
+            "sha256": "53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean\",\n    \"sha256\": \"53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:Archive:NativeHott:PrimitiveDifference\",\n  \"symbols\": [\n    \"CarrierId\",\n    \"ZeroRelWitness\",\n    \"FinitePrimitiveDifferenceShell\",\n    \"FinitePrimitiveDifferenceShell.zeroLawsOk\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean at sha256 53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean\",\n      \"sha256\": \"53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "275a6cf8944152867266089415be8c354546081f951d1d3c4beba614ad81d82f",
+      "bytes": 1277,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/archive/native_hott/PrimitiveDifference.lean",
+          "sha256": "53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 31,
+          "size_bytes": 1065,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 4
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/archive/native_hott/PrimitiveDifference.lean",
+            "sha256": "53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/archive/native_hott/PrimitiveDifference.lean\",\n    \"sha256\": \"53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 31,\n    \"size_bytes\": 1065,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 4\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/archive/native_hott/PrimitiveDifference.lean\",\n      \"sha256\": \"53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/archive/native_hott/PrimitiveDifference.lean"
+      ]
+    },
+    {
+      "sha256": "be80cadc81ad46914c01e23863eeaac6f0503b9c21a3f5d66bb605b3919bc15b",
+      "bytes": 1273,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean",
+          "sha256": "53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 31,
+          "size_bytes": 1065,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 4
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean",
+            "sha256": "53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean\",\n    \"sha256\": \"53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 31,\n    \"size_bytes\": 1065,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 4\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean\",\n      \"sha256\": \"53d68c4abdda12b028c3963840e4a8c31aab50a7e5be3c1a338e63e82d0a651f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/Archive/NativeHott/PrimitiveDifference.lean"
+      ]
+    }
+  ]
+}

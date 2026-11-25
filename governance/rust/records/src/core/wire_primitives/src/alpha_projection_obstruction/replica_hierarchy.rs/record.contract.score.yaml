@@ -1,0 +1,218 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/replica_hierarchy.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/replica_hierarchy.rs",
+      "sha256": "a5a4800f91d30b8a3a477a2f7bdee887ae67c1c92b3fe74b649a39cb334ee29b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-alpha_projection_obstruction-replica_hierarchy.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "§4 — the replica-extensive hierarchy RE1–RE5, audited exhaustively on a declared finite exact grid, with the two countermodels: dropping RE3 (the `ℓ²` diagnostic keeps RE5 and breaks additivit...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError_10b0a8a0",
+      "BoundaryResult_10b0a8a0",
+      "SURD_DEPTH",
+      "Surd",
+      "Point",
+      "Gauge",
+      "Diagnostic",
+      "AxiomCounterexample",
+      "ReplicaAxiomAudit",
+      "ReplicaConclusionCertificate",
+      "FiniteDiagnosticFamily",
+      "Samples",
+      "receipt_samples",
+      "default_scalars",
+      "squarefree",
+      "rational",
+      "zero",
+      "sqrt",
+      "term",
+      "is_zero",
+      "as_rational",
+      "add",
+      "sub",
+      "scale",
+      "mul",
+      "sign_at",
+      "sign",
+      "is_nonnegative",
+      "gt",
+      "fmt",
+      "eval",
+      "weighted",
+      "scaled",
+      "all_axioms",
+      "certificate",
+      "new",
+      "evaluate",
+      "all_points",
+      "audit",
+      "audit_re1",
+      "audit_re1_points",
+      "audit_re1_homogeneity",
+      "audit_re1_subadditivity",
+      "audit_re2",
+      "audit_re3",
+      "audit_re3_union",
+      "audit_re3_bipartition",
+      "audit_re4",
+      "audit_re5",
+      "conclusion_certificate",
+      "surds_reduce_and_compare_exactly",
+      "the_unweighted_sum_passes_all_five_and_the_weighted_sum_fails_re5",
+      "the_two_countermodels_break_exactly_one_axiom_each",
+      "the_conclusion_certificate_holds_pointwise_for_the_unweighted_sum"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2340,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/replica_hierarchy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/replica_hierarchy.rs\",\n    \"sha256\": \"a5a4800f91d30b8a3a477a2f7bdee887ae67c1c92b3fe74b649a39cb334ee29b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-alpha_projection_obstruction-replica_hierarchy.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"§4 — the replica-extensive hierarchy RE1–RE5, audited exhaustively on a declared finite exact grid, with the two countermodels: dropping RE3 (the `ℓ²` diagnostic keeps RE5 and breaks additivit...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryError_10b0a8a0\",\n    \"BoundaryResult_10b0a8a0\",\n    \"SURD_DEPTH\",\n    \"Surd\",\n    \"Point\",\n    \"Gauge\",\n    \"Diagnostic\",\n    \"AxiomCounterexample\",\n    \"ReplicaAxiomAudit\",\n    \"ReplicaConclusionCertificate\",\n    \"FiniteDiagnosticFamily\",\n    \"Samples\",\n    \"receipt_samples\",\n    \"default_scalars\",\n    \"squarefree\",\n    \"rational\",\n    \"zero\",\n    \"sqrt\",\n    \"term\",\n    \"is_zero\",\n    \"as_rational\",\n    \"add\",\n    \"sub\",\n    \"scale\",\n    \"mul\",\n    \"sign_at\",\n    \"sign\",\n    \"is_nonnegative\",\n    \"gt\",\n    \"fmt\",\n    \"eval\",\n    \"weighted\",\n    \"scaled\",\n    \"all_axioms\",\n    \"certificate\",\n    \"new\",\n    \"evaluate\",\n    \"all_points\",\n    \"audit\",\n    \"audit_re1\",\n    \"audit_re1_points\",\n    \"audit_re1_homogeneity\",\n    \"audit_re1_subadditivity\",\n    \"audit_re2\",\n    \"audit_re3\",\n    \"audit_re3_union\",\n    \"audit_re3_bipartition\",\n    \"audit_re4\",\n    \"audit_re5\",\n    \"conclusion_certificate\",\n    \"surds_reduce_and_compare_exactly\",\n    \"the_unweighted_sum_passes_all_five_and_the_weighted_sum_fails_re5\",\n    \"the_two_countermodels_break_exactly_one_axiom_each\",\n    \"the_conclusion_certificate_holds_pointwise_for_the_unweighted_sum\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/replica_hierarchy.rs",
+          "sha256": "a5a4800f91d30b8a3a477a2f7bdee887ae67c1c92b3fe74b649a39cb334ee29b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-alpha_projection_obstruction-replica_hierarchy.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "§4 — the replica-extensive hierarchy RE1–RE5, audited exhaustively on a declared finite exact grid, with the two countermodels: dropping RE3 (the `ℓ²` diagnostic keeps RE5 and breaks additivit...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError_10b0a8a0",
+          "BoundaryResult_10b0a8a0",
+          "SURD_DEPTH",
+          "Surd",
+          "Point",
+          "Gauge",
+          "Diagnostic",
+          "AxiomCounterexample",
+          "ReplicaAxiomAudit",
+          "ReplicaConclusionCertificate",
+          "FiniteDiagnosticFamily",
+          "Samples",
+          "receipt_samples",
+          "default_scalars",
+          "squarefree",
+          "rational",
+          "zero",
+          "sqrt",
+          "term",
+          "is_zero",
+          "as_rational",
+          "add",
+          "sub",
+          "scale",
+          "mul",
+          "sign_at",
+          "sign",
+          "is_nonnegative",
+          "gt",
+          "fmt",
+          "eval",
+          "weighted",
+          "scaled",
+          "all_axioms",
+          "certificate",
+          "new",
+          "evaluate",
+          "all_points",
+          "audit",
+          "audit_re1",
+          "audit_re1_points",
+          "audit_re1_homogeneity",
+          "audit_re1_subadditivity",
+          "audit_re2",
+          "audit_re3",
+          "audit_re3_union",
+          "audit_re3_bipartition",
+          "audit_re4",
+          "audit_re5",
+          "conclusion_certificate",
+          "surds_reduce_and_compare_exactly",
+          "the_unweighted_sum_passes_all_five_and_the_weighted_sum_fails_re5",
+          "the_two_countermodels_break_exactly_one_axiom_each",
+          "the_conclusion_certificate_holds_pointwise_for_the_unweighted_sum"
+        ]
+      },
+      "sha256": "fdab17e721d186ec0859241d4e874973de78189121977a5b2b8d3c69186a44f8"
+    }
+  ],
+  "current_contract": "fdab17e721d186ec0859241d4e874973de78189121977a5b2b8d3c69186a44f8",
+  "current_scoring": "7cb0fd2cf646945e18fbc07f4a9236f995e456aedd96dd8cc40b36716c7978c1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1552,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/replica_hierarchy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/replica_hierarchy.rs\",\n    \"sha256\": \"a5a4800f91d30b8a3a477a2f7bdee887ae67c1c92b3fe74b649a39cb334ee29b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=147, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/replica_hierarchy.rs\",\n      \"sha256\": \"a5a4800f91d30b8a3a477a2f7bdee887ae67c1c92b3fe74b649a39cb334ee29b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/replica_hierarchy.rs",
+          "sha256": "a5a4800f91d30b8a3a477a2f7bdee887ae67c1c92b3fe74b649a39cb334ee29b"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=147, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/replica_hierarchy.rs",
+            "sha256": "a5a4800f91d30b8a3a477a2f7bdee887ae67c1c92b3fe74b649a39cb334ee29b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "7cb0fd2cf646945e18fbc07f4a9236f995e456aedd96dd8cc40b36716c7978c1"
+    }
+  ]
+}

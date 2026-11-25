@@ -1,0 +1,136 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/linear_algebra/src/exact_field/congruence.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/linear_algebra/src/exact_field/congruence.rs",
+      "sha256": "3a86d367f1df5f6e410079b480c45642f65044717050ffdbed8b850531fbffed"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:linear_algebra:src:linear_algebra:src:exact_field:congruence.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/linear_algebra/src/exact_field/congruence.rs and live SHA-256 3a86d367f1df5f6e410079b480c45642f65044717050ffdbed8b850531fbffed.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Diagonalisation by congruence of symmetric and Hermitian matrices, with a certificate that replays. For a symmetric `A` (or Hermitian, with the field's involution) the algorithm produces an invertible `S` and a diagonal `D` with `S* A S = D",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CongruenceDiagonalisation",
+      "symmetric_violation",
+      "symmetric_congruence_diagonalisation",
+      "symmetric_congruence_diagonalisation_with_limits",
+      "hermitian_congruence_diagonalisation",
+      "hermitian_congruence_diagonalisation_with_limits",
+      "BoundaryRecorda2d1c8cf",
+      "BoundaryErrora2d1c8cf"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1542,
+      "original_paths": [
+        "code/rust/src/linear_algebra/src/exact_field/congruence.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/linear_algebra/src/exact_field/congruence.rs\",\n    \"sha256\": \"3a86d367f1df5f6e410079b480c45642f65044717050ffdbed8b850531fbffed\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:linear_algebra:src:linear_algebra:src:exact_field:congruence.rs\",\n  \"purpose\": \"Diagonalisation by congruence of symmetric and Hermitian matrices, with a certificate that replays. For a symmetric `A` (or Hermitian, with the field's involution) the algorithm produces an invertible `S` and a diagonal `D` with `S* A S = D\",\n  \"symbols\": [\n    \"CongruenceDiagonalisation\",\n    \"symmetric_violation\",\n    \"symmetric_congruence_diagonalisation\",\n    \"symmetric_congruence_diagonalisation_with_limits\",\n    \"hermitian_congruence_diagonalisation\",\n    \"hermitian_congruence_diagonalisation_with_limits\",\n    \"BoundaryRecorda2d1c8cf\",\n    \"BoundaryErrora2d1c8cf\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/linear_algebra/src/exact_field/congruence.rs and live SHA-256 3a86d367f1df5f6e410079b480c45642f65044717050ffdbed8b850531fbffed.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/linear_algebra/src/exact_field/congruence.rs",
+          "sha256": "3a86d367f1df5f6e410079b480c45642f65044717050ffdbed8b850531fbffed"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:linear_algebra:src:linear_algebra:src:exact_field:congruence.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/linear_algebra/src/exact_field/congruence.rs and live SHA-256 3a86d367f1df5f6e410079b480c45642f65044717050ffdbed8b850531fbffed.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Diagonalisation by congruence of symmetric and Hermitian matrices, with a certificate that replays. For a symmetric `A` (or Hermitian, with the field's involution) the algorithm produces an invertible `S` and a diagonal `D` with `S* A S = D",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CongruenceDiagonalisation",
+          "symmetric_violation",
+          "symmetric_congruence_diagonalisation",
+          "symmetric_congruence_diagonalisation_with_limits",
+          "hermitian_congruence_diagonalisation",
+          "hermitian_congruence_diagonalisation_with_limits",
+          "BoundaryRecorda2d1c8cf",
+          "BoundaryErrora2d1c8cf"
+        ]
+      },
+      "sha256": "632e2ef255af3f3e3189631f4b22403612c29c71c900c5a811a2b718f28636e9"
+    }
+  ],
+  "current_contract": "632e2ef255af3f3e3189631f4b22403612c29c71c900c5a811a2b718f28636e9",
+  "current_scoring": "d9fe11651cb7d402ac2f5a579e963a9f624b6e0f940d5d7097d53b4b8c4fcd75",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1867,
+      "original_paths": [
+        "code/rust/src/linear_algebra/src/exact_field/congruence.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/linear_algebra/src/exact_field/congruence.rs\",\n    \"sha256\": \"3a86d367f1df5f6e410079b480c45642f65044717050ffdbed8b850531fbffed\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:linear_algebra:src:linear_algebra:src:exact_field:congruence.rs, AuthorityEffect=None, and 8 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=14, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=39, max_nesting=3 -> D.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 593,\n    \"file_total_ccn\": 83,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 39,\n    \"max_nesting\": 3,\n    \"method_count\": 45\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/linear_algebra/src/exact_field/congruence.rs\",\n      \"sha256\": \"3a86d367f1df5f6e410079b480c45642f65044717050ffdbed8b850531fbffed\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/linear_algebra/src/exact_field/congruence.rs",
+          "sha256": "3a86d367f1df5f6e410079b480c45642f65044717050ffdbed8b850531fbffed"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:linear_algebra:src:linear_algebra:src:exact_field:congruence.rs, AuthorityEffect=None, and 8 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=14, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=39, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/linear_algebra/src/exact_field/congruence.rs",
+            "sha256": "3a86d367f1df5f6e410079b480c45642f65044717050ffdbed8b850531fbffed"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 39,
+          "file_max_ccn": 9,
+          "file_nloc": 593,
+          "file_total_ccn": 83,
+          "max_nesting": 3,
+          "method_count": 45
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "d9fe11651cb7d402ac2f5a579e963a9f624b6e0f940d5d7097d53b4b8c4fcd75"
+    }
+  ]
+}

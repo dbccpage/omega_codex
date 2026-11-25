@@ -46,11 +46,11 @@
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
     "purpose": "Crate root for the recovered Authorization-Incompleteness replay packet and carrier-candidate validator.",
+    "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report.",
     "role": "source module",
     "schema_id": "tfqm.source-contract.v1",
     "source_sha256": "869a0d7dd7ecfbd3cfc857660794ca4382874b693815a5ac5ad220689bb0059a",
-    "subject": "code/rust/src/auth_incompleteness/lib.rs",
-    "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report."
+    "subject": "code/rust/src/auth_incompleteness/lib.rs"
   },
   "contract_history": [
     {
@@ -209,11 +209,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "Crate root for the recovered Authorization-Incompleteness replay packet and carrier-candidate validator.",
+        "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report.",
         "role": "source module",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "869a0d7dd7ecfbd3cfc857660794ca4382874b693815a5ac5ad220689bb0059a",
-        "subject": "code/rust/src/auth_incompleteness/lib.rs",
-        "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report."
+        "subject": "code/rust/src/auth_incompleteness/lib.rs"
       },
       "sha256": "a7ac84af574ca864ae878eca37a00561a67f3ef7de0d0c6cff67decdb92b56b7"
     }

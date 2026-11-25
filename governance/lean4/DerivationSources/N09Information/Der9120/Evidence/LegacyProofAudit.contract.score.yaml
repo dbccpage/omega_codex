@@ -1,0 +1,388 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean",
+      "sha256": "0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:Der9120:Evidence:LegacyProofAudit",
+    "symbols": [
+      "PrimitiveDifference",
+      "ZeroRel",
+      "zeroRel_refl",
+      "zeroRel_symm",
+      "zeroRel_trans",
+      "zeroRel_equivalence",
+      "zeroSetoid",
+      "ResidualQuotient",
+      "classOf",
+      "classOf_eq_of_zero",
+      "InvariantCongruent",
+      "invariantFactor_requires_congruence",
+      "invariantFactor",
+      "invariantFactor_classOf",
+      "invariantFactor_unique",
+      "invariantFactor_exists_iff_invariantCongruent",
+      "allGreenTriple",
+      "lggrTriple",
+      "sameLocalGreenDiff",
+      "localDashboardPrimitiveDifference",
+      "tripleEvaluatorDefect",
+      "DefectPacket",
+      "sameDiagnosticDashboardDiff",
+      "diagnosticDashboardPrimitiveDifference",
+      "defectPacket",
+      "diagnostic_dashboard_zero_iff_same_local_and_global",
+      "diagnostic_dashboard_refines_local_dashboard",
+      "diagnostic_dashboard_separates_all_green_and_lggr",
+      "defect_packet_invariant_on_diagnostic_dashboard",
+      "defect_packet_factors_through_diagnostic_dashboard_quotient",
+      "E12_diagnostic_dashboard_factors",
+      "localRedGlobalRedTriple",
+      "diagnostic_dashboard_zero_implies_defect_packet_eq",
+      "defect_packet_eq_does_not_imply_diagnostic_dashboard_zero",
+      "same_defect_packet_can_have_different_local_and_global_verdicts",
+      "defect_packet_does_not_determine_local_pass_count",
+      "defect_packet_does_not_determine_global_verdict",
+      "E13_defect_packet_non_sufficiency",
+      "defectPacketWithLocal",
+      "defectPacketWithGlobal",
+      "defect_packet_with_local_eq_iff_diagnostic_dashboard_zero",
+      "defect_packet_with_global_eq_iff_diagnostic_dashboard_zero",
+      "defect_packet_plus_local_determines_global",
+      "defect_packet_plus_global_determines_local",
+      "defect_packet_with_local_factors_through_diagnostic_dashboard",
+      "defect_packet_with_global_factors_through_diagnostic_dashboard",
+      "DefectKind",
+      "defectKind",
+      "defectKindWithLocal",
+      "defectKindWithGlobal",
+      "defect_packet_eq_iff_defect_kind_eq",
+      "defect_kind_with_local_eq_iff_diagnostic_dashboard_zero",
+      "defect_kind_with_global_eq_iff_diagnostic_dashboard_zero",
+      "defect_kind_plus_local_determines_global",
+      "defect_kind_plus_global_determines_local",
+      "defect_kind_with_local_factors_through_diagnostic_dashboard",
+      "defect_kind_with_global_factors_through_diagnostic_dashboard",
+      "three_pairwise_distinct_diagnostic_classes",
+      "bool_dashboard_cannot_be_exact_diagnostic_dashboard",
+      "exact_diagnostic_dashboard_needs_non_bool_key"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean at sha256 0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean",
+        "sha256": "0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c"
+      }
+    ]
+  },
+  "current_contract": "48f6f805cf9ff191e5b07bbc810b6d0f3555557c1c87e72b6e017727cbf3b9c4",
+  "current_scoring": "7919b4ba2aea6f0372ff908caba1bc91bc5c6be6e0a37b7e6fea839121fb0108",
+  "contract_history": [
+    {
+      "sha256": "2d327dfd1318c40bd7afecf0e4c4d700f7e57252c0fd33657062c88caee54bb1",
+      "bytes": 3732,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean",
+          "sha256": "0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:09_information:der_9120:evidence:LegacyProofAudit",
+        "symbols": [
+          "PrimitiveDifference",
+          "ZeroRel",
+          "zeroRel_refl",
+          "zeroRel_symm",
+          "zeroRel_trans",
+          "zeroRel_equivalence",
+          "zeroSetoid",
+          "ResidualQuotient",
+          "classOf",
+          "classOf_eq_of_zero",
+          "InvariantCongruent",
+          "invariantFactor_requires_congruence",
+          "invariantFactor",
+          "invariantFactor_classOf",
+          "invariantFactor_unique",
+          "invariantFactor_exists_iff_invariantCongruent",
+          "allGreenTriple",
+          "lggrTriple",
+          "sameLocalGreenDiff",
+          "localDashboardPrimitiveDifference",
+          "tripleEvaluatorDefect",
+          "DefectPacket",
+          "sameDiagnosticDashboardDiff",
+          "diagnosticDashboardPrimitiveDifference",
+          "defectPacket",
+          "diagnostic_dashboard_zero_iff_same_local_and_global",
+          "diagnostic_dashboard_refines_local_dashboard",
+          "diagnostic_dashboard_separates_all_green_and_lggr",
+          "defect_packet_invariant_on_diagnostic_dashboard",
+          "defect_packet_factors_through_diagnostic_dashboard_quotient",
+          "E12_diagnostic_dashboard_factors",
+          "localRedGlobalRedTriple",
+          "diagnostic_dashboard_zero_implies_defect_packet_eq",
+          "defect_packet_eq_does_not_imply_diagnostic_dashboard_zero",
+          "same_defect_packet_can_have_different_local_and_global_verdicts",
+          "defect_packet_does_not_determine_local_pass_count",
+          "defect_packet_does_not_determine_global_verdict",
+          "E13_defect_packet_non_sufficiency",
+          "defectPacketWithLocal",
+          "defectPacketWithGlobal",
+          "defect_packet_with_local_eq_iff_diagnostic_dashboard_zero",
+          "defect_packet_with_global_eq_iff_diagnostic_dashboard_zero",
+          "defect_packet_plus_local_determines_global",
+          "defect_packet_plus_global_determines_local",
+          "defect_packet_with_local_factors_through_diagnostic_dashboard",
+          "defect_packet_with_global_factors_through_diagnostic_dashboard",
+          "DefectKind",
+          "defectKind",
+          "defectKindWithLocal",
+          "defectKindWithGlobal",
+          "defect_packet_eq_iff_defect_kind_eq",
+          "defect_kind_with_local_eq_iff_diagnostic_dashboard_zero",
+          "defect_kind_with_global_eq_iff_diagnostic_dashboard_zero",
+          "defect_kind_plus_local_determines_global",
+          "defect_kind_plus_global_determines_local",
+          "defect_kind_with_local_factors_through_diagnostic_dashboard",
+          "defect_kind_with_global_factors_through_diagnostic_dashboard",
+          "three_pairwise_distinct_diagnostic_classes",
+          "bool_dashboard_cannot_be_exact_diagnostic_dashboard",
+          "exact_diagnostic_dashboard_needs_non_bool_key",
+          "E16_bool_dashboard_cannot_be_exact"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean at sha256 0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean",
+            "sha256": "0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean\",\n    \"sha256\": \"0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:09_information:der_9120:evidence:LegacyProofAudit\",\n  \"symbols\": [\n    \"PrimitiveDifference\",\n    \"ZeroRel\",\n    \"zeroRel_refl\",\n    \"zeroRel_symm\",\n    \"zeroRel_trans\",\n    \"zeroRel_equivalence\",\n    \"zeroSetoid\",\n    \"ResidualQuotient\",\n    \"classOf\",\n    \"classOf_eq_of_zero\",\n    \"InvariantCongruent\",\n    \"invariantFactor_requires_congruence\",\n    \"invariantFactor\",\n    \"invariantFactor_classOf\",\n    \"invariantFactor_unique\",\n    \"invariantFactor_exists_iff_invariantCongruent\",\n    \"allGreenTriple\",\n    \"lggrTriple\",\n    \"sameLocalGreenDiff\",\n    \"localDashboardPrimitiveDifference\",\n    \"tripleEvaluatorDefect\",\n    \"DefectPacket\",\n    \"sameDiagnosticDashboardDiff\",\n    \"diagnosticDashboardPrimitiveDifference\",\n    \"defectPacket\",\n    \"diagnostic_dashboard_zero_iff_same_local_and_global\",\n    \"diagnostic_dashboard_refines_local_dashboard\",\n    \"diagnostic_dashboard_separates_all_green_and_lggr\",\n    \"defect_packet_invariant_on_diagnostic_dashboard\",\n    \"defect_packet_factors_through_diagnostic_dashboard_quotient\",\n    \"E12_diagnostic_dashboard_factors\",\n    \"localRedGlobalRedTriple\",\n    \"diagnostic_dashboard_zero_implies_defect_packet_eq\",\n    \"defect_packet_eq_does_not_imply_diagnostic_dashboard_zero\",\n    \"same_defect_packet_can_have_different_local_and_global_verdicts\",\n    \"defect_packet_does_not_determine_local_pass_count\",\n    \"defect_packet_does_not_determine_global_verdict\",\n    \"E13_defect_packet_non_sufficiency\",\n    \"defectPacketWithLocal\",\n    \"defectPacketWithGlobal\",\n    \"defect_packet_with_local_eq_iff_diagnostic_dashboard_zero\",\n    \"defect_packet_with_global_eq_iff_diagnostic_dashboard_zero\",\n    \"defect_packet_plus_local_determines_global\",\n    \"defect_packet_plus_global_determines_local\",\n    \"defect_packet_with_local_factors_through_diagnostic_dashboard\",\n    \"defect_packet_with_global_factors_through_diagnostic_dashboard\",\n    \"DefectKind\",\n    \"defectKind\",\n    \"defectKindWithLocal\",\n    \"defectKindWithGlobal\",\n    \"defect_packet_eq_iff_defect_kind_eq\",\n    \"defect_kind_with_local_eq_iff_diagnostic_dashboard_zero\",\n    \"defect_kind_with_global_eq_iff_diagnostic_dashboard_zero\",\n    \"defect_kind_plus_local_determines_global\",\n    \"defect_kind_plus_global_determines_local\",\n    \"defect_kind_with_local_factors_through_diagnostic_dashboard\",\n    \"defect_kind_with_global_factors_through_diagnostic_dashboard\",\n    \"three_pairwise_distinct_diagnostic_classes\",\n    \"bool_dashboard_cannot_be_exact_diagnostic_dashboard\",\n    \"exact_diagnostic_dashboard_needs_non_bool_key\",\n    \"E16_bool_dashboard_cannot_be_exact\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean at sha256 0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean\",\n      \"sha256\": \"0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean"
+      ]
+    },
+    {
+      "sha256": "48f6f805cf9ff191e5b07bbc810b6d0f3555557c1c87e72b6e017727cbf3b9c4",
+      "bytes": 3686,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean",
+          "sha256": "0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:Der9120:Evidence:LegacyProofAudit",
+        "symbols": [
+          "PrimitiveDifference",
+          "ZeroRel",
+          "zeroRel_refl",
+          "zeroRel_symm",
+          "zeroRel_trans",
+          "zeroRel_equivalence",
+          "zeroSetoid",
+          "ResidualQuotient",
+          "classOf",
+          "classOf_eq_of_zero",
+          "InvariantCongruent",
+          "invariantFactor_requires_congruence",
+          "invariantFactor",
+          "invariantFactor_classOf",
+          "invariantFactor_unique",
+          "invariantFactor_exists_iff_invariantCongruent",
+          "allGreenTriple",
+          "lggrTriple",
+          "sameLocalGreenDiff",
+          "localDashboardPrimitiveDifference",
+          "tripleEvaluatorDefect",
+          "DefectPacket",
+          "sameDiagnosticDashboardDiff",
+          "diagnosticDashboardPrimitiveDifference",
+          "defectPacket",
+          "diagnostic_dashboard_zero_iff_same_local_and_global",
+          "diagnostic_dashboard_refines_local_dashboard",
+          "diagnostic_dashboard_separates_all_green_and_lggr",
+          "defect_packet_invariant_on_diagnostic_dashboard",
+          "defect_packet_factors_through_diagnostic_dashboard_quotient",
+          "E12_diagnostic_dashboard_factors",
+          "localRedGlobalRedTriple",
+          "diagnostic_dashboard_zero_implies_defect_packet_eq",
+          "defect_packet_eq_does_not_imply_diagnostic_dashboard_zero",
+          "same_defect_packet_can_have_different_local_and_global_verdicts",
+          "defect_packet_does_not_determine_local_pass_count",
+          "defect_packet_does_not_determine_global_verdict",
+          "E13_defect_packet_non_sufficiency",
+          "defectPacketWithLocal",
+          "defectPacketWithGlobal",
+          "defect_packet_with_local_eq_iff_diagnostic_dashboard_zero",
+          "defect_packet_with_global_eq_iff_diagnostic_dashboard_zero",
+          "defect_packet_plus_local_determines_global",
+          "defect_packet_plus_global_determines_local",
+          "defect_packet_with_local_factors_through_diagnostic_dashboard",
+          "defect_packet_with_global_factors_through_diagnostic_dashboard",
+          "DefectKind",
+          "defectKind",
+          "defectKindWithLocal",
+          "defectKindWithGlobal",
+          "defect_packet_eq_iff_defect_kind_eq",
+          "defect_kind_with_local_eq_iff_diagnostic_dashboard_zero",
+          "defect_kind_with_global_eq_iff_diagnostic_dashboard_zero",
+          "defect_kind_plus_local_determines_global",
+          "defect_kind_plus_global_determines_local",
+          "defect_kind_with_local_factors_through_diagnostic_dashboard",
+          "defect_kind_with_global_factors_through_diagnostic_dashboard",
+          "three_pairwise_distinct_diagnostic_classes",
+          "bool_dashboard_cannot_be_exact_diagnostic_dashboard",
+          "exact_diagnostic_dashboard_needs_non_bool_key"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean at sha256 0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean",
+            "sha256": "0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean\",\n    \"sha256\": \"0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N09Information:Der9120:Evidence:LegacyProofAudit\",\n  \"symbols\": [\n    \"PrimitiveDifference\",\n    \"ZeroRel\",\n    \"zeroRel_refl\",\n    \"zeroRel_symm\",\n    \"zeroRel_trans\",\n    \"zeroRel_equivalence\",\n    \"zeroSetoid\",\n    \"ResidualQuotient\",\n    \"classOf\",\n    \"classOf_eq_of_zero\",\n    \"InvariantCongruent\",\n    \"invariantFactor_requires_congruence\",\n    \"invariantFactor\",\n    \"invariantFactor_classOf\",\n    \"invariantFactor_unique\",\n    \"invariantFactor_exists_iff_invariantCongruent\",\n    \"allGreenTriple\",\n    \"lggrTriple\",\n    \"sameLocalGreenDiff\",\n    \"localDashboardPrimitiveDifference\",\n    \"tripleEvaluatorDefect\",\n    \"DefectPacket\",\n    \"sameDiagnosticDashboardDiff\",\n    \"diagnosticDashboardPrimitiveDifference\",\n    \"defectPacket\",\n    \"diagnostic_dashboard_zero_iff_same_local_and_global\",\n    \"diagnostic_dashboard_refines_local_dashboard\",\n    \"diagnostic_dashboard_separates_all_green_and_lggr\",\n    \"defect_packet_invariant_on_diagnostic_dashboard\",\n    \"defect_packet_factors_through_diagnostic_dashboard_quotient\",\n    \"E12_diagnostic_dashboard_factors\",\n    \"localRedGlobalRedTriple\",\n    \"diagnostic_dashboard_zero_implies_defect_packet_eq\",\n    \"defect_packet_eq_does_not_imply_diagnostic_dashboard_zero\",\n    \"same_defect_packet_can_have_different_local_and_global_verdicts\",\n    \"defect_packet_does_not_determine_local_pass_count\",\n    \"defect_packet_does_not_determine_global_verdict\",\n    \"E13_defect_packet_non_sufficiency\",\n    \"defectPacketWithLocal\",\n    \"defectPacketWithGlobal\",\n    \"defect_packet_with_local_eq_iff_diagnostic_dashboard_zero\",\n    \"defect_packet_with_global_eq_iff_diagnostic_dashboard_zero\",\n    \"defect_packet_plus_local_determines_global\",\n    \"defect_packet_plus_global_determines_local\",\n    \"defect_packet_with_local_factors_through_diagnostic_dashboard\",\n    \"defect_packet_with_global_factors_through_diagnostic_dashboard\",\n    \"DefectKind\",\n    \"defectKind\",\n    \"defectKindWithLocal\",\n    \"defectKindWithGlobal\",\n    \"defect_packet_eq_iff_defect_kind_eq\",\n    \"defect_kind_with_local_eq_iff_diagnostic_dashboard_zero\",\n    \"defect_kind_with_global_eq_iff_diagnostic_dashboard_zero\",\n    \"defect_kind_plus_local_determines_global\",\n    \"defect_kind_plus_global_determines_local\",\n    \"defect_kind_with_local_factors_through_diagnostic_dashboard\",\n    \"defect_kind_with_global_factors_through_diagnostic_dashboard\",\n    \"three_pairwise_distinct_diagnostic_classes\",\n    \"bool_dashboard_cannot_be_exact_diagnostic_dashboard\",\n    \"exact_diagnostic_dashboard_needs_non_bool_key\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean at sha256 0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean\",\n      \"sha256\": \"0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "cb190544c94523129f8bdee091446a4850e07939a5f8ac5f86db85e5af90d927",
+      "bytes": 1241,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean",
+          "sha256": "0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 713,
+          "size_bytes": 23696,
+          "theorem_count": 38,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 61
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean",
+            "sha256": "0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean\",\n    \"sha256\": \"0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 713,\n    \"size_bytes\": 23696,\n    \"theorem_count\": 38,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 61\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean\",\n      \"sha256\": \"0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean"
+      ]
+    },
+    {
+      "sha256": "7919b4ba2aea6f0372ff908caba1bc91bc5c6be6e0a37b7e6fea839121fb0108",
+      "bytes": 1239,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean",
+          "sha256": "0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 713,
+          "size_bytes": 23696,
+          "theorem_count": 38,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 61
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean",
+            "sha256": "0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean\",\n    \"sha256\": \"0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 713,\n    \"size_bytes\": 23696,\n    \"theorem_count\": 38,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 61\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean\",\n      \"sha256\": \"0c2a686fd07c3daf443602f107a90ed23bbdbf9726c8a00eb30e0114c41e0c5c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N09Information/Der9120/Evidence/LegacyProofAudit.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/path_action.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/path_action.rs",
+      "sha256": "f60a6090f7301efdeefc4d1c8e5ebebd1a0915cb1836bac620d20739c4e6e3a8"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-path_action.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-343. Pairing, additive action and phase on finite paths. Lean module mirrored on finite instances: `WitnessedDifference.PathAction` (`lean4/WitnessedDifference/PathAction.lean`): `push`, `...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "is_relabel",
+      "push",
+      "pull",
+      "action",
+      "PhaseCarrier",
+      "Gauss",
+      "Turn",
+      "pow",
+      "path_phase",
+      "has_square_weights",
+      "path_weights",
+      "one",
+      "checked_mul",
+      "new",
+      "graph",
+      "maps",
+      "complete_tables",
+      "pairing_invariant_all_relations_and_maps",
+      "path_total",
+      "unmoved_value_changes_and_total_kept",
+      "action_adds_and_is_fixed_by_its_steps",
+      "action_tells_paths_apart",
+      "phase_laws",
+      "phase_is_the_unit_phase_to_the_action",
+      "path_action_refuses_invalid_input_and_overflow",
+      "sign_and_the_integers"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1661,
+      "original_paths": [
+        "code/rust/src/spine/succession/path_action.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/path_action.rs\",\n    \"sha256\": \"f60a6090f7301efdeefc4d1c8e5ebebd1a0915cb1836bac620d20739c4e6e3a8\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-path_action.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-343. Pairing, additive action and phase on finite paths. Lean module mirrored on finite instances: `WitnessedDifference.PathAction` (`lean4/WitnessedDifference/PathAction.lean`): `push`, `...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"is_relabel\",\n    \"push\",\n    \"pull\",\n    \"action\",\n    \"PhaseCarrier\",\n    \"Gauss\",\n    \"Turn\",\n    \"pow\",\n    \"path_phase\",\n    \"has_square_weights\",\n    \"path_weights\",\n    \"one\",\n    \"checked_mul\",\n    \"new\",\n    \"graph\",\n    \"maps\",\n    \"complete_tables\",\n    \"pairing_invariant_all_relations_and_maps\",\n    \"path_total\",\n    \"unmoved_value_changes_and_total_kept\",\n    \"action_adds_and_is_fixed_by_its_steps\",\n    \"action_tells_paths_apart\",\n    \"phase_laws\",\n    \"phase_is_the_unit_phase_to_the_action\",\n    \"path_action_refuses_invalid_input_and_overflow\",\n    \"sign_and_the_integers\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/path_action.rs",
+          "sha256": "f60a6090f7301efdeefc4d1c8e5ebebd1a0915cb1836bac620d20739c4e6e3a8"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-path_action.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-343. Pairing, additive action and phase on finite paths. Lean module mirrored on finite instances: `WitnessedDifference.PathAction` (`lean4/WitnessedDifference/PathAction.lean`): `push`, `...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "is_relabel",
+          "push",
+          "pull",
+          "action",
+          "PhaseCarrier",
+          "Gauss",
+          "Turn",
+          "pow",
+          "path_phase",
+          "has_square_weights",
+          "path_weights",
+          "one",
+          "checked_mul",
+          "new",
+          "graph",
+          "maps",
+          "complete_tables",
+          "pairing_invariant_all_relations_and_maps",
+          "path_total",
+          "unmoved_value_changes_and_total_kept",
+          "action_adds_and_is_fixed_by_its_steps",
+          "action_tells_paths_apart",
+          "phase_laws",
+          "phase_is_the_unit_phase_to_the_action",
+          "path_action_refuses_invalid_input_and_overflow",
+          "sign_and_the_integers"
+        ]
+      },
+      "sha256": "e992f3ba649a86c9ee7628e80597f649373b6a09337ba15e0bc640e92d28fe79"
+    }
+  ],
+  "current_contract": "e992f3ba649a86c9ee7628e80597f649373b6a09337ba15e0bc640e92d28fe79",
+  "current_scoring": "26a356d533b5c3d353cc7300886790922ce787718060a6459b844bebe9fc38cf",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1490,
+      "original_paths": [
+        "code/rust/src/spine/succession/path_action.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/path_action.rs\",\n    \"sha256\": \"f60a6090f7301efdeefc4d1c8e5ebebd1a0915cb1836bac620d20739c4e6e3a8\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=7 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=27, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/path_action.rs\",\n      \"sha256\": \"f60a6090f7301efdeefc4d1c8e5ebebd1a0915cb1836bac620d20739c4e6e3a8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/path_action.rs",
+          "sha256": "f60a6090f7301efdeefc4d1c8e5ebebd1a0915cb1836bac620d20739c4e6e3a8"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=7 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=27, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/path_action.rs",
+            "sha256": "f60a6090f7301efdeefc4d1c8e5ebebd1a0915cb1836bac620d20739c4e6e3a8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "26a356d533b5c3d353cc7300886790922ce787718060a6459b844bebe9fc38cf"
+    }
+  ]
+}

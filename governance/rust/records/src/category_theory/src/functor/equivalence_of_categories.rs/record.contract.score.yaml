@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/category_theory/src/functor/equivalence_of_categories.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/category_theory/src/functor/equivalence_of_categories.rs",
+      "sha256": "d7ee55b203a9acb34e69c967546841be36af441dba963dd1363c9692e7d16799"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:functor:equivalence_of_categories.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/category_theory/src/functor/equivalence_of_categories.rs and live SHA-256 d7ee55b203a9acb34e69c967546841be36af441dba963dd1363c9692e7d16799.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "equivalence_of_categories shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen. Equivalence C ≃ D via functors + unit/counit refs — shape only, not a proof.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "EquivalenceOfCategories",
+      "BoundaryRecord7cb1d7a1",
+      "BoundaryError7cb1d7a1",
+      "BijectionError",
+      "FiniteBijection"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1351,
+      "original_paths": [
+        "code/rust/src/category_theory/src/functor/equivalence_of_categories.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/functor/equivalence_of_categories.rs\",\n    \"sha256\": \"d7ee55b203a9acb34e69c967546841be36af441dba963dd1363c9692e7d16799\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_category_theory:src:category_theory:src:functor:equivalence_of_categories.rs\",\n  \"purpose\": \"equivalence_of_categories shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen. Equivalence C ≃ D via functors + unit/counit refs — shape only, not a proof.\",\n  \"symbols\": [\n    \"EquivalenceOfCategories\",\n    \"BoundaryRecord7cb1d7a1\",\n    \"BoundaryError7cb1d7a1\",\n    \"BijectionError\",\n    \"FiniteBijection\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/category_theory/src/functor/equivalence_of_categories.rs and live SHA-256 d7ee55b203a9acb34e69c967546841be36af441dba963dd1363c9692e7d16799.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/functor/equivalence_of_categories.rs",
+          "sha256": "d7ee55b203a9acb34e69c967546841be36af441dba963dd1363c9692e7d16799"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:functor:equivalence_of_categories.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/category_theory/src/functor/equivalence_of_categories.rs and live SHA-256 d7ee55b203a9acb34e69c967546841be36af441dba963dd1363c9692e7d16799.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "equivalence_of_categories shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen. Equivalence C ≃ D via functors + unit/counit refs — shape only, not a proof.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "EquivalenceOfCategories",
+          "BoundaryRecord7cb1d7a1",
+          "BoundaryError7cb1d7a1",
+          "BijectionError",
+          "FiniteBijection"
+        ]
+      },
+      "sha256": "589b8ee9ad7ce3f30d71df9d532ca477a4ab18935290c7cb8ee0dbb1dcba1ab4"
+    }
+  ],
+  "current_contract": "589b8ee9ad7ce3f30d71df9d532ca477a4ab18935290c7cb8ee0dbb1dcba1ab4",
+  "current_scoring": "b6d7e257d1499249d93658f76bfa6ee249b3076f5d2d26ba6d417cc1cbe0c2e9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1910,
+      "original_paths": [
+        "code/rust/src/category_theory/src/functor/equivalence_of_categories.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/functor/equivalence_of_categories.rs\",\n    \"sha256\": \"d7ee55b203a9acb34e69c967546841be36af441dba963dd1363c9692e7d16799\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:functor:equivalence_of_categories.rs, AuthorityEffect=None, and 5 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=6, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=18, max_nesting=2 -> B.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 230,\n    \"file_total_ccn\": 38,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 18,\n    \"max_nesting\": 2,\n    \"method_count\": 21\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/category_theory/src/functor/equivalence_of_categories.rs\",\n      \"sha256\": \"d7ee55b203a9acb34e69c967546841be36af441dba963dd1363c9692e7d16799\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/functor/equivalence_of_categories.rs",
+          "sha256": "d7ee55b203a9acb34e69c967546841be36af441dba963dd1363c9692e7d16799"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:functor:equivalence_of_categories.rs, AuthorityEffect=None, and 5 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=6, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=18, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/category_theory/src/functor/equivalence_of_categories.rs",
+            "sha256": "d7ee55b203a9acb34e69c967546841be36af441dba963dd1363c9692e7d16799"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 18,
+          "file_max_ccn": 9,
+          "file_nloc": 230,
+          "file_total_ccn": 38,
+          "max_nesting": 2,
+          "method_count": 21
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "b6d7e257d1499249d93658f76bfa6ee249b3076f5d2d26ba6d417cc1cbe0c2e9"
+    }
+  ]
+}

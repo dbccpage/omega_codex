@@ -1,0 +1,220 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/covering_edge_descent.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/covering_edge_descent.rs",
+      "sha256": "9f87c61ce61df2e2500ae4d3ff8aee989a96a6e1820d96a705e01325d8a4162b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-covering_edge_descent.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module covering_edge_descent.rs in crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ExactMatrix",
+      "CoveringEdgeDiagramCED",
+      "CurvatureOperatorCED",
+      "SectionCED",
+      "CochainComplexCED",
+      "OperatorCochainCED",
+      "AdditiveNormalFormCED",
+      "evaluate_ddc_diamond_commutator",
+      "DistinctionCollapseLedgerCED",
+      "Cyc8Matrix2x2",
+      "compute_wilson_triangle_holonomy",
+      "verify_tetrahedral_bianchi",
+      "BoundaryRecord0989c5da",
+      "BoundaryError0989c5da",
+      "checked_invariant_0989c5da",
+      "zero",
+      "eye",
+      "from_i64",
+      "col_vector",
+      "from_basic_matrix",
+      "as_basic_matrix",
+      "into_basic_matrix",
+      "add",
+      "sub",
+      "mul",
+      "transpose",
+      "is_zero",
+      "deref",
+      "from",
+      "new",
+      "get_restriction",
+      "check_diamond_path_independence",
+      "compose_saturated_chain",
+      "build_path_a_completion",
+      "compute_curvature",
+      "is_flat",
+      "d0",
+      "d1",
+      "verify_theorem_3_2",
+      "evaluate_d2_boundary",
+      "evaluate_operator_delta2_k",
+      "verify_four_term_comparison",
+      "evaluate_curved_derivation",
+      "decompose",
+      "verify_covering_leg_curvature",
+      "record_collapse",
+      "dagger",
+      "is_identity",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2248,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/covering_edge_descent.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/covering_edge_descent.rs\",\n    \"sha256\": \"9f87c61ce61df2e2500ae4d3ff8aee989a96a6e1820d96a705e01325d8a4162b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-covering_edge_descent.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module covering_edge_descent.rs in crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ExactMatrix\",\n    \"CoveringEdgeDiagramCED\",\n    \"CurvatureOperatorCED\",\n    \"SectionCED\",\n    \"CochainComplexCED\",\n    \"OperatorCochainCED\",\n    \"AdditiveNormalFormCED\",\n    \"evaluate_ddc_diamond_commutator\",\n    \"DistinctionCollapseLedgerCED\",\n    \"Cyc8Matrix2x2\",\n    \"compute_wilson_triangle_holonomy\",\n    \"verify_tetrahedral_bianchi\",\n    \"BoundaryRecord0989c5da\",\n    \"BoundaryError0989c5da\",\n    \"checked_invariant_0989c5da\",\n    \"zero\",\n    \"eye\",\n    \"from_i64\",\n    \"col_vector\",\n    \"from_basic_matrix\",\n    \"as_basic_matrix\",\n    \"into_basic_matrix\",\n    \"add\",\n    \"sub\",\n    \"mul\",\n    \"transpose\",\n    \"is_zero\",\n    \"deref\",\n    \"from\",\n    \"new\",\n    \"get_restriction\",\n    \"check_diamond_path_independence\",\n    \"compose_saturated_chain\",\n    \"build_path_a_completion\",\n    \"compute_curvature\",\n    \"is_flat\",\n    \"d0\",\n    \"d1\",\n    \"verify_theorem_3_2\",\n    \"evaluate_d2_boundary\",\n    \"evaluate_operator_delta2_k\",\n    \"verify_four_term_comparison\",\n    \"evaluate_curved_derivation\",\n    \"decompose\",\n    \"verify_covering_leg_curvature\",\n    \"record_collapse\",\n    \"dagger\",\n    \"is_identity\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/covering_edge_descent.rs",
+          "sha256": "9f87c61ce61df2e2500ae4d3ff8aee989a96a6e1820d96a705e01325d8a4162b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-covering_edge_descent.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module covering_edge_descent.rs in crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ExactMatrix",
+          "CoveringEdgeDiagramCED",
+          "CurvatureOperatorCED",
+          "SectionCED",
+          "CochainComplexCED",
+          "OperatorCochainCED",
+          "AdditiveNormalFormCED",
+          "evaluate_ddc_diamond_commutator",
+          "DistinctionCollapseLedgerCED",
+          "Cyc8Matrix2x2",
+          "compute_wilson_triangle_holonomy",
+          "verify_tetrahedral_bianchi",
+          "BoundaryRecord0989c5da",
+          "BoundaryError0989c5da",
+          "checked_invariant_0989c5da",
+          "zero",
+          "eye",
+          "from_i64",
+          "col_vector",
+          "from_basic_matrix",
+          "as_basic_matrix",
+          "into_basic_matrix",
+          "add",
+          "sub",
+          "mul",
+          "transpose",
+          "is_zero",
+          "deref",
+          "from",
+          "new",
+          "get_restriction",
+          "check_diamond_path_independence",
+          "compose_saturated_chain",
+          "build_path_a_completion",
+          "compute_curvature",
+          "is_flat",
+          "d0",
+          "d1",
+          "verify_theorem_3_2",
+          "evaluate_d2_boundary",
+          "evaluate_operator_delta2_k",
+          "verify_four_term_comparison",
+          "evaluate_curved_derivation",
+          "decompose",
+          "verify_covering_leg_curvature",
+          "record_collapse",
+          "dagger",
+          "is_identity",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "7ed8408e2a6a237939af89bfdf002aa43cf2fb9e3624e4af606b2aaf1ef0f7ba"
+    }
+  ],
+  "current_contract": "7ed8408e2a6a237939af89bfdf002aa43cf2fb9e3624e4af606b2aaf1ef0f7ba",
+  "current_scoring": "399c75ecf95d8315c9a8931d6b9c4a08ff2f63d944269f197394d63bb7e24ba8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1494,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/covering_edge_descent.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/covering_edge_descent.rs\",\n    \"sha256\": \"9f87c61ce61df2e2500ae4d3ff8aee989a96a6e1820d96a705e01325d8a4162b\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=41, max_nesting=2 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/covering_edge_descent.rs\",\n      \"sha256\": \"9f87c61ce61df2e2500ae4d3ff8aee989a96a6e1820d96a705e01325d8a4162b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/covering_edge_descent.rs",
+          "sha256": "9f87c61ce61df2e2500ae4d3ff8aee989a96a6e1820d96a705e01325d8a4162b"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=41, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/covering_edge_descent.rs",
+            "sha256": "9f87c61ce61df2e2500ae4d3ff8aee989a96a6e1820d96a705e01325d8a4162b"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "399c75ecf95d8315c9a8931d6b9c4a08ff2f63d944269f197394d63bb7e24ba8"
+    }
+  ]
+}

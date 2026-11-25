@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/SignedGraphBalance.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/SignedGraphBalance.lean",
+      "sha256": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SignedGraphBalance.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/SignedGraphBalance.lean",
+        "sha256": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/SignedGraphBalance.lean (561 lines, 24141 bytes): 43 theorems/lemmas, 25 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Edge",
+      "Step",
+      "Step.src",
+      "Step.dst",
+      "Step.flip",
+      "walkB",
+      "parity",
+      "revW",
+      "OnGraph",
+      "Gauge",
+      "EvenClosed",
+      "Occurs",
+      "RootPaths",
+      "flip_src",
+      "flip_dst",
+      "walkB_append",
+      "walkB_revW",
+      "onGraph_revW",
+      "parity_append",
+      "parity_revW",
+      "bx1",
+      "bx2",
+      "gauge_walk_parity",
+      "even_of_gauge",
+      "loop",
+      "edge_loop",
+      "gauge_or_odd_closed_walk",
+      "gauge_of_even_closed",
+      "gauge_iff_even_closed",
+      "odd_closed_walk_no_gauge",
+      "selfLoop",
+      "odd_self_loop_no_gauge",
+      "triOdd",
+      "odd_triangle_no_gauge",
+      "triRunning",
+      "running_example_gauge",
+      "twoLoops",
+      "disconnected_roots_fixture",
+      "loops_walk_stays",
+      "single_root_never",
+      "sufficiency_needs_paths_fixture",
+      "xorAll",
+      "pfx",
+      "pfx_zero",
+      "pfx_succ",
+      "pfx_length",
+      "cycle_telescope",
+      "cycle_prefix_assignment",
+      "cycle_parity_iff",
+      "cycleEdges",
+      "gauge_cycleEdges_iff",
+      "cycle_gauge_iff_xor",
+      "cycle_three_odd_no_assignment",
+      "cycle_one_odd_no_assignment",
+      "cycle_three_even_prefix",
+      "b2n",
+      "resWt",
+      "allSpins",
+      "tri_residual_ge_one",
+      "tri_residual_attained",
+      "tri_residual_weight_one_or_three",
+      "tri_minimiser_count",
+      "tri_minimiser_not_unique",
+      "tfiOff"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2400,
+      "original_paths": [
+        "lean4/WitnessedDifference/SignedGraphBalance.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/SignedGraphBalance.lean\",\n    \"sha256\": \"97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/SignedGraphBalance.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/SignedGraphBalance.lean\",\n      \"sha256\": \"97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/SignedGraphBalance.lean (561 lines, 24141 bytes): 43 theorems/lemmas, 25 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Edge\",\n    \"Step\",\n    \"Step.src\",\n    \"Step.dst\",\n    \"Step.flip\",\n    \"walkB\",\n    \"parity\",\n    \"revW\",\n    \"OnGraph\",\n    \"Gauge\",\n    \"EvenClosed\",\n    \"Occurs\",\n    \"RootPaths\",\n    \"flip_src\",\n    \"flip_dst\",\n    \"walkB_append\",\n    \"walkB_revW\",\n    \"onGraph_revW\",\n    \"parity_append\",\n    \"parity_revW\",\n    \"bx1\",\n    \"bx2\",\n    \"gauge_walk_parity\",\n    \"even_of_gauge\",\n    \"loop\",\n    \"edge_loop\",\n    \"gauge_or_odd_closed_walk\",\n    \"gauge_of_even_closed\",\n    \"gauge_iff_even_closed\",\n    \"odd_closed_walk_no_gauge\",\n    \"selfLoop\",\n    \"odd_self_loop_no_gauge\",\n    \"triOdd\",\n    \"odd_triangle_no_gauge\",\n    \"triRunning\",\n    \"running_example_gauge\",\n    \"twoLoops\",\n    \"disconnected_roots_fixture\",\n    \"loops_walk_stays\",\n    \"single_root_never\",\n    \"sufficiency_needs_paths_fixture\",\n    \"xorAll\",\n    \"pfx\",\n    \"pfx_zero\",\n    \"pfx_succ\",\n    \"pfx_length\",\n    \"cycle_telescope\",\n    \"cycle_prefix_assignment\",\n    \"cycle_parity_iff\",\n    \"cycleEdges\",\n    \"gauge_cycleEdges_iff\",\n    \"cycle_gauge_iff_xor\",\n    \"cycle_three_odd_no_assignment\",\n    \"cycle_one_odd_no_assignment\",\n    \"cycle_three_even_prefix\",\n    \"b2n\",\n    \"resWt\",\n    \"allSpins\",\n    \"tri_residual_ge_one\",\n    \"tri_residual_attained\",\n    \"tri_residual_weight_one_or_three\",\n    \"tri_minimiser_count\",\n    \"tri_minimiser_not_unique\",\n    \"tfiOff\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/SignedGraphBalance.lean",
+          "sha256": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/SignedGraphBalance.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/SignedGraphBalance.lean",
+            "sha256": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/SignedGraphBalance.lean (561 lines, 24141 bytes): 43 theorems/lemmas, 25 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Edge",
+          "Step",
+          "Step.src",
+          "Step.dst",
+          "Step.flip",
+          "walkB",
+          "parity",
+          "revW",
+          "OnGraph",
+          "Gauge",
+          "EvenClosed",
+          "Occurs",
+          "RootPaths",
+          "flip_src",
+          "flip_dst",
+          "walkB_append",
+          "walkB_revW",
+          "onGraph_revW",
+          "parity_append",
+          "parity_revW",
+          "bx1",
+          "bx2",
+          "gauge_walk_parity",
+          "even_of_gauge",
+          "loop",
+          "edge_loop",
+          "gauge_or_odd_closed_walk",
+          "gauge_of_even_closed",
+          "gauge_iff_even_closed",
+          "odd_closed_walk_no_gauge",
+          "selfLoop",
+          "odd_self_loop_no_gauge",
+          "triOdd",
+          "odd_triangle_no_gauge",
+          "triRunning",
+          "running_example_gauge",
+          "twoLoops",
+          "disconnected_roots_fixture",
+          "loops_walk_stays",
+          "single_root_never",
+          "sufficiency_needs_paths_fixture",
+          "xorAll",
+          "pfx",
+          "pfx_zero",
+          "pfx_succ",
+          "pfx_length",
+          "cycle_telescope",
+          "cycle_prefix_assignment",
+          "cycle_parity_iff",
+          "cycleEdges",
+          "gauge_cycleEdges_iff",
+          "cycle_gauge_iff_xor",
+          "cycle_three_odd_no_assignment",
+          "cycle_one_odd_no_assignment",
+          "cycle_three_even_prefix",
+          "b2n",
+          "resWt",
+          "allSpins",
+          "tri_residual_ge_one",
+          "tri_residual_attained",
+          "tri_residual_weight_one_or_three",
+          "tri_minimiser_count",
+          "tri_minimiser_not_unique",
+          "tfiOff"
+        ]
+      },
+      "sha256": "c9414b6f4ef2a008389e4c2971770b63a05455f9b8f03708199a45dd1c7da96f"
+    }
+  ],
+  "current_contract": "c9414b6f4ef2a008389e4c2971770b63a05455f9b8f03708199a45dd1c7da96f",
+  "current_scoring": "2095fc4c01b7e75fbac65be1c8c1bdc5c14196bd374fe6d02de677b5442cf7b5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1038,
+      "original_paths": [
+        "lean4/WitnessedDifference/SignedGraphBalance.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/SignedGraphBalance.lean\",\n    \"sha256\": \"97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/SignedGraphBalance.lean\",\n      \"sha256\": \"97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 25,\n    \"line_count\": 561,\n    \"size_bytes\": 24141,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 43\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/SignedGraphBalance.lean",
+          "sha256": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/SignedGraphBalance.lean",
+            "sha256": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 25,
+          "line_count": 561,
+          "size_bytes": 24141,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 43
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2095fc4c01b7e75fbac65be1c8c1bdc5c14196bd374fe6d02de677b5442cf7b5"
+    }
+  ]
+}

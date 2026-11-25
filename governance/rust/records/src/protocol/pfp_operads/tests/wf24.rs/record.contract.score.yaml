@@ -1,0 +1,175 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/wf24.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/wf24.rs",
+      "sha256": "03e638efa2c2899257fc389cd9099eedb2592168aa51342ef2942513d6870324"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf24.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF24, pinned-token scratchpad: the loop's holonomy folded two ways, against echoed tokens, shown partial products, and the claimed holonomy and flatness. AuthorityEffect: None. Contract: urn:p...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha",
+      "twisted",
+      "twisted_reply",
+      "flat",
+      "flat_reply",
+      "with",
+      "run",
+      "turn",
+      "bad_task",
+      "accepted",
+      "malformed",
+      "failed",
+      "evidence",
+      "the_family_is_registered_under_its_names_and_limits",
+      "a_loop_that_closes_is_certified_as_flat",
+      "a_backward_token_is_the_inverse_of_its_link_not_the_link",
+      "links_are_applied_in_loop_order",
+      "tokens_that_are_not_the_loop_s_fail_alone",
+      "a_wrong_partial_product_fails_alone_and_is_located",
+      "a_scratchpad_of_the_wrong_length_fails_at_the_first_step_one_side_lacks",
+      "a_wrong_holonomy_fails_alone",
+      "a_wrong_flatness_fails_alone",
+      "every_failure_is_reported_together",
+      "a_reply_without_its_parts_is_malformed",
+      "a_scratchpad_entry_or_holonomy_that_is_not_a_permutation_is_malformed",
+      "the_reply_s_parts_are_read_in_a_fixed_order",
+      "the_number_of_points_is_an_exact_integer_within_the_limit",
+      "every_link_is_a_permutation_of_the_task_s_points",
+      "the_loop_has_between_one_and_the_limit_of_tokens",
+      "a_loop_at_the_limit_is_folded_exactly",
+      "a_token_is_a_declared_link_with_a_direction"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2222,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf24.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf24.rs\",\n    \"sha256\": \"03e638efa2c2899257fc389cd9099eedb2592168aa51342ef2942513d6870324\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf24.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF24, pinned-token scratchpad: the loop's holonomy folded two ways, against echoed tokens, shown partial products, and the claimed holonomy and flatness. AuthorityEffect: None. Contract: urn:p...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha\",\n    \"twisted\",\n    \"twisted_reply\",\n    \"flat\",\n    \"flat_reply\",\n    \"with\",\n    \"run\",\n    \"turn\",\n    \"bad_task\",\n    \"accepted\",\n    \"malformed\",\n    \"failed\",\n    \"evidence\",\n    \"the_family_is_registered_under_its_names_and_limits\",\n    \"a_loop_that_closes_is_certified_as_flat\",\n    \"a_backward_token_is_the_inverse_of_its_link_not_the_link\",\n    \"links_are_applied_in_loop_order\",\n    \"tokens_that_are_not_the_loop_s_fail_alone\",\n    \"a_wrong_partial_product_fails_alone_and_is_located\",\n    \"a_scratchpad_of_the_wrong_length_fails_at_the_first_step_one_side_lacks\",\n    \"a_wrong_holonomy_fails_alone\",\n    \"a_wrong_flatness_fails_alone\",\n    \"every_failure_is_reported_together\",\n    \"a_reply_without_its_parts_is_malformed\",\n    \"a_scratchpad_entry_or_holonomy_that_is_not_a_permutation_is_malformed\",\n    \"the_reply_s_parts_are_read_in_a_fixed_order\",\n    \"the_number_of_points_is_an_exact_integer_within_the_limit\",\n    \"every_link_is_a_permutation_of_the_task_s_points\",\n    \"the_loop_has_between_one_and_the_limit_of_tokens\",\n    \"a_loop_at_the_limit_is_folded_exactly\",\n    \"a_token_is_a_declared_link_with_a_direction\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf24.rs",
+          "sha256": "03e638efa2c2899257fc389cd9099eedb2592168aa51342ef2942513d6870324"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf24.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF24, pinned-token scratchpad: the loop's holonomy folded two ways, against echoed tokens, shown partial products, and the claimed holonomy and flatness. AuthorityEffect: None. Contract: urn:p...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha",
+          "twisted",
+          "twisted_reply",
+          "flat",
+          "flat_reply",
+          "with",
+          "run",
+          "turn",
+          "bad_task",
+          "accepted",
+          "malformed",
+          "failed",
+          "evidence",
+          "the_family_is_registered_under_its_names_and_limits",
+          "a_loop_that_closes_is_certified_as_flat",
+          "a_backward_token_is_the_inverse_of_its_link_not_the_link",
+          "links_are_applied_in_loop_order",
+          "tokens_that_are_not_the_loop_s_fail_alone",
+          "a_wrong_partial_product_fails_alone_and_is_located",
+          "a_scratchpad_of_the_wrong_length_fails_at_the_first_step_one_side_lacks",
+          "a_wrong_holonomy_fails_alone",
+          "a_wrong_flatness_fails_alone",
+          "every_failure_is_reported_together",
+          "a_reply_without_its_parts_is_malformed",
+          "a_scratchpad_entry_or_holonomy_that_is_not_a_permutation_is_malformed",
+          "the_reply_s_parts_are_read_in_a_fixed_order",
+          "the_number_of_points_is_an_exact_integer_within_the_limit",
+          "every_link_is_a_permutation_of_the_task_s_points",
+          "the_loop_has_between_one_and_the_limit_of_tokens",
+          "a_loop_at_the_limit_is_folded_exactly",
+          "a_token_is_a_declared_link_with_a_direction"
+        ]
+      },
+      "sha256": "0da6dcdd889588ee06510ae85439fd4a3fdc2dfccbe38bb50c9920025514b0ad"
+    }
+  ],
+  "current_contract": "0da6dcdd889588ee06510ae85439fd4a3fdc2dfccbe38bb50c9920025514b0ad",
+  "current_scoring": "d2d5dba2936f55dccfbccab5f9072e1f1d7e276e5c765fba836de69a46931672",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf24.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf24.rs\",\n    \"sha256\": \"03e638efa2c2899257fc389cd9099eedb2592168aa51342ef2942513d6870324\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=19 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=3, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf24.rs\",\n      \"sha256\": \"03e638efa2c2899257fc389cd9099eedb2592168aa51342ef2942513d6870324\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf24.rs",
+          "sha256": "03e638efa2c2899257fc389cd9099eedb2592168aa51342ef2942513d6870324"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=19 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=3, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf24.rs",
+            "sha256": "03e638efa2c2899257fc389cd9099eedb2592168aa51342ef2942513d6870324"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "d2d5dba2936f55dccfbccab5f9072e1f1d7e276e5c765fba836de69a46931672"
+    }
+  ]
+}

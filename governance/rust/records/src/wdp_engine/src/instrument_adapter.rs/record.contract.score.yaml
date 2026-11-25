@@ -1,0 +1,214 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/instrument_adapter.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/instrument_adapter.rs",
+      "sha256": "0e1207833547b461e3006add47c68c6d73e436793c0c01fca3296f9ae8e7f6aa"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-instrument_adapter.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module instrument_adapter.rs in crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_RUNS",
+      "qubit_matrix",
+      "QubitState",
+      "InstrumentReceipt",
+      "OutcomeRunTable",
+      "QubitInstrument",
+      "luders_instrument",
+      "non_projective_instrument",
+      "complex_phase_instrument",
+      "measure_and_prepare_instrument",
+      "FiniteInstrumentReceipt",
+      "FiniteQuantumInstrument",
+      "BoundaryRecorda15056b7",
+      "BoundaryErrora15056b7",
+      "checked_invariant_a15056b7",
+      "invalid",
+      "norm_of",
+      "new",
+      "pure",
+      "components",
+      "density_matrix",
+      "trace",
+      "same_density",
+      "canonical_string",
+      "outcomes",
+      "operators",
+      "channel",
+      "povm_effects",
+      "operator",
+      "outcome_probability",
+      "outcome_probability_trace_formula",
+      "outcome_probabilities",
+      "post_state",
+      "average_post_density",
+      "receipt",
+      "receipts",
+      "outcome_run_table",
+      "lcm_denominators",
+      "outcome_run_table_with_limit",
+      "outcome_model",
+      "non_projective_with_phase",
+      "finite_matrix_digest",
+      "instrument",
+      "canonical_digest",
+      "verify_receipt",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2166,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/instrument_adapter.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/instrument_adapter.rs\",\n    \"sha256\": \"0e1207833547b461e3006add47c68c6d73e436793c0c01fca3296f9ae8e7f6aa\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-instrument_adapter.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module instrument_adapter.rs in crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_RUNS\",\n    \"qubit_matrix\",\n    \"QubitState\",\n    \"InstrumentReceipt\",\n    \"OutcomeRunTable\",\n    \"QubitInstrument\",\n    \"luders_instrument\",\n    \"non_projective_instrument\",\n    \"complex_phase_instrument\",\n    \"measure_and_prepare_instrument\",\n    \"FiniteInstrumentReceipt\",\n    \"FiniteQuantumInstrument\",\n    \"BoundaryRecorda15056b7\",\n    \"BoundaryErrora15056b7\",\n    \"checked_invariant_a15056b7\",\n    \"invalid\",\n    \"norm_of\",\n    \"new\",\n    \"pure\",\n    \"components\",\n    \"density_matrix\",\n    \"trace\",\n    \"same_density\",\n    \"canonical_string\",\n    \"outcomes\",\n    \"operators\",\n    \"channel\",\n    \"povm_effects\",\n    \"operator\",\n    \"outcome_probability\",\n    \"outcome_probability_trace_formula\",\n    \"outcome_probabilities\",\n    \"post_state\",\n    \"average_post_density\",\n    \"receipt\",\n    \"receipts\",\n    \"outcome_run_table\",\n    \"lcm_denominators\",\n    \"outcome_run_table_with_limit\",\n    \"outcome_model\",\n    \"non_projective_with_phase\",\n    \"finite_matrix_digest\",\n    \"instrument\",\n    \"canonical_digest\",\n    \"verify_receipt\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/instrument_adapter.rs",
+          "sha256": "0e1207833547b461e3006add47c68c6d73e436793c0c01fca3296f9ae8e7f6aa"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-instrument_adapter.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module instrument_adapter.rs in crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_RUNS",
+          "qubit_matrix",
+          "QubitState",
+          "InstrumentReceipt",
+          "OutcomeRunTable",
+          "QubitInstrument",
+          "luders_instrument",
+          "non_projective_instrument",
+          "complex_phase_instrument",
+          "measure_and_prepare_instrument",
+          "FiniteInstrumentReceipt",
+          "FiniteQuantumInstrument",
+          "BoundaryRecorda15056b7",
+          "BoundaryErrora15056b7",
+          "checked_invariant_a15056b7",
+          "invalid",
+          "norm_of",
+          "new",
+          "pure",
+          "components",
+          "density_matrix",
+          "trace",
+          "same_density",
+          "canonical_string",
+          "outcomes",
+          "operators",
+          "channel",
+          "povm_effects",
+          "operator",
+          "outcome_probability",
+          "outcome_probability_trace_formula",
+          "outcome_probabilities",
+          "post_state",
+          "average_post_density",
+          "receipt",
+          "receipts",
+          "outcome_run_table",
+          "lcm_denominators",
+          "outcome_run_table_with_limit",
+          "outcome_model",
+          "non_projective_with_phase",
+          "finite_matrix_digest",
+          "instrument",
+          "canonical_digest",
+          "verify_receipt",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "5d5bc10e052c993cd3054b3d6ba7e381ce6270c5ddcb163f3d108e7103848152"
+    }
+  ],
+  "current_contract": "5d5bc10e052c993cd3054b3d6ba7e381ce6270c5ddcb163f3d108e7103848152",
+  "current_scoring": "c25c3063e72dacb3b092e9fdb05bf3eb1185a7eea8fdf55c67671029bd395a9a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1488,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/instrument_adapter.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/instrument_adapter.rs\",\n    \"sha256\": \"0e1207833547b461e3006add47c68c6d73e436793c0c01fca3296f9ae8e7f6aa\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=22, max_nesting=2 -> C.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/instrument_adapter.rs\",\n      \"sha256\": \"0e1207833547b461e3006add47c68c6d73e436793c0c01fca3296f9ae8e7f6aa\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/instrument_adapter.rs",
+          "sha256": "0e1207833547b461e3006add47c68c6d73e436793c0c01fca3296f9ae8e7f6aa"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=22, max_nesting=2 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/instrument_adapter.rs",
+            "sha256": "0e1207833547b461e3006add47c68c6d73e436793c0c01fca3296f9ae8e7f6aa"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "c25c3063e72dacb3b092e9fdb05bf3eb1185a7eea8fdf55c67671029bd395a9a"
+    }
+  ]
+}

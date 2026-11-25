@@ -1,0 +1,317 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+      "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:WitnessedDifference:WitnessedDifference:WdpBatch9Rep",
+    "symbols": [
+      "rep_genesis_three_axis_verdict",
+      "rep_rung0_inheritance_replay",
+      "rep_rung2b_stake_menu",
+      "rep_forced_census_column",
+      "rep_l1_residual_sector_weights_declared"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean at sha256 a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+        "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1075,
+      "original_paths": [
+        "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.contract.score.yaml#imported-wdp-wdpbatch9rep-build-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n    \"sha256\": \"a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e\"\n  },\n  \"boundaries\": [\n    \"Exact finite/symbolic Lean 4 module or Lake configuration; no continuum or universal scope is claimed beyond proved declarations.\"\n  ],\n  \"contract_id\": \"imported-wdp-wdpbatch9rep-build-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n      \"sha256\": \"a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Module Imported.WitnessedDifference.WitnessedDifference.WdpBatch9Rep elaborates with zero admissions.\"\n  ],\n  \"purpose\": \"Imported WitnessedDifference formal module WdpBatch9Rep wired into lean4/lakefile.lean.\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+          "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e"
+        },
+        "boundaries": [
+          "Exact finite/symbolic Lean 4 module or Lake configuration; no continuum or universal scope is claimed beyond proved declarations."
+        ],
+        "contract_id": "imported-wdp-wdpbatch9rep-build-v1",
+        "evidence": [
+          {
+            "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+            "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Module Imported.WitnessedDifference.WitnessedDifference.WdpBatch9Rep elaborates with zero admissions."
+        ],
+        "purpose": "Imported WitnessedDifference formal module WdpBatch9Rep wired into lean4/lakefile.lean.",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "f5e6a209265074fc30b722c6cf9529be4e1618aaffc975ff115b6200a1df384e"
+    },
+    {
+      "bytes": 1341,
+      "original_paths": [
+        "lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n    \"sha256\": \"a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n      \"sha256\": \"a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean (35 lines, 1379 bytes): 0 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rep_genesis_three_axis_verdict\",\n    \"rep_rung0_inheritance_replay\",\n    \"rep_rung2b_stake_menu\",\n    \"rep_forced_census_column\",\n    \"rep_l1_residual_sector_weights_declared\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+          "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+            "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean (35 lines, 1379 bytes): 0 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rep_genesis_three_axis_verdict",
+          "rep_rung0_inheritance_replay",
+          "rep_rung2b_stake_menu",
+          "rep_forced_census_column",
+          "rep_l1_residual_sector_weights_declared"
+        ]
+      },
+      "sha256": "63775d8d0a4cb49c64a0c25eda16b186ed0e3f2de83646a03e2bd21af1447167"
+    },
+    {
+      "sha256": "689785952d2539870175a0f650ffc715e0e4906999c8b1a66f3a87997030c7a2",
+      "bytes": 1401,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+          "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:WitnessedDifference:WitnessedDifference:WdpBatch9Rep",
+        "symbols": [
+          "rep_genesis_three_axis_verdict",
+          "rep_rung0_inheritance_replay",
+          "rep_rung2b_stake_menu",
+          "rep_forced_census_column",
+          "rep_l1_residual_sector_weights_declared"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean at sha256 a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+            "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n    \"sha256\": \"a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Imported:WitnessedDifference:WitnessedDifference:WdpBatch9Rep\",\n  \"symbols\": [\n    \"rep_genesis_three_axis_verdict\",\n    \"rep_rung0_inheritance_replay\",\n    \"rep_rung2b_stake_menu\",\n    \"rep_forced_census_column\",\n    \"rep_l1_residual_sector_weights_declared\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean at sha256 a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n      \"sha256\": \"a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean"
+      ]
+    }
+  ],
+  "current_contract": "689785952d2539870175a0f650ffc715e0e4906999c8b1a66f3a87997030c7a2",
+  "current_scoring": "07ee8078aba5dcea128e1c927552ee922bda3d997a1f52afb478a45c95171dd2",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1878,
+      "original_paths": [
+        "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.contract.score.yaml#imported-wdp-wdpbatch9rep-build-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n    \"sha256\": \"a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e\"\n  },\n  \"assessment_id\": \"imported-wdp-wdpbatch9rep-build-v1\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Imported WitnessedDifference formal module WdpBatch9Rep wired into lean4/lakefile.lean.\",\n    \"G2\": \"Exact symbolic/formal Lean 4 kernel checking; zero floating-point operations.\",\n    \"G3\": \"Explicit module boundaries and zero admissions (no sorry, admit, native_decide, unsafe, or custom axiom).\",\n    \"G4\": \"lake build WdpWdpBatch9Rep (exit code 0; standard axioms only).\",\n    \"G5\": \"Self-contained Lean 4 module under lean4/lakefile.lean.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-09T11:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n      \"sha256\": \"a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Module Imported.WitnessedDifference.WitnessedDifference.WdpBatch9Rep elaborates with zero admissions.\",\n  \"open_higher_grade_findings\": [\n    \"Bounded formal module receipt does not claim scope beyond its proved theorem statements.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+          "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e"
+        },
+        "assessment_id": "imported-wdp-wdpbatch9rep-build-v1",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Imported WitnessedDifference formal module WdpBatch9Rep wired into lean4/lakefile.lean.",
+          "G2": "Exact symbolic/formal Lean 4 kernel checking; zero floating-point operations.",
+          "G3": "Explicit module boundaries and zero admissions (no sorry, admit, native_decide, unsafe, or custom axiom).",
+          "G4": "lake build WdpWdpBatch9Rep (exit code 0; standard axioms only).",
+          "G5": "Self-contained Lean 4 module under lean4/lakefile.lean."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-09T11:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+            "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Module Imported.WitnessedDifference.WitnessedDifference.WdpBatch9Rep elaborates with zero admissions.",
+        "open_higher_grade_findings": [
+          "Bounded formal module receipt does not claim scope beyond its proved theorem statements."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "a9cfaa6764e76e14cbdbfe5bb3c47126da598f038c0cf60d64581bdf30c9a539"
+    },
+    {
+      "bytes": 1090,
+      "original_paths": [
+        "lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n    \"sha256\": \"a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n      \"sha256\": \"a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 35,\n    \"size_bytes\": 1379,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 0\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+          "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+            "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L1",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 35,
+          "size_bytes": 1379,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 0
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2f7446d2eeb26b44a1f6d141511a293beb6f775628196594bb2b7f42bc622de7"
+    },
+    {
+      "sha256": "07ee8078aba5dcea128e1c927552ee922bda3d997a1f52afb478a45c95171dd2",
+      "bytes": 1235,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+          "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 35,
+          "size_bytes": 1379,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 5
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean",
+            "sha256": "a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n    \"sha256\": \"a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 35,\n    \"size_bytes\": 1379,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 5\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean\",\n      \"sha256\": \"a68a5fbe906317124e2b51b333156652553008d3a97c3dfae66ac7872a4ce50e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean"
+      ]
+    }
+  ]
+}

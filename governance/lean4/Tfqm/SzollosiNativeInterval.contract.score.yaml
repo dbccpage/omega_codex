@@ -1,0 +1,358 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/SzollosiNativeInterval.lean",
+  "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/SzollosiNativeInterval.lean",
+      "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:SzollosiNativeInterval",
+    "symbols": [
+      "scale",
+      "scale_enclosed",
+      "square",
+      "square_enclosed",
+      "productRange",
+      "product_enclosed",
+      "factorsRange",
+      "factors_enclosed",
+      "termValue",
+      "termRange",
+      "term_enclosed",
+      "listValue",
+      "listRange",
+      "fold_enclosed",
+      "list_enclosed",
+      "codedEval",
+      "coded_term_eval",
+      "coded_list_eval",
+      "polynomial_enclosed"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/SzollosiNativeInterval.lean at sha256 e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/SzollosiNativeInterval.lean",
+        "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1594,
+      "original_paths": [
+        "lean4/SzollosiNativeInterval.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/SzollosiNativeInterval.lean\",\n    \"sha256\": \"e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/SzollosiNativeInterval.lean\",\n      \"sha256\": \"e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b\",\n  \"subject\": \"lean4/SzollosiNativeInterval.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/SzollosiNativeInterval.lean",
+          "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/SzollosiNativeInterval.lean",
+            "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b",
+        "subject": "lean4/SzollosiNativeInterval.lean"
+      },
+      "sha256": "406665652b81c7a8ee9c136d69d4264f8c7a64b51c9c8a0efd367a28f05d64c5"
+    },
+    {
+      "sha256": "6afadfe26ce97eaeb6519aba88bcabb923760af8847a24f14bc17309317f2f0b",
+      "bytes": 1178,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/SzollosiNativeInterval.lean",
+          "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/SzollosiNativeInterval",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "scale",
+          "scale_enclosed",
+          "square",
+          "square_enclosed",
+          "productRange",
+          "product_enclosed",
+          "factorsRange",
+          "factors_enclosed",
+          "termValue",
+          "termRange",
+          "term_enclosed",
+          "listValue",
+          "listRange",
+          "fold_enclosed",
+          "list_enclosed",
+          "codedEval",
+          "coded_eval_C",
+          "coded_eval_X",
+          "coded_term_eval",
+          "coded_list_eval",
+          "polynomial_enclosed"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/SzollosiNativeInterval.lean\",\n    \"sha256\": \"e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/SzollosiNativeInterval\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"scale\",\n    \"scale_enclosed\",\n    \"square\",\n    \"square_enclosed\",\n    \"productRange\",\n    \"product_enclosed\",\n    \"factorsRange\",\n    \"factors_enclosed\",\n    \"termValue\",\n    \"termRange\",\n    \"term_enclosed\",\n    \"listValue\",\n    \"listRange\",\n    \"fold_enclosed\",\n    \"list_enclosed\",\n    \"codedEval\",\n    \"coded_eval_C\",\n    \"coded_eval_X\",\n    \"coded_term_eval\",\n    \"coded_list_eval\",\n    \"polynomial_enclosed\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/SzollosiNativeInterval.lean"
+      ]
+    },
+    {
+      "sha256": "322137ccffbec8124ecbd8634dc09e30f84bf21a58618a10f61c97d2f5e6e28c",
+      "bytes": 1444,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/SzollosiNativeInterval.lean",
+          "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:SzollosiNativeInterval",
+        "symbols": [
+          "scale",
+          "scale_enclosed",
+          "square",
+          "square_enclosed",
+          "productRange",
+          "product_enclosed",
+          "factorsRange",
+          "factors_enclosed",
+          "termValue",
+          "termRange",
+          "term_enclosed",
+          "listValue",
+          "listRange",
+          "fold_enclosed",
+          "list_enclosed",
+          "codedEval",
+          "coded_term_eval",
+          "coded_list_eval",
+          "polynomial_enclosed"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/SzollosiNativeInterval.lean at sha256 e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/SzollosiNativeInterval.lean",
+            "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/SzollosiNativeInterval.lean\",\n    \"sha256\": \"e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:SzollosiNativeInterval\",\n  \"symbols\": [\n    \"scale\",\n    \"scale_enclosed\",\n    \"square\",\n    \"square_enclosed\",\n    \"productRange\",\n    \"product_enclosed\",\n    \"factorsRange\",\n    \"factors_enclosed\",\n    \"termValue\",\n    \"termRange\",\n    \"term_enclosed\",\n    \"listValue\",\n    \"listRange\",\n    \"fold_enclosed\",\n    \"list_enclosed\",\n    \"codedEval\",\n    \"coded_term_eval\",\n    \"coded_list_eval\",\n    \"polynomial_enclosed\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/SzollosiNativeInterval.lean at sha256 e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/SzollosiNativeInterval.lean\",\n      \"sha256\": \"e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/SzollosiNativeInterval.lean"
+      ]
+    }
+  ],
+  "current_contract": "322137ccffbec8124ecbd8634dc09e30f84bf21a58618a10f61c97d2f5e6e28c",
+  "current_scoring": "3fb941116150ebeef1400625a023ad693055a5f8ea1aa8771ecae6fac96e72ca",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1586,
+      "original_paths": [
+        "lean4/SzollosiNativeInterval.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/SzollosiNativeInterval.lean\",\n    \"sha256\": \"e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/SzollosiNativeInterval.lean\",\n      \"sha256\": \"e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/SzollosiNativeInterval.lean",
+          "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/SzollosiNativeInterval.lean",
+            "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "80b66842aa0f88478e02503a28204ab6d469fe6a080ccdc70c1778072d56323e"
+    },
+    {
+      "sha256": "339324e7d62b9ab39c13652241e6667c630fe6fd18243bf06ed53897559f7aa4",
+      "bytes": 996,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/SzollosiNativeInterval.lean",
+          "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/SzollosiNativeInterval.lean",
+            "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 153,
+          "size_bytes": 7023,
+          "sorry_count": 0,
+          "theorem_count": 12
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/SzollosiNativeInterval.lean\",\n    \"sha256\": \"e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/SzollosiNativeInterval.lean\",\n      \"sha256\": \"e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 153,\n    \"size_bytes\": 7023,\n    \"sorry_count\": 0,\n    \"theorem_count\": 12\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/SzollosiNativeInterval.lean"
+      ]
+    },
+    {
+      "sha256": "3fb941116150ebeef1400625a023ad693055a5f8ea1aa8771ecae6fac96e72ca",
+      "bytes": 1160,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/SzollosiNativeInterval.lean",
+          "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 153,
+          "size_bytes": 7023,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/SzollosiNativeInterval.lean",
+            "sha256": "e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/SzollosiNativeInterval.lean\",\n    \"sha256\": \"e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 153,\n    \"size_bytes\": 7023,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/SzollosiNativeInterval.lean\",\n      \"sha256\": \"e6cab169f6f543ecf3b80b1e90d85b1f43ee09fe8d383953d2a37a74e848ba6b\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/SzollosiNativeInterval.lean"
+      ]
+    }
+  ]
+}

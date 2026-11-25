@@ -1,0 +1,309 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/AuthIncompleteness/DirectTM.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/AuthIncompleteness/DirectTM.lean",
+      "sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:AuthIncompleteness:DirectTM",
+    "symbols": [
+      "TapeSymbol",
+      "Move",
+      "Rule",
+      "Tape",
+      "Configuration",
+      "Machine",
+      "StepResult",
+      "tapeSymbolEq",
+      "Rule.matches",
+      "lookup",
+      "writeAt",
+      "applyMove",
+      "applyRule",
+      "isDeclaredHalt",
+      "DeclaredHalt",
+      "step",
+      "execute",
+      "TerminalPolicy",
+      "acceptHalted",
+      "leaveAllOpen",
+      "blankTape",
+      "initialConfiguration",
+      "writeAndHaltRule",
+      "writeAndHaltMachine",
+      "stuckMachine",
+      "loopingRule",
+      "loopingMachine",
+      "blank_symbol_is_not_option_absence",
+      "step_halted_iff_declared_halt",
+      "execute_halted_of_declared_halt",
+      "write_and_halt_transition_writes_mark",
+      "write_and_halt_transition_reaches_declared_halt",
+      "empty_rule_fixture_is_stuck",
+      "looping_fixture_exhausts_bounded_fuel",
+      "write_and_halt_executes_to_syntactic_halt",
+      "syntactic_halt_does_not_select_direct_machine_policy"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/AuthIncompleteness/DirectTM.lean at sha256 7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/AuthIncompleteness/DirectTM.lean",
+        "sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a"
+      }
+    ]
+  },
+  "current_contract": "2992be9554e30143fa0b5236d58c38b28cc752f15e92944c5c6024eddb1833a9",
+  "current_scoring": "05a01731fe57970afd7de03065b1a2a21fef3ff6558f1d73c60bfa89d19db9b4",
+  "contract_history": [
+    {
+      "sha256": "b80662e2218fac6a83c25195e85442e8545ffc3e73f0669d5389608174b36105",
+      "bytes": 1580,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/AuthIncompleteness/DirectTM.lean",
+        "source_sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a",
+        "authority_effect": "None",
+        "contract_urn": "urn:finite-qm:authincomp:recovery:7a64ee188f1fbfc2b593",
+        "symbols": [
+          "Configuration",
+          "DeclaredHalt",
+          "Machine",
+          "Move",
+          "Rule",
+          "Rule.matches",
+          "StepResult",
+          "Tape",
+          "TapeSymbol",
+          "TerminalPolicy",
+          "acceptHalted",
+          "applyMove",
+          "applyRule",
+          "blankTape",
+          "blank_symbol_is_not_option_absence",
+          "empty_rule_fixture_is_stuck",
+          "execute",
+          "execute_halted_of_declared_halt",
+          "initialConfiguration",
+          "isDeclaredHalt",
+          "leaveAllOpen",
+          "lookup",
+          "loopingMachine",
+          "loopingRule",
+          "looping_fixture_exhausts_bounded_fuel",
+          "step",
+          "step_halted_iff_declared_halt",
+          "stuckMachine",
+          "syntactic_halt_does_not_select_direct_machine_policy",
+          "tapeSymbolEq",
+          "writeAndHaltMachine",
+          "writeAndHaltRule",
+          "writeAt",
+          "write_and_halt_executes_to_syntactic_halt",
+          "write_and_halt_transition_reaches_declared_halt",
+          "write_and_halt_transition_writes_mark"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and kernel or test receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "boundaries": [
+          "Finite models only; no Mathlib computability library is imported and no Turing-completeness, universality, halting, Rice or Goedel statement is made.",
+          "Statements are those of the recovered 2026-08-21 sources; only module names and a provenance header changed."
+        ],
+        "evidence": [
+          "papers/foundations/authorization_incompleteness/evidence/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/AuthIncompleteness/DirectTM.lean\nsource_sha256: 7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a\nauthority_effect: None\ncontract_urn: urn:finite-qm:authincomp:recovery:7a64ee188f1fbfc2b593\nsymbols:\n- Configuration\n- DeclaredHalt\n- Machine\n- Move\n- Rule\n- Rule.matches\n- StepResult\n- Tape\n- TapeSymbol\n- TerminalPolicy\n- acceptHalted\n- applyMove\n- applyRule\n- blankTape\n- blank_symbol_is_not_option_absence\n- empty_rule_fixture_is_stuck\n- execute\n- execute_halted_of_declared_halt\n- initialConfiguration\n- isDeclaredHalt\n- leaveAllOpen\n- lookup\n- loopingMachine\n- loopingRule\n- looping_fixture_exhausts_bounded_fuel\n- step\n- step_halted_iff_declared_halt\n- stuckMachine\n- syntactic_halt_does_not_select_direct_machine_policy\n- tapeSymbolEq\n- writeAndHaltMachine\n- writeAndHaltRule\n- writeAt\n- write_and_halt_executes_to_syntactic_halt\n- write_and_halt_transition_reaches_declared_halt\n- write_and_halt_transition_writes_mark\nowned_invariants:\n- Only the literal definitions and declared bounded replay contract of this source are claimed.\n- Source bytes and kernel or test receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Finite models only; no Mathlib computability library is imported and no Turing-completeness, universality,\n  halting, Rice or Goedel statement is made.\n- Statements are those of the recovered 2026-08-21 sources; only module names and a provenance header\n  changed.\nevidence:\n- papers/foundations/authorization_incompleteness/evidence/README.md\n",
+      "original_paths": [
+        "lean4/AuthIncompleteness/DirectTM.lean.contract.yaml"
+      ]
+    },
+    {
+      "sha256": "2992be9554e30143fa0b5236d58c38b28cc752f15e92944c5c6024eddb1833a9",
+      "bytes": 1969,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/AuthIncompleteness/DirectTM.lean",
+          "sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:AuthIncompleteness:DirectTM",
+        "symbols": [
+          "TapeSymbol",
+          "Move",
+          "Rule",
+          "Tape",
+          "Configuration",
+          "Machine",
+          "StepResult",
+          "tapeSymbolEq",
+          "Rule.matches",
+          "lookup",
+          "writeAt",
+          "applyMove",
+          "applyRule",
+          "isDeclaredHalt",
+          "DeclaredHalt",
+          "step",
+          "execute",
+          "TerminalPolicy",
+          "acceptHalted",
+          "leaveAllOpen",
+          "blankTape",
+          "initialConfiguration",
+          "writeAndHaltRule",
+          "writeAndHaltMachine",
+          "stuckMachine",
+          "loopingRule",
+          "loopingMachine",
+          "blank_symbol_is_not_option_absence",
+          "step_halted_iff_declared_halt",
+          "execute_halted_of_declared_halt",
+          "write_and_halt_transition_writes_mark",
+          "write_and_halt_transition_reaches_declared_halt",
+          "empty_rule_fixture_is_stuck",
+          "looping_fixture_exhausts_bounded_fuel",
+          "write_and_halt_executes_to_syntactic_halt",
+          "syntactic_halt_does_not_select_direct_machine_policy"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/AuthIncompleteness/DirectTM.lean at sha256 7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/AuthIncompleteness/DirectTM.lean",
+            "sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/AuthIncompleteness/DirectTM.lean\",\n    \"sha256\": \"7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:AuthIncompleteness:DirectTM\",\n  \"symbols\": [\n    \"TapeSymbol\",\n    \"Move\",\n    \"Rule\",\n    \"Tape\",\n    \"Configuration\",\n    \"Machine\",\n    \"StepResult\",\n    \"tapeSymbolEq\",\n    \"Rule.matches\",\n    \"lookup\",\n    \"writeAt\",\n    \"applyMove\",\n    \"applyRule\",\n    \"isDeclaredHalt\",\n    \"DeclaredHalt\",\n    \"step\",\n    \"execute\",\n    \"TerminalPolicy\",\n    \"acceptHalted\",\n    \"leaveAllOpen\",\n    \"blankTape\",\n    \"initialConfiguration\",\n    \"writeAndHaltRule\",\n    \"writeAndHaltMachine\",\n    \"stuckMachine\",\n    \"loopingRule\",\n    \"loopingMachine\",\n    \"blank_symbol_is_not_option_absence\",\n    \"step_halted_iff_declared_halt\",\n    \"execute_halted_of_declared_halt\",\n    \"write_and_halt_transition_writes_mark\",\n    \"write_and_halt_transition_reaches_declared_halt\",\n    \"empty_rule_fixture_is_stuck\",\n    \"looping_fixture_exhausts_bounded_fuel\",\n    \"write_and_halt_executes_to_syntactic_halt\",\n    \"syntactic_halt_does_not_select_direct_machine_policy\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/AuthIncompleteness/DirectTM.lean at sha256 7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/AuthIncompleteness/DirectTM.lean\",\n      \"sha256\": \"7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/AuthIncompleteness/DirectTM.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "808489bb4a165273878e83bb838d06983144851bf224860934035cf58febf4e2",
+      "bytes": 890,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/AuthIncompleteness/DirectTM.lean",
+        "source_sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a",
+        "authority_effect": "None",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "capability_level": null,
+        "engineering_grade": null,
+        "composite_score": null,
+        "assessment_status": "formal_scoring_not_performed",
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel and test receipts support only their stated bounded scopes.",
+        "evidence": [
+          "papers/foundations/authorization_incompleteness/evidence/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/AuthIncompleteness/DirectTM.lean\nsource_sha256: 7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel and test receipts support\n  only their stated bounded scopes.\nevidence:\n- papers/foundations/authorization_incompleteness/evidence/README.md\n",
+      "original_paths": [
+        "lean4/AuthIncompleteness/DirectTM.lean.score.yaml"
+      ]
+    },
+    {
+      "sha256": "05a01731fe57970afd7de03065b1a2a21fef3ff6558f1d73c60bfa89d19db9b4",
+      "bytes": 1160,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/AuthIncompleteness/DirectTM.lean",
+          "sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 285,
+          "size_bytes": 10638,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 36
+        },
+        "evidence": [
+          {
+            "path": "lean4/AuthIncompleteness/DirectTM.lean",
+            "sha256": "7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/AuthIncompleteness/DirectTM.lean\",\n    \"sha256\": \"7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 285,\n    \"size_bytes\": 10638,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 36\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/AuthIncompleteness/DirectTM.lean\",\n      \"sha256\": \"7a64ee188f1fbfc2b593571eee43b0996021cd68eb694a4e48b3cb384e20310a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/AuthIncompleteness/DirectTM.lean"
+      ]
+    }
+  ],
+  "legacy_paths": {
+    "lean4/AuthIncompleteness/DirectTM.lean.contract.yaml": "b80662e2218fac6a83c25195e85442e8545ffc3e73f0669d5389608174b36105",
+    "lean4/AuthIncompleteness/DirectTM.lean.score.yaml": "808489bb4a165273878e83bb838d06983144851bf224860934035cf58febf4e2"
+  },
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "assurance": "Storage migration only; imported grades and claims are not independently verified or promoted."
+}

@@ -1,0 +1,220 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs",
+      "sha256": "3dc682d80108491764afce5baa01531c556a05074b3556514f1a5029ef55ccc9"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_obstruction_transfer:code-rust-src-protocol-obstruction_transfer-tests-transfer.rs",
+    "evidence": [
+      {
+        "path": "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs",
+        "sha256": "3dc682d80108491764afce5baa01531c556a05074b3556514f1a5029ef55ccc9"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Tests for the obstruction-transfer test. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": []
+  },
+  "contract_history": [
+    {
+      "bytes": 1502,
+      "original_paths": [
+        "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/obstruction_transfer/tests/transfer.rs\",\n    \"sha256\": \"c4199361deb4b3fc7e48d29b83a2aef867007b348ebb5814a86cf11e69badae7\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_obstruction_transfer:code-rust-src-protocol-obstruction_transfer-tests-transfer.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Tests for the obstruction-transfer test. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"q\",\n    \"triangle\",\n    \"census_matches_known_graph_counts\",\n    \"score_counterexamples_from_the_definitions\",\n    \"class_invariance_on_every_small_instance\",\n    \"weighted_triangle_trace_picks_the_light_edge\",\n    \"cross_betti_is_refused_and_chord_without_image_is_typed\",\n    \"small_family_acceptance_and_determinism\",\n    \"mutation_flip_tree_edge_sign_breaks_gauge_transport_and_names_the_case\",\n    \"mutation_flip_chord_sign_is_inert_for_gauge_transport\",\n    \"committed_n4_receipt_reproduces_byte_for_byte\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs",
+          "sha256": "c4199361deb4b3fc7e48d29b83a2aef867007b348ebb5814a86cf11e69badae7"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_obstruction_transfer:code-rust-src-protocol-obstruction_transfer-tests-transfer.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Tests for the obstruction-transfer test. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "q",
+          "triangle",
+          "census_matches_known_graph_counts",
+          "score_counterexamples_from_the_definitions",
+          "class_invariance_on_every_small_instance",
+          "weighted_triangle_trace_picks_the_light_edge",
+          "cross_betti_is_refused_and_chord_without_image_is_typed",
+          "small_family_acceptance_and_determinism",
+          "mutation_flip_tree_edge_sign_breaks_gauge_transport_and_names_the_case",
+          "mutation_flip_chord_sign_is_inert_for_gauge_transport",
+          "committed_n4_receipt_reproduces_byte_for_byte"
+        ]
+      },
+      "sha256": "98294cca53785a0f7f52dd8c1c99ef652e113c02bc8199e65a7ecee4d3913bec"
+    },
+    {
+      "bytes": 1177,
+      "original_paths": [
+        "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/obstruction_transfer/tests/transfer.rs\",\n    \"sha256\": \"3dc682d80108491764afce5baa01531c556a05074b3556514f1a5029ef55ccc9\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_obstruction_transfer:code-rust-src-protocol-obstruction_transfer-tests-transfer.rs\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/obstruction_transfer/tests/transfer.rs\",\n      \"sha256\": \"3dc682d80108491764afce5baa01531c556a05074b3556514f1a5029ef55ccc9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Tests for the obstruction-transfer test. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs",
+          "sha256": "3dc682d80108491764afce5baa01531c556a05074b3556514f1a5029ef55ccc9"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_obstruction_transfer:code-rust-src-protocol-obstruction_transfer-tests-transfer.rs",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs",
+            "sha256": "3dc682d80108491764afce5baa01531c556a05074b3556514f1a5029ef55ccc9"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Tests for the obstruction-transfer test. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "6293c6b502d9bb71b802232c432f7a498d134eb9c3a7ddf4e167d87e2d8966aa"
+    }
+  ],
+  "current_contract": "6293c6b502d9bb71b802232c432f7a498d134eb9c3a7ddf4e167d87e2d8966aa",
+  "current_scoring": "45e85e5589b7f50812cdd237de3cc5c89ed5d999caf68da6cfd9b7b742c18e4c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1545,
+      "original_paths": [
+        "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/obstruction_transfer/tests/transfer.rs\",\n    \"sha256\": \"c4199361deb4b3fc7e48d29b83a2aef867007b348ebb5814a86cf11e69badae7\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=9 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/obstruction_transfer/tests/transfer.rs\",\n      \"sha256\": \"c4199361deb4b3fc7e48d29b83a2aef867007b348ebb5814a86cf11e69badae7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs",
+          "sha256": "c4199361deb4b3fc7e48d29b83a2aef867007b348ebb5814a86cf11e69badae7"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=9 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs",
+            "sha256": "c4199361deb4b3fc7e48d29b83a2aef867007b348ebb5814a86cf11e69badae7"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "09ae694d0c3f894b519710ecaef68137ccd40478229971086b65f5c6aeebd76d"
+    },
+    {
+      "bytes": 1628,
+      "original_paths": [
+        "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/obstruction_transfer/tests/transfer.rs\",\n    \"sha256\": \"3dc682d80108491764afce5baa01531c556a05074b3556514f1a5029ef55ccc9\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=11, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=4, eff_ccn=4, cognitive_upper_bound=3, max_nesting=4 -> A+.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/obstruction_transfer/tests/transfer.rs\",\n      \"sha256\": \"3dc682d80108491764afce5baa01531c556a05074b3556514f1a5029ef55ccc9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Static Rust inspection (nloc=217, methods=14, public_symbols=0).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 3,\n    \"file_max_ccn\": 4,\n    \"file_nloc\": 217,\n    \"max_nesting\": 4,\n    \"own_tests\": 11\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs",
+          "sha256": "3dc682d80108491764afce5baa01531c556a05074b3556514f1a5029ef55ccc9"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=11, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=4, eff_ccn=4, cognitive_upper_bound=3, max_nesting=4 -> A+."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs",
+            "sha256": "3dc682d80108491764afce5baa01531c556a05074b3556514f1a5029ef55ccc9"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Static Rust inspection (nloc=217, methods=14, public_symbols=0).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 3,
+          "file_max_ccn": 4,
+          "file_nloc": 217,
+          "max_nesting": 4,
+          "own_tests": 11
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "45e85e5589b7f50812cdd237de3cc5c89ed5d999caf68da6cfd9b7b742c18e4c"
+    }
+  ]
+}

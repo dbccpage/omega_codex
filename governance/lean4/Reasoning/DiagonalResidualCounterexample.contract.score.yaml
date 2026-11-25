@@ -1,0 +1,156 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
+      "sha256": "1bff6082a250902c5fbde1038c60e63c0965f7677570390929e5bbaa2af86982"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/DiagonalResidualCounterexample.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
+        "sha256": "1bff6082a250902c5fbde1038c60e63c0965f7677570390929e5bbaa2af86982"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/DiagonalResidualCounterexample.lean (142 lines, 6204 bytes): 12 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "dotN",
+      "summableSquares",
+      "diag",
+      "basis",
+      "square_nonneg",
+      "diagonal_symmetric",
+      "diagonal_nonnegative",
+      "partial_contraction",
+      "bounded_on_square_summable",
+      "zero_kernel",
+      "basis_energy",
+      "unit_basis_energy",
+      "no_lower_bound",
+      "height",
+      "height_ge_one",
+      "positive_scale_lt",
+      "reciprocal_weights"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1425,
+      "original_paths": [
+        "lean4/Reasoning/DiagonalResidualCounterexample.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/DiagonalResidualCounterexample.lean\",\n    \"sha256\": \"1bff6082a250902c5fbde1038c60e63c0965f7677570390929e5bbaa2af86982\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/DiagonalResidualCounterexample.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/DiagonalResidualCounterexample.lean\",\n      \"sha256\": \"1bff6082a250902c5fbde1038c60e63c0965f7677570390929e5bbaa2af86982\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/DiagonalResidualCounterexample.lean (142 lines, 6204 bytes): 12 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"dotN\",\n    \"summableSquares\",\n    \"diag\",\n    \"basis\",\n    \"square_nonneg\",\n    \"diagonal_symmetric\",\n    \"diagonal_nonnegative\",\n    \"partial_contraction\",\n    \"bounded_on_square_summable\",\n    \"zero_kernel\",\n    \"basis_energy\",\n    \"unit_basis_energy\",\n    \"no_lower_bound\",\n    \"height\",\n    \"height_ge_one\",\n    \"positive_scale_lt\",\n    \"reciprocal_weights\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
+          "sha256": "1bff6082a250902c5fbde1038c60e63c0965f7677570390929e5bbaa2af86982"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/DiagonalResidualCounterexample.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
+            "sha256": "1bff6082a250902c5fbde1038c60e63c0965f7677570390929e5bbaa2af86982"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/DiagonalResidualCounterexample.lean (142 lines, 6204 bytes): 12 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "dotN",
+          "summableSquares",
+          "diag",
+          "basis",
+          "square_nonneg",
+          "diagonal_symmetric",
+          "diagonal_nonnegative",
+          "partial_contraction",
+          "bounded_on_square_summable",
+          "zero_kernel",
+          "basis_energy",
+          "unit_basis_energy",
+          "no_lower_bound",
+          "height",
+          "height_ge_one",
+          "positive_scale_lt",
+          "reciprocal_weights"
+        ]
+      },
+      "sha256": "0ce2f060e3c8efbaf576033fae6e3568f451656fb813cd5e00dbdbcaa0599bf2"
+    }
+  ],
+  "current_contract": "0ce2f060e3c8efbaf576033fae6e3568f451656fb813cd5e00dbdbcaa0599bf2",
+  "current_scoring": "7106ad11a6ee82136b2740aa5c20d88cbe6ae0ed78d45fc4dc89f7a51e3726bc",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1040,
+      "original_paths": [
+        "lean4/Reasoning/DiagonalResidualCounterexample.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/DiagonalResidualCounterexample.lean\",\n    \"sha256\": \"1bff6082a250902c5fbde1038c60e63c0965f7677570390929e5bbaa2af86982\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/DiagonalResidualCounterexample.lean\",\n      \"sha256\": \"1bff6082a250902c5fbde1038c60e63c0965f7677570390929e5bbaa2af86982\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 142,\n    \"size_bytes\": 6204,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 12\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
+          "sha256": "1bff6082a250902c5fbde1038c60e63c0965f7677570390929e5bbaa2af86982"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
+            "sha256": "1bff6082a250902c5fbde1038c60e63c0965f7677570390929e5bbaa2af86982"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 142,
+          "size_bytes": 6204,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 12
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "7106ad11a6ee82136b2740aa5c20d88cbe6ae0ed78d45fc4dc89f7a51e3726bc"
+    }
+  ]
+}

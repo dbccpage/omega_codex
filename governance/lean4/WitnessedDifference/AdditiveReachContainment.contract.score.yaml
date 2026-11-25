@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+      "sha256": "dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/AdditiveReachContainment.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+        "sha256": "dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/AdditiveReachContainment.lean (1312 lines, 52918 bytes): 84 theorems/lemmas, 35 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Chain",
+      "Chain.trans",
+      "Chain.eq_of_zero",
+      "chain_measure",
+      "chain_length_unique",
+      "chain_antisymm",
+      "chain_plus_succ",
+      "chain_plus",
+      "chain_no_return",
+      "ind",
+      "cnt",
+      "cnt2",
+      "anyLt",
+      "anyLt_eq_true",
+      "anyLt_false",
+      "cnt_congr",
+      "cnt_mono",
+      "cnt_bump",
+      "cnt2_congr",
+      "cnt2_mono",
+      "cnt2_bump",
+      "ind_le",
+      "and_not_true",
+      "bool_eq_of",
+      "St",
+      "St.ext",
+      "size",
+      "St.addTerm",
+      "St.addAssertion",
+      "Contains",
+      "Legal",
+      "Wf",
+      "Closed",
+      "Step",
+      "Reach",
+      "step_size",
+      "reach_size",
+      "reach_length_unique",
+      "reach_antisymm",
+      "reach_no_return",
+      "contains_refl",
+      "contains_trans",
+      "step_contains",
+      "reach_contains",
+      "step_legal",
+      "step_closed",
+      "reach_legal",
+      "reach_closed",
+      "contains_size_le",
+      "progress",
+      "reach_of_contains_aux",
+      "reach_of_contains",
+      "reach_iff_contains",
+      "reach_iff_contains_size",
+      "exact_length",
+      "MSt",
+      "MSt.ext",
+      "size4",
+      "MSt.addTerm",
+      "MSt.raise",
+      "Contains4",
+      "Legal4",
+      "Wf4",
+      "Closed4"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2233,
+      "original_paths": [
+        "lean4/WitnessedDifference/AdditiveReachContainment.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/AdditiveReachContainment.lean\",\n    \"sha256\": \"dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/AdditiveReachContainment.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/AdditiveReachContainment.lean\",\n      \"sha256\": \"dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/AdditiveReachContainment.lean (1312 lines, 52918 bytes): 84 theorems/lemmas, 35 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Chain\",\n    \"Chain.trans\",\n    \"Chain.eq_of_zero\",\n    \"chain_measure\",\n    \"chain_length_unique\",\n    \"chain_antisymm\",\n    \"chain_plus_succ\",\n    \"chain_plus\",\n    \"chain_no_return\",\n    \"ind\",\n    \"cnt\",\n    \"cnt2\",\n    \"anyLt\",\n    \"anyLt_eq_true\",\n    \"anyLt_false\",\n    \"cnt_congr\",\n    \"cnt_mono\",\n    \"cnt_bump\",\n    \"cnt2_congr\",\n    \"cnt2_mono\",\n    \"cnt2_bump\",\n    \"ind_le\",\n    \"and_not_true\",\n    \"bool_eq_of\",\n    \"St\",\n    \"St.ext\",\n    \"size\",\n    \"St.addTerm\",\n    \"St.addAssertion\",\n    \"Contains\",\n    \"Legal\",\n    \"Wf\",\n    \"Closed\",\n    \"Step\",\n    \"Reach\",\n    \"step_size\",\n    \"reach_size\",\n    \"reach_length_unique\",\n    \"reach_antisymm\",\n    \"reach_no_return\",\n    \"contains_refl\",\n    \"contains_trans\",\n    \"step_contains\",\n    \"reach_contains\",\n    \"step_legal\",\n    \"step_closed\",\n    \"reach_legal\",\n    \"reach_closed\",\n    \"contains_size_le\",\n    \"progress\",\n    \"reach_of_contains_aux\",\n    \"reach_of_contains\",\n    \"reach_iff_contains\",\n    \"reach_iff_contains_size\",\n    \"exact_length\",\n    \"MSt\",\n    \"MSt.ext\",\n    \"size4\",\n    \"MSt.addTerm\",\n    \"MSt.raise\",\n    \"Contains4\",\n    \"Legal4\",\n    \"Wf4\",\n    \"Closed4\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+          "sha256": "dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/AdditiveReachContainment.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+            "sha256": "dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/AdditiveReachContainment.lean (1312 lines, 52918 bytes): 84 theorems/lemmas, 35 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Chain",
+          "Chain.trans",
+          "Chain.eq_of_zero",
+          "chain_measure",
+          "chain_length_unique",
+          "chain_antisymm",
+          "chain_plus_succ",
+          "chain_plus",
+          "chain_no_return",
+          "ind",
+          "cnt",
+          "cnt2",
+          "anyLt",
+          "anyLt_eq_true",
+          "anyLt_false",
+          "cnt_congr",
+          "cnt_mono",
+          "cnt_bump",
+          "cnt2_congr",
+          "cnt2_mono",
+          "cnt2_bump",
+          "ind_le",
+          "and_not_true",
+          "bool_eq_of",
+          "St",
+          "St.ext",
+          "size",
+          "St.addTerm",
+          "St.addAssertion",
+          "Contains",
+          "Legal",
+          "Wf",
+          "Closed",
+          "Step",
+          "Reach",
+          "step_size",
+          "reach_size",
+          "reach_length_unique",
+          "reach_antisymm",
+          "reach_no_return",
+          "contains_refl",
+          "contains_trans",
+          "step_contains",
+          "reach_contains",
+          "step_legal",
+          "step_closed",
+          "reach_legal",
+          "reach_closed",
+          "contains_size_le",
+          "progress",
+          "reach_of_contains_aux",
+          "reach_of_contains",
+          "reach_iff_contains",
+          "reach_iff_contains_size",
+          "exact_length",
+          "MSt",
+          "MSt.ext",
+          "size4",
+          "MSt.addTerm",
+          "MSt.raise",
+          "Contains4",
+          "Legal4",
+          "Wf4",
+          "Closed4"
+        ]
+      },
+      "sha256": "b44d5a8ac80f97d8e44e81bfb593c539e367de7fd2d704665797c4c348b6e811"
+    }
+  ],
+  "current_contract": "b44d5a8ac80f97d8e44e81bfb593c539e367de7fd2d704665797c4c348b6e811",
+  "current_scoring": "efe6133c36c113a9886cad61e071812c329367b9ea0647770364d996880e106c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1051,
+      "original_paths": [
+        "lean4/WitnessedDifference/AdditiveReachContainment.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/AdditiveReachContainment.lean\",\n    \"sha256\": \"dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/AdditiveReachContainment.lean\",\n      \"sha256\": \"dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 35,\n    \"line_count\": 1312,\n    \"size_bytes\": 52918,\n    \"sorry_count\": 0,\n    \"struct_count\": 5,\n    \"theorem_count\": 84\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+          "sha256": "dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/AdditiveReachContainment.lean",
+            "sha256": "dd4d9c280f3a8bf3b05a1ce5935b8e3d0bd92efec216a723fc4bbd1d87787241"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 35,
+          "line_count": 1312,
+          "size_bytes": 52918,
+          "sorry_count": 0,
+          "struct_count": 5,
+          "theorem_count": 84
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "efe6133c36c113a9886cad61e071812c329367b9ea0647770364d996880e106c"
+    }
+  ]
+}

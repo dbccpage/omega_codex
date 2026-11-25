@@ -1,0 +1,151 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/binary_cycle_feasibility.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/binary_cycle_feasibility.rs",
+      "sha256": "179fc367229e1c96fc40f342223af35bd8519fd322ce9a840bd0b13d613f0aaa"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/binary_cycle_feasibility.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:binary_cycle_feasibility",
+    "evidence": [
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/binary_cycle_feasibility.rs",
+        "sha256": "89dea17baa7d7cb5705d7a45a20940b6fd55082d0e0ff51d3b689b04f08af88e"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Exact feasibility and factored joint laws for symmetric binary cycle tables.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CycleFeasibilityError",
+      "CycleRepairError",
+      "OddTemplateRepair",
+      "SymmetricCycleRepair",
+      "CycleContextualDecomposition",
+      "SymmetricCycleLaw",
+      "symmetric_cycle_law",
+      "repair_symmetric_cycle",
+      "decompose_symmetric_cycle"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1398,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/binary_cycle_feasibility.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/binary_cycle_feasibility.rs\",\n    \"sha256\": \"179fc367229e1c96fc40f342223af35bd8519fd322ce9a840bd0b13d613f0aaa\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/binary_cycle_feasibility.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:binary_cycle_feasibility\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact feasibility and factored joint laws for symmetric binary cycle tables.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CycleFeasibilityError\",\n    \"CycleRepairError\",\n    \"OddTemplateRepair\",\n    \"SymmetricCycleRepair\",\n    \"CycleContextualDecomposition\",\n    \"SymmetricCycleLaw\",\n    \"symmetric_cycle_law\",\n    \"repair_symmetric_cycle\",\n    \"decompose_symmetric_cycle\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/binary_cycle_feasibility.rs\",\n      \"sha256\": \"89dea17baa7d7cb5705d7a45a20940b6fd55082d0e0ff51d3b689b04f08af88e\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/binary_cycle_feasibility.rs",
+          "sha256": "179fc367229e1c96fc40f342223af35bd8519fd322ce9a840bd0b13d613f0aaa"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/binary_cycle_feasibility.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:binary_cycle_feasibility",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/binary_cycle_feasibility.rs",
+            "sha256": "89dea17baa7d7cb5705d7a45a20940b6fd55082d0e0ff51d3b689b04f08af88e"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact feasibility and factored joint laws for symmetric binary cycle tables.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CycleFeasibilityError",
+          "CycleRepairError",
+          "OddTemplateRepair",
+          "SymmetricCycleRepair",
+          "CycleContextualDecomposition",
+          "SymmetricCycleLaw",
+          "symmetric_cycle_law",
+          "repair_symmetric_cycle",
+          "decompose_symmetric_cycle"
+        ]
+      },
+      "sha256": "0a612bff11c96f6b7c843aa9ca337dbb5fc15a9e2c0dc97d7e7400cccba40b9d"
+    }
+  ],
+  "current_contract": "0a612bff11c96f6b7c843aa9ca337dbb5fc15a9e2c0dc97d7e7400cccba40b9d",
+  "current_scoring": "0bff3dd36cd4b45813b63a765ac7e70008470f5352b5cf635bc3fc9e1efae95c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1655,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/binary_cycle_feasibility.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/binary_cycle_feasibility.rs\",\n    \"sha256\": \"179fc367229e1c96fc40f342223af35bd8519fd322ce9a840bd0b13d613f0aaa\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=0, external=8) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=31, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/binary_cycle_feasibility.rs\",\n      \"sha256\": \"89dea17baa7d7cb5705d7a45a20940b6fd55082d0e0ff51d3b689b04f08af88e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=233, methods=5, public_symbols=9).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 31,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 233,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 8\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/binary_cycle_feasibility.rs",
+          "sha256": "179fc367229e1c96fc40f342223af35bd8519fd322ce9a840bd0b13d613f0aaa"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=0, external=8) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=31, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/binary_cycle_feasibility.rs",
+            "sha256": "89dea17baa7d7cb5705d7a45a20940b6fd55082d0e0ff51d3b689b04f08af88e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=233, methods=5, public_symbols=9).",
+        "metrics": {
+          "attributed_external_tests": 8,
+          "cognitive_upper_bound": 31,
+          "file_max_ccn": 9,
+          "file_nloc": 233,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "0bff3dd36cd4b45813b63a765ac7e70008470f5352b5cf635bc3fc9e1efae95c"
+    }
+  ]
+}

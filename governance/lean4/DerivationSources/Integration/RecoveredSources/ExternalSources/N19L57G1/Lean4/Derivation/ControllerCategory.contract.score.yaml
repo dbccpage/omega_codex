@@ -1,0 +1,430 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean",
+      "sha256": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:ControllerCategory",
+    "symbols": [
+      "of",
+      "KindDesc",
+      "enabled",
+      "interpK",
+      "replayK",
+      "bools",
+      "allKinds",
+      "allKinds_length",
+      "mem_bools",
+      "allKinds_complete",
+      "fullK",
+      "interpK_full",
+      "ResponseLiveB",
+      "ResponseLive",
+      "live_census",
+      "fullK_live",
+      "OBST5",
+      "obst5_certified",
+      "tworule_executable_of_live",
+      "noAddK",
+      "noBudgetK",
+      "noRefineK",
+      "OBST0",
+      "LOBST",
+      "obst0_certified",
+      "lobst_certified",
+      "battery_obst5_nonempty",
+      "battery_obst0_nonempty",
+      "battery_lobst_nonempty",
+      "dead_without_addcol",
+      "full_resolves_obst5",
+      "dead_without_budget",
+      "full_resolves_obst0",
+      "dead_without_refine",
+      "full_resolves_lobst",
+      "noRefK",
+      "noRefK_live",
+      "noRefK_ne_fullK",
+      "isRefuse",
+      "nonrefuse_agree",
+      "refuse_distinguishes",
+      "Ctrl",
+      "Sim",
+      "sim_ext",
+      "idSim",
+      "compSim",
+      "comp_id",
+      "id_comp",
+      "comp_assoc",
+      "fullCtrl",
+      "noRefCtrl",
+      "setRef",
+      "eraseRef",
+      "setRef_occ",
+      "setRef_wit",
+      "setRef_prot",
+      "setRef_obs",
+      "setRef_budget",
+      "setRef_licensed",
+      "setRef_refusals"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean at sha256 3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean",
+        "sha256": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2"
+      }
+    ]
+  },
+  "current_contract": "ea33dc918f071452a757d55a007596457f3310f2e9366a8f969a3c9f42f9f4db",
+  "current_scoring": "38a466dcc3412d38c363b4f7330fdf3d99b9650a453f777ab3fb0e307278c32a",
+  "contract_history": [
+    {
+      "sha256": "439a2457cc2101d2a2531d6292ade4bc7411bb8807b934e88ce8bd8f0cbcf24e",
+      "bytes": 3490,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean",
+          "sha256": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:ControllerCategory",
+        "symbols": [
+          "of",
+          "KindDesc",
+          "enabled",
+          "interpK",
+          "replayK",
+          "bools",
+          "allKinds",
+          "allKinds_length",
+          "mem_bools",
+          "allKinds_complete",
+          "fullK",
+          "interpK_full",
+          "ResponseLiveB",
+          "ResponseLive",
+          "live_census",
+          "fullK_live",
+          "OBST5",
+          "obst5_certified",
+          "tworule_executable_of_live",
+          "noAddK",
+          "noBudgetK",
+          "noRefineK",
+          "OBST0",
+          "LOBST",
+          "obst0_certified",
+          "lobst_certified",
+          "battery_obst5_nonempty",
+          "battery_obst0_nonempty",
+          "battery_lobst_nonempty",
+          "dead_without_addcol",
+          "full_resolves_obst5",
+          "dead_without_budget",
+          "full_resolves_obst0",
+          "dead_without_refine",
+          "full_resolves_lobst",
+          "noRefK",
+          "noRefK_live",
+          "noRefK_ne_fullK",
+          "isRefuse",
+          "nonrefuse_agree",
+          "refuse_distinguishes",
+          "Ctrl",
+          "Sim",
+          "sim_ext",
+          "idSim",
+          "compSim",
+          "comp_id",
+          "id_comp",
+          "comp_assoc",
+          "fullCtrl",
+          "noRefCtrl",
+          "setRef",
+          "eraseRef",
+          "setRef_occ",
+          "setRef_wit",
+          "setRef_prot",
+          "setRef_obs",
+          "setRef_budget",
+          "setRef_licensed",
+          "setRef_refusals",
+          "setRef_halted",
+          "wfPair_setRef",
+          "obstP_setRef",
+          "refineOk_setRef",
+          "colOk_setRef",
+          "setRef_step_comm",
+          "eraseSim",
+          "erase_sim",
+          "eraseRef_not_id",
+          "HALTED0",
+          "HALTED1",
+          "halted0_ne_halted1",
+          "constSim",
+          "const_sims_distinct",
+          "two_endo_sims",
+          "every_pair_connected",
+          "sims_never_unique",
+          "InitialCtrl",
+          "no_initial_ctrl",
+          "no_initial_live_ctrl",
+          "StrictSim",
+          "const_not_strict",
+          "idStrict",
+          "eraseStrict",
+          "hasDup",
+          "hasDup_append_fresh",
+          "hasDup_step",
+          "twistRef",
+          "twistF",
+          "twistRef_step",
+          "twist_step_comm",
+          "twistSim",
+          "twistStrict",
+          "DUPSTATE",
+          "twist_ne_erase_at_dup",
+          "strict_not_unique",
+          "replay_hasDup",
+          "reachable_no_dup",
+          "twist_eq_erase_of_no_dup",
+          "twist_erase_agree_reachable",
+          "sim_pinned",
+          "genesis_sims_agree_on_reachable",
+          "strict_agree_on_reachable"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean at sha256 3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean",
+            "sha256": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean\",\n    \"sha256\": \"3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:ControllerCategory\",\n  \"symbols\": [\n    \"of\",\n    \"KindDesc\",\n    \"enabled\",\n    \"interpK\",\n    \"replayK\",\n    \"bools\",\n    \"allKinds\",\n    \"allKinds_length\",\n    \"mem_bools\",\n    \"allKinds_complete\",\n    \"fullK\",\n    \"interpK_full\",\n    \"ResponseLiveB\",\n    \"ResponseLive\",\n    \"live_census\",\n    \"fullK_live\",\n    \"OBST5\",\n    \"obst5_certified\",\n    \"tworule_executable_of_live\",\n    \"noAddK\",\n    \"noBudgetK\",\n    \"noRefineK\",\n    \"OBST0\",\n    \"LOBST\",\n    \"obst0_certified\",\n    \"lobst_certified\",\n    \"battery_obst5_nonempty\",\n    \"battery_obst0_nonempty\",\n    \"battery_lobst_nonempty\",\n    \"dead_without_addcol\",\n    \"full_resolves_obst5\",\n    \"dead_without_budget\",\n    \"full_resolves_obst0\",\n    \"dead_without_refine\",\n    \"full_resolves_lobst\",\n    \"noRefK\",\n    \"noRefK_live\",\n    \"noRefK_ne_fullK\",\n    \"isRefuse\",\n    \"nonrefuse_agree\",\n    \"refuse_distinguishes\",\n    \"Ctrl\",\n    \"Sim\",\n    \"sim_ext\",\n    \"idSim\",\n    \"compSim\",\n    \"comp_id\",\n    \"id_comp\",\n    \"comp_assoc\",\n    \"fullCtrl\",\n    \"noRefCtrl\",\n    \"setRef\",\n    \"eraseRef\",\n    \"setRef_occ\",\n    \"setRef_wit\",\n    \"setRef_prot\",\n    \"setRef_obs\",\n    \"setRef_budget\",\n    \"setRef_licensed\",\n    \"setRef_refusals\",\n    \"setRef_halted\",\n    \"wfPair_setRef\",\n    \"obstP_setRef\",\n    \"refineOk_setRef\",\n    \"colOk_setRef\",\n    \"setRef_step_comm\",\n    \"eraseSim\",\n    \"erase_sim\",\n    \"eraseRef_not_id\",\n    \"HALTED0\",\n    \"HALTED1\",\n    \"halted0_ne_halted1\",\n    \"constSim\",\n    \"const_sims_distinct\",\n    \"two_endo_sims\",\n    \"every_pair_connected\",\n    \"sims_never_unique\",\n    \"InitialCtrl\",\n    \"no_initial_ctrl\",\n    \"no_initial_live_ctrl\",\n    \"StrictSim\",\n    \"const_not_strict\",\n    \"idStrict\",\n    \"eraseStrict\",\n    \"hasDup\",\n    \"hasDup_append_fresh\",\n    \"hasDup_step\",\n    \"twistRef\",\n    \"twistF\",\n    \"twistRef_step\",\n    \"twist_step_comm\",\n    \"twistSim\",\n    \"twistStrict\",\n    \"DUPSTATE\",\n    \"twist_ne_erase_at_dup\",\n    \"strict_not_unique\",\n    \"replay_hasDup\",\n    \"reachable_no_dup\",\n    \"twist_eq_erase_of_no_dup\",\n    \"twist_erase_agree_reachable\",\n    \"sim_pinned\",\n    \"genesis_sims_agree_on_reachable\",\n    \"strict_agree_on_reachable\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean at sha256 3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean\",\n      \"sha256\": \"3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean"
+      ]
+    },
+    {
+      "sha256": "ea33dc918f071452a757d55a007596457f3310f2e9366a8f969a3c9f42f9f4db",
+      "bytes": 2541,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean",
+          "sha256": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:ControllerCategory",
+        "symbols": [
+          "of",
+          "KindDesc",
+          "enabled",
+          "interpK",
+          "replayK",
+          "bools",
+          "allKinds",
+          "allKinds_length",
+          "mem_bools",
+          "allKinds_complete",
+          "fullK",
+          "interpK_full",
+          "ResponseLiveB",
+          "ResponseLive",
+          "live_census",
+          "fullK_live",
+          "OBST5",
+          "obst5_certified",
+          "tworule_executable_of_live",
+          "noAddK",
+          "noBudgetK",
+          "noRefineK",
+          "OBST0",
+          "LOBST",
+          "obst0_certified",
+          "lobst_certified",
+          "battery_obst5_nonempty",
+          "battery_obst0_nonempty",
+          "battery_lobst_nonempty",
+          "dead_without_addcol",
+          "full_resolves_obst5",
+          "dead_without_budget",
+          "full_resolves_obst0",
+          "dead_without_refine",
+          "full_resolves_lobst",
+          "noRefK",
+          "noRefK_live",
+          "noRefK_ne_fullK",
+          "isRefuse",
+          "nonrefuse_agree",
+          "refuse_distinguishes",
+          "Ctrl",
+          "Sim",
+          "sim_ext",
+          "idSim",
+          "compSim",
+          "comp_id",
+          "id_comp",
+          "comp_assoc",
+          "fullCtrl",
+          "noRefCtrl",
+          "setRef",
+          "eraseRef",
+          "setRef_occ",
+          "setRef_wit",
+          "setRef_prot",
+          "setRef_obs",
+          "setRef_budget",
+          "setRef_licensed",
+          "setRef_refusals"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean at sha256 3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean",
+            "sha256": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean\",\n    \"sha256\": \"3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:ControllerCategory\",\n  \"symbols\": [\n    \"of\",\n    \"KindDesc\",\n    \"enabled\",\n    \"interpK\",\n    \"replayK\",\n    \"bools\",\n    \"allKinds\",\n    \"allKinds_length\",\n    \"mem_bools\",\n    \"allKinds_complete\",\n    \"fullK\",\n    \"interpK_full\",\n    \"ResponseLiveB\",\n    \"ResponseLive\",\n    \"live_census\",\n    \"fullK_live\",\n    \"OBST5\",\n    \"obst5_certified\",\n    \"tworule_executable_of_live\",\n    \"noAddK\",\n    \"noBudgetK\",\n    \"noRefineK\",\n    \"OBST0\",\n    \"LOBST\",\n    \"obst0_certified\",\n    \"lobst_certified\",\n    \"battery_obst5_nonempty\",\n    \"battery_obst0_nonempty\",\n    \"battery_lobst_nonempty\",\n    \"dead_without_addcol\",\n    \"full_resolves_obst5\",\n    \"dead_without_budget\",\n    \"full_resolves_obst0\",\n    \"dead_without_refine\",\n    \"full_resolves_lobst\",\n    \"noRefK\",\n    \"noRefK_live\",\n    \"noRefK_ne_fullK\",\n    \"isRefuse\",\n    \"nonrefuse_agree\",\n    \"refuse_distinguishes\",\n    \"Ctrl\",\n    \"Sim\",\n    \"sim_ext\",\n    \"idSim\",\n    \"compSim\",\n    \"comp_id\",\n    \"id_comp\",\n    \"comp_assoc\",\n    \"fullCtrl\",\n    \"noRefCtrl\",\n    \"setRef\",\n    \"eraseRef\",\n    \"setRef_occ\",\n    \"setRef_wit\",\n    \"setRef_prot\",\n    \"setRef_obs\",\n    \"setRef_budget\",\n    \"setRef_licensed\",\n    \"setRef_refusals\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean at sha256 3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean\",\n      \"sha256\": \"3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "c35c529b247ae7c27cf12d22f9d70734fccc555b93657fe21b05e9c680824c6b",
+      "bytes": 1324,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean",
+          "sha256": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 774,
+          "size_bytes": 32015,
+          "theorem_count": 63,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 103
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean",
+            "sha256": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean\",\n    \"sha256\": \"3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 774,\n    \"size_bytes\": 32015,\n    \"theorem_count\": 63,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 103\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean\",\n      \"sha256\": \"3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean"
+      ]
+    },
+    {
+      "sha256": "38a466dcc3412d38c363b4f7330fdf3d99b9650a453f777ab3fb0e307278c32a",
+      "bytes": 1322,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean",
+          "sha256": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 774,
+          "size_bytes": 32015,
+          "theorem_count": 63,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 103
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean",
+            "sha256": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean\",\n    \"sha256\": \"3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 774,\n    \"size_bytes\": 32015,\n    \"theorem_count\": 63,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 103\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean\",\n      \"sha256\": \"3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean"
+      ]
+    }
+  ]
+}

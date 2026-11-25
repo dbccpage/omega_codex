@@ -1,0 +1,212 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ProductOfExperts.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+      "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ProductOfExperts.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+        "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ProductOfExperts.lean (305 lines, 14299 bytes): 32 theorems/lemmas, 12 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "product",
+      "total",
+      "Nonnegative",
+      "masses",
+      "denominator",
+      "CommonSupport",
+      "normalize",
+      "product_nonnegative",
+      "product_zero_iff",
+      "product_positive_iff",
+      "total_nonnegative",
+      "member_le_total",
+      "total_positive_iff",
+      "masses_nonnegative",
+      "denominator_positive_iff",
+      "denominator_zero_iff",
+      "total_div",
+      "normalized_total",
+      "normalized_nonnegative",
+      "normalized_le_one",
+      "normalized_hard_veto",
+      "normalize_none_iff",
+      "GibbsWeight",
+      "energySum",
+      "gibbs_product",
+      "gibbs_positive",
+      "total_scaled",
+      "cancel_right_nonzero",
+      "scaled_ratio",
+      "normalize_success",
+      "gibbs_common_scale",
+      "gibbs_normalized_energy",
+      "sourceFixture",
+      "sourceVeto",
+      "disjoint",
+      "source_fixture_normalized",
+      "source_veto_normalized",
+      "disjoint_support_refused",
+      "empty_candidates_refused",
+      "mathematical_empty_expert_convention",
+      "negative_scores_need_admission",
+      "dyadic_add",
+      "dyadic_positive",
+      "dyadic",
+      "dyadic_energy_fixture"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2127,
+      "original_paths": [
+        "lean4/WitnessedDifference/ProductOfExperts.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ProductOfExperts.lean\",\n    \"sha256\": \"6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ProductOfExperts.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ProductOfExperts.lean\",\n      \"sha256\": \"6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ProductOfExperts.lean (305 lines, 14299 bytes): 32 theorems/lemmas, 12 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"product\",\n    \"total\",\n    \"Nonnegative\",\n    \"masses\",\n    \"denominator\",\n    \"CommonSupport\",\n    \"normalize\",\n    \"product_nonnegative\",\n    \"product_zero_iff\",\n    \"product_positive_iff\",\n    \"total_nonnegative\",\n    \"member_le_total\",\n    \"total_positive_iff\",\n    \"masses_nonnegative\",\n    \"denominator_positive_iff\",\n    \"denominator_zero_iff\",\n    \"total_div\",\n    \"normalized_total\",\n    \"normalized_nonnegative\",\n    \"normalized_le_one\",\n    \"normalized_hard_veto\",\n    \"normalize_none_iff\",\n    \"GibbsWeight\",\n    \"energySum\",\n    \"gibbs_product\",\n    \"gibbs_positive\",\n    \"total_scaled\",\n    \"cancel_right_nonzero\",\n    \"scaled_ratio\",\n    \"normalize_success\",\n    \"gibbs_common_scale\",\n    \"gibbs_normalized_energy\",\n    \"sourceFixture\",\n    \"sourceVeto\",\n    \"disjoint\",\n    \"source_fixture_normalized\",\n    \"source_veto_normalized\",\n    \"disjoint_support_refused\",\n    \"empty_candidates_refused\",\n    \"mathematical_empty_expert_convention\",\n    \"negative_scores_need_admission\",\n    \"dyadic_add\",\n    \"dyadic_positive\",\n    \"dyadic\",\n    \"dyadic_energy_fixture\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+          "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ProductOfExperts.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+            "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ProductOfExperts.lean (305 lines, 14299 bytes): 32 theorems/lemmas, 12 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "product",
+          "total",
+          "Nonnegative",
+          "masses",
+          "denominator",
+          "CommonSupport",
+          "normalize",
+          "product_nonnegative",
+          "product_zero_iff",
+          "product_positive_iff",
+          "total_nonnegative",
+          "member_le_total",
+          "total_positive_iff",
+          "masses_nonnegative",
+          "denominator_positive_iff",
+          "denominator_zero_iff",
+          "total_div",
+          "normalized_total",
+          "normalized_nonnegative",
+          "normalized_le_one",
+          "normalized_hard_veto",
+          "normalize_none_iff",
+          "GibbsWeight",
+          "energySum",
+          "gibbs_product",
+          "gibbs_positive",
+          "total_scaled",
+          "cancel_right_nonzero",
+          "scaled_ratio",
+          "normalize_success",
+          "gibbs_common_scale",
+          "gibbs_normalized_energy",
+          "sourceFixture",
+          "sourceVeto",
+          "disjoint",
+          "source_fixture_normalized",
+          "source_veto_normalized",
+          "disjoint_support_refused",
+          "empty_candidates_refused",
+          "mathematical_empty_expert_convention",
+          "negative_scores_need_admission",
+          "dyadic_add",
+          "dyadic_positive",
+          "dyadic",
+          "dyadic_energy_fixture"
+        ]
+      },
+      "sha256": "96c20786689f54607f52bea62be002712978af80d9bffd51b06950f26f3ece92"
+    }
+  ],
+  "current_contract": "96c20786689f54607f52bea62be002712978af80d9bffd51b06950f26f3ece92",
+  "current_scoring": "167b257846dbe0ccf4b7d852ca2c86be7d25be11a1b438d4d3af5971a172de00",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1034,
+      "original_paths": [
+        "lean4/WitnessedDifference/ProductOfExperts.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ProductOfExperts.lean\",\n    \"sha256\": \"6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ProductOfExperts.lean\",\n      \"sha256\": \"6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 12,\n    \"line_count\": 305,\n    \"size_bytes\": 14299,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 32\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+          "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ProductOfExperts.lean",
+            "sha256": "6febce32691ce01345ca1fa889490412c36b1154293351cbff805c3c5a4a09a7"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 12,
+          "line_count": 305,
+          "size_bytes": 14299,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 32
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "167b257846dbe0ccf4b7d852ca2c86be7d25be11a1b438d4d3af5971a172de00"
+    }
+  ]
+}

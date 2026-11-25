@@ -3,40 +3,44 @@
   "artifact": "code/rust/src/mub/native/mub6_haagerup.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/native/mub6_haagerup.rs",
-      "sha256": "6a1c343ff296c06693322932b94ed2c3f54bf7f53dc784556c0396e0706ebd4e"
+      "sha256": "0c660de35201d55627af4ad4075a1cbbeac137cf82d39aacab592286b6ede063"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/native/mub6_haagerup.rs",
-        "sha256": "6a1c343ff296c06693322932b94ed2c3f54bf7f53dc784556c0396e0706ebd4e"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_haagerup.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/native/mub6_haagerup.rs and live SHA-256 0c660de35201d55627af4ad4075a1cbbeac137cf82d39aacab592286b6ede063.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/native/mub6_haagerup.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "6a1c343ff296c06693322932b94ed2c3f54bf7f53dc784556c0396e0706ebd4e",
-    "subject": "code/rust/src/mub/native/mub6_haagerup.rs"
+    "symbols": [
+      "curvature_margin",
+      "haagerup_phi1_circulation",
+      "circ3",
+      "HaagerupError",
+      "haagerup_h6_matrix",
+      "verify_haagerup_chm",
+      "verify_deltoid_identity",
+      "extract_cross_ratio_exponents",
+      "CrossRatioSpectrum",
+      "OrbitIsolationReport",
+      "verify_orbit_isolation_s6",
+      "verify_orbit_isolation_f6",
+      "verify_orbit_isolation_b6",
+      "build_haagerup_3cycle_boundary",
+      "build_haagerup_cochain",
+      "HaagerupCirculationCert",
+      "certify_haagerup_cycle_circulation",
+      "HaagerupOrbitReceipt",
+      "certify_haagerup_full_orbit"
+    ]
   },
   "contract_history": [
     {
@@ -380,10 +384,58 @@
         "subject": "code/rust/src/mub/native/mub6_haagerup.rs"
       },
       "sha256": "d3eebb58d93780fdbb1ea62b0de454e149a17429e99e758dd383468f39bb1808"
+    },
+    {
+      "bytes": 1576,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_haagerup.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_haagerup.rs\",\n    \"sha256\": \"0c660de35201d55627af4ad4075a1cbbeac137cf82d39aacab592286b6ede063\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:native:mub6_haagerup.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/native/mub6_haagerup.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"curvature_margin\",\n    \"haagerup_phi1_circulation\",\n    \"circ3\",\n    \"HaagerupError\",\n    \"haagerup_h6_matrix\",\n    \"verify_haagerup_chm\",\n    \"verify_deltoid_identity\",\n    \"extract_cross_ratio_exponents\",\n    \"CrossRatioSpectrum\",\n    \"OrbitIsolationReport\",\n    \"verify_orbit_isolation_s6\",\n    \"verify_orbit_isolation_f6\",\n    \"verify_orbit_isolation_b6\",\n    \"build_haagerup_3cycle_boundary\",\n    \"build_haagerup_cochain\",\n    \"HaagerupCirculationCert\",\n    \"certify_haagerup_cycle_circulation\",\n    \"HaagerupOrbitReceipt\",\n    \"certify_haagerup_full_orbit\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/native/mub6_haagerup.rs and live SHA-256 0c660de35201d55627af4ad4075a1cbbeac137cf82d39aacab592286b6ede063.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_haagerup.rs",
+          "sha256": "0c660de35201d55627af4ad4075a1cbbeac137cf82d39aacab592286b6ede063"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_haagerup.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/native/mub6_haagerup.rs and live SHA-256 0c660de35201d55627af4ad4075a1cbbeac137cf82d39aacab592286b6ede063.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/native/mub6_haagerup.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "curvature_margin",
+          "haagerup_phi1_circulation",
+          "circ3",
+          "HaagerupError",
+          "haagerup_h6_matrix",
+          "verify_haagerup_chm",
+          "verify_deltoid_identity",
+          "extract_cross_ratio_exponents",
+          "CrossRatioSpectrum",
+          "OrbitIsolationReport",
+          "verify_orbit_isolation_s6",
+          "verify_orbit_isolation_f6",
+          "verify_orbit_isolation_b6",
+          "build_haagerup_3cycle_boundary",
+          "build_haagerup_cochain",
+          "HaagerupCirculationCert",
+          "certify_haagerup_cycle_circulation",
+          "HaagerupOrbitReceipt",
+          "certify_haagerup_full_orbit"
+        ]
+      },
+      "sha256": "80d68e48d95b79d2f4098fb715e88e19296791f61cb846d2a57e31e0dac6f9fb"
     }
   ],
-  "current_contract": "d3eebb58d93780fdbb1ea62b0de454e149a17429e99e758dd383468f39bb1808",
-  "current_scoring": "f311b4a074da980dbc27a7e1645ec356dba0110719546140406093fd27a149e7",
+  "current_contract": "80d68e48d95b79d2f4098fb715e88e19296791f61cb846d2a57e31e0dac6f9fb",
+  "current_scoring": "36eb57033bf798f030affc9088af7061bbe8159b6f5288e6b868843e72e54a24",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/omega_native/mub6_haagerup.rs.contract.yaml": "f2ca7e787dc19960809281f7ceb4454476fa9dc4cc4fafce00b953599ea90efe",
@@ -1466,6 +1518,58 @@
         "score_token": null
       },
       "sha256": "f311b4a074da980dbc27a7e1645ec356dba0110719546140406093fd27a149e7"
+    },
+    {
+      "bytes": 1595,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_haagerup.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_haagerup.rs\",\n    \"sha256\": \"0c660de35201d55627af4ad4075a1cbbeac137cf82d39aacab592286b6ede063\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_haagerup.rs, AuthorityEffect=None, and 19 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=44, max_nesting=3 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 489,\n    \"file_total_ccn\": 72,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 44,\n    \"max_nesting\": 3,\n    \"method_count\": 25\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_haagerup.rs",
+          "sha256": "0c660de35201d55627af4ad4075a1cbbeac137cf82d39aacab592286b6ede063"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_haagerup.rs, AuthorityEffect=None, and 19 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=44, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 44,
+          "file_max_ccn": 9,
+          "file_nloc": 489,
+          "file_total_ccn": 72,
+          "max_nesting": 3,
+          "method_count": 25
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "36eb57033bf798f030affc9088af7061bbe8159b6f5288e6b868843e72e54a24"
     }
   ]
 }

@@ -1,0 +1,188 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DaggerObserverPairing.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+        "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/DaggerObserverPairing.lean (287 lines, 11045 bytes): 16 theorems/lemmas, 15 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "GeneratorDagger",
+      "identityHom",
+      "composeHom",
+      "signedHom_ext_units",
+      "signedDaggerHom",
+      "signedDagger",
+      "signedDagger_unit",
+      "signedDagger_add",
+      "signedDagger_neg",
+      "signedDagger_involutive",
+      "pairDagger",
+      "tensorLeftHom",
+      "tensorRightHom",
+      "signedDagger_tensor",
+      "IVec2",
+      "vecZero",
+      "vecAdd",
+      "vecNeg",
+      "ivec2Group",
+      "dot",
+      "int_square_nonnegative",
+      "dot_self_nonnegative",
+      "dot_self_eq_zero_iff",
+      "Observation",
+      "observerPairing",
+      "observerPairing_symmetric",
+      "observerPairing_self_nonnegative",
+      "observerPairing_self_zero_iff_kernel",
+      "signedSub",
+      "observed_sub_eq_zero_iff",
+      "same_observation_iff_null_difference",
+      "no_rank_one_integer_complex_structure",
+      "positive_pairing_not_unique"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1888,
+      "original_paths": [
+        "lean4/WitnessedDifference/DaggerObserverPairing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/DaggerObserverPairing.lean\",\n    \"sha256\": \"c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/DaggerObserverPairing.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/DaggerObserverPairing.lean\",\n      \"sha256\": \"c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/DaggerObserverPairing.lean (287 lines, 11045 bytes): 16 theorems/lemmas, 15 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"GeneratorDagger\",\n    \"identityHom\",\n    \"composeHom\",\n    \"signedHom_ext_units\",\n    \"signedDaggerHom\",\n    \"signedDagger\",\n    \"signedDagger_unit\",\n    \"signedDagger_add\",\n    \"signedDagger_neg\",\n    \"signedDagger_involutive\",\n    \"pairDagger\",\n    \"tensorLeftHom\",\n    \"tensorRightHom\",\n    \"signedDagger_tensor\",\n    \"IVec2\",\n    \"vecZero\",\n    \"vecAdd\",\n    \"vecNeg\",\n    \"ivec2Group\",\n    \"dot\",\n    \"int_square_nonnegative\",\n    \"dot_self_nonnegative\",\n    \"dot_self_eq_zero_iff\",\n    \"Observation\",\n    \"observerPairing\",\n    \"observerPairing_symmetric\",\n    \"observerPairing_self_nonnegative\",\n    \"observerPairing_self_zero_iff_kernel\",\n    \"signedSub\",\n    \"observed_sub_eq_zero_iff\",\n    \"same_observation_iff_null_difference\",\n    \"no_rank_one_integer_complex_structure\",\n    \"positive_pairing_not_unique\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+          "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DaggerObserverPairing.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+            "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/DaggerObserverPairing.lean (287 lines, 11045 bytes): 16 theorems/lemmas, 15 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GeneratorDagger",
+          "identityHom",
+          "composeHom",
+          "signedHom_ext_units",
+          "signedDaggerHom",
+          "signedDagger",
+          "signedDagger_unit",
+          "signedDagger_add",
+          "signedDagger_neg",
+          "signedDagger_involutive",
+          "pairDagger",
+          "tensorLeftHom",
+          "tensorRightHom",
+          "signedDagger_tensor",
+          "IVec2",
+          "vecZero",
+          "vecAdd",
+          "vecNeg",
+          "ivec2Group",
+          "dot",
+          "int_square_nonnegative",
+          "dot_self_nonnegative",
+          "dot_self_eq_zero_iff",
+          "Observation",
+          "observerPairing",
+          "observerPairing_symmetric",
+          "observerPairing_self_nonnegative",
+          "observerPairing_self_zero_iff_kernel",
+          "signedSub",
+          "observed_sub_eq_zero_iff",
+          "same_observation_iff_null_difference",
+          "no_rank_one_integer_complex_structure",
+          "positive_pairing_not_unique"
+        ]
+      },
+      "sha256": "63077b817dae142065bdcaccdb1fe577733b1868e59a2cc9bf224b56c8ec5894"
+    }
+  ],
+  "current_contract": "63077b817dae142065bdcaccdb1fe577733b1868e59a2cc9bf224b56c8ec5894",
+  "current_scoring": "24e4de4ab7b6cca2f884d450d57f86f871647712153597254d8daac7eb1afb76",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1044,
+      "original_paths": [
+        "lean4/WitnessedDifference/DaggerObserverPairing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/DaggerObserverPairing.lean\",\n    \"sha256\": \"c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/DaggerObserverPairing.lean\",\n      \"sha256\": \"c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 15,\n    \"line_count\": 287,\n    \"size_bytes\": 11045,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 16\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+          "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+            "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 15,
+          "line_count": 287,
+          "size_bytes": 11045,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 16
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "24e4de4ab7b6cca2f884d450d57f86f871647712153597254d8daac7eb1afb76"
+    }
+  ]
+}

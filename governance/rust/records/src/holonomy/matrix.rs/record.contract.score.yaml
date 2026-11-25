@@ -3,40 +3,31 @@
   "artifact": "code/rust/src/holonomy/matrix.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/holonomy/matrix.rs",
-      "sha256": "e55a990ca19c05f84805c871435b4c69d63aa468f1aa1c03e79645af9ed2ad1d"
+      "sha256": "3a732859fbb0df2764bd45143dfc64c2700ed284e6e81f07f246906179cd5cdc"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/holonomy/matrix.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/holonomy/matrix.rs",
-        "sha256": "e55a990ca19c05f84805c871435b4c69d63aa468f1aa1c03e79645af9ed2ad1d"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:source:src:holonomy:matrix",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Exact rational matrix arithmetic and field abstractions over Q and Q(i). AuthorityEffect: None. Governing Rule: RULE[user_global] (Strict Zero-Float Law).",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "e55a990ca19c05f84805c871435b4c69d63aa468f1aa1c03e79645af9ed2ad1d",
-    "subject": "code/rust/src/holonomy/matrix.rs"
+    "symbols": [
+      "ExactScalar",
+      "RationalComponent",
+      "ScalarRef",
+      "GaussianRational",
+      "ExactMatrix",
+      "RationalMatrix"
+    ]
   },
   "contract_history": [
     {
@@ -2505,10 +2496,45 @@
         "subject": "code/rust/src/holonomy/matrix.rs"
       },
       "sha256": "37ece0fb0e044765bb2cdb4c78608a48af40d6b39d5fc095b8f41b8ca380e2f0"
+    },
+    {
+      "bytes": 1053,
+      "original_paths": [
+        "code/rust/src/holonomy/matrix.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/matrix.rs\",\n    \"sha256\": \"3a732859fbb0df2764bd45143dfc64c2700ed284e6e81f07f246906179cd5cdc\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/holonomy/matrix.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:holonomy:matrix\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact rational matrix arithmetic and field abstractions over Q and Q(i). AuthorityEffect: None. Governing Rule: RULE[user_global] (Strict Zero-Float Law).\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ExactScalar\",\n    \"RationalComponent\",\n    \"ScalarRef\",\n    \"GaussianRational\",\n    \"ExactMatrix\",\n    \"RationalMatrix\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/matrix.rs",
+          "sha256": "3a732859fbb0df2764bd45143dfc64c2700ed284e6e81f07f246906179cd5cdc"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/holonomy/matrix.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:holonomy:matrix",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact rational matrix arithmetic and field abstractions over Q and Q(i). AuthorityEffect: None. Governing Rule: RULE[user_global] (Strict Zero-Float Law).",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ExactScalar",
+          "RationalComponent",
+          "ScalarRef",
+          "GaussianRational",
+          "ExactMatrix",
+          "RationalMatrix"
+        ]
+      },
+      "sha256": "94309fceadb1e82d5adce11257059d457d480373e074ddcaa2cb0648ee8b4985"
     }
   ],
-  "current_contract": "37ece0fb0e044765bb2cdb4c78608a48af40d6b39d5fc095b8f41b8ca380e2f0",
-  "current_scoring": "898b208c5e7099d240578124da6e037bd31214733c35d41ef30fc4b949e1f413",
+  "current_contract": "94309fceadb1e82d5adce11257059d457d480373e074ddcaa2cb0648ee8b4985",
+  "current_scoring": "0a988fae2b1c1bc753ea26746c432c766509f0a390847c965f0ac96fd1e9602a",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/holonomy/matrix.rs.contract.yaml": "7b11c3e381dd1596f01b8695cd8f8ac378b83717a09710438be1318554079f6d",
@@ -8505,6 +8531,58 @@
         "score_token": null
       },
       "sha256": "898b208c5e7099d240578124da6e037bd31214733c35d41ef30fc4b949e1f413"
+    },
+    {
+      "bytes": 1434,
+      "original_paths": [
+        "code/rust/src/holonomy/matrix.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/matrix.rs\",\n    \"sha256\": \"3a732859fbb0df2764bd45143dfc64c2700ed284e6e81f07f246906179cd5cdc\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=105, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=840, methods=104, public_symbols=6).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 105,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 840,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/matrix.rs",
+          "sha256": "3a732859fbb0df2764bd45143dfc64c2700ed284e6e81f07f246906179cd5cdc"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=105, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=840, methods=104, public_symbols=6).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 105,
+          "file_max_ccn": 8,
+          "file_nloc": 840,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "0a988fae2b1c1bc753ea26746c432c766509f0a390847c965f0ac96fd1e9602a"
     }
   ]
 }

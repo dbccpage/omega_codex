@@ -1,0 +1,126 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/entanglement.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/entanglement.rs",
+      "sha256": "4ebb0a10fd3b7a36acc6680ce141aef620403c13723c60f824483bc4d9b1ef79"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:entanglement.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/entanglement.rs and live SHA-256 4ebb0a10fd3b7a36acc6680ce141aef620403c13723c60f824483bc4d9b1ef79.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Bipartite entanglement of pure states, and partial traces. For a pure state `psi` on `C^dA (x) C^dB` the coefficient matrix `Psi_ij = <i j|psi>` has singular values `s_k` (the Schmidt coefficients). The Schmidt probabilities `s_k^2 / <psi|p",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AUTHORITY_FENCE",
+      "EntanglementError",
+      "Entanglement"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1272,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/entanglement.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/entanglement.rs\",\n    \"sha256\": \"4ebb0a10fd3b7a36acc6680ce141aef620403c13723c60f824483bc4d9b1ef79\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:entanglement.rs\",\n  \"purpose\": \"Bipartite entanglement of pure states, and partial traces. For a pure state `psi` on `C^dA (x) C^dB` the coefficient matrix `Psi_ij = <i j|psi>` has singular values `s_k` (the Schmidt coefficients). The Schmidt probabilities `s_k^2 / <psi|p\",\n  \"symbols\": [\n    \"AUTHORITY_FENCE\",\n    \"EntanglementError\",\n    \"Entanglement\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/entanglement.rs and live SHA-256 4ebb0a10fd3b7a36acc6680ce141aef620403c13723c60f824483bc4d9b1ef79.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/entanglement.rs",
+          "sha256": "4ebb0a10fd3b7a36acc6680ce141aef620403c13723c60f824483bc4d9b1ef79"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:entanglement.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/entanglement.rs and live SHA-256 4ebb0a10fd3b7a36acc6680ce141aef620403c13723c60f824483bc4d9b1ef79.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Bipartite entanglement of pure states, and partial traces. For a pure state `psi` on `C^dA (x) C^dB` the coefficient matrix `Psi_ij = <i j|psi>` has singular values `s_k` (the Schmidt coefficients). The Schmidt probabilities `s_k^2 / <psi|p",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AUTHORITY_FENCE",
+          "EntanglementError",
+          "Entanglement"
+        ]
+      },
+      "sha256": "776c5294da058a5180256ae6224e54780ed705c28d34e9f1fa92fa2b62a261c4"
+    }
+  ],
+  "current_contract": "776c5294da058a5180256ae6224e54780ed705c28d34e9f1fa92fa2b62a261c4",
+  "current_scoring": "88fd2b6a450d9bfd3f352e92ed828ab3dbbeb5e8427b6e85130bc86d1a951d5b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1855,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/entanglement.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/entanglement.rs\",\n    \"sha256\": \"4ebb0a10fd3b7a36acc6680ce141aef620403c13723c60f824483bc4d9b1ef79\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Numerical\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:entanglement.rs, AuthorityEffect=None, and 3 extracted symbols.\",\n    \"G2\": \"Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=9, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=39, max_nesting=3 -> D.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 530,\n    \"file_total_ccn\": 93,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 39,\n    \"max_nesting\": 3,\n    \"method_count\": 34\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/entanglement.rs\",\n      \"sha256\": \"4ebb0a10fd3b7a36acc6680ce141aef620403c13723c60f824483bc4d9b1ef79\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/entanglement.rs",
+          "sha256": "4ebb0a10fd3b7a36acc6680ce141aef620403c13723c60f824483bc4d9b1ef79"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:entanglement.rs, AuthorityEffect=None, and 3 extracted symbols.",
+          "G2": "Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=9, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=39, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/entanglement.rs",
+            "sha256": "4ebb0a10fd3b7a36acc6680ce141aef620403c13723c60f824483bc4d9b1ef79"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 39,
+          "file_max_ccn": 9,
+          "file_nloc": 530,
+          "file_total_ccn": 93,
+          "max_nesting": 3,
+          "method_count": 34
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "88fd2b6a450d9bfd3f352e92ed828ab3dbbeb5e8427b6e85130bc86d1a951d5b"
+    }
+  ]
+}

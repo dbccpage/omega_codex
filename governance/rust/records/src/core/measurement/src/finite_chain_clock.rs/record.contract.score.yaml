@@ -1,0 +1,164 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/measurement/src/finite_chain_clock.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/measurement/src/finite_chain_clock.rs",
+      "sha256": "16a91babdf7d018154cf69c5d97d3b6c2ab4dcec81d4afc906f7c210a7cd8271"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_measurement:code-rust-src-core-measurement-src-finite_chain_clock.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Conditional adequacy of exact finite calibrated chains. The occurrence chain, coupling, reference durations, positive calibration, readouts and edge budgets are declared data. Summation and te...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ChainClockError",
+      "ChainClock",
+      "ClockIntervalBound",
+      "checked_invariant_1f74e802",
+      "fmt",
+      "canonical",
+      "canonical_vector",
+      "check_edge_budget",
+      "new",
+      "exact_from_durations",
+      "durations",
+      "readings",
+      "calibration",
+      "error_budgets",
+      "edge_count",
+      "interval_bound",
+      "verify_interval_bound",
+      "all_interval_bounds",
+      "coarsen",
+      "refines",
+      "q",
+      "example",
+      "all_intervals_telescope_and_nontrivial_blocks_preserve_bounds",
+      "conditional_refinement_accepts_larger_coarse_budgets_only",
+      "refuses_malformed_underbudget_and_unordered_data",
+      "empty_chain_identity_and_forged_interval",
+      "exact_duration_representation_commutes_with_block_sums"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1838,
+      "original_paths": [
+        "code/rust/src/core/measurement/src/finite_chain_clock.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/measurement/src/finite_chain_clock.rs\",\n    \"sha256\": \"16a91babdf7d018154cf69c5d97d3b6c2ab4dcec81d4afc906f7c210a7cd8271\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_measurement:code-rust-src-core-measurement-src-finite_chain_clock.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Conditional adequacy of exact finite calibrated chains. The occurrence chain, coupling, reference durations, positive calibration, readouts and edge budgets are declared data. Summation and te...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ChainClockError\",\n    \"ChainClock\",\n    \"ClockIntervalBound\",\n    \"checked_invariant_1f74e802\",\n    \"fmt\",\n    \"canonical\",\n    \"canonical_vector\",\n    \"check_edge_budget\",\n    \"new\",\n    \"exact_from_durations\",\n    \"durations\",\n    \"readings\",\n    \"calibration\",\n    \"error_budgets\",\n    \"edge_count\",\n    \"interval_bound\",\n    \"verify_interval_bound\",\n    \"all_interval_bounds\",\n    \"coarsen\",\n    \"refines\",\n    \"q\",\n    \"example\",\n    \"all_intervals_telescope_and_nontrivial_blocks_preserve_bounds\",\n    \"conditional_refinement_accepts_larger_coarse_budgets_only\",\n    \"refuses_malformed_underbudget_and_unordered_data\",\n    \"empty_chain_identity_and_forged_interval\",\n    \"exact_duration_representation_commutes_with_block_sums\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/measurement/src/finite_chain_clock.rs",
+          "sha256": "16a91babdf7d018154cf69c5d97d3b6c2ab4dcec81d4afc906f7c210a7cd8271"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_measurement:code-rust-src-core-measurement-src-finite_chain_clock.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Conditional adequacy of exact finite calibrated chains. The occurrence chain, coupling, reference durations, positive calibration, readouts and edge budgets are declared data. Summation and te...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ChainClockError",
+          "ChainClock",
+          "ClockIntervalBound",
+          "checked_invariant_1f74e802",
+          "fmt",
+          "canonical",
+          "canonical_vector",
+          "check_edge_budget",
+          "new",
+          "exact_from_durations",
+          "durations",
+          "readings",
+          "calibration",
+          "error_budgets",
+          "edge_count",
+          "interval_bound",
+          "verify_interval_bound",
+          "all_interval_bounds",
+          "coarsen",
+          "refines",
+          "q",
+          "example",
+          "all_intervals_telescope_and_nontrivial_blocks_preserve_bounds",
+          "conditional_refinement_accepts_larger_coarse_budgets_only",
+          "refuses_malformed_underbudget_and_unordered_data",
+          "empty_chain_identity_and_forged_interval",
+          "exact_duration_representation_commutes_with_block_sums"
+        ]
+      },
+      "sha256": "eb9a347272dc13c26f2676bee48a079778003331db69389bd91c91d9c578b367"
+    }
+  ],
+  "current_contract": "eb9a347272dc13c26f2676bee48a079778003331db69389bd91c91d9c578b367",
+  "current_scoring": "72f8645d0d4b5fb4612ee6380961288f6a7934f153870a7273a2c82f4753a840",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1513,
+      "original_paths": [
+        "code/rust/src/core/measurement/src/finite_chain_clock.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/measurement/src/finite_chain_clock.rs\",\n    \"sha256\": \"16a91babdf7d018154cf69c5d97d3b6c2ab4dcec81d4afc906f7c210a7cd8271\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=25, max_nesting=2 -> C.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/measurement/src/finite_chain_clock.rs\",\n      \"sha256\": \"16a91babdf7d018154cf69c5d97d3b6c2ab4dcec81d4afc906f7c210a7cd8271\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/measurement/src/finite_chain_clock.rs",
+          "sha256": "16a91babdf7d018154cf69c5d97d3b6c2ab4dcec81d4afc906f7c210a7cd8271"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=25, max_nesting=2 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/measurement/src/finite_chain_clock.rs",
+            "sha256": "16a91babdf7d018154cf69c5d97d3b6c2ab4dcec81d4afc906f7c210a7cd8271"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "72f8645d0d4b5fb4612ee6380961288f6a7934f153870a7273a2c82f4753a840"
+    }
+  ]
+}

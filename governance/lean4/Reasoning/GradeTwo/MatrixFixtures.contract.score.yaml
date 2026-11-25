@@ -1,0 +1,158 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeTwo/MatrixFixtures.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/GradeTwo/MatrixFixtures.lean",
+      "sha256": "575ebce96e8d37c16a41af90e50a043730fc0004fa94da44771c09bea4baa552"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/MatrixFixtures.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeTwo/MatrixFixtures.lean",
+        "sha256": "575ebce96e8d37c16a41af90e50a043730fc0004fa94da44771c09bea4baa552"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/GradeTwo/MatrixFixtures.lean (123 lines, 4429 bytes): 12 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "input",
+      "four_columns",
+      "first_row",
+      "second_row",
+      "last_row_redundant",
+      "add_eq_zero_iff",
+      "kernel_free_coordinates",
+      "kernelVector",
+      "kernel_member",
+      "kernel_reconstruct",
+      "kernel_parameters_unique",
+      "named_vectors",
+      "sigmaY",
+      "sigmaYFactor",
+      "sigmaYInverse",
+      "coordinates",
+      "imaginary_pivot_replay",
+      "imaginary_factor_inverse"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1433,
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/MatrixFixtures.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeTwo/MatrixFixtures.lean\",\n    \"sha256\": \"575ebce96e8d37c16a41af90e50a043730fc0004fa94da44771c09bea4baa552\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeTwo/MatrixFixtures.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/MatrixFixtures.lean\",\n      \"sha256\": \"575ebce96e8d37c16a41af90e50a043730fc0004fa94da44771c09bea4baa552\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeTwo/MatrixFixtures.lean (123 lines, 4429 bytes): 12 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"input\",\n    \"four_columns\",\n    \"first_row\",\n    \"second_row\",\n    \"last_row_redundant\",\n    \"add_eq_zero_iff\",\n    \"kernel_free_coordinates\",\n    \"kernelVector\",\n    \"kernel_member\",\n    \"kernel_reconstruct\",\n    \"kernel_parameters_unique\",\n    \"named_vectors\",\n    \"sigmaY\",\n    \"sigmaYFactor\",\n    \"sigmaYInverse\",\n    \"coordinates\",\n    \"imaginary_pivot_replay\",\n    \"imaginary_factor_inverse\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeTwo/MatrixFixtures.lean",
+          "sha256": "575ebce96e8d37c16a41af90e50a043730fc0004fa94da44771c09bea4baa552"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/MatrixFixtures.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/MatrixFixtures.lean",
+            "sha256": "575ebce96e8d37c16a41af90e50a043730fc0004fa94da44771c09bea4baa552"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeTwo/MatrixFixtures.lean (123 lines, 4429 bytes): 12 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "input",
+          "four_columns",
+          "first_row",
+          "second_row",
+          "last_row_redundant",
+          "add_eq_zero_iff",
+          "kernel_free_coordinates",
+          "kernelVector",
+          "kernel_member",
+          "kernel_reconstruct",
+          "kernel_parameters_unique",
+          "named_vectors",
+          "sigmaY",
+          "sigmaYFactor",
+          "sigmaYInverse",
+          "coordinates",
+          "imaginary_pivot_replay",
+          "imaginary_factor_inverse"
+        ]
+      },
+      "sha256": "49a238c3b310f22073276252660f2457100c08c6832da102047186316faa3d49"
+    }
+  ],
+  "current_contract": "49a238c3b310f22073276252660f2457100c08c6832da102047186316faa3d49",
+  "current_scoring": "3a4ee14ec66b2e317e8f90b8a1b19be3e2b845c7552ca9833c5aaa65f4c1a81c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1026,
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/MatrixFixtures.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeTwo/MatrixFixtures.lean\",\n    \"sha256\": \"575ebce96e8d37c16a41af90e50a043730fc0004fa94da44771c09bea4baa552\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/MatrixFixtures.lean\",\n      \"sha256\": \"575ebce96e8d37c16a41af90e50a043730fc0004fa94da44771c09bea4baa552\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 6,\n    \"line_count\": 123,\n    \"size_bytes\": 4429,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 12\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeTwo/MatrixFixtures.lean",
+          "sha256": "575ebce96e8d37c16a41af90e50a043730fc0004fa94da44771c09bea4baa552"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/MatrixFixtures.lean",
+            "sha256": "575ebce96e8d37c16a41af90e50a043730fc0004fa94da44771c09bea4baa552"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 6,
+          "line_count": 123,
+          "size_bytes": 4429,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 12
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "3a4ee14ec66b2e317e8f90b8a1b19be3e2b845c7552ca9833c5aaa65f4c1a81c"
+    }
+  ]
+}

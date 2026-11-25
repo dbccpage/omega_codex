@@ -1,0 +1,246 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean",
+      "sha256": "059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:L1NativeCohomology:L1cT07BianchiNilpotency",
+    "symbols": [
+      "TrianglePotential",
+      "TriangleCochain1",
+      "triangle_d0",
+      "triangle_d1",
+      "triangle_bianchi_nilpotency",
+      "PlaquettePotential",
+      "PlaquetteCochain1",
+      "plaquette_d0",
+      "plaquette_d1",
+      "plaquette_bianchi_nilpotency",
+      "Cycle5Potential",
+      "cycle5_loop_circulation",
+      "cycle5_loop_nilpotency"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean at sha256 059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean",
+        "sha256": "059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04"
+      }
+    ]
+  },
+  "current_contract": "bd7013285606f1e76d18522ab00669b297cf0c586c47a3d902374e0083a578d1",
+  "current_scoring": "f61e490ed0605ca8b6439bd0b164d19973a2a5e9096fa1b0fd67ef59449efbec",
+  "contract_history": [
+    {
+      "sha256": "300908d4a8fec359b1de4dabe241d49a242591a70c1c1d4453b4ad67eaf6e97d",
+      "bytes": 1668,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t07_bianchi_nilpotency.lean",
+          "sha256": "059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:l1_native_cohomology:l1c_t07_bianchi_nilpotency",
+        "symbols": [
+          "TrianglePotential",
+          "TriangleCochain1",
+          "triangle_d0",
+          "triangle_d1",
+          "triangle_bianchi_nilpotency",
+          "PlaquettePotential",
+          "PlaquetteCochain1",
+          "plaquette_d0",
+          "plaquette_d1",
+          "plaquette_bianchi_nilpotency",
+          "Cycle5Potential",
+          "cycle5_loop_circulation",
+          "cycle5_loop_nilpotency"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t07_bianchi_nilpotency.lean at sha256 059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t07_bianchi_nilpotency.lean",
+            "sha256": "059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t07_bianchi_nilpotency.lean\",\n    \"sha256\": \"059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:l1_native_cohomology:l1c_t07_bianchi_nilpotency\",\n  \"symbols\": [\n    \"TrianglePotential\",\n    \"TriangleCochain1\",\n    \"triangle_d0\",\n    \"triangle_d1\",\n    \"triangle_bianchi_nilpotency\",\n    \"PlaquettePotential\",\n    \"PlaquetteCochain1\",\n    \"plaquette_d0\",\n    \"plaquette_d1\",\n    \"plaquette_bianchi_nilpotency\",\n    \"Cycle5Potential\",\n    \"cycle5_loop_circulation\",\n    \"cycle5_loop_nilpotency\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t07_bianchi_nilpotency.lean at sha256 059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t07_bianchi_nilpotency.lean\",\n      \"sha256\": \"059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t07_bianchi_nilpotency.lean"
+      ]
+    },
+    {
+      "sha256": "bd7013285606f1e76d18522ab00669b297cf0c586c47a3d902374e0083a578d1",
+      "bytes": 1644,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean",
+          "sha256": "059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:L1NativeCohomology:L1cT07BianchiNilpotency",
+        "symbols": [
+          "TrianglePotential",
+          "TriangleCochain1",
+          "triangle_d0",
+          "triangle_d1",
+          "triangle_bianchi_nilpotency",
+          "PlaquettePotential",
+          "PlaquetteCochain1",
+          "plaquette_d0",
+          "plaquette_d1",
+          "plaquette_bianchi_nilpotency",
+          "Cycle5Potential",
+          "cycle5_loop_circulation",
+          "cycle5_loop_nilpotency"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean at sha256 059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean",
+            "sha256": "059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean\",\n    \"sha256\": \"059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:L1NativeCohomology:L1cT07BianchiNilpotency\",\n  \"symbols\": [\n    \"TrianglePotential\",\n    \"TriangleCochain1\",\n    \"triangle_d0\",\n    \"triangle_d1\",\n    \"triangle_bianchi_nilpotency\",\n    \"PlaquettePotential\",\n    \"PlaquetteCochain1\",\n    \"plaquette_d0\",\n    \"plaquette_d1\",\n    \"plaquette_bianchi_nilpotency\",\n    \"Cycle5Potential\",\n    \"cycle5_loop_circulation\",\n    \"cycle5_loop_nilpotency\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean at sha256 059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean\",\n      \"sha256\": \"059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "d2b286fa31b4339e023e1206e4e8002c3e2f3e81d831dd8b736835f3922b2a84",
+      "bytes": 1294,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t07_bianchi_nilpotency.lean",
+          "sha256": "059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 99,
+          "size_bytes": 3130,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t07_bianchi_nilpotency.lean",
+            "sha256": "059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t07_bianchi_nilpotency.lean\",\n    \"sha256\": \"059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 99,\n    \"size_bytes\": 3130,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t07_bianchi_nilpotency.lean\",\n      \"sha256\": \"059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t07_bianchi_nilpotency.lean"
+      ]
+    },
+    {
+      "sha256": "f61e490ed0605ca8b6439bd0b164d19973a2a5e9096fa1b0fd67ef59449efbec",
+      "bytes": 1282,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean",
+          "sha256": "059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 99,
+          "size_bytes": 3130,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean",
+            "sha256": "059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean\",\n    \"sha256\": \"059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 99,\n    \"size_bytes\": 3130,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean\",\n      \"sha256\": \"059529559655bf78fc299a6ea3758028e4b28a16e19985871d356b14108e6a04\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology/L1cT07BianchiNilpotency.lean"
+      ]
+    }
+  ]
+}

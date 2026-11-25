@@ -1,0 +1,164 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+      "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ApartnessSchemaPrices.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+        "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ApartnessSchemaPrices.lean (220 lines, 9245 bytes): 8 theorems/lemmas, 11 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DiffObs",
+      "ZeroRel",
+      "obsApart",
+      "Cotrans",
+      "Stable",
+      "Located",
+      "WLEM",
+      "DNE",
+      "viewObs",
+      "Tri",
+      "wlemView",
+      "pairView",
+      "cotrans_schema_iff_wlem",
+      "stability_schema_iff_dne",
+      "located_schema_implies_wlem",
+      "located_of_decidable",
+      "obsApart_cotrans_of_decidable",
+      "boolObs",
+      "boolObs_cotrans",
+      "boolObs_located",
+      "oriented_not_cotrans"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1484,
+      "original_paths": [
+        "lean4/WitnessedDifference/ApartnessSchemaPrices.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ApartnessSchemaPrices.lean\",\n    \"sha256\": \"36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ApartnessSchemaPrices.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ApartnessSchemaPrices.lean\",\n      \"sha256\": \"36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ApartnessSchemaPrices.lean (220 lines, 9245 bytes): 8 theorems/lemmas, 11 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DiffObs\",\n    \"ZeroRel\",\n    \"obsApart\",\n    \"Cotrans\",\n    \"Stable\",\n    \"Located\",\n    \"WLEM\",\n    \"DNE\",\n    \"viewObs\",\n    \"Tri\",\n    \"wlemView\",\n    \"pairView\",\n    \"cotrans_schema_iff_wlem\",\n    \"stability_schema_iff_dne\",\n    \"located_schema_implies_wlem\",\n    \"located_of_decidable\",\n    \"obsApart_cotrans_of_decidable\",\n    \"boolObs\",\n    \"boolObs_cotrans\",\n    \"boolObs_located\",\n    \"oriented_not_cotrans\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+          "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ApartnessSchemaPrices.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+            "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ApartnessSchemaPrices.lean (220 lines, 9245 bytes): 8 theorems/lemmas, 11 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DiffObs",
+          "ZeroRel",
+          "obsApart",
+          "Cotrans",
+          "Stable",
+          "Located",
+          "WLEM",
+          "DNE",
+          "viewObs",
+          "Tri",
+          "wlemView",
+          "pairView",
+          "cotrans_schema_iff_wlem",
+          "stability_schema_iff_dne",
+          "located_schema_implies_wlem",
+          "located_of_decidable",
+          "obsApart_cotrans_of_decidable",
+          "boolObs",
+          "boolObs_cotrans",
+          "boolObs_located",
+          "oriented_not_cotrans"
+        ]
+      },
+      "sha256": "77523113a2ecaec0a3d3c35e479ef23363308156199b2a34b86c4f541262012f"
+    }
+  ],
+  "current_contract": "77523113a2ecaec0a3d3c35e479ef23363308156199b2a34b86c4f541262012f",
+  "current_scoring": "b19b534cb8caf5a62a3ba0be0bbbcb02d7b8d3c8409a1b86d97dd8c3d018b911",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1042,
+      "original_paths": [
+        "lean4/WitnessedDifference/ApartnessSchemaPrices.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ApartnessSchemaPrices.lean\",\n    \"sha256\": \"36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ApartnessSchemaPrices.lean\",\n      \"sha256\": \"36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 11,\n    \"line_count\": 220,\n    \"size_bytes\": 9245,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 8\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+          "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+            "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 11,
+          "line_count": 220,
+          "size_bytes": 9245,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 8
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "b19b534cb8caf5a62a3ba0be0bbbcb02d7b8d3c8409a1b86d97dd8c3d018b911"
+    }
+  ]
+}

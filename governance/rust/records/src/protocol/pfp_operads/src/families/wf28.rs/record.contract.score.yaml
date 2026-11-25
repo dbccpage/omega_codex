@@ -1,0 +1,113 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/src/families/wf28.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/src/families/wf28.rs",
+      "sha256": "9a856716f57038b8e4a3ea88f2cb036d504d13a3439a60caa587666d570abf11"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-wf28.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF28, eight-role audit dialogue: eight roles in fixed order repair a potential; only the host defect decides. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf28:v1",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "FAMILY",
+      "validate",
+      "l1_defect",
+      "walk"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1128,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/families/wf28.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/families/wf28.rs\",\n    \"sha256\": \"9a856716f57038b8e4a3ea88f2cb036d504d13a3439a60caa587666d570abf11\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-wf28.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF28, eight-role audit dialogue: eight roles in fixed order repair a potential; only the host defect decides. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf28:v1\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"FAMILY\",\n    \"validate\",\n    \"l1_defect\",\n    \"walk\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/families/wf28.rs",
+          "sha256": "9a856716f57038b8e4a3ea88f2cb036d504d13a3439a60caa587666d570abf11"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-wf28.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF28, eight-role audit dialogue: eight roles in fixed order repair a potential; only the host defect decides. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf28:v1",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FAMILY",
+          "validate",
+          "l1_defect",
+          "walk"
+        ]
+      },
+      "sha256": "44477adc0f81ec77d71f891268c8497f741e595fa87d310f9396c869d9a23cda"
+    }
+  ],
+  "current_contract": "44477adc0f81ec77d71f891268c8497f741e595fa87d310f9396c869d9a23cda",
+  "current_scoring": "9e1a2e1ee4fca53d2dc45d90dbed819b2e6e55f194a16fc8efb162c1091db853",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1254,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/families/wf28.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/families/wf28.rs\",\n    \"sha256\": \"9a856716f57038b8e4a3ea88f2cb036d504d13a3439a60caa587666d570abf11\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=21, cognitive_upper_bound=24, max_nesting=4 -> D.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/families/wf28.rs",
+          "sha256": "9a856716f57038b8e4a3ea88f2cb036d504d13a3439a60caa587666d570abf11"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=21, cognitive_upper_bound=24, max_nesting=4 -> D."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "D"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "9e1a2e1ee4fca53d2dc45d90dbed819b2e6e55f194a16fc8efb162c1091db853"
+    }
+  ]
+}

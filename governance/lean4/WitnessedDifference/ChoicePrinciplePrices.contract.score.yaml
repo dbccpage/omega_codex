@@ -1,0 +1,364 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+      "sha256": "9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference:ChoicePrinciplePrices",
+    "symbols": [
+      "TwoElement",
+      "U0FamilySection",
+      "FamilyOrientation",
+      "PartialTests",
+      "ends_twoElement",
+      "binarySelection_implies_uniqueChoiceBool",
+      "sigma_snd_eq_of_mk_eq",
+      "binarySelection_twoElement_sections",
+      "binarySelection_implies_u0FamilySection",
+      "u0FamilySection_implies_uniqueChoice",
+      "other_point_unique",
+      "uniqueChoice_uniform_ends",
+      "binarySelection_iff_uniqueChoice_and_u0FamilySection",
+      "binarySelection_iff_u0FamilySection",
+      "partialTests_iff_uniqueChoiceBool",
+      "twoElement_eq_or_ne",
+      "uniqueChoiceBool_uniform_twoFibre_eqb",
+      "familyOrientation_iff_binarySelection",
+      "pointed_initial_iff_decidableEq",
+      "u0_decidableEq_schema_iff_uniqueChoiceBool",
+      "carrier_decidableEq_schema_iff_boolComp",
+      "dne_iff_em",
+      "em_implies_wlem",
+      "observer_cotransitivity_iff_wlem",
+      "observer_stability_iff_dne",
+      "RelUndone",
+      "undone_totality_schema_iff_em",
+      "relUndone_decidable_of_enumerated",
+      "Z2Act",
+      "trivAct",
+      "flipAct",
+      "MapOK",
+      "RelInv",
+      "SelectsEquivariant",
+      "GlobalEquivariantUC",
+      "z2_graph_equivariant_unique",
+      "fin_total_rel_has_selector",
+      "z2_finiteSource_uniqueChoice",
+      "findInList",
+      "FiniteTargetEquivariantChoice",
+      "z2_finiteTarget_choice_iff_uniqueChoiceBool",
+      "fullRel",
+      "z2_flip_no_global_selector",
+      "Z2U0Bundle",
+      "flipU0Bundle",
+      "z2_bundle_global_section_refuted",
+      "sameFlip",
+      "sameFlip_all",
+      "flipOrbitSetoid",
+      "z2_quotient_modulo_flip_obstruction",
+      "projBoolUnit",
+      "z2_cover_lift_holds"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/WitnessedDifference/ChoicePrinciplePrices.lean at sha256 9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+        "sha256": "9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2659,
+      "original_paths": [
+        "lean4/WitnessedDifference/ChoicePrinciplePrices.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ChoicePrinciplePrices.lean\",\n    \"sha256\": \"d086a0b4442bc0121d9f06241a7afa8888384de35100fe706b02bce3bf142d99\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ChoicePrinciplePrices.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ChoicePrinciplePrices.lean\",\n      \"sha256\": \"d086a0b4442bc0121d9f06241a7afa8888384de35100fe706b02bce3bf142d99\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ChoicePrinciplePrices.lean (591 lines, 28429 bytes): 32 theorems/lemmas, 18 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"TwoElement\",\n    \"U0FamilySection\",\n    \"FamilyOrientation\",\n    \"PartialTests\",\n    \"ends_twoElement\",\n    \"binarySelection_implies_uniqueChoiceBool\",\n    \"sigma_snd_eq_of_mk_eq\",\n    \"binarySelection_twoElement_sections\",\n    \"binarySelection_implies_u0FamilySection\",\n    \"u0FamilySection_implies_uniqueChoice\",\n    \"other_point_unique\",\n    \"uniqueChoice_uniform_ends\",\n    \"binarySelection_iff_uniqueChoice_and_u0FamilySection\",\n    \"binarySelection_iff_u0FamilySection\",\n    \"partialTests_iff_uniqueChoiceBool\",\n    \"twoElement_eq_or_ne\",\n    \"uniqueChoiceBool_uniform_twoFibre_eqb\",\n    \"familyOrientation_iff_binarySelection\",\n    \"pointed_initial_iff_decidableEq\",\n    \"u0_decidableEq_schema_iff_uniqueChoiceBool\",\n    \"carrier_decidableEq_schema_iff_boolComp\",\n    \"dne_iff_em\",\n    \"em_implies_wlem\",\n    \"observer_cotransitivity_iff_wlem\",\n    \"observer_stability_iff_dne\",\n    \"RelUndone\",\n    \"undone_totality_schema_iff_em\",\n    \"relUndone_decidable_of_enumerated\",\n    \"Z2Act\",\n    \"trivAct\",\n    \"flipAct\",\n    \"MapOK\",\n    \"RelInv\",\n    \"SelectsEquivariant\",\n    \"GlobalEquivariantUC\",\n    \"z2_graph_equivariant_unique\",\n    \"fin_total_rel_has_selector\",\n    \"z2_finiteSource_uniqueChoice\",\n    \"findInList\",\n    \"FiniteTargetEquivariantChoice\",\n    \"z2_finiteTarget_choice_iff_uniqueChoiceBool\",\n    \"fullRel\",\n    \"z2_flip_no_global_selector\",\n    \"Z2U0Bundle\",\n    \"flipU0Bundle\",\n    \"z2_bundle_global_section_refuted\",\n    \"sameFlip\",\n    \"sameFlip_all\",\n    \"flipOrbitSetoid\",\n    \"z2_quotient_modulo_flip_obstruction\",\n    \"projBoolUnit\",\n    \"z2_cover_lift_holds\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+          "sha256": "d086a0b4442bc0121d9f06241a7afa8888384de35100fe706b02bce3bf142d99"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ChoicePrinciplePrices.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+            "sha256": "d086a0b4442bc0121d9f06241a7afa8888384de35100fe706b02bce3bf142d99"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ChoicePrinciplePrices.lean (591 lines, 28429 bytes): 32 theorems/lemmas, 18 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "TwoElement",
+          "U0FamilySection",
+          "FamilyOrientation",
+          "PartialTests",
+          "ends_twoElement",
+          "binarySelection_implies_uniqueChoiceBool",
+          "sigma_snd_eq_of_mk_eq",
+          "binarySelection_twoElement_sections",
+          "binarySelection_implies_u0FamilySection",
+          "u0FamilySection_implies_uniqueChoice",
+          "other_point_unique",
+          "uniqueChoice_uniform_ends",
+          "binarySelection_iff_uniqueChoice_and_u0FamilySection",
+          "binarySelection_iff_u0FamilySection",
+          "partialTests_iff_uniqueChoiceBool",
+          "twoElement_eq_or_ne",
+          "uniqueChoiceBool_uniform_twoFibre_eqb",
+          "familyOrientation_iff_binarySelection",
+          "pointed_initial_iff_decidableEq",
+          "u0_decidableEq_schema_iff_uniqueChoiceBool",
+          "carrier_decidableEq_schema_iff_boolComp",
+          "dne_iff_em",
+          "em_implies_wlem",
+          "observer_cotransitivity_iff_wlem",
+          "observer_stability_iff_dne",
+          "RelUndone",
+          "undone_totality_schema_iff_em",
+          "relUndone_decidable_of_enumerated",
+          "Z2Act",
+          "trivAct",
+          "flipAct",
+          "MapOK",
+          "RelInv",
+          "SelectsEquivariant",
+          "GlobalEquivariantUC",
+          "z2_graph_equivariant_unique",
+          "fin_total_rel_has_selector",
+          "z2_finiteSource_uniqueChoice",
+          "findInList",
+          "FiniteTargetEquivariantChoice",
+          "z2_finiteTarget_choice_iff_uniqueChoiceBool",
+          "fullRel",
+          "z2_flip_no_global_selector",
+          "Z2U0Bundle",
+          "flipU0Bundle",
+          "z2_bundle_global_section_refuted",
+          "sameFlip",
+          "sameFlip_all",
+          "flipOrbitSetoid",
+          "z2_quotient_modulo_flip_obstruction",
+          "projBoolUnit",
+          "z2_cover_lift_holds"
+        ]
+      },
+      "sha256": "fe9eafb4bff18920c26a4e9c35e531ac2130378bf45246575f86156b303be079"
+    },
+    {
+      "sha256": "52eeb1736b2a72e212d34262238543fe338f43e0d522dd6ab61d6e02ac78e813",
+      "bytes": 2715,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+          "sha256": "9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference:ChoicePrinciplePrices",
+        "symbols": [
+          "TwoElement",
+          "U0FamilySection",
+          "FamilyOrientation",
+          "PartialTests",
+          "ends_twoElement",
+          "binarySelection_implies_uniqueChoiceBool",
+          "sigma_snd_eq_of_mk_eq",
+          "binarySelection_twoElement_sections",
+          "binarySelection_implies_u0FamilySection",
+          "u0FamilySection_implies_uniqueChoice",
+          "other_point_unique",
+          "uniqueChoice_uniform_ends",
+          "binarySelection_iff_uniqueChoice_and_u0FamilySection",
+          "binarySelection_iff_u0FamilySection",
+          "partialTests_iff_uniqueChoiceBool",
+          "twoElement_eq_or_ne",
+          "uniqueChoiceBool_uniform_twoFibre_eqb",
+          "familyOrientation_iff_binarySelection",
+          "pointed_initial_iff_decidableEq",
+          "u0_decidableEq_schema_iff_uniqueChoiceBool",
+          "carrier_decidableEq_schema_iff_boolComp",
+          "dne_iff_em",
+          "em_implies_wlem",
+          "observer_cotransitivity_iff_wlem",
+          "observer_stability_iff_dne",
+          "RelUndone",
+          "undone_totality_schema_iff_em",
+          "relUndone_decidable_of_enumerated",
+          "Z2Act",
+          "trivAct",
+          "flipAct",
+          "MapOK",
+          "RelInv",
+          "SelectsEquivariant",
+          "GlobalEquivariantUC",
+          "z2_graph_equivariant_unique",
+          "fin_total_rel_has_selector",
+          "z2_finiteSource_uniqueChoice",
+          "findInList",
+          "FiniteTargetEquivariantChoice",
+          "z2_finiteTarget_choice_iff_uniqueChoiceBool",
+          "fullRel",
+          "z2_flip_no_global_selector",
+          "Z2U0Bundle",
+          "flipU0Bundle",
+          "z2_bundle_global_section_refuted",
+          "sameFlip",
+          "sameFlip_all",
+          "flipOrbitSetoid",
+          "z2_quotient_modulo_flip_obstruction",
+          "projBoolUnit",
+          "z2_cover_lift_holds"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/WitnessedDifference/ChoicePrinciplePrices.lean at sha256 9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+            "sha256": "9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/WitnessedDifference/ChoicePrinciplePrices.lean\",\n    \"sha256\": \"9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference:ChoicePrinciplePrices\",\n  \"symbols\": [\n    \"TwoElement\",\n    \"U0FamilySection\",\n    \"FamilyOrientation\",\n    \"PartialTests\",\n    \"ends_twoElement\",\n    \"binarySelection_implies_uniqueChoiceBool\",\n    \"sigma_snd_eq_of_mk_eq\",\n    \"binarySelection_twoElement_sections\",\n    \"binarySelection_implies_u0FamilySection\",\n    \"u0FamilySection_implies_uniqueChoice\",\n    \"other_point_unique\",\n    \"uniqueChoice_uniform_ends\",\n    \"binarySelection_iff_uniqueChoice_and_u0FamilySection\",\n    \"binarySelection_iff_u0FamilySection\",\n    \"partialTests_iff_uniqueChoiceBool\",\n    \"twoElement_eq_or_ne\",\n    \"uniqueChoiceBool_uniform_twoFibre_eqb\",\n    \"familyOrientation_iff_binarySelection\",\n    \"pointed_initial_iff_decidableEq\",\n    \"u0_decidableEq_schema_iff_uniqueChoiceBool\",\n    \"carrier_decidableEq_schema_iff_boolComp\",\n    \"dne_iff_em\",\n    \"em_implies_wlem\",\n    \"observer_cotransitivity_iff_wlem\",\n    \"observer_stability_iff_dne\",\n    \"RelUndone\",\n    \"undone_totality_schema_iff_em\",\n    \"relUndone_decidable_of_enumerated\",\n    \"Z2Act\",\n    \"trivAct\",\n    \"flipAct\",\n    \"MapOK\",\n    \"RelInv\",\n    \"SelectsEquivariant\",\n    \"GlobalEquivariantUC\",\n    \"z2_graph_equivariant_unique\",\n    \"fin_total_rel_has_selector\",\n    \"z2_finiteSource_uniqueChoice\",\n    \"findInList\",\n    \"FiniteTargetEquivariantChoice\",\n    \"z2_finiteTarget_choice_iff_uniqueChoiceBool\",\n    \"fullRel\",\n    \"z2_flip_no_global_selector\",\n    \"Z2U0Bundle\",\n    \"flipU0Bundle\",\n    \"z2_bundle_global_section_refuted\",\n    \"sameFlip\",\n    \"sameFlip_all\",\n    \"flipOrbitSetoid\",\n    \"z2_quotient_modulo_flip_obstruction\",\n    \"projBoolUnit\",\n    \"z2_cover_lift_holds\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/WitnessedDifference/ChoicePrinciplePrices.lean at sha256 9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ChoicePrinciplePrices.lean\",\n      \"sha256\": \"9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/WitnessedDifference/ChoicePrinciplePrices.lean"
+      ]
+    }
+  ],
+  "current_contract": "52eeb1736b2a72e212d34262238543fe338f43e0d522dd6ab61d6e02ac78e813",
+  "current_scoring": "9575ef1038dd6d5f67c25b84ffb75fb76bc146833baa17a2494530be0a97b86f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1044,
+      "original_paths": [
+        "lean4/WitnessedDifference/ChoicePrinciplePrices.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ChoicePrinciplePrices.lean\",\n    \"sha256\": \"d086a0b4442bc0121d9f06241a7afa8888384de35100fe706b02bce3bf142d99\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ChoicePrinciplePrices.lean\",\n      \"sha256\": \"d086a0b4442bc0121d9f06241a7afa8888384de35100fe706b02bce3bf142d99\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 18,\n    \"line_count\": 591,\n    \"size_bytes\": 28429,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 32\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+          "sha256": "d086a0b4442bc0121d9f06241a7afa8888384de35100fe706b02bce3bf142d99"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+            "sha256": "d086a0b4442bc0121d9f06241a7afa8888384de35100fe706b02bce3bf142d99"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 18,
+          "line_count": 591,
+          "size_bytes": 28429,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 32
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5b03021e58a19d89bd75504012b73ba1fbe38e6147a1fabac95cd753a7fbe8d8"
+    },
+    {
+      "sha256": "9575ef1038dd6d5f67c25b84ffb75fb76bc146833baa17a2494530be0a97b86f",
+      "bytes": 1189,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+          "sha256": "9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 591,
+          "size_bytes": 28428,
+          "theorem_count": 32,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 52
+        },
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ChoicePrinciplePrices.lean",
+            "sha256": "9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/WitnessedDifference/ChoicePrinciplePrices.lean\",\n    \"sha256\": \"9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 591,\n    \"size_bytes\": 28428,\n    \"theorem_count\": 32,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 52\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ChoicePrinciplePrices.lean\",\n      \"sha256\": \"9718600b44aee796808c6e0c8539d26ce94bcd1efa794b89bacc82e332c64485\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/WitnessedDifference/ChoicePrinciplePrices.lean"
+      ]
+    }
+  ]
+}

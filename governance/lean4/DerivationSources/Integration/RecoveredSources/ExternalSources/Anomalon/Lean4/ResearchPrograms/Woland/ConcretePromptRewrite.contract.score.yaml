@@ -1,0 +1,312 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
+      "sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:ConcretePromptRewrite",
+    "symbols": [
+      "Payload",
+      "Part",
+      "Link",
+      "Graph",
+      "hintText",
+      "baseParts",
+      "baseLinks",
+      "render",
+      "fieldValue",
+      "observationValue",
+      "readPayload",
+      "decode",
+      "filter_none",
+      "read_render",
+      "rendered_hint_differs",
+      "decode_render",
+      "decode_sound",
+      "render_injective",
+      "HintState",
+      "insertHint",
+      "HintStep",
+      "step_result",
+      "step_preserves_source",
+      "step_preserves_fields",
+      "step_preserves_observations",
+      "step_exact_graph_delta",
+      "step_preserves_boundary",
+      "step_is_admitted",
+      "no_second_step",
+      "hint_normal_after_step",
+      "hint_rank_decreases",
+      "hint_deterministic",
+      "hint_locally_confluent",
+      "hint_confluent",
+      "hint_sequences_preserve_boundary"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean at sha256 9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
+        "sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c"
+      }
+    ]
+  },
+  "current_contract": "91b55af3c6954ca9ab00704269aa5b85196bf6031ce1ebd05824d361786ea547",
+  "current_scoring": "1e11a658344e2e6f7eca9d6985423ff3d680d25b9d120eb25cb11f6a8d223b34",
+  "contract_history": [
+    {
+      "sha256": "a893b4b8c1d08b83e1d7e94e804bf591ca4245f70fede1cf9a9785220756a83f",
+      "bytes": 2227,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean",
+          "sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:woland:ConcretePromptRewrite",
+        "symbols": [
+          "Payload",
+          "Part",
+          "Link",
+          "Graph",
+          "hintText",
+          "baseParts",
+          "baseLinks",
+          "render",
+          "fieldValue",
+          "observationValue",
+          "readPayload",
+          "decode",
+          "filter_none",
+          "read_render",
+          "rendered_hint_differs",
+          "decode_render",
+          "decode_sound",
+          "render_injective",
+          "HintState",
+          "insertHint",
+          "HintStep",
+          "step_result",
+          "step_preserves_source",
+          "step_preserves_fields",
+          "step_preserves_observations",
+          "step_exact_graph_delta",
+          "step_preserves_boundary",
+          "step_is_admitted",
+          "no_second_step",
+          "hint_normal_after_step",
+          "hint_rank_decreases",
+          "hint_deterministic",
+          "hint_locally_confluent",
+          "hint_confluent",
+          "hint_sequences_preserve_boundary"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean at sha256 9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean",
+            "sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean\",\n    \"sha256\": \"9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:woland:ConcretePromptRewrite\",\n  \"symbols\": [\n    \"Payload\",\n    \"Part\",\n    \"Link\",\n    \"Graph\",\n    \"hintText\",\n    \"baseParts\",\n    \"baseLinks\",\n    \"render\",\n    \"fieldValue\",\n    \"observationValue\",\n    \"readPayload\",\n    \"decode\",\n    \"filter_none\",\n    \"read_render\",\n    \"rendered_hint_differs\",\n    \"decode_render\",\n    \"decode_sound\",\n    \"render_injective\",\n    \"HintState\",\n    \"insertHint\",\n    \"HintStep\",\n    \"step_result\",\n    \"step_preserves_source\",\n    \"step_preserves_fields\",\n    \"step_preserves_observations\",\n    \"step_exact_graph_delta\",\n    \"step_preserves_boundary\",\n    \"step_is_admitted\",\n    \"no_second_step\",\n    \"hint_normal_after_step\",\n    \"hint_rank_decreases\",\n    \"hint_deterministic\",\n    \"hint_locally_confluent\",\n    \"hint_confluent\",\n    \"hint_sequences_preserve_boundary\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean at sha256 9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean\",\n      \"sha256\": \"9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean"
+      ]
+    },
+    {
+      "sha256": "91b55af3c6954ca9ab00704269aa5b85196bf6031ce1ebd05824d361786ea547",
+      "bytes": 2215,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
+          "sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:ConcretePromptRewrite",
+        "symbols": [
+          "Payload",
+          "Part",
+          "Link",
+          "Graph",
+          "hintText",
+          "baseParts",
+          "baseLinks",
+          "render",
+          "fieldValue",
+          "observationValue",
+          "readPayload",
+          "decode",
+          "filter_none",
+          "read_render",
+          "rendered_hint_differs",
+          "decode_render",
+          "decode_sound",
+          "render_injective",
+          "HintState",
+          "insertHint",
+          "HintStep",
+          "step_result",
+          "step_preserves_source",
+          "step_preserves_fields",
+          "step_preserves_observations",
+          "step_exact_graph_delta",
+          "step_preserves_boundary",
+          "step_is_admitted",
+          "no_second_step",
+          "hint_normal_after_step",
+          "hint_rank_decreases",
+          "hint_deterministic",
+          "hint_locally_confluent",
+          "hint_confluent",
+          "hint_sequences_preserve_boundary"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean at sha256 9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
+            "sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean\",\n    \"sha256\": \"9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:ConcretePromptRewrite\",\n  \"symbols\": [\n    \"Payload\",\n    \"Part\",\n    \"Link\",\n    \"Graph\",\n    \"hintText\",\n    \"baseParts\",\n    \"baseLinks\",\n    \"render\",\n    \"fieldValue\",\n    \"observationValue\",\n    \"readPayload\",\n    \"decode\",\n    \"filter_none\",\n    \"read_render\",\n    \"rendered_hint_differs\",\n    \"decode_render\",\n    \"decode_sound\",\n    \"render_injective\",\n    \"HintState\",\n    \"insertHint\",\n    \"HintStep\",\n    \"step_result\",\n    \"step_preserves_source\",\n    \"step_preserves_fields\",\n    \"step_preserves_observations\",\n    \"step_exact_graph_delta\",\n    \"step_preserves_boundary\",\n    \"step_is_admitted\",\n    \"no_second_step\",\n    \"hint_normal_after_step\",\n    \"hint_rank_decreases\",\n    \"hint_deterministic\",\n    \"hint_locally_confluent\",\n    \"hint_confluent\",\n    \"hint_sequences_preserve_boundary\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean at sha256 9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean\",\n      \"sha256\": \"9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "ebe7b9634b52da154c748249325f4b66c55c5e4d34785618e5e6178155f8e2ad",
+      "bytes": 1358,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean",
+          "sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 230,
+          "size_bytes": 8995,
+          "theorem_count": 20,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 35
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean",
+            "sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean\",\n    \"sha256\": \"9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 230,\n    \"size_bytes\": 8995,\n    \"theorem_count\": 20,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 35\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean\",\n      \"sha256\": \"9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean"
+      ]
+    },
+    {
+      "sha256": "1e11a658344e2e6f7eca9d6985423ff3d680d25b9d120eb25cb11f6a8d223b34",
+      "bytes": 1352,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
+          "sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 230,
+          "size_bytes": 8995,
+          "theorem_count": 20,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 35
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
+            "sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean\",\n    \"sha256\": \"9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 230,\n    \"size_bytes\": 8995,\n    \"theorem_count\": 20,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 35\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean\",\n      \"sha256\": \"9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean"
+      ]
+    }
+  ]
+}

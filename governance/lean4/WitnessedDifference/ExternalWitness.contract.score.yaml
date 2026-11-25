@@ -1,0 +1,246 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ExternalWitness.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ExternalWitness.lean",
+      "sha256": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ExternalWitness.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ExternalWitness.lean",
+        "sha256": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ExternalWitness.lean (701 lines, 27832 bytes): 32 theorems/lemmas, 22 defs/abbrevs, 8 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Lic",
+      "Irrefl",
+      "Unc",
+      "UncGlossary",
+      "Opp",
+      "NoLic",
+      "NonsVol",
+      "NonsGlossary",
+      "unc_glossary_iff",
+      "licence_ends_ne",
+      "licence_three_distinct",
+      "no_three_in_bool",
+      "no_licence_of_inj_bool",
+      "no_licence_on_bool",
+      "unc_empty_on_bool",
+      "boolFull",
+      "selD_needs_irrefl",
+      "orientation_without_third",
+      "emptyLic",
+      "s2Lic",
+      "selD_without_licence",
+      "nons_definitions_differ",
+      "three_distinct_of",
+      "ends_ne_of_ld",
+      "needs_selD",
+      "needs_par_or_ld",
+      "two_points_excluded",
+      "of",
+      "exclusion_not_loss",
+      "Tri",
+      "triad",
+      "triad_irrefl",
+      "triad_D_forced",
+      "triad_unc_iff",
+      "ends",
+      "triad_site_iso_d2",
+      "triadSite",
+      "triad_site_not_initial",
+      "P2",
+      "Hom2",
+      "hom2_ext",
+      "Initial2",
+      "double",
+      "double_irrefl",
+      "no_initial_two_pointed",
+      "triad2",
+      "triad2_weakly_initial",
+      "P3",
+      "Hom3",
+      "hom3_ext",
+      "id3",
+      "comp3",
+      "Initial3",
+      "triad3",
+      "triad_initial",
+      "initial3_unique_endo",
+      "initial_carrier_tri",
+      "Cotrans",
+      "cotrans_without_licence",
+      "Quad",
+      "quadLic",
+      "licence_without_cotrans"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2252,
+      "original_paths": [
+        "lean4/WitnessedDifference/ExternalWitness.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ExternalWitness.lean\",\n    \"sha256\": \"dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ExternalWitness.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ExternalWitness.lean\",\n      \"sha256\": \"dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ExternalWitness.lean (701 lines, 27832 bytes): 32 theorems/lemmas, 22 defs/abbrevs, 8 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Lic\",\n    \"Irrefl\",\n    \"Unc\",\n    \"UncGlossary\",\n    \"Opp\",\n    \"NoLic\",\n    \"NonsVol\",\n    \"NonsGlossary\",\n    \"unc_glossary_iff\",\n    \"licence_ends_ne\",\n    \"licence_three_distinct\",\n    \"no_three_in_bool\",\n    \"no_licence_of_inj_bool\",\n    \"no_licence_on_bool\",\n    \"unc_empty_on_bool\",\n    \"boolFull\",\n    \"selD_needs_irrefl\",\n    \"orientation_without_third\",\n    \"emptyLic\",\n    \"s2Lic\",\n    \"selD_without_licence\",\n    \"nons_definitions_differ\",\n    \"three_distinct_of\",\n    \"ends_ne_of_ld\",\n    \"needs_selD\",\n    \"needs_par_or_ld\",\n    \"two_points_excluded\",\n    \"of\",\n    \"exclusion_not_loss\",\n    \"Tri\",\n    \"triad\",\n    \"triad_irrefl\",\n    \"triad_D_forced\",\n    \"triad_unc_iff\",\n    \"ends\",\n    \"triad_site_iso_d2\",\n    \"triadSite\",\n    \"triad_site_not_initial\",\n    \"P2\",\n    \"Hom2\",\n    \"hom2_ext\",\n    \"Initial2\",\n    \"double\",\n    \"double_irrefl\",\n    \"no_initial_two_pointed\",\n    \"triad2\",\n    \"triad2_weakly_initial\",\n    \"P3\",\n    \"Hom3\",\n    \"hom3_ext\",\n    \"id3\",\n    \"comp3\",\n    \"Initial3\",\n    \"triad3\",\n    \"triad_initial\",\n    \"initial3_unique_endo\",\n    \"initial_carrier_tri\",\n    \"Cotrans\",\n    \"cotrans_without_licence\",\n    \"Quad\",\n    \"quadLic\",\n    \"licence_without_cotrans\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ExternalWitness.lean",
+          "sha256": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ExternalWitness.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ExternalWitness.lean",
+            "sha256": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ExternalWitness.lean (701 lines, 27832 bytes): 32 theorems/lemmas, 22 defs/abbrevs, 8 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Lic",
+          "Irrefl",
+          "Unc",
+          "UncGlossary",
+          "Opp",
+          "NoLic",
+          "NonsVol",
+          "NonsGlossary",
+          "unc_glossary_iff",
+          "licence_ends_ne",
+          "licence_three_distinct",
+          "no_three_in_bool",
+          "no_licence_of_inj_bool",
+          "no_licence_on_bool",
+          "unc_empty_on_bool",
+          "boolFull",
+          "selD_needs_irrefl",
+          "orientation_without_third",
+          "emptyLic",
+          "s2Lic",
+          "selD_without_licence",
+          "nons_definitions_differ",
+          "three_distinct_of",
+          "ends_ne_of_ld",
+          "needs_selD",
+          "needs_par_or_ld",
+          "two_points_excluded",
+          "of",
+          "exclusion_not_loss",
+          "Tri",
+          "triad",
+          "triad_irrefl",
+          "triad_D_forced",
+          "triad_unc_iff",
+          "ends",
+          "triad_site_iso_d2",
+          "triadSite",
+          "triad_site_not_initial",
+          "P2",
+          "Hom2",
+          "hom2_ext",
+          "Initial2",
+          "double",
+          "double_irrefl",
+          "no_initial_two_pointed",
+          "triad2",
+          "triad2_weakly_initial",
+          "P3",
+          "Hom3",
+          "hom3_ext",
+          "id3",
+          "comp3",
+          "Initial3",
+          "triad3",
+          "triad_initial",
+          "initial3_unique_endo",
+          "initial_carrier_tri",
+          "Cotrans",
+          "cotrans_without_licence",
+          "Quad",
+          "quadLic",
+          "licence_without_cotrans"
+        ]
+      },
+      "sha256": "73b3d22bf0f88c8bd6ad16b62704d8018eb629c15a5f3797c4b21f9a6761f312"
+    }
+  ],
+  "current_contract": "73b3d22bf0f88c8bd6ad16b62704d8018eb629c15a5f3797c4b21f9a6761f312",
+  "current_scoring": "a1328199d3881b9b7ae5483bed3d08cb63295b4ea9b678540b68857510575ee1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1032,
+      "original_paths": [
+        "lean4/WitnessedDifference/ExternalWitness.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ExternalWitness.lean\",\n    \"sha256\": \"dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ExternalWitness.lean\",\n      \"sha256\": \"dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 22,\n    \"line_count\": 701,\n    \"size_bytes\": 27832,\n    \"sorry_count\": 0,\n    \"struct_count\": 8,\n    \"theorem_count\": 32\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ExternalWitness.lean",
+          "sha256": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ExternalWitness.lean",
+            "sha256": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 22,
+          "line_count": 701,
+          "size_bytes": 27832,
+          "sorry_count": 0,
+          "struct_count": 8,
+          "theorem_count": 32
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a1328199d3881b9b7ae5483bed3d08cb63295b4ea9b678540b68857510575ee1"
+    }
+  ]
+}

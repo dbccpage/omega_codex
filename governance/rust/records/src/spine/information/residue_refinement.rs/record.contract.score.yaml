@@ -1,0 +1,206 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/residue_refinement.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/residue_refinement.rs",
+      "sha256": "974329760107512623a05de63745b6996cc474439a12bd3f7499b13b46f0c4b0"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-residue_refinement.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-15020, DER-15021, and DER-15022. Test 1c (`H_refinement` Reasoning leg + exploratory `H_participation`): fixed-record residue monotonicity and optimal decreasing-multiplicity binary coding...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_RECORDS",
+      "MAX_CHANNELS",
+      "MAX_SAMPLE_DRAWS",
+      "MAX_BINOM_N",
+      "Refused",
+      "ck_add_usize",
+      "ck_sub_usize",
+      "ck_mul_usize",
+      "ck_add_i128",
+      "ck_mul_i128",
+      "ck_get",
+      "ck_get_mut",
+      "rat_from_i128",
+      "rat_from_usize",
+      "rat_pow",
+      "rat_div_checked",
+      "rat_min",
+      "FamTable",
+      "min_bits",
+      "AlternatingTrace",
+      "run_alternating_schedule",
+      "Mult20Audit",
+      "audit_mult20_countercheck",
+      "sample_decode",
+      "unvisited_record_count",
+      "DistinctDrawsSharpnessWitness",
+      "audit_distinct_draws_sharpness",
+      "binomial_bigint",
+      "ProbabilisticCoverageAudit",
+      "audit_probabilistic_coverage",
+      "empty",
+      "validate",
+      "append",
+      "same",
+      "class_count",
+      "residue_count",
+      "unordered_residue_pairs",
+      "is_recoverable",
+      "is_separating_step",
+      "fibre_of",
+      "max_fibre_values",
+      "alternating_bit_channel",
+      "first_conflict_indicator",
+      "verify_without_replacement_grid",
+      "audit_drift_return_family",
+      "recovers_with_channel",
+      "audit_minimal_recovery",
+      "compare_rationals"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2194,
+      "original_paths": [
+        "code/rust/src/spine/information/residue_refinement.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/residue_refinement.rs\",\n    \"sha256\": \"974329760107512623a05de63745b6996cc474439a12bd3f7499b13b46f0c4b0\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-residue_refinement.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-15020, DER-15021, and DER-15022. Test 1c (`H_refinement` Reasoning leg + exploratory `H_participation`): fixed-record residue monotonicity and optimal decreasing-multiplicity binary coding...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_RECORDS\",\n    \"MAX_CHANNELS\",\n    \"MAX_SAMPLE_DRAWS\",\n    \"MAX_BINOM_N\",\n    \"Refused\",\n    \"ck_add_usize\",\n    \"ck_sub_usize\",\n    \"ck_mul_usize\",\n    \"ck_add_i128\",\n    \"ck_mul_i128\",\n    \"ck_get\",\n    \"ck_get_mut\",\n    \"rat_from_i128\",\n    \"rat_from_usize\",\n    \"rat_pow\",\n    \"rat_div_checked\",\n    \"rat_min\",\n    \"FamTable\",\n    \"min_bits\",\n    \"AlternatingTrace\",\n    \"run_alternating_schedule\",\n    \"Mult20Audit\",\n    \"audit_mult20_countercheck\",\n    \"sample_decode\",\n    \"unvisited_record_count\",\n    \"DistinctDrawsSharpnessWitness\",\n    \"audit_distinct_draws_sharpness\",\n    \"binomial_bigint\",\n    \"ProbabilisticCoverageAudit\",\n    \"audit_probabilistic_coverage\",\n    \"empty\",\n    \"validate\",\n    \"append\",\n    \"same\",\n    \"class_count\",\n    \"residue_count\",\n    \"unordered_residue_pairs\",\n    \"is_recoverable\",\n    \"is_separating_step\",\n    \"fibre_of\",\n    \"max_fibre_values\",\n    \"alternating_bit_channel\",\n    \"first_conflict_indicator\",\n    \"verify_without_replacement_grid\",\n    \"audit_drift_return_family\",\n    \"recovers_with_channel\",\n    \"audit_minimal_recovery\",\n    \"compare_rationals\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/residue_refinement.rs",
+          "sha256": "974329760107512623a05de63745b6996cc474439a12bd3f7499b13b46f0c4b0"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-residue_refinement.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-15020, DER-15021, and DER-15022. Test 1c (`H_refinement` Reasoning leg + exploratory `H_participation`): fixed-record residue monotonicity and optimal decreasing-multiplicity binary coding...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_RECORDS",
+          "MAX_CHANNELS",
+          "MAX_SAMPLE_DRAWS",
+          "MAX_BINOM_N",
+          "Refused",
+          "ck_add_usize",
+          "ck_sub_usize",
+          "ck_mul_usize",
+          "ck_add_i128",
+          "ck_mul_i128",
+          "ck_get",
+          "ck_get_mut",
+          "rat_from_i128",
+          "rat_from_usize",
+          "rat_pow",
+          "rat_div_checked",
+          "rat_min",
+          "FamTable",
+          "min_bits",
+          "AlternatingTrace",
+          "run_alternating_schedule",
+          "Mult20Audit",
+          "audit_mult20_countercheck",
+          "sample_decode",
+          "unvisited_record_count",
+          "DistinctDrawsSharpnessWitness",
+          "audit_distinct_draws_sharpness",
+          "binomial_bigint",
+          "ProbabilisticCoverageAudit",
+          "audit_probabilistic_coverage",
+          "empty",
+          "validate",
+          "append",
+          "same",
+          "class_count",
+          "residue_count",
+          "unordered_residue_pairs",
+          "is_recoverable",
+          "is_separating_step",
+          "fibre_of",
+          "max_fibre_values",
+          "alternating_bit_channel",
+          "first_conflict_indicator",
+          "verify_without_replacement_grid",
+          "audit_drift_return_family",
+          "recovers_with_channel",
+          "audit_minimal_recovery",
+          "compare_rationals"
+        ]
+      },
+      "sha256": "537e86c1ad9f87cc1a153a9ac3c2145ccf1bab990dcc8796237f4ad3fc51b087"
+    }
+  ],
+  "current_contract": "537e86c1ad9f87cc1a153a9ac3c2145ccf1bab990dcc8796237f4ad3fc51b087",
+  "current_scoring": "b38f4aa5c6b5da3f2e5ff611b8f7fb07ac1cf8842097452fc640742017b9a8ea",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1519,
+      "original_paths": [
+        "code/rust/src/spine/information/residue_refinement.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/residue_refinement.rs\",\n    \"sha256\": \"974329760107512623a05de63745b6996cc474439a12bd3f7499b13b46f0c4b0\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=4; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=25, cognitive_upper_bound=200, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs\",\n      \"sha256\": \"b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/residue_refinement.rs",
+          "sha256": "974329760107512623a05de63745b6996cc474439a12bd3f7499b13b46f0c4b0"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=4; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=25, cognitive_upper_bound=200, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs",
+            "sha256": "b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "b38f4aa5c6b5da3f2e5ff611b8f7fb07ac1cf8842097452fc640742017b9a8ea"
+    }
+  ]
+}

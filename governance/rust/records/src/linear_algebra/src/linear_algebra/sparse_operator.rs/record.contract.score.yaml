@@ -1,0 +1,126 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs",
+      "sha256": "9dc0e44939b8603c2e589cd789b7bf3806085d4cf7260279c187c24551ff6e9e"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:linear_algebra:src:linear_algebra:src:linear_algebra:sparse_operator.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs and live SHA-256 9dc0e44939b8603c2e589cd789b7bf3806085d4cf7260279c187c24551ff6e9e.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs in crate linear_algebra.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SparseOperatorError",
+      "SparseOperator",
+      "CompressWitness"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1189,
+      "original_paths": [
+        "code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs\",\n    \"sha256\": \"9dc0e44939b8603c2e589cd789b7bf3806085d4cf7260279c187c24551ff6e9e\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:linear_algebra:src:linear_algebra:src:linear_algebra:sparse_operator.rs\",\n  \"purpose\": \"Rust source module code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs in crate linear_algebra.\",\n  \"symbols\": [\n    \"SparseOperatorError\",\n    \"SparseOperator\",\n    \"CompressWitness\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs and live SHA-256 9dc0e44939b8603c2e589cd789b7bf3806085d4cf7260279c187c24551ff6e9e.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs",
+          "sha256": "9dc0e44939b8603c2e589cd789b7bf3806085d4cf7260279c187c24551ff6e9e"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:linear_algebra:src:linear_algebra:src:linear_algebra:sparse_operator.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs and live SHA-256 9dc0e44939b8603c2e589cd789b7bf3806085d4cf7260279c187c24551ff6e9e.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs in crate linear_algebra.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SparseOperatorError",
+          "SparseOperator",
+          "CompressWitness"
+        ]
+      },
+      "sha256": "9f5aed75b6487c2e3e1f8135ed8795598e3848b33b21a214bfdac5fa8242920d"
+    }
+  ],
+  "current_contract": "9f5aed75b6487c2e3e1f8135ed8795598e3848b33b21a214bfdac5fa8242920d",
+  "current_scoring": "1b6d859021e6297ed336af8e6d13064ff3c306aa836861b9caf6a4e6c5fae5a4",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1893,
+      "original_paths": [
+        "code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs\",\n    \"sha256\": \"9dc0e44939b8603c2e589cd789b7bf3806085d4cf7260279c187c24551ff6e9e\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:linear_algebra:src:linear_algebra:src:linear_algebra:sparse_operator.rs, AuthorityEffect=None, and 3 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=10, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=16, max_nesting=3 -> B.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 316,\n    \"file_total_ccn\": 30,\n    \"file_max_ccn\": 10,\n    \"cognitive_upper_bound\": 16,\n    \"max_nesting\": 3,\n    \"method_count\": 30\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs\",\n      \"sha256\": \"9dc0e44939b8603c2e589cd789b7bf3806085d4cf7260279c187c24551ff6e9e\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs",
+          "sha256": "9dc0e44939b8603c2e589cd789b7bf3806085d4cf7260279c187c24551ff6e9e"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:linear_algebra:src:linear_algebra:src:linear_algebra:sparse_operator.rs, AuthorityEffect=None, and 3 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=10, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=16, max_nesting=3 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/linear_algebra/src/linear_algebra/sparse_operator.rs",
+            "sha256": "9dc0e44939b8603c2e589cd789b7bf3806085d4cf7260279c187c24551ff6e9e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 16,
+          "file_max_ccn": 10,
+          "file_nloc": 316,
+          "file_total_ccn": 30,
+          "max_nesting": 3,
+          "method_count": 30
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "1b6d859021e6297ed336af8e6d13064ff3c306aa836861b9caf6a4e6c5fae5a4"
+    }
+  ]
+}

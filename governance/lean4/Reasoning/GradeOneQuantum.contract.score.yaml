@@ -1,0 +1,280 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeOneQuantum.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Reasoning/GradeOneQuantum.lean",
+      "sha256": "7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Reasoning:GradeOneQuantum",
+    "symbols": [
+      "ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation",
+      "cube",
+      "hypercharge_cubic",
+      "report",
+      "mixed",
+      "mixer_collision",
+      "normalize_idempotent",
+      "normalize_scale_invariant",
+      "normalize_zero_iff",
+      "normalize_pos_iff",
+      "normalize_le_iff",
+      "normalize_lt_iff",
+      "normalize_eq_iff",
+      "all_cabello_checks_do_not_certify_psd",
+      "scalar_sum_does_not_certify_closure",
+      "born_redundancy",
+      "ray_quotient_classification",
+      "fourRho",
+      "rayValue",
+      "finite_frame_outside_psd",
+      "frame_forces_negative",
+      "bad_matrix_readouts",
+      "reverseLoop",
+      "commutator_and_reverse"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Reasoning/GradeOneQuantum.lean at sha256 7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeOneQuantum.lean",
+        "sha256": "7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1655,
+      "original_paths": [
+        "lean4/Reasoning/GradeOneQuantum.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeOneQuantum.lean\",\n    \"sha256\": \"34e27661cdd95e71cbd2c0148520da813adb3386af4019e59d80aa8a37738187\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeOneQuantum.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOneQuantum.lean\",\n      \"sha256\": \"34e27661cdd95e71cbd2c0148520da813adb3386af4019e59d80aa8a37738187\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeOneQuantum.lean (135 lines, 6695 bytes): 18 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation\",\n    \"cube\",\n    \"hypercharge_cubic\",\n    \"report\",\n    \"mixed\",\n    \"mixer_collision\",\n    \"normalize_idempotent\",\n    \"normalize_scale_invariant\",\n    \"normalize_zero_iff\",\n    \"normalize_pos_iff\",\n    \"normalize_le_iff\",\n    \"normalize_lt_iff\",\n    \"normalize_eq_iff\",\n    \"all_cabello_checks_do_not_certify_psd\",\n    \"scalar_sum_does_not_certify_closure\",\n    \"born_redundancy\",\n    \"ray_quotient_classification\",\n    \"fourRho\",\n    \"rayValue\",\n    \"finite_frame_outside_psd\",\n    \"frame_forces_negative\",\n    \"bad_matrix_readouts\",\n    \"reverseLoop\",\n    \"commutator_and_reverse\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeOneQuantum.lean",
+          "sha256": "34e27661cdd95e71cbd2c0148520da813adb3386af4019e59d80aa8a37738187"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOneQuantum.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOneQuantum.lean",
+            "sha256": "34e27661cdd95e71cbd2c0148520da813adb3386af4019e59d80aa8a37738187"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeOneQuantum.lean (135 lines, 6695 bytes): 18 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation",
+          "cube",
+          "hypercharge_cubic",
+          "report",
+          "mixed",
+          "mixer_collision",
+          "normalize_idempotent",
+          "normalize_scale_invariant",
+          "normalize_zero_iff",
+          "normalize_pos_iff",
+          "normalize_le_iff",
+          "normalize_lt_iff",
+          "normalize_eq_iff",
+          "all_cabello_checks_do_not_certify_psd",
+          "scalar_sum_does_not_certify_closure",
+          "born_redundancy",
+          "ray_quotient_classification",
+          "fourRho",
+          "rayValue",
+          "finite_frame_outside_psd",
+          "frame_forces_negative",
+          "bad_matrix_readouts",
+          "reverseLoop",
+          "commutator_and_reverse"
+        ]
+      },
+      "sha256": "7631e7eaac4ade3c9e10a8bb7382563e61c4a0a34e11ad941c93eca53a13e73f"
+    },
+    {
+      "sha256": "87b505501ecd41a17bdbb9b46afbaabfb00aef82ff3a2d6697c420df5b8951ec",
+      "bytes": 1713,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Reasoning/GradeOneQuantum.lean",
+          "sha256": "7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Reasoning:GradeOneQuantum",
+        "symbols": [
+          "ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation",
+          "cube",
+          "hypercharge_cubic",
+          "report",
+          "mixed",
+          "mixer_collision",
+          "normalize_idempotent",
+          "normalize_scale_invariant",
+          "normalize_zero_iff",
+          "normalize_pos_iff",
+          "normalize_le_iff",
+          "normalize_lt_iff",
+          "normalize_eq_iff",
+          "all_cabello_checks_do_not_certify_psd",
+          "scalar_sum_does_not_certify_closure",
+          "born_redundancy",
+          "ray_quotient_classification",
+          "fourRho",
+          "rayValue",
+          "finite_frame_outside_psd",
+          "frame_forces_negative",
+          "bad_matrix_readouts",
+          "reverseLoop",
+          "commutator_and_reverse"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Reasoning/GradeOneQuantum.lean at sha256 7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOneQuantum.lean",
+            "sha256": "7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Reasoning/GradeOneQuantum.lean\",\n    \"sha256\": \"7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning:GradeOneQuantum\",\n  \"symbols\": [\n    \"ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation\",\n    \"cube\",\n    \"hypercharge_cubic\",\n    \"report\",\n    \"mixed\",\n    \"mixer_collision\",\n    \"normalize_idempotent\",\n    \"normalize_scale_invariant\",\n    \"normalize_zero_iff\",\n    \"normalize_pos_iff\",\n    \"normalize_le_iff\",\n    \"normalize_lt_iff\",\n    \"normalize_eq_iff\",\n    \"all_cabello_checks_do_not_certify_psd\",\n    \"scalar_sum_does_not_certify_closure\",\n    \"born_redundancy\",\n    \"ray_quotient_classification\",\n    \"fourRho\",\n    \"rayValue\",\n    \"finite_frame_outside_psd\",\n    \"frame_forces_negative\",\n    \"bad_matrix_readouts\",\n    \"reverseLoop\",\n    \"commutator_and_reverse\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Reasoning/GradeOneQuantum.lean at sha256 7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOneQuantum.lean\",\n      \"sha256\": \"7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Reasoning/GradeOneQuantum.lean"
+      ]
+    }
+  ],
+  "current_contract": "87b505501ecd41a17bdbb9b46afbaabfb00aef82ff3a2d6697c420df5b8951ec",
+  "current_scoring": "18fe10ae540f7718bf18dbb80722200b311de8cbb4b4185e71d0746067c2a1cc",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1010,
+      "original_paths": [
+        "lean4/Reasoning/GradeOneQuantum.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeOneQuantum.lean\",\n    \"sha256\": \"34e27661cdd95e71cbd2c0148520da813adb3386af4019e59d80aa8a37738187\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOneQuantum.lean\",\n      \"sha256\": \"34e27661cdd95e71cbd2c0148520da813adb3386af4019e59d80aa8a37738187\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 6,\n    \"line_count\": 135,\n    \"size_bytes\": 6695,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 18\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeOneQuantum.lean",
+          "sha256": "34e27661cdd95e71cbd2c0148520da813adb3386af4019e59d80aa8a37738187"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOneQuantum.lean",
+            "sha256": "34e27661cdd95e71cbd2c0148520da813adb3386af4019e59d80aa8a37738187"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 6,
+          "line_count": 135,
+          "size_bytes": 6695,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 18
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "45af5d4e4b18dc02195b52c589434c6b04cdbc39619070b5e2d499f647974480"
+    },
+    {
+      "sha256": "18fe10ae540f7718bf18dbb80722200b311de8cbb4b4185e71d0746067c2a1cc",
+      "bytes": 1156,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Reasoning/GradeOneQuantum.lean",
+          "sha256": "7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 135,
+          "size_bytes": 6695,
+          "theorem_count": 18,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOneQuantum.lean",
+            "sha256": "7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Reasoning/GradeOneQuantum.lean\",\n    \"sha256\": \"7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 135,\n    \"size_bytes\": 6695,\n    \"theorem_count\": 18,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOneQuantum.lean\",\n      \"sha256\": \"7b96c22f99384054d77b24dd63d25c30eb17204b5a19f643dadd6d6249c798a1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Reasoning/GradeOneQuantum.lean"
+      ]
+    }
+  ]
+}

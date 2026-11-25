@@ -1,0 +1,114 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/atpu/omega_atpu/src/bin/atpu_run.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/atpu/omega_atpu/src/bin/atpu_run.rs",
+      "sha256": "8e06aa59632d0409101e9721c8581de65051af69c895ca3a960ddaa34178432b"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/atpu/omega_atpu/src/bin/atpu_run.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:atpu:omega_atpu:src:bin:atpu_run",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Execute one ATPU op and print the `{\"op\": .., \"run\": ..}` pair that `atpu_verify` replays. atpu_run OP.json [--backend cpu|cuda] [--device ORDINAL] [--max-dense-entries E] [--max-cells C] [--max-rational-bits B] Exit status: 0 when the outcome is Certified or Unresolved (evidence was checked), 1 for",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": []
+  },
+  "contract_history": [
+    {
+      "bytes": 1126,
+      "original_paths": [
+        "code/rust/src/atpu/omega_atpu/src/bin/atpu_run.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/atpu/omega_atpu/src/bin/atpu_run.rs\",\n    \"sha256\": \"8e06aa59632d0409101e9721c8581de65051af69c895ca3a960ddaa34178432b\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/atpu/omega_atpu/src/bin/atpu_run.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:atpu:omega_atpu:src:bin:atpu_run\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Execute one ATPU op and print the `{\\\"op\\\": .., \\\"run\\\": ..}` pair that `atpu_verify` replays. atpu_run OP.json [--backend cpu|cuda] [--device ORDINAL] [--max-dense-entries E] [--max-cells C] [--max-rational-bits B] Exit status: 0 when the outcome is Certified or Unresolved (evidence was checked), 1 for\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/atpu/omega_atpu/src/bin/atpu_run.rs",
+          "sha256": "8e06aa59632d0409101e9721c8581de65051af69c895ca3a960ddaa34178432b"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/atpu/omega_atpu/src/bin/atpu_run.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:atpu:omega_atpu:src:bin:atpu_run",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Execute one ATPU op and print the `{\"op\": .., \"run\": ..}` pair that `atpu_verify` replays. atpu_run OP.json [--backend cpu|cuda] [--device ORDINAL] [--max-dense-entries E] [--max-cells C] [--max-rational-bits B] Exit status: 0 when the outcome is Certified or Unresolved (evidence was checked), 1 for",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "928a6b8ecc8d6c592edfe6ac2144066c39ae23bff74c292857ac5b1eb72604b4"
+    }
+  ],
+  "current_contract": "928a6b8ecc8d6c592edfe6ac2144066c39ae23bff74c292857ac5b1eb72604b4",
+  "current_scoring": "7acbfd2dadf27147f1429a3b0588049774044bd9296b3501d11df324520bbb3c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1432,
+      "original_paths": [
+        "code/rust/src/atpu/omega_atpu/src/bin/atpu_run.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/atpu/omega_atpu/src/bin/atpu_run.rs\",\n    \"sha256\": \"8e06aa59632d0409101e9721c8581de65051af69c895ca3a960ddaa34178432b\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=14, cognitive_upper_bound=7, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Standard Rust helper/module (nloc=64, methods=3).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 7,\n    \"file_max_ccn\": 14,\n    \"file_nloc\": 64,\n    \"max_nesting\": 2,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/atpu/omega_atpu/src/bin/atpu_run.rs",
+          "sha256": "8e06aa59632d0409101e9721c8581de65051af69c895ca3a960ddaa34178432b"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=14, cognitive_upper_bound=7, max_nesting=2 -> B."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "B"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Standard Rust helper/module (nloc=64, methods=3).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 7,
+          "file_max_ccn": 14,
+          "file_nloc": 64,
+          "max_nesting": 2,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "sha256": "7acbfd2dadf27147f1429a3b0588049774044bd9296b3501d11df324520bbb3c"
+    }
+  ]
+}

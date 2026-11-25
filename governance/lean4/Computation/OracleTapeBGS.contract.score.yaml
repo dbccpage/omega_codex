@@ -1,0 +1,443 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/OracleTapeBGS.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/OracleTapeBGS.lean",
+      "sha256": "c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:OracleTapeBGS",
+    "symbols": [
+      "OTMInstr",
+      "OTMProgram",
+      "OTMConfig",
+      "otmInit",
+      "otmStep",
+      "OTMRun",
+      "OTMSeg",
+      "otmSeg_trans",
+      "otmSeg_to_run",
+      "otmTrace",
+      "otmTrace_steps_le",
+      "otmRun_trace",
+      "otmTrace_agree",
+      "OracleDecider",
+      "OracleP",
+      "OracleNP",
+      "OraclePEqualsNP",
+      "embedProgram",
+      "liftCfg",
+      "embed_step_none",
+      "embed_step_some",
+      "embed_run",
+      "liftCfg_ready",
+      "standardP_subset_oracleP",
+      "standardNP_subset_oracleNP",
+      "eraseEmptyOracle",
+      "dropOracle",
+      "eraseEmpty_step_none",
+      "eraseEmpty_step_some",
+      "eraseEmpty_run",
+      "dropOracle_otmInit",
+      "oracleP_empty_iff_standardP",
+      "oracleNP_empty_iff_standardNP",
+      "oraclePEqualsNP_empty_iff",
+      "oracleSearchLang",
+      "searchVerifier",
+      "searchAccept",
+      "activeCfg",
+      "headD_replicate_none",
+      "tail_replicate_none",
+      "headD_map_some_cons",
+      "tail_map_some_cons",
+      "rewindLeft_seg",
+      "scanRight_seg",
+      "copyY_seg",
+      "split_snoc",
+      "matchActiveFuel",
+      "matchActive",
+      "matchActiveFuel_eq",
+      "dropLast_append_singleton",
+      "matchActive_nil",
+      "matchActive_singleton",
+      "matchActive_tf",
+      "matchActive_ft",
+      "matchActive_ff",
+      "matchActive_tt",
+      "matchActive_tf_cons",
+      "matchActive_step_eq",
+      "phase2_run",
+      "allDoubledPairs"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/OracleTapeBGS.lean at sha256 c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/OracleTapeBGS.lean",
+        "sha256": "c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3"
+      }
+    ]
+  },
+  "current_contract": "371cb00cfcda75ea98db0a70fe8cca8d86d3941b4528d1a8daf4ad1bbb4a8eb8",
+  "current_scoring": "96f4bea0de0a1b9e5cf1032a5b42705660fdc754ec5ec985a7e619619e88ae60",
+  "contract_history": [
+    {
+      "sha256": "46f61393e9f85ddeed9c8eef15b18a958e83a89b4ff5e43373d605d03b79060d",
+      "bytes": 3729,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/OracleTapeBGS.lean",
+          "sha256": "67f720e30d8e4bd004f34a4299c584a1462c1d1af662db068a39a82c9373b18c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:OracleTapeBGS",
+        "symbols": [
+          "OTMInstr",
+          "OTMProgram",
+          "OTMConfig",
+          "otmInit",
+          "otmStep",
+          "OTMRun",
+          "OTMSeg",
+          "otmSeg_trans",
+          "otmSeg_to_run",
+          "otmTrace",
+          "otmTrace_steps_le",
+          "otmRun_trace",
+          "otmTrace_agree",
+          "OracleDecider",
+          "OracleP",
+          "OracleNP",
+          "OraclePEqualsNP",
+          "embedProgram",
+          "liftCfg",
+          "embed_step_none",
+          "embed_step_some",
+          "embed_run",
+          "liftCfg_ready",
+          "standardP_subset_oracleP",
+          "standardNP_subset_oracleNP",
+          "eraseEmptyOracle",
+          "dropOracle",
+          "eraseEmpty_step_none",
+          "eraseEmpty_step_some",
+          "eraseEmpty_run",
+          "dropOracle_otmInit",
+          "oracleP_empty_iff_standardP",
+          "oracleNP_empty_iff_standardNP",
+          "oraclePEqualsNP_empty_iff",
+          "oracleSearchLang",
+          "searchVerifier",
+          "searchAccept",
+          "activeCfg",
+          "headD_replicate_none",
+          "tail_replicate_none",
+          "headD_map_some_cons",
+          "tail_map_some_cons",
+          "rewindLeft_seg",
+          "scanRight_seg",
+          "copyY_seg",
+          "split_snoc",
+          "matchActiveFuel",
+          "matchActive",
+          "matchActiveFuel_eq",
+          "dropLast_append_singleton",
+          "matchActive_nil",
+          "matchActive_singleton",
+          "matchActive_tf",
+          "matchActive_ft",
+          "matchActive_ff",
+          "matchActive_tt",
+          "matchActive_tf_cons",
+          "matchActive_step_eq",
+          "phase2_run",
+          "allDoubledPairs",
+          "allDoubledPairs_dbl_true",
+          "allDoubledPairs_dropLast",
+          "matchActive_of_allDoubledPairs",
+          "matchActive_tpair",
+          "ValidTPair",
+          "scanX_run",
+          "searchVerifierLang",
+          "searchVerifier_in_OracleP",
+          "searchLang_in_OracleNP",
+          "pairPos_pos",
+          "encodeNatList",
+          "decodeNatList",
+          "decode_encodeNatList",
+          "tabulate",
+          "tabulate_length",
+          "getD_append_left",
+          "getD_append_right",
+          "tabulate_getD",
+          "encodeInstr",
+          "decodeQueryPair",
+          "decodeInstrPair",
+          "decodeInstr",
+          "decode_encodeInstr",
+          "cellTag",
+          "tagCell",
+          "encodeAccept",
+          "decodeAccept",
+          "encodeProg",
+          "decodeProg",
+          "OTMSpec",
+          "encodeSpec",
+          "decodeSpec",
+          "decodeAccept_encodeAccept",
+          "decodeProg_encodeProg",
+          "decodeSpec_encodeSpec",
+          "diagLength",
+          "prev_lt_diagLength",
+          "poly_lt_two_pow_diagLength",
+          "otmMaxQueryLen",
+          "otmMaxQueryLen_ge_base",
+          "otmMaxQueryLen_ge_mem",
+          "bgsStep",
+          "bgsStep_fst",
+          "bgsStage",
+          "bgsStage_succ",
+          "bgsStage_len_lt_succ",
+          "bgsStage_len_mono",
+          "bgsStage_len_gt_index",
+          "bgsStage_pos_subset",
+          "bgsStage_new_ge",
+          "bgsStage_pos_lt_bound",
+          "bgsStage_stable_below",
+          "bgsOracle",
+          "bgsOracle_eq_stage",
+          "no_otm_decides_bgs",
+          "bgs_separating_oracle"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/OracleTapeBGS.lean at sha256 67f720e30d8e4bd004f34a4299c584a1462c1d1af662db068a39a82c9373b18c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/OracleTapeBGS.lean",
+            "sha256": "67f720e30d8e4bd004f34a4299c584a1462c1d1af662db068a39a82c9373b18c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/OracleTapeBGS.lean\",\n    \"sha256\": \"67f720e30d8e4bd004f34a4299c584a1462c1d1af662db068a39a82c9373b18c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:OracleTapeBGS\",\n  \"symbols\": [\n    \"OTMInstr\",\n    \"OTMProgram\",\n    \"OTMConfig\",\n    \"otmInit\",\n    \"otmStep\",\n    \"OTMRun\",\n    \"OTMSeg\",\n    \"otmSeg_trans\",\n    \"otmSeg_to_run\",\n    \"otmTrace\",\n    \"otmTrace_steps_le\",\n    \"otmRun_trace\",\n    \"otmTrace_agree\",\n    \"OracleDecider\",\n    \"OracleP\",\n    \"OracleNP\",\n    \"OraclePEqualsNP\",\n    \"embedProgram\",\n    \"liftCfg\",\n    \"embed_step_none\",\n    \"embed_step_some\",\n    \"embed_run\",\n    \"liftCfg_ready\",\n    \"standardP_subset_oracleP\",\n    \"standardNP_subset_oracleNP\",\n    \"eraseEmptyOracle\",\n    \"dropOracle\",\n    \"eraseEmpty_step_none\",\n    \"eraseEmpty_step_some\",\n    \"eraseEmpty_run\",\n    \"dropOracle_otmInit\",\n    \"oracleP_empty_iff_standardP\",\n    \"oracleNP_empty_iff_standardNP\",\n    \"oraclePEqualsNP_empty_iff\",\n    \"oracleSearchLang\",\n    \"searchVerifier\",\n    \"searchAccept\",\n    \"activeCfg\",\n    \"headD_replicate_none\",\n    \"tail_replicate_none\",\n    \"headD_map_some_cons\",\n    \"tail_map_some_cons\",\n    \"rewindLeft_seg\",\n    \"scanRight_seg\",\n    \"copyY_seg\",\n    \"split_snoc\",\n    \"matchActiveFuel\",\n    \"matchActive\",\n    \"matchActiveFuel_eq\",\n    \"dropLast_append_singleton\",\n    \"matchActive_nil\",\n    \"matchActive_singleton\",\n    \"matchActive_tf\",\n    \"matchActive_ft\",\n    \"matchActive_ff\",\n    \"matchActive_tt\",\n    \"matchActive_tf_cons\",\n    \"matchActive_step_eq\",\n    \"phase2_run\",\n    \"allDoubledPairs\",\n    \"allDoubledPairs_dbl_true\",\n    \"allDoubledPairs_dropLast\",\n    \"matchActive_of_allDoubledPairs\",\n    \"matchActive_tpair\",\n    \"ValidTPair\",\n    \"scanX_run\",\n    \"searchVerifierLang\",\n    \"searchVerifier_in_OracleP\",\n    \"searchLang_in_OracleNP\",\n    \"pairPos_pos\",\n    \"encodeNatList\",\n    \"decodeNatList\",\n    \"decode_encodeNatList\",\n    \"tabulate\",\n    \"tabulate_length\",\n    \"getD_append_left\",\n    \"getD_append_right\",\n    \"tabulate_getD\",\n    \"encodeInstr\",\n    \"decodeQueryPair\",\n    \"decodeInstrPair\",\n    \"decodeInstr\",\n    \"decode_encodeInstr\",\n    \"cellTag\",\n    \"tagCell\",\n    \"encodeAccept\",\n    \"decodeAccept\",\n    \"encodeProg\",\n    \"decodeProg\",\n    \"OTMSpec\",\n    \"encodeSpec\",\n    \"decodeSpec\",\n    \"decodeAccept_encodeAccept\",\n    \"decodeProg_encodeProg\",\n    \"decodeSpec_encodeSpec\",\n    \"diagLength\",\n    \"prev_lt_diagLength\",\n    \"poly_lt_two_pow_diagLength\",\n    \"otmMaxQueryLen\",\n    \"otmMaxQueryLen_ge_base\",\n    \"otmMaxQueryLen_ge_mem\",\n    \"bgsStep\",\n    \"bgsStep_fst\",\n    \"bgsStage\",\n    \"bgsStage_succ\",\n    \"bgsStage_len_lt_succ\",\n    \"bgsStage_len_mono\",\n    \"bgsStage_len_gt_index\",\n    \"bgsStage_pos_subset\",\n    \"bgsStage_new_ge\",\n    \"bgsStage_pos_lt_bound\",\n    \"bgsStage_stable_below\",\n    \"bgsOracle\",\n    \"bgsOracle_eq_stage\",\n    \"no_otm_decides_bgs\",\n    \"bgs_separating_oracle\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/OracleTapeBGS.lean at sha256 67f720e30d8e4bd004f34a4299c584a1462c1d1af662db068a39a82c9373b18c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/OracleTapeBGS.lean\",\n      \"sha256\": \"67f720e30d8e4bd004f34a4299c584a1462c1d1af662db068a39a82c9373b18c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/OracleTapeBGS.lean"
+      ]
+    },
+    {
+      "sha256": "371cb00cfcda75ea98db0a70fe8cca8d86d3941b4528d1a8daf4ad1bbb4a8eb8",
+      "bytes": 2404,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/OracleTapeBGS.lean",
+          "sha256": "c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:OracleTapeBGS",
+        "symbols": [
+          "OTMInstr",
+          "OTMProgram",
+          "OTMConfig",
+          "otmInit",
+          "otmStep",
+          "OTMRun",
+          "OTMSeg",
+          "otmSeg_trans",
+          "otmSeg_to_run",
+          "otmTrace",
+          "otmTrace_steps_le",
+          "otmRun_trace",
+          "otmTrace_agree",
+          "OracleDecider",
+          "OracleP",
+          "OracleNP",
+          "OraclePEqualsNP",
+          "embedProgram",
+          "liftCfg",
+          "embed_step_none",
+          "embed_step_some",
+          "embed_run",
+          "liftCfg_ready",
+          "standardP_subset_oracleP",
+          "standardNP_subset_oracleNP",
+          "eraseEmptyOracle",
+          "dropOracle",
+          "eraseEmpty_step_none",
+          "eraseEmpty_step_some",
+          "eraseEmpty_run",
+          "dropOracle_otmInit",
+          "oracleP_empty_iff_standardP",
+          "oracleNP_empty_iff_standardNP",
+          "oraclePEqualsNP_empty_iff",
+          "oracleSearchLang",
+          "searchVerifier",
+          "searchAccept",
+          "activeCfg",
+          "headD_replicate_none",
+          "tail_replicate_none",
+          "headD_map_some_cons",
+          "tail_map_some_cons",
+          "rewindLeft_seg",
+          "scanRight_seg",
+          "copyY_seg",
+          "split_snoc",
+          "matchActiveFuel",
+          "matchActive",
+          "matchActiveFuel_eq",
+          "dropLast_append_singleton",
+          "matchActive_nil",
+          "matchActive_singleton",
+          "matchActive_tf",
+          "matchActive_ft",
+          "matchActive_ff",
+          "matchActive_tt",
+          "matchActive_tf_cons",
+          "matchActive_step_eq",
+          "phase2_run",
+          "allDoubledPairs"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/OracleTapeBGS.lean at sha256 c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/OracleTapeBGS.lean",
+            "sha256": "c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/OracleTapeBGS.lean\",\n    \"sha256\": \"c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:OracleTapeBGS\",\n  \"symbols\": [\n    \"OTMInstr\",\n    \"OTMProgram\",\n    \"OTMConfig\",\n    \"otmInit\",\n    \"otmStep\",\n    \"OTMRun\",\n    \"OTMSeg\",\n    \"otmSeg_trans\",\n    \"otmSeg_to_run\",\n    \"otmTrace\",\n    \"otmTrace_steps_le\",\n    \"otmRun_trace\",\n    \"otmTrace_agree\",\n    \"OracleDecider\",\n    \"OracleP\",\n    \"OracleNP\",\n    \"OraclePEqualsNP\",\n    \"embedProgram\",\n    \"liftCfg\",\n    \"embed_step_none\",\n    \"embed_step_some\",\n    \"embed_run\",\n    \"liftCfg_ready\",\n    \"standardP_subset_oracleP\",\n    \"standardNP_subset_oracleNP\",\n    \"eraseEmptyOracle\",\n    \"dropOracle\",\n    \"eraseEmpty_step_none\",\n    \"eraseEmpty_step_some\",\n    \"eraseEmpty_run\",\n    \"dropOracle_otmInit\",\n    \"oracleP_empty_iff_standardP\",\n    \"oracleNP_empty_iff_standardNP\",\n    \"oraclePEqualsNP_empty_iff\",\n    \"oracleSearchLang\",\n    \"searchVerifier\",\n    \"searchAccept\",\n    \"activeCfg\",\n    \"headD_replicate_none\",\n    \"tail_replicate_none\",\n    \"headD_map_some_cons\",\n    \"tail_map_some_cons\",\n    \"rewindLeft_seg\",\n    \"scanRight_seg\",\n    \"copyY_seg\",\n    \"split_snoc\",\n    \"matchActiveFuel\",\n    \"matchActive\",\n    \"matchActiveFuel_eq\",\n    \"dropLast_append_singleton\",\n    \"matchActive_nil\",\n    \"matchActive_singleton\",\n    \"matchActive_tf\",\n    \"matchActive_ft\",\n    \"matchActive_ff\",\n    \"matchActive_tt\",\n    \"matchActive_tf_cons\",\n    \"matchActive_step_eq\",\n    \"phase2_run\",\n    \"allDoubledPairs\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/OracleTapeBGS.lean at sha256 c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/OracleTapeBGS.lean\",\n      \"sha256\": \"c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/OracleTapeBGS.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "cd61cd7219bf2cd2101904aebabd90bee70801ea553650167133bea7ff592a40",
+      "bytes": 1159,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/OracleTapeBGS.lean",
+          "sha256": "67f720e30d8e4bd004f34a4299c584a1462c1d1af662db068a39a82c9373b18c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1982,
+          "size_bytes": 93575,
+          "theorem_count": 70,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 116
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/OracleTapeBGS.lean",
+            "sha256": "67f720e30d8e4bd004f34a4299c584a1462c1d1af662db068a39a82c9373b18c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/OracleTapeBGS.lean\",\n    \"sha256\": \"67f720e30d8e4bd004f34a4299c584a1462c1d1af662db068a39a82c9373b18c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1982,\n    \"size_bytes\": 93575,\n    \"theorem_count\": 70,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 116\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/OracleTapeBGS.lean\",\n      \"sha256\": \"67f720e30d8e4bd004f34a4299c584a1462c1d1af662db068a39a82c9373b18c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/OracleTapeBGS.lean"
+      ]
+    },
+    {
+      "sha256": "96f4bea0de0a1b9e5cf1032a5b42705660fdc754ec5ec985a7e619619e88ae60",
+      "bytes": 1160,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/OracleTapeBGS.lean",
+          "sha256": "c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 2679,
+          "size_bytes": 124013,
+          "theorem_count": 93,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 154
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/OracleTapeBGS.lean",
+            "sha256": "c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/OracleTapeBGS.lean\",\n    \"sha256\": \"c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 2679,\n    \"size_bytes\": 124013,\n    \"theorem_count\": 93,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 154\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/OracleTapeBGS.lean\",\n      \"sha256\": \"c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/OracleTapeBGS.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean",
+      "sha256": "fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:TensorBinaryEffectInterval",
+    "symbols": [
+      "contract.tensor_binary_effect_interval."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean at sha256 fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean",
+        "sha256": "fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "d3b969f0e71ea4d238f6a8d552ae08d7f5cfbdd98ab5eacd7753b554e6592371",
+      "bytes": 987,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/tensor_binary_effect_interval.lean",
+          "sha256": "fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/tensor_binary_effect_interval",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.tensor_binary_effect_interval.«TensorMeasurements.effectRepresentation_unit»",
+          "contract.tensor_binary_effect_interval.«TensorMeasurements.effectRepresentation_product»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/tensor_binary_effect_interval.lean\",\n    \"sha256\": \"fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/tensor_binary_effect_interval\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.tensor_binary_effect_interval.«TensorMeasurements.effectRepresentation_unit»\",\n    \"contract.tensor_binary_effect_interval.«TensorMeasurements.effectRepresentation_product»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/tensor_binary_effect_interval.lean"
+      ]
+    },
+    {
+      "sha256": "926f124242ed22a3aaa8be6ac771c5059284880abf7658fc8dd3bfd8a6c08d4f",
+      "bytes": 1202,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean",
+          "sha256": "fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:TensorBinaryEffectInterval",
+        "symbols": [
+          "contract.tensor_binary_effect_interval."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean at sha256 fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean",
+            "sha256": "fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean\",\n    \"sha256\": \"fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:TensorBinaryEffectInterval\",\n  \"symbols\": [\n    \"contract.tensor_binary_effect_interval.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean at sha256 fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean\",\n      \"sha256\": \"fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean"
+      ]
+    }
+  ],
+  "current_contract": "926f124242ed22a3aaa8be6ac771c5059284880abf7658fc8dd3bfd8a6c08d4f",
+  "current_scoring": "64ea93dc90743fda44052cc803a1a260fa79ebbc38488a8ca23b4f7f2e354359",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "afa051db375748a3921cba060347ec29565bf1a759ab41170eeffc461f14965c",
+      "bytes": 864,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/tensor_binary_effect_interval.lean",
+          "sha256": "fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 20,
+          "size_bytes": 1173,
+          "sorry_count": 2,
+          "theorem_count": 2
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/tensor_binary_effect_interval.lean\",\n    \"sha256\": \"fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 20,\n    \"size_bytes\": 1173,\n    \"sorry_count\": 2,\n    \"theorem_count\": 2\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/tensor_binary_effect_interval.lean"
+      ]
+    },
+    {
+      "sha256": "64ea93dc90743fda44052cc803a1a260fa79ebbc38488a8ca23b4f7f2e354359",
+      "bytes": 1242,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean",
+          "sha256": "fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 20,
+          "size_bytes": 1173,
+          "theorem_count": 2,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean",
+            "sha256": "fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean\",\n    \"sha256\": \"fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 20,\n    \"size_bytes\": 1173,\n    \"theorem_count\": 2,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean\",\n      \"sha256\": \"fbd6ab418e58740b1e78583346f27e97d8c4452127f4f11cc563513fc4e87c97\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/TensorBinaryEffectInterval.lean"
+      ]
+    }
+  ]
+}

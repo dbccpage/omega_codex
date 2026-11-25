@@ -1,0 +1,208 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/observer_comparison.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/observer_comparison.rs",
+      "sha256": "cce8fac82d4558b5b5f660e3893b4c0202a905be143e2eb4abab20f346032092"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-observer_comparison.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Observer comparison packets. A comparison packet records agreement, disagreement, or incomparability between two observer-visible quotients over the same source quotient. It is diagnostic evid...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "OBSERVER_COMPARISON_AUTHORITY_EFFECT",
+      "OBSERVER_COMPARISON_EVIDENCE_CEILING",
+      "OBSERVER_COMPARISON_CUSTOMER_CLAIM_ALLOWED",
+      "ObserverComparisonStatus",
+      "ObserverComparisonAuthorityRequest",
+      "ComparisonLaunderingRefused",
+      "ObserverComparisonResidualKind",
+      "ObserverComparisonResidual",
+      "ObserverComparisonError",
+      "ObserverComparisonPacket",
+      "terminal_label",
+      "can_mint_authority",
+      "from",
+      "residual_label",
+      "validate_refs",
+      "validate_hashes",
+      "new",
+      "try_from_observer_quotients",
+      "try_derive_from_equivalence_hashes",
+      "authority_effect",
+      "evidence_ceiling",
+      "customer_claim_allowed",
+      "residual",
+      "refuse_authority_request",
+      "hash",
+      "replay",
+      "quotient",
+      "packet_new",
+      "comparison_packet_from_same_source_is_diagnostic_only",
+      "comparison_packet_emits_typed_residual_without_authority",
+      "comparison_packet_refuses_laundering_attempts",
+      "comparison_status_maps_to_residual_kind",
+      "conservative_hash_derivation_agrees_only_on_matching_equivalence_hashes",
+      "conservative_hash_derivation_treats_different_hashes_as_incomparable",
+      "comparison_packet_rejects_cross_source_without_transport",
+      "comparison_packet_rejects_cross_carrier_without_transport",
+      "comparison_packet_requires_comparison_replay",
+      "comparison_packet_rejects_empty_observer_refs",
+      "comparison_packet_rejects_identical_observers",
+      "comparison_packet_rejects_empty_packet_id",
+      "comparison_packet_rejects_empty_right_observer_ref",
+      "comparison_packet_rejects_zero_source_quotient_hash",
+      "comparison_packet_rejects_zero_carrier_hash",
+      "comparison_packet_rejects_zero_left_equivalence_hash",
+      "comparison_packet_rejects_zero_right_equivalence_hash",
+      "comparison_packet_rejects_zero_left_quotient_replay",
+      "comparison_packet_rejects_zero_right_quotient_replay",
+      "comparison_packet_refuses_hidden_distinction_recovery",
+      "comparison_packet_refuses_customer_claim"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3097,
+      "original_paths": [
+        "code/rust/src/core/types/src/observer_comparison.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/observer_comparison.rs\",\n    \"sha256\": \"cce8fac82d4558b5b5f660e3893b4c0202a905be143e2eb4abab20f346032092\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-observer_comparison.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Observer comparison packets. A comparison packet records agreement, disagreement, or incomparability between two observer-visible quotients over the same source quotient. It is diagnostic evid...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"OBSERVER_COMPARISON_AUTHORITY_EFFECT\",\n    \"OBSERVER_COMPARISON_EVIDENCE_CEILING\",\n    \"OBSERVER_COMPARISON_CUSTOMER_CLAIM_ALLOWED\",\n    \"ObserverComparisonStatus\",\n    \"ObserverComparisonAuthorityRequest\",\n    \"ComparisonLaunderingRefused\",\n    \"ObserverComparisonResidualKind\",\n    \"ObserverComparisonResidual\",\n    \"ObserverComparisonError\",\n    \"ObserverComparisonPacket\",\n    \"terminal_label\",\n    \"can_mint_authority\",\n    \"from\",\n    \"residual_label\",\n    \"validate_refs\",\n    \"validate_hashes\",\n    \"new\",\n    \"try_from_observer_quotients\",\n    \"try_derive_from_equivalence_hashes\",\n    \"authority_effect\",\n    \"evidence_ceiling\",\n    \"customer_claim_allowed\",\n    \"residual\",\n    \"refuse_authority_request\",\n    \"hash\",\n    \"replay\",\n    \"quotient\",\n    \"packet_new\",\n    \"comparison_packet_from_same_source_is_diagnostic_only\",\n    \"comparison_packet_emits_typed_residual_without_authority\",\n    \"comparison_packet_refuses_laundering_attempts\",\n    \"comparison_status_maps_to_residual_kind\",\n    \"conservative_hash_derivation_agrees_only_on_matching_equivalence_hashes\",\n    \"conservative_hash_derivation_treats_different_hashes_as_incomparable\",\n    \"comparison_packet_rejects_cross_source_without_transport\",\n    \"comparison_packet_rejects_cross_carrier_without_transport\",\n    \"comparison_packet_requires_comparison_replay\",\n    \"comparison_packet_rejects_empty_observer_refs\",\n    \"comparison_packet_rejects_identical_observers\",\n    \"comparison_packet_rejects_empty_packet_id\",\n    \"comparison_packet_rejects_empty_right_observer_ref\",\n    \"comparison_packet_rejects_zero_source_quotient_hash\",\n    \"comparison_packet_rejects_zero_carrier_hash\",\n    \"comparison_packet_rejects_zero_left_equivalence_hash\",\n    \"comparison_packet_rejects_zero_right_equivalence_hash\",\n    \"comparison_packet_rejects_zero_left_quotient_replay\",\n    \"comparison_packet_rejects_zero_right_quotient_replay\",\n    \"comparison_packet_refuses_hidden_distinction_recovery\",\n    \"comparison_packet_refuses_customer_claim\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/observer_comparison.rs",
+          "sha256": "cce8fac82d4558b5b5f660e3893b4c0202a905be143e2eb4abab20f346032092"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-observer_comparison.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Observer comparison packets. A comparison packet records agreement, disagreement, or incomparability between two observer-visible quotients over the same source quotient. It is diagnostic evid...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "OBSERVER_COMPARISON_AUTHORITY_EFFECT",
+          "OBSERVER_COMPARISON_EVIDENCE_CEILING",
+          "OBSERVER_COMPARISON_CUSTOMER_CLAIM_ALLOWED",
+          "ObserverComparisonStatus",
+          "ObserverComparisonAuthorityRequest",
+          "ComparisonLaunderingRefused",
+          "ObserverComparisonResidualKind",
+          "ObserverComparisonResidual",
+          "ObserverComparisonError",
+          "ObserverComparisonPacket",
+          "terminal_label",
+          "can_mint_authority",
+          "from",
+          "residual_label",
+          "validate_refs",
+          "validate_hashes",
+          "new",
+          "try_from_observer_quotients",
+          "try_derive_from_equivalence_hashes",
+          "authority_effect",
+          "evidence_ceiling",
+          "customer_claim_allowed",
+          "residual",
+          "refuse_authority_request",
+          "hash",
+          "replay",
+          "quotient",
+          "packet_new",
+          "comparison_packet_from_same_source_is_diagnostic_only",
+          "comparison_packet_emits_typed_residual_without_authority",
+          "comparison_packet_refuses_laundering_attempts",
+          "comparison_status_maps_to_residual_kind",
+          "conservative_hash_derivation_agrees_only_on_matching_equivalence_hashes",
+          "conservative_hash_derivation_treats_different_hashes_as_incomparable",
+          "comparison_packet_rejects_cross_source_without_transport",
+          "comparison_packet_rejects_cross_carrier_without_transport",
+          "comparison_packet_requires_comparison_replay",
+          "comparison_packet_rejects_empty_observer_refs",
+          "comparison_packet_rejects_identical_observers",
+          "comparison_packet_rejects_empty_packet_id",
+          "comparison_packet_rejects_empty_right_observer_ref",
+          "comparison_packet_rejects_zero_source_quotient_hash",
+          "comparison_packet_rejects_zero_carrier_hash",
+          "comparison_packet_rejects_zero_left_equivalence_hash",
+          "comparison_packet_rejects_zero_right_equivalence_hash",
+          "comparison_packet_rejects_zero_left_quotient_replay",
+          "comparison_packet_rejects_zero_right_quotient_replay",
+          "comparison_packet_refuses_hidden_distinction_recovery",
+          "comparison_packet_refuses_customer_claim"
+        ]
+      },
+      "sha256": "f7245426f93152221a520270e915f60147ea01b16aadb8b3f1c9ecf430edfb8a"
+    }
+  ],
+  "current_contract": "f7245426f93152221a520270e915f60147ea01b16aadb8b3f1c9ecf430edfb8a",
+  "current_scoring": "812d4e9eb2c8eb6efa377771021630ef3e15c72a42ce5864a421f0fc0cc1c436",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1503,
+      "original_paths": [
+        "code/rust/src/core/types/src/observer_comparison.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/observer_comparison.rs\",\n    \"sha256\": \"cce8fac82d4558b5b5f660e3893b4c0202a905be143e2eb4abab20f346032092\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=21 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=16, max_nesting=1 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/observer_comparison.rs\",\n      \"sha256\": \"cce8fac82d4558b5b5f660e3893b4c0202a905be143e2eb4abab20f346032092\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/observer_comparison.rs",
+          "sha256": "cce8fac82d4558b5b5f660e3893b4c0202a905be143e2eb4abab20f346032092"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=21 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=16, max_nesting=1 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/observer_comparison.rs",
+            "sha256": "cce8fac82d4558b5b5f660e3893b4c0202a905be143e2eb4abab20f346032092"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "812d4e9eb2c8eb6efa377771021630ef3e15c72a42ce5864a421f0fc0cc1c436"
+    }
+  ]
+}

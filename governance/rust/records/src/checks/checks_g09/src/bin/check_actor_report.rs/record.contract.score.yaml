@@ -1,0 +1,144 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs",
+      "sha256": "ca4297e034e49e69b0faa437e3443d064f611ecde4d3fa5c98de20bd35c5358c"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Exhaustive finite replay of the actor/report fixture in WitnessedDifference.ActorReport.",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "required_action",
+      "public_report",
+      "inspect_route",
+      "execute",
+      "enumerate",
+      "search",
+      "dispatch",
+      "run",
+      "main",
+      "exhausts_all_plans_through_depth_three",
+      "an_action_needs_separate_permission"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1262,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs\",\n    \"sha256\": \"ca4297e034e49e69b0faa437e3443d064f611ecde4d3fa5c98de20bd35c5358c\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exhaustive finite replay of the actor/report fixture in WitnessedDifference.ActorReport.\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"required_action\",\n    \"public_report\",\n    \"inspect_route\",\n    \"execute\",\n    \"enumerate\",\n    \"search\",\n    \"dispatch\",\n    \"run\",\n    \"main\",\n    \"exhausts_all_plans_through_depth_three\",\n    \"an_action_needs_separate_permission\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs",
+          "sha256": "ca4297e034e49e69b0faa437e3443d064f611ecde4d3fa5c98de20bd35c5358c"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exhaustive finite replay of the actor/report fixture in WitnessedDifference.ActorReport.",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "required_action",
+          "public_report",
+          "inspect_route",
+          "execute",
+          "enumerate",
+          "search",
+          "dispatch",
+          "run",
+          "main",
+          "exhausts_all_plans_through_depth_three",
+          "an_action_needs_separate_permission"
+        ]
+      },
+      "sha256": "a561bdcc35cf1abb45df1932b87edf7abb11dd128685a0add9e6c67ce71ad796"
+    }
+  ],
+  "current_contract": "a561bdcc35cf1abb45df1932b87edf7abb11dd128685a0add9e6c67ce71ad796",
+  "current_scoring": "8f3c0f0eacf0a21fbc6028b37c63f34999576d985f3998e5bb026132e1640d64",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1480,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs\",\n    \"sha256\": \"ca4297e034e49e69b0faa437e3443d064f611ecde4d3fa5c98de20bd35c5358c\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=2, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=6, cognitive_upper_bound=25, max_nesting=3\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs\",\n      \"sha256\": \"ca4297e034e49e69b0faa437e3443d064f611ecde4d3fa5c98de20bd35c5358c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 25,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 175,\n    \"max_nesting\": 3,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 2,\n    \"tests_total\": 2\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs",
+          "sha256": "ca4297e034e49e69b0faa437e3443d064f611ecde4d3fa5c98de20bd35c5358c"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=2, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=6, cognitive_upper_bound=25, max_nesting=3"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g09/src/bin/check_actor_report.rs",
+            "sha256": "ca4297e034e49e69b0faa437e3443d064f611ecde4d3fa5c98de20bd35c5358c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 25,
+          "file_max_ccn": 6,
+          "file_nloc": 175,
+          "max_nesting": 3,
+          "tests_attributed_external": 0,
+          "tests_own": 2,
+          "tests_total": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "8f3c0f0eacf0a21fbc6028b37c63f34999576d985f3998e5bb026132e1640d64"
+    }
+  ]
+}

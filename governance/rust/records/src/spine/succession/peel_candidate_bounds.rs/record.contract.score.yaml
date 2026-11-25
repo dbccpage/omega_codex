@@ -1,0 +1,238 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/peel_candidate_bounds.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/peel_candidate_bounds.rs",
+      "sha256": "43031090c22eba20f427002ba21bd5e3615eaf04fd8caf23cc58820baa4f509e"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-peel_candidate_bounds.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16214 (`PEELCANDIDATEBOUNDS`). Finite census of `lean4/Computation/PeelCandidateBounds.lean`. The Lean file is not changed. No floating value is formed. Products are `u128` values, wide en...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "WIDTH_MAX",
+      "WIDTHS",
+      "VECTORS",
+      "PLUS_PAIRS",
+      "ADDITIVE_FORMS",
+      "BRANCH_PRODUCTS",
+      "PAIRS",
+      "WINDOWS",
+      "WINDOW_SLOTS",
+      "CUBES",
+      "CUBE_BITS",
+      "TRILINEAR_FORMS",
+      "NULL_FORMS",
+      "CONTRACTIONS",
+      "LOW_RANK_ROWS",
+      "LOW_RANK_OUTSIDE",
+      "CONTRACTION_ROWS",
+      "TREE_J0",
+      "TREE_J1",
+      "TREE_ENTRIES",
+      "Census",
+      "width_in_census",
+      "pair_in_census",
+      "branch_in_census",
+      "plus",
+      "dot",
+      "coeff",
+      "branches",
+      "arity_max",
+      "admissible",
+      "bump",
+      "add_u32",
+      "pow2_u32",
+      "pow2_u128",
+      "unpack_bits",
+      "encode_bits",
+      "plus_bits",
+      "table_bit",
+      "additive_table",
+      "len_fits",
+      "list_in_census",
+      "list_sum",
+      "tree_bound_holds",
+      "points",
+      "index_of",
+      "form_bit",
+      "cube_count",
+      "form_is_trilinear",
+      "form_is_null",
+      "contraction_at",
+      "contraction_bilinear",
+      "contraction_vanishes",
+      "distinct_rows",
+      "contraction_reconstructs",
+      "window_image",
+      "window_has_null_point",
+      "each_window",
+      "check_widths",
+      "check_windows",
+      "check_forms",
+      "record_tree",
+      "check_trees",
+      "peel_candidate_census",
+      "peel_candidate_bounds_census_counts"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2330,
+      "original_paths": [
+        "code/rust/src/spine/succession/peel_candidate_bounds.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/peel_candidate_bounds.rs\",\n    \"sha256\": \"43031090c22eba20f427002ba21bd5e3615eaf04fd8caf23cc58820baa4f509e\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-peel_candidate_bounds.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16214 (`PEELCANDIDATEBOUNDS`). Finite census of `lean4/Computation/PeelCandidateBounds.lean`. The Lean file is not changed. No floating value is formed. Products are `u128` values, wide en...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"WIDTH_MAX\",\n    \"WIDTHS\",\n    \"VECTORS\",\n    \"PLUS_PAIRS\",\n    \"ADDITIVE_FORMS\",\n    \"BRANCH_PRODUCTS\",\n    \"PAIRS\",\n    \"WINDOWS\",\n    \"WINDOW_SLOTS\",\n    \"CUBES\",\n    \"CUBE_BITS\",\n    \"TRILINEAR_FORMS\",\n    \"NULL_FORMS\",\n    \"CONTRACTIONS\",\n    \"LOW_RANK_ROWS\",\n    \"LOW_RANK_OUTSIDE\",\n    \"CONTRACTION_ROWS\",\n    \"TREE_J0\",\n    \"TREE_J1\",\n    \"TREE_ENTRIES\",\n    \"Census\",\n    \"width_in_census\",\n    \"pair_in_census\",\n    \"branch_in_census\",\n    \"plus\",\n    \"dot\",\n    \"coeff\",\n    \"branches\",\n    \"arity_max\",\n    \"admissible\",\n    \"bump\",\n    \"add_u32\",\n    \"pow2_u32\",\n    \"pow2_u128\",\n    \"unpack_bits\",\n    \"encode_bits\",\n    \"plus_bits\",\n    \"table_bit\",\n    \"additive_table\",\n    \"len_fits\",\n    \"list_in_census\",\n    \"list_sum\",\n    \"tree_bound_holds\",\n    \"points\",\n    \"index_of\",\n    \"form_bit\",\n    \"cube_count\",\n    \"form_is_trilinear\",\n    \"form_is_null\",\n    \"contraction_at\",\n    \"contraction_bilinear\",\n    \"contraction_vanishes\",\n    \"distinct_rows\",\n    \"contraction_reconstructs\",\n    \"window_image\",\n    \"window_has_null_point\",\n    \"each_window\",\n    \"check_widths\",\n    \"check_windows\",\n    \"check_forms\",\n    \"record_tree\",\n    \"check_trees\",\n    \"peel_candidate_census\",\n    \"peel_candidate_bounds_census_counts\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/peel_candidate_bounds.rs",
+          "sha256": "43031090c22eba20f427002ba21bd5e3615eaf04fd8caf23cc58820baa4f509e"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-peel_candidate_bounds.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16214 (`PEELCANDIDATEBOUNDS`). Finite census of `lean4/Computation/PeelCandidateBounds.lean`. The Lean file is not changed. No floating value is formed. Products are `u128` values, wide en...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "WIDTH_MAX",
+          "WIDTHS",
+          "VECTORS",
+          "PLUS_PAIRS",
+          "ADDITIVE_FORMS",
+          "BRANCH_PRODUCTS",
+          "PAIRS",
+          "WINDOWS",
+          "WINDOW_SLOTS",
+          "CUBES",
+          "CUBE_BITS",
+          "TRILINEAR_FORMS",
+          "NULL_FORMS",
+          "CONTRACTIONS",
+          "LOW_RANK_ROWS",
+          "LOW_RANK_OUTSIDE",
+          "CONTRACTION_ROWS",
+          "TREE_J0",
+          "TREE_J1",
+          "TREE_ENTRIES",
+          "Census",
+          "width_in_census",
+          "pair_in_census",
+          "branch_in_census",
+          "plus",
+          "dot",
+          "coeff",
+          "branches",
+          "arity_max",
+          "admissible",
+          "bump",
+          "add_u32",
+          "pow2_u32",
+          "pow2_u128",
+          "unpack_bits",
+          "encode_bits",
+          "plus_bits",
+          "table_bit",
+          "additive_table",
+          "len_fits",
+          "list_in_census",
+          "list_sum",
+          "tree_bound_holds",
+          "points",
+          "index_of",
+          "form_bit",
+          "cube_count",
+          "form_is_trilinear",
+          "form_is_null",
+          "contraction_at",
+          "contraction_bilinear",
+          "contraction_vanishes",
+          "distinct_rows",
+          "contraction_reconstructs",
+          "window_image",
+          "window_has_null_point",
+          "each_window",
+          "check_widths",
+          "check_windows",
+          "check_forms",
+          "record_tree",
+          "check_trees",
+          "peel_candidate_census",
+          "peel_candidate_bounds_census_counts"
+        ]
+      },
+      "sha256": "7c13082e876743c5d5cf05292eccaf5cdd1f47c1c294c3796a14e7b909e0c0b9"
+    }
+  ],
+  "current_contract": "7c13082e876743c5d5cf05292eccaf5cdd1f47c1c294c3796a14e7b909e0c0b9",
+  "current_scoring": "f6949e539e56910d8c4f7d4c7195fa218231bfdb5bb2cae67e00f79f053bdd84",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1512,
+      "original_paths": [
+        "code/rust/src/spine/succession/peel_candidate_bounds.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/peel_candidate_bounds.rs\",\n    \"sha256\": \"43031090c22eba20f427002ba21bd5e3615eaf04fd8caf23cc58820baa4f509e\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=17, cognitive_upper_bound=326, max_nesting=6 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/peel_candidate_bounds.rs\",\n      \"sha256\": \"43031090c22eba20f427002ba21bd5e3615eaf04fd8caf23cc58820baa4f509e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/peel_candidate_bounds.rs",
+          "sha256": "43031090c22eba20f427002ba21bd5e3615eaf04fd8caf23cc58820baa4f509e"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=17, cognitive_upper_bound=326, max_nesting=6 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/peel_candidate_bounds.rs",
+            "sha256": "43031090c22eba20f427002ba21bd5e3615eaf04fd8caf23cc58820baa4f509e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "f6949e539e56910d8c4f7d4c7195fa218231bfdb5bb2cae67e00f79f053bdd84"
+    }
+  ]
+}

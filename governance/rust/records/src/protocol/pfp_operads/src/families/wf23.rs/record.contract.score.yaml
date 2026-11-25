@@ -1,0 +1,140 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/src/families/wf23.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/src/families/wf23.rs",
+      "sha256": "97d140596105acae280e9f3a18243c555292eb094a216d37a91d767af7f7d6e1"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-wf23.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF23, judge-packet custody audit: file hashes, participant bytes with no answer in them, a sealed checker, and keyed tags on every line of the judge's output. AuthorityEffect: None. Contract:...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "FAMILY",
+      "canonical_file",
+      "plain",
+      "custody",
+      "validate",
+      "is_space",
+      "sextet",
+      "base64",
+      "tokens",
+      "decodings",
+      "derivable",
+      "submission",
+      "lines",
+      "tag",
+      "walk"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1314,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/families/wf23.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/families/wf23.rs\",\n    \"sha256\": \"97d140596105acae280e9f3a18243c555292eb094a216d37a91d767af7f7d6e1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-wf23.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF23, judge-packet custody audit: file hashes, participant bytes with no answer in them, a sealed checker, and keyed tags on every line of the judge's output. AuthorityEffect: None. Contract:...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"FAMILY\",\n    \"canonical_file\",\n    \"plain\",\n    \"custody\",\n    \"validate\",\n    \"is_space\",\n    \"sextet\",\n    \"base64\",\n    \"tokens\",\n    \"decodings\",\n    \"derivable\",\n    \"submission\",\n    \"lines\",\n    \"tag\",\n    \"walk\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/families/wf23.rs",
+          "sha256": "97d140596105acae280e9f3a18243c555292eb094a216d37a91d767af7f7d6e1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-wf23.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF23, judge-packet custody audit: file hashes, participant bytes with no answer in them, a sealed checker, and keyed tags on every line of the judge's output. AuthorityEffect: None. Contract:...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FAMILY",
+          "canonical_file",
+          "plain",
+          "custody",
+          "validate",
+          "is_space",
+          "sextet",
+          "base64",
+          "tokens",
+          "decodings",
+          "derivable",
+          "submission",
+          "lines",
+          "tag",
+          "walk"
+        ]
+      },
+      "sha256": "8aa9a3d14a96a4e73c9f0e897d7fe691ea1fd54caa453d576754844bf9a59cbb"
+    }
+  ],
+  "current_contract": "8aa9a3d14a96a4e73c9f0e897d7fe691ea1fd54caa453d576754844bf9a59cbb",
+  "current_scoring": "125bc25c9104751eb5984ccffe033b012399cbbc46918408bc3501ba1d7af7e8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1478,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/families/wf23.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/families/wf23.rs\",\n    \"sha256\": \"97d140596105acae280e9f3a18243c555292eb094a216d37a91d767af7f7d6e1\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=40; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=17, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf23.rs\",\n      \"sha256\": \"47c6d383322e4aeff56956be71f3c7e839710b56196f780418d09e891a4ba568\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/families/wf23.rs",
+          "sha256": "97d140596105acae280e9f3a18243c555292eb094a216d37a91d767af7f7d6e1"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=40; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=17, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf23.rs",
+            "sha256": "47c6d383322e4aeff56956be71f3c7e839710b56196f780418d09e891a4ba568"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "125bc25c9104751eb5984ccffe033b012399cbbc46918408bc3501ba1d7af7e8"
+    }
+  ]
+}

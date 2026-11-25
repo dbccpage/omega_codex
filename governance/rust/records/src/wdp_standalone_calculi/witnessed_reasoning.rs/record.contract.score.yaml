@@ -1,0 +1,201 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:wdp_standalone_calculi:code-rust-src-wdp_standalone_calculi-witnessed_reasoning.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Finite reasoning, incidence, rejection-reuse, relation and transfer checks. Port of `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`. Reconstructed from the Python and, where th...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "HornRule",
+      "HornTheory",
+      "compute_derivable_closure",
+      "check_model",
+      "verify_checked_trace",
+      "verify_horn_closure_soundness_and_completeness",
+      "verify_report_collision_obstruction",
+      "FiniteRule",
+      "FiniteTheory",
+      "IndexStep",
+      "ProofCertificate",
+      "ModelCertificate",
+      "check_references",
+      "check_step",
+      "replay_steps",
+      "check_proof_certificate",
+      "check_countermodel_certificate",
+      "build_graph_theory",
+      "d1_boundary",
+      "d2_boundary",
+      "betti_number",
+      "rational_rank",
+      "incidence_reading",
+      "TriangleIncidenceReport",
+      "verify_triangle_incidence_and_betti",
+      "Pair",
+      "encode2",
+      "decode2",
+      "bare2_cost",
+      "guarded2_cost",
+      "in_range",
+      "is_valid",
+      "certificate_header_ok",
+      "f01",
+      "g10_int",
+      "f12",
+      "g21",
+      "verify_retraction_tower_and_pullback_reuse",
+      "compose_relational_update",
+      "verify_coordinate_retention_vs_overwrite",
+      "verify_observer_lift_fiber_compatibility",
+      "verify_local_recoverability_and_no_signalling",
+      "mat_t_mul",
+      "mul_vec",
+      "luders_k",
+      "prepare_k",
+      "verify_kraus_instrument_adapter",
+      "verify_tolerance_adapter_repair"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2322,
+      "original_paths": [
+        "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs\",\n    \"sha256\": \"93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:wdp_standalone_calculi:code-rust-src-wdp_standalone_calculi-witnessed_reasoning.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Finite reasoning, incidence, rejection-reuse, relation and transfer checks. Port of `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`. Reconstructed from the Python and, where th...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"HornRule\",\n    \"HornTheory\",\n    \"compute_derivable_closure\",\n    \"check_model\",\n    \"verify_checked_trace\",\n    \"verify_horn_closure_soundness_and_completeness\",\n    \"verify_report_collision_obstruction\",\n    \"FiniteRule\",\n    \"FiniteTheory\",\n    \"IndexStep\",\n    \"ProofCertificate\",\n    \"ModelCertificate\",\n    \"check_references\",\n    \"check_step\",\n    \"replay_steps\",\n    \"check_proof_certificate\",\n    \"check_countermodel_certificate\",\n    \"build_graph_theory\",\n    \"d1_boundary\",\n    \"d2_boundary\",\n    \"betti_number\",\n    \"rational_rank\",\n    \"incidence_reading\",\n    \"TriangleIncidenceReport\",\n    \"verify_triangle_incidence_and_betti\",\n    \"Pair\",\n    \"encode2\",\n    \"decode2\",\n    \"bare2_cost\",\n    \"guarded2_cost\",\n    \"in_range\",\n    \"is_valid\",\n    \"certificate_header_ok\",\n    \"f01\",\n    \"g10_int\",\n    \"f12\",\n    \"g21\",\n    \"verify_retraction_tower_and_pullback_reuse\",\n    \"compose_relational_update\",\n    \"verify_coordinate_retention_vs_overwrite\",\n    \"verify_observer_lift_fiber_compatibility\",\n    \"verify_local_recoverability_and_no_signalling\",\n    \"mat_t_mul\",\n    \"mul_vec\",\n    \"luders_k\",\n    \"prepare_k\",\n    \"verify_kraus_instrument_adapter\",\n    \"verify_tolerance_adapter_repair\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+          "sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:wdp_standalone_calculi:code-rust-src-wdp_standalone_calculi-witnessed_reasoning.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Finite reasoning, incidence, rejection-reuse, relation and transfer checks. Port of `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`. Reconstructed from the Python and, where th...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "HornRule",
+          "HornTheory",
+          "compute_derivable_closure",
+          "check_model",
+          "verify_checked_trace",
+          "verify_horn_closure_soundness_and_completeness",
+          "verify_report_collision_obstruction",
+          "FiniteRule",
+          "FiniteTheory",
+          "IndexStep",
+          "ProofCertificate",
+          "ModelCertificate",
+          "check_references",
+          "check_step",
+          "replay_steps",
+          "check_proof_certificate",
+          "check_countermodel_certificate",
+          "build_graph_theory",
+          "d1_boundary",
+          "d2_boundary",
+          "betti_number",
+          "rational_rank",
+          "incidence_reading",
+          "TriangleIncidenceReport",
+          "verify_triangle_incidence_and_betti",
+          "Pair",
+          "encode2",
+          "decode2",
+          "bare2_cost",
+          "guarded2_cost",
+          "in_range",
+          "is_valid",
+          "certificate_header_ok",
+          "f01",
+          "g10_int",
+          "f12",
+          "g21",
+          "verify_retraction_tower_and_pullback_reuse",
+          "compose_relational_update",
+          "verify_coordinate_retention_vs_overwrite",
+          "verify_observer_lift_fiber_compatibility",
+          "verify_local_recoverability_and_no_signalling",
+          "mat_t_mul",
+          "mul_vec",
+          "luders_k",
+          "prepare_k",
+          "verify_kraus_instrument_adapter",
+          "verify_tolerance_adapter_repair"
+        ]
+      },
+      "sha256": "05891f3a7b421695e8a4f04561aa493e891815190c6a4527962c9855ee9cf1ab"
+    }
+  ],
+  "current_contract": "05891f3a7b421695e8a4f04561aa493e891815190c6a4527962c9855ee9cf1ab",
+  "current_scoring": "9ce6ca021f122822b8fd0f2e577f65647bbb9ea7d62c94160ddaee85eaee5eb1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1285,
+      "original_paths": [
+        "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs\",\n    \"sha256\": \"93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=14, cognitive_upper_bound=180, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+          "sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=14, cognitive_upper_bound=180, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "9ce6ca021f122822b8fd0f2e577f65647bbb9ea7d62c94160ddaee85eaee5eb1"
+    }
+  ]
+}

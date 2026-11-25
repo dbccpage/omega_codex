@@ -1,0 +1,453 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean",
+      "sha256": "dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:RatedLimits",
+    "symbols": [
+      "below",
+      "above",
+      "eval_below",
+      "eval_above",
+      "rated",
+      "modulusOk",
+      "samplesExact",
+      "num_pos",
+      "den_pos",
+      "lim_pos",
+      "rate_pos",
+      "start_pos",
+      "moduli_pos",
+      "samples_pos",
+      "c_pos",
+      "below_pos",
+      "above_pos",
+      "num_own_neg",
+      "den_own_neg",
+      "lim_own_neg",
+      "rate_own_neg",
+      "start_own_neg",
+      "moduli_own_neg",
+      "samples_own_neg",
+      "c_own_neg",
+      "below_own_neg",
+      "above_own_neg",
+      "num_near_slow",
+      "den_near_slow",
+      "lim_near_slow",
+      "rate_near_slow",
+      "start_near_slow",
+      "moduli_near_slow",
+      "samples_near_slow",
+      "c_near_slow",
+      "below_near_slow",
+      "above_near_slow",
+      "num_near_modulus",
+      "den_near_modulus",
+      "lim_near_modulus",
+      "rate_near_modulus",
+      "start_near_modulus",
+      "moduli_near_modulus",
+      "samples_near_modulus",
+      "c_near_modulus",
+      "below_near_modulus",
+      "above_near_modulus",
+      "num_near_sample",
+      "den_near_sample",
+      "lim_near_sample",
+      "rate_near_sample",
+      "start_near_sample",
+      "moduli_near_sample",
+      "samples_near_sample",
+      "c_near_sample",
+      "below_near_sample",
+      "above_near_sample",
+      "num_near_far",
+      "den_near_far",
+      "lim_near_far"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean at sha256 dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean",
+        "sha256": "dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc"
+      }
+    ]
+  },
+  "current_contract": "60c6bcbd825748e94a797f7b40921cfe34890f956e25d11bd846a440786b2ea9",
+  "current_scoring": "c2160aa66327ba822bd98b94f704041eeec52722469380e25d056d0379cfc2a2",
+  "contract_history": [
+    {
+      "sha256": "63d839e4ed91d46e2ea708e99952adf484e877f18a89230e4990200ff6ff0dc9",
+      "bytes": 4346,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RatedLimits.lean",
+          "sha256": "dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:level_engine:RatedLimits",
+        "symbols": [
+          "below",
+          "above",
+          "eval_below",
+          "eval_above",
+          "rated",
+          "modulusOk",
+          "samplesExact",
+          "num_pos",
+          "den_pos",
+          "lim_pos",
+          "rate_pos",
+          "start_pos",
+          "moduli_pos",
+          "samples_pos",
+          "c_pos",
+          "below_pos",
+          "above_pos",
+          "num_own_neg",
+          "den_own_neg",
+          "lim_own_neg",
+          "rate_own_neg",
+          "start_own_neg",
+          "moduli_own_neg",
+          "samples_own_neg",
+          "c_own_neg",
+          "below_own_neg",
+          "above_own_neg",
+          "num_near_slow",
+          "den_near_slow",
+          "lim_near_slow",
+          "rate_near_slow",
+          "start_near_slow",
+          "moduli_near_slow",
+          "samples_near_slow",
+          "c_near_slow",
+          "below_near_slow",
+          "above_near_slow",
+          "num_near_modulus",
+          "den_near_modulus",
+          "lim_near_modulus",
+          "rate_near_modulus",
+          "start_near_modulus",
+          "moduli_near_modulus",
+          "samples_near_modulus",
+          "c_near_modulus",
+          "below_near_modulus",
+          "above_near_modulus",
+          "num_near_sample",
+          "den_near_sample",
+          "lim_near_sample",
+          "rate_near_sample",
+          "start_near_sample",
+          "moduli_near_sample",
+          "samples_near_sample",
+          "c_near_sample",
+          "below_near_sample",
+          "above_near_sample",
+          "num_near_far",
+          "den_near_far",
+          "lim_near_far",
+          "rate_near_far",
+          "start_near_far",
+          "moduli_near_far",
+          "samples_near_far",
+          "c_near_far",
+          "below_near_far",
+          "above_near_far",
+          "num_near_zero",
+          "den_near_zero",
+          "lim_near_zero",
+          "rate_near_zero",
+          "start_near_zero",
+          "moduli_near_zero",
+          "samples_near_zero",
+          "c_near_zero",
+          "below_near_zero",
+          "above_near_zero",
+          "num_mut",
+          "den_mut",
+          "lim_mut",
+          "rate_mut",
+          "start_mut",
+          "moduli_mut",
+          "samples_mut",
+          "c_mut",
+          "below_mut",
+          "above_mut",
+          "pos_rated",
+          "pos_denominator_positive",
+          "pos_bound_holds",
+          "pos_modulus_ok",
+          "pos_samples_exact",
+          "own_neg_rated",
+          "own_neg_denominator_positive",
+          "own_neg_modulus_ok",
+          "own_neg_samples_exact",
+          "near_slow_rated",
+          "near_slow_denominator_positive",
+          "near_slow_bound_holds",
+          "near_slow_modulus_ok",
+          "near_slow_samples_exact",
+          "near_modulus_rated",
+          "near_modulus_denominator_positive",
+          "near_modulus_bound_holds",
+          "near_modulus_modulus_ok",
+          "near_modulus_samples_exact",
+          "near_sample_rated",
+          "near_sample_denominator_positive",
+          "near_sample_bound_holds",
+          "near_sample_modulus_ok",
+          "near_sample_samples_exact",
+          "near_far_rated",
+          "near_far_denominator_positive",
+          "near_far_bound_holds",
+          "near_far_modulus_ok",
+          "near_far_samples_exact",
+          "near_zero_rated",
+          "near_zero_denominator_positive",
+          "near_zero_bound_holds",
+          "near_zero_modulus_ok",
+          "near_zero_samples_exact",
+          "mut_rated",
+          "mut_denominator_positive",
+          "mut_bound_holds",
+          "mut_modulus_ok",
+          "mut_samples_exact"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RatedLimits.lean at sha256 dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RatedLimits.lean",
+            "sha256": "dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RatedLimits.lean\",\n    \"sha256\": \"dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:level_engine:RatedLimits\",\n  \"symbols\": [\n    \"below\",\n    \"above\",\n    \"eval_below\",\n    \"eval_above\",\n    \"rated\",\n    \"modulusOk\",\n    \"samplesExact\",\n    \"num_pos\",\n    \"den_pos\",\n    \"lim_pos\",\n    \"rate_pos\",\n    \"start_pos\",\n    \"moduli_pos\",\n    \"samples_pos\",\n    \"c_pos\",\n    \"below_pos\",\n    \"above_pos\",\n    \"num_own_neg\",\n    \"den_own_neg\",\n    \"lim_own_neg\",\n    \"rate_own_neg\",\n    \"start_own_neg\",\n    \"moduli_own_neg\",\n    \"samples_own_neg\",\n    \"c_own_neg\",\n    \"below_own_neg\",\n    \"above_own_neg\",\n    \"num_near_slow\",\n    \"den_near_slow\",\n    \"lim_near_slow\",\n    \"rate_near_slow\",\n    \"start_near_slow\",\n    \"moduli_near_slow\",\n    \"samples_near_slow\",\n    \"c_near_slow\",\n    \"below_near_slow\",\n    \"above_near_slow\",\n    \"num_near_modulus\",\n    \"den_near_modulus\",\n    \"lim_near_modulus\",\n    \"rate_near_modulus\",\n    \"start_near_modulus\",\n    \"moduli_near_modulus\",\n    \"samples_near_modulus\",\n    \"c_near_modulus\",\n    \"below_near_modulus\",\n    \"above_near_modulus\",\n    \"num_near_sample\",\n    \"den_near_sample\",\n    \"lim_near_sample\",\n    \"rate_near_sample\",\n    \"start_near_sample\",\n    \"moduli_near_sample\",\n    \"samples_near_sample\",\n    \"c_near_sample\",\n    \"below_near_sample\",\n    \"above_near_sample\",\n    \"num_near_far\",\n    \"den_near_far\",\n    \"lim_near_far\",\n    \"rate_near_far\",\n    \"start_near_far\",\n    \"moduli_near_far\",\n    \"samples_near_far\",\n    \"c_near_far\",\n    \"below_near_far\",\n    \"above_near_far\",\n    \"num_near_zero\",\n    \"den_near_zero\",\n    \"lim_near_zero\",\n    \"rate_near_zero\",\n    \"start_near_zero\",\n    \"moduli_near_zero\",\n    \"samples_near_zero\",\n    \"c_near_zero\",\n    \"below_near_zero\",\n    \"above_near_zero\",\n    \"num_mut\",\n    \"den_mut\",\n    \"lim_mut\",\n    \"rate_mut\",\n    \"start_mut\",\n    \"moduli_mut\",\n    \"samples_mut\",\n    \"c_mut\",\n    \"below_mut\",\n    \"above_mut\",\n    \"pos_rated\",\n    \"pos_denominator_positive\",\n    \"pos_bound_holds\",\n    \"pos_modulus_ok\",\n    \"pos_samples_exact\",\n    \"own_neg_rated\",\n    \"own_neg_denominator_positive\",\n    \"own_neg_modulus_ok\",\n    \"own_neg_samples_exact\",\n    \"near_slow_rated\",\n    \"near_slow_denominator_positive\",\n    \"near_slow_bound_holds\",\n    \"near_slow_modulus_ok\",\n    \"near_slow_samples_exact\",\n    \"near_modulus_rated\",\n    \"near_modulus_denominator_positive\",\n    \"near_modulus_bound_holds\",\n    \"near_modulus_modulus_ok\",\n    \"near_modulus_samples_exact\",\n    \"near_sample_rated\",\n    \"near_sample_denominator_positive\",\n    \"near_sample_bound_holds\",\n    \"near_sample_modulus_ok\",\n    \"near_sample_samples_exact\",\n    \"near_far_rated\",\n    \"near_far_denominator_positive\",\n    \"near_far_bound_holds\",\n    \"near_far_modulus_ok\",\n    \"near_far_samples_exact\",\n    \"near_zero_rated\",\n    \"near_zero_denominator_positive\",\n    \"near_zero_bound_holds\",\n    \"near_zero_modulus_ok\",\n    \"near_zero_samples_exact\",\n    \"mut_rated\",\n    \"mut_denominator_positive\",\n    \"mut_bound_holds\",\n    \"mut_modulus_ok\",\n    \"mut_samples_exact\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RatedLimits.lean at sha256 dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RatedLimits.lean\",\n      \"sha256\": \"dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RatedLimits.lean"
+      ]
+    },
+    {
+      "sha256": "60c6bcbd825748e94a797f7b40921cfe34890f956e25d11bd846a440786b2ea9",
+      "bytes": 2679,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean",
+          "sha256": "dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:RatedLimits",
+        "symbols": [
+          "below",
+          "above",
+          "eval_below",
+          "eval_above",
+          "rated",
+          "modulusOk",
+          "samplesExact",
+          "num_pos",
+          "den_pos",
+          "lim_pos",
+          "rate_pos",
+          "start_pos",
+          "moduli_pos",
+          "samples_pos",
+          "c_pos",
+          "below_pos",
+          "above_pos",
+          "num_own_neg",
+          "den_own_neg",
+          "lim_own_neg",
+          "rate_own_neg",
+          "start_own_neg",
+          "moduli_own_neg",
+          "samples_own_neg",
+          "c_own_neg",
+          "below_own_neg",
+          "above_own_neg",
+          "num_near_slow",
+          "den_near_slow",
+          "lim_near_slow",
+          "rate_near_slow",
+          "start_near_slow",
+          "moduli_near_slow",
+          "samples_near_slow",
+          "c_near_slow",
+          "below_near_slow",
+          "above_near_slow",
+          "num_near_modulus",
+          "den_near_modulus",
+          "lim_near_modulus",
+          "rate_near_modulus",
+          "start_near_modulus",
+          "moduli_near_modulus",
+          "samples_near_modulus",
+          "c_near_modulus",
+          "below_near_modulus",
+          "above_near_modulus",
+          "num_near_sample",
+          "den_near_sample",
+          "lim_near_sample",
+          "rate_near_sample",
+          "start_near_sample",
+          "moduli_near_sample",
+          "samples_near_sample",
+          "c_near_sample",
+          "below_near_sample",
+          "above_near_sample",
+          "num_near_far",
+          "den_near_far",
+          "lim_near_far"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean at sha256 dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean",
+            "sha256": "dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean\",\n    \"sha256\": \"dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:RatedLimits\",\n  \"symbols\": [\n    \"below\",\n    \"above\",\n    \"eval_below\",\n    \"eval_above\",\n    \"rated\",\n    \"modulusOk\",\n    \"samplesExact\",\n    \"num_pos\",\n    \"den_pos\",\n    \"lim_pos\",\n    \"rate_pos\",\n    \"start_pos\",\n    \"moduli_pos\",\n    \"samples_pos\",\n    \"c_pos\",\n    \"below_pos\",\n    \"above_pos\",\n    \"num_own_neg\",\n    \"den_own_neg\",\n    \"lim_own_neg\",\n    \"rate_own_neg\",\n    \"start_own_neg\",\n    \"moduli_own_neg\",\n    \"samples_own_neg\",\n    \"c_own_neg\",\n    \"below_own_neg\",\n    \"above_own_neg\",\n    \"num_near_slow\",\n    \"den_near_slow\",\n    \"lim_near_slow\",\n    \"rate_near_slow\",\n    \"start_near_slow\",\n    \"moduli_near_slow\",\n    \"samples_near_slow\",\n    \"c_near_slow\",\n    \"below_near_slow\",\n    \"above_near_slow\",\n    \"num_near_modulus\",\n    \"den_near_modulus\",\n    \"lim_near_modulus\",\n    \"rate_near_modulus\",\n    \"start_near_modulus\",\n    \"moduli_near_modulus\",\n    \"samples_near_modulus\",\n    \"c_near_modulus\",\n    \"below_near_modulus\",\n    \"above_near_modulus\",\n    \"num_near_sample\",\n    \"den_near_sample\",\n    \"lim_near_sample\",\n    \"rate_near_sample\",\n    \"start_near_sample\",\n    \"moduli_near_sample\",\n    \"samples_near_sample\",\n    \"c_near_sample\",\n    \"below_near_sample\",\n    \"above_near_sample\",\n    \"num_near_far\",\n    \"den_near_far\",\n    \"lim_near_far\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean at sha256 dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean\",\n      \"sha256\": \"dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "ba828814cc6565aba5f8d74bd855b5053bf1148e3e5e90e0321fbe3591b71d9e",
+      "bytes": 1352,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RatedLimits.lean",
+          "sha256": "dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 393,
+          "size_bytes": 14091,
+          "theorem_count": 41,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 126
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RatedLimits.lean",
+            "sha256": "dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RatedLimits.lean\",\n    \"sha256\": \"dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 393,\n    \"size_bytes\": 14091,\n    \"theorem_count\": 41,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 126\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RatedLimits.lean\",\n      \"sha256\": \"dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RatedLimits.lean"
+      ]
+    },
+    {
+      "sha256": "c2160aa66327ba822bd98b94f704041eeec52722469380e25d056d0379cfc2a2",
+      "bytes": 1344,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean",
+          "sha256": "dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 393,
+          "size_bytes": 14091,
+          "theorem_count": 41,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 126
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean",
+            "sha256": "dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean\",\n    \"sha256\": \"dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 393,\n    \"size_bytes\": 14091,\n    \"theorem_count\": 41,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 126\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean\",\n      \"sha256\": \"dac568f76f073d3ef742fc5a0146e353402fa8b61f920e131c38a31fcb5d2fcc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RatedLimits.lean"
+      ]
+    }
+  ]
+}

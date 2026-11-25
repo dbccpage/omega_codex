@@ -1,0 +1,151 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/majorana/src/dual_observer.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/majorana/src/dual_observer.rs",
+      "sha256": "1a1ac26f10a9ca65e308d6f28d4ee0731fd7aafb0650ad4c62380224814d787f"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/majorana/src/dual_observer.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:majorana:src:dual_observer",
+    "evidence": [
+      {
+        "path": "code/rust/src/majorana/src/dual_observer.rs",
+        "sha256": "1a1ac26f10a9ca65e308d6f28d4ee0731fd7aafb0650ad4c62380224814d787f"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Dual observation maps on one declared complex (Rovelli kill-criterion). # Declared data only - Complex \\(S = (d_0, d_1)\\) (shared carrier). - Observer \\(O\\): residual map \\(r_O = M_O \\omega\\) (rows of \\(M_O\\) are linear functionals on edges). - Two observers \\(O_1, O_2\\) can **agree or disagree** on",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DUAL_OBS_RECEIPT_TAG",
+      "ObservationMap",
+      "observer_face_syndrome",
+      "observer_first_face_only",
+      "observer_even_edge_parity",
+      "DualObserverReceipt",
+      "dual_observe",
+      "BoundaryRecordaf730f8c",
+      "BoundaryErroraf730f8c"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1545,
+      "original_paths": [
+        "code/rust/src/majorana/src/dual_observer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/majorana/src/dual_observer.rs\",\n    \"sha256\": \"1a1ac26f10a9ca65e308d6f28d4ee0731fd7aafb0650ad4c62380224814d787f\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/majorana/src/dual_observer.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:majorana:src:dual_observer\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Dual observation maps on one declared complex (Rovelli kill-criterion). # Declared data only - Complex \\\\(S = (d_0, d_1)\\\\) (shared carrier). - Observer \\\\(O\\\\): residual map \\\\(r_O = M_O \\\\omega\\\\) (rows of \\\\(M_O\\\\) are linear functionals on edges). - Two observers \\\\(O_1, O_2\\\\) can **agree or disagree** on\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DUAL_OBS_RECEIPT_TAG\",\n    \"ObservationMap\",\n    \"observer_face_syndrome\",\n    \"observer_first_face_only\",\n    \"observer_even_edge_parity\",\n    \"DualObserverReceipt\",\n    \"dual_observe\",\n    \"BoundaryRecordaf730f8c\",\n    \"BoundaryErroraf730f8c\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/majorana/src/dual_observer.rs\",\n      \"sha256\": \"1a1ac26f10a9ca65e308d6f28d4ee0731fd7aafb0650ad4c62380224814d787f\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/majorana/src/dual_observer.rs",
+          "sha256": "1a1ac26f10a9ca65e308d6f28d4ee0731fd7aafb0650ad4c62380224814d787f"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/majorana/src/dual_observer.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:majorana:src:dual_observer",
+        "evidence": [
+          {
+            "path": "code/rust/src/majorana/src/dual_observer.rs",
+            "sha256": "1a1ac26f10a9ca65e308d6f28d4ee0731fd7aafb0650ad4c62380224814d787f"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Dual observation maps on one declared complex (Rovelli kill-criterion). # Declared data only - Complex \\(S = (d_0, d_1)\\) (shared carrier). - Observer \\(O\\): residual map \\(r_O = M_O \\omega\\) (rows of \\(M_O\\) are linear functionals on edges). - Two observers \\(O_1, O_2\\) can **agree or disagree** on",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DUAL_OBS_RECEIPT_TAG",
+          "ObservationMap",
+          "observer_face_syndrome",
+          "observer_first_face_only",
+          "observer_even_edge_parity",
+          "DualObserverReceipt",
+          "dual_observe",
+          "BoundaryRecordaf730f8c",
+          "BoundaryErroraf730f8c"
+        ]
+      },
+      "sha256": "8ffc522f341b16d0418a89f5b66e7eb4c25bb6fdb0a720e3afb5601d69973c22"
+    }
+  ],
+  "current_contract": "8ffc522f341b16d0418a89f5b66e7eb4c25bb6fdb0a720e3afb5601d69973c22",
+  "current_scoring": "33db4f31c485cbe2615b30d8dd549f1f746500c80951fe023945a989b8d0fb97",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1620,
+      "original_paths": [
+        "code/rust/src/majorana/src/dual_observer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/majorana/src/dual_observer.rs\",\n    \"sha256\": \"1a1ac26f10a9ca65e308d6f28d4ee0731fd7aafb0650ad4c62380224814d787f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=15, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/majorana/src/dual_observer.rs\",\n      \"sha256\": \"1a1ac26f10a9ca65e308d6f28d4ee0731fd7aafb0650ad4c62380224814d787f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=281, methods=17, public_symbols=9).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 15,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 281,\n    \"max_nesting\": 2,\n    \"own_tests\": 4,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/majorana/src/dual_observer.rs",
+          "sha256": "1a1ac26f10a9ca65e308d6f28d4ee0731fd7aafb0650ad4c62380224814d787f"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=15, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/majorana/src/dual_observer.rs",
+            "sha256": "1a1ac26f10a9ca65e308d6f28d4ee0731fd7aafb0650ad4c62380224814d787f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=281, methods=17, public_symbols=9).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 15,
+          "file_max_ccn": 6,
+          "file_nloc": 281,
+          "max_nesting": 2,
+          "own_tests": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "33db4f31c485cbe2615b30d8dd549f1f746500c80951fe023945a989b8d0fb97"
+    }
+  ]
+}

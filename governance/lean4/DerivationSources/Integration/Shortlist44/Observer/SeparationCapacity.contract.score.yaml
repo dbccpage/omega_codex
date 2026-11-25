@@ -1,0 +1,264 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean",
+      "sha256": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:Shortlist44:Observer:SeparationCapacity",
+    "symbols": [
+      "natToBits",
+      "natToBits_length",
+      "bitsToNat",
+      "bitsToNat_natToBits",
+      "natToBits_injective",
+      "flip_token_zero",
+      "flip_seq_head_zero",
+      "leSeq_zero_one",
+      "canonSeq_zero_head",
+      "testRegime",
+      "testRegime_canon",
+      "testRegime_pairwise_non_isomorphic",
+      "capacity",
+      "testFamilySize",
+      "test_family_size_gt_capacity",
+      "capacityGap",
+      "capacity_gap_strictly_positive",
+      "capacity_gap_asymptotic",
+      "capacity_gap_at_k_plus_2"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean at sha256 27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean",
+        "sha256": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25"
+      }
+    ]
+  },
+  "current_contract": "c73c43c9dd067e18d889967d46e66d468a3512f097eafddb5b4db1664d09e005",
+  "current_scoring": "da0ab5efb4d7f998a10420a0852723189c5ebf096aeeb9731c19912f87730e24",
+  "contract_history": [
+    {
+      "sha256": "07d058a1777e17d84d3752d7df6f109b7ff170f99882c6d6b0379134eaa2c01e",
+      "bytes": 1722,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean",
+          "sha256": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:shortlist_44:observer:SeparationCapacity",
+        "symbols": [
+          "natToBits",
+          "natToBits_length",
+          "bitsToNat",
+          "bitsToNat_natToBits",
+          "natToBits_injective",
+          "flip_token_zero",
+          "flip_seq_head_zero",
+          "leSeq_zero_one",
+          "canonSeq_zero_head",
+          "testRegime",
+          "testRegime_canon",
+          "testRegime_pairwise_non_isomorphic",
+          "capacity",
+          "testFamilySize",
+          "test_family_size_gt_capacity",
+          "capacityGap",
+          "capacity_gap_strictly_positive",
+          "capacity_gap_asymptotic",
+          "capacity_gap_at_k_plus_2"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean at sha256 27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean",
+            "sha256": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean\",\n    \"sha256\": \"27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:shortlist_44:observer:SeparationCapacity\",\n  \"symbols\": [\n    \"natToBits\",\n    \"natToBits_length\",\n    \"bitsToNat\",\n    \"bitsToNat_natToBits\",\n    \"natToBits_injective\",\n    \"flip_token_zero\",\n    \"flip_seq_head_zero\",\n    \"leSeq_zero_one\",\n    \"canonSeq_zero_head\",\n    \"testRegime\",\n    \"testRegime_canon\",\n    \"testRegime_pairwise_non_isomorphic\",\n    \"capacity\",\n    \"testFamilySize\",\n    \"test_family_size_gt_capacity\",\n    \"capacityGap\",\n    \"capacity_gap_strictly_positive\",\n    \"capacity_gap_asymptotic\",\n    \"capacity_gap_at_k_plus_2\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean at sha256 27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean\",\n      \"sha256\": \"27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean"
+      ]
+    },
+    {
+      "sha256": "c73c43c9dd067e18d889967d46e66d468a3512f097eafddb5b4db1664d09e005",
+      "bytes": 1718,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean",
+          "sha256": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:Shortlist44:Observer:SeparationCapacity",
+        "symbols": [
+          "natToBits",
+          "natToBits_length",
+          "bitsToNat",
+          "bitsToNat_natToBits",
+          "natToBits_injective",
+          "flip_token_zero",
+          "flip_seq_head_zero",
+          "leSeq_zero_one",
+          "canonSeq_zero_head",
+          "testRegime",
+          "testRegime_canon",
+          "testRegime_pairwise_non_isomorphic",
+          "capacity",
+          "testFamilySize",
+          "test_family_size_gt_capacity",
+          "capacityGap",
+          "capacity_gap_strictly_positive",
+          "capacity_gap_asymptotic",
+          "capacity_gap_at_k_plus_2"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean at sha256 27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean",
+            "sha256": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean\",\n    \"sha256\": \"27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:Shortlist44:Observer:SeparationCapacity\",\n  \"symbols\": [\n    \"natToBits\",\n    \"natToBits_length\",\n    \"bitsToNat\",\n    \"bitsToNat_natToBits\",\n    \"natToBits_injective\",\n    \"flip_token_zero\",\n    \"flip_seq_head_zero\",\n    \"leSeq_zero_one\",\n    \"canonSeq_zero_head\",\n    \"testRegime\",\n    \"testRegime_canon\",\n    \"testRegime_pairwise_non_isomorphic\",\n    \"capacity\",\n    \"testFamilySize\",\n    \"test_family_size_gt_capacity\",\n    \"capacityGap\",\n    \"capacity_gap_strictly_positive\",\n    \"capacity_gap_asymptotic\",\n    \"capacity_gap_at_k_plus_2\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean at sha256 27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean\",\n      \"sha256\": \"27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "a7d0118fbc4c829d0eba4f33a932db6d22ce3c88ac82fc306fde42a3b22405d9",
+      "bytes": 1246,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean",
+          "sha256": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 152,
+          "size_bytes": 5604,
+          "theorem_count": 13,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean",
+            "sha256": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean\",\n    \"sha256\": \"27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 152,\n    \"size_bytes\": 5604,\n    \"theorem_count\": 13,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean\",\n      \"sha256\": \"27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean"
+      ]
+    },
+    {
+      "sha256": "da0ab5efb4d7f998a10420a0852723189c5ebf096aeeb9731c19912f87730e24",
+      "bytes": 1244,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean",
+          "sha256": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 152,
+          "size_bytes": 5604,
+          "theorem_count": 13,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean",
+            "sha256": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean\",\n    \"sha256\": \"27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 152,\n    \"size_bytes\": 5604,\n    \"theorem_count\": 13,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean\",\n      \"sha256\": \"27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/trace_distance_quotient.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/trace_distance_quotient.rs",
+      "sha256": "361b536fc92a64ac3acc61a4c06ef4d7efec4a2ce0d574d9ea7831a101892f09"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:trace_distance_quotient.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/trace_distance_quotient.rs and live SHA-256 361b536fc92a64ac3acc61a4c06ef4d7efec4a2ce0d574d9ea7831a101892f09.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/quantum_physics/src/trace_distance_quotient.rs in crate engine_quantum_physics.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "TraceQuotientError",
+      "RepairSpace",
+      "PrimalCertificate",
+      "DualCertificate",
+      "TraceDefectPacket"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1227,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/trace_distance_quotient.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/trace_distance_quotient.rs\",\n    \"sha256\": \"361b536fc92a64ac3acc61a4c06ef4d7efec4a2ce0d574d9ea7831a101892f09\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:trace_distance_quotient.rs\",\n  \"purpose\": \"Rust source module code/rust/src/quantum_physics/src/trace_distance_quotient.rs in crate engine_quantum_physics.\",\n  \"symbols\": [\n    \"TraceQuotientError\",\n    \"RepairSpace\",\n    \"PrimalCertificate\",\n    \"DualCertificate\",\n    \"TraceDefectPacket\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/trace_distance_quotient.rs and live SHA-256 361b536fc92a64ac3acc61a4c06ef4d7efec4a2ce0d574d9ea7831a101892f09.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/trace_distance_quotient.rs",
+          "sha256": "361b536fc92a64ac3acc61a4c06ef4d7efec4a2ce0d574d9ea7831a101892f09"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:trace_distance_quotient.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/trace_distance_quotient.rs and live SHA-256 361b536fc92a64ac3acc61a4c06ef4d7efec4a2ce0d574d9ea7831a101892f09.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/quantum_physics/src/trace_distance_quotient.rs in crate engine_quantum_physics.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "TraceQuotientError",
+          "RepairSpace",
+          "PrimalCertificate",
+          "DualCertificate",
+          "TraceDefectPacket"
+        ]
+      },
+      "sha256": "ce0c4a4ef9f8a894c839b9c3c918ab0e5e6c11a90f92ae485c50033cbb085126"
+    }
+  ],
+  "current_contract": "ce0c4a4ef9f8a894c839b9c3c918ab0e5e6c11a90f92ae485c50033cbb085126",
+  "current_scoring": "8f5ac4350767baeee41a0c8ab59adef294d65e13941892efdac3c08577fbff3f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1885,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/trace_distance_quotient.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/trace_distance_quotient.rs\",\n    \"sha256\": \"361b536fc92a64ac3acc61a4c06ef4d7efec4a2ce0d574d9ea7831a101892f09\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:trace_distance_quotient.rs, AuthorityEffect=None, and 5 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=127, max_nesting=4 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 867,\n    \"file_total_ccn\": 253,\n    \"file_max_ccn\": 10,\n    \"cognitive_upper_bound\": 127,\n    \"max_nesting\": 4,\n    \"method_count\": 46\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/trace_distance_quotient.rs\",\n      \"sha256\": \"361b536fc92a64ac3acc61a4c06ef4d7efec4a2ce0d574d9ea7831a101892f09\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/trace_distance_quotient.rs",
+          "sha256": "361b536fc92a64ac3acc61a4c06ef4d7efec4a2ce0d574d9ea7831a101892f09"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:trace_distance_quotient.rs, AuthorityEffect=None, and 5 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=127, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/trace_distance_quotient.rs",
+            "sha256": "361b536fc92a64ac3acc61a4c06ef4d7efec4a2ce0d574d9ea7831a101892f09"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 127,
+          "file_max_ccn": 10,
+          "file_nloc": 867,
+          "file_total_ccn": 253,
+          "max_nesting": 4,
+          "method_count": 46
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "8f5ac4350767baeee41a0c8ab59adef294d65e13941892efdac3c08577fbff3f"
+    }
+  ]
+}

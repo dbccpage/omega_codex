@@ -3,18 +3,23 @@
   "artifact": "code/rust/src/finite_probability/operational_filters.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/operational_filters.rs",
+      "sha256": "8ed0ad6a15ec847ffcdd03a5c28cbf1d99084b03d3ba6989bba0bee008708891"
+    },
     "boundaries": [
       "finite controls supplement Lean universal proofs",
       "physical sequential admission and carrier structure remain explicit premises",
       "no unconditional product separation"
     ],
+    "contract_urn": "urn:tfqm:source:src:finite_probability:operational_filters",
     "evidence": [
-      "dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T185210Z_filter_family/README.md",
-      "dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T185210Z_filter_family/verified/receipt.json",
-      "dag/results/FQ-GAP-TENSOR-UNIQUENESS/reviews/20261021T200001Z_pr147/README.md",
-      "dag/results/FQ-GAP-TENSOR-UNIQUENESS/reviews/20261021T200001Z_pr147/verified/receipt.json",
-      "dag/results/FQ-GAP-TENSOR-UNIQUENESS/reviews/20261021T210045Z_claim_boundary_fixes/README.md"
+      {
+        "path": "code/rust/src/finite_probability/operational_filters.rs",
+        "sha256": "8ed0ad6a15ec847ffcdd03a5c28cbf1d99084b03d3ba6989bba0bee008708891"
+      }
     ],
     "owned_invariants": [
       "exact rational reset-family controls",
@@ -25,9 +30,9 @@
       "duplicate JSON fields rejected before Value conversion",
       "fixture-integrity rejections are separate from accepted semantic near-miss models"
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "8ed0ad6a15ec847ffcdd03a5c28cbf1d99084b03d3ba6989bba0bee008708891",
-    "subject": "code/rust/src/finite_probability/operational_filters.rs"
+    "purpose": "Exact reset controls using orthogonal Gram witnesses, not Gaussian rank. This tests finite rational fixtures, not physical admission or primitive QM.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": []
   },
   "contract_history": [
     {
@@ -196,10 +201,50 @@
         "subject": "code/rust/src/finite_probability/operational_filters.rs"
       },
       "sha256": "239f8e6cefc3ef11ba8c779c0d2f27be8f742754a12f56abbafc4ec407bb3400"
+    },
+    {
+      "bytes": 1377,
+      "original_paths": [
+        "code/rust/src/finite_probability/operational_filters.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/operational_filters.rs\",\n    \"sha256\": \"8ed0ad6a15ec847ffcdd03a5c28cbf1d99084b03d3ba6989bba0bee008708891\"\n  },\n  \"boundaries\": [\n    \"finite controls supplement Lean universal proofs\",\n    \"physical sequential admission and carrier structure remain explicit premises\",\n    \"no unconditional product separation\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:operational_filters\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/operational_filters.rs\",\n      \"sha256\": \"8ed0ad6a15ec847ffcdd03a5c28cbf1d99084b03d3ba6989bba0bee008708891\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"exact rational reset-family controls\",\n    \"explicit conditional claim boundaries\",\n    \"positive subnormalization and descent checked separately from irreducibility\",\n    \"complete paired operation and matrix shape checks\",\n    \"exact scope and premise coverage\",\n    \"duplicate JSON fields rejected before Value conversion\",\n    \"fixture-integrity rejections are separate from accepted semantic near-miss models\"\n  ],\n  \"purpose\": \"Exact reset controls using orthogonal Gram witnesses, not Gaussian rank. This tests finite rational fixtures, not physical admission or primitive QM.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/operational_filters.rs",
+          "sha256": "8ed0ad6a15ec847ffcdd03a5c28cbf1d99084b03d3ba6989bba0bee008708891"
+        },
+        "boundaries": [
+          "finite controls supplement Lean universal proofs",
+          "physical sequential admission and carrier structure remain explicit premises",
+          "no unconditional product separation"
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:operational_filters",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/operational_filters.rs",
+            "sha256": "8ed0ad6a15ec847ffcdd03a5c28cbf1d99084b03d3ba6989bba0bee008708891"
+          }
+        ],
+        "owned_invariants": [
+          "exact rational reset-family controls",
+          "explicit conditional claim boundaries",
+          "positive subnormalization and descent checked separately from irreducibility",
+          "complete paired operation and matrix shape checks",
+          "exact scope and premise coverage",
+          "duplicate JSON fields rejected before Value conversion",
+          "fixture-integrity rejections are separate from accepted semantic near-miss models"
+        ],
+        "purpose": "Exact reset controls using orthogonal Gram witnesses, not Gaussian rank. This tests finite rational fixtures, not physical admission or primitive QM.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "844161d2017473573eaf23ec7c689e9df0f9169b0a1f188b6a5724b2552d23ce"
     }
   ],
-  "current_contract": "239f8e6cefc3ef11ba8c779c0d2f27be8f742754a12f56abbafc4ec407bb3400",
-  "current_scoring": "b7da5ea319f0ef173fa9337f9a6d60f757ea2a4f9c78228f7b606beff0d9f56f",
+  "current_contract": "844161d2017473573eaf23ec7c689e9df0f9169b0a1f188b6a5724b2552d23ce",
+  "current_scoring": "0d4a68d95e2f0a3aa6f6806cd1c13624c3a294a2837a43181eef5f71ad2447f9",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/operational_filters.contract.yaml": "14a2c321741f7b49f925a83d54a84342d55494c8ad110316b2debb8200a88401",
@@ -426,6 +471,63 @@
         "score_token": null
       },
       "sha256": "b7da5ea319f0ef173fa9337f9a6d60f757ea2a4f9c78228f7b606beff0d9f56f"
+    },
+    {
+      "bytes": 1589,
+      "original_paths": [
+        "code/rust/src/finite_probability/operational_filters.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/operational_filters.rs\",\n    \"sha256\": \"8ed0ad6a15ec847ffcdd03a5c28cbf1d99084b03d3ba6989bba0bee008708891\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None.\",\n    \"G2\": \"Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 unsafe, 0 panic!, 14 unwrap/expect -> E.\",\n    \"G4\": \"Attributed tests present (own=7, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=19, eff_ccn=19, cognitive_upper_bound=20, max_nesting=6 -> C.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/operational_filters.rs\",\n      \"sha256\": \"8ed0ad6a15ec847ffcdd03a5c28cbf1d99084b03d3ba6989bba0bee008708891\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"level_basis\": \"Static Rust inspection (nloc=341, methods=16, public_symbols=0).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 20,\n    \"file_max_ccn\": 19,\n    \"file_nloc\": 341,\n    \"max_nesting\": 6,\n    \"own_tests\": 7\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/operational_filters.rs",
+          "sha256": "8ed0ad6a15ec847ffcdd03a5c28cbf1d99084b03d3ba6989bba0bee008708891"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None.",
+          "G2": "Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 unsafe, 0 panic!, 14 unwrap/expect -> E.",
+          "G4": "Attributed tests present (own=7, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=19, eff_ccn=19, cognitive_upper_bound=20, max_nesting=6 -> C."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/operational_filters.rs",
+            "sha256": "8ed0ad6a15ec847ffcdd03a5c28cbf1d99084b03d3ba6989bba0bee008708891"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "level_basis": "Static Rust inspection (nloc=341, methods=16, public_symbols=0).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 20,
+          "file_max_ccn": 19,
+          "file_nloc": 341,
+          "max_nesting": 6,
+          "own_tests": 7
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "0d4a68d95e2f0a3aa6f6806cd1c13624c3a294a2837a43181eef5f71ad2447f9"
     }
   ]
 }

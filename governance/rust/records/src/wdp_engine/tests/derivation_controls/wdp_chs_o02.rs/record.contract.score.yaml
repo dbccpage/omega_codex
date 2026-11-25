@@ -1,0 +1,241 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o02.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o02.rs",
+      "sha256": "7ecd5b5dccb932c462719398e6a58bec507d937ee15f1579957070f68c2762a2"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_chs_o02.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "d=2 mandatory fixed-R1 arena on D={-1,0,1}, X0=D^2, with no fallback. Sol has count 1, winning strategies from the initial state number 0, and the restored two-transport arena has value 6. Wit...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "witness",
+      "refuse_foreign_strategy_count",
+      "refuse_assumption_discharge",
+      "BoundaryRecord4590abbc",
+      "BoundaryError4590abbc",
+      "new",
+      "add",
+      "partial_cmp",
+      "cmp",
+      "gcd",
+      "price_proposal",
+      "price_check",
+      "price_emit",
+      "price_guard",
+      "price_transport",
+      "price_draw",
+      "price_installation",
+      "domain",
+      "f01",
+      "f12",
+      "g21",
+      "g10_int",
+      "g10_rat",
+      "h_image",
+      "x0",
+      "carrier",
+      "on_carrier",
+      "decode",
+      "valid",
+      "source",
+      "rejects",
+      "widened_sum_checker",
+      "solution_count",
+      "check_table",
+      "fresh",
+      "finish_check",
+      "add_menu",
+      "arena",
+      "emittable",
+      "winning",
+      "loss_trap_contains_initial",
+      "relax_node_edges",
+      "minimum_success_cost",
+      "forced_reaches_target",
+      "no_fallback_strategy_count",
+      "restored_value",
+      "named_proposal_value",
+      "guarded_operating",
+      "guarded_with_setup",
+      "scan_step_costs",
+      "update_scan_dp_cell",
+      "scan_operating",
+      "maximal_scan_operating",
+      "scan_with_setup",
+      "bare_scan",
+      "ledger_total",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "witness_is_one_zero_six",
+      "refuses_other_menus_and_assumption_labels"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2431,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o02.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o02.rs\",\n    \"sha256\": \"7ecd5b5dccb932c462719398e6a58bec507d937ee15f1579957070f68c2762a2\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_chs_o02.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"d=2 mandatory fixed-R1 arena on D={-1,0,1}, X0=D^2, with no fallback. Sol has count 1, winning strategies from the initial state number 0, and the restored two-transport arena has value 6. Wit...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"witness\",\n    \"refuse_foreign_strategy_count\",\n    \"refuse_assumption_discharge\",\n    \"BoundaryRecord4590abbc\",\n    \"BoundaryError4590abbc\",\n    \"new\",\n    \"add\",\n    \"partial_cmp\",\n    \"cmp\",\n    \"gcd\",\n    \"price_proposal\",\n    \"price_check\",\n    \"price_emit\",\n    \"price_guard\",\n    \"price_transport\",\n    \"price_draw\",\n    \"price_installation\",\n    \"domain\",\n    \"f01\",\n    \"f12\",\n    \"g21\",\n    \"g10_int\",\n    \"g10_rat\",\n    \"h_image\",\n    \"x0\",\n    \"carrier\",\n    \"on_carrier\",\n    \"decode\",\n    \"valid\",\n    \"source\",\n    \"rejects\",\n    \"widened_sum_checker\",\n    \"solution_count\",\n    \"check_table\",\n    \"fresh\",\n    \"finish_check\",\n    \"add_menu\",\n    \"arena\",\n    \"emittable\",\n    \"winning\",\n    \"loss_trap_contains_initial\",\n    \"relax_node_edges\",\n    \"minimum_success_cost\",\n    \"forced_reaches_target\",\n    \"no_fallback_strategy_count\",\n    \"restored_value\",\n    \"named_proposal_value\",\n    \"guarded_operating\",\n    \"guarded_with_setup\",\n    \"scan_step_costs\",\n    \"update_scan_dp_cell\",\n    \"scan_operating\",\n    \"maximal_scan_operating\",\n    \"scan_with_setup\",\n    \"bare_scan\",\n    \"ledger_total\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"witness_is_one_zero_six\",\n    \"refuses_other_menus_and_assumption_labels\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o02.rs",
+          "sha256": "7ecd5b5dccb932c462719398e6a58bec507d937ee15f1579957070f68c2762a2"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_chs_o02.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "d=2 mandatory fixed-R1 arena on D={-1,0,1}, X0=D^2, with no fallback. Sol has count 1, winning strategies from the initial state number 0, and the restored two-transport arena has value 6. Wit...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "witness",
+          "refuse_foreign_strategy_count",
+          "refuse_assumption_discharge",
+          "BoundaryRecord4590abbc",
+          "BoundaryError4590abbc",
+          "new",
+          "add",
+          "partial_cmp",
+          "cmp",
+          "gcd",
+          "price_proposal",
+          "price_check",
+          "price_emit",
+          "price_guard",
+          "price_transport",
+          "price_draw",
+          "price_installation",
+          "domain",
+          "f01",
+          "f12",
+          "g21",
+          "g10_int",
+          "g10_rat",
+          "h_image",
+          "x0",
+          "carrier",
+          "on_carrier",
+          "decode",
+          "valid",
+          "source",
+          "rejects",
+          "widened_sum_checker",
+          "solution_count",
+          "check_table",
+          "fresh",
+          "finish_check",
+          "add_menu",
+          "arena",
+          "emittable",
+          "winning",
+          "loss_trap_contains_initial",
+          "relax_node_edges",
+          "minimum_success_cost",
+          "forced_reaches_target",
+          "no_fallback_strategy_count",
+          "restored_value",
+          "named_proposal_value",
+          "guarded_operating",
+          "guarded_with_setup",
+          "scan_step_costs",
+          "update_scan_dp_cell",
+          "scan_operating",
+          "maximal_scan_operating",
+          "scan_with_setup",
+          "bare_scan",
+          "ledger_total",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "witness_is_one_zero_six",
+          "refuses_other_menus_and_assumption_labels"
+        ]
+      },
+      "sha256": "c5eab87b99732c01b937b5704c2f7ab643ef2f81a702a16ca1ce6bef92b0dd2a"
+    }
+  ],
+  "current_contract": "c5eab87b99732c01b937b5704c2f7ab643ef2f81a702a16ca1ce6bef92b0dd2a",
+  "current_scoring": "061248a0fc364056755d49d4af14ec483cfe866d7a0b893ced7e43b4685dc94e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1555,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o02.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o02.rs\",\n    \"sha256\": \"7ecd5b5dccb932c462719398e6a58bec507d937ee15f1579957070f68c2762a2\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=116, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o02.rs\",\n      \"sha256\": \"7ecd5b5dccb932c462719398e6a58bec507d937ee15f1579957070f68c2762a2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 9\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o02.rs",
+          "sha256": "7ecd5b5dccb932c462719398e6a58bec507d937ee15f1579957070f68c2762a2"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=116, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_chs_o02.rs",
+            "sha256": "7ecd5b5dccb932c462719398e6a58bec507d937ee15f1579957070f68c2762a2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 9
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "061248a0fc364056755d49d4af14ec483cfe866d7a0b893ced7e43b4685dc94e"
+    }
+  ]
+}

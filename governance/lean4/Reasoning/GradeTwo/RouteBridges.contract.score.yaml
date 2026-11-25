@@ -1,0 +1,331 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+      "sha256": "d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Reasoning:GradeTwo:RouteBridges",
+    "symbols": [
+      "stage1_survivor_tower_and_retraction_eq",
+      "stage3_diamond_coboundary_vs_chord_holonomy_eq",
+      "pg_root_coproduct_inert_diamond_and_six_operation_separation",
+      "l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification",
+      "gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries",
+      "pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed",
+      "l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation",
+      "fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra",
+      "ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow",
+      "ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning",
+      "ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain",
+      "pg_to_sn_and_wdp_route_chain_composition",
+      "l1_to_l2_and_cross_fragment_route_composition",
+      "conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure",
+      "l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure",
+      "diamond_trees_and_gradients",
+      "tagged_channels_disjoint",
+      "J",
+      "X",
+      "Z",
+      "trace",
+      "conjugate",
+      "pinch",
+      "complex_commutant",
+      "scalar_commutant",
+      "resetDilations",
+      "four_reset_dilations",
+      "gaussian_swap_roots",
+      "swap_has_no_ordered_square_root",
+      "matrixUnits",
+      "gaussian_coordinates",
+      "coordinates",
+      "fromCoordinates",
+      "coordinate_inverses",
+      "entry",
+      "graded_paths",
+      "swapped",
+      "traceProduct",
+      "swap_pictures",
+      "pinching_idempotent",
+      "channel_shadows"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Reasoning/GradeTwo/RouteBridges.lean at sha256 d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "sha256": "d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2599,
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/RouteBridges.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeTwo/RouteBridges.lean\",\n    \"sha256\": \"571d10aad453b014b0a051e3a9ca0fdf6a287f2af7346c02c0f728cb310713a6\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeTwo/RouteBridges.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/RouteBridges.lean\",\n      \"sha256\": \"571d10aad453b014b0a051e3a9ca0fdf6a287f2af7346c02c0f728cb310713a6\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeTwo/RouteBridges.lean (229 lines, 11799 bytes): 28 theorems/lemmas, 13 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"stage1_survivor_tower_and_retraction_eq\",\n    \"stage3_diamond_coboundary_vs_chord_holonomy_eq\",\n    \"pg_root_coproduct_inert_diamond_and_six_operation_separation\",\n    \"l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification\",\n    \"gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries\",\n    \"pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed\",\n    \"l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation\",\n    \"fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra\",\n    \"ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow\",\n    \"ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning\",\n    \"ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain\",\n    \"pg_to_sn_and_wdp_route_chain_composition\",\n    \"l1_to_l2_and_cross_fragment_route_composition\",\n    \"conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure\",\n    \"l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure\",\n    \"diamond_trees_and_gradients\",\n    \"tagged_channels_disjoint\",\n    \"J\",\n    \"X\",\n    \"Z\",\n    \"trace\",\n    \"conjugate\",\n    \"pinch\",\n    \"complex_commutant\",\n    \"scalar_commutant\",\n    \"resetDilations\",\n    \"four_reset_dilations\",\n    \"gaussian_swap_roots\",\n    \"swap_has_no_ordered_square_root\",\n    \"matrixUnits\",\n    \"gaussian_coordinates\",\n    \"coordinates\",\n    \"fromCoordinates\",\n    \"coordinate_inverses\",\n    \"entry\",\n    \"graded_paths\",\n    \"swapped\",\n    \"traceProduct\",\n    \"swap_pictures\",\n    \"pinching_idempotent\",\n    \"channel_shadows\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+          "sha256": "571d10aad453b014b0a051e3a9ca0fdf6a287f2af7346c02c0f728cb310713a6"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/RouteBridges.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+            "sha256": "571d10aad453b014b0a051e3a9ca0fdf6a287f2af7346c02c0f728cb310713a6"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeTwo/RouteBridges.lean (229 lines, 11799 bytes): 28 theorems/lemmas, 13 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "stage1_survivor_tower_and_retraction_eq",
+          "stage3_diamond_coboundary_vs_chord_holonomy_eq",
+          "pg_root_coproduct_inert_diamond_and_six_operation_separation",
+          "l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification",
+          "gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries",
+          "pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed",
+          "l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation",
+          "fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra",
+          "ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow",
+          "ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning",
+          "ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain",
+          "pg_to_sn_and_wdp_route_chain_composition",
+          "l1_to_l2_and_cross_fragment_route_composition",
+          "conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure",
+          "l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure",
+          "diamond_trees_and_gradients",
+          "tagged_channels_disjoint",
+          "J",
+          "X",
+          "Z",
+          "trace",
+          "conjugate",
+          "pinch",
+          "complex_commutant",
+          "scalar_commutant",
+          "resetDilations",
+          "four_reset_dilations",
+          "gaussian_swap_roots",
+          "swap_has_no_ordered_square_root",
+          "matrixUnits",
+          "gaussian_coordinates",
+          "coordinates",
+          "fromCoordinates",
+          "coordinate_inverses",
+          "entry",
+          "graded_paths",
+          "swapped",
+          "traceProduct",
+          "swap_pictures",
+          "pinching_idempotent",
+          "channel_shadows"
+        ]
+      },
+      "sha256": "3b09b5f56a06f0acfe5c7d85c072d0c90d2a5e7d6c7dd2c5a50a609b340cbeb4"
+    },
+    {
+      "sha256": "196c31377d147ab85efb3975d90115260db4df3f785cc7d6f0fee9ddb54d545e",
+      "bytes": 2655,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+          "sha256": "d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Reasoning:GradeTwo:RouteBridges",
+        "symbols": [
+          "stage1_survivor_tower_and_retraction_eq",
+          "stage3_diamond_coboundary_vs_chord_holonomy_eq",
+          "pg_root_coproduct_inert_diamond_and_six_operation_separation",
+          "l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification",
+          "gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries",
+          "pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed",
+          "l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation",
+          "fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra",
+          "ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow",
+          "ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning",
+          "ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain",
+          "pg_to_sn_and_wdp_route_chain_composition",
+          "l1_to_l2_and_cross_fragment_route_composition",
+          "conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure",
+          "l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure",
+          "diamond_trees_and_gradients",
+          "tagged_channels_disjoint",
+          "J",
+          "X",
+          "Z",
+          "trace",
+          "conjugate",
+          "pinch",
+          "complex_commutant",
+          "scalar_commutant",
+          "resetDilations",
+          "four_reset_dilations",
+          "gaussian_swap_roots",
+          "swap_has_no_ordered_square_root",
+          "matrixUnits",
+          "gaussian_coordinates",
+          "coordinates",
+          "fromCoordinates",
+          "coordinate_inverses",
+          "entry",
+          "graded_paths",
+          "swapped",
+          "traceProduct",
+          "swap_pictures",
+          "pinching_idempotent",
+          "channel_shadows"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Reasoning/GradeTwo/RouteBridges.lean at sha256 d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+            "sha256": "d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Reasoning/GradeTwo/RouteBridges.lean\",\n    \"sha256\": \"d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning:GradeTwo:RouteBridges\",\n  \"symbols\": [\n    \"stage1_survivor_tower_and_retraction_eq\",\n    \"stage3_diamond_coboundary_vs_chord_holonomy_eq\",\n    \"pg_root_coproduct_inert_diamond_and_six_operation_separation\",\n    \"l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification\",\n    \"gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries\",\n    \"pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed\",\n    \"l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation\",\n    \"fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra\",\n    \"ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow\",\n    \"ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning\",\n    \"ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain\",\n    \"pg_to_sn_and_wdp_route_chain_composition\",\n    \"l1_to_l2_and_cross_fragment_route_composition\",\n    \"conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure\",\n    \"l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure\",\n    \"diamond_trees_and_gradients\",\n    \"tagged_channels_disjoint\",\n    \"J\",\n    \"X\",\n    \"Z\",\n    \"trace\",\n    \"conjugate\",\n    \"pinch\",\n    \"complex_commutant\",\n    \"scalar_commutant\",\n    \"resetDilations\",\n    \"four_reset_dilations\",\n    \"gaussian_swap_roots\",\n    \"swap_has_no_ordered_square_root\",\n    \"matrixUnits\",\n    \"gaussian_coordinates\",\n    \"coordinates\",\n    \"fromCoordinates\",\n    \"coordinate_inverses\",\n    \"entry\",\n    \"graded_paths\",\n    \"swapped\",\n    \"traceProduct\",\n    \"swap_pictures\",\n    \"pinching_idempotent\",\n    \"channel_shadows\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Reasoning/GradeTwo/RouteBridges.lean at sha256 d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/RouteBridges.lean\",\n      \"sha256\": \"d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/RouteBridges.lean"
+      ]
+    }
+  ],
+  "current_contract": "196c31377d147ab85efb3975d90115260db4df3f785cc7d6f0fee9ddb54d545e",
+  "current_scoring": "752f44f2f1fd06008e174f92981b058c3cff7f1baa187f86afb2dfa9cd34ea63",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1024,
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/RouteBridges.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeTwo/RouteBridges.lean\",\n    \"sha256\": \"571d10aad453b014b0a051e3a9ca0fdf6a287f2af7346c02c0f728cb310713a6\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/RouteBridges.lean\",\n      \"sha256\": \"571d10aad453b014b0a051e3a9ca0fdf6a287f2af7346c02c0f728cb310713a6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 13,\n    \"line_count\": 229,\n    \"size_bytes\": 11799,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 28\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+          "sha256": "571d10aad453b014b0a051e3a9ca0fdf6a287f2af7346c02c0f728cb310713a6"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+            "sha256": "571d10aad453b014b0a051e3a9ca0fdf6a287f2af7346c02c0f728cb310713a6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 13,
+          "line_count": 229,
+          "size_bytes": 11799,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 28
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "de7578b2cdd6f892dad5f0d8735361c78fc942011450f027b8b090bf7ea6c37f"
+    },
+    {
+      "sha256": "752f44f2f1fd06008e174f92981b058c3cff7f1baa187f86afb2dfa9cd34ea63",
+      "bytes": 1169,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+          "sha256": "d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 229,
+          "size_bytes": 11799,
+          "theorem_count": 28,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 41
+        },
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+            "sha256": "d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Reasoning/GradeTwo/RouteBridges.lean\",\n    \"sha256\": \"d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 229,\n    \"size_bytes\": 11799,\n    \"theorem_count\": 28,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 41\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/RouteBridges.lean\",\n      \"sha256\": \"d2632ddac3804ca5b9e8f2e1cfb7f0ee504a7f3982ea68c8f063e0563711b96f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/RouteBridges.lean"
+      ]
+    }
+  ]
+}

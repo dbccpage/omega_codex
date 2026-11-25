@@ -1,0 +1,194 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/epistemic_immune_system/src/normalization.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/epistemic_immune_system/src/normalization.rs",
+      "sha256": "5e0775f1552f25ee0b074b5a773c287265223c524344ac93bca8fa505b46600d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_epistemic_immune_system:code-rust-src-protocol-epistemic_immune_system-src-normalization.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Pure, value-preserving transport for a closed characteristic-coefficient wire. AuthorityEffect: None. Normalization reduces rationals, omits explicit zero monomials, sorts by powers, and seria...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SCHEMA",
+      "MAX_INPUT_BYTES",
+      "MAX_JSON_DEPTH",
+      "MAX_TERMS_PER_COEFFICIENT",
+      "MAX_TOTAL_TERMS",
+      "MAX_RATIONAL_BITS",
+      "MAX_RATIONAL_CHARS",
+      "PRESERVATION_SCOPE",
+      "WireRefusal",
+      "NormalizationReceipt",
+      "normalize_candidate",
+      "NormalizedMatcher",
+      "BoundaryRecordba4ae545",
+      "BoundaryErrorba4ae545",
+      "fmt",
+      "sha256_hex",
+      "standard_limits",
+      "standard_not_established",
+      "check_json_depth",
+      "new",
+      "skip_whitespace",
+      "next_token",
+      "parse_wire_val",
+      "parse_rational_exact",
+      "gcd_bigint",
+      "reduce_rational_to_canonical",
+      "default",
+      "normalize_content",
+      "matches",
+      "violated_invariant",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "candidate",
+      "test_reduction_zero_sort_and_sha_bindings",
+      "test_normalization_is_idempotent",
+      "test_duplicate_powers_refuse_before_zero_omission",
+      "test_rational_grammar_refusals",
+      "test_nonmonic_leading_coefficient_refusal",
+      "test_normalized_matcher_central_tolerance",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2263,
+      "original_paths": [
+        "code/rust/src/protocol/epistemic_immune_system/src/normalization.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/epistemic_immune_system/src/normalization.rs\",\n    \"sha256\": \"5e0775f1552f25ee0b074b5a773c287265223c524344ac93bca8fa505b46600d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_epistemic_immune_system:code-rust-src-protocol-epistemic_immune_system-src-normalization.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Pure, value-preserving transport for a closed characteristic-coefficient wire. AuthorityEffect: None. Normalization reduces rationals, omits explicit zero monomials, sorts by powers, and seria...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SCHEMA\",\n    \"MAX_INPUT_BYTES\",\n    \"MAX_JSON_DEPTH\",\n    \"MAX_TERMS_PER_COEFFICIENT\",\n    \"MAX_TOTAL_TERMS\",\n    \"MAX_RATIONAL_BITS\",\n    \"MAX_RATIONAL_CHARS\",\n    \"PRESERVATION_SCOPE\",\n    \"WireRefusal\",\n    \"NormalizationReceipt\",\n    \"normalize_candidate\",\n    \"NormalizedMatcher\",\n    \"BoundaryRecordba4ae545\",\n    \"BoundaryErrorba4ae545\",\n    \"fmt\",\n    \"sha256_hex\",\n    \"standard_limits\",\n    \"standard_not_established\",\n    \"check_json_depth\",\n    \"new\",\n    \"skip_whitespace\",\n    \"next_token\",\n    \"parse_wire_val\",\n    \"parse_rational_exact\",\n    \"gcd_bigint\",\n    \"reduce_rational_to_canonical\",\n    \"default\",\n    \"normalize_content\",\n    \"matches\",\n    \"violated_invariant\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"candidate\",\n    \"test_reduction_zero_sort_and_sha_bindings\",\n    \"test_normalization_is_idempotent\",\n    \"test_duplicate_powers_refuse_before_zero_omission\",\n    \"test_rational_grammar_refusals\",\n    \"test_nonmonic_leading_coefficient_refusal\",\n    \"test_normalized_matcher_central_tolerance\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/epistemic_immune_system/src/normalization.rs",
+          "sha256": "5e0775f1552f25ee0b074b5a773c287265223c524344ac93bca8fa505b46600d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_epistemic_immune_system:code-rust-src-protocol-epistemic_immune_system-src-normalization.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Pure, value-preserving transport for a closed characteristic-coefficient wire. AuthorityEffect: None. Normalization reduces rationals, omits explicit zero monomials, sorts by powers, and seria...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SCHEMA",
+          "MAX_INPUT_BYTES",
+          "MAX_JSON_DEPTH",
+          "MAX_TERMS_PER_COEFFICIENT",
+          "MAX_TOTAL_TERMS",
+          "MAX_RATIONAL_BITS",
+          "MAX_RATIONAL_CHARS",
+          "PRESERVATION_SCOPE",
+          "WireRefusal",
+          "NormalizationReceipt",
+          "normalize_candidate",
+          "NormalizedMatcher",
+          "BoundaryRecordba4ae545",
+          "BoundaryErrorba4ae545",
+          "fmt",
+          "sha256_hex",
+          "standard_limits",
+          "standard_not_established",
+          "check_json_depth",
+          "new",
+          "skip_whitespace",
+          "next_token",
+          "parse_wire_val",
+          "parse_rational_exact",
+          "gcd_bigint",
+          "reduce_rational_to_canonical",
+          "default",
+          "normalize_content",
+          "matches",
+          "violated_invariant",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "candidate",
+          "test_reduction_zero_sort_and_sha_bindings",
+          "test_normalization_is_idempotent",
+          "test_duplicate_powers_refuse_before_zero_omission",
+          "test_rational_grammar_refusals",
+          "test_nonmonic_leading_coefficient_refusal",
+          "test_normalized_matcher_central_tolerance",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "1ed7cd6a48097ffdbcfe3e4a7c21740769fc39578a96b96a91ea122e8e957f6f"
+    }
+  ],
+  "current_contract": "1ed7cd6a48097ffdbcfe3e4a7c21740769fc39578a96b96a91ea122e8e957f6f",
+  "current_scoring": "46e0a767d1b210711766e28aba9b7de6a01a6f153a869d1a388c513182b072d8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1512,
+      "original_paths": [
+        "code/rust/src/protocol/epistemic_immune_system/src/normalization.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/epistemic_immune_system/src/normalization.rs\",\n    \"sha256\": \"5e0775f1552f25ee0b074b5a773c287265223c524344ac93bca8fa505b46600d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Non-test Rust source contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md s3.3 E).\",\n    \"G4\": \"M1 static test inventory records own=7 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=49, cognitive_upper_bound=214, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/epistemic_immune_system/src/normalization.rs\",\n      \"sha256\": \"5e0775f1552f25ee0b074b5a773c287265223c524344ac93bca8fa505b46600d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/epistemic_immune_system/src/normalization.rs",
+          "sha256": "5e0775f1552f25ee0b074b5a773c287265223c524344ac93bca8fa505b46600d"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Non-test Rust source contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md s3.3 E).",
+          "G4": "M1 static test inventory records own=7 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=49, cognitive_upper_bound=214, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/epistemic_immune_system/src/normalization.rs",
+            "sha256": "5e0775f1552f25ee0b074b5a773c287265223c524344ac93bca8fa505b46600d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "46e0a767d1b210711766e28aba9b7de6a01a6f153a869d1a388c513182b072d8"
+    }
+  ]
+}

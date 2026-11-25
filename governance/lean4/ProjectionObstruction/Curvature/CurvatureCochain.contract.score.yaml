@@ -1,0 +1,176 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean",
+      "sha256": "32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:Curvature:CurvatureCochain",
+    "symbols": [
+      "RespectsSub",
+      "respectsSub_zero",
+      "respectsSub_sub_add",
+      "tripleD0",
+      "tripleD1",
+      "triple_d1_d0_eq_curvature",
+      "triple_d1_d0_vanishes_iff_flat",
+      "non_additive_rBA_not_respectsSub",
+      "non_additive_triple_countermodel",
+      "quad_delta2_curvature_eq_zero",
+      "quad_delta2_curvature_general",
+      "legacyT",
+      "legacyt",
+      "legacy_rBA_respectsSub",
+      "quad_general_nonzero_fixture",
+      "delta2_delta1_eq_commutator_of_additive",
+      "cancel_hypothesis_of_additive",
+      "delta2_delta1_eq_commutator_core_of_additive",
+      "delta2_delta1_flat",
+      "cmT",
+      "cmt",
+      "non_additive_rBA_countermodel",
+      "cmT2",
+      "cmt2",
+      "non_additive_tBA_countermodel",
+      "legacy_fixture_delta2_delta1_value",
+      "legacy_fixture_not_flat_not_zero"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean at sha256 32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean",
+        "sha256": "32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419"
+      }
+    ]
+  },
+  "current_contract": "7ccf4fb14bb70c6730a9143c67c17dbb6ae81ba4160d5191afc08480169809db",
+  "current_scoring": "18b63bf49ee5d1389d7106b68e5ad5460709b1e8d249ae4feef98d10d5bbda41",
+  "contract_history": [
+    {
+      "sha256": "7ccf4fb14bb70c6730a9143c67c17dbb6ae81ba4160d5191afc08480169809db",
+      "bytes": 1934,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean",
+          "sha256": "32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:Curvature:CurvatureCochain",
+        "symbols": [
+          "RespectsSub",
+          "respectsSub_zero",
+          "respectsSub_sub_add",
+          "tripleD0",
+          "tripleD1",
+          "triple_d1_d0_eq_curvature",
+          "triple_d1_d0_vanishes_iff_flat",
+          "non_additive_rBA_not_respectsSub",
+          "non_additive_triple_countermodel",
+          "quad_delta2_curvature_eq_zero",
+          "quad_delta2_curvature_general",
+          "legacyT",
+          "legacyt",
+          "legacy_rBA_respectsSub",
+          "quad_general_nonzero_fixture",
+          "delta2_delta1_eq_commutator_of_additive",
+          "cancel_hypothesis_of_additive",
+          "delta2_delta1_eq_commutator_core_of_additive",
+          "delta2_delta1_flat",
+          "cmT",
+          "cmt",
+          "non_additive_rBA_countermodel",
+          "cmT2",
+          "cmt2",
+          "non_additive_tBA_countermodel",
+          "legacy_fixture_delta2_delta1_value",
+          "legacy_fixture_not_flat_not_zero"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean at sha256 32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean",
+            "sha256": "32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean\",\n    \"sha256\": \"32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ProjectionObstruction:Curvature:CurvatureCochain\",\n  \"symbols\": [\n    \"RespectsSub\",\n    \"respectsSub_zero\",\n    \"respectsSub_sub_add\",\n    \"tripleD0\",\n    \"tripleD1\",\n    \"triple_d1_d0_eq_curvature\",\n    \"triple_d1_d0_vanishes_iff_flat\",\n    \"non_additive_rBA_not_respectsSub\",\n    \"non_additive_triple_countermodel\",\n    \"quad_delta2_curvature_eq_zero\",\n    \"quad_delta2_curvature_general\",\n    \"legacyT\",\n    \"legacyt\",\n    \"legacy_rBA_respectsSub\",\n    \"quad_general_nonzero_fixture\",\n    \"delta2_delta1_eq_commutator_of_additive\",\n    \"cancel_hypothesis_of_additive\",\n    \"delta2_delta1_eq_commutator_core_of_additive\",\n    \"delta2_delta1_flat\",\n    \"cmT\",\n    \"cmt\",\n    \"non_additive_rBA_countermodel\",\n    \"cmT2\",\n    \"cmt2\",\n    \"non_additive_tBA_countermodel\",\n    \"legacy_fixture_delta2_delta1_value\",\n    \"legacy_fixture_not_flat_not_zero\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean at sha256 32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean\",\n      \"sha256\": \"32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "18b63bf49ee5d1389d7106b68e5ad5460709b1e8d249ae4feef98d10d5bbda41",
+      "bytes": 1203,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean",
+          "sha256": "32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 266,
+          "size_bytes": 11587,
+          "theorem_count": 18,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 27
+        },
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean",
+            "sha256": "32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean\",\n    \"sha256\": \"32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 266,\n    \"size_bytes\": 11587,\n    \"theorem_count\": 18,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 27\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean\",\n      \"sha256\": \"32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/Curvature/CurvatureCochain.lean"
+      ]
+    }
+  ]
+}

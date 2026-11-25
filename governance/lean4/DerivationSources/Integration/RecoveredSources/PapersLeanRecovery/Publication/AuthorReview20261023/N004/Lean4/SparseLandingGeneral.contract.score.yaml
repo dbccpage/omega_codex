@@ -1,0 +1,234 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean",
+      "sha256": "87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:Publication:AuthorReview20261023:N004:Lean4:SparseLandingGeneral",
+    "symbols": [
+      "iabs",
+      "Coord",
+      "termD",
+      "termM",
+      "term_le",
+      "dirDeriv",
+      "nspMargin",
+      "margin_le_dirDeriv",
+      "dirDeriv_pos"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean at sha256 87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean",
+        "sha256": "87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d"
+      }
+    ]
+  },
+  "current_contract": "1859fb070444cae9d9ee77f8e9cf99d5a5177eed8803e3179ea6f26031d8c2ad",
+  "current_scoring": "8a3dc0895cfd1026013907e875e5412f56f92dd3f35f395564867fda63d66b00",
+  "contract_history": [
+    {
+      "sha256": "75a3f9b6830509521deea9b9255e140afcf4bdeecfdd6b35ea3c45df786b4ea2",
+      "bytes": 1644,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean",
+          "sha256": "87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:publication:author_review_2026_10_23:004:lean4:SparseLandingGeneral",
+        "symbols": [
+          "iabs",
+          "Coord",
+          "termD",
+          "termM",
+          "term_le",
+          "dirDeriv",
+          "nspMargin",
+          "margin_le_dirDeriv",
+          "dirDeriv_pos"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean at sha256 87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean",
+            "sha256": "87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean\",\n    \"sha256\": \"87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:publication:author_review_2026_10_23:004:lean4:SparseLandingGeneral\",\n  \"symbols\": [\n    \"iabs\",\n    \"Coord\",\n    \"termD\",\n    \"termM\",\n    \"term_le\",\n    \"dirDeriv\",\n    \"nspMargin\",\n    \"margin_le_dirDeriv\",\n    \"dirDeriv_pos\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean at sha256 87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean\",\n      \"sha256\": \"87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean"
+      ]
+    },
+    {
+      "sha256": "1859fb070444cae9d9ee77f8e9cf99d5a5177eed8803e3179ea6f26031d8c2ad",
+      "bytes": 1620,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean",
+          "sha256": "87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:Publication:AuthorReview20261023:N004:Lean4:SparseLandingGeneral",
+        "symbols": [
+          "iabs",
+          "Coord",
+          "termD",
+          "termM",
+          "term_le",
+          "dirDeriv",
+          "nspMargin",
+          "margin_le_dirDeriv",
+          "dirDeriv_pos"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean at sha256 87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean",
+            "sha256": "87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean\",\n    \"sha256\": \"87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:Publication:AuthorReview20261023:N004:Lean4:SparseLandingGeneral\",\n  \"symbols\": [\n    \"iabs\",\n    \"Coord\",\n    \"termD\",\n    \"termM\",\n    \"term_le\",\n    \"dirDeriv\",\n    \"nspMargin\",\n    \"margin_le_dirDeriv\",\n    \"dirDeriv_pos\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean at sha256 87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean\",\n      \"sha256\": \"87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "37740d08d21ed2059f581134a0d69a002bde22d524296b3d5dbd696073dab7b7",
+      "bytes": 1375,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean",
+          "sha256": "87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 95,
+          "size_bytes": 4577,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean",
+            "sha256": "87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean\",\n    \"sha256\": \"87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 95,\n    \"size_bytes\": 4577,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean\",\n      \"sha256\": \"87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/SparseLandingGeneral.lean"
+      ]
+    },
+    {
+      "sha256": "8a3dc0895cfd1026013907e875e5412f56f92dd3f35f395564867fda63d66b00",
+      "bytes": 1363,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean",
+          "sha256": "87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 95,
+          "size_bytes": 4577,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean",
+            "sha256": "87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean\",\n    \"sha256\": \"87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 95,\n    \"size_bytes\": 4577,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean\",\n      \"sha256\": \"87ff60b5f6a25d9d459eadade9262ce9d64209364f1e164ff19ea2ca91ae4a7d\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/SparseLandingGeneral.lean"
+      ]
+    }
+  ]
+}

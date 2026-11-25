@@ -1,0 +1,152 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/wire_primitives/src/certificate.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/wire_primitives/src/certificate.rs",
+      "sha256": "3e8901d1dbca76260cae6dc8f28fd2768c57297113db7addcc79954fbd5cf3c9"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-certificate.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Sort 10 — **Certificate**: evidence of a specific kind, never of another. Crate boundary: coda-cert. Source: crosstab §11.5 and §13.7; sealed `incomplete_search_false_alarm` (an exhaustion cer...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SpaceId",
+      "Bound",
+      "ObjectId",
+      "CheckId",
+      "ProofId",
+      "Certificate",
+      "CertKind",
+      "TestResult",
+      "BoundaryRecord3c4767d5",
+      "BoundaryError3c4767d5",
+      "kind",
+      "glyph",
+      "fmt",
+      "violated_invariant",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "three_kinds_and_their_glyphs",
+      "a_zero_total_is_not_a_witness",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1559,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/certificate.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/certificate.rs\",\n    \"sha256\": \"3e8901d1dbca76260cae6dc8f28fd2768c57297113db7addcc79954fbd5cf3c9\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-certificate.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Sort 10 — **Certificate**: evidence of a specific kind, never of another. Crate boundary: coda-cert. Source: crosstab §11.5 and §13.7; sealed `incomplete_search_false_alarm` (an exhaustion cer...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SpaceId\",\n    \"Bound\",\n    \"ObjectId\",\n    \"CheckId\",\n    \"ProofId\",\n    \"Certificate\",\n    \"CertKind\",\n    \"TestResult\",\n    \"BoundaryRecord3c4767d5\",\n    \"BoundaryError3c4767d5\",\n    \"kind\",\n    \"glyph\",\n    \"fmt\",\n    \"violated_invariant\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"three_kinds_and_their_glyphs\",\n    \"a_zero_total_is_not_a_witness\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/certificate.rs",
+          "sha256": "3e8901d1dbca76260cae6dc8f28fd2768c57297113db7addcc79954fbd5cf3c9"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-certificate.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Sort 10 — **Certificate**: evidence of a specific kind, never of another. Crate boundary: coda-cert. Source: crosstab §11.5 and §13.7; sealed `incomplete_search_false_alarm` (an exhaustion cer...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SpaceId",
+          "Bound",
+          "ObjectId",
+          "CheckId",
+          "ProofId",
+          "Certificate",
+          "CertKind",
+          "TestResult",
+          "BoundaryRecord3c4767d5",
+          "BoundaryError3c4767d5",
+          "kind",
+          "glyph",
+          "fmt",
+          "violated_invariant",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "three_kinds_and_their_glyphs",
+          "a_zero_total_is_not_a_witness",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "7e57fd75176a8aa4bd6b578c268cf46fb34afdafc325de2e71fbf70dcac56ba0"
+    }
+  ],
+  "current_contract": "7e57fd75176a8aa4bd6b578c268cf46fb34afdafc325de2e71fbf70dcac56ba0",
+  "current_scoring": "d5e49bba59497816ce83b29ab6fca32af2ab46dc2ad1f3c6d0332318e1d07c19",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1479,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/certificate.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/certificate.rs\",\n    \"sha256\": \"3e8901d1dbca76260cae6dc8f28fd2768c57297113db7addcc79954fbd5cf3c9\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=7, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/wire_primitives/src/certificate.rs\",\n      \"sha256\": \"3e8901d1dbca76260cae6dc8f28fd2768c57297113db7addcc79954fbd5cf3c9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/certificate.rs",
+          "sha256": "3e8901d1dbca76260cae6dc8f28fd2768c57297113db7addcc79954fbd5cf3c9"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=7, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/wire_primitives/src/certificate.rs",
+            "sha256": "3e8901d1dbca76260cae6dc8f28fd2768c57297113db7addcc79954fbd5cf3c9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "d5e49bba59497816ce83b29ab6fca32af2ab46dc2ad1f3c6d0332318e1d07c19"
+    }
+  ]
+}

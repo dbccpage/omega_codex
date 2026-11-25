@@ -1,0 +1,143 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/functional/src/phi4.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/functional/src/phi4.rs",
+      "sha256": "47603444ea17878aa6c59f42a1b99ecf1cdc03ce62cb0622d9e3b5d0ce288b32"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/functional/src/phi4.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:functional:src:phi4",
+    "evidence": [
+      {
+        "path": "code/rust/src/functional/src/phi4.rs",
+        "sha256": "47603444ea17878aa6c59f42a1b99ecf1cdc03ce62cb0622d9e3b5d0ce288b32"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "# Phi4: Exact Degree-4 Quotient-Distance, 4-Volume Flux, and Pontryagin/Chern Certificates Higher-degree finite obstruction calculus in the 4-manifold chain/cochain complex: ```text C⁴  <───d₃───  C³  <───d₂───  C²  <───d₁───  C¹  <───d₀───  C⁰       (cochains) C₄  ───∂₄───>  C₃  ───∂₃───>  C₂  ───∂",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ExactPhi4CertificateWire",
+      "ExactPhi4Certificate",
+      "ExactPhi4CertificateError",
+      "VerifiedExactPhi4",
+      "Phi4Functional"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1504,
+      "original_paths": [
+        "code/rust/src/functional/src/phi4.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/functional/src/phi4.rs\",\n    \"sha256\": \"47603444ea17878aa6c59f42a1b99ecf1cdc03ce62cb0622d9e3b5d0ce288b32\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/functional/src/phi4.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:functional:src:phi4\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"# Phi4: Exact Degree-4 Quotient-Distance, 4-Volume Flux, and Pontryagin/Chern Certificates Higher-degree finite obstruction calculus in the 4-manifold chain/cochain complex: ```text C⁴  <───d₃───  C³  <───d₂───  C²  <───d₁───  C¹  <───d₀───  C⁰       (cochains) C₄  ───∂₄───>  C₃  ───∂₃───>  C₂  ───∂\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ExactPhi4CertificateWire\",\n    \"ExactPhi4Certificate\",\n    \"ExactPhi4CertificateError\",\n    \"VerifiedExactPhi4\",\n    \"Phi4Functional\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/functional/src/phi4.rs\",\n      \"sha256\": \"47603444ea17878aa6c59f42a1b99ecf1cdc03ce62cb0622d9e3b5d0ce288b32\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/functional/src/phi4.rs",
+          "sha256": "47603444ea17878aa6c59f42a1b99ecf1cdc03ce62cb0622d9e3b5d0ce288b32"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/functional/src/phi4.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:functional:src:phi4",
+        "evidence": [
+          {
+            "path": "code/rust/src/functional/src/phi4.rs",
+            "sha256": "47603444ea17878aa6c59f42a1b99ecf1cdc03ce62cb0622d9e3b5d0ce288b32"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "# Phi4: Exact Degree-4 Quotient-Distance, 4-Volume Flux, and Pontryagin/Chern Certificates Higher-degree finite obstruction calculus in the 4-manifold chain/cochain complex: ```text C⁴  <───d₃───  C³  <───d₂───  C²  <───d₁───  C¹  <───d₀───  C⁰       (cochains) C₄  ───∂₄───>  C₃  ───∂₃───>  C₂  ───∂",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ExactPhi4CertificateWire",
+          "ExactPhi4Certificate",
+          "ExactPhi4CertificateError",
+          "VerifiedExactPhi4",
+          "Phi4Functional"
+        ]
+      },
+      "sha256": "0b636d01930c1db72fe162bdd84f5a4e5630136d2428cd083d9c09304333cff9"
+    }
+  ],
+  "current_contract": "0b636d01930c1db72fe162bdd84f5a4e5630136d2428cd083d9c09304333cff9",
+  "current_scoring": "06d9b70bff0f5345c4ead2e85fb34f6da8031bcdfe98ab2dfe9ad0af6c62713a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1602,
+      "original_paths": [
+        "code/rust/src/functional/src/phi4.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/functional/src/phi4.rs\",\n    \"sha256\": \"47603444ea17878aa6c59f42a1b99ecf1cdc03ce62cb0622d9e3b5d0ce288b32\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=65, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/functional/src/phi4.rs\",\n      \"sha256\": \"47603444ea17878aa6c59f42a1b99ecf1cdc03ce62cb0622d9e3b5d0ce288b32\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=689, methods=36, public_symbols=5).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 65,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 689,\n    \"max_nesting\": 4,\n    \"own_tests\": 5,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/functional/src/phi4.rs",
+          "sha256": "47603444ea17878aa6c59f42a1b99ecf1cdc03ce62cb0622d9e3b5d0ce288b32"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=65, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/functional/src/phi4.rs",
+            "sha256": "47603444ea17878aa6c59f42a1b99ecf1cdc03ce62cb0622d9e3b5d0ce288b32"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=689, methods=36, public_symbols=5).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 65,
+          "file_max_ccn": 10,
+          "file_nloc": 689,
+          "max_nesting": 4,
+          "own_tests": 5
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "06d9b70bff0f5345c4ead2e85fb34f6da8031bcdfe98ab2dfe9ad0af6c62713a"
+    }
+  ]
+}

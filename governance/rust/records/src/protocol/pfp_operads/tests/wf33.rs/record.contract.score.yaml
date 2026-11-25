@@ -1,0 +1,201 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/wf33.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/wf33.rs",
+      "sha256": "935735d1221e87fd191b477fe43dc7d0c44d0f7bfb1e5b2a6e44ad699586ed39"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf33.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF33, recursive re-entry with shared fuel: the plan, each child's binding to its parent, the one fuel counter every question draws on, and the map back to the task's edges. AuthorityEffect: No...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha",
+      "task",
+      "rest",
+      "prompt",
+      "part",
+      "task_digest",
+      "root_receipt",
+      "child_receipt",
+      "plan",
+      "header",
+      "flip",
+      "good",
+      "with_reply",
+      "request",
+      "all",
+      "run",
+      "ask",
+      "bad_task",
+      "malformed",
+      "predicate",
+      "names",
+      "the_family_is_registered_under_its_names",
+      "the_plan_is_asked_for_with_the_fuel_left_after_asking",
+      "a_child_is_entered_with_its_edges_the_parent_receipt_and_the_fuel_left",
+      "a_bound_child_is_put_its_own_edges_and_labels_as_a_task",
+      "the_second_child_is_entered_under_the_receipt_of_the_first",
+      "two_children_that_share_the_fuel_are_certified",
+      "a_plan_is_read_as_sets_of_edges_and_listed_in_ascending_order",
+      "the_children_of_a_plan_may_come_in_any_order",
+      "a_plan_that_is_not_a_partition_of_the_edges_is_refused",
+      "a_plan_the_host_cannot_read_is_malformed_by_its_reason",
+      "a_plan_that_never_comes_ends_the_run_with_no_reply",
+      "a_child_under_another_receipt_is_refused_as_stale",
+      "a_child_that_states_another_task_is_refused",
+      "a_child_that_states_more_fuel_than_is_left_is_refused_as_a_reset",
+      "a_child_that_states_less_fuel_than_is_left_is_refused_as_a_mismatch",
+      "a_header_the_host_cannot_read_is_malformed_by_its_reason",
+      "every_question_draws_on_the_one_counter",
+      "a_child_cannot_be_asked_more_often_than_the_fuel_allows",
+      "a_child_that_uses_its_attempts_or_loses_a_reply_halts_the_run",
+      "a_child_repairs_under_the_residual_of_its_own_part",
+      "children_that_each_pass_alone_can_still_fail_the_task",
+      "a_union_of_the_least_size_that_leaves_a_cycle_odd_fails_the_task",
+      "a_task_the_host_cannot_read_is_refused_before_anything_is_asked"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2808,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf33.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf33.rs\",\n    \"sha256\": \"935735d1221e87fd191b477fe43dc7d0c44d0f7bfb1e5b2a6e44ad699586ed39\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf33.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF33, recursive re-entry with shared fuel: the plan, each child's binding to its parent, the one fuel counter every question draws on, and the map back to the task's edges. AuthorityEffect: No...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha\",\n    \"task\",\n    \"rest\",\n    \"prompt\",\n    \"part\",\n    \"task_digest\",\n    \"root_receipt\",\n    \"child_receipt\",\n    \"plan\",\n    \"header\",\n    \"flip\",\n    \"good\",\n    \"with_reply\",\n    \"request\",\n    \"all\",\n    \"run\",\n    \"ask\",\n    \"bad_task\",\n    \"malformed\",\n    \"predicate\",\n    \"names\",\n    \"the_family_is_registered_under_its_names\",\n    \"the_plan_is_asked_for_with_the_fuel_left_after_asking\",\n    \"a_child_is_entered_with_its_edges_the_parent_receipt_and_the_fuel_left\",\n    \"a_bound_child_is_put_its_own_edges_and_labels_as_a_task\",\n    \"the_second_child_is_entered_under_the_receipt_of_the_first\",\n    \"two_children_that_share_the_fuel_are_certified\",\n    \"a_plan_is_read_as_sets_of_edges_and_listed_in_ascending_order\",\n    \"the_children_of_a_plan_may_come_in_any_order\",\n    \"a_plan_that_is_not_a_partition_of_the_edges_is_refused\",\n    \"a_plan_the_host_cannot_read_is_malformed_by_its_reason\",\n    \"a_plan_that_never_comes_ends_the_run_with_no_reply\",\n    \"a_child_under_another_receipt_is_refused_as_stale\",\n    \"a_child_that_states_another_task_is_refused\",\n    \"a_child_that_states_more_fuel_than_is_left_is_refused_as_a_reset\",\n    \"a_child_that_states_less_fuel_than_is_left_is_refused_as_a_mismatch\",\n    \"a_header_the_host_cannot_read_is_malformed_by_its_reason\",\n    \"every_question_draws_on_the_one_counter\",\n    \"a_child_cannot_be_asked_more_often_than_the_fuel_allows\",\n    \"a_child_that_uses_its_attempts_or_loses_a_reply_halts_the_run\",\n    \"a_child_repairs_under_the_residual_of_its_own_part\",\n    \"children_that_each_pass_alone_can_still_fail_the_task\",\n    \"a_union_of_the_least_size_that_leaves_a_cycle_odd_fails_the_task\",\n    \"a_task_the_host_cannot_read_is_refused_before_anything_is_asked\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf33.rs",
+          "sha256": "935735d1221e87fd191b477fe43dc7d0c44d0f7bfb1e5b2a6e44ad699586ed39"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf33.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF33, recursive re-entry with shared fuel: the plan, each child's binding to its parent, the one fuel counter every question draws on, and the map back to the task's edges. AuthorityEffect: No...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha",
+          "task",
+          "rest",
+          "prompt",
+          "part",
+          "task_digest",
+          "root_receipt",
+          "child_receipt",
+          "plan",
+          "header",
+          "flip",
+          "good",
+          "with_reply",
+          "request",
+          "all",
+          "run",
+          "ask",
+          "bad_task",
+          "malformed",
+          "predicate",
+          "names",
+          "the_family_is_registered_under_its_names",
+          "the_plan_is_asked_for_with_the_fuel_left_after_asking",
+          "a_child_is_entered_with_its_edges_the_parent_receipt_and_the_fuel_left",
+          "a_bound_child_is_put_its_own_edges_and_labels_as_a_task",
+          "the_second_child_is_entered_under_the_receipt_of_the_first",
+          "two_children_that_share_the_fuel_are_certified",
+          "a_plan_is_read_as_sets_of_edges_and_listed_in_ascending_order",
+          "the_children_of_a_plan_may_come_in_any_order",
+          "a_plan_that_is_not_a_partition_of_the_edges_is_refused",
+          "a_plan_the_host_cannot_read_is_malformed_by_its_reason",
+          "a_plan_that_never_comes_ends_the_run_with_no_reply",
+          "a_child_under_another_receipt_is_refused_as_stale",
+          "a_child_that_states_another_task_is_refused",
+          "a_child_that_states_more_fuel_than_is_left_is_refused_as_a_reset",
+          "a_child_that_states_less_fuel_than_is_left_is_refused_as_a_mismatch",
+          "a_header_the_host_cannot_read_is_malformed_by_its_reason",
+          "every_question_draws_on_the_one_counter",
+          "a_child_cannot_be_asked_more_often_than_the_fuel_allows",
+          "a_child_that_uses_its_attempts_or_loses_a_reply_halts_the_run",
+          "a_child_repairs_under_the_residual_of_its_own_part",
+          "children_that_each_pass_alone_can_still_fail_the_task",
+          "a_union_of_the_least_size_that_leaves_a_cycle_odd_fails_the_task",
+          "a_task_the_host_cannot_read_is_refused_before_anything_is_asked"
+        ]
+      },
+      "sha256": "344270987c4a7d7eae126fa114b898b8ab31b0ac5ef4a53e40101411d1f9229d"
+    }
+  ],
+  "current_contract": "344270987c4a7d7eae126fa114b898b8ab31b0ac5ef4a53e40101411d1f9229d",
+  "current_scoring": "5ff451979bedf67ea6b8984b6060a3eed847c9e52d17cf4bff577f5761ade31a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf33.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf33.rs\",\n    \"sha256\": \"935735d1221e87fd191b477fe43dc7d0c44d0f7bfb1e5b2a6e44ad699586ed39\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=23 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=3, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf33.rs\",\n      \"sha256\": \"935735d1221e87fd191b477fe43dc7d0c44d0f7bfb1e5b2a6e44ad699586ed39\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf33.rs",
+          "sha256": "935735d1221e87fd191b477fe43dc7d0c44d0f7bfb1e5b2a6e44ad699586ed39"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=23 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=3, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf33.rs",
+            "sha256": "935735d1221e87fd191b477fe43dc7d0c44d0f7bfb1e5b2a6e44ad699586ed39"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "5ff451979bedf67ea6b8984b6060a3eed847c9e52d17cf4bff577f5761ade31a"
+    }
+  ]
+}

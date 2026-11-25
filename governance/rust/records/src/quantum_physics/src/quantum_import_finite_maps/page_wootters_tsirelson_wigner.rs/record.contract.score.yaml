@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs",
+      "sha256": "15ade5808bc978e4059594311e3163da924dc049d2021854dab59a34e0134d67"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:page_wootters_tsirelson_wigner.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs and live SHA-256 15ade5808bc978e4059594311e3163da924dc049d2021854dab59a34e0134d67.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs in crate engine_quantum_physics.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "cyclotomic_rings",
+      "Qm218PageWoottersTsirelsonWignerReport",
+      "evaluate_qm218_page_wootters_tsirelson_wigner",
+      "BoundaryRecord64f2717f",
+      "BoundaryError64f2717f"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1427,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs\",\n    \"sha256\": \"15ade5808bc978e4059594311e3163da924dc049d2021854dab59a34e0134d67\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:page_wootters_tsirelson_wigner.rs\",\n  \"purpose\": \"Rust source module code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs in crate engine_quantum_physics.\",\n  \"symbols\": [\n    \"cyclotomic_rings\",\n    \"Qm218PageWoottersTsirelsonWignerReport\",\n    \"evaluate_qm218_page_wootters_tsirelson_wigner\",\n    \"BoundaryRecord64f2717f\",\n    \"BoundaryError64f2717f\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs and live SHA-256 15ade5808bc978e4059594311e3163da924dc049d2021854dab59a34e0134d67.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs",
+          "sha256": "15ade5808bc978e4059594311e3163da924dc049d2021854dab59a34e0134d67"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:page_wootters_tsirelson_wigner.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs and live SHA-256 15ade5808bc978e4059594311e3163da924dc049d2021854dab59a34e0134d67.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs in crate engine_quantum_physics.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "cyclotomic_rings",
+          "Qm218PageWoottersTsirelsonWignerReport",
+          "evaluate_qm218_page_wootters_tsirelson_wigner",
+          "BoundaryRecord64f2717f",
+          "BoundaryError64f2717f"
+        ]
+      },
+      "sha256": "62d504c51ee731aa836ffec9d979653abea9a7593f32de4f1fd4dc96eb258cda"
+    }
+  ],
+  "current_contract": "62d504c51ee731aa836ffec9d979653abea9a7593f32de4f1fd4dc96eb258cda",
+  "current_scoring": "6eeb27124bfd4b50180c52c1f0b71e554629758e7bd62b0556ff24f89d125afb",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1984,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs\",\n    \"sha256\": \"15ade5808bc978e4059594311e3163da924dc049d2021854dab59a34e0134d67\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:page_wootters_tsirelson_wigner.rs, AuthorityEffect=None, and 5 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=79, max_nesting=3 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 649,\n    \"file_total_ccn\": 79,\n    \"file_max_ccn\": 10,\n    \"cognitive_upper_bound\": 79,\n    \"max_nesting\": 3,\n    \"method_count\": 22\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs\",\n      \"sha256\": \"15ade5808bc978e4059594311e3163da924dc049d2021854dab59a34e0134d67\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs",
+          "sha256": "15ade5808bc978e4059594311e3163da924dc049d2021854dab59a34e0134d67"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:page_wootters_tsirelson_wigner.rs, AuthorityEffect=None, and 5 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=79, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs",
+            "sha256": "15ade5808bc978e4059594311e3163da924dc049d2021854dab59a34e0134d67"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 79,
+          "file_max_ccn": 10,
+          "file_nloc": 649,
+          "file_total_ccn": 79,
+          "max_nesting": 3,
+          "method_count": 22
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "6eeb27124bfd4b50180c52c1f0b71e554629758e7bd62b0556ff24f89d125afb"
+    }
+  ]
+}

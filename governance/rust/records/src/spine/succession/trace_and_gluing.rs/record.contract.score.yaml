@@ -1,0 +1,190 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/trace_and_gluing.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/trace_and_gluing.rs",
+      "sha256": "c23cad37b11cb241049213bef2f46fe8aa0841a91d4e4557d0c7de50752725c1"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-trace_and_gluing.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16040 (`TRACE-AND-GLUING`). Finite census of `lean4/WitnessedDifference/TraceAndGluing.lean`. The Lean file is not changed. `unrestricted_gluing_of_choice`, `forget_transport`, `classFamil...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Lift",
+      "NAMED_LIFTS",
+      "STATES",
+      "HORIZON_LAST",
+      "HORIZONS",
+      "PROBES",
+      "BOARD_SLOTS",
+      "ANCHOR",
+      "LABEL_COUNT",
+      "LABELINGS",
+      "CHAIN",
+      "MIDDLE",
+      "TraceCensus",
+      "FloorCensus",
+      "step",
+      "iter",
+      "trace",
+      "expected_visible",
+      "traces_agree",
+      "trace_census",
+      "window",
+      "probe_and_anchor_slots",
+      "carrier_size",
+      "injection_blocked",
+      "identity_board",
+      "is_injective",
+      "collision",
+      "greedy_slots",
+      "writes_labels",
+      "label_only_at",
+      "disagreed_write_fails",
+      "floor_census",
+      "chain_neg",
+      "chain_max",
+      "wlem_holds",
+      "em_holds",
+      "trace_and_gluing_named_lifts_agree_through_horizon_eight",
+      "trace_and_gluing_six_slot_windows_share_one_cell",
+      "trace_and_gluing_ten_labels_need_ten_slots",
+      "trace_and_gluing_chain_separates_wlem_from_em"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1953,
+      "original_paths": [
+        "code/rust/src/spine/succession/trace_and_gluing.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/trace_and_gluing.rs\",\n    \"sha256\": \"c23cad37b11cb241049213bef2f46fe8aa0841a91d4e4557d0c7de50752725c1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-trace_and_gluing.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16040 (`TRACE-AND-GLUING`). Finite census of `lean4/WitnessedDifference/TraceAndGluing.lean`. The Lean file is not changed. `unrestricted_gluing_of_choice`, `forget_transport`, `classFamil...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Lift\",\n    \"NAMED_LIFTS\",\n    \"STATES\",\n    \"HORIZON_LAST\",\n    \"HORIZONS\",\n    \"PROBES\",\n    \"BOARD_SLOTS\",\n    \"ANCHOR\",\n    \"LABEL_COUNT\",\n    \"LABELINGS\",\n    \"CHAIN\",\n    \"MIDDLE\",\n    \"TraceCensus\",\n    \"FloorCensus\",\n    \"step\",\n    \"iter\",\n    \"trace\",\n    \"expected_visible\",\n    \"traces_agree\",\n    \"trace_census\",\n    \"window\",\n    \"probe_and_anchor_slots\",\n    \"carrier_size\",\n    \"injection_blocked\",\n    \"identity_board\",\n    \"is_injective\",\n    \"collision\",\n    \"greedy_slots\",\n    \"writes_labels\",\n    \"label_only_at\",\n    \"disagreed_write_fails\",\n    \"floor_census\",\n    \"chain_neg\",\n    \"chain_max\",\n    \"wlem_holds\",\n    \"em_holds\",\n    \"trace_and_gluing_named_lifts_agree_through_horizon_eight\",\n    \"trace_and_gluing_six_slot_windows_share_one_cell\",\n    \"trace_and_gluing_ten_labels_need_ten_slots\",\n    \"trace_and_gluing_chain_separates_wlem_from_em\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/trace_and_gluing.rs",
+          "sha256": "c23cad37b11cb241049213bef2f46fe8aa0841a91d4e4557d0c7de50752725c1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-trace_and_gluing.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16040 (`TRACE-AND-GLUING`). Finite census of `lean4/WitnessedDifference/TraceAndGluing.lean`. The Lean file is not changed. `unrestricted_gluing_of_choice`, `forget_transport`, `classFamil...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Lift",
+          "NAMED_LIFTS",
+          "STATES",
+          "HORIZON_LAST",
+          "HORIZONS",
+          "PROBES",
+          "BOARD_SLOTS",
+          "ANCHOR",
+          "LABEL_COUNT",
+          "LABELINGS",
+          "CHAIN",
+          "MIDDLE",
+          "TraceCensus",
+          "FloorCensus",
+          "step",
+          "iter",
+          "trace",
+          "expected_visible",
+          "traces_agree",
+          "trace_census",
+          "window",
+          "probe_and_anchor_slots",
+          "carrier_size",
+          "injection_blocked",
+          "identity_board",
+          "is_injective",
+          "collision",
+          "greedy_slots",
+          "writes_labels",
+          "label_only_at",
+          "disagreed_write_fails",
+          "floor_census",
+          "chain_neg",
+          "chain_max",
+          "wlem_holds",
+          "em_holds",
+          "trace_and_gluing_named_lifts_agree_through_horizon_eight",
+          "trace_and_gluing_six_slot_windows_share_one_cell",
+          "trace_and_gluing_ten_labels_need_ten_slots",
+          "trace_and_gluing_chain_separates_wlem_from_em"
+        ]
+      },
+      "sha256": "9a6e0ba9b78199427cb2dca2cd1ea72ca8d5170f58a18a4260725e25af5acfcf"
+    }
+  ],
+  "current_contract": "9a6e0ba9b78199427cb2dca2cd1ea72ca8d5170f58a18a4260725e25af5acfcf",
+  "current_scoring": "f3b9dc4442f73432dc56e7329b3acd8cb26423c2fc2d4b6b395ff9262a384a59",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1500,
+      "original_paths": [
+        "code/rust/src/spine/succession/trace_and_gluing.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/trace_and_gluing.rs\",\n    \"sha256\": \"c23cad37b11cb241049213bef2f46fe8aa0841a91d4e4557d0c7de50752725c1\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=68, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/trace_and_gluing.rs\",\n      \"sha256\": \"c23cad37b11cb241049213bef2f46fe8aa0841a91d4e4557d0c7de50752725c1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/trace_and_gluing.rs",
+          "sha256": "c23cad37b11cb241049213bef2f46fe8aa0841a91d4e4557d0c7de50752725c1"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=68, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/trace_and_gluing.rs",
+            "sha256": "c23cad37b11cb241049213bef2f46fe8aa0841a91d4e4557d0c7de50752725c1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "f3b9dc4442f73432dc56e7329b3acd8cb26423c2fc2d4b6b395ff9262a384a59"
+    }
+  ]
+}

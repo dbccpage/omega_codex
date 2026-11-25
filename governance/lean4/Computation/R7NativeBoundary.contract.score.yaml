@@ -1,0 +1,184 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/R7NativeBoundary.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/R7NativeBoundary.lean",
+      "sha256": "2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:R7NativeBoundary",
+    "symbols": [
+      "Wire",
+      "namedMarks",
+      "swap_step_names",
+      "swap_reach_names",
+      "NativeAccept",
+      "swapTransport",
+      "swapTransport_unique",
+      "swapTransport_comp",
+      "rename",
+      "rename_twice",
+      "renamePair",
+      "renamePair_twice",
+      "renameSwap",
+      "fixed_swap_two_actions",
+      "inner_table_control",
+      "PointTest",
+      "pointTest_iff",
+      "rel_iff_point_tests",
+      "twice",
+      "cancel_native",
+      "backwards",
+      "point_irreducible",
+      "empty_point_certificate",
+      "cancellation_has_no_shared_certificate",
+      "one_point_misses_order",
+      "pairedWires",
+      "le_sum_of_mem",
+      "no_finite_carrier",
+      "pairAction",
+      "wire_decoder_misses",
+      "no_wire_roundtrip"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/R7NativeBoundary.lean at sha256 2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/R7NativeBoundary.lean",
+        "sha256": "2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb"
+      }
+    ]
+  },
+  "current_contract": "98835cf24c26102eae1fe675e0fd3f7f68a30a58394eb44aa950b64aedd7e105",
+  "current_scoring": "72ea5f1d154c9da8f0dd8698a362ce3e3251853ae177195578d4844664e24d8b",
+  "contract_history": [
+    {
+      "sha256": "98835cf24c26102eae1fe675e0fd3f7f68a30a58394eb44aa950b64aedd7e105",
+      "bytes": 1773,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/R7NativeBoundary.lean",
+          "sha256": "2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:R7NativeBoundary",
+        "symbols": [
+          "Wire",
+          "namedMarks",
+          "swap_step_names",
+          "swap_reach_names",
+          "NativeAccept",
+          "swapTransport",
+          "swapTransport_unique",
+          "swapTransport_comp",
+          "rename",
+          "rename_twice",
+          "renamePair",
+          "renamePair_twice",
+          "renameSwap",
+          "fixed_swap_two_actions",
+          "inner_table_control",
+          "PointTest",
+          "pointTest_iff",
+          "rel_iff_point_tests",
+          "twice",
+          "cancel_native",
+          "backwards",
+          "point_irreducible",
+          "empty_point_certificate",
+          "cancellation_has_no_shared_certificate",
+          "one_point_misses_order",
+          "pairedWires",
+          "le_sum_of_mem",
+          "no_finite_carrier",
+          "pairAction",
+          "wire_decoder_misses",
+          "no_wire_roundtrip"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/R7NativeBoundary.lean at sha256 2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/R7NativeBoundary.lean",
+            "sha256": "2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/R7NativeBoundary.lean\",\n    \"sha256\": \"2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:R7NativeBoundary\",\n  \"symbols\": [\n    \"Wire\",\n    \"namedMarks\",\n    \"swap_step_names\",\n    \"swap_reach_names\",\n    \"NativeAccept\",\n    \"swapTransport\",\n    \"swapTransport_unique\",\n    \"swapTransport_comp\",\n    \"rename\",\n    \"rename_twice\",\n    \"renamePair\",\n    \"renamePair_twice\",\n    \"renameSwap\",\n    \"fixed_swap_two_actions\",\n    \"inner_table_control\",\n    \"PointTest\",\n    \"pointTest_iff\",\n    \"rel_iff_point_tests\",\n    \"twice\",\n    \"cancel_native\",\n    \"backwards\",\n    \"point_irreducible\",\n    \"empty_point_certificate\",\n    \"cancellation_has_no_shared_certificate\",\n    \"one_point_misses_order\",\n    \"pairedWires\",\n    \"le_sum_of_mem\",\n    \"no_finite_carrier\",\n    \"pairAction\",\n    \"wire_decoder_misses\",\n    \"no_wire_roundtrip\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/R7NativeBoundary.lean at sha256 2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/R7NativeBoundary.lean\",\n      \"sha256\": \"2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/R7NativeBoundary.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "72ea5f1d154c9da8f0dd8698a362ce3e3251853ae177195578d4844664e24d8b",
+      "bytes": 1163,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/R7NativeBoundary.lean",
+          "sha256": "2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 320,
+          "size_bytes": 13250,
+          "theorem_count": 19,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 31
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/R7NativeBoundary.lean",
+            "sha256": "2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/R7NativeBoundary.lean\",\n    \"sha256\": \"2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 320,\n    \"size_bytes\": 13250,\n    \"theorem_count\": 19,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 31\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/R7NativeBoundary.lean\",\n      \"sha256\": \"2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/R7NativeBoundary.lean"
+      ]
+    }
+  ]
+}

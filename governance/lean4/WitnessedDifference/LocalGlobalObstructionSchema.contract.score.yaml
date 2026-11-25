@@ -1,0 +1,226 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+      "sha256": "5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LocalGlobalObstructionSchema.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+        "sha256": "5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean (671 lines, 32065 bytes): 26 theorems/lemmas, 22 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LocalGlobalSystem",
+      "LocalFine",
+      "GlobalExists",
+      "no_global_of_obstruction",
+      "localFine_of_globalExists",
+      "CompleteLocalGlobalSystem",
+      "global_iff_obstruction_empty",
+      "reasoningClosureCompleteInstance",
+      "reasoningClosureInstance",
+      "reasoningClosure_localFine",
+      "reasoningClosure_global_iff_recoverable",
+      "reasoningClosure_r12_separation",
+      "consBitVec",
+      "tailBitVec",
+      "consBitVec_head_tail",
+      "allBitVecs",
+      "mem_allBitVecs",
+      "findValuationIn",
+      "findValuationIn_none_imp_not_mem",
+      "contextualityCompleteInstance",
+      "contextualityInstance",
+      "contextuality_benchmarks_in_schema",
+      "gaugeHolonomyInstance",
+      "oneObjectBoolCompleteInstance",
+      "gaugeHolonomy_xor_and_square_obstructions",
+      "loopFixed_iff_freeClosure",
+      "loopFixed_iff_relatedClosure",
+      "localLoopPairs_iff_closures",
+      "owe33_closure_obstruction_iff",
+      "ComponentRoutes",
+      "routed_gluing_constructive",
+      "SignWitness",
+      "signWitnessIso",
+      "signWitnessIso_eq",
+      "SignPropFamily",
+      "signHomExtract",
+      "signBasedSection",
+      "signBasedSection_at",
+      "signBasedSection_natural",
+      "signLoop_fixes_boolPair_aux",
+      "signLoop_fixes_boolPair",
+      "signPropFamily_localLoopPairs",
+      "signPropFamily_loopObstruction_empty",
+      "unrestrictedGluing_on_signFamilies_iff_wlem",
+      "owe28_unrestrictedGluing_implies_wlem",
+      "fork5Meet",
+      "fork5Join",
+      "fork5Neg",
+      "fork5Wlem",
+      "chain3Neg",
+      "chain3Join",
+      "fork5_heyting_wlem_separation"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2642,
+      "original_paths": [
+        "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean\",\n    \"sha256\": \"5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LocalGlobalObstructionSchema.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean\",\n      \"sha256\": \"5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean (671 lines, 32065 bytes): 26 theorems/lemmas, 22 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LocalGlobalSystem\",\n    \"LocalFine\",\n    \"GlobalExists\",\n    \"no_global_of_obstruction\",\n    \"localFine_of_globalExists\",\n    \"CompleteLocalGlobalSystem\",\n    \"global_iff_obstruction_empty\",\n    \"reasoningClosureCompleteInstance\",\n    \"reasoningClosureInstance\",\n    \"reasoningClosure_localFine\",\n    \"reasoningClosure_global_iff_recoverable\",\n    \"reasoningClosure_r12_separation\",\n    \"consBitVec\",\n    \"tailBitVec\",\n    \"consBitVec_head_tail\",\n    \"allBitVecs\",\n    \"mem_allBitVecs\",\n    \"findValuationIn\",\n    \"findValuationIn_none_imp_not_mem\",\n    \"contextualityCompleteInstance\",\n    \"contextualityInstance\",\n    \"contextuality_benchmarks_in_schema\",\n    \"gaugeHolonomyInstance\",\n    \"oneObjectBoolCompleteInstance\",\n    \"gaugeHolonomy_xor_and_square_obstructions\",\n    \"loopFixed_iff_freeClosure\",\n    \"loopFixed_iff_relatedClosure\",\n    \"localLoopPairs_iff_closures\",\n    \"owe33_closure_obstruction_iff\",\n    \"ComponentRoutes\",\n    \"routed_gluing_constructive\",\n    \"SignWitness\",\n    \"signWitnessIso\",\n    \"signWitnessIso_eq\",\n    \"SignPropFamily\",\n    \"signHomExtract\",\n    \"signBasedSection\",\n    \"signBasedSection_at\",\n    \"signBasedSection_natural\",\n    \"signLoop_fixes_boolPair_aux\",\n    \"signLoop_fixes_boolPair\",\n    \"signPropFamily_localLoopPairs\",\n    \"signPropFamily_loopObstruction_empty\",\n    \"unrestrictedGluing_on_signFamilies_iff_wlem\",\n    \"owe28_unrestrictedGluing_implies_wlem\",\n    \"fork5Meet\",\n    \"fork5Join\",\n    \"fork5Neg\",\n    \"fork5Wlem\",\n    \"chain3Neg\",\n    \"chain3Join\",\n    \"fork5_heyting_wlem_separation\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+          "sha256": "5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LocalGlobalObstructionSchema.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+            "sha256": "5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean (671 lines, 32065 bytes): 26 theorems/lemmas, 22 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LocalGlobalSystem",
+          "LocalFine",
+          "GlobalExists",
+          "no_global_of_obstruction",
+          "localFine_of_globalExists",
+          "CompleteLocalGlobalSystem",
+          "global_iff_obstruction_empty",
+          "reasoningClosureCompleteInstance",
+          "reasoningClosureInstance",
+          "reasoningClosure_localFine",
+          "reasoningClosure_global_iff_recoverable",
+          "reasoningClosure_r12_separation",
+          "consBitVec",
+          "tailBitVec",
+          "consBitVec_head_tail",
+          "allBitVecs",
+          "mem_allBitVecs",
+          "findValuationIn",
+          "findValuationIn_none_imp_not_mem",
+          "contextualityCompleteInstance",
+          "contextualityInstance",
+          "contextuality_benchmarks_in_schema",
+          "gaugeHolonomyInstance",
+          "oneObjectBoolCompleteInstance",
+          "gaugeHolonomy_xor_and_square_obstructions",
+          "loopFixed_iff_freeClosure",
+          "loopFixed_iff_relatedClosure",
+          "localLoopPairs_iff_closures",
+          "owe33_closure_obstruction_iff",
+          "ComponentRoutes",
+          "routed_gluing_constructive",
+          "SignWitness",
+          "signWitnessIso",
+          "signWitnessIso_eq",
+          "SignPropFamily",
+          "signHomExtract",
+          "signBasedSection",
+          "signBasedSection_at",
+          "signBasedSection_natural",
+          "signLoop_fixes_boolPair_aux",
+          "signLoop_fixes_boolPair",
+          "signPropFamily_localLoopPairs",
+          "signPropFamily_loopObstruction_empty",
+          "unrestrictedGluing_on_signFamilies_iff_wlem",
+          "owe28_unrestrictedGluing_implies_wlem",
+          "fork5Meet",
+          "fork5Join",
+          "fork5Neg",
+          "fork5Wlem",
+          "chain3Neg",
+          "chain3Join",
+          "fork5_heyting_wlem_separation"
+        ]
+      },
+      "sha256": "d80059b0faacef57c1f4308afae2980a3d539b18165bed02bcbd18ee48d2a402"
+    }
+  ],
+  "current_contract": "d80059b0faacef57c1f4308afae2980a3d539b18165bed02bcbd18ee48d2a402",
+  "current_scoring": "65f6bbb4fef03203f4960443bd5ad954eb3880c7b67b56cf2504a086c3cbe89d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1058,
+      "original_paths": [
+        "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean\",\n    \"sha256\": \"5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean\",\n      \"sha256\": \"5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 22,\n    \"line_count\": 671,\n    \"size_bytes\": 32065,\n    \"sorry_count\": 0,\n    \"struct_count\": 4,\n    \"theorem_count\": 26\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+          "sha256": "5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+            "sha256": "5b0ffcaf838a83b15ad4710adb3b641767a2bc4bfb92f894f6c1fb418ef06427"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 22,
+          "line_count": 671,
+          "size_bytes": 32065,
+          "sorry_count": 0,
+          "struct_count": 4,
+          "theorem_count": 26
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "65f6bbb4fef03203f4960443bd5ad954eb3880c7b67b56cf2504a086c3cbe89d"
+    }
+  ]
+}

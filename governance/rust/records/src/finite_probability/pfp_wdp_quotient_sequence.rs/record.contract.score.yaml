@@ -3,34 +3,30 @@
   "artifact": "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs",
+      "sha256": "28e1503ca2f6abc57933af676bf1114f1ca03bf207b98cfcd965b7671c811077"
+    },
     "boundaries": [
-      "No full refined-carrier operad or blanket original-target closure.",
-      "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:45de6a9092a0097f23e0",
+    "contract_urn": "urn:tfqm:source:src:finite_probability:pfp_wdp_quotient_sequence",
     "evidence": [
-      "dag/results/batches/20261021T175809Z_prompts_165_177/README.md"
+      {
+        "path": "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs",
+        "sha256": "28e1503ca2f6abc57933af676bf1114f1ca03bf207b98cfcd965b7671c811077"
+      }
     ],
     "owned_invariants": [
-      "Only the literal definitions and declared bounded replay contract of this source are claimed.",
-      "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "e7f1c0a37ea8a8a98c6ff868ded539c418d1543b62d5782d0c85868bd9dc3da7",
-    "subject": "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs",
+    "purpose": "The exact sequence 0 -> H1 -> Q1 -> im d1 -> 0, its splitting freedom and the bound Gamma2 <= ||d1|| Phi1. Exact BigRational replay of `code/python/src/qm/pfp_wdp_quotient_sequence.py` for PFP batch 01, node PG-WDP-QUOTIENT-EXACT-SEQUENCE. Scope: graph windows with non-negative integer weights (weig",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": [
-      "Window",
-      "parse_window",
-      "d0_rows",
-      "rank",
-      "phi1_x",
-      "phi1",
-      "dual_y",
-      "witness",
-      "gamma2",
-      "cochain_defect",
-      "diag_class",
       "line",
       "replay"
     ]
@@ -76,10 +72,47 @@
         ]
       },
       "sha256": "f2b81c51c4302923cee19a341ce76a93cc549384ab2030b38079445cfb5fc37f"
+    },
+    {
+      "bytes": 1381,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs\",\n    \"sha256\": \"28e1503ca2f6abc57933af676bf1114f1ca03bf207b98cfcd965b7671c811077\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:pfp_wdp_quotient_sequence\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"The exact sequence 0 -> H1 -> Q1 -> im d1 -> 0, its splitting freedom and the bound Gamma2 <= ||d1|| Phi1. Exact BigRational replay of `code/python/src/qm/pfp_wdp_quotient_sequence.py` for PFP batch 01, node PG-WDP-QUOTIENT-EXACT-SEQUENCE. Scope: graph windows with non-negative integer weights (weig\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"line\",\n    \"replay\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs\",\n      \"sha256\": \"28e1503ca2f6abc57933af676bf1114f1ca03bf207b98cfcd965b7671c811077\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs",
+          "sha256": "28e1503ca2f6abc57933af676bf1114f1ca03bf207b98cfcd965b7671c811077"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:pfp_wdp_quotient_sequence",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs",
+            "sha256": "28e1503ca2f6abc57933af676bf1114f1ca03bf207b98cfcd965b7671c811077"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "The exact sequence 0 -> H1 -> Q1 -> im d1 -> 0, its splitting freedom and the bound Gamma2 <= ||d1|| Phi1. Exact BigRational replay of `code/python/src/qm/pfp_wdp_quotient_sequence.py` for PFP batch 01, node PG-WDP-QUOTIENT-EXACT-SEQUENCE. Scope: graph windows with non-negative integer weights (weig",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "line",
+          "replay"
+        ]
+      },
+      "sha256": "88e01caa4ceca490a6e4d2353d2fe2a9c4d3913f7a241ef7e354b96c342b9645"
     }
   ],
-  "current_contract": "f2b81c51c4302923cee19a341ce76a93cc549384ab2030b38079445cfb5fc37f",
-  "current_scoring": "c00ad3f6f0521461a55bd44346697918ec6b082c02d48fd37e61213262fbe7b9",
+  "current_contract": "88e01caa4ceca490a6e4d2353d2fe2a9c4d3913f7a241ef7e354b96c342b9645",
+  "current_scoring": "3aa8382e707015183d25596c81fd4585d3cbec7a9bd1ab31a19c9038f0af7ff0",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs.contract.yaml": "f2b81c51c4302923cee19a341ce76a93cc549384ab2030b38079445cfb5fc37f",
@@ -185,6 +218,63 @@
         "score_token": null
       },
       "sha256": "c00ad3f6f0521461a55bd44346697918ec6b082c02d48fd37e61213262fbe7b9"
+    },
+    {
+      "bytes": 1670,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs\",\n    \"sha256\": \"28e1503ca2f6abc57933af676bf1114f1ca03bf207b98cfcd965b7671c811077\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=1, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=33, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs\",\n      \"sha256\": \"28e1503ca2f6abc57933af676bf1114f1ca03bf207b98cfcd965b7671c811077\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=133, methods=10, public_symbols=2).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 33,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 133,\n    \"max_nesting\": 3,\n    \"own_tests\": 4,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs",
+          "sha256": "28e1503ca2f6abc57933af676bf1114f1ca03bf207b98cfcd965b7671c811077"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Reachable production path contains prod_unwrap_count=1, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=33, max_nesting=3 -> D."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs",
+            "sha256": "28e1503ca2f6abc57933af676bf1114f1ca03bf207b98cfcd965b7671c811077"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=133, methods=10, public_symbols=2).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 33,
+          "file_max_ccn": 10,
+          "file_nloc": 133,
+          "max_nesting": 3,
+          "own_tests": 4
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "3aa8382e707015183d25596c81fd4585d3cbec7a9bd1ab31a19c9038f0af7ff0"
     }
   ]
 }

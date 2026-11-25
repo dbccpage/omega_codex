@@ -1,0 +1,416 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean",
+      "sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:SymmetricGateQuotient",
+    "symbols": [
+      "finCast",
+      "ProfileAction",
+      "ext",
+      "identity",
+      "comp",
+      "inverse",
+      "comp_identity",
+      "identity_comp",
+      "comp_assoc",
+      "comp_inverse",
+      "inverse_comp",
+      "reindexedProfile",
+      "canonicalAction",
+      "TypedExternal",
+      "explicit_ext",
+      "act",
+      "act_tree",
+      "act_identity",
+      "act_comp",
+      "act_inverse",
+      "act_rejected_iff",
+      "graft_rejected_iff",
+      "tree_rejection_mono",
+      "forest_rejection_mono",
+      "GateFamily22",
+      "combinedBad",
+      "combinedBad_iff",
+      "any_gate_occurrence_rejected",
+      "castTerm",
+      "castTerm_colour",
+      "slotIndex",
+      "slotResultLength",
+      "slot_boundary",
+      "compose",
+      "compose_rejected_iff",
+      "concreteSystem",
+      "occurrenceIdeal",
+      "gateIdeal22",
+      "any_gate_projects_to_bottom",
+      "optionalAction",
+      "optional_rejected_iff",
+      "action_respects_rees",
+      "quotientAction",
+      "quotientAction_project",
+      "quotientAction_bottom",
+      "quotientAction_identity",
+      "quotientAction_comp",
+      "quotientAction_inverse",
+      "quotientAction_inverse_other",
+      "gate22_quotientAction_bottom",
+      "replacementAcross",
+      "compositePositions",
+      "compositeAction",
+      "compose_action",
+      "quotientSubstitute_action",
+      "identity_not_rejected",
+      "identity_survives",
+      "profileTransport",
+      "profileTransport_eq",
+      "quotientTransport"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean at sha256 8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean",
+        "sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
+      }
+    ]
+  },
+  "current_contract": "c06218b4756cba7bbae7e43987546e9a20a6a609e79bcd3482dcb45beea70b66",
+  "current_scoring": "b249aa7566f5203953c320edc835b25fc2f37f762df08feb574c8e400b9ef30a",
+  "contract_history": [
+    {
+      "sha256": "4924ad33eab01143f3ed4977971618918909581410924cf6e48fd586b0e9da2f",
+      "bytes": 3496,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+          "sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:woland:SymmetricGateQuotient",
+        "symbols": [
+          "finCast",
+          "ProfileAction",
+          "ext",
+          "identity",
+          "comp",
+          "inverse",
+          "comp_identity",
+          "identity_comp",
+          "comp_assoc",
+          "comp_inverse",
+          "inverse_comp",
+          "reindexedProfile",
+          "canonicalAction",
+          "TypedExternal",
+          "explicit_ext",
+          "act",
+          "act_tree",
+          "act_identity",
+          "act_comp",
+          "act_inverse",
+          "act_rejected_iff",
+          "graft_rejected_iff",
+          "tree_rejection_mono",
+          "forest_rejection_mono",
+          "GateFamily22",
+          "combinedBad",
+          "combinedBad_iff",
+          "any_gate_occurrence_rejected",
+          "castTerm",
+          "castTerm_colour",
+          "slotIndex",
+          "slotResultLength",
+          "slot_boundary",
+          "compose",
+          "compose_rejected_iff",
+          "concreteSystem",
+          "occurrenceIdeal",
+          "gateIdeal22",
+          "any_gate_projects_to_bottom",
+          "optionalAction",
+          "optional_rejected_iff",
+          "action_respects_rees",
+          "quotientAction",
+          "quotientAction_project",
+          "quotientAction_bottom",
+          "quotientAction_identity",
+          "quotientAction_comp",
+          "quotientAction_inverse",
+          "quotientAction_inverse_other",
+          "gate22_quotientAction_bottom",
+          "replacementAcross",
+          "compositePositions",
+          "compositeAction",
+          "compose_action",
+          "quotientSubstitute_action",
+          "identity_not_rejected",
+          "identity_survives",
+          "profileTransport",
+          "profileTransport_eq",
+          "quotientTransport",
+          "quotientTransport_project",
+          "quotientTransport_bottom",
+          "leftUnitSlot",
+          "leftUnitResult",
+          "compose_left_unit",
+          "quotient_left_unit",
+          "rightUnitResult",
+          "compose_right_unit",
+          "quotient_right_unit",
+          "nestedInnerSlot",
+          "nestedOuterSlot",
+          "nestedResult",
+          "castTerm_eq_transport",
+          "castTerm_graft",
+          "splice_transport",
+          "compose_nested",
+          "quotient_nested",
+          "DisjointSlots",
+          "first",
+          "second",
+          "afterFirst",
+          "afterSecond",
+          "resultEq",
+          "indices",
+          "different",
+          "afterFirst_index",
+          "afterSecond_index",
+          "compose_disjoint",
+          "quotient_disjoint"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean at sha256 8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+            "sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean\",\n    \"sha256\": \"8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:woland:SymmetricGateQuotient\",\n  \"symbols\": [\n    \"finCast\",\n    \"ProfileAction\",\n    \"ext\",\n    \"identity\",\n    \"comp\",\n    \"inverse\",\n    \"comp_identity\",\n    \"identity_comp\",\n    \"comp_assoc\",\n    \"comp_inverse\",\n    \"inverse_comp\",\n    \"reindexedProfile\",\n    \"canonicalAction\",\n    \"TypedExternal\",\n    \"explicit_ext\",\n    \"act\",\n    \"act_tree\",\n    \"act_identity\",\n    \"act_comp\",\n    \"act_inverse\",\n    \"act_rejected_iff\",\n    \"graft_rejected_iff\",\n    \"tree_rejection_mono\",\n    \"forest_rejection_mono\",\n    \"GateFamily22\",\n    \"combinedBad\",\n    \"combinedBad_iff\",\n    \"any_gate_occurrence_rejected\",\n    \"castTerm\",\n    \"castTerm_colour\",\n    \"slotIndex\",\n    \"slotResultLength\",\n    \"slot_boundary\",\n    \"compose\",\n    \"compose_rejected_iff\",\n    \"concreteSystem\",\n    \"occurrenceIdeal\",\n    \"gateIdeal22\",\n    \"any_gate_projects_to_bottom\",\n    \"optionalAction\",\n    \"optional_rejected_iff\",\n    \"action_respects_rees\",\n    \"quotientAction\",\n    \"quotientAction_project\",\n    \"quotientAction_bottom\",\n    \"quotientAction_identity\",\n    \"quotientAction_comp\",\n    \"quotientAction_inverse\",\n    \"quotientAction_inverse_other\",\n    \"gate22_quotientAction_bottom\",\n    \"replacementAcross\",\n    \"compositePositions\",\n    \"compositeAction\",\n    \"compose_action\",\n    \"quotientSubstitute_action\",\n    \"identity_not_rejected\",\n    \"identity_survives\",\n    \"profileTransport\",\n    \"profileTransport_eq\",\n    \"quotientTransport\",\n    \"quotientTransport_project\",\n    \"quotientTransport_bottom\",\n    \"leftUnitSlot\",\n    \"leftUnitResult\",\n    \"compose_left_unit\",\n    \"quotient_left_unit\",\n    \"rightUnitResult\",\n    \"compose_right_unit\",\n    \"quotient_right_unit\",\n    \"nestedInnerSlot\",\n    \"nestedOuterSlot\",\n    \"nestedResult\",\n    \"castTerm_eq_transport\",\n    \"castTerm_graft\",\n    \"splice_transport\",\n    \"compose_nested\",\n    \"quotient_nested\",\n    \"DisjointSlots\",\n    \"first\",\n    \"second\",\n    \"afterFirst\",\n    \"afterSecond\",\n    \"resultEq\",\n    \"indices\",\n    \"different\",\n    \"afterFirst_index\",\n    \"afterSecond_index\",\n    \"compose_disjoint\",\n    \"quotient_disjoint\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean at sha256 8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean\",\n      \"sha256\": \"8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean"
+      ]
+    },
+    {
+      "sha256": "c06218b4756cba7bbae7e43987546e9a20a6a609e79bcd3482dcb45beea70b66",
+      "bytes": 2833,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean",
+          "sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:SymmetricGateQuotient",
+        "symbols": [
+          "finCast",
+          "ProfileAction",
+          "ext",
+          "identity",
+          "comp",
+          "inverse",
+          "comp_identity",
+          "identity_comp",
+          "comp_assoc",
+          "comp_inverse",
+          "inverse_comp",
+          "reindexedProfile",
+          "canonicalAction",
+          "TypedExternal",
+          "explicit_ext",
+          "act",
+          "act_tree",
+          "act_identity",
+          "act_comp",
+          "act_inverse",
+          "act_rejected_iff",
+          "graft_rejected_iff",
+          "tree_rejection_mono",
+          "forest_rejection_mono",
+          "GateFamily22",
+          "combinedBad",
+          "combinedBad_iff",
+          "any_gate_occurrence_rejected",
+          "castTerm",
+          "castTerm_colour",
+          "slotIndex",
+          "slotResultLength",
+          "slot_boundary",
+          "compose",
+          "compose_rejected_iff",
+          "concreteSystem",
+          "occurrenceIdeal",
+          "gateIdeal22",
+          "any_gate_projects_to_bottom",
+          "optionalAction",
+          "optional_rejected_iff",
+          "action_respects_rees",
+          "quotientAction",
+          "quotientAction_project",
+          "quotientAction_bottom",
+          "quotientAction_identity",
+          "quotientAction_comp",
+          "quotientAction_inverse",
+          "quotientAction_inverse_other",
+          "gate22_quotientAction_bottom",
+          "replacementAcross",
+          "compositePositions",
+          "compositeAction",
+          "compose_action",
+          "quotientSubstitute_action",
+          "identity_not_rejected",
+          "identity_survives",
+          "profileTransport",
+          "profileTransport_eq",
+          "quotientTransport"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean at sha256 8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean",
+            "sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean\",\n    \"sha256\": \"8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:SymmetricGateQuotient\",\n  \"symbols\": [\n    \"finCast\",\n    \"ProfileAction\",\n    \"ext\",\n    \"identity\",\n    \"comp\",\n    \"inverse\",\n    \"comp_identity\",\n    \"identity_comp\",\n    \"comp_assoc\",\n    \"comp_inverse\",\n    \"inverse_comp\",\n    \"reindexedProfile\",\n    \"canonicalAction\",\n    \"TypedExternal\",\n    \"explicit_ext\",\n    \"act\",\n    \"act_tree\",\n    \"act_identity\",\n    \"act_comp\",\n    \"act_inverse\",\n    \"act_rejected_iff\",\n    \"graft_rejected_iff\",\n    \"tree_rejection_mono\",\n    \"forest_rejection_mono\",\n    \"GateFamily22\",\n    \"combinedBad\",\n    \"combinedBad_iff\",\n    \"any_gate_occurrence_rejected\",\n    \"castTerm\",\n    \"castTerm_colour\",\n    \"slotIndex\",\n    \"slotResultLength\",\n    \"slot_boundary\",\n    \"compose\",\n    \"compose_rejected_iff\",\n    \"concreteSystem\",\n    \"occurrenceIdeal\",\n    \"gateIdeal22\",\n    \"any_gate_projects_to_bottom\",\n    \"optionalAction\",\n    \"optional_rejected_iff\",\n    \"action_respects_rees\",\n    \"quotientAction\",\n    \"quotientAction_project\",\n    \"quotientAction_bottom\",\n    \"quotientAction_identity\",\n    \"quotientAction_comp\",\n    \"quotientAction_inverse\",\n    \"quotientAction_inverse_other\",\n    \"gate22_quotientAction_bottom\",\n    \"replacementAcross\",\n    \"compositePositions\",\n    \"compositeAction\",\n    \"compose_action\",\n    \"quotientSubstitute_action\",\n    \"identity_not_rejected\",\n    \"identity_survives\",\n    \"profileTransport\",\n    \"profileTransport_eq\",\n    \"quotientTransport\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean at sha256 8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean\",\n      \"sha256\": \"8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "e3241ef1b2f5f4bda0ddc8a40d39889e2b61249b1a29f699f6f55a6e95654377",
+      "bytes": 1360,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+          "sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1044,
+          "size_bytes": 56233,
+          "theorem_count": 58,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 89
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+            "sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean\",\n    \"sha256\": \"8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1044,\n    \"size_bytes\": 56233,\n    \"theorem_count\": 58,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 89\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean\",\n      \"sha256\": \"8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean"
+      ]
+    },
+    {
+      "sha256": "b249aa7566f5203953c320edc835b25fc2f37f762df08feb574c8e400b9ef30a",
+      "bytes": 1354,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean",
+          "sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1044,
+          "size_bytes": 56233,
+          "theorem_count": 58,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 89
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean",
+            "sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean\",\n    \"sha256\": \"8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1044,\n    \"size_bytes\": 56233,\n    \"theorem_count\": 58,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 89\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean\",\n      \"sha256\": \"8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SymmetricGateQuotient.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/number_theory/src/real_embedding.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/number_theory/src/real_embedding.rs",
+      "sha256": "f5e36b97ef6d7a5b3fb9de74198b46e9b034880e3b1322dc6f14f68d6d92cf9e"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/number_theory/src/real_embedding.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:number_theory:src:real_embedding",
+    "evidence": [
+      {
+        "path": "code/rust/src/number_theory/src/real_embedding.rs",
+        "sha256": "f5e36b97ef6d7a5b3fb9de74198b46e9b034880e3b1322dc6f14f68d6d92cf9e"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Exact sign and order of real elements of `Q(zeta_n)` under each real embedding, with no floating point and no transcendental enclosure. The real subfield is `Q(t)` with `t = zeta + zeta^{-1} = 2 cos(2 pi / n)`, whose minimal polynomial `Psi_n` (computed from `Phi_n` by [`crate::cyclotomic_field::min",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_REFINEMENTS",
+      "EmbeddingError",
+      "RealEmbeddings",
+      "real_embeddings"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1397,
+      "original_paths": [
+        "code/rust/src/number_theory/src/real_embedding.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/real_embedding.rs\",\n    \"sha256\": \"f5e36b97ef6d7a5b3fb9de74198b46e9b034880e3b1322dc6f14f68d6d92cf9e\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/number_theory/src/real_embedding.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:number_theory:src:real_embedding\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact sign and order of real elements of `Q(zeta_n)` under each real embedding, with no floating point and no transcendental enclosure. The real subfield is `Q(t)` with `t = zeta + zeta^{-1} = 2 cos(2 pi / n)`, whose minimal polynomial `Psi_n` (computed from `Phi_n` by [`crate::cyclotomic_field::min\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_REFINEMENTS\",\n    \"EmbeddingError\",\n    \"RealEmbeddings\",\n    \"real_embeddings\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/real_embedding.rs\",\n      \"sha256\": \"f5e36b97ef6d7a5b3fb9de74198b46e9b034880e3b1322dc6f14f68d6d92cf9e\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/real_embedding.rs",
+          "sha256": "f5e36b97ef6d7a5b3fb9de74198b46e9b034880e3b1322dc6f14f68d6d92cf9e"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/number_theory/src/real_embedding.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:number_theory:src:real_embedding",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/real_embedding.rs",
+            "sha256": "f5e36b97ef6d7a5b3fb9de74198b46e9b034880e3b1322dc6f14f68d6d92cf9e"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact sign and order of real elements of `Q(zeta_n)` under each real embedding, with no floating point and no transcendental enclosure. The real subfield is `Q(t)` with `t = zeta + zeta^{-1} = 2 cos(2 pi / n)`, whose minimal polynomial `Psi_n` (computed from `Phi_n` by [`crate::cyclotomic_field::min",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_REFINEMENTS",
+          "EmbeddingError",
+          "RealEmbeddings",
+          "real_embeddings"
+        ]
+      },
+      "sha256": "a5d5db9a3f488873ca832a43f4458d59b25fd1fe0f9f7a251ad0a8697b038eaf"
+    }
+  ],
+  "current_contract": "a5d5db9a3f488873ca832a43f4458d59b25fd1fe0f9f7a251ad0a8697b038eaf",
+  "current_scoring": "608262c6054e8f2abbc801024ce49376c23297d39522795dc7dc667c978db53f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1636,
+      "original_paths": [
+        "code/rust/src/number_theory/src/real_embedding.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/real_embedding.rs\",\n    \"sha256\": \"f5e36b97ef6d7a5b3fb9de74198b46e9b034880e3b1322dc6f14f68d6d92cf9e\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=21, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=11, cognitive_upper_bound=29, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/real_embedding.rs\",\n      \"sha256\": \"f5e36b97ef6d7a5b3fb9de74198b46e9b034880e3b1322dc6f14f68d6d92cf9e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=787, methods=45, public_symbols=4).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 29,\n    \"file_max_ccn\": 11,\n    \"file_nloc\": 787,\n    \"max_nesting\": 3,\n    \"own_tests\": 21,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/real_embedding.rs",
+          "sha256": "f5e36b97ef6d7a5b3fb9de74198b46e9b034880e3b1322dc6f14f68d6d92cf9e"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=21, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=11, cognitive_upper_bound=29, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/real_embedding.rs",
+            "sha256": "f5e36b97ef6d7a5b3fb9de74198b46e9b034880e3b1322dc6f14f68d6d92cf9e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=787, methods=45, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 29,
+          "file_max_ccn": 11,
+          "file_nloc": 787,
+          "max_nesting": 3,
+          "own_tests": 21
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "608262c6054e8f2abbc801024ce49376c23297d39522795dc7dc667c978db53f"
+    }
+  ]
+}

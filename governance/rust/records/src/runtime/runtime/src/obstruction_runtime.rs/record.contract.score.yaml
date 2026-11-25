@@ -1,0 +1,161 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
+      "sha256": "0ecc013e8bb22c97254cd14120ea6e556b3bc8455a5340b8570a469c18a8517c"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/runtime/src/obstruction_runtime.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:runtime:src:obstruction_runtime",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
+        "sha256": "0ecc013e8bb22c97254cd14120ea6e556b3bc8455a5340b8570a469c18a8517c"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Obstruction-guided runtime contracts. This module is intentionally small and reviewable. It turns the research backlog for an obstruction runtime into executable Rust contracts: generators propose candidates, functionals compute metrics, evaluators issue verdicts, and the runtime records an auditabl",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError_168f3f50",
+      "BoundaryResult_168f3f50",
+      "ObstructionFunctional",
+      "ObstructionEvaluator",
+      "DefaultObstructionEvaluator",
+      "OperatorId",
+      "Provenance",
+      "Candidate",
+      "CandidateGenerator",
+      "EvaluatedCandidate",
+      "RuntimeStep",
+      "CandidateSelector",
+      "BestScoreSelector",
+      "ObstructionRuntime"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1688,
+      "original_paths": [
+        "code/rust/src/runtime/runtime/src/obstruction_runtime.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/runtime/src/obstruction_runtime.rs\",\n    \"sha256\": \"0ecc013e8bb22c97254cd14120ea6e556b3bc8455a5340b8570a469c18a8517c\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/runtime/src/obstruction_runtime.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:runtime:src:obstruction_runtime\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Obstruction-guided runtime contracts. This module is intentionally small and reviewable. It turns the research backlog for an obstruction runtime into executable Rust contracts: generators propose candidates, functionals compute metrics, evaluators issue verdicts, and the runtime records an auditabl\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryError_168f3f50\",\n    \"BoundaryResult_168f3f50\",\n    \"ObstructionFunctional\",\n    \"ObstructionEvaluator\",\n    \"DefaultObstructionEvaluator\",\n    \"OperatorId\",\n    \"Provenance\",\n    \"Candidate\",\n    \"CandidateGenerator\",\n    \"EvaluatedCandidate\",\n    \"RuntimeStep\",\n    \"CandidateSelector\",\n    \"BestScoreSelector\",\n    \"ObstructionRuntime\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/runtime/src/obstruction_runtime.rs\",\n      \"sha256\": \"0ecc013e8bb22c97254cd14120ea6e556b3bc8455a5340b8570a469c18a8517c\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
+          "sha256": "0ecc013e8bb22c97254cd14120ea6e556b3bc8455a5340b8570a469c18a8517c"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/runtime/src/obstruction_runtime.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:runtime:src:obstruction_runtime",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
+            "sha256": "0ecc013e8bb22c97254cd14120ea6e556b3bc8455a5340b8570a469c18a8517c"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Obstruction-guided runtime contracts. This module is intentionally small and reviewable. It turns the research backlog for an obstruction runtime into executable Rust contracts: generators propose candidates, functionals compute metrics, evaluators issue verdicts, and the runtime records an auditabl",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError_168f3f50",
+          "BoundaryResult_168f3f50",
+          "ObstructionFunctional",
+          "ObstructionEvaluator",
+          "DefaultObstructionEvaluator",
+          "OperatorId",
+          "Provenance",
+          "Candidate",
+          "CandidateGenerator",
+          "EvaluatedCandidate",
+          "RuntimeStep",
+          "CandidateSelector",
+          "BestScoreSelector",
+          "ObstructionRuntime"
+        ]
+      },
+      "sha256": "2e116bd234da3724282b9ac859ea8554a485be74643d379d62f97a69a6d1f5d5"
+    }
+  ],
+  "current_contract": "2e116bd234da3724282b9ac859ea8554a485be74643d379d62f97a69a6d1f5d5",
+  "current_scoring": "867dba67ba88607c1070330976f8511c3767cd096a1575eae43728b99fbc8132",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1643,
+      "original_paths": [
+        "code/rust/src/runtime/runtime/src/obstruction_runtime.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/runtime/src/obstruction_runtime.rs\",\n    \"sha256\": \"0ecc013e8bb22c97254cd14120ea6e556b3bc8455a5340b8570a469c18a8517c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Floating-point types used without formal numerical error-bound verification.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=9, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=24, max_nesting=2 -> C.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/runtime/src/obstruction_runtime.rs\",\n      \"sha256\": \"0ecc013e8bb22c97254cd14120ea6e556b3bc8455a5340b8570a469c18a8517c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=606, methods=38, public_symbols=14).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 24,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 606,\n    \"max_nesting\": 2,\n    \"own_tests\": 9,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
+          "sha256": "0ecc013e8bb22c97254cd14120ea6e556b3bc8455a5340b8570a469c18a8517c"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Floating-point types used without formal numerical error-bound verification.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=9, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=24, max_nesting=2 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
+            "sha256": "0ecc013e8bb22c97254cd14120ea6e556b3bc8455a5340b8570a469c18a8517c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=606, methods=38, public_symbols=14).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 24,
+          "file_max_ccn": 10,
+          "file_nloc": 606,
+          "max_nesting": 2,
+          "own_tests": 9
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "867dba67ba88607c1070330976f8511c3767cd096a1575eae43728b99fbc8132"
+    }
+  ]
+}

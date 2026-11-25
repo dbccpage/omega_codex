@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/ObserverResolution.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/ObserverResolution.lean",
+      "sha256": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/ObserverResolution.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/ObserverResolution.lean",
+        "sha256": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/ObserverResolution.lean (762 lines, 27218 bytes): 55 theorems/lemmas, 26 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "bool_eq_of_iff",
+      "View",
+      "sepB",
+      "Evaluator",
+      "verdictB",
+      "sigList",
+      "SigEq",
+      "sigEq_iff_sigList",
+      "pick",
+      "pick_cons",
+      "pick_mem",
+      "pick_holds",
+      "pick_some_of_mem",
+      "pQ",
+      "pQ_spec",
+      "pQ_exact",
+      "memB",
+      "memB_cons",
+      "memB_iff",
+      "dedupL",
+      "dedupL_cons",
+      "classCount",
+      "encode",
+      "encode_lt",
+      "encode_inj",
+      "Presentation",
+      "viewQ",
+      "questions",
+      "viewQ_eq_iff",
+      "sepB_eq_false_iff",
+      "verdictB_eq_false_iff",
+      "verdictB_false_iff_sigEq",
+      "Sharp",
+      "sigList_questions_length",
+      "sigList_questions_bounded",
+      "sigCode",
+      "sigCode_lt",
+      "verdict_false_of_sigCode_eq",
+      "nodup_head",
+      "nodup_tail",
+      "length_filter_split",
+      "filter_eq_nil_of_none",
+      "filter_nodup",
+      "nodup_filter_eq_le_one",
+      "nodup_length_le",
+      "upto",
+      "upto_length",
+      "upto_mem",
+      "map_nodup_of_inj",
+      "pigeonhole",
+      "resolution_ceiling",
+      "not_sharp_of_many_fibers",
+      "bitView",
+      "bitObserver",
+      "mem_bitView",
+      "bitObserver_kernel",
+      "bitObserver_sharp",
+      "posOf",
+      "posOf_cons",
+      "posOf_lt",
+      "posOf_inj",
+      "mem_dedupL",
+      "classList",
+      "sigList_single"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2255,
+      "original_paths": [
+        "lean4/Reasoning/ObserverResolution.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/ObserverResolution.lean\",\n    \"sha256\": \"3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/ObserverResolution.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/ObserverResolution.lean\",\n      \"sha256\": \"3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/ObserverResolution.lean (762 lines, 27218 bytes): 55 theorems/lemmas, 26 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"bool_eq_of_iff\",\n    \"View\",\n    \"sepB\",\n    \"Evaluator\",\n    \"verdictB\",\n    \"sigList\",\n    \"SigEq\",\n    \"sigEq_iff_sigList\",\n    \"pick\",\n    \"pick_cons\",\n    \"pick_mem\",\n    \"pick_holds\",\n    \"pick_some_of_mem\",\n    \"pQ\",\n    \"pQ_spec\",\n    \"pQ_exact\",\n    \"memB\",\n    \"memB_cons\",\n    \"memB_iff\",\n    \"dedupL\",\n    \"dedupL_cons\",\n    \"classCount\",\n    \"encode\",\n    \"encode_lt\",\n    \"encode_inj\",\n    \"Presentation\",\n    \"viewQ\",\n    \"questions\",\n    \"viewQ_eq_iff\",\n    \"sepB_eq_false_iff\",\n    \"verdictB_eq_false_iff\",\n    \"verdictB_false_iff_sigEq\",\n    \"Sharp\",\n    \"sigList_questions_length\",\n    \"sigList_questions_bounded\",\n    \"sigCode\",\n    \"sigCode_lt\",\n    \"verdict_false_of_sigCode_eq\",\n    \"nodup_head\",\n    \"nodup_tail\",\n    \"length_filter_split\",\n    \"filter_eq_nil_of_none\",\n    \"filter_nodup\",\n    \"nodup_filter_eq_le_one\",\n    \"nodup_length_le\",\n    \"upto\",\n    \"upto_length\",\n    \"upto_mem\",\n    \"map_nodup_of_inj\",\n    \"pigeonhole\",\n    \"resolution_ceiling\",\n    \"not_sharp_of_many_fibers\",\n    \"bitView\",\n    \"bitObserver\",\n    \"mem_bitView\",\n    \"bitObserver_kernel\",\n    \"bitObserver_sharp\",\n    \"posOf\",\n    \"posOf_cons\",\n    \"posOf_lt\",\n    \"posOf_inj\",\n    \"mem_dedupL\",\n    \"classList\",\n    \"sigList_single\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/ObserverResolution.lean",
+          "sha256": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/ObserverResolution.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/ObserverResolution.lean",
+            "sha256": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/ObserverResolution.lean (762 lines, 27218 bytes): 55 theorems/lemmas, 26 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "bool_eq_of_iff",
+          "View",
+          "sepB",
+          "Evaluator",
+          "verdictB",
+          "sigList",
+          "SigEq",
+          "sigEq_iff_sigList",
+          "pick",
+          "pick_cons",
+          "pick_mem",
+          "pick_holds",
+          "pick_some_of_mem",
+          "pQ",
+          "pQ_spec",
+          "pQ_exact",
+          "memB",
+          "memB_cons",
+          "memB_iff",
+          "dedupL",
+          "dedupL_cons",
+          "classCount",
+          "encode",
+          "encode_lt",
+          "encode_inj",
+          "Presentation",
+          "viewQ",
+          "questions",
+          "viewQ_eq_iff",
+          "sepB_eq_false_iff",
+          "verdictB_eq_false_iff",
+          "verdictB_false_iff_sigEq",
+          "Sharp",
+          "sigList_questions_length",
+          "sigList_questions_bounded",
+          "sigCode",
+          "sigCode_lt",
+          "verdict_false_of_sigCode_eq",
+          "nodup_head",
+          "nodup_tail",
+          "length_filter_split",
+          "filter_eq_nil_of_none",
+          "filter_nodup",
+          "nodup_filter_eq_le_one",
+          "nodup_length_le",
+          "upto",
+          "upto_length",
+          "upto_mem",
+          "map_nodup_of_inj",
+          "pigeonhole",
+          "resolution_ceiling",
+          "not_sharp_of_many_fibers",
+          "bitView",
+          "bitObserver",
+          "mem_bitView",
+          "bitObserver_kernel",
+          "bitObserver_sharp",
+          "posOf",
+          "posOf_cons",
+          "posOf_lt",
+          "posOf_inj",
+          "mem_dedupL",
+          "classList",
+          "sigList_single"
+        ]
+      },
+      "sha256": "857938ef6cf2062034004c59fed46afe52809d6ba6c42202bab54d1e3f291bb6"
+    }
+  ],
+  "current_contract": "857938ef6cf2062034004c59fed46afe52809d6ba6c42202bab54d1e3f291bb6",
+  "current_scoring": "b5e09963c2c6358a10a287028b4f61f4c009ce746cb2db78a72a20349ce4bce2",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1018,
+      "original_paths": [
+        "lean4/Reasoning/ObserverResolution.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/ObserverResolution.lean\",\n    \"sha256\": \"3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/ObserverResolution.lean\",\n      \"sha256\": \"3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 26,\n    \"line_count\": 762,\n    \"size_bytes\": 27218,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 55\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/ObserverResolution.lean",
+          "sha256": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/ObserverResolution.lean",
+            "sha256": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 26,
+          "line_count": 762,
+          "size_bytes": 27218,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 55
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "b5e09963c2c6358a10a287028b4f61f4c009ce746cb2db78a72a20349ce4bce2"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g05/src/drop_one_imports.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g05/src/drop_one_imports.rs",
+      "sha256": "449b43972d4f39d552db535f76ea4d9bfc3f69211ff60f5278d418dcd5097d7c"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g05/src/drop_one_imports.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Exact checks for the drop-one witnesses of the quantum imports: the QM-207..211 proxy matrix, the substantive import-bundle witnesses, a noisy-Born pairing rival and the integer census of square roots of -I. Every figure is FINITE_COMPUTATI",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "gauss",
+      "mat",
+      "is_psd",
+      "quad",
+      "Readout",
+      "Model",
+      "model_scalars",
+      "p207_phase_fiber",
+      "p208_sorkin_quadratic",
+      "p209_noncommuting",
+      "p210_psd_state",
+      "p211_unitary_clock",
+      "Predicate",
+      "PREDICATES",
+      "born",
+      "quartic",
+      "pauli_z4",
+      "proxy_models",
+      "admission_matrix",
+      "check_proxy_matrix",
+      "SideValues",
+      "proxy_side_values",
+      "BundleWitnesses",
+      "bundle_witnesses",
+      "herm_coords",
+      "Channel",
+      "kraus_channel",
+      "hadamard_symmetric_noise",
+      "complex_states",
+      "complex_effects"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1758,
+      "original_paths": [
+        "code/rust/src/checks/checks_g05/src/drop_one_imports.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g05/src/drop_one_imports.rs\",\n    \"sha256\": \"449b43972d4f39d552db535f76ea4d9bfc3f69211ff60f5278d418dcd5097d7c\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g05/src/drop_one_imports.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact checks for the drop-one witnesses of the quantum imports: the QM-207..211 proxy matrix, the substantive import-bundle witnesses, a noisy-Born pairing rival and the integer census of square roots of -I. Every figure is FINITE_COMPUTATI\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"gauss\",\n    \"mat\",\n    \"is_psd\",\n    \"quad\",\n    \"Readout\",\n    \"Model\",\n    \"model_scalars\",\n    \"p207_phase_fiber\",\n    \"p208_sorkin_quadratic\",\n    \"p209_noncommuting\",\n    \"p210_psd_state\",\n    \"p211_unitary_clock\",\n    \"Predicate\",\n    \"PREDICATES\",\n    \"born\",\n    \"quartic\",\n    \"pauli_z4\",\n    \"proxy_models\",\n    \"admission_matrix\",\n    \"check_proxy_matrix\",\n    \"SideValues\",\n    \"proxy_side_values\",\n    \"BundleWitnesses\",\n    \"bundle_witnesses\",\n    \"herm_coords\",\n    \"Channel\",\n    \"kraus_channel\",\n    \"hadamard_symmetric_noise\",\n    \"complex_states\",\n    \"complex_effects\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g05/src/drop_one_imports.rs",
+          "sha256": "449b43972d4f39d552db535f76ea4d9bfc3f69211ff60f5278d418dcd5097d7c"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g05/src/drop_one_imports.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact checks for the drop-one witnesses of the quantum imports: the QM-207..211 proxy matrix, the substantive import-bundle witnesses, a noisy-Born pairing rival and the integer census of square roots of -I. Every figure is FINITE_COMPUTATI",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "gauss",
+          "mat",
+          "is_psd",
+          "quad",
+          "Readout",
+          "Model",
+          "model_scalars",
+          "p207_phase_fiber",
+          "p208_sorkin_quadratic",
+          "p209_noncommuting",
+          "p210_psd_state",
+          "p211_unitary_clock",
+          "Predicate",
+          "PREDICATES",
+          "born",
+          "quartic",
+          "pauli_z4",
+          "proxy_models",
+          "admission_matrix",
+          "check_proxy_matrix",
+          "SideValues",
+          "proxy_side_values",
+          "BundleWitnesses",
+          "bundle_witnesses",
+          "herm_coords",
+          "Channel",
+          "kraus_channel",
+          "hadamard_symmetric_noise",
+          "complex_states",
+          "complex_effects"
+        ]
+      },
+      "sha256": "73a7d50bc247d800df2efe922aa7d60c80b4fcfed9b63d294789f61e5dd9c421"
+    }
+  ],
+  "current_contract": "73a7d50bc247d800df2efe922aa7d60c80b4fcfed9b63d294789f61e5dd9c421",
+  "current_scoring": "db1759f28e313ed73f512e241fc299f2d8719538cbd2e970c7579da65d5a5081",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1829,
+      "original_paths": [
+        "code/rust/src/checks/checks_g05/src/drop_one_imports.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g05/src/drop_one_imports.rs\",\n    \"sha256\": \"449b43972d4f39d552db535f76ea4d9bfc3f69211ff60f5278d418dcd5097d7c\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=0, attributed_external_tests=18; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=23, cognitive_upper_bound=105, max_nesting=5\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g05/src/drop_one_imports.rs\",\n      \"sha256\": \"449b43972d4f39d552db535f76ea4d9bfc3f69211ff60f5278d418dcd5097d7c\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g05/tests/test_drop_one_imports.rs\",\n      \"sha256\": \"ef2d516034f8be34aae825ee0ea0689a77158e655c498883e52441c78fab059b\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g05/tests/test_no_cloning_storage.rs\",\n      \"sha256\": \"a1fa206be86f6594d11cbc1e3c4098af6e86aecc2b425b121397feb8c76903ea\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 105,\n    \"file_max_ccn\": 23,\n    \"file_nloc\": 615,\n    \"max_nesting\": 5,\n    \"tests_attributed_external\": 18,\n    \"tests_own\": 0,\n    \"tests_total\": 18\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g05/src/drop_one_imports.rs",
+          "sha256": "449b43972d4f39d552db535f76ea4d9bfc3f69211ff60f5278d418dcd5097d7c"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=0, attributed_external_tests=18; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=23, cognitive_upper_bound=105, max_nesting=5"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g05/src/drop_one_imports.rs",
+            "sha256": "449b43972d4f39d552db535f76ea4d9bfc3f69211ff60f5278d418dcd5097d7c"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g05/tests/test_drop_one_imports.rs",
+            "sha256": "ef2d516034f8be34aae825ee0ea0689a77158e655c498883e52441c78fab059b"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g05/tests/test_no_cloning_storage.rs",
+            "sha256": "a1fa206be86f6594d11cbc1e3c4098af6e86aecc2b425b121397feb8c76903ea"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 105,
+          "file_max_ccn": 23,
+          "file_nloc": 615,
+          "max_nesting": 5,
+          "tests_attributed_external": 18,
+          "tests_own": 0,
+          "tests_total": 18
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "db1759f28e313ed73f512e241fc299f2d8719538cbd2e970c7579da65d5a5081"
+    }
+  ]
+}

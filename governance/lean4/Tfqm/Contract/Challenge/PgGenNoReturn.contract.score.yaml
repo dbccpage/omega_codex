@@ -1,0 +1,210 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean",
+      "sha256": "27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgGenNoReturn",
+    "symbols": [
+      "contract.pg_gen_no_return."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean at sha256 27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean",
+        "sha256": "27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "4ffa50a8816f698909ade4c2d3a43aafe2e31457318762e41e66beb62b99b131",
+      "bytes": 1685,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pg_gen_no_return.lean",
+          "sha256": "27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/pg_gen_no_return",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pg_gen_no_return.«SecondRun.Run.no_return»",
+          "contract.pg_gen_no_return.«SecondRun.Run.cycle_regime_const»",
+          "contract.pg_gen_no_return.«SecondRun.Run.ereplay_elems_lt_of_ne»",
+          "contract.pg_gen_no_return.«GenesisNoReturn.source_array»",
+          "contract.pg_gen_no_return.«GenesisNoReturn.array_source»",
+          "contract.pg_gen_no_return.«GenesisNoReturn.engine_step_commutes»",
+          "contract.pg_gen_no_return.«GenesisNoReturn.engine_replay_exact»",
+          "contract.pg_gen_no_return.«GenesisNoReturn.engine_replay_failure_exact»",
+          "contract.pg_gen_no_return.«GenesisNoReturn.cumulative_potential»",
+          "contract.pg_gen_no_return.«GenesisNoReturn.strict_potential»",
+          "contract.pg_gen_no_return.«GenesisNoReturn.no_return»",
+          "contract.pg_gen_no_return.«GenesisNoReturn.cycle_regime_const»",
+          "contract.pg_gen_no_return.«GenesisNoReturn.two_switches_return»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pg_gen_no_return.lean\",\n    \"sha256\": \"27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/pg_gen_no_return\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pg_gen_no_return.«SecondRun.Run.no_return»\",\n    \"contract.pg_gen_no_return.«SecondRun.Run.cycle_regime_const»\",\n    \"contract.pg_gen_no_return.«SecondRun.Run.ereplay_elems_lt_of_ne»\",\n    \"contract.pg_gen_no_return.«GenesisNoReturn.source_array»\",\n    \"contract.pg_gen_no_return.«GenesisNoReturn.array_source»\",\n    \"contract.pg_gen_no_return.«GenesisNoReturn.engine_step_commutes»\",\n    \"contract.pg_gen_no_return.«GenesisNoReturn.engine_replay_exact»\",\n    \"contract.pg_gen_no_return.«GenesisNoReturn.engine_replay_failure_exact»\",\n    \"contract.pg_gen_no_return.«GenesisNoReturn.cumulative_potential»\",\n    \"contract.pg_gen_no_return.«GenesisNoReturn.strict_potential»\",\n    \"contract.pg_gen_no_return.«GenesisNoReturn.no_return»\",\n    \"contract.pg_gen_no_return.«GenesisNoReturn.cycle_regime_const»\",\n    \"contract.pg_gen_no_return.«GenesisNoReturn.two_switches_return»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pg_gen_no_return.lean"
+      ]
+    },
+    {
+      "sha256": "432b495d52edc4c11f63d6b8c8a4ab62e56c24e54d8bb41390420ad7b2870748",
+      "bytes": 1137,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean",
+          "sha256": "27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgGenNoReturn",
+        "symbols": [
+          "contract.pg_gen_no_return."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean at sha256 27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean",
+            "sha256": "27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean\",\n    \"sha256\": \"27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:PgGenNoReturn\",\n  \"symbols\": [\n    \"contract.pg_gen_no_return.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean at sha256 27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean\",\n      \"sha256\": \"27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean"
+      ]
+    }
+  ],
+  "current_contract": "432b495d52edc4c11f63d6b8c8a4ab62e56c24e54d8bb41390420ad7b2870748",
+  "current_scoring": "91baf5f10746a5b99454dad1e01d17d6ba4c6923135e4e8aa6ede9cb1ee888f0",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "132304dda12de4aa9ed3d0299c92face445ae5ee11b9c2af17c6ccb98c04d5b8",
+      "bytes": 853,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pg_gen_no_return.lean",
+          "sha256": "27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 89,
+          "size_bytes": 4466,
+          "sorry_count": 13,
+          "theorem_count": 13
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pg_gen_no_return.lean\",\n    \"sha256\": \"27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 89,\n    \"size_bytes\": 4466,\n    \"sorry_count\": 13,\n    \"theorem_count\": 13\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pg_gen_no_return.lean"
+      ]
+    },
+    {
+      "sha256": "91baf5f10746a5b99454dad1e01d17d6ba4c6923135e4e8aa6ede9cb1ee888f0",
+      "bytes": 1204,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean",
+          "sha256": "27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L3E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 89,
+          "size_bytes": 4466,
+          "theorem_count": 13,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean",
+            "sha256": "27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean\",\n    \"sha256\": \"27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 89,\n    \"size_bytes\": 4466,\n    \"theorem_count\": 13,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean\",\n      \"sha256\": \"27866ff20075d68d21304e5992bfcc1530183f1d5c8a091b32eb1a5e095cfe23\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgGenNoReturn.lean"
+      ]
+    }
+  ]
+}

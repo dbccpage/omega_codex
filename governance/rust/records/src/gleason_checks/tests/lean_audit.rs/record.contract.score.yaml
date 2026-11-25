@@ -38,11 +38,11 @@
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
     "purpose": "The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed.",
+    "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment.",
     "role": "Integration tests",
     "schema_id": "tfqm.source-contract.v1",
     "source_sha256": "dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6",
-    "subject": "code/rust/src/gleason_checks/tests/lean_audit.rs",
-    "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment."
+    "subject": "code/rust/src/gleason_checks/tests/lean_audit.rs"
   },
   "contract_history": [
     {
@@ -185,11 +185,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "The Gleason Lean audit keeps Unicode identifiers, follows scopes, and fails closed.",
+        "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment.",
         "role": "Integration tests",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "dbd1ddabd51883e08c4cc8c64e687ee143d81799af54bc1aee9dffe3838a25d6",
-        "subject": "code/rust/src/gleason_checks/tests/lean_audit.rs",
-        "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment."
+        "subject": "code/rust/src/gleason_checks/tests/lean_audit.rs"
       },
       "sha256": "8fc435687d9274be033025e30ce08372bca838f20113bb0da33723f40dab9c51"
     }
@@ -388,15 +388,15 @@
           "Lean text checks are string checks on source files; they do not replay the Lean kernel.",
           "The Lean audit was checked against synthetic Lean output; this change ran no real lake build or #print axioms pass."
         ],
+        "previous_assessment_sha256": "a05ce16cbcc33494cece09443c66f12e80616e08e046b091d15913e90f0b80a3",
         "profile": "Exact",
+        "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment.",
         "rubric": {
           "path": "SCORING.md",
           "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
         },
         "schema_version": "2.0.0",
-        "score_token": "L4D",
-        "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment.",
-        "previous_assessment_sha256": "a05ce16cbcc33494cece09443c66f12e80616e08e046b091d15913e90f0b80a3"
+        "score_token": "L4D"
       },
       "sha256": "7c8b3fe6ff05ef02f40ad684f78f2c2de643dd29aac95130c1ad8512eb67de0b"
     }

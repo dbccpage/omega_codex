@@ -1,0 +1,405 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean",
+      "sha256": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:UseOnceTerms",
+    "symbols": [
+      "Tm",
+      "Ty",
+      "St",
+      "kindOf",
+      "bump",
+      "countOf",
+      "consume",
+      "kindNat",
+      "walk",
+      "start",
+      "inScope",
+      "atMostOnce",
+      "atLeastOnce",
+      "copyKinds",
+      "typeExact",
+      "ctx_pos",
+      "cp_pos",
+      "tm_pos",
+      "ty_pos",
+      "ctx_own_neg",
+      "cp_own_neg",
+      "tm_own_neg",
+      "ty_own_neg",
+      "ctx_near_unused",
+      "cp_near_unused",
+      "tm_near_unused",
+      "ty_near_unused",
+      "ctx_near_type",
+      "cp_near_type",
+      "tm_near_type",
+      "ty_near_type",
+      "ctx_near_twice",
+      "cp_near_twice",
+      "tm_near_twice",
+      "ty_near_twice",
+      "ctx_near_unbound",
+      "cp_near_unbound",
+      "tm_near_unbound",
+      "ty_near_unbound",
+      "ctx_mut",
+      "cp_mut",
+      "tm_mut",
+      "ty_mut",
+      "pos_in_scope",
+      "pos_at_most_once",
+      "pos_at_least_once",
+      "pos_copy_kinds",
+      "pos_type_exact",
+      "own_neg_in_scope",
+      "own_neg_at_most_once",
+      "own_neg_at_least_once",
+      "own_neg_copy_kinds",
+      "own_neg_type_exact",
+      "near_unused_in_scope",
+      "near_unused_at_most_once",
+      "near_unused_at_least_once",
+      "near_unused_copy_kinds",
+      "near_unused_type_exact",
+      "near_type_in_scope",
+      "near_type_at_most_once"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean at sha256 59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean",
+        "sha256": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766"
+      }
+    ]
+  },
+  "current_contract": "bafd7d8d8a63f80067fa0043b64ac6e729a75033505a752c84b51dfed6d75399",
+  "current_scoring": "9628db1a4f08c80c269d1b26e444310c2b36c6ea3a76ce5c6e56fd238bd845a2",
+  "contract_history": [
+    {
+      "sha256": "108e55f13998aef6d32f1f622fbf7682fd66a380f48b60af01c736a5de339856",
+      "bytes": 3155,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean",
+          "sha256": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:level_engine:UseOnceTerms",
+        "symbols": [
+          "Tm",
+          "Ty",
+          "St",
+          "kindOf",
+          "bump",
+          "countOf",
+          "consume",
+          "kindNat",
+          "walk",
+          "start",
+          "inScope",
+          "atMostOnce",
+          "atLeastOnce",
+          "copyKinds",
+          "typeExact",
+          "ctx_pos",
+          "cp_pos",
+          "tm_pos",
+          "ty_pos",
+          "ctx_own_neg",
+          "cp_own_neg",
+          "tm_own_neg",
+          "ty_own_neg",
+          "ctx_near_unused",
+          "cp_near_unused",
+          "tm_near_unused",
+          "ty_near_unused",
+          "ctx_near_type",
+          "cp_near_type",
+          "tm_near_type",
+          "ty_near_type",
+          "ctx_near_twice",
+          "cp_near_twice",
+          "tm_near_twice",
+          "ty_near_twice",
+          "ctx_near_unbound",
+          "cp_near_unbound",
+          "tm_near_unbound",
+          "ty_near_unbound",
+          "ctx_mut",
+          "cp_mut",
+          "tm_mut",
+          "ty_mut",
+          "pos_in_scope",
+          "pos_at_most_once",
+          "pos_at_least_once",
+          "pos_copy_kinds",
+          "pos_type_exact",
+          "own_neg_in_scope",
+          "own_neg_at_most_once",
+          "own_neg_at_least_once",
+          "own_neg_copy_kinds",
+          "own_neg_type_exact",
+          "near_unused_in_scope",
+          "near_unused_at_most_once",
+          "near_unused_at_least_once",
+          "near_unused_copy_kinds",
+          "near_unused_type_exact",
+          "near_type_in_scope",
+          "near_type_at_most_once",
+          "near_type_at_least_once",
+          "near_type_copy_kinds",
+          "near_type_type_exact",
+          "near_twice_in_scope",
+          "near_twice_at_most_once",
+          "near_twice_at_least_once",
+          "near_twice_copy_kinds",
+          "near_twice_type_exact",
+          "near_unbound_in_scope",
+          "near_unbound_at_most_once",
+          "near_unbound_at_least_once",
+          "near_unbound_copy_kinds",
+          "near_unbound_type_exact",
+          "mut_in_scope",
+          "mut_at_most_once",
+          "mut_at_least_once",
+          "mut_copy_kinds",
+          "mut_type_exact"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean at sha256 59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean",
+            "sha256": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean\",\n    \"sha256\": \"59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:level_engine:UseOnceTerms\",\n  \"symbols\": [\n    \"Tm\",\n    \"Ty\",\n    \"St\",\n    \"kindOf\",\n    \"bump\",\n    \"countOf\",\n    \"consume\",\n    \"kindNat\",\n    \"walk\",\n    \"start\",\n    \"inScope\",\n    \"atMostOnce\",\n    \"atLeastOnce\",\n    \"copyKinds\",\n    \"typeExact\",\n    \"ctx_pos\",\n    \"cp_pos\",\n    \"tm_pos\",\n    \"ty_pos\",\n    \"ctx_own_neg\",\n    \"cp_own_neg\",\n    \"tm_own_neg\",\n    \"ty_own_neg\",\n    \"ctx_near_unused\",\n    \"cp_near_unused\",\n    \"tm_near_unused\",\n    \"ty_near_unused\",\n    \"ctx_near_type\",\n    \"cp_near_type\",\n    \"tm_near_type\",\n    \"ty_near_type\",\n    \"ctx_near_twice\",\n    \"cp_near_twice\",\n    \"tm_near_twice\",\n    \"ty_near_twice\",\n    \"ctx_near_unbound\",\n    \"cp_near_unbound\",\n    \"tm_near_unbound\",\n    \"ty_near_unbound\",\n    \"ctx_mut\",\n    \"cp_mut\",\n    \"tm_mut\",\n    \"ty_mut\",\n    \"pos_in_scope\",\n    \"pos_at_most_once\",\n    \"pos_at_least_once\",\n    \"pos_copy_kinds\",\n    \"pos_type_exact\",\n    \"own_neg_in_scope\",\n    \"own_neg_at_most_once\",\n    \"own_neg_at_least_once\",\n    \"own_neg_copy_kinds\",\n    \"own_neg_type_exact\",\n    \"near_unused_in_scope\",\n    \"near_unused_at_most_once\",\n    \"near_unused_at_least_once\",\n    \"near_unused_copy_kinds\",\n    \"near_unused_type_exact\",\n    \"near_type_in_scope\",\n    \"near_type_at_most_once\",\n    \"near_type_at_least_once\",\n    \"near_type_copy_kinds\",\n    \"near_type_type_exact\",\n    \"near_twice_in_scope\",\n    \"near_twice_at_most_once\",\n    \"near_twice_at_least_once\",\n    \"near_twice_copy_kinds\",\n    \"near_twice_type_exact\",\n    \"near_unbound_in_scope\",\n    \"near_unbound_at_most_once\",\n    \"near_unbound_at_least_once\",\n    \"near_unbound_copy_kinds\",\n    \"near_unbound_type_exact\",\n    \"mut_in_scope\",\n    \"mut_at_most_once\",\n    \"mut_at_least_once\",\n    \"mut_copy_kinds\",\n    \"mut_type_exact\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean at sha256 59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean\",\n      \"sha256\": \"59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean"
+      ]
+    },
+    {
+      "sha256": "bafd7d8d8a63f80067fa0043b64ac6e729a75033505a752c84b51dfed6d75399",
+      "bytes": 2633,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean",
+          "sha256": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:UseOnceTerms",
+        "symbols": [
+          "Tm",
+          "Ty",
+          "St",
+          "kindOf",
+          "bump",
+          "countOf",
+          "consume",
+          "kindNat",
+          "walk",
+          "start",
+          "inScope",
+          "atMostOnce",
+          "atLeastOnce",
+          "copyKinds",
+          "typeExact",
+          "ctx_pos",
+          "cp_pos",
+          "tm_pos",
+          "ty_pos",
+          "ctx_own_neg",
+          "cp_own_neg",
+          "tm_own_neg",
+          "ty_own_neg",
+          "ctx_near_unused",
+          "cp_near_unused",
+          "tm_near_unused",
+          "ty_near_unused",
+          "ctx_near_type",
+          "cp_near_type",
+          "tm_near_type",
+          "ty_near_type",
+          "ctx_near_twice",
+          "cp_near_twice",
+          "tm_near_twice",
+          "ty_near_twice",
+          "ctx_near_unbound",
+          "cp_near_unbound",
+          "tm_near_unbound",
+          "ty_near_unbound",
+          "ctx_mut",
+          "cp_mut",
+          "tm_mut",
+          "ty_mut",
+          "pos_in_scope",
+          "pos_at_most_once",
+          "pos_at_least_once",
+          "pos_copy_kinds",
+          "pos_type_exact",
+          "own_neg_in_scope",
+          "own_neg_at_most_once",
+          "own_neg_at_least_once",
+          "own_neg_copy_kinds",
+          "own_neg_type_exact",
+          "near_unused_in_scope",
+          "near_unused_at_most_once",
+          "near_unused_at_least_once",
+          "near_unused_copy_kinds",
+          "near_unused_type_exact",
+          "near_type_in_scope",
+          "near_type_at_most_once"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean at sha256 59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean",
+            "sha256": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean\",\n    \"sha256\": \"59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:UseOnceTerms\",\n  \"symbols\": [\n    \"Tm\",\n    \"Ty\",\n    \"St\",\n    \"kindOf\",\n    \"bump\",\n    \"countOf\",\n    \"consume\",\n    \"kindNat\",\n    \"walk\",\n    \"start\",\n    \"inScope\",\n    \"atMostOnce\",\n    \"atLeastOnce\",\n    \"copyKinds\",\n    \"typeExact\",\n    \"ctx_pos\",\n    \"cp_pos\",\n    \"tm_pos\",\n    \"ty_pos\",\n    \"ctx_own_neg\",\n    \"cp_own_neg\",\n    \"tm_own_neg\",\n    \"ty_own_neg\",\n    \"ctx_near_unused\",\n    \"cp_near_unused\",\n    \"tm_near_unused\",\n    \"ty_near_unused\",\n    \"ctx_near_type\",\n    \"cp_near_type\",\n    \"tm_near_type\",\n    \"ty_near_type\",\n    \"ctx_near_twice\",\n    \"cp_near_twice\",\n    \"tm_near_twice\",\n    \"ty_near_twice\",\n    \"ctx_near_unbound\",\n    \"cp_near_unbound\",\n    \"tm_near_unbound\",\n    \"ty_near_unbound\",\n    \"ctx_mut\",\n    \"cp_mut\",\n    \"tm_mut\",\n    \"ty_mut\",\n    \"pos_in_scope\",\n    \"pos_at_most_once\",\n    \"pos_at_least_once\",\n    \"pos_copy_kinds\",\n    \"pos_type_exact\",\n    \"own_neg_in_scope\",\n    \"own_neg_at_most_once\",\n    \"own_neg_at_least_once\",\n    \"own_neg_copy_kinds\",\n    \"own_neg_type_exact\",\n    \"near_unused_in_scope\",\n    \"near_unused_at_most_once\",\n    \"near_unused_at_least_once\",\n    \"near_unused_copy_kinds\",\n    \"near_unused_type_exact\",\n    \"near_type_in_scope\",\n    \"near_type_at_most_once\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean at sha256 59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean\",\n      \"sha256\": \"59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "51be8aa87141bec01f972c7f6bd1b2724d5a335d5af76d224e1347eac2797e28",
+      "bytes": 1352,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean",
+          "sha256": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 240,
+          "size_bytes": 8058,
+          "theorem_count": 35,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 78
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean",
+            "sha256": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean\",\n    \"sha256\": \"59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 240,\n    \"size_bytes\": 8058,\n    \"theorem_count\": 35,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 78\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean\",\n      \"sha256\": \"59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean"
+      ]
+    },
+    {
+      "sha256": "9628db1a4f08c80c269d1b26e444310c2b36c6ea3a76ce5c6e56fd238bd845a2",
+      "bytes": 1344,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean",
+          "sha256": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 240,
+          "size_bytes": 8058,
+          "theorem_count": 35,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 78
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean",
+            "sha256": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean\",\n    \"sha256\": \"59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 240,\n    \"size_bytes\": 8058,\n    \"theorem_count\": 35,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 78\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean\",\n      \"sha256\": \"59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UseOnceTerms.lean"
+      ]
+    }
+  ]
+}

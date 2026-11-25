@@ -1,0 +1,143 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/functional/src/wire.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/functional/src/wire.rs",
+      "sha256": "8a541189953ded4de5122db39d1fc1b0d82625d5c0423cb5e6b4bdee9ab327fd"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/functional/src/wire.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:functional:src:wire",
+    "evidence": [
+      {
+        "path": "code/rust/src/functional/src/wire.rs",
+        "sha256": "8a541189953ded4de5122db39d1fc1b0d82625d5c0423cb5e6b4bdee9ab327fd"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Shared parsing of rational wire strings for the Phi2/Phi3/Phi4 certificates. Each caller supplies its own refusal for an unparsable string.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "parse_rational_vec",
+      "parse_rational_matrix",
+      "SimplexCertificate",
+      "SimplexError",
+      "try_simplex"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1214,
+      "original_paths": [
+        "code/rust/src/functional/src/wire.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/functional/src/wire.rs\",\n    \"sha256\": \"8a541189953ded4de5122db39d1fc1b0d82625d5c0423cb5e6b4bdee9ab327fd\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/functional/src/wire.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:functional:src:wire\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Shared parsing of rational wire strings for the Phi2/Phi3/Phi4 certificates. Each caller supplies its own refusal for an unparsable string.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"parse_rational_vec\",\n    \"parse_rational_matrix\",\n    \"SimplexCertificate\",\n    \"SimplexError\",\n    \"try_simplex\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/functional/src/wire.rs\",\n      \"sha256\": \"8a541189953ded4de5122db39d1fc1b0d82625d5c0423cb5e6b4bdee9ab327fd\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/functional/src/wire.rs",
+          "sha256": "8a541189953ded4de5122db39d1fc1b0d82625d5c0423cb5e6b4bdee9ab327fd"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/functional/src/wire.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:functional:src:wire",
+        "evidence": [
+          {
+            "path": "code/rust/src/functional/src/wire.rs",
+            "sha256": "8a541189953ded4de5122db39d1fc1b0d82625d5c0423cb5e6b4bdee9ab327fd"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Shared parsing of rational wire strings for the Phi2/Phi3/Phi4 certificates. Each caller supplies its own refusal for an unparsable string.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "parse_rational_vec",
+          "parse_rational_matrix",
+          "SimplexCertificate",
+          "SimplexError",
+          "try_simplex"
+        ]
+      },
+      "sha256": "33336a5e41cae0396bb65d2751dacac31d28cd0f3c4d44b2c978977a1b033b9d"
+    }
+  ],
+  "current_contract": "33336a5e41cae0396bb65d2751dacac31d28cd0f3c4d44b2c978977a1b033b9d",
+  "current_scoring": "21dffcc10ba859f2a0e96933c997070866245a451ff45dfea60f1f3db3a23ee1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1598,
+      "original_paths": [
+        "code/rust/src/functional/src/wire.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/functional/src/wire.rs\",\n    \"sha256\": \"8a541189953ded4de5122db39d1fc1b0d82625d5c0423cb5e6b4bdee9ab327fd\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=9, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/functional/src/wire.rs\",\n      \"sha256\": \"8a541189953ded4de5122db39d1fc1b0d82625d5c0423cb5e6b4bdee9ab327fd\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=114, methods=11, public_symbols=5).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 9,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 114,\n    \"max_nesting\": 2,\n    \"own_tests\": 2,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/functional/src/wire.rs",
+          "sha256": "8a541189953ded4de5122db39d1fc1b0d82625d5c0423cb5e6b4bdee9ab327fd"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=9, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/functional/src/wire.rs",
+            "sha256": "8a541189953ded4de5122db39d1fc1b0d82625d5c0423cb5e6b4bdee9ab327fd"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=114, methods=11, public_symbols=5).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 9,
+          "file_max_ccn": 8,
+          "file_nloc": 114,
+          "max_nesting": 2,
+          "own_tests": 2
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "21dffcc10ba859f2a0e96933c997070866245a451ff45dfea60f1f3db3a23ee1"
+    }
+  ]
+}

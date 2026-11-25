@@ -1,0 +1,210 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean",
+      "sha256": "64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwWdpIncidenceOrientationTransport",
+    "symbols": [
+      "contract.pgw_wdp_incidence_orientation_transport."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean at sha256 64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean",
+        "sha256": "64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "94c7d48d967ddaab5f50f707321e95bc45eab7d6746fd7e4947fd49d31c2e257",
+      "bytes": 2031,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pgw_wdp_incidence_orientation_transport.lean",
+          "sha256": "64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/pgw_wdp_incidence_orientation_transport",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pgw_wdp_incidence_orientation_transport.«transport_matches_transpose»",
+          "contract.pgw_wdp_incidence_orientation_transport.«face_reorders»",
+          "contract.pgw_wdp_incidence_orientation_transport.«incidence_face_boundary_zero»",
+          "contract.pgw_wdp_incidence_orientation_transport.«wdp_d1_d0»",
+          "contract.pgw_wdp_incidence_orientation_transport.«reverse_edge_20»",
+          "contract.pgw_wdp_incidence_orientation_transport.«defect_charge»",
+          "contract.pgw_wdp_incidence_orientation_transport.«residual_at_repair»",
+          "contract.pgw_wdp_incidence_orientation_transport.«residual_at_least_two»",
+          "contract.pgw_wdp_incidence_orientation_transport.«GenesisIncidence.boundary_boundary_filled»",
+          "contract.pgw_wdp_incidence_orientation_transport.«WitnessedDifference.WdpBatch5.perm_intertwines_d0»",
+          "contract.pgw_wdp_incidence_orientation_transport.«WitnessedDifference.WdpBatch5.perm_intertwines_d1»",
+          "contract.pgw_wdp_incidence_orientation_transport.«WitnessedDifference.WdpBatch5.edge_sign_transport_preserves_d1_d0_zero»",
+          "contract.pgw_wdp_incidence_orientation_transport.«WitnessedDifference.WdpBatch5.edge_sign_transport_preserves_l1_residual»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pgw_wdp_incidence_orientation_transport.lean\",\n    \"sha256\": \"64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/pgw_wdp_incidence_orientation_transport\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pgw_wdp_incidence_orientation_transport.«transport_matches_transpose»\",\n    \"contract.pgw_wdp_incidence_orientation_transport.«face_reorders»\",\n    \"contract.pgw_wdp_incidence_orientation_transport.«incidence_face_boundary_zero»\",\n    \"contract.pgw_wdp_incidence_orientation_transport.«wdp_d1_d0»\",\n    \"contract.pgw_wdp_incidence_orientation_transport.«reverse_edge_20»\",\n    \"contract.pgw_wdp_incidence_orientation_transport.«defect_charge»\",\n    \"contract.pgw_wdp_incidence_orientation_transport.«residual_at_repair»\",\n    \"contract.pgw_wdp_incidence_orientation_transport.«residual_at_least_two»\",\n    \"contract.pgw_wdp_incidence_orientation_transport.«GenesisIncidence.boundary_boundary_filled»\",\n    \"contract.pgw_wdp_incidence_orientation_transport.«WitnessedDifference.WdpBatch5.perm_intertwines_d0»\",\n    \"contract.pgw_wdp_incidence_orientation_transport.«WitnessedDifference.WdpBatch5.perm_intertwines_d1»\",\n    \"contract.pgw_wdp_incidence_orientation_transport.«WitnessedDifference.WdpBatch5.edge_sign_transport_preserves_d1_d0_zero»\",\n    \"contract.pgw_wdp_incidence_orientation_transport.«WitnessedDifference.WdpBatch5.edge_sign_transport_preserves_l1_residual»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pgw_wdp_incidence_orientation_transport.lean"
+      ]
+    },
+    {
+      "sha256": "22a5618fb56f61037a30dc940b020c3be88356ac27bc9c77d39d4e3453d365a5",
+      "bytes": 1248,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean",
+          "sha256": "64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwWdpIncidenceOrientationTransport",
+        "symbols": [
+          "contract.pgw_wdp_incidence_orientation_transport."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean at sha256 64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean",
+            "sha256": "64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean\",\n    \"sha256\": \"64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwWdpIncidenceOrientationTransport\",\n  \"symbols\": [\n    \"contract.pgw_wdp_incidence_orientation_transport.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean at sha256 64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean\",\n      \"sha256\": \"64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean"
+      ]
+    }
+  ],
+  "current_contract": "22a5618fb56f61037a30dc940b020c3be88356ac27bc9c77d39d4e3453d365a5",
+  "current_scoring": "7a346242a73e69db6f99f20ea1400e209a6e4052b8e3a165ee4569c18b1fb15b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "d69789dedbf72a178c21388223e54986beadb45ca9cd46805d2f73446f3a2d54",
+      "bytes": 876,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pgw_wdp_incidence_orientation_transport.lean",
+          "sha256": "64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 85,
+          "size_bytes": 4140,
+          "sorry_count": 13,
+          "theorem_count": 13
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pgw_wdp_incidence_orientation_transport.lean\",\n    \"sha256\": \"64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 85,\n    \"size_bytes\": 4140,\n    \"sorry_count\": 13,\n    \"theorem_count\": 13\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pgw_wdp_incidence_orientation_transport.lean"
+      ]
+    },
+    {
+      "sha256": "7a346242a73e69db6f99f20ea1400e209a6e4052b8e3a165ee4569c18b1fb15b",
+      "bytes": 1270,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean",
+          "sha256": "64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L3E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 85,
+          "size_bytes": 4140,
+          "theorem_count": 13,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean",
+            "sha256": "64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean\",\n    \"sha256\": \"64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 85,\n    \"size_bytes\": 4140,\n    \"theorem_count\": 13,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean\",\n      \"sha256\": \"64b2a355e89af602aa1bcdc1013fab36e8855056bcd3407d4bbdfd49bb7d0853\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgwWdpIncidenceOrientationTransport.lean"
+      ]
+    }
+  ]
+}

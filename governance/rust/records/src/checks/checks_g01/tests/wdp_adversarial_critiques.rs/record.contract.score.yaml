@@ -1,0 +1,148 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs",
+      "sha256": "c72ca0a713511ce98c5c2bf059c15ee5445ffc63037365ba18122b2611ceb48b"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Tests for the critique tables. There was no Python test for the data module; these check the data file's shape and the shape checker itself.",
+    "role": "test or verification harness",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "data",
+      "data_file_has_documented_shape",
+      "entry_counts_match_the_catalog",
+      "data_file_bytes_match_the_conversion",
+      "every_id_is_a_dag_node",
+      "no_forbidden_words_in_the_data",
+      "spot_values_survived_the_conversion",
+      "forbidden_matcher_follows_the_generator_pattern",
+      "small",
+      "shape_checker_accepts_a_well_formed_table",
+      "shape_checker_rejects_each_kind_of_damage",
+      "top_level_must_be_exactly_the_two_tables",
+      "dag_cross_checks_on_a_small_dag"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1576,
+      "original_paths": [
+        "code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs\",\n    \"sha256\": \"c72ca0a713511ce98c5c2bf059c15ee5445ffc63037365ba18122b2611ceb48b\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Tests for the critique tables. There was no Python test for the data module; these check the data file's shape and the shape checker itself.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"data\",\n    \"data_file_has_documented_shape\",\n    \"entry_counts_match_the_catalog\",\n    \"data_file_bytes_match_the_conversion\",\n    \"every_id_is_a_dag_node\",\n    \"no_forbidden_words_in_the_data\",\n    \"spot_values_survived_the_conversion\",\n    \"forbidden_matcher_follows_the_generator_pattern\",\n    \"small\",\n    \"shape_checker_accepts_a_well_formed_table\",\n    \"shape_checker_rejects_each_kind_of_damage\",\n    \"top_level_must_be_exactly_the_two_tables\",\n    \"dag_cross_checks_on_a_small_dag\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs",
+          "sha256": "c72ca0a713511ce98c5c2bf059c15ee5445ffc63037365ba18122b2611ceb48b"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Tests for the critique tables. There was no Python test for the data module; these check the data file's shape and the shape checker itself.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "data",
+          "data_file_has_documented_shape",
+          "entry_counts_match_the_catalog",
+          "data_file_bytes_match_the_conversion",
+          "every_id_is_a_dag_node",
+          "no_forbidden_words_in_the_data",
+          "spot_values_survived_the_conversion",
+          "forbidden_matcher_follows_the_generator_pattern",
+          "small",
+          "shape_checker_accepts_a_well_formed_table",
+          "shape_checker_rejects_each_kind_of_damage",
+          "top_level_must_be_exactly_the_two_tables",
+          "dag_cross_checks_on_a_small_dag"
+        ]
+      },
+      "sha256": "ca80be0c1dfd6d99323d6dbab953a32c3b157f429c316150d79d9039fca24367"
+    }
+  ],
+  "current_contract": "ca80be0c1dfd6d99323d6dbab953a32c3b157f429c316150d79d9039fca24367",
+  "current_scoring": "619d0da2b5d75b6223a382a72aa30b1d09748ba35ef1baf6996dc407d88243ef",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1491,
+      "original_paths": [
+        "code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs\",\n    \"sha256\": \"c72ca0a713511ce98c5c2bf059c15ee5445ffc63037365ba18122b2611ceb48b\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=11, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs\",\n      \"sha256\": \"c72ca0a713511ce98c5c2bf059c15ee5445ffc63037365ba18122b2611ceb48b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 0,\n    \"file_max_ccn\": 1,\n    \"file_nloc\": 125,\n    \"max_nesting\": 0,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 11,\n    \"tests_total\": 11\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs",
+          "sha256": "c72ca0a713511ce98c5c2bf059c15ee5445ffc63037365ba18122b2611ceb48b"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=11, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g01/tests/wdp_adversarial_critiques.rs",
+            "sha256": "c72ca0a713511ce98c5c2bf059c15ee5445ffc63037365ba18122b2611ceb48b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 1,
+          "file_nloc": 125,
+          "max_nesting": 0,
+          "tests_attributed_external": 0,
+          "tests_own": 11,
+          "tests_total": 11
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "619d0da2b5d75b6223a382a72aa30b1d09748ba35ef1baf6996dc407d88243ef"
+    }
+  ]
+}

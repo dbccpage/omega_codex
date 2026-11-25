@@ -1,0 +1,220 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/epistemic_immune_system/src/activation.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/epistemic_immune_system/src/activation.rs",
+      "sha256": "0a4deab6885e248960c9384fa046d6d31d30937ef7493f753bb2aefe088e169d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_epistemic_immune_system:code-rust-src-protocol-epistemic_immune_system-src-activation.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Receipt-bound learned-guard activation; no admission or execution path. This profile extends the legacy regex gate with checked subject/evidence bindings. Its receipts are not the legacy AntiS...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DANGER_SCHEMA",
+      "ACTIVATION_SCHEMA",
+      "DANGER_KINDS",
+      "spans_overlap",
+      "DetectorHitInput",
+      "DetectorHitRefV1",
+      "DangerSignalInput",
+      "DangerSignalReceiptV1",
+      "GuardActivationInput",
+      "GuardActivationReceiptV1",
+      "evaluate_activation",
+      "BoundaryRecord1d6ee6e8",
+      "BoundaryError1d6ee6e8",
+      "value_error",
+      "none",
+      "host",
+      "danger_schema",
+      "activation_schema",
+      "whitespace",
+      "text",
+      "identifier",
+      "digest",
+      "spans",
+      "kinds",
+      "spans_wire",
+      "canonical_id",
+      "new",
+      "hit_id",
+      "spec_id",
+      "failure_code",
+      "subject_id",
+      "match_spans",
+      "validate_danger_input",
+      "receipt_id",
+      "observer_id",
+      "evidence_digest",
+      "validate_activation_input",
+      "disposition",
+      "independence_basis",
+      "deserialize",
+      "verify_two_signal_independence",
+      "require_matched_unsuspended",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2206,
+      "original_paths": [
+        "code/rust/src/protocol/epistemic_immune_system/src/activation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/epistemic_immune_system/src/activation.rs\",\n    \"sha256\": \"0a4deab6885e248960c9384fa046d6d31d30937ef7493f753bb2aefe088e169d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_epistemic_immune_system:code-rust-src-protocol-epistemic_immune_system-src-activation.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Receipt-bound learned-guard activation; no admission or execution path. This profile extends the legacy regex gate with checked subject/evidence bindings. Its receipts are not the legacy AntiS...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DANGER_SCHEMA\",\n    \"ACTIVATION_SCHEMA\",\n    \"DANGER_KINDS\",\n    \"spans_overlap\",\n    \"DetectorHitInput\",\n    \"DetectorHitRefV1\",\n    \"DangerSignalInput\",\n    \"DangerSignalReceiptV1\",\n    \"GuardActivationInput\",\n    \"GuardActivationReceiptV1\",\n    \"evaluate_activation\",\n    \"BoundaryRecord1d6ee6e8\",\n    \"BoundaryError1d6ee6e8\",\n    \"value_error\",\n    \"none\",\n    \"host\",\n    \"danger_schema\",\n    \"activation_schema\",\n    \"whitespace\",\n    \"text\",\n    \"identifier\",\n    \"digest\",\n    \"spans\",\n    \"kinds\",\n    \"spans_wire\",\n    \"canonical_id\",\n    \"new\",\n    \"hit_id\",\n    \"spec_id\",\n    \"failure_code\",\n    \"subject_id\",\n    \"match_spans\",\n    \"validate_danger_input\",\n    \"receipt_id\",\n    \"observer_id\",\n    \"evidence_digest\",\n    \"validate_activation_input\",\n    \"disposition\",\n    \"independence_basis\",\n    \"deserialize\",\n    \"verify_two_signal_independence\",\n    \"require_matched_unsuspended\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/epistemic_immune_system/src/activation.rs",
+          "sha256": "0a4deab6885e248960c9384fa046d6d31d30937ef7493f753bb2aefe088e169d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_epistemic_immune_system:code-rust-src-protocol-epistemic_immune_system-src-activation.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Receipt-bound learned-guard activation; no admission or execution path. This profile extends the legacy regex gate with checked subject/evidence bindings. Its receipts are not the legacy AntiS...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DANGER_SCHEMA",
+          "ACTIVATION_SCHEMA",
+          "DANGER_KINDS",
+          "spans_overlap",
+          "DetectorHitInput",
+          "DetectorHitRefV1",
+          "DangerSignalInput",
+          "DangerSignalReceiptV1",
+          "GuardActivationInput",
+          "GuardActivationReceiptV1",
+          "evaluate_activation",
+          "BoundaryRecord1d6ee6e8",
+          "BoundaryError1d6ee6e8",
+          "value_error",
+          "none",
+          "host",
+          "danger_schema",
+          "activation_schema",
+          "whitespace",
+          "text",
+          "identifier",
+          "digest",
+          "spans",
+          "kinds",
+          "spans_wire",
+          "canonical_id",
+          "new",
+          "hit_id",
+          "spec_id",
+          "failure_code",
+          "subject_id",
+          "match_spans",
+          "validate_danger_input",
+          "receipt_id",
+          "observer_id",
+          "evidence_digest",
+          "validate_activation_input",
+          "disposition",
+          "independence_basis",
+          "deserialize",
+          "verify_two_signal_independence",
+          "require_matched_unsuspended",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "bb948306a9714472e94e83581377b028031f81a1b1da09d44f3fcc1b2ee560fc"
+    }
+  ],
+  "current_contract": "bb948306a9714472e94e83581377b028031f81a1b1da09d44f3fcc1b2ee560fc",
+  "current_scoring": "4266de18b9278630992b541f23d1769dde8e4fa1dbb09e7da06a94e1239c91ae",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2087,
+      "original_paths": [
+        "code/rust/src/protocol/epistemic_immune_system/src/activation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/epistemic_immune_system/src/activation.rs\",\n    \"sha256\": \"0a4deab6885e248960c9384fa046d6d31d30937ef7493f753bb2aefe088e169d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=12; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=43, max_nesting=2 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/epistemic_immune_system/src/activation.rs\",\n      \"sha256\": \"0a4deab6885e248960c9384fa046d6d31d30937ef7493f753bb2aefe088e169d\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/epistemic_immune_system/tests/activation_independence_witness.rs\",\n      \"sha256\": \"ff049c2246b28e7cadaf605d136f9d7924a7e42f371f432f3c35ce9ff68100f5\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/epistemic_immune_system/tests/activation_parity.rs\",\n      \"sha256\": \"eb4babd128059b7a2d8cc068518de5ebff5b3e184f59e0fa8b9ae06b6bb5a644\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/epistemic_immune_system/tests/activation_use_case_parity.rs\",\n      \"sha256\": \"5f407f1e04c087e3ebee6f0cd9f04e65d43408fdee0694a1272971d705b51b73\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/epistemic_immune_system/src/activation.rs",
+          "sha256": "0a4deab6885e248960c9384fa046d6d31d30937ef7493f753bb2aefe088e169d"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=12; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=43, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/epistemic_immune_system/src/activation.rs",
+            "sha256": "0a4deab6885e248960c9384fa046d6d31d30937ef7493f753bb2aefe088e169d"
+          },
+          {
+            "path": "code/rust/src/protocol/epistemic_immune_system/tests/activation_independence_witness.rs",
+            "sha256": "ff049c2246b28e7cadaf605d136f9d7924a7e42f371f432f3c35ce9ff68100f5"
+          },
+          {
+            "path": "code/rust/src/protocol/epistemic_immune_system/tests/activation_parity.rs",
+            "sha256": "eb4babd128059b7a2d8cc068518de5ebff5b3e184f59e0fa8b9ae06b6bb5a644"
+          },
+          {
+            "path": "code/rust/src/protocol/epistemic_immune_system/tests/activation_use_case_parity.rs",
+            "sha256": "5f407f1e04c087e3ebee6f0cd9f04e65d43408fdee0694a1272971d705b51b73"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "4266de18b9278630992b541f23d1769dde8e4fa1dbb09e7da06a94e1239c91ae"
+    }
+  ]
+}

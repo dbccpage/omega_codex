@@ -1,0 +1,175 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/number_theory/src/polynomial.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/number_theory/src/polynomial.rs",
+      "sha256": "b0af8451764ce5bf688cdb226d9cebf8d050fe7707d0fdc644a7c9829c85348d"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/number_theory/src/polynomial.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:number_theory:src:polynomial",
+    "evidence": [
+      {
+        "path": "code/rust/src/number_theory/src/polynomial.rs",
+        "sha256": "b0af8451764ce5bf688cdb226d9cebf8d050fe7707d0fdc644a7c9829c85348d"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Dense univariate polynomials over an exact field, and exact real-root machinery over `Q`. [`Polynomial<F>`] stores ascending coefficients and is always normalised: the last stored coefficient is nonzero, and the zero polynomial has no coefficients, so equality of values is equality of representation",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_CONDUCTOR",
+      "PolynomialError",
+      "lagrange_weights_at",
+      "ExactField",
+      "Polynomial",
+      "euler_phi",
+      "distinct_prime_factors",
+      "mobius",
+      "divisors",
+      "cyclotomic_polynomial",
+      "SturmSequence",
+      "sturm_sequence",
+      "count_real_roots",
+      "count_all_real_roots",
+      "real_root_bound",
+      "RootLocation",
+      "RealRoot",
+      "refine_simple_root",
+      "refine_root",
+      "isolate_real_roots",
+      "rational_roots"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1751,
+      "original_paths": [
+        "code/rust/src/number_theory/src/polynomial.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/polynomial.rs\",\n    \"sha256\": \"b0af8451764ce5bf688cdb226d9cebf8d050fe7707d0fdc644a7c9829c85348d\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/number_theory/src/polynomial.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:number_theory:src:polynomial\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Dense univariate polynomials over an exact field, and exact real-root machinery over `Q`. [`Polynomial<F>`] stores ascending coefficients and is always normalised: the last stored coefficient is nonzero, and the zero polynomial has no coefficients, so equality of values is equality of representation\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_CONDUCTOR\",\n    \"PolynomialError\",\n    \"lagrange_weights_at\",\n    \"ExactField\",\n    \"Polynomial\",\n    \"euler_phi\",\n    \"distinct_prime_factors\",\n    \"mobius\",\n    \"divisors\",\n    \"cyclotomic_polynomial\",\n    \"SturmSequence\",\n    \"sturm_sequence\",\n    \"count_real_roots\",\n    \"count_all_real_roots\",\n    \"real_root_bound\",\n    \"RootLocation\",\n    \"RealRoot\",\n    \"refine_simple_root\",\n    \"refine_root\",\n    \"isolate_real_roots\",\n    \"rational_roots\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/polynomial.rs\",\n      \"sha256\": \"b0af8451764ce5bf688cdb226d9cebf8d050fe7707d0fdc644a7c9829c85348d\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/polynomial.rs",
+          "sha256": "b0af8451764ce5bf688cdb226d9cebf8d050fe7707d0fdc644a7c9829c85348d"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/number_theory/src/polynomial.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:number_theory:src:polynomial",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/polynomial.rs",
+            "sha256": "b0af8451764ce5bf688cdb226d9cebf8d050fe7707d0fdc644a7c9829c85348d"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Dense univariate polynomials over an exact field, and exact real-root machinery over `Q`. [`Polynomial<F>`] stores ascending coefficients and is always normalised: the last stored coefficient is nonzero, and the zero polynomial has no coefficients, so equality of values is equality of representation",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_CONDUCTOR",
+          "PolynomialError",
+          "lagrange_weights_at",
+          "ExactField",
+          "Polynomial",
+          "euler_phi",
+          "distinct_prime_factors",
+          "mobius",
+          "divisors",
+          "cyclotomic_polynomial",
+          "SturmSequence",
+          "sturm_sequence",
+          "count_real_roots",
+          "count_all_real_roots",
+          "real_root_bound",
+          "RootLocation",
+          "RealRoot",
+          "refine_simple_root",
+          "refine_root",
+          "isolate_real_roots",
+          "rational_roots"
+        ]
+      },
+      "sha256": "e5a5d30f64cc9bd20bdf0d3ead5940bdc1a3b2ee5818591dde1e0f1a95d97b35"
+    }
+  ],
+  "current_contract": "e5a5d30f64cc9bd20bdf0d3ead5940bdc1a3b2ee5818591dde1e0f1a95d97b35",
+  "current_scoring": "e0dd7838251ffa380b1eaae629480483f0937116f697a319be0bcd81770ee043",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1634,
+      "original_paths": [
+        "code/rust/src/number_theory/src/polynomial.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/polynomial.rs\",\n    \"sha256\": \"b0af8451764ce5bf688cdb226d9cebf8d050fe7707d0fdc644a7c9829c85348d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=50, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=182, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/polynomial.rs\",\n      \"sha256\": \"b0af8451764ce5bf688cdb226d9cebf8d050fe7707d0fdc644a7c9829c85348d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=1868, methods=131, public_symbols=21).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 182,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 1868,\n    \"max_nesting\": 3,\n    \"own_tests\": 50,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/polynomial.rs",
+          "sha256": "b0af8451764ce5bf688cdb226d9cebf8d050fe7707d0fdc644a7c9829c85348d"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=50, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=182, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/polynomial.rs",
+            "sha256": "b0af8451764ce5bf688cdb226d9cebf8d050fe7707d0fdc644a7c9829c85348d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=1868, methods=131, public_symbols=21).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 182,
+          "file_max_ccn": 10,
+          "file_nloc": 1868,
+          "max_nesting": 3,
+          "own_tests": 50
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "e0dd7838251ffa380b1eaae629480483f0937116f697a319be0bcd81770ee043"
+    }
+  ]
+}

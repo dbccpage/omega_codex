@@ -1,0 +1,157 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/number_theory/src/scalar.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/number_theory/src/scalar.rs",
+      "sha256": "ed455b3598b31dd9bca4c86135ba701345880e7ac5c8fda691b1360b7c4bbea9"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/number_theory/src/scalar.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:number_theory:src:scalar",
+    "evidence": [
+      {
+        "path": "code/rust/src/number_theory/src/scalar.rs",
+        "sha256": "ed455b3598b31dd9bca4c86135ba701345880e7ac5c8fda691b1360b7c4bbea9"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "The exact scalar tower for this crate's number fields. Every exact type here is a commutative ring whose equality is mathematical equality (elements are stored in a canonical reduced form), and every nonzero element is invertible. This module states that in the vocabulary the rest of the estate alre",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "RationalEmbedding",
+      "ScalarError",
+      "MAX_SCALAR_EXPONENT",
+      "MAX_EMBEDDED_POLYNOMIAL_COEFFICIENTS",
+      "power_unsigned",
+      "power",
+      "inverse",
+      "divide",
+      "from_i64",
+      "from_fraction",
+      "evaluate_integer_polynomial",
+      "sum_with_budget"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1549,
+      "original_paths": [
+        "code/rust/src/number_theory/src/scalar.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/scalar.rs\",\n    \"sha256\": \"ed455b3598b31dd9bca4c86135ba701345880e7ac5c8fda691b1360b7c4bbea9\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/number_theory/src/scalar.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:number_theory:src:scalar\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"The exact scalar tower for this crate's number fields. Every exact type here is a commutative ring whose equality is mathematical equality (elements are stored in a canonical reduced form), and every nonzero element is invertible. This module states that in the vocabulary the rest of the estate alre\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"RationalEmbedding\",\n    \"ScalarError\",\n    \"MAX_SCALAR_EXPONENT\",\n    \"MAX_EMBEDDED_POLYNOMIAL_COEFFICIENTS\",\n    \"power_unsigned\",\n    \"power\",\n    \"inverse\",\n    \"divide\",\n    \"from_i64\",\n    \"from_fraction\",\n    \"evaluate_integer_polynomial\",\n    \"sum_with_budget\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/scalar.rs\",\n      \"sha256\": \"ed455b3598b31dd9bca4c86135ba701345880e7ac5c8fda691b1360b7c4bbea9\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/scalar.rs",
+          "sha256": "ed455b3598b31dd9bca4c86135ba701345880e7ac5c8fda691b1360b7c4bbea9"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/number_theory/src/scalar.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:number_theory:src:scalar",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/scalar.rs",
+            "sha256": "ed455b3598b31dd9bca4c86135ba701345880e7ac5c8fda691b1360b7c4bbea9"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "The exact scalar tower for this crate's number fields. Every exact type here is a commutative ring whose equality is mathematical equality (elements are stored in a canonical reduced form), and every nonzero element is invertible. This module states that in the vocabulary the rest of the estate alre",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "RationalEmbedding",
+          "ScalarError",
+          "MAX_SCALAR_EXPONENT",
+          "MAX_EMBEDDED_POLYNOMIAL_COEFFICIENTS",
+          "power_unsigned",
+          "power",
+          "inverse",
+          "divide",
+          "from_i64",
+          "from_fraction",
+          "evaluate_integer_polynomial",
+          "sum_with_budget"
+        ]
+      },
+      "sha256": "7dea15d7efc83ccdaf02b1b379ab89fef617b5b96468833dfd5285d474fcf4f9"
+    }
+  ],
+  "current_contract": "7dea15d7efc83ccdaf02b1b379ab89fef617b5b96468833dfd5285d474fcf4f9",
+  "current_scoring": "c24ae678cc63e98ada35986080f37b944e9d9428a10a6b9e2c0d9671010b6601",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1617,
+      "original_paths": [
+        "code/rust/src/number_theory/src/scalar.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/scalar.rs\",\n    \"sha256\": \"ed455b3598b31dd9bca4c86135ba701345880e7ac5c8fda691b1360b7c4bbea9\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=8, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=5, cognitive_upper_bound=18, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/scalar.rs\",\n      \"sha256\": \"ed455b3598b31dd9bca4c86135ba701345880e7ac5c8fda691b1360b7c4bbea9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=445, methods=42, public_symbols=12).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 18,\n    \"file_max_ccn\": 5,\n    \"file_nloc\": 445,\n    \"max_nesting\": 2,\n    \"own_tests\": 8,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/scalar.rs",
+          "sha256": "ed455b3598b31dd9bca4c86135ba701345880e7ac5c8fda691b1360b7c4bbea9"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=8, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=5, cognitive_upper_bound=18, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/scalar.rs",
+            "sha256": "ed455b3598b31dd9bca4c86135ba701345880e7ac5c8fda691b1360b7c4bbea9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=445, methods=42, public_symbols=12).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 18,
+          "file_max_ccn": 5,
+          "file_nloc": 445,
+          "max_nesting": 2,
+          "own_tests": 8
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "c24ae678cc63e98ada35986080f37b944e9d9428a10a6b9e2c0d9671010b6601"
+    }
+  ]
+}

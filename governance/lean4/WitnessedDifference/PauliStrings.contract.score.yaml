@@ -1,0 +1,230 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/PauliStrings.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/PauliStrings.lean",
+      "sha256": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PauliStrings.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/PauliStrings.lean",
+        "sha256": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/PauliStrings.lean (429 lines, 19058 bytes): 38 theorems/lemmas, 14 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "xorL",
+      "dot",
+      "par",
+      "xorL_comm",
+      "xorL_assoc",
+      "length_xorL",
+      "length_xorL_eq",
+      "xorL_self",
+      "xorL_zero_left",
+      "xorL_zero_right",
+      "dot_comm",
+      "dot_zero_left",
+      "dot_zero_right",
+      "dot_xorL_right",
+      "dot_xorL_left",
+      "dot_ones",
+      "dot_ext",
+      "Pauli",
+      "sgn",
+      "mul",
+      "neg",
+      "smul",
+      "ident",
+      "symp",
+      "adj",
+      "herm",
+      "Sized",
+      "act",
+      "act_smul",
+      "act_neg",
+      "Site",
+      "ofWord",
+      "pauli_ext",
+      "mul_swap",
+      "commute_of_symp_false",
+      "anticommute_of_symp_true",
+      "anticommute_ne",
+      "symp_comm",
+      "act_mul",
+      "act_faithful",
+      "sized_mul",
+      "sized_ident",
+      "mul_assoc",
+      "mul_ident_left",
+      "mul_ident_right",
+      "mul_self",
+      "adj_eq_self_iff",
+      "symp_mul_right",
+      "symp_mul_left",
+      "y_eq_i_x_z",
+      "single_qubit_table",
+      "single_qubit_hermitian",
+      "y_matrix",
+      "carrier_fixtures"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1981,
+      "original_paths": [
+        "lean4/WitnessedDifference/PauliStrings.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/PauliStrings.lean\",\n    \"sha256\": \"56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/PauliStrings.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/PauliStrings.lean\",\n      \"sha256\": \"56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/PauliStrings.lean (429 lines, 19058 bytes): 38 theorems/lemmas, 14 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"xorL\",\n    \"dot\",\n    \"par\",\n    \"xorL_comm\",\n    \"xorL_assoc\",\n    \"length_xorL\",\n    \"length_xorL_eq\",\n    \"xorL_self\",\n    \"xorL_zero_left\",\n    \"xorL_zero_right\",\n    \"dot_comm\",\n    \"dot_zero_left\",\n    \"dot_zero_right\",\n    \"dot_xorL_right\",\n    \"dot_xorL_left\",\n    \"dot_ones\",\n    \"dot_ext\",\n    \"Pauli\",\n    \"sgn\",\n    \"mul\",\n    \"neg\",\n    \"smul\",\n    \"ident\",\n    \"symp\",\n    \"adj\",\n    \"herm\",\n    \"Sized\",\n    \"act\",\n    \"act_smul\",\n    \"act_neg\",\n    \"Site\",\n    \"ofWord\",\n    \"pauli_ext\",\n    \"mul_swap\",\n    \"commute_of_symp_false\",\n    \"anticommute_of_symp_true\",\n    \"anticommute_ne\",\n    \"symp_comm\",\n    \"act_mul\",\n    \"act_faithful\",\n    \"sized_mul\",\n    \"sized_ident\",\n    \"mul_assoc\",\n    \"mul_ident_left\",\n    \"mul_ident_right\",\n    \"mul_self\",\n    \"adj_eq_self_iff\",\n    \"symp_mul_right\",\n    \"symp_mul_left\",\n    \"y_eq_i_x_z\",\n    \"single_qubit_table\",\n    \"single_qubit_hermitian\",\n    \"y_matrix\",\n    \"carrier_fixtures\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/PauliStrings.lean",
+          "sha256": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PauliStrings.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/PauliStrings.lean",
+            "sha256": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/PauliStrings.lean (429 lines, 19058 bytes): 38 theorems/lemmas, 14 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "xorL",
+          "dot",
+          "par",
+          "xorL_comm",
+          "xorL_assoc",
+          "length_xorL",
+          "length_xorL_eq",
+          "xorL_self",
+          "xorL_zero_left",
+          "xorL_zero_right",
+          "dot_comm",
+          "dot_zero_left",
+          "dot_zero_right",
+          "dot_xorL_right",
+          "dot_xorL_left",
+          "dot_ones",
+          "dot_ext",
+          "Pauli",
+          "sgn",
+          "mul",
+          "neg",
+          "smul",
+          "ident",
+          "symp",
+          "adj",
+          "herm",
+          "Sized",
+          "act",
+          "act_smul",
+          "act_neg",
+          "Site",
+          "ofWord",
+          "pauli_ext",
+          "mul_swap",
+          "commute_of_symp_false",
+          "anticommute_of_symp_true",
+          "anticommute_ne",
+          "symp_comm",
+          "act_mul",
+          "act_faithful",
+          "sized_mul",
+          "sized_ident",
+          "mul_assoc",
+          "mul_ident_left",
+          "mul_ident_right",
+          "mul_self",
+          "adj_eq_self_iff",
+          "symp_mul_right",
+          "symp_mul_left",
+          "y_eq_i_x_z",
+          "single_qubit_table",
+          "single_qubit_hermitian",
+          "y_matrix",
+          "carrier_fixtures"
+        ]
+      },
+      "sha256": "1ce9c68219939ba0b472bbcece39df1a7be49711da398d53f317868fecad700d"
+    }
+  ],
+  "current_contract": "1ce9c68219939ba0b472bbcece39df1a7be49711da398d53f317868fecad700d",
+  "current_scoring": "9cd820f9140b10dd2e9dbce73006b3522d0d9234e74434b1197f48f0b49c906d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1026,
+      "original_paths": [
+        "lean4/WitnessedDifference/PauliStrings.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/PauliStrings.lean\",\n    \"sha256\": \"56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/PauliStrings.lean\",\n      \"sha256\": \"56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 14,\n    \"line_count\": 429,\n    \"size_bytes\": 19058,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 38\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/PauliStrings.lean",
+          "sha256": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/PauliStrings.lean",
+            "sha256": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 14,
+          "line_count": 429,
+          "size_bytes": 19058,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 38
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "9cd820f9140b10dd2e9dbce73006b3522d0d9234e74434b1197f48f0b49c906d"
+    }
+  ]
+}

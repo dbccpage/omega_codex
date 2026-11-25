@@ -38,11 +38,11 @@
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
     "purpose": "Exact Q(i) witnesses for operational tensor composition: fiducial projector frames, controlled shift, partial transpose, twisted and dephased countermodels, calibration tables and exact rank.",
+    "rebind_note": "Relocated package. Existing evidence and assessment retained.",
     "role": "source module",
     "schema_id": "tfqm.source-contract.v1",
     "source_sha256": "e6749dd40c6de70d53eec4a9038710d199859a50bbef09d7f96af13542374b09",
-    "subject": "code/rust/src/tfqm_tensor_composition/lib.rs",
-    "rebind_note": "Relocated package. Existing evidence and assessment retained."
+    "subject": "code/rust/src/tfqm_tensor_composition/lib.rs"
   },
   "contract_history": [
     {
@@ -136,11 +136,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "Exact Q(i) witnesses for operational tensor composition: fiducial projector frames, controlled shift, partial transpose, twisted and dephased countermodels, calibration tables and exact rank.",
+        "rebind_note": "Relocated package. Existing evidence and assessment retained.",
         "role": "source module",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "e6749dd40c6de70d53eec4a9038710d199859a50bbef09d7f96af13542374b09",
-        "subject": "code/rust/src/tfqm_tensor_composition/lib.rs",
-        "rebind_note": "Relocated package. Existing evidence and assessment retained."
+        "subject": "code/rust/src/tfqm_tensor_composition/lib.rs"
       },
       "sha256": "1061f46e9d2f08a116e825e7ea58accaed577c37e95242a24be8e695e38876a0"
     }
@@ -269,15 +269,15 @@
           "Mutants are hand-made; no automated mutation tool was run.",
           "No property tests over random Q(i) matrices."
         ],
+        "previous_assessment_sha256": "d69aa3ce816820b7e86426e31ee628a439745b4036ad1f479d2831cb5d09dcde",
         "profile": "Exact",
+        "rebind_note": "Relocated package. Existing evidence and assessment retained.",
         "rubric": {
           "path": "governance/tfqm/SCORING.md",
           "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
         },
         "schema_version": "2.0.0",
-        "score_token": "L4D",
-        "rebind_note": "Relocated package. Existing evidence and assessment retained.",
-        "previous_assessment_sha256": "d69aa3ce816820b7e86426e31ee628a439745b4036ad1f479d2831cb5d09dcde"
+        "score_token": "L4D"
       },
       "sha256": "237f598b4c233fd514702530d868877ee8d317da86bd1d7ba0cfccfc4aa2a979"
     }

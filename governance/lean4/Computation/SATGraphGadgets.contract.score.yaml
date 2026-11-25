@@ -1,0 +1,214 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/SATGraphGadgets.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/SATGraphGadgets.lean",
+      "sha256": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:SATGraphGadgets",
+    "symbols": [
+      "Lit",
+      "Triple",
+      "val",
+      "nae",
+      "holds",
+      "Satisfies",
+      "Wire",
+      "flag",
+      "bot",
+      "chain",
+      "clauses",
+      "or_gate",
+      "propagate_bit",
+      "cnf_to_nae",
+      "chain_size",
+      "clause_count",
+      "CutEdge",
+      "opp",
+      "pairEdge",
+      "cutBlock",
+      "score",
+      "cutValue",
+      "six_bits",
+      "block_cut",
+      "score_append",
+      "cut_upper",
+      "cut_top",
+      "agrees",
+      "nae_to_cut",
+      "Vertex",
+      "CEdge",
+      "pinEdges",
+      "colourBlock",
+      "Proper",
+      "pinColour",
+      "decode",
+      "decode_pair",
+      "decode_nae",
+      "filler",
+      "filler_valid",
+      "nae_to_colour",
+      "sat_to_three_colour",
+      "sat_to_maxcut",
+      "output_size",
+      "tableau_sat",
+      "machine_to_graphs"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/SATGraphGadgets.lean at sha256 7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/SATGraphGadgets.lean",
+        "sha256": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578"
+      }
+    ]
+  },
+  "current_contract": "8abe71b39fa07d80f44729d4294c0ea38c52ea17e828d7b6441dbc74cb40077d",
+  "current_scoring": "bd96afcd1d1b00efeaf4de7c0038902afac0a1c3460fcdcd0a26714d08d1c8bc",
+  "contract_history": [
+    {
+      "sha256": "8abe71b39fa07d80f44729d4294c0ea38c52ea17e828d7b6441dbc74cb40077d",
+      "bytes": 1809,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/SATGraphGadgets.lean",
+          "sha256": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:SATGraphGadgets",
+        "symbols": [
+          "Lit",
+          "Triple",
+          "val",
+          "nae",
+          "holds",
+          "Satisfies",
+          "Wire",
+          "flag",
+          "bot",
+          "chain",
+          "clauses",
+          "or_gate",
+          "propagate_bit",
+          "cnf_to_nae",
+          "chain_size",
+          "clause_count",
+          "CutEdge",
+          "opp",
+          "pairEdge",
+          "cutBlock",
+          "score",
+          "cutValue",
+          "six_bits",
+          "block_cut",
+          "score_append",
+          "cut_upper",
+          "cut_top",
+          "agrees",
+          "nae_to_cut",
+          "Vertex",
+          "CEdge",
+          "pinEdges",
+          "colourBlock",
+          "Proper",
+          "pinColour",
+          "decode",
+          "decode_pair",
+          "decode_nae",
+          "filler",
+          "filler_valid",
+          "nae_to_colour",
+          "sat_to_three_colour",
+          "sat_to_maxcut",
+          "output_size",
+          "tableau_sat",
+          "machine_to_graphs"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/SATGraphGadgets.lean at sha256 7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/SATGraphGadgets.lean",
+            "sha256": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/SATGraphGadgets.lean\",\n    \"sha256\": \"7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:SATGraphGadgets\",\n  \"symbols\": [\n    \"Lit\",\n    \"Triple\",\n    \"val\",\n    \"nae\",\n    \"holds\",\n    \"Satisfies\",\n    \"Wire\",\n    \"flag\",\n    \"bot\",\n    \"chain\",\n    \"clauses\",\n    \"or_gate\",\n    \"propagate_bit\",\n    \"cnf_to_nae\",\n    \"chain_size\",\n    \"clause_count\",\n    \"CutEdge\",\n    \"opp\",\n    \"pairEdge\",\n    \"cutBlock\",\n    \"score\",\n    \"cutValue\",\n    \"six_bits\",\n    \"block_cut\",\n    \"score_append\",\n    \"cut_upper\",\n    \"cut_top\",\n    \"agrees\",\n    \"nae_to_cut\",\n    \"Vertex\",\n    \"CEdge\",\n    \"pinEdges\",\n    \"colourBlock\",\n    \"Proper\",\n    \"pinColour\",\n    \"decode\",\n    \"decode_pair\",\n    \"decode_nae\",\n    \"filler\",\n    \"filler_valid\",\n    \"nae_to_colour\",\n    \"sat_to_three_colour\",\n    \"sat_to_maxcut\",\n    \"output_size\",\n    \"tableau_sat\",\n    \"machine_to_graphs\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/SATGraphGadgets.lean at sha256 7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/SATGraphGadgets.lean\",\n      \"sha256\": \"7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/SATGraphGadgets.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "bd96afcd1d1b00efeaf4de7c0038902afac0a1c3460fcdcd0a26714d08d1c8bc",
+      "bytes": 1161,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/SATGraphGadgets.lean",
+          "sha256": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 289,
+          "size_bytes": 12274,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 46
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/SATGraphGadgets.lean",
+            "sha256": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/SATGraphGadgets.lean\",\n    \"sha256\": \"7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 289,\n    \"size_bytes\": 12274,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 46\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/SATGraphGadgets.lean\",\n      \"sha256\": \"7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/SATGraphGadgets.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/category_theory/src/monoidal/traced_monoidal.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/category_theory/src/monoidal/traced_monoidal.rs",
+      "sha256": "f14152dce6cf8a7009c2a5e53c1a2ef4992f8ddddff8ae2ccf5b5dae77d1d888"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:monoidal:traced_monoidal.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/category_theory/src/monoidal/traced_monoidal.rs and live SHA-256 f14152dce6cf8a7009c2a5e53c1a2ef4992f8ddddff8ae2ccf5b5dae77d1d888.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "traced_monoidal shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "TracedMonoidal",
+      "BoundaryRecord6e9e4418",
+      "BoundaryError6e9e4418",
+      "TraceCardError",
+      "TraceCard"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1218,
+      "original_paths": [
+        "code/rust/src/category_theory/src/monoidal/traced_monoidal.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/monoidal/traced_monoidal.rs\",\n    \"sha256\": \"f14152dce6cf8a7009c2a5e53c1a2ef4992f8ddddff8ae2ccf5b5dae77d1d888\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_category_theory:src:category_theory:src:monoidal:traced_monoidal.rs\",\n  \"purpose\": \"traced_monoidal shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen.\",\n  \"symbols\": [\n    \"TracedMonoidal\",\n    \"BoundaryRecord6e9e4418\",\n    \"BoundaryError6e9e4418\",\n    \"TraceCardError\",\n    \"TraceCard\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/category_theory/src/monoidal/traced_monoidal.rs and live SHA-256 f14152dce6cf8a7009c2a5e53c1a2ef4992f8ddddff8ae2ccf5b5dae77d1d888.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/monoidal/traced_monoidal.rs",
+          "sha256": "f14152dce6cf8a7009c2a5e53c1a2ef4992f8ddddff8ae2ccf5b5dae77d1d888"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:monoidal:traced_monoidal.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/category_theory/src/monoidal/traced_monoidal.rs and live SHA-256 f14152dce6cf8a7009c2a5e53c1a2ef4992f8ddddff8ae2ccf5b5dae77d1d888.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "traced_monoidal shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "TracedMonoidal",
+          "BoundaryRecord6e9e4418",
+          "BoundaryError6e9e4418",
+          "TraceCardError",
+          "TraceCard"
+        ]
+      },
+      "sha256": "d7c2d1ead0b763a7dbe2e34e20f6cc8a0bb87aac44d5efd2be088d2be54dfb34"
+    }
+  ],
+  "current_contract": "d7c2d1ead0b763a7dbe2e34e20f6cc8a0bb87aac44d5efd2be088d2be54dfb34",
+  "current_scoring": "4dde4245ccecef304c41dc82e70ecace310ac66c9f8d849c437ee409ae718f35",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1883,
+      "original_paths": [
+        "code/rust/src/category_theory/src/monoidal/traced_monoidal.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/monoidal/traced_monoidal.rs\",\n    \"sha256\": \"f14152dce6cf8a7009c2a5e53c1a2ef4992f8ddddff8ae2ccf5b5dae77d1d888\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:monoidal:traced_monoidal.rs, AuthorityEffect=None, and 5 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=5, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=4, cognitive_upper_bound=11, max_nesting=1 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 179,\n    \"file_total_ccn\": 26,\n    \"file_max_ccn\": 4,\n    \"cognitive_upper_bound\": 11,\n    \"max_nesting\": 1,\n    \"method_count\": 19\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/category_theory/src/monoidal/traced_monoidal.rs\",\n      \"sha256\": \"f14152dce6cf8a7009c2a5e53c1a2ef4992f8ddddff8ae2ccf5b5dae77d1d888\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/monoidal/traced_monoidal.rs",
+          "sha256": "f14152dce6cf8a7009c2a5e53c1a2ef4992f8ddddff8ae2ccf5b5dae77d1d888"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:monoidal:traced_monoidal.rs, AuthorityEffect=None, and 5 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=5, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=4, cognitive_upper_bound=11, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/category_theory/src/monoidal/traced_monoidal.rs",
+            "sha256": "f14152dce6cf8a7009c2a5e53c1a2ef4992f8ddddff8ae2ccf5b5dae77d1d888"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 11,
+          "file_max_ccn": 4,
+          "file_nloc": 179,
+          "file_total_ccn": 26,
+          "max_nesting": 1,
+          "method_count": 19
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "4dde4245ccecef304c41dc82e70ecace310ac66c9f8d849c437ee409ae718f35"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_oeeis.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_oeeis.rs",
+      "sha256": "693cb9e02b845a0098f3790d1a9a4055a2ad6a34bff60d4c0a5fe047059a29a5"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wf_research_bind_oeeis.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Bounded finite control for WF-RESEARCH-BIND-OEEIS.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Witness",
+      "reject_inert_candidate_self_activation",
+      "witness",
+      "BoundaryRecord8c5f523c",
+      "BoundaryError8c5f523c",
+      "ReducedRatio",
+      "try_reduce",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "wf_research_bind_oeeis_witness_matches_derivation",
+      "gcd_i64",
+      "two_over_four_reduces_to_one_half",
+      "l4_boundary_admits_and_refuses_8c5f523c"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1442,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_oeeis.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_oeeis.rs\",\n    \"sha256\": \"693cb9e02b845a0098f3790d1a9a4055a2ad6a34bff60d4c0a5fe047059a29a5\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wf_research_bind_oeeis.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Bounded finite control for WF-RESEARCH-BIND-OEEIS.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Witness\",\n    \"reject_inert_candidate_self_activation\",\n    \"witness\",\n    \"BoundaryRecord8c5f523c\",\n    \"BoundaryError8c5f523c\",\n    \"ReducedRatio\",\n    \"try_reduce\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"wf_research_bind_oeeis_witness_matches_derivation\",\n    \"gcd_i64\",\n    \"two_over_four_reduces_to_one_half\",\n    \"l4_boundary_admits_and_refuses_8c5f523c\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_oeeis.rs",
+          "sha256": "693cb9e02b845a0098f3790d1a9a4055a2ad6a34bff60d4c0a5fe047059a29a5"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wf_research_bind_oeeis.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Bounded finite control for WF-RESEARCH-BIND-OEEIS.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Witness",
+          "reject_inert_candidate_self_activation",
+          "witness",
+          "BoundaryRecord8c5f523c",
+          "BoundaryError8c5f523c",
+          "ReducedRatio",
+          "try_reduce",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "wf_research_bind_oeeis_witness_matches_derivation",
+          "gcd_i64",
+          "two_over_four_reduces_to_one_half",
+          "l4_boundary_admits_and_refuses_8c5f523c"
+        ]
+      },
+      "sha256": "4fd58cb3bac6494b907781d4837c3386a060e3bbe61f267f79077f8a822ae26a"
+    }
+  ],
+  "current_contract": "4fd58cb3bac6494b907781d4837c3386a060e3bbe61f267f79077f8a822ae26a",
+  "current_scoring": "ad808db93f08e9d063f46183e4fd11bcd2a3cffda4dea5969cb8ae619e28d473",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1576,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_oeeis.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_oeeis.rs\",\n    \"sha256\": \"693cb9e02b845a0098f3790d1a9a4055a2ad6a34bff60d4c0a5fe047059a29a5\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=13, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_oeeis.rs\",\n      \"sha256\": \"693cb9e02b845a0098f3790d1a9a4055a2ad6a34bff60d4c0a5fe047059a29a5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 9\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_oeeis.rs",
+          "sha256": "693cb9e02b845a0098f3790d1a9a4055a2ad6a34bff60d4c0a5fe047059a29a5"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=13, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_oeeis.rs",
+            "sha256": "693cb9e02b845a0098f3790d1a9a4055a2ad6a34bff60d4c0a5fe047059a29a5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 9
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "ad808db93f08e9d063f46183e4fd11bcd2a3cffda4dea5969cb8ae619e28d473"
+    }
+  ]
+}

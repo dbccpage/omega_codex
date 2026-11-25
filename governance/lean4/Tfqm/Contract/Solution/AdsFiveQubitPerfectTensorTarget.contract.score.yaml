@@ -1,0 +1,206 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean",
+      "sha256": "07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:AdsFiveQubitPerfectTensorTarget",
+    "symbols": [
+      "contract.ads_five_qubit_perfect_tensor_target."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean at sha256 07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean",
+        "sha256": "07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "3aab932347cfa6b9b9d505c532cb19fb325bf71089a96f7cac5481a13b88557b",
+      "bytes": 1336,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/ads_five_qubit_perfect_tensor_target.lean",
+          "sha256": "07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/solution/ads_five_qubit_perfect_tensor_target",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.ads_five_qubit_perfect_tensor_target.«FrontierFiveQubitPerfectTensor.choi_generators_commute_and_group_order_64»",
+          "contract.ads_five_qubit_perfect_tensor_target.«FrontierFiveQubitPerfectTensor.choi_perfect_tensor_weight_distribution»",
+          "contract.ads_five_qubit_perfect_tensor_target.«FrontierFiveQubitPerfectTensor.all_twenty_3_3_bipartitions_maximal_entropy»",
+          "contract.ads_five_qubit_perfect_tensor_target.«FrontierFiveQubitPerfectTensor.five_qubit_logical_minimum_weight_3»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/ads_five_qubit_perfect_tensor_target.lean\",\n    \"sha256\": \"07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/solution/ads_five_qubit_perfect_tensor_target\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.ads_five_qubit_perfect_tensor_target.«FrontierFiveQubitPerfectTensor.choi_generators_commute_and_group_order_64»\",\n    \"contract.ads_five_qubit_perfect_tensor_target.«FrontierFiveQubitPerfectTensor.choi_perfect_tensor_weight_distribution»\",\n    \"contract.ads_five_qubit_perfect_tensor_target.«FrontierFiveQubitPerfectTensor.all_twenty_3_3_bipartitions_maximal_entropy»\",\n    \"contract.ads_five_qubit_perfect_tensor_target.«FrontierFiveQubitPerfectTensor.five_qubit_logical_minimum_weight_3»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/ads_five_qubit_perfect_tensor_target.lean"
+      ]
+    },
+    {
+      "sha256": "f072dc59e91b1ed043d9ae2644429e31516fc0db0cc6f0a5234778354b20c470",
+      "bytes": 1225,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean",
+          "sha256": "07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:AdsFiveQubitPerfectTensorTarget",
+        "symbols": [
+          "contract.ads_five_qubit_perfect_tensor_target."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean at sha256 07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean",
+            "sha256": "07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean\",\n    \"sha256\": \"07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Solution:AdsFiveQubitPerfectTensorTarget\",\n  \"symbols\": [\n    \"contract.ads_five_qubit_perfect_tensor_target.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean at sha256 07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean\",\n      \"sha256\": \"07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean"
+      ]
+    }
+  ],
+  "current_contract": "f072dc59e91b1ed043d9ae2644429e31516fc0db0cc6f0a5234778354b20c470",
+  "current_scoring": "c591f63e3d8c5270b34d449bfd7f2ea8e0cf6d0c3f206b4b99d789052c7cacd5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "a84fb50a928e30365a70697970aa7c0a603d0e02fce425f093fbb32f5bcbe58c",
+      "bytes": 1058,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/ads_five_qubit_perfect_tensor_target.lean",
+          "sha256": "07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/contract/solution/ads_five_qubit_perfect_tensor_target.lean",
+            "sha256": "07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 53,
+          "size_bytes": 3581,
+          "sorry_count": 0,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/ads_five_qubit_perfect_tensor_target.lean\",\n    \"sha256\": \"07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/contract/solution/ads_five_qubit_perfect_tensor_target.lean\",\n      \"sha256\": \"07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 53,\n    \"size_bytes\": 3581,\n    \"sorry_count\": 0,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/ads_five_qubit_perfect_tensor_target.lean"
+      ]
+    },
+    {
+      "sha256": "c591f63e3d8c5270b34d449bfd7f2ea8e0cf6d0c3f206b4b99d789052c7cacd5",
+      "bytes": 1211,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean",
+          "sha256": "07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 53,
+          "size_bytes": 3581,
+          "theorem_count": 4,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean",
+            "sha256": "07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean\",\n    \"sha256\": \"07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 53,\n    \"size_bytes\": 3581,\n    \"theorem_count\": 4,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean\",\n      \"sha256\": \"07cae534f7fce9b1f6cf81116f39f24be3655c88e6e9de7d75b718d8fa07b056\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/AdsFiveQubitPerfectTensorTarget.lean"
+      ]
+    }
+  ]
+}

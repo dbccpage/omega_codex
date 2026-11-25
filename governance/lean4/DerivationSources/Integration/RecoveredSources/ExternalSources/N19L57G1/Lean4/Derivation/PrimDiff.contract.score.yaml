@@ -1,0 +1,372 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean",
+      "sha256": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:PrimDiff",
+    "symbols": [
+      "Irrefl",
+      "Sym",
+      "Transpose",
+      "irrefl_witness_ne",
+      "selfdiff_consistent",
+      "symm_selfdiff_consistent",
+      "meta_diff_without_assertion",
+      "factors_through_point_iff",
+      "no_witness_on_subsingleton",
+      "D2",
+      "D2rev",
+      "S2",
+      "D2_irrefl",
+      "S2_irrefl",
+      "D2_witness",
+      "D2_initial_pointed",
+      "one_point_hosts_bare_witness",
+      "witnessed_irrefl_on_every_larger_carrier",
+      "Push",
+      "CollapseCollision",
+      "FidelityObstruction",
+      "push_witness",
+      "collision_of_identifying_witness",
+      "collision_not_irrefl",
+      "bare_collapse_admissible",
+      "collapse_unobstructed_without_fidelity",
+      "obstruction_under_irrefl",
+      "collision_transpose_invariant",
+      "orientation_data_invisible_to_collapse",
+      "bool_irrefl_witness_classification",
+      "D2_not_pointed_iso_S2",
+      "D2_S2_collapse_equiv",
+      "symmetric_no_equivariant_classifier",
+      "swap_is_S2_automorphism",
+      "oriented_rigid",
+      "oriented_classifier_exists",
+      "swap_carries_D2_to_D2rev",
+      "swap_twice_restores_D2",
+      "swap_twice_restores_D2rev",
+      "sym_D2_eq_S2",
+      "sym_D2rev_eq_S2",
+      "swap_auto_of_S2_not_of_D2",
+      "bool_irrefl_nonempty_classification",
+      "single_oriented_witness_consistent",
+      "multiplicity_invisible_to_presence",
+      "repetition_no_new_content",
+      "repetition_new_occurrence",
+      "const_presentation_unfaithful",
+      "id_presentation_faithful",
+      "Clos",
+      "Irred",
+      "clos_empty_id",
+      "irred_empty_iff_ne",
+      "irred_antitone",
+      "merger_erases"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean at sha256 a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean",
+        "sha256": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b"
+      }
+    ]
+  },
+  "current_contract": "f307e2f019af6900087f80cfe8f6098a6db6c0f79195f9d601aab34919f62b6e",
+  "current_scoring": "1ce454dbf0f9f6b6aa5eeaee31ec38489cbec071f0394a41be5d918adf106974",
+  "contract_history": [
+    {
+      "sha256": "2e49152faf99287affd43fa2cdc8f00fdfe91154d0e887467b4a57bd4715ca61",
+      "bytes": 2892,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean",
+          "sha256": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:PrimDiff",
+        "symbols": [
+          "Irrefl",
+          "Sym",
+          "Transpose",
+          "irrefl_witness_ne",
+          "selfdiff_consistent",
+          "symm_selfdiff_consistent",
+          "meta_diff_without_assertion",
+          "factors_through_point_iff",
+          "no_witness_on_subsingleton",
+          "D2",
+          "D2rev",
+          "S2",
+          "D2_irrefl",
+          "S2_irrefl",
+          "D2_witness",
+          "D2_initial_pointed",
+          "one_point_hosts_bare_witness",
+          "witnessed_irrefl_on_every_larger_carrier",
+          "Push",
+          "CollapseCollision",
+          "FidelityObstruction",
+          "push_witness",
+          "collision_of_identifying_witness",
+          "collision_not_irrefl",
+          "bare_collapse_admissible",
+          "collapse_unobstructed_without_fidelity",
+          "obstruction_under_irrefl",
+          "collision_transpose_invariant",
+          "orientation_data_invisible_to_collapse",
+          "bool_irrefl_witness_classification",
+          "D2_not_pointed_iso_S2",
+          "D2_S2_collapse_equiv",
+          "symmetric_no_equivariant_classifier",
+          "swap_is_S2_automorphism",
+          "oriented_rigid",
+          "oriented_classifier_exists",
+          "swap_carries_D2_to_D2rev",
+          "swap_twice_restores_D2",
+          "swap_twice_restores_D2rev",
+          "sym_D2_eq_S2",
+          "sym_D2rev_eq_S2",
+          "swap_auto_of_S2_not_of_D2",
+          "bool_irrefl_nonempty_classification",
+          "single_oriented_witness_consistent",
+          "multiplicity_invisible_to_presence",
+          "repetition_no_new_content",
+          "repetition_new_occurrence",
+          "const_presentation_unfaithful",
+          "id_presentation_faithful",
+          "Clos",
+          "Irred",
+          "clos_empty_id",
+          "irred_empty_iff_ne",
+          "irred_antitone",
+          "merger_erases"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean at sha256 a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean",
+            "sha256": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean\",\n    \"sha256\": \"a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:PrimDiff\",\n  \"symbols\": [\n    \"Irrefl\",\n    \"Sym\",\n    \"Transpose\",\n    \"irrefl_witness_ne\",\n    \"selfdiff_consistent\",\n    \"symm_selfdiff_consistent\",\n    \"meta_diff_without_assertion\",\n    \"factors_through_point_iff\",\n    \"no_witness_on_subsingleton\",\n    \"D2\",\n    \"D2rev\",\n    \"S2\",\n    \"D2_irrefl\",\n    \"S2_irrefl\",\n    \"D2_witness\",\n    \"D2_initial_pointed\",\n    \"one_point_hosts_bare_witness\",\n    \"witnessed_irrefl_on_every_larger_carrier\",\n    \"Push\",\n    \"CollapseCollision\",\n    \"FidelityObstruction\",\n    \"push_witness\",\n    \"collision_of_identifying_witness\",\n    \"collision_not_irrefl\",\n    \"bare_collapse_admissible\",\n    \"collapse_unobstructed_without_fidelity\",\n    \"obstruction_under_irrefl\",\n    \"collision_transpose_invariant\",\n    \"orientation_data_invisible_to_collapse\",\n    \"bool_irrefl_witness_classification\",\n    \"D2_not_pointed_iso_S2\",\n    \"D2_S2_collapse_equiv\",\n    \"symmetric_no_equivariant_classifier\",\n    \"swap_is_S2_automorphism\",\n    \"oriented_rigid\",\n    \"oriented_classifier_exists\",\n    \"swap_carries_D2_to_D2rev\",\n    \"swap_twice_restores_D2\",\n    \"swap_twice_restores_D2rev\",\n    \"sym_D2_eq_S2\",\n    \"sym_D2rev_eq_S2\",\n    \"swap_auto_of_S2_not_of_D2\",\n    \"bool_irrefl_nonempty_classification\",\n    \"single_oriented_witness_consistent\",\n    \"multiplicity_invisible_to_presence\",\n    \"repetition_no_new_content\",\n    \"repetition_new_occurrence\",\n    \"const_presentation_unfaithful\",\n    \"id_presentation_faithful\",\n    \"Clos\",\n    \"Irred\",\n    \"clos_empty_id\",\n    \"irred_empty_iff_ne\",\n    \"irred_antitone\",\n    \"merger_erases\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean at sha256 a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean\",\n      \"sha256\": \"a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean"
+      ]
+    },
+    {
+      "sha256": "f307e2f019af6900087f80cfe8f6098a6db6c0f79195f9d601aab34919f62b6e",
+      "bytes": 2888,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean",
+          "sha256": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:PrimDiff",
+        "symbols": [
+          "Irrefl",
+          "Sym",
+          "Transpose",
+          "irrefl_witness_ne",
+          "selfdiff_consistent",
+          "symm_selfdiff_consistent",
+          "meta_diff_without_assertion",
+          "factors_through_point_iff",
+          "no_witness_on_subsingleton",
+          "D2",
+          "D2rev",
+          "S2",
+          "D2_irrefl",
+          "S2_irrefl",
+          "D2_witness",
+          "D2_initial_pointed",
+          "one_point_hosts_bare_witness",
+          "witnessed_irrefl_on_every_larger_carrier",
+          "Push",
+          "CollapseCollision",
+          "FidelityObstruction",
+          "push_witness",
+          "collision_of_identifying_witness",
+          "collision_not_irrefl",
+          "bare_collapse_admissible",
+          "collapse_unobstructed_without_fidelity",
+          "obstruction_under_irrefl",
+          "collision_transpose_invariant",
+          "orientation_data_invisible_to_collapse",
+          "bool_irrefl_witness_classification",
+          "D2_not_pointed_iso_S2",
+          "D2_S2_collapse_equiv",
+          "symmetric_no_equivariant_classifier",
+          "swap_is_S2_automorphism",
+          "oriented_rigid",
+          "oriented_classifier_exists",
+          "swap_carries_D2_to_D2rev",
+          "swap_twice_restores_D2",
+          "swap_twice_restores_D2rev",
+          "sym_D2_eq_S2",
+          "sym_D2rev_eq_S2",
+          "swap_auto_of_S2_not_of_D2",
+          "bool_irrefl_nonempty_classification",
+          "single_oriented_witness_consistent",
+          "multiplicity_invisible_to_presence",
+          "repetition_no_new_content",
+          "repetition_new_occurrence",
+          "const_presentation_unfaithful",
+          "id_presentation_faithful",
+          "Clos",
+          "Irred",
+          "clos_empty_id",
+          "irred_empty_iff_ne",
+          "irred_antitone",
+          "merger_erases"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean at sha256 a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean",
+            "sha256": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean\",\n    \"sha256\": \"a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:PrimDiff\",\n  \"symbols\": [\n    \"Irrefl\",\n    \"Sym\",\n    \"Transpose\",\n    \"irrefl_witness_ne\",\n    \"selfdiff_consistent\",\n    \"symm_selfdiff_consistent\",\n    \"meta_diff_without_assertion\",\n    \"factors_through_point_iff\",\n    \"no_witness_on_subsingleton\",\n    \"D2\",\n    \"D2rev\",\n    \"S2\",\n    \"D2_irrefl\",\n    \"S2_irrefl\",\n    \"D2_witness\",\n    \"D2_initial_pointed\",\n    \"one_point_hosts_bare_witness\",\n    \"witnessed_irrefl_on_every_larger_carrier\",\n    \"Push\",\n    \"CollapseCollision\",\n    \"FidelityObstruction\",\n    \"push_witness\",\n    \"collision_of_identifying_witness\",\n    \"collision_not_irrefl\",\n    \"bare_collapse_admissible\",\n    \"collapse_unobstructed_without_fidelity\",\n    \"obstruction_under_irrefl\",\n    \"collision_transpose_invariant\",\n    \"orientation_data_invisible_to_collapse\",\n    \"bool_irrefl_witness_classification\",\n    \"D2_not_pointed_iso_S2\",\n    \"D2_S2_collapse_equiv\",\n    \"symmetric_no_equivariant_classifier\",\n    \"swap_is_S2_automorphism\",\n    \"oriented_rigid\",\n    \"oriented_classifier_exists\",\n    \"swap_carries_D2_to_D2rev\",\n    \"swap_twice_restores_D2\",\n    \"swap_twice_restores_D2rev\",\n    \"sym_D2_eq_S2\",\n    \"sym_D2rev_eq_S2\",\n    \"swap_auto_of_S2_not_of_D2\",\n    \"bool_irrefl_nonempty_classification\",\n    \"single_oriented_witness_consistent\",\n    \"multiplicity_invisible_to_presence\",\n    \"repetition_no_new_content\",\n    \"repetition_new_occurrence\",\n    \"const_presentation_unfaithful\",\n    \"id_presentation_faithful\",\n    \"Clos\",\n    \"Irred\",\n    \"clos_empty_id\",\n    \"irred_empty_iff_ne\",\n    \"irred_antitone\",\n    \"merger_erases\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean at sha256 a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean\",\n      \"sha256\": \"a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "1d0e8b87c2292b207dfb85f8d9c5222a53df724312feb7a9381da2f6da19ebd0",
+      "bytes": 1303,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean",
+          "sha256": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 545,
+          "size_bytes": 22642,
+          "theorem_count": 44,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 55
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean",
+            "sha256": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean\",\n    \"sha256\": \"a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 545,\n    \"size_bytes\": 22642,\n    \"theorem_count\": 44,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 55\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean\",\n      \"sha256\": \"a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean"
+      ]
+    },
+    {
+      "sha256": "1ce454dbf0f9f6b6aa5eeaee31ec38489cbec071f0394a41be5d918adf106974",
+      "bytes": 1301,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean",
+          "sha256": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 545,
+          "size_bytes": 22642,
+          "theorem_count": 44,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 55
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean",
+            "sha256": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean\",\n    \"sha256\": \"a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 545,\n    \"size_bytes\": 22642,\n    \"theorem_count\": 44,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 55\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean\",\n      \"sha256\": \"a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean"
+      ]
+    }
+  ]
+}

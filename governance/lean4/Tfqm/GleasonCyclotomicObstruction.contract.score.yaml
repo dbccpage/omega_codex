@@ -1,0 +1,586 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/GleasonCyclotomicObstruction.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/GleasonCyclotomicObstruction.lean",
+      "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:GleasonCyclotomicObstruction",
+    "symbols": [
+      "Vec4",
+      "dot4",
+      "norm_sq4",
+      "v0",
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6",
+      "v7",
+      "v8",
+      "v9",
+      "v10",
+      "v11",
+      "v12",
+      "v13",
+      "v14",
+      "v15",
+      "v16",
+      "v17",
+      "cabello18",
+      "cabello_18_count",
+      "tetrad0",
+      "tetrad1",
+      "tetrad2",
+      "tetrad3",
+      "tetrad4",
+      "tetrad5",
+      "tetrad6",
+      "tetrad7",
+      "tetrad8",
+      "cabello_contexts",
+      "cabello_9_tetrad_count",
+      "is_pairwise_ortho4",
+      "cabello_tetrads_orthogonal",
+      "cabello_no_integer_frame_assignment",
+      "SymMat4",
+      "quad_form",
+      "M_bad",
+      "scaled_ratio_4",
+      "bad_mat_rays_nonneg",
+      "bad_mat_rays_bounded",
+      "tetrad_sum_scaled_4",
+      "bad_mat_tetrad_sums_8",
+      "w_witness",
+      "bad_mat_witness_negative",
+      "frame_additivity_not_force_psd",
+      "all_cabello_checks_do_not_certify_psd",
+      "Vec3",
+      "norm_sq3",
+      "on_sphere_25",
+      "in_U",
+      "in_V",
+      "no_int_2z2_eq_25",
+      "sphere_clopen_partition",
+      "U_disjoint_V",
+      "pole_x",
+      "pole_z",
+      "pole_x_on_sphere"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/GleasonCyclotomicObstruction.lean at sha256 1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/GleasonCyclotomicObstruction.lean",
+        "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1624,
+      "original_paths": [
+        "lean4/H054GleasonCyclotomicObstruction.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/H054GleasonCyclotomicObstruction.lean\",\n    \"sha256\": \"9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/H054GleasonCyclotomicObstruction.lean\",\n      \"sha256\": \"9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11\",\n  \"subject\": \"lean4/H054GleasonCyclotomicObstruction.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/H054GleasonCyclotomicObstruction.lean",
+          "sha256": "9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/H054GleasonCyclotomicObstruction.lean",
+            "sha256": "9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11",
+        "subject": "lean4/H054GleasonCyclotomicObstruction.lean"
+      },
+      "sha256": "9900cf3204c9cb85ac15d90f723a0d568a9917a766da33befc083aecf4c7b76b"
+    },
+    {
+      "bytes": 1616,
+      "original_paths": [
+        "lean4/GleasonCyclotomicObstruction.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GleasonCyclotomicObstruction.lean\",\n    \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/H054GleasonCyclotomicObstruction.lean\",\n      \"sha256\": \"9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11\",\n  \"subject\": \"lean4/GleasonCyclotomicObstruction.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GleasonCyclotomicObstruction.lean",
+          "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/H054GleasonCyclotomicObstruction.lean",
+            "sha256": "9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11",
+        "subject": "lean4/GleasonCyclotomicObstruction.lean"
+      },
+      "sha256": "e5d5bb1238fca77e4f12386a7eed91c5d5e0e03eb624d195291a68fd82c58a10"
+    },
+    {
+      "sha256": "199210eda961becba20bfcf6f6a6eaeb01777981a462b06450a48d95f32ed6fd",
+      "bytes": 1936,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/GleasonCyclotomicObstruction.lean",
+          "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/GleasonCyclotomicObstruction",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Vec4",
+          "dot4",
+          "norm_sq4",
+          "v0",
+          "v1",
+          "v2",
+          "v3",
+          "v4",
+          "v5",
+          "v6",
+          "v7",
+          "v8",
+          "v9",
+          "v10",
+          "v11",
+          "v12",
+          "v13",
+          "v14",
+          "v15",
+          "v16",
+          "v17",
+          "cabello18",
+          "cabello_18_count",
+          "tetrad0",
+          "tetrad1",
+          "tetrad2",
+          "tetrad3",
+          "tetrad4",
+          "tetrad5",
+          "tetrad6",
+          "tetrad7",
+          "tetrad8",
+          "cabello_contexts",
+          "cabello_9_tetrad_count",
+          "is_pairwise_ortho4",
+          "cabello_tetrads_orthogonal",
+          "cabello_no_integer_frame_assignment",
+          "SymMat4",
+          "quad_form",
+          "M_bad",
+          "scaled_ratio_4",
+          "bad_mat_rays_nonneg",
+          "bad_mat_rays_bounded",
+          "tetrad_sum_scaled_4",
+          "bad_mat_tetrad_sums_8",
+          "w_witness",
+          "bad_mat_witness_negative",
+          "frame_additivity_not_force_psd",
+          "all_cabello_checks_do_not_certify_psd",
+          "Vec3",
+          "norm_sq3",
+          "on_sphere_25",
+          "in_U",
+          "in_V",
+          "no_int_2z2_eq_25",
+          "sphere_clopen_partition",
+          "U_disjoint_V",
+          "pole_x",
+          "pole_z",
+          "pole_x_on_sphere",
+          "pole_x_in_U",
+          "pole_z_on_sphere",
+          "pole_z_in_V",
+          "sphere_disconnected_witness"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/GleasonCyclotomicObstruction.lean\",\n    \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/GleasonCyclotomicObstruction\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Vec4\",\n    \"dot4\",\n    \"norm_sq4\",\n    \"v0\",\n    \"v1\",\n    \"v2\",\n    \"v3\",\n    \"v4\",\n    \"v5\",\n    \"v6\",\n    \"v7\",\n    \"v8\",\n    \"v9\",\n    \"v10\",\n    \"v11\",\n    \"v12\",\n    \"v13\",\n    \"v14\",\n    \"v15\",\n    \"v16\",\n    \"v17\",\n    \"cabello18\",\n    \"cabello_18_count\",\n    \"tetrad0\",\n    \"tetrad1\",\n    \"tetrad2\",\n    \"tetrad3\",\n    \"tetrad4\",\n    \"tetrad5\",\n    \"tetrad6\",\n    \"tetrad7\",\n    \"tetrad8\",\n    \"cabello_contexts\",\n    \"cabello_9_tetrad_count\",\n    \"is_pairwise_ortho4\",\n    \"cabello_tetrads_orthogonal\",\n    \"cabello_no_integer_frame_assignment\",\n    \"SymMat4\",\n    \"quad_form\",\n    \"M_bad\",\n    \"scaled_ratio_4\",\n    \"bad_mat_rays_nonneg\",\n    \"bad_mat_rays_bounded\",\n    \"tetrad_sum_scaled_4\",\n    \"bad_mat_tetrad_sums_8\",\n    \"w_witness\",\n    \"bad_mat_witness_negative\",\n    \"frame_additivity_not_force_psd\",\n    \"all_cabello_checks_do_not_certify_psd\",\n    \"Vec3\",\n    \"norm_sq3\",\n    \"on_sphere_25\",\n    \"in_U\",\n    \"in_V\",\n    \"no_int_2z2_eq_25\",\n    \"sphere_clopen_partition\",\n    \"U_disjoint_V\",\n    \"pole_x\",\n    \"pole_z\",\n    \"pole_x_on_sphere\",\n    \"pole_x_in_U\",\n    \"pole_z_on_sphere\",\n    \"pole_z_in_V\",\n    \"sphere_disconnected_witness\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/GleasonCyclotomicObstruction.lean"
+      ]
+    },
+    {
+      "sha256": "c914f7393470ab2f664c3d36b736c01ab218c67becf70f253e650082d5064b51",
+      "bytes": 2157,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/GleasonCyclotomicObstruction.lean",
+          "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:GleasonCyclotomicObstruction",
+        "symbols": [
+          "Vec4",
+          "dot4",
+          "norm_sq4",
+          "v0",
+          "v1",
+          "v2",
+          "v3",
+          "v4",
+          "v5",
+          "v6",
+          "v7",
+          "v8",
+          "v9",
+          "v10",
+          "v11",
+          "v12",
+          "v13",
+          "v14",
+          "v15",
+          "v16",
+          "v17",
+          "cabello18",
+          "cabello_18_count",
+          "tetrad0",
+          "tetrad1",
+          "tetrad2",
+          "tetrad3",
+          "tetrad4",
+          "tetrad5",
+          "tetrad6",
+          "tetrad7",
+          "tetrad8",
+          "cabello_contexts",
+          "cabello_9_tetrad_count",
+          "is_pairwise_ortho4",
+          "cabello_tetrads_orthogonal",
+          "cabello_no_integer_frame_assignment",
+          "SymMat4",
+          "quad_form",
+          "M_bad",
+          "scaled_ratio_4",
+          "bad_mat_rays_nonneg",
+          "bad_mat_rays_bounded",
+          "tetrad_sum_scaled_4",
+          "bad_mat_tetrad_sums_8",
+          "w_witness",
+          "bad_mat_witness_negative",
+          "frame_additivity_not_force_psd",
+          "all_cabello_checks_do_not_certify_psd",
+          "Vec3",
+          "norm_sq3",
+          "on_sphere_25",
+          "in_U",
+          "in_V",
+          "no_int_2z2_eq_25",
+          "sphere_clopen_partition",
+          "U_disjoint_V",
+          "pole_x",
+          "pole_z",
+          "pole_x_on_sphere"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/GleasonCyclotomicObstruction.lean at sha256 1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/GleasonCyclotomicObstruction.lean",
+            "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/GleasonCyclotomicObstruction.lean\",\n    \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:GleasonCyclotomicObstruction\",\n  \"symbols\": [\n    \"Vec4\",\n    \"dot4\",\n    \"norm_sq4\",\n    \"v0\",\n    \"v1\",\n    \"v2\",\n    \"v3\",\n    \"v4\",\n    \"v5\",\n    \"v6\",\n    \"v7\",\n    \"v8\",\n    \"v9\",\n    \"v10\",\n    \"v11\",\n    \"v12\",\n    \"v13\",\n    \"v14\",\n    \"v15\",\n    \"v16\",\n    \"v17\",\n    \"cabello18\",\n    \"cabello_18_count\",\n    \"tetrad0\",\n    \"tetrad1\",\n    \"tetrad2\",\n    \"tetrad3\",\n    \"tetrad4\",\n    \"tetrad5\",\n    \"tetrad6\",\n    \"tetrad7\",\n    \"tetrad8\",\n    \"cabello_contexts\",\n    \"cabello_9_tetrad_count\",\n    \"is_pairwise_ortho4\",\n    \"cabello_tetrads_orthogonal\",\n    \"cabello_no_integer_frame_assignment\",\n    \"SymMat4\",\n    \"quad_form\",\n    \"M_bad\",\n    \"scaled_ratio_4\",\n    \"bad_mat_rays_nonneg\",\n    \"bad_mat_rays_bounded\",\n    \"tetrad_sum_scaled_4\",\n    \"bad_mat_tetrad_sums_8\",\n    \"w_witness\",\n    \"bad_mat_witness_negative\",\n    \"frame_additivity_not_force_psd\",\n    \"all_cabello_checks_do_not_certify_psd\",\n    \"Vec3\",\n    \"norm_sq3\",\n    \"on_sphere_25\",\n    \"in_U\",\n    \"in_V\",\n    \"no_int_2z2_eq_25\",\n    \"sphere_clopen_partition\",\n    \"U_disjoint_V\",\n    \"pole_x\",\n    \"pole_z\",\n    \"pole_x_on_sphere\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/GleasonCyclotomicObstruction.lean at sha256 1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/GleasonCyclotomicObstruction.lean\",\n      \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/GleasonCyclotomicObstruction.lean"
+      ]
+    }
+  ],
+  "current_contract": "c914f7393470ab2f664c3d36b736c01ab218c67becf70f253e650082d5064b51",
+  "current_scoring": "83bf8e9c3e0f95ecf7976794c3a50869f4da2b370994e2a500a16e2324f136e6",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1606,
+      "original_paths": [
+        "lean4/H054GleasonCyclotomicObstruction.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/H054GleasonCyclotomicObstruction.lean\",\n    \"sha256\": \"9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/H054GleasonCyclotomicObstruction.lean\",\n      \"sha256\": \"9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/H054GleasonCyclotomicObstruction.lean",
+          "sha256": "9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/H054GleasonCyclotomicObstruction.lean",
+            "sha256": "9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "838da900a0ee924d7e2f9ded1dc25dff90eaae17a3d23cb7f616182d2b691068"
+    },
+    {
+      "bytes": 2047,
+      "original_paths": [
+        "lean4/GleasonCyclotomicObstruction.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GleasonCyclotomicObstruction.lean\",\n    \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/H054GleasonCyclotomicObstruction.lean\",\n      \"sha256\": \"9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/H054GleasonCyclotomicObstruction.lean\",\n    \"from_sha256\": \"9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GleasonCyclotomicObstruction.lean",
+          "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/H054GleasonCyclotomicObstruction.lean",
+            "sha256": "9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/H054GleasonCyclotomicObstruction.lean",
+          "from_sha256": "9a4cb7494e8a8af61e7d060e556c6da868d917b05b4fd7e4c56dda12b2f63d11",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "0e6be0e84a91e21a2a4adf0ccda8855bcfd9ee73b17d9f4649631deebd591c18"
+    },
+    {
+      "sha256": "e67a048bbcb8f5b5e316c83d42fd95f1bd5a2f28749c9fd7ece8c82858b9eae3",
+      "bytes": 1009,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/GleasonCyclotomicObstruction.lean",
+          "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/GleasonCyclotomicObstruction.lean",
+            "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 330,
+          "size_bytes": 10760,
+          "sorry_count": 0,
+          "theorem_count": 27
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/GleasonCyclotomicObstruction.lean\",\n    \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/GleasonCyclotomicObstruction.lean\",\n      \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 330,\n    \"size_bytes\": 10760,\n    \"sorry_count\": 0,\n    \"theorem_count\": 27\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/GleasonCyclotomicObstruction.lean"
+      ]
+    },
+    {
+      "sha256": "83bf8e9c3e0f95ecf7976794c3a50869f4da2b370994e2a500a16e2324f136e6",
+      "bytes": 1173,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/GleasonCyclotomicObstruction.lean",
+          "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 330,
+          "size_bytes": 10760,
+          "theorem_count": 27,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 81
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/GleasonCyclotomicObstruction.lean",
+            "sha256": "1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/GleasonCyclotomicObstruction.lean\",\n    \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 330,\n    \"size_bytes\": 10760,\n    \"theorem_count\": 27,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 81\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/GleasonCyclotomicObstruction.lean\",\n      \"sha256\": \"1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/GleasonCyclotomicObstruction.lean"
+      ]
+    }
+  ]
+}

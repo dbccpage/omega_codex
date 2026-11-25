@@ -1,0 +1,177 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/lie_theory/src/lib.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/lie_theory/src/lib.rs",
+      "sha256": "aeac55ed963abaaf458d88bad76da9875434bc450fcc034bf2f4ff09bd016f29"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/lie_theory/src/lib.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:lie_theory:src:lib",
+    "evidence": [
+      {
+        "path": "code/rust/src/lie_theory/src/lib.rs",
+        "sha256": "aeac55ed963abaaf458d88bad76da9875434bc450fcc034bf2f4ff09bd016f29"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "`engine_lie_theory` -- exact finite groups, Lie groups and Lie algebras. Every quantity is exact: rationals, cyclotomic and quadratic number fields. There is no floating point and no tolerance; a computation that would need one is refused with a typed error. Scalars come from `engine_number_theory`,",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "cayley",
+      "cayley_unitary",
+      "clifford",
+      "finite_group",
+      "finite_groupoid_algebra",
+      "finite_path_algebra",
+      "twisted_abelian_algebra",
+      "finite_order",
+      "heisenberg",
+      "lie_algebra",
+      "lorentz",
+      "pauli_symplectic",
+      "rotation",
+      "scalar",
+      "su2",
+      "su2_matrix",
+      "su_n",
+      "QMatrix",
+      "weyl_operators",
+      "So2Carrier",
+      "So2Error",
+      "admit_so2"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1667,
+      "original_paths": [
+        "code/rust/src/lie_theory/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lie_theory/src/lib.rs\",\n    \"sha256\": \"aeac55ed963abaaf458d88bad76da9875434bc450fcc034bf2f4ff09bd016f29\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/lie_theory/src/lib.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:lie_theory:src:lib\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"`engine_lie_theory` -- exact finite groups, Lie groups and Lie algebras. Every quantity is exact: rationals, cyclotomic and quadratic number fields. There is no floating point and no tolerance; a computation that would need one is refused with a typed error. Scalars come from `engine_number_theory`,\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"cayley\",\n    \"cayley_unitary\",\n    \"clifford\",\n    \"finite_group\",\n    \"finite_groupoid_algebra\",\n    \"finite_path_algebra\",\n    \"twisted_abelian_algebra\",\n    \"finite_order\",\n    \"heisenberg\",\n    \"lie_algebra\",\n    \"lorentz\",\n    \"pauli_symplectic\",\n    \"rotation\",\n    \"scalar\",\n    \"su2\",\n    \"su2_matrix\",\n    \"su_n\",\n    \"QMatrix\",\n    \"weyl_operators\",\n    \"So2Carrier\",\n    \"So2Error\",\n    \"admit_so2\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lie_theory/src/lib.rs\",\n      \"sha256\": \"aeac55ed963abaaf458d88bad76da9875434bc450fcc034bf2f4ff09bd016f29\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lie_theory/src/lib.rs",
+          "sha256": "aeac55ed963abaaf458d88bad76da9875434bc450fcc034bf2f4ff09bd016f29"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/lie_theory/src/lib.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:lie_theory:src:lib",
+        "evidence": [
+          {
+            "path": "code/rust/src/lie_theory/src/lib.rs",
+            "sha256": "aeac55ed963abaaf458d88bad76da9875434bc450fcc034bf2f4ff09bd016f29"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "`engine_lie_theory` -- exact finite groups, Lie groups and Lie algebras. Every quantity is exact: rationals, cyclotomic and quadratic number fields. There is no floating point and no tolerance; a computation that would need one is refused with a typed error. Scalars come from `engine_number_theory`,",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "cayley",
+          "cayley_unitary",
+          "clifford",
+          "finite_group",
+          "finite_groupoid_algebra",
+          "finite_path_algebra",
+          "twisted_abelian_algebra",
+          "finite_order",
+          "heisenberg",
+          "lie_algebra",
+          "lorentz",
+          "pauli_symplectic",
+          "rotation",
+          "scalar",
+          "su2",
+          "su2_matrix",
+          "su_n",
+          "QMatrix",
+          "weyl_operators",
+          "So2Carrier",
+          "So2Error",
+          "admit_so2"
+        ]
+      },
+      "sha256": "559da2a716326f917261d9127e203920a635bbbf4b00a5efda4bca31132355ad"
+    }
+  ],
+  "current_contract": "559da2a716326f917261d9127e203920a635bbbf4b00a5efda4bca31132355ad",
+  "current_scoring": "862deb7e1d53bbaf887147dec6834dda347726bbd4bf31f9f43b8b0aeca40421",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1597,
+      "original_paths": [
+        "code/rust/src/lie_theory/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lie_theory/src/lib.rs\",\n    \"sha256\": \"aeac55ed963abaaf458d88bad76da9875434bc450fcc034bf2f4ff09bd016f29\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=6, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/lie_theory/src/lib.rs\",\n      \"sha256\": \"aeac55ed963abaaf458d88bad76da9875434bc450fcc034bf2f4ff09bd016f29\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=143, methods=11, public_symbols=22).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 6,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 143,\n    \"max_nesting\": 1,\n    \"own_tests\": 3,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lie_theory/src/lib.rs",
+          "sha256": "aeac55ed963abaaf458d88bad76da9875434bc450fcc034bf2f4ff09bd016f29"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=6, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/lie_theory/src/lib.rs",
+            "sha256": "aeac55ed963abaaf458d88bad76da9875434bc450fcc034bf2f4ff09bd016f29"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=143, methods=11, public_symbols=22).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 6,
+          "file_max_ccn": 8,
+          "file_nloc": 143,
+          "max_nesting": 1,
+          "own_tests": 3
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "862deb7e1d53bbaf887147dec6834dda347726bbd4bf31f9f43b8b0aeca40421"
+    }
+  ]
+}

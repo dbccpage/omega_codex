@@ -1,0 +1,133 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_runner.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_runner.rs",
+      "sha256": "f29fae3e9ba9f30cad94030de138ab5a162e23210f93e59a3df97311049f4c76"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wf_research_bind_runner.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Bounded finite control for WF-RESEARCH-BIND-RUNNER.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Witness",
+      "reject_model_stage5_or_copied_stage8_terminal",
+      "witness",
+      "wf_research_bind_runner_witness_matches_derivation",
+      "fmt",
+      "secondary_gcd",
+      "try_new",
+      "ratio",
+      "five_over_eight_stays_and_two_over_four_reduces",
+      "a_zero_denominator_is_refused"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1281,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_runner.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_runner.rs\",\n    \"sha256\": \"f29fae3e9ba9f30cad94030de138ab5a162e23210f93e59a3df97311049f4c76\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wf_research_bind_runner.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Bounded finite control for WF-RESEARCH-BIND-RUNNER.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Witness\",\n    \"reject_model_stage5_or_copied_stage8_terminal\",\n    \"witness\",\n    \"wf_research_bind_runner_witness_matches_derivation\",\n    \"fmt\",\n    \"secondary_gcd\",\n    \"try_new\",\n    \"ratio\",\n    \"five_over_eight_stays_and_two_over_four_reduces\",\n    \"a_zero_denominator_is_refused\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_runner.rs",
+          "sha256": "f29fae3e9ba9f30cad94030de138ab5a162e23210f93e59a3df97311049f4c76"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wf_research_bind_runner.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Bounded finite control for WF-RESEARCH-BIND-RUNNER.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Witness",
+          "reject_model_stage5_or_copied_stage8_terminal",
+          "witness",
+          "wf_research_bind_runner_witness_matches_derivation",
+          "fmt",
+          "secondary_gcd",
+          "try_new",
+          "ratio",
+          "five_over_eight_stays_and_two_over_four_reduces",
+          "a_zero_denominator_is_refused"
+        ]
+      },
+      "sha256": "b85830bb973b257a0ca2fcbf28771ac8659d1e4b14b06b3f959dcb66cdb93092"
+    }
+  ],
+  "current_contract": "b85830bb973b257a0ca2fcbf28771ac8659d1e4b14b06b3f959dcb66cdb93092",
+  "current_scoring": "d74de63f32727a03b4b82a5de6bf61dcf89b012aba1729ab214d4a1b6f49fd77",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1577,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_runner.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_runner.rs\",\n    \"sha256\": \"f29fae3e9ba9f30cad94030de138ab5a162e23210f93e59a3df97311049f4c76\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_runner.rs\",\n      \"sha256\": \"f29fae3e9ba9f30cad94030de138ab5a162e23210f93e59a3df97311049f4c76\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 5\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_runner.rs",
+          "sha256": "f29fae3e9ba9f30cad94030de138ab5a162e23210f93e59a3df97311049f4c76"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_runner.rs",
+            "sha256": "f29fae3e9ba9f30cad94030de138ab5a162e23210f93e59a3df97311049f4c76"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 5
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "d74de63f32727a03b4b82a5de6bf61dcf89b012aba1729ab214d4a1b6f49fd77"
+    }
+  ]
+}

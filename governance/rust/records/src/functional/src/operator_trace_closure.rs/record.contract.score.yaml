@@ -1,0 +1,185 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/functional/src/operator_trace_closure.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/functional/src/operator_trace_closure.rs",
+      "sha256": "a73c73ff603d15e7ff58b6f3967e8d8749da3d298e46508953f994859a45301c"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/functional/src/operator_trace_closure.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:functional:src:operator_trace_closure",
+    "evidence": [
+      {
+        "path": "code/rust/src/functional/src/operator_trace_closure.rs",
+        "sha256": "a73c73ff603d15e7ff58b6f3967e8d8749da3d298e46508953f994859a45301c"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Exact half-trace gauges and closure bounds on declared operator repair quotients. Supplied Jordan parts and primal/dual witnesses are replayed over `Q(i)`. There is no spectral search here: an irrational trace norm has no rational witness in this interface. Signed scalar incidences act between equal",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Operator",
+      "OPERATOR_MATRIX_CALL_MAX_ELEMENTS",
+      "OPERATOR_MATRIX_CALL_MAX_SCALAR_OPS",
+      "OPERATOR_MAX_INPUT_MATRIX_ELEMENTS",
+      "OPERATOR_INPUT_MAX_RATIONAL_BITS",
+      "OPERATOR_MAX_FACE_INCIDENCES",
+      "OPERATOR_MAX_TRACELESS_BASIS_CHECKS",
+      "OperatorTraceError",
+      "is_canonical_rational",
+      "TraceRepairInput",
+      "TraceObserverInput",
+      "VerifiedTraceQuotient",
+      "verify_trace_quotient",
+      "validate_face_declaration",
+      "validate_operator_faces",
+      "evaluate_operator_face",
+      "verify_operator_chain",
+      "operator_boundary_norm",
+      "OperatorClosureWitness",
+      "VerifiedOperatorClosure",
+      "verify_operator_closure",
+      "KrausMapInput",
+      "verify_operator_repair_map",
+      "OperatorClosureTransportInput",
+      "VerifiedOperatorClosureTransport",
+      "verify_operator_closure_transport"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2169,
+      "original_paths": [
+        "code/rust/src/functional/src/operator_trace_closure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/functional/src/operator_trace_closure.rs\",\n    \"sha256\": \"a73c73ff603d15e7ff58b6f3967e8d8749da3d298e46508953f994859a45301c\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/functional/src/operator_trace_closure.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:functional:src:operator_trace_closure\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact half-trace gauges and closure bounds on declared operator repair quotients. Supplied Jordan parts and primal/dual witnesses are replayed over `Q(i)`. There is no spectral search here: an irrational trace norm has no rational witness in this interface. Signed scalar incidences act between equal\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Operator\",\n    \"OPERATOR_MATRIX_CALL_MAX_ELEMENTS\",\n    \"OPERATOR_MATRIX_CALL_MAX_SCALAR_OPS\",\n    \"OPERATOR_MAX_INPUT_MATRIX_ELEMENTS\",\n    \"OPERATOR_INPUT_MAX_RATIONAL_BITS\",\n    \"OPERATOR_MAX_FACE_INCIDENCES\",\n    \"OPERATOR_MAX_TRACELESS_BASIS_CHECKS\",\n    \"OperatorTraceError\",\n    \"is_canonical_rational\",\n    \"TraceRepairInput\",\n    \"TraceObserverInput\",\n    \"VerifiedTraceQuotient\",\n    \"verify_trace_quotient\",\n    \"validate_face_declaration\",\n    \"validate_operator_faces\",\n    \"evaluate_operator_face\",\n    \"verify_operator_chain\",\n    \"operator_boundary_norm\",\n    \"OperatorClosureWitness\",\n    \"VerifiedOperatorClosure\",\n    \"verify_operator_closure\",\n    \"KrausMapInput\",\n    \"verify_operator_repair_map\",\n    \"OperatorClosureTransportInput\",\n    \"VerifiedOperatorClosureTransport\",\n    \"verify_operator_closure_transport\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/functional/src/operator_trace_closure.rs\",\n      \"sha256\": \"a73c73ff603d15e7ff58b6f3967e8d8749da3d298e46508953f994859a45301c\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/functional/src/operator_trace_closure.rs",
+          "sha256": "a73c73ff603d15e7ff58b6f3967e8d8749da3d298e46508953f994859a45301c"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/functional/src/operator_trace_closure.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:functional:src:operator_trace_closure",
+        "evidence": [
+          {
+            "path": "code/rust/src/functional/src/operator_trace_closure.rs",
+            "sha256": "a73c73ff603d15e7ff58b6f3967e8d8749da3d298e46508953f994859a45301c"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact half-trace gauges and closure bounds on declared operator repair quotients. Supplied Jordan parts and primal/dual witnesses are replayed over `Q(i)`. There is no spectral search here: an irrational trace norm has no rational witness in this interface. Signed scalar incidences act between equal",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Operator",
+          "OPERATOR_MATRIX_CALL_MAX_ELEMENTS",
+          "OPERATOR_MATRIX_CALL_MAX_SCALAR_OPS",
+          "OPERATOR_MAX_INPUT_MATRIX_ELEMENTS",
+          "OPERATOR_INPUT_MAX_RATIONAL_BITS",
+          "OPERATOR_MAX_FACE_INCIDENCES",
+          "OPERATOR_MAX_TRACELESS_BASIS_CHECKS",
+          "OperatorTraceError",
+          "is_canonical_rational",
+          "TraceRepairInput",
+          "TraceObserverInput",
+          "VerifiedTraceQuotient",
+          "verify_trace_quotient",
+          "validate_face_declaration",
+          "validate_operator_faces",
+          "evaluate_operator_face",
+          "verify_operator_chain",
+          "operator_boundary_norm",
+          "OperatorClosureWitness",
+          "VerifiedOperatorClosure",
+          "verify_operator_closure",
+          "KrausMapInput",
+          "verify_operator_repair_map",
+          "OperatorClosureTransportInput",
+          "VerifiedOperatorClosureTransport",
+          "verify_operator_closure_transport"
+        ]
+      },
+      "sha256": "7779715e3dee3b74405698d8cef060ff9d1cac9d20832c6be2fc1761a2c846a4"
+    }
+  ],
+  "current_contract": "7779715e3dee3b74405698d8cef060ff9d1cac9d20832c6be2fc1761a2c846a4",
+  "current_scoring": "a70f8143c47c25da0bf14bbfba948992addb4b50885e0881ebabd3079388898c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1641,
+      "original_paths": [
+        "code/rust/src/functional/src/operator_trace_closure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/functional/src/operator_trace_closure.rs\",\n    \"sha256\": \"a73c73ff603d15e7ff58b6f3967e8d8749da3d298e46508953f994859a45301c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=164, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/functional/src/operator_trace_closure.rs\",\n      \"sha256\": \"a73c73ff603d15e7ff58b6f3967e8d8749da3d298e46508953f994859a45301c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=987, methods=65, public_symbols=26).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 164,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 987,\n    \"max_nesting\": 3,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/functional/src/operator_trace_closure.rs",
+          "sha256": "a73c73ff603d15e7ff58b6f3967e8d8749da3d298e46508953f994859a45301c"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=164, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/functional/src/operator_trace_closure.rs",
+            "sha256": "a73c73ff603d15e7ff58b6f3967e8d8749da3d298e46508953f994859a45301c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=987, methods=65, public_symbols=26).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 164,
+          "file_max_ccn": 10,
+          "file_nloc": 987,
+          "max_nesting": 3,
+          "own_tests": 1
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a70f8143c47c25da0bf14bbfba948992addb4b50885e0881ebabd3079388898c"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+      "sha256": "6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:ReportGroundedRanking",
+    "symbols": [
+      "split_members",
+      "list_pigeonhole",
+      "nodup_length_le",
+      "all_or_fail",
+      "first_fail",
+      "Grounded",
+      "collision_excludes_dominance",
+      "AdjacentImprovement",
+      "adjacent_implies_pairwise",
+      "grounded_trace_distinct",
+      "distinct_reports_have_index_rank",
+      "trace_rank_iff_distinct",
+      "grounded_trace_carrier_bound",
+      "reportOrder",
+      "report_order_agrees",
+      "grounding_iff_report_factor",
+      "report_factor_unique_on_image",
+      "report_order_strict",
+      "test_fails_before_capacity",
+      "failed_step_before_capacity",
+      "step_into_repeat_can_improve",
+      "admitted_prefix_budget",
+      "admission_fails_by_budget",
+      "admission_fails_by_combined_bound",
+      "SaturatingAdmissionTrace",
+      "combined_admission_bound_attained",
+      "UnchargedCount",
+      "mixed_prefix_budget",
+      "charged_count_within_budget",
+      "mixed_admission_fails_by_budget",
+      "mixed_admission_combined_bound",
+      "uncharged_chain_bypasses_budget",
+      "uncharged_after",
+      "mixed_admission_bound_attained",
+      "decision_tick_bound",
+      "hold_sync_first_refusal_bound",
+      "hold_sync_bound_attained",
+      "hold_sync_refusal_can_be_fresh",
+      "untimed_admission_can_wait",
+      "covered_uniform_sync_repeats",
+      "uniform_sync_first_failure",
+      "uniform_sync_skip_bound_attained",
+      "uniform_sync_clipped_first_failure",
+      "uniform_sync_refusal_routes",
+      "uniform_sync_order_can_fail_before_lag"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean at sha256 6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+        "sha256": "6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a"
+      }
+    ]
+  },
+  "current_contract": "58d62f27f6fecab10d9f4c4a6923f108699da04ecd2c26d9f9ea42a50f3ae601",
+  "current_scoring": "614fd4fd61765bda8459ef825e654d8c4ae5a3a10de15605a75a02f06dd4f756",
+  "contract_history": [
+    {
+      "sha256": "58d62f27f6fecab10d9f4c4a6923f108699da04ecd2c26d9f9ea42a50f3ae601",
+      "bytes": 2578,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+          "sha256": "6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:ReportGroundedRanking",
+        "symbols": [
+          "split_members",
+          "list_pigeonhole",
+          "nodup_length_le",
+          "all_or_fail",
+          "first_fail",
+          "Grounded",
+          "collision_excludes_dominance",
+          "AdjacentImprovement",
+          "adjacent_implies_pairwise",
+          "grounded_trace_distinct",
+          "distinct_reports_have_index_rank",
+          "trace_rank_iff_distinct",
+          "grounded_trace_carrier_bound",
+          "reportOrder",
+          "report_order_agrees",
+          "grounding_iff_report_factor",
+          "report_factor_unique_on_image",
+          "report_order_strict",
+          "test_fails_before_capacity",
+          "failed_step_before_capacity",
+          "step_into_repeat_can_improve",
+          "admitted_prefix_budget",
+          "admission_fails_by_budget",
+          "admission_fails_by_combined_bound",
+          "SaturatingAdmissionTrace",
+          "combined_admission_bound_attained",
+          "UnchargedCount",
+          "mixed_prefix_budget",
+          "charged_count_within_budget",
+          "mixed_admission_fails_by_budget",
+          "mixed_admission_combined_bound",
+          "uncharged_chain_bypasses_budget",
+          "uncharged_after",
+          "mixed_admission_bound_attained",
+          "decision_tick_bound",
+          "hold_sync_first_refusal_bound",
+          "hold_sync_bound_attained",
+          "hold_sync_refusal_can_be_fresh",
+          "untimed_admission_can_wait",
+          "covered_uniform_sync_repeats",
+          "uniform_sync_first_failure",
+          "uniform_sync_skip_bound_attained",
+          "uniform_sync_clipped_first_failure",
+          "uniform_sync_refusal_routes",
+          "uniform_sync_order_can_fail_before_lag"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean at sha256 6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+            "sha256": "6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean\",\n    \"sha256\": \"6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:Source:ReportGroundedRanking\",\n  \"symbols\": [\n    \"split_members\",\n    \"list_pigeonhole\",\n    \"nodup_length_le\",\n    \"all_or_fail\",\n    \"first_fail\",\n    \"Grounded\",\n    \"collision_excludes_dominance\",\n    \"AdjacentImprovement\",\n    \"adjacent_implies_pairwise\",\n    \"grounded_trace_distinct\",\n    \"distinct_reports_have_index_rank\",\n    \"trace_rank_iff_distinct\",\n    \"grounded_trace_carrier_bound\",\n    \"reportOrder\",\n    \"report_order_agrees\",\n    \"grounding_iff_report_factor\",\n    \"report_factor_unique_on_image\",\n    \"report_order_strict\",\n    \"test_fails_before_capacity\",\n    \"failed_step_before_capacity\",\n    \"step_into_repeat_can_improve\",\n    \"admitted_prefix_budget\",\n    \"admission_fails_by_budget\",\n    \"admission_fails_by_combined_bound\",\n    \"SaturatingAdmissionTrace\",\n    \"combined_admission_bound_attained\",\n    \"UnchargedCount\",\n    \"mixed_prefix_budget\",\n    \"charged_count_within_budget\",\n    \"mixed_admission_fails_by_budget\",\n    \"mixed_admission_combined_bound\",\n    \"uncharged_chain_bypasses_budget\",\n    \"uncharged_after\",\n    \"mixed_admission_bound_attained\",\n    \"decision_tick_bound\",\n    \"hold_sync_first_refusal_bound\",\n    \"hold_sync_bound_attained\",\n    \"hold_sync_refusal_can_be_fresh\",\n    \"untimed_admission_can_wait\",\n    \"covered_uniform_sync_repeats\",\n    \"uniform_sync_first_failure\",\n    \"uniform_sync_skip_bound_attained\",\n    \"uniform_sync_clipped_first_failure\",\n    \"uniform_sync_refusal_routes\",\n    \"uniform_sync_order_can_fail_before_lag\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean at sha256 6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean\",\n      \"sha256\": \"6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "614fd4fd61765bda8459ef825e654d8c4ae5a3a10de15605a75a02f06dd4f756",
+      "bytes": 1197,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+          "sha256": "6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 623,
+          "size_bytes": 29226,
+          "theorem_count": 40,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 45
+        },
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+            "sha256": "6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean\",\n    \"sha256\": \"6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 623,\n    \"size_bytes\": 29226,\n    \"theorem_count\": 40,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 45\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean\",\n      \"sha256\": \"6322cabb82a8bd11d52355d481a87a5559f02c5cc853de4d87361d97ea57f38a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/Source/ReportGroundedRanking.lean"
+      ]
+    }
+  ]
+}

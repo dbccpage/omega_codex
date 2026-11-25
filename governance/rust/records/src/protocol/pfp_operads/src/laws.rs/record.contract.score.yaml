@@ -1,0 +1,152 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/src/laws.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/src/laws.rs",
+      "sha256": "5fbf7dfd00ec8ef5a9b744e8998c1b2e8f8427c79532dfb6806d097f9c1164b5"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-laws.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The operad laws, checked on structure, cost and behaviour over a finite panel. AuthorityEffect: None. Contract: urn:pfp-operads:laws:v1 * Sequential associativity: `θ ∘_i (φ ∘_j ψ) = (θ ∘_i φ)...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_CHECKS",
+      "Panel",
+      "compare",
+      "composition_defect",
+      "sequential",
+      "parallel",
+      "Violation",
+      "LawReport",
+      "run_battery",
+      "run_battery_within",
+      "insert",
+      "assignments",
+      "outcome",
+      "in_two_steps",
+      "holds",
+      "compared",
+      "record",
+      "fitting",
+      "check_composition",
+      "check_units",
+      "check_symmetry"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1459,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/laws.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/laws.rs\",\n    \"sha256\": \"5fbf7dfd00ec8ef5a9b744e8998c1b2e8f8427c79532dfb6806d097f9c1164b5\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-laws.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The operad laws, checked on structure, cost and behaviour over a finite panel. AuthorityEffect: None. Contract: urn:pfp-operads:laws:v1 * Sequential associativity: `θ ∘_i (φ ∘_j ψ) = (θ ∘_i φ)...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_CHECKS\",\n    \"Panel\",\n    \"compare\",\n    \"composition_defect\",\n    \"sequential\",\n    \"parallel\",\n    \"Violation\",\n    \"LawReport\",\n    \"run_battery\",\n    \"run_battery_within\",\n    \"insert\",\n    \"assignments\",\n    \"outcome\",\n    \"in_two_steps\",\n    \"holds\",\n    \"compared\",\n    \"record\",\n    \"fitting\",\n    \"check_composition\",\n    \"check_units\",\n    \"check_symmetry\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/laws.rs",
+          "sha256": "5fbf7dfd00ec8ef5a9b744e8998c1b2e8f8427c79532dfb6806d097f9c1164b5"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-laws.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The operad laws, checked on structure, cost and behaviour over a finite panel. AuthorityEffect: None. Contract: urn:pfp-operads:laws:v1 * Sequential associativity: `θ ∘_i (φ ∘_j ψ) = (θ ∘_i φ)...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_CHECKS",
+          "Panel",
+          "compare",
+          "composition_defect",
+          "sequential",
+          "parallel",
+          "Violation",
+          "LawReport",
+          "run_battery",
+          "run_battery_within",
+          "insert",
+          "assignments",
+          "outcome",
+          "in_two_steps",
+          "holds",
+          "compared",
+          "record",
+          "fitting",
+          "check_composition",
+          "check_units",
+          "check_symmetry"
+        ]
+      },
+      "sha256": "e0150aec3f5a9944e4c4311f74f31259606237223a7ab5e402c514dfbf93f94b"
+    }
+  ],
+  "current_contract": "e0150aec3f5a9944e4c4311f74f31259606237223a7ab5e402c514dfbf93f94b",
+  "current_scoring": "4cfe840996d7ec4021aea5694535868a1f4be260f5134cdd2d93831a9350c223",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1470,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/laws.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/laws.rs\",\n    \"sha256\": \"5fbf7dfd00ec8ef5a9b744e8998c1b2e8f8427c79532dfb6806d097f9c1164b5\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=16; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=55, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/laws.rs\",\n      \"sha256\": \"feabdc56bcec125ddeb08cded962a15f26c5c4110594d0b5f4887d2bacf9d13c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/laws.rs",
+          "sha256": "5fbf7dfd00ec8ef5a9b744e8998c1b2e8f8427c79532dfb6806d097f9c1164b5"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=16; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=55, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/laws.rs",
+            "sha256": "feabdc56bcec125ddeb08cded962a15f26c5c4110594d0b5f4887d2bacf9d13c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "4cfe840996d7ec4021aea5694535868a1f4be260f5134cdd2d93831a9350c223"
+    }
+  ]
+}

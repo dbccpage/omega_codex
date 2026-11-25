@@ -1,0 +1,147 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/higher_category_theory/src/double_category.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/higher_category_theory/src/double_category.rs",
+      "sha256": "c5eb81072229d406691aafdb78c4764972a01e2b62e1cb136bc606f7617db0aa"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/higher_category_theory/src/double_category.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:higher_category_theory:src:double_category",
+    "evidence": [
+      {
+        "path": "code/rust/src/higher_category_theory/src/double_category.rs",
+        "sha256": "c5eb81072229d406691aafdb78c4764972a01e2b62e1cb136bc606f7617db0aa"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Strict Double Categories. Provides 0-cells (objects), horizontal 1-cells, vertical 1-cells, 2-cell squares, horizontal and vertical square composition, identity squares, and the middle-four square interchange law: $$(\\alpha \\circ_h \\beta) \\circ_v (\\gamma \\circ_h \\delta) = (\\alpha \\circ_v \\gamma) \\ci",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "HorizontalCell",
+      "VerticalCell",
+      "SquareCell",
+      "SquareInterchange",
+      "DoubleCategory",
+      "BoundaryRecordd7f38a85",
+      "BoundaryErrord7f38a85"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1524,
+      "original_paths": [
+        "code/rust/src/higher_category_theory/src/double_category.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/higher_category_theory/src/double_category.rs\",\n    \"sha256\": \"c5eb81072229d406691aafdb78c4764972a01e2b62e1cb136bc606f7617db0aa\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/higher_category_theory/src/double_category.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:higher_category_theory:src:double_category\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Strict Double Categories. Provides 0-cells (objects), horizontal 1-cells, vertical 1-cells, 2-cell squares, horizontal and vertical square composition, identity squares, and the middle-four square interchange law: $$(\\\\alpha \\\\circ_h \\\\beta) \\\\circ_v (\\\\gamma \\\\circ_h \\\\delta) = (\\\\alpha \\\\circ_v \\\\gamma) \\\\ci\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"HorizontalCell\",\n    \"VerticalCell\",\n    \"SquareCell\",\n    \"SquareInterchange\",\n    \"DoubleCategory\",\n    \"BoundaryRecordd7f38a85\",\n    \"BoundaryErrord7f38a85\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/higher_category_theory/src/double_category.rs\",\n      \"sha256\": \"c5eb81072229d406691aafdb78c4764972a01e2b62e1cb136bc606f7617db0aa\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/higher_category_theory/src/double_category.rs",
+          "sha256": "c5eb81072229d406691aafdb78c4764972a01e2b62e1cb136bc606f7617db0aa"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/higher_category_theory/src/double_category.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:higher_category_theory:src:double_category",
+        "evidence": [
+          {
+            "path": "code/rust/src/higher_category_theory/src/double_category.rs",
+            "sha256": "c5eb81072229d406691aafdb78c4764972a01e2b62e1cb136bc606f7617db0aa"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Strict Double Categories. Provides 0-cells (objects), horizontal 1-cells, vertical 1-cells, 2-cell squares, horizontal and vertical square composition, identity squares, and the middle-four square interchange law: $$(\\alpha \\circ_h \\beta) \\circ_v (\\gamma \\circ_h \\delta) = (\\alpha \\circ_v \\gamma) \\ci",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "HorizontalCell",
+          "VerticalCell",
+          "SquareCell",
+          "SquareInterchange",
+          "DoubleCategory",
+          "BoundaryRecordd7f38a85",
+          "BoundaryErrord7f38a85"
+        ]
+      },
+      "sha256": "ea2b7f427d06dc46b4e655f6e35d5b855fb1e9c389a6bce4bb875a602020209d"
+    }
+  ],
+  "current_contract": "ea2b7f427d06dc46b4e655f6e35d5b855fb1e9c389a6bce4bb875a602020209d",
+  "current_scoring": "9bcd531b0ec61b771500c1408abe9dd031a6ccd906a45a0c1bbb54ea4022048d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1652,
+      "original_paths": [
+        "code/rust/src/higher_category_theory/src/double_category.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/higher_category_theory/src/double_category.rs\",\n    \"sha256\": \"c5eb81072229d406691aafdb78c4764972a01e2b62e1cb136bc606f7617db0aa\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=48, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/higher_category_theory/src/double_category.rs\",\n      \"sha256\": \"c5eb81072229d406691aafdb78c4764972a01e2b62e1cb136bc606f7617db0aa\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=569, methods=26, public_symbols=7).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 48,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 569,\n    \"max_nesting\": 3,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/higher_category_theory/src/double_category.rs",
+          "sha256": "c5eb81072229d406691aafdb78c4764972a01e2b62e1cb136bc606f7617db0aa"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=48, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/higher_category_theory/src/double_category.rs",
+            "sha256": "c5eb81072229d406691aafdb78c4764972a01e2b62e1cb136bc606f7617db0aa"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=569, methods=26, public_symbols=7).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 48,
+          "file_max_ccn": 8,
+          "file_nloc": 569,
+          "max_nesting": 3,
+          "own_tests": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "9bcd531b0ec61b771500c1408abe9dd031a6ccd906a45a0c1bbb54ea4022048d"
+    }
+  ]
+}

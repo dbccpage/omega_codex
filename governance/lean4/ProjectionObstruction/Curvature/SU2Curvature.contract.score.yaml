@@ -1,0 +1,190 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
+      "sha256": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:Curvature:SU2Curvature",
+    "symbols": [
+      "Quat",
+      "one",
+      "neg",
+      "conj",
+      "mul",
+      "normSq",
+      "isUnit",
+      "tr",
+      "curvatureDefect",
+      "mul_one",
+      "one_mul",
+      "re_mul_comm",
+      "tr_mul_comm",
+      "conj_conj",
+      "conj_one",
+      "qi",
+      "qj",
+      "qk",
+      "qi_is_unit",
+      "qj_is_unit",
+      "qk_is_unit",
+      "qi_mul_qj",
+      "qj_mul_qi",
+      "non_abelian_witness",
+      "plaquetteHolonomy",
+      "flatness_of_one",
+      "flat_unit_q0",
+      "commutatorLoop",
+      "commutator_is_neg_one",
+      "non_abelian_curvature_defect",
+      "gauge_conjugation_re",
+      "curvature_gauge_invariance",
+      "totalCurvatureDefect",
+      "total_curvature_additive"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/ProjectionObstruction/Curvature/SU2Curvature.lean at sha256 9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
+        "sha256": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb"
+      }
+    ]
+  },
+  "current_contract": "0817e4737c7f50f005c4f11bc36c04a883445937eac661ceef91fd50ea5072d8",
+  "current_scoring": "8506cf44d920819d40e4f0ae3c62124acac8f3010473ffda121f2055fa988950",
+  "contract_history": [
+    {
+      "sha256": "0817e4737c7f50f005c4f11bc36c04a883445937eac661ceef91fd50ea5072d8",
+      "bytes": 1772,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
+          "sha256": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:Curvature:SU2Curvature",
+        "symbols": [
+          "Quat",
+          "one",
+          "neg",
+          "conj",
+          "mul",
+          "normSq",
+          "isUnit",
+          "tr",
+          "curvatureDefect",
+          "mul_one",
+          "one_mul",
+          "re_mul_comm",
+          "tr_mul_comm",
+          "conj_conj",
+          "conj_one",
+          "qi",
+          "qj",
+          "qk",
+          "qi_is_unit",
+          "qj_is_unit",
+          "qk_is_unit",
+          "qi_mul_qj",
+          "qj_mul_qi",
+          "non_abelian_witness",
+          "plaquetteHolonomy",
+          "flatness_of_one",
+          "flat_unit_q0",
+          "commutatorLoop",
+          "commutator_is_neg_one",
+          "non_abelian_curvature_defect",
+          "gauge_conjugation_re",
+          "curvature_gauge_invariance",
+          "totalCurvatureDefect",
+          "total_curvature_additive"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/ProjectionObstruction/Curvature/SU2Curvature.lean at sha256 9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
+            "sha256": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/Curvature/SU2Curvature.lean\",\n    \"sha256\": \"9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ProjectionObstruction:Curvature:SU2Curvature\",\n  \"symbols\": [\n    \"Quat\",\n    \"one\",\n    \"neg\",\n    \"conj\",\n    \"mul\",\n    \"normSq\",\n    \"isUnit\",\n    \"tr\",\n    \"curvatureDefect\",\n    \"mul_one\",\n    \"one_mul\",\n    \"re_mul_comm\",\n    \"tr_mul_comm\",\n    \"conj_conj\",\n    \"conj_one\",\n    \"qi\",\n    \"qj\",\n    \"qk\",\n    \"qi_is_unit\",\n    \"qj_is_unit\",\n    \"qk_is_unit\",\n    \"qi_mul_qj\",\n    \"qj_mul_qi\",\n    \"non_abelian_witness\",\n    \"plaquetteHolonomy\",\n    \"flatness_of_one\",\n    \"flat_unit_q0\",\n    \"commutatorLoop\",\n    \"commutator_is_neg_one\",\n    \"non_abelian_curvature_defect\",\n    \"gauge_conjugation_re\",\n    \"curvature_gauge_invariance\",\n    \"totalCurvatureDefect\",\n    \"total_curvature_additive\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/ProjectionObstruction/Curvature/SU2Curvature.lean at sha256 9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/Curvature/SU2Curvature.lean\",\n      \"sha256\": \"9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "8506cf44d920819d40e4f0ae3c62124acac8f3010473ffda121f2055fa988950",
+      "bytes": 1194,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
+          "sha256": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 178,
+          "size_bytes": 6709,
+          "theorem_count": 19,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 34
+        },
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
+            "sha256": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/Curvature/SU2Curvature.lean\",\n    \"sha256\": \"9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 178,\n    \"size_bytes\": 6709,\n    \"theorem_count\": 19,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 34\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/Curvature/SU2Curvature.lean\",\n      \"sha256\": \"9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/PhiOneDichotomyFixtures.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/PhiOneDichotomyFixtures.lean",
+      "sha256": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:PhiOneDichotomyFixtures",
+    "symbols": [
+      "qSum",
+      "qSum_add",
+      "qSum_sub",
+      "qSum_mul_left",
+      "qSum_mul_right",
+      "qSum_zero",
+      "qSum_swap",
+      "qSum_le",
+      "qAbs",
+      "q_le_trans",
+      "mul_le_abs_mul",
+      "coboundary",
+      "l1Residual",
+      "dualObj",
+      "DualFeasible",
+      "phi1_weak_duality",
+      "checkZeroGapCert",
+      "zero_gap_certifies_global_min",
+      "rp2_torsion_q_vs_z_gap",
+      "allZpAssign",
+      "allZpAssign_length",
+      "FaceZp",
+      "evalFaceMod",
+      "unsatFaces",
+      "minUnsatZp",
+      "zp3FiveFaces",
+      "zp3_five_face_obstruction",
+      "V4Bool",
+      "v4Xor",
+      "allV4",
+      "tri4",
+      "rowTable4",
+      "distinctNonzeroRowsAt",
+      "peel_f2_4_contraction_pruning"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/PhiOneDichotomyFixtures.lean at sha256 1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/PhiOneDichotomyFixtures.lean",
+        "sha256": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa"
+      }
+    ]
+  },
+  "current_contract": "74519a8120b2cbefe7e26f52cffed3e3eafef24e0e901d57357576a9b9ff66f9",
+  "current_scoring": "2432f60dd44a52f969521ca21f1a6b972a5641ddbe162422b1016ab1a60d0501",
+  "contract_history": [
+    {
+      "sha256": "74519a8120b2cbefe7e26f52cffed3e3eafef24e0e901d57357576a9b9ff66f9",
+      "bytes": 1772,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/PhiOneDichotomyFixtures.lean",
+          "sha256": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:PhiOneDichotomyFixtures",
+        "symbols": [
+          "qSum",
+          "qSum_add",
+          "qSum_sub",
+          "qSum_mul_left",
+          "qSum_mul_right",
+          "qSum_zero",
+          "qSum_swap",
+          "qSum_le",
+          "qAbs",
+          "q_le_trans",
+          "mul_le_abs_mul",
+          "coboundary",
+          "l1Residual",
+          "dualObj",
+          "DualFeasible",
+          "phi1_weak_duality",
+          "checkZeroGapCert",
+          "zero_gap_certifies_global_min",
+          "rp2_torsion_q_vs_z_gap",
+          "allZpAssign",
+          "allZpAssign_length",
+          "FaceZp",
+          "evalFaceMod",
+          "unsatFaces",
+          "minUnsatZp",
+          "zp3FiveFaces",
+          "zp3_five_face_obstruction",
+          "V4Bool",
+          "v4Xor",
+          "allV4",
+          "tri4",
+          "rowTable4",
+          "distinctNonzeroRowsAt",
+          "peel_f2_4_contraction_pruning"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/PhiOneDichotomyFixtures.lean at sha256 1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/PhiOneDichotomyFixtures.lean",
+            "sha256": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/PhiOneDichotomyFixtures.lean\",\n    \"sha256\": \"1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:PhiOneDichotomyFixtures\",\n  \"symbols\": [\n    \"qSum\",\n    \"qSum_add\",\n    \"qSum_sub\",\n    \"qSum_mul_left\",\n    \"qSum_mul_right\",\n    \"qSum_zero\",\n    \"qSum_swap\",\n    \"qSum_le\",\n    \"qAbs\",\n    \"q_le_trans\",\n    \"mul_le_abs_mul\",\n    \"coboundary\",\n    \"l1Residual\",\n    \"dualObj\",\n    \"DualFeasible\",\n    \"phi1_weak_duality\",\n    \"checkZeroGapCert\",\n    \"zero_gap_certifies_global_min\",\n    \"rp2_torsion_q_vs_z_gap\",\n    \"allZpAssign\",\n    \"allZpAssign_length\",\n    \"FaceZp\",\n    \"evalFaceMod\",\n    \"unsatFaces\",\n    \"minUnsatZp\",\n    \"zp3FiveFaces\",\n    \"zp3_five_face_obstruction\",\n    \"V4Bool\",\n    \"v4Xor\",\n    \"allV4\",\n    \"tri4\",\n    \"rowTable4\",\n    \"distinctNonzeroRowsAt\",\n    \"peel_f2_4_contraction_pruning\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/PhiOneDichotomyFixtures.lean at sha256 1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/PhiOneDichotomyFixtures.lean\",\n      \"sha256\": \"1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/PhiOneDichotomyFixtures.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "2432f60dd44a52f969521ca21f1a6b972a5641ddbe162422b1016ab1a60d0501",
+      "bytes": 1177,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/PhiOneDichotomyFixtures.lean",
+          "sha256": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 330,
+          "size_bytes": 14616,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 34
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/PhiOneDichotomyFixtures.lean",
+            "sha256": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/PhiOneDichotomyFixtures.lean\",\n    \"sha256\": \"1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 330,\n    \"size_bytes\": 14616,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 34\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/PhiOneDichotomyFixtures.lean\",\n      \"sha256\": \"1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/PhiOneDichotomyFixtures.lean"
+      ]
+    }
+  ]
+}

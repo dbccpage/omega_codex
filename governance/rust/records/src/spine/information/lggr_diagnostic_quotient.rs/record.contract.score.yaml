@@ -1,0 +1,300 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+      "sha256": "6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lggr_diagnostic_quotient.rs",
+    "evidence": [
+      {
+        "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+        "sha256": "6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "E12: full defect-packet descent on the exact diagnostic quotient. Reuses the existing finite quotient/factor engine; target enumeration is reversed.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Packet",
+      "packet",
+      "source_kernel",
+      "target_setoid",
+      "Refusal",
+      "factor_packet",
+      "to_target_class",
+      "to_source_class",
+      "comparison_text"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1483,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_diagnostic_quotient.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_diagnostic_quotient.rs\",\n    \"sha256\": \"9df970fd276407e6fbc5d10be73b12d831154a60a6e65cf6d0ee2dd63005909a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-lggr_diagnostic_quotient.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"E12: full defect-packet descent on the exact diagnostic quotient. Reuses the existing finite quotient/factor engine; target enumeration is reversed.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Packet\",\n    \"packet\",\n    \"source_kernel\",\n    \"target_setoid\",\n    \"Refusal\",\n    \"factor_packet\",\n    \"to_target_class\",\n    \"to_source_class\",\n    \"comparison_text\",\n    \"values\",\n    \"decisions\",\n    \"b\",\n    \"e12_full_packet_and_exact_classes\",\n    \"e12_factor_constructor_checks_every_field\",\n    \"e12_factorability_is_separate_from_trace_truth\",\n    \"e12_exhaustive_boolean_readout_factors\",\n    \"e12_actual_lean_comparison\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+          "sha256": "9df970fd276407e6fbc5d10be73b12d831154a60a6e65cf6d0ee2dd63005909a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lggr_diagnostic_quotient.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "E12: full defect-packet descent on the exact diagnostic quotient. Reuses the existing finite quotient/factor engine; target enumeration is reversed.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Packet",
+          "packet",
+          "source_kernel",
+          "target_setoid",
+          "Refusal",
+          "factor_packet",
+          "to_target_class",
+          "to_source_class",
+          "comparison_text",
+          "values",
+          "decisions",
+          "b",
+          "e12_full_packet_and_exact_classes",
+          "e12_factor_constructor_checks_every_field",
+          "e12_factorability_is_separate_from_trace_truth",
+          "e12_exhaustive_boolean_readout_factors",
+          "e12_actual_lean_comparison"
+        ]
+      },
+      "sha256": "c8984940cbc319645e0470e0b5e8660e83a67b2e78617173735ab679797afee6"
+    },
+    {
+      "bytes": 1412,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_diagnostic_quotient.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_diagnostic_quotient.rs\",\n    \"sha256\": \"6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-lggr_diagnostic_quotient.rs\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_diagnostic_quotient.rs\",\n      \"sha256\": \"6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"E12: full defect-packet descent on the exact diagnostic quotient. Reuses the existing finite quotient/factor engine; target enumeration is reversed.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Packet\",\n    \"packet\",\n    \"source_kernel\",\n    \"target_setoid\",\n    \"Refusal\",\n    \"factor_packet\",\n    \"to_target_class\",\n    \"to_source_class\",\n    \"comparison_text\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+          "sha256": "6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lggr_diagnostic_quotient.rs",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+            "sha256": "6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "E12: full defect-packet descent on the exact diagnostic quotient. Reuses the existing finite quotient/factor engine; target enumeration is reversed.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Packet",
+          "packet",
+          "source_kernel",
+          "target_setoid",
+          "Refusal",
+          "factor_packet",
+          "to_target_class",
+          "to_source_class",
+          "comparison_text"
+        ]
+      },
+      "sha256": "3bd94258739e61daaa0e6dee471702680a32038e45dc68f460f8df53d81147df"
+    }
+  ],
+  "current_contract": "3bd94258739e61daaa0e6dee471702680a32038e45dc68f460f8df53d81147df",
+  "current_scoring": "b5992d27d851cd3cd77b73a5439edb128ff771f76bce6013a365dcfccfd3c080",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1521,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_diagnostic_quotient.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_diagnostic_quotient.rs\",\n    \"sha256\": \"9df970fd276407e6fbc5d10be73b12d831154a60a6e65cf6d0ee2dd63005909a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Non-test Rust source contains prod_unwrap_count=10, prod_panic_count=0 (SCORING.md s3.3 E).\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=19, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_diagnostic_quotient.rs\",\n      \"sha256\": \"9df970fd276407e6fbc5d10be73b12d831154a60a6e65cf6d0ee2dd63005909a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+          "sha256": "9df970fd276407e6fbc5d10be73b12d831154a60a6e65cf6d0ee2dd63005909a"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Non-test Rust source contains prod_unwrap_count=10, prod_panic_count=0 (SCORING.md s3.3 E).",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=19, max_nesting=2 -> B."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+            "sha256": "9df970fd276407e6fbc5d10be73b12d831154a60a6e65cf6d0ee2dd63005909a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a23acd982c6e1061c5f2aace46a074055b93109d77ba9fb06e109127e62f6d9e"
+    },
+    {
+      "bytes": 1636,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_diagnostic_quotient.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_diagnostic_quotient.rs\",\n    \"sha256\": \"6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 unsafe, 0 panic!, 10 unwrap/expect -> E.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=11, eff_ccn=6, cognitive_upper_bound=7, max_nesting=4 -> A+.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_diagnostic_quotient.rs\",\n      \"sha256\": \"6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=392, methods=15, public_symbols=9).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 7,\n    \"file_max_ccn\": 11,\n    \"file_nloc\": 392,\n    \"max_nesting\": 4,\n    \"own_tests\": 5\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+          "sha256": "6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 unsafe, 0 panic!, 10 unwrap/expect -> E.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=11, eff_ccn=6, cognitive_upper_bound=7, max_nesting=4 -> A+."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+            "sha256": "6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=392, methods=15, public_symbols=9).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 7,
+          "file_max_ccn": 11,
+          "file_nloc": 392,
+          "max_nesting": 4,
+          "own_tests": 5
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "beb08be450b58621942c71c4ac0f93edcf188e5c8ff3e664a5add38efdd6f904"
+    },
+    {
+      "bytes": 1623,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_diagnostic_quotient.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_diagnostic_quotient.rs\",\n    \"sha256\": \"6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 unsafe, 0 panic!, 10 unwrap/expect -> E.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=19, max_nesting=2 -> C.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_diagnostic_quotient.rs\",\n      \"sha256\": \"6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=392, methods=15, public_symbols=9).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 19,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 392,\n    \"max_nesting\": 2,\n    \"own_tests\": 5\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+          "sha256": "6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 unsafe, 0 panic!, 10 unwrap/expect -> E.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=19, max_nesting=2 -> C."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+            "sha256": "6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=392, methods=15, public_symbols=9).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 19,
+          "file_max_ccn": 6,
+          "file_nloc": 392,
+          "max_nesting": 2,
+          "own_tests": 5
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "b5992d27d851cd3cd77b73a5439edb128ff771f76bce6013a365dcfccfd3c080"
+    }
+  ]
+}

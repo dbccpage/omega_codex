@@ -1,0 +1,124 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs",
+      "sha256": "31fc8584bacf9e0fb706b018dbac95c4f35be248d50beb8237c170a566b911ae"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:linear_algebra:src:linear_algebra:src:exact_field:complex_tensor:tests.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs and live SHA-256 31fc8584bacf9e0fb706b018dbac95c4f35be248d50beb8237c170a566b911ae.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs in crate linear_algebra.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryRecord5778edb9",
+      "BoundaryError5778edb9"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1184,
+      "original_paths": [
+        "code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs\",\n    \"sha256\": \"31fc8584bacf9e0fb706b018dbac95c4f35be248d50beb8237c170a566b911ae\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:linear_algebra:src:linear_algebra:src:exact_field:complex_tensor:tests.rs\",\n  \"purpose\": \"Rust source module code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs in crate linear_algebra.\",\n  \"symbols\": [\n    \"BoundaryRecord5778edb9\",\n    \"BoundaryError5778edb9\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs and live SHA-256 31fc8584bacf9e0fb706b018dbac95c4f35be248d50beb8237c170a566b911ae.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs",
+          "sha256": "31fc8584bacf9e0fb706b018dbac95c4f35be248d50beb8237c170a566b911ae"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:linear_algebra:src:linear_algebra:src:exact_field:complex_tensor:tests.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs and live SHA-256 31fc8584bacf9e0fb706b018dbac95c4f35be248d50beb8237c170a566b911ae.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs in crate linear_algebra.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryRecord5778edb9",
+          "BoundaryError5778edb9"
+        ]
+      },
+      "sha256": "d72b073ceec5fb4a0f22996997fbdaedffeca18d79c0b3ea69aae8768457a014"
+    }
+  ],
+  "current_contract": "d72b073ceec5fb4a0f22996997fbdaedffeca18d79c0b3ea69aae8768457a014",
+  "current_scoring": "9ab2a0d7cdd6157b6e75a330a45e79d46ae33a12424922290ae9728813147479",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1894,
+      "original_paths": [
+        "code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs\",\n    \"sha256\": \"31fc8584bacf9e0fb706b018dbac95c4f35be248d50beb8237c170a566b911ae\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:linear_algebra:src:linear_algebra:src:exact_field:complex_tensor:tests.rs, AuthorityEffect=None, and 2 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=7, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 368,\n    \"file_total_ccn\": 12,\n    \"file_max_ccn\": 4,\n    \"cognitive_upper_bound\": 4,\n    \"max_nesting\": 1,\n    \"method_count\": 13\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs\",\n      \"sha256\": \"31fc8584bacf9e0fb706b018dbac95c4f35be248d50beb8237c170a566b911ae\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs",
+          "sha256": "31fc8584bacf9e0fb706b018dbac95c4f35be248d50beb8237c170a566b911ae"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:linear_algebra:src:linear_algebra:src:exact_field:complex_tensor:tests.rs, AuthorityEffect=None, and 2 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=7, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/linear_algebra/src/exact_field/complex_tensor/tests.rs",
+            "sha256": "31fc8584bacf9e0fb706b018dbac95c4f35be248d50beb8237c170a566b911ae"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 4,
+          "file_max_ccn": 4,
+          "file_nloc": 368,
+          "file_total_ccn": 12,
+          "max_nesting": 1,
+          "method_count": 13
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "9ab2a0d7cdd6157b6e75a330a45e79d46ae33a12424922290ae9728813147479"
+    }
+  ]
+}

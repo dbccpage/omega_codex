@@ -1,0 +1,137 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/constraint_triangle.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/constraint_triangle.rs",
+      "sha256": "e31815a28f50aae7ba296da80b75c1396660966c78f524dd677a88279c1c6503"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/constraint_triangle.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:constraint_triangle",
+    "evidence": [
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/constraint_triangle.rs",
+        "sha256": "23dc097e260aaff6eddef6295997cc8f31903b177c09609a5f211e4454858a41"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/cognitive_warfare/src/constraint_triangle.rs in crate inquiry-boundary.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "TriangleCheck",
+      "check_triangle"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1187,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/constraint_triangle.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/constraint_triangle.rs\",\n    \"sha256\": \"e31815a28f50aae7ba296da80b75c1396660966c78f524dd677a88279c1c6503\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/constraint_triangle.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:constraint_triangle\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/cognitive_warfare/src/constraint_triangle.rs in crate inquiry-boundary.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"TriangleCheck\",\n    \"check_triangle\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/constraint_triangle.rs\",\n      \"sha256\": \"23dc097e260aaff6eddef6295997cc8f31903b177c09609a5f211e4454858a41\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/constraint_triangle.rs",
+          "sha256": "e31815a28f50aae7ba296da80b75c1396660966c78f524dd677a88279c1c6503"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/constraint_triangle.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:constraint_triangle",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/constraint_triangle.rs",
+            "sha256": "23dc097e260aaff6eddef6295997cc8f31903b177c09609a5f211e4454858a41"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/cognitive_warfare/src/constraint_triangle.rs in crate inquiry-boundary.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "TriangleCheck",
+          "check_triangle"
+        ]
+      },
+      "sha256": "0af6e75a2a103028274e83f17001a5bb1c915805413073bbfaf37d591b3bf889"
+    }
+  ],
+  "current_contract": "0af6e75a2a103028274e83f17001a5bb1c915805413073bbfaf37d591b3bf889",
+  "current_scoring": "d5d5fbbe78f0d5a5ed8f39ebd016e2dd981ee7bb288252ad00c2e2aa0ca15172",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1628,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/constraint_triangle.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/constraint_triangle.rs\",\n    \"sha256\": \"e31815a28f50aae7ba296da80b75c1396660966c78f524dd677a88279c1c6503\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=0, external=2) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=8, max_nesting=3 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/constraint_triangle.rs\",\n      \"sha256\": \"23dc097e260aaff6eddef6295997cc8f31903b177c09609a5f211e4454858a41\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Standard Rust helper/module (nloc=30, methods=1).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 8,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 30,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 2\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/constraint_triangle.rs",
+          "sha256": "e31815a28f50aae7ba296da80b75c1396660966c78f524dd677a88279c1c6503"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=0, external=2) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=8, max_nesting=3 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/constraint_triangle.rs",
+            "sha256": "23dc097e260aaff6eddef6295997cc8f31903b177c09609a5f211e4454858a41"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Standard Rust helper/module (nloc=30, methods=1).",
+        "metrics": {
+          "attributed_external_tests": 2,
+          "cognitive_upper_bound": 8,
+          "file_max_ccn": 6,
+          "file_nloc": 30,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "d5d5fbbe78f0d5a5ed8f39ebd016e2dd981ee7bb288252ad00c2e2aa0ca15172"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/epistemic_immune_system/src/capability_registry.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/epistemic_immune_system/src/capability_registry.rs",
+      "sha256": "05557c509a4ff7a47243e8510414941123021eaffd1e377cf87de90efeb6cdbe"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_epistemic_immune_system:code-rust-src-protocol-epistemic_immune_system-src-capability_registry.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "One capability registry for checkers, judges, verifiers, host actions and external tools or MCP servers (ticket ENV-02, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef5...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "REGISTRY_PREDICATE",
+      "REGISTRY_SCHEMA",
+      "DIGEST_MISMATCH",
+      "CapabilityKind",
+      "Role",
+      "ToolListing",
+      "CapabilityEntry",
+      "LayoutRule",
+      "Registry",
+      "capability_digest",
+      "tool_tier",
+      "tool_id",
+      "listing_due",
+      "seal_registry",
+      "VerifiedRegistry",
+      "verify_registry",
+      "capability_ref",
+      "refuse",
+      "envelope_refusal",
+      "sha256_hex",
+      "canonical",
+      "hint",
+      "is_identifier",
+      "new",
+      "validate",
+      "entry",
+      "canonical_bytes",
+      "set_digest",
+      "admit",
+      "check_listing",
+      "revoke",
+      "layout_rule",
+      "inner",
+      "parse_key",
+      "verify_ed25519",
+      "key",
+      "verify",
+      "verify_role",
+      "verify_chain"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1861,
+      "original_paths": [
+        "code/rust/src/protocol/epistemic_immune_system/src/capability_registry.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/epistemic_immune_system/src/capability_registry.rs\",\n    \"sha256\": \"05557c509a4ff7a47243e8510414941123021eaffd1e377cf87de90efeb6cdbe\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_epistemic_immune_system:code-rust-src-protocol-epistemic_immune_system-src-capability_registry.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"One capability registry for checkers, judges, verifiers, host actions and external tools or MCP servers (ticket ENV-02, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef5...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"REGISTRY_PREDICATE\",\n    \"REGISTRY_SCHEMA\",\n    \"DIGEST_MISMATCH\",\n    \"CapabilityKind\",\n    \"Role\",\n    \"ToolListing\",\n    \"CapabilityEntry\",\n    \"LayoutRule\",\n    \"Registry\",\n    \"capability_digest\",\n    \"tool_tier\",\n    \"tool_id\",\n    \"listing_due\",\n    \"seal_registry\",\n    \"VerifiedRegistry\",\n    \"verify_registry\",\n    \"capability_ref\",\n    \"refuse\",\n    \"envelope_refusal\",\n    \"sha256_hex\",\n    \"canonical\",\n    \"hint\",\n    \"is_identifier\",\n    \"new\",\n    \"validate\",\n    \"entry\",\n    \"canonical_bytes\",\n    \"set_digest\",\n    \"admit\",\n    \"check_listing\",\n    \"revoke\",\n    \"layout_rule\",\n    \"inner\",\n    \"parse_key\",\n    \"verify_ed25519\",\n    \"key\",\n    \"verify\",\n    \"verify_role\",\n    \"verify_chain\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/epistemic_immune_system/src/capability_registry.rs",
+          "sha256": "05557c509a4ff7a47243e8510414941123021eaffd1e377cf87de90efeb6cdbe"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_epistemic_immune_system:code-rust-src-protocol-epistemic_immune_system-src-capability_registry.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "One capability registry for checkers, judges, verifiers, host actions and external tools or MCP servers (ticket ENV-02, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef5...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "REGISTRY_PREDICATE",
+          "REGISTRY_SCHEMA",
+          "DIGEST_MISMATCH",
+          "CapabilityKind",
+          "Role",
+          "ToolListing",
+          "CapabilityEntry",
+          "LayoutRule",
+          "Registry",
+          "capability_digest",
+          "tool_tier",
+          "tool_id",
+          "listing_due",
+          "seal_registry",
+          "VerifiedRegistry",
+          "verify_registry",
+          "capability_ref",
+          "refuse",
+          "envelope_refusal",
+          "sha256_hex",
+          "canonical",
+          "hint",
+          "is_identifier",
+          "new",
+          "validate",
+          "entry",
+          "canonical_bytes",
+          "set_digest",
+          "admit",
+          "check_listing",
+          "revoke",
+          "layout_rule",
+          "inner",
+          "parse_key",
+          "verify_ed25519",
+          "key",
+          "verify",
+          "verify_role",
+          "verify_chain"
+        ]
+      },
+      "sha256": "3839c46db0e3a2b75e2eb2acb855e73ca9d469b24b8510702c08fd178a8d1bc7"
+    }
+  ],
+  "current_contract": "3839c46db0e3a2b75e2eb2acb855e73ca9d469b24b8510702c08fd178a8d1bc7",
+  "current_scoring": "eacde59253601baf59d6d91357a1f82842ac4e5a45d13a6d7d9c0ad5d27738a4",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1272,
+      "original_paths": [
+        "code/rust/src/protocol/epistemic_immune_system/src/capability_registry.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/epistemic_immune_system/src/capability_registry.rs\",\n    \"sha256\": \"05557c509a4ff7a47243e8510414941123021eaffd1e377cf87de90efeb6cdbe\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=19, cognitive_upper_bound=62, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/epistemic_immune_system/src/capability_registry.rs",
+          "sha256": "05557c509a4ff7a47243e8510414941123021eaffd1e377cf87de90efeb6cdbe"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=19, cognitive_upper_bound=62, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "eacde59253601baf59d6d91357a1f82842ac4e5a45d13a6d7d9c0ad5d27738a4"
+    }
+  ]
+}

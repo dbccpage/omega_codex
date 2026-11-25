@@ -1,0 +1,244 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/CircuitCounting.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/CircuitCounting.lean",
+      "sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:CircuitCounting",
+    "symbols": [
+      "rm",
+      "length_rm",
+      "mem_rm",
+      "nodup_length_le_of_subset",
+      "bitLists",
+      "length_bitLists",
+      "mem_map_cons_iff",
+      "nil_not_mem_map_cons",
+      "mem_bitLists",
+      "nodup_map_cons",
+      "nodup_bitLists",
+      "tables",
+      "length_tables",
+      "Circuit",
+      "gatesOK",
+      "WF",
+      "runGates",
+      "evalL",
+      "eval",
+      "tableOf",
+      "length_tableOf",
+      "runGates_append",
+      "runGates_prefix",
+      "length_runGates",
+      "getD_append_left",
+      "pad",
+      "gatesOK_append",
+      "gatesOK_replicate",
+      "pad_WF",
+      "pad_preserves_eval",
+      "pad_to_exact",
+      "pairs",
+      "length_flatMap_const",
+      "length_pairs",
+      "mem_pairs",
+      "gateLists",
+      "gateCount",
+      "length_gateLists",
+      "mem_gateLists",
+      "circuits",
+      "circuitCount",
+      "length_circuits",
+      "mem_circuits",
+      "gateCount_le",
+      "circuitCount_le",
+      "shannon_counting",
+      "shannon_counting_bound",
+      "lookupD",
+      "map_lookupD",
+      "ofFn_of_length",
+      "shannon_counting_fn",
+      "count_4_2",
+      "bound_4_2",
+      "count_4_3",
+      "count_5_5",
+      "four_input_needs_three",
+      "five_input_needs_six",
+      "xor_no_one_gate",
+      "all_one_input_tables_computed",
+      "counting_conclusion_fails_1_3",
+      "no_wf_zero"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/CircuitCounting.lean at sha256 7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/CircuitCounting.lean",
+        "sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea"
+      }
+    ]
+  },
+  "current_contract": "284d2e1dafe0d939b192a8965c8d27e96a6c137029fb664f9db7843ca8ecb156",
+  "current_scoring": "a1556f92641972486c3d7b3d1a243dd312806352f5e6da50fee335f9da937242",
+  "contract_history": [
+    {
+      "sha256": "284d2e1dafe0d939b192a8965c8d27e96a6c137029fb664f9db7843ca8ecb156",
+      "bytes": 2313,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/CircuitCounting.lean",
+          "sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:CircuitCounting",
+        "symbols": [
+          "rm",
+          "length_rm",
+          "mem_rm",
+          "nodup_length_le_of_subset",
+          "bitLists",
+          "length_bitLists",
+          "mem_map_cons_iff",
+          "nil_not_mem_map_cons",
+          "mem_bitLists",
+          "nodup_map_cons",
+          "nodup_bitLists",
+          "tables",
+          "length_tables",
+          "Circuit",
+          "gatesOK",
+          "WF",
+          "runGates",
+          "evalL",
+          "eval",
+          "tableOf",
+          "length_tableOf",
+          "runGates_append",
+          "runGates_prefix",
+          "length_runGates",
+          "getD_append_left",
+          "pad",
+          "gatesOK_append",
+          "gatesOK_replicate",
+          "pad_WF",
+          "pad_preserves_eval",
+          "pad_to_exact",
+          "pairs",
+          "length_flatMap_const",
+          "length_pairs",
+          "mem_pairs",
+          "gateLists",
+          "gateCount",
+          "length_gateLists",
+          "mem_gateLists",
+          "circuits",
+          "circuitCount",
+          "length_circuits",
+          "mem_circuits",
+          "gateCount_le",
+          "circuitCount_le",
+          "shannon_counting",
+          "shannon_counting_bound",
+          "lookupD",
+          "map_lookupD",
+          "ofFn_of_length",
+          "shannon_counting_fn",
+          "count_4_2",
+          "bound_4_2",
+          "count_4_3",
+          "count_5_5",
+          "four_input_needs_three",
+          "five_input_needs_six",
+          "xor_no_one_gate",
+          "all_one_input_tables_computed",
+          "counting_conclusion_fails_1_3",
+          "no_wf_zero"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/CircuitCounting.lean at sha256 7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/CircuitCounting.lean",
+            "sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/CircuitCounting.lean\",\n    \"sha256\": \"7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:CircuitCounting\",\n  \"symbols\": [\n    \"rm\",\n    \"length_rm\",\n    \"mem_rm\",\n    \"nodup_length_le_of_subset\",\n    \"bitLists\",\n    \"length_bitLists\",\n    \"mem_map_cons_iff\",\n    \"nil_not_mem_map_cons\",\n    \"mem_bitLists\",\n    \"nodup_map_cons\",\n    \"nodup_bitLists\",\n    \"tables\",\n    \"length_tables\",\n    \"Circuit\",\n    \"gatesOK\",\n    \"WF\",\n    \"runGates\",\n    \"evalL\",\n    \"eval\",\n    \"tableOf\",\n    \"length_tableOf\",\n    \"runGates_append\",\n    \"runGates_prefix\",\n    \"length_runGates\",\n    \"getD_append_left\",\n    \"pad\",\n    \"gatesOK_append\",\n    \"gatesOK_replicate\",\n    \"pad_WF\",\n    \"pad_preserves_eval\",\n    \"pad_to_exact\",\n    \"pairs\",\n    \"length_flatMap_const\",\n    \"length_pairs\",\n    \"mem_pairs\",\n    \"gateLists\",\n    \"gateCount\",\n    \"length_gateLists\",\n    \"mem_gateLists\",\n    \"circuits\",\n    \"circuitCount\",\n    \"length_circuits\",\n    \"mem_circuits\",\n    \"gateCount_le\",\n    \"circuitCount_le\",\n    \"shannon_counting\",\n    \"shannon_counting_bound\",\n    \"lookupD\",\n    \"map_lookupD\",\n    \"ofFn_of_length\",\n    \"shannon_counting_fn\",\n    \"count_4_2\",\n    \"bound_4_2\",\n    \"count_4_3\",\n    \"count_5_5\",\n    \"four_input_needs_three\",\n    \"five_input_needs_six\",\n    \"xor_no_one_gate\",\n    \"all_one_input_tables_computed\",\n    \"counting_conclusion_fails_1_3\",\n    \"no_wf_zero\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/CircuitCounting.lean at sha256 7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/CircuitCounting.lean\",\n      \"sha256\": \"7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/CircuitCounting.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "a1556f92641972486c3d7b3d1a243dd312806352f5e6da50fee335f9da937242",
+      "bytes": 1161,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/CircuitCounting.lean",
+          "sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 565,
+          "size_bytes": 24049,
+          "theorem_count": 44,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 61
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/CircuitCounting.lean",
+            "sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/CircuitCounting.lean\",\n    \"sha256\": \"7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 565,\n    \"size_bytes\": 24049,\n    \"theorem_count\": 44,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 61\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/CircuitCounting.lean\",\n      \"sha256\": \"7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/CircuitCounting.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_joint_support.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_joint_support.rs",
+      "sha256": "9c38a49620c5c2889e637900124d6aebafade61dcb6e569996b5e20f594ace49"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_appx_joint_support.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Shared-noise control only. Candidates are {0,1}, the free report is *, and instruments A and B each have price 1. The declared segments are L_0 = {(e,e): e in [-1,1]} and L_1 = {(1+e,-1+e): e...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Witness",
+      "witness",
+      "refuse_coordinate_enclosure",
+      "refuse_product_price_as_optimum",
+      "BoundaryRecordb38ab365",
+      "BoundaryErrorb38ab365",
+      "gcd",
+      "narrow",
+      "qr",
+      "q",
+      "add",
+      "sub",
+      "mul",
+      "div",
+      "partial_cmp",
+      "cmp",
+      "segments",
+      "realize",
+      "parameter_at",
+      "on_segment",
+      "image",
+      "product_admits",
+      "prediction",
+      "overlap",
+      "fiber",
+      "admit",
+      "channel_reps",
+      "admit_channel_worlds",
+      "sample",
+      "distinct_answers",
+      "answers_where",
+      "covers",
+      "mask_price",
+      "fixed",
+      "single_answer",
+      "branches",
+      "adaptive",
+      "difference_constant",
+      "identity_separates",
+      "is_point",
+      "segment_bounds",
+      "carrier_mask",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "carrier_table",
+      "exact_shared_noise_costs",
+      "coordinate_enclosure_is_refused",
+      "l4_boundary_admits_and_refuses_b38ab365"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2152,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_joint_support.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_joint_support.rs\",\n    \"sha256\": \"9c38a49620c5c2889e637900124d6aebafade61dcb6e569996b5e20f594ace49\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_appx_joint_support.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Shared-noise control only. Candidates are {0,1}, the free report is *, and instruments A and B each have price 1. The declared segments are L_0 = {(e,e): e in [-1,1]} and L_1 = {(1+e,-1+e): e...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Witness\",\n    \"witness\",\n    \"refuse_coordinate_enclosure\",\n    \"refuse_product_price_as_optimum\",\n    \"BoundaryRecordb38ab365\",\n    \"BoundaryErrorb38ab365\",\n    \"gcd\",\n    \"narrow\",\n    \"qr\",\n    \"q\",\n    \"add\",\n    \"sub\",\n    \"mul\",\n    \"div\",\n    \"partial_cmp\",\n    \"cmp\",\n    \"segments\",\n    \"realize\",\n    \"parameter_at\",\n    \"on_segment\",\n    \"image\",\n    \"product_admits\",\n    \"prediction\",\n    \"overlap\",\n    \"fiber\",\n    \"admit\",\n    \"channel_reps\",\n    \"admit_channel_worlds\",\n    \"sample\",\n    \"distinct_answers\",\n    \"answers_where\",\n    \"covers\",\n    \"mask_price\",\n    \"fixed\",\n    \"single_answer\",\n    \"branches\",\n    \"adaptive\",\n    \"difference_constant\",\n    \"identity_separates\",\n    \"is_point\",\n    \"segment_bounds\",\n    \"carrier_mask\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"carrier_table\",\n    \"exact_shared_noise_costs\",\n    \"coordinate_enclosure_is_refused\",\n    \"l4_boundary_admits_and_refuses_b38ab365\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_joint_support.rs",
+          "sha256": "9c38a49620c5c2889e637900124d6aebafade61dcb6e569996b5e20f594ace49"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_appx_joint_support.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Shared-noise control only. Candidates are {0,1}, the free report is *, and instruments A and B each have price 1. The declared segments are L_0 = {(e,e): e in [-1,1]} and L_1 = {(1+e,-1+e): e...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Witness",
+          "witness",
+          "refuse_coordinate_enclosure",
+          "refuse_product_price_as_optimum",
+          "BoundaryRecordb38ab365",
+          "BoundaryErrorb38ab365",
+          "gcd",
+          "narrow",
+          "qr",
+          "q",
+          "add",
+          "sub",
+          "mul",
+          "div",
+          "partial_cmp",
+          "cmp",
+          "segments",
+          "realize",
+          "parameter_at",
+          "on_segment",
+          "image",
+          "product_admits",
+          "prediction",
+          "overlap",
+          "fiber",
+          "admit",
+          "channel_reps",
+          "admit_channel_worlds",
+          "sample",
+          "distinct_answers",
+          "answers_where",
+          "covers",
+          "mask_price",
+          "fixed",
+          "single_answer",
+          "branches",
+          "adaptive",
+          "difference_constant",
+          "identity_separates",
+          "is_point",
+          "segment_bounds",
+          "carrier_mask",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "carrier_table",
+          "exact_shared_noise_costs",
+          "coordinate_enclosure_is_refused",
+          "l4_boundary_admits_and_refuses_b38ab365"
+        ]
+      },
+      "sha256": "95d779dee1c531a3007aea93e5515c86f5f386481ef822c7b487692239e5c349"
+    }
+  ],
+  "current_contract": "95d779dee1c531a3007aea93e5515c86f5f386481ef822c7b487692239e5c349",
+  "current_scoring": "c47d5ee9805617ba210a5229336c96339be788c506e965f99c4232c8df6b22d9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1579,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_joint_support.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_joint_support.rs\",\n    \"sha256\": \"9c38a49620c5c2889e637900124d6aebafade61dcb6e569996b5e20f594ace49\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=135, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_joint_support.rs\",\n      \"sha256\": \"9c38a49620c5c2889e637900124d6aebafade61dcb6e569996b5e20f594ace49\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 10\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_joint_support.rs",
+          "sha256": "9c38a49620c5c2889e637900124d6aebafade61dcb6e569996b5e20f594ace49"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=135, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appx_joint_support.rs",
+            "sha256": "9c38a49620c5c2889e637900124d6aebafade61dcb6e569996b5e20f594ace49"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 10
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "c47d5ee9805617ba210a5229336c96339be788c506e965f99c4232c8df6b22d9"
+    }
+  ]
+}

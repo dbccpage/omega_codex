@@ -3,40 +3,46 @@
   "artifact": "code/rust/src/mub/primitive_map.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/primitive_map.rs",
-      "sha256": "552bb321ff267565204362521277f3a6ed099545d495128b1ae101a843d1865b"
+      "sha256": "f3552fd4a2fe916ddb2aff2e945a4d8b8e02d1f39f39a71fe655804629804f58"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/primitive_map.rs",
-        "sha256": "552bb321ff267565204362521277f3a6ed099545d495128b1ae101a843d1865b"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:primitive_map.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/primitive_map.rs and live SHA-256 f3552fd4a2fe916ddb2aff2e945a4d8b8e02d1f39f39a71fe655804629804f58.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/primitive_map.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "552bb321ff267565204362521277f3a6ed099545d495128b1ae101a843d1865b",
-    "subject": "code/rust/src/mub/primitive_map.rs"
+    "symbols": [
+      "MubFormulation",
+      "ExactnessBoundary",
+      "TransformationStatus",
+      "PrimitiveDifferenceKind",
+      "Computability",
+      "ZeroRelKind",
+      "MubClaimKind",
+      "ClaimDisposition",
+      "MubObstructionClass",
+      "CorpusPull",
+      "MubCarrier",
+      "TransformationLedgerEntry",
+      "PrimitiveDifferenceSpec",
+      "ZeroRelDeclaration",
+      "ObstructionLedgerEntry",
+      "BenchmarkSelection",
+      "MubPrimitiveMap",
+      "MubClaimAssessment",
+      "first_run_primitive_map",
+      "assess_general_mub_n",
+      "assess_d6_pinned_wall"
+    ]
   },
   "contract_history": [
     {
@@ -300,10 +306,60 @@
         "subject": "code/rust/src/mub/primitive_map.rs"
       },
       "sha256": "8e768f89618f4a19c5f75f92cdad31dd8606fb064dea604b1a33f3ae299c3a9b"
+    },
+    {
+      "bytes": 1515,
+      "original_paths": [
+        "code/rust/src/mub/primitive_map.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/primitive_map.rs\",\n    \"sha256\": \"f3552fd4a2fe916ddb2aff2e945a4d8b8e02d1f39f39a71fe655804629804f58\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:primitive_map.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/primitive_map.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"MubFormulation\",\n    \"ExactnessBoundary\",\n    \"TransformationStatus\",\n    \"PrimitiveDifferenceKind\",\n    \"Computability\",\n    \"ZeroRelKind\",\n    \"MubClaimKind\",\n    \"ClaimDisposition\",\n    \"MubObstructionClass\",\n    \"CorpusPull\",\n    \"MubCarrier\",\n    \"TransformationLedgerEntry\",\n    \"PrimitiveDifferenceSpec\",\n    \"ZeroRelDeclaration\",\n    \"ObstructionLedgerEntry\",\n    \"BenchmarkSelection\",\n    \"MubPrimitiveMap\",\n    \"MubClaimAssessment\",\n    \"first_run_primitive_map\",\n    \"assess_general_mub_n\",\n    \"assess_d6_pinned_wall\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/primitive_map.rs and live SHA-256 f3552fd4a2fe916ddb2aff2e945a4d8b8e02d1f39f39a71fe655804629804f58.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/primitive_map.rs",
+          "sha256": "f3552fd4a2fe916ddb2aff2e945a4d8b8e02d1f39f39a71fe655804629804f58"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:primitive_map.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/primitive_map.rs and live SHA-256 f3552fd4a2fe916ddb2aff2e945a4d8b8e02d1f39f39a71fe655804629804f58.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/primitive_map.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MubFormulation",
+          "ExactnessBoundary",
+          "TransformationStatus",
+          "PrimitiveDifferenceKind",
+          "Computability",
+          "ZeroRelKind",
+          "MubClaimKind",
+          "ClaimDisposition",
+          "MubObstructionClass",
+          "CorpusPull",
+          "MubCarrier",
+          "TransformationLedgerEntry",
+          "PrimitiveDifferenceSpec",
+          "ZeroRelDeclaration",
+          "ObstructionLedgerEntry",
+          "BenchmarkSelection",
+          "MubPrimitiveMap",
+          "MubClaimAssessment",
+          "first_run_primitive_map",
+          "assess_general_mub_n",
+          "assess_d6_pinned_wall"
+        ]
+      },
+      "sha256": "b227cea4d98c23f8183c6fd79dc5899f8eb53846ff8f165cb97500d05fa48d2c"
     }
   ],
-  "current_contract": "8e768f89618f4a19c5f75f92cdad31dd8606fb064dea604b1a33f3ae299c3a9b",
-  "current_scoring": "21bf0cc8fbaf087e5aabb46795bb5f640dd3f353872ddb0528e88354b18d1fda",
+  "current_contract": "b227cea4d98c23f8183c6fd79dc5899f8eb53846ff8f165cb97500d05fa48d2c",
+  "current_scoring": "0f1f869120bbe65767ed040733c05225248421a6519a178430a2743375b1f3e2",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/primitive_map.rs.contract.yaml": "557ee7f8704fe5bc787c8732c35a2f7b60d621b9f4d3c1ab7e1a88c4053b8e1a",
@@ -823,6 +879,63 @@
         "score_token": null
       },
       "sha256": "21bf0cc8fbaf087e5aabb46795bb5f640dd3f353872ddb0528e88354b18d1fda"
+    },
+    {
+      "bytes": 1786,
+      "original_paths": [
+        "code/rust/src/mub/primitive_map.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/primitive_map.rs\",\n    \"sha256\": \"f3552fd4a2fe916ddb2aff2e945a4d8b8e02d1f39f39a71fe655804629804f58\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:primitive_map.rs, AuthorityEffect=None, and 21 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=5, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=2, cognitive_upper_bound=2, max_nesting=1 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 444,\n    \"file_total_ccn\": 4,\n    \"file_max_ccn\": 2,\n    \"cognitive_upper_bound\": 2,\n    \"max_nesting\": 1,\n    \"method_count\": 8\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/mub/primitive_map.rs\",\n      \"sha256\": \"f3552fd4a2fe916ddb2aff2e945a4d8b8e02d1f39f39a71fe655804629804f58\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/primitive_map.rs",
+          "sha256": "f3552fd4a2fe916ddb2aff2e945a4d8b8e02d1f39f39a71fe655804629804f58"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:primitive_map.rs, AuthorityEffect=None, and 21 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=5, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=2, cognitive_upper_bound=2, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/mub/primitive_map.rs",
+            "sha256": "f3552fd4a2fe916ddb2aff2e945a4d8b8e02d1f39f39a71fe655804629804f58"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 2,
+          "file_max_ccn": 2,
+          "file_nloc": 444,
+          "file_total_ccn": 4,
+          "max_nesting": 1,
+          "method_count": 8
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "0f1f869120bbe65767ed040733c05225248421a6519a178430a2743375b1f3e2"
     }
   ]
 }

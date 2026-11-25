@@ -1,0 +1,327 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean",
+      "sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:SlotSelection",
+    "symbols": [
+      "ForestSelection",
+      "ForestSelection.skeleton",
+      "ForestSelection.index",
+      "Tree.select",
+      "Forest.select",
+      "Tree.select_correct",
+      "Forest.select_correct",
+      "Tree.select_complete",
+      "Forest.select_complete",
+      "Tree.select_none_iff",
+      "Forest.select_after",
+      "Context.select_skeleton",
+      "Tree.select_of_context",
+      "Context.unique_at_index",
+      "Tree.select_unique_complete",
+      "Context.skeleton_wellTyped_iff",
+      "Tree.selectTotal",
+      "Tree.selectTotal_selected",
+      "Tree.selectTotal_correct",
+      "input_split_unique",
+      "TypedTree",
+      "TypedTree.compositionContext",
+      "TypedTree.compositionContext_correct",
+      "TypedTree.compositionContext_boundary",
+      "TypedTree.compose",
+      "typedTreeSystem",
+      "typedTreeIdeal",
+      "typedIdentity",
+      "typedIdentity_not_rejected",
+      "typed_quotient_identity_survives",
+      "TypedTree.right_identity_tree",
+      "Context.eq_hole_of_skeleton_input",
+      "TypedTree.left_identity_tree",
+      "Context.skeleton_compose",
+      "Tree.select_nested_index",
+      "Fork.select_disjoint_reindexed",
+      "typed_quotient_substitution",
+      "numeric_repeated_colour",
+      "numeric_nullary_out_of_range",
+      "numeric_nullary_side_branch_skipped"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean at sha256 9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean",
+        "sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6"
+      }
+    ]
+  },
+  "current_contract": "dc7149ce5207ffd828e6bebcc125eefc05280ff0e0940a812edccdb64499c2de",
+  "current_scoring": "6a08e9fcadd4125aa0d64bb8e473bc4f6c445ce8090dc927a6ac83cab96a93fb",
+  "contract_history": [
+    {
+      "sha256": "3b679786e223c4243fbcf9ddd719eb6fcab2c6249a153252b53f3ab38184bf99",
+      "bytes": 2668,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean",
+          "sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:woland:SlotSelection",
+        "symbols": [
+          "ForestSelection",
+          "ForestSelection.skeleton",
+          "ForestSelection.index",
+          "Tree.select",
+          "Forest.select",
+          "Tree.select_correct",
+          "Forest.select_correct",
+          "Tree.select_complete",
+          "Forest.select_complete",
+          "Tree.select_none_iff",
+          "Forest.select_after",
+          "Context.select_skeleton",
+          "Tree.select_of_context",
+          "Context.unique_at_index",
+          "Tree.select_unique_complete",
+          "Context.skeleton_wellTyped_iff",
+          "Tree.selectTotal",
+          "Tree.selectTotal_selected",
+          "Tree.selectTotal_correct",
+          "input_split_unique",
+          "TypedTree",
+          "TypedTree.compositionContext",
+          "TypedTree.compositionContext_correct",
+          "TypedTree.compositionContext_boundary",
+          "TypedTree.compose",
+          "typedTreeSystem",
+          "typedTreeIdeal",
+          "typedIdentity",
+          "typedIdentity_not_rejected",
+          "typed_quotient_identity_survives",
+          "TypedTree.right_identity_tree",
+          "Context.eq_hole_of_skeleton_input",
+          "TypedTree.left_identity_tree",
+          "Context.skeleton_compose",
+          "Tree.select_nested_index",
+          "Fork.select_disjoint_reindexed",
+          "typed_quotient_substitution",
+          "numeric_repeated_colour",
+          "numeric_nullary_out_of_range",
+          "numeric_nullary_side_branch_skipped"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean at sha256 9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean",
+            "sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean\",\n    \"sha256\": \"9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:woland:SlotSelection\",\n  \"symbols\": [\n    \"ForestSelection\",\n    \"ForestSelection.skeleton\",\n    \"ForestSelection.index\",\n    \"Tree.select\",\n    \"Forest.select\",\n    \"Tree.select_correct\",\n    \"Forest.select_correct\",\n    \"Tree.select_complete\",\n    \"Forest.select_complete\",\n    \"Tree.select_none_iff\",\n    \"Forest.select_after\",\n    \"Context.select_skeleton\",\n    \"Tree.select_of_context\",\n    \"Context.unique_at_index\",\n    \"Tree.select_unique_complete\",\n    \"Context.skeleton_wellTyped_iff\",\n    \"Tree.selectTotal\",\n    \"Tree.selectTotal_selected\",\n    \"Tree.selectTotal_correct\",\n    \"input_split_unique\",\n    \"TypedTree\",\n    \"TypedTree.compositionContext\",\n    \"TypedTree.compositionContext_correct\",\n    \"TypedTree.compositionContext_boundary\",\n    \"TypedTree.compose\",\n    \"typedTreeSystem\",\n    \"typedTreeIdeal\",\n    \"typedIdentity\",\n    \"typedIdentity_not_rejected\",\n    \"typed_quotient_identity_survives\",\n    \"TypedTree.right_identity_tree\",\n    \"Context.eq_hole_of_skeleton_input\",\n    \"TypedTree.left_identity_tree\",\n    \"Context.skeleton_compose\",\n    \"Tree.select_nested_index\",\n    \"Fork.select_disjoint_reindexed\",\n    \"typed_quotient_substitution\",\n    \"numeric_repeated_colour\",\n    \"numeric_nullary_out_of_range\",\n    \"numeric_nullary_side_branch_skipped\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean at sha256 9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean\",\n      \"sha256\": \"9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean"
+      ]
+    },
+    {
+      "sha256": "dc7149ce5207ffd828e6bebcc125eefc05280ff0e0940a812edccdb64499c2de",
+      "bytes": 2656,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean",
+          "sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:SlotSelection",
+        "symbols": [
+          "ForestSelection",
+          "ForestSelection.skeleton",
+          "ForestSelection.index",
+          "Tree.select",
+          "Forest.select",
+          "Tree.select_correct",
+          "Forest.select_correct",
+          "Tree.select_complete",
+          "Forest.select_complete",
+          "Tree.select_none_iff",
+          "Forest.select_after",
+          "Context.select_skeleton",
+          "Tree.select_of_context",
+          "Context.unique_at_index",
+          "Tree.select_unique_complete",
+          "Context.skeleton_wellTyped_iff",
+          "Tree.selectTotal",
+          "Tree.selectTotal_selected",
+          "Tree.selectTotal_correct",
+          "input_split_unique",
+          "TypedTree",
+          "TypedTree.compositionContext",
+          "TypedTree.compositionContext_correct",
+          "TypedTree.compositionContext_boundary",
+          "TypedTree.compose",
+          "typedTreeSystem",
+          "typedTreeIdeal",
+          "typedIdentity",
+          "typedIdentity_not_rejected",
+          "typed_quotient_identity_survives",
+          "TypedTree.right_identity_tree",
+          "Context.eq_hole_of_skeleton_input",
+          "TypedTree.left_identity_tree",
+          "Context.skeleton_compose",
+          "Tree.select_nested_index",
+          "Fork.select_disjoint_reindexed",
+          "typed_quotient_substitution",
+          "numeric_repeated_colour",
+          "numeric_nullary_out_of_range",
+          "numeric_nullary_side_branch_skipped"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean at sha256 9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean",
+            "sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean\",\n    \"sha256\": \"9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:Woland:SlotSelection\",\n  \"symbols\": [\n    \"ForestSelection\",\n    \"ForestSelection.skeleton\",\n    \"ForestSelection.index\",\n    \"Tree.select\",\n    \"Forest.select\",\n    \"Tree.select_correct\",\n    \"Forest.select_correct\",\n    \"Tree.select_complete\",\n    \"Forest.select_complete\",\n    \"Tree.select_none_iff\",\n    \"Forest.select_after\",\n    \"Context.select_skeleton\",\n    \"Tree.select_of_context\",\n    \"Context.unique_at_index\",\n    \"Tree.select_unique_complete\",\n    \"Context.skeleton_wellTyped_iff\",\n    \"Tree.selectTotal\",\n    \"Tree.selectTotal_selected\",\n    \"Tree.selectTotal_correct\",\n    \"input_split_unique\",\n    \"TypedTree\",\n    \"TypedTree.compositionContext\",\n    \"TypedTree.compositionContext_correct\",\n    \"TypedTree.compositionContext_boundary\",\n    \"TypedTree.compose\",\n    \"typedTreeSystem\",\n    \"typedTreeIdeal\",\n    \"typedIdentity\",\n    \"typedIdentity_not_rejected\",\n    \"typed_quotient_identity_survives\",\n    \"TypedTree.right_identity_tree\",\n    \"Context.eq_hole_of_skeleton_input\",\n    \"TypedTree.left_identity_tree\",\n    \"Context.skeleton_compose\",\n    \"Tree.select_nested_index\",\n    \"Fork.select_disjoint_reindexed\",\n    \"typed_quotient_substitution\",\n    \"numeric_repeated_colour\",\n    \"numeric_nullary_out_of_range\",\n    \"numeric_nullary_side_branch_skipped\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean at sha256 9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean\",\n      \"sha256\": \"9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "55648d531e64adac654ce06460a805c0b930e03fe313c42ce05e2478398c756a",
+      "bytes": 1343,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean",
+          "sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 445,
+          "size_bytes": 22590,
+          "theorem_count": 28,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 40
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean",
+            "sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean\",\n    \"sha256\": \"9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 445,\n    \"size_bytes\": 22590,\n    \"theorem_count\": 28,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 40\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean\",\n      \"sha256\": \"9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean"
+      ]
+    },
+    {
+      "sha256": "6a08e9fcadd4125aa0d64bb8e473bc4f6c445ce8090dc927a6ac83cab96a93fb",
+      "bytes": 1337,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean",
+          "sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 445,
+          "size_bytes": 22590,
+          "theorem_count": 28,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 40
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean",
+            "sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean\",\n    \"sha256\": \"9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 445,\n    \"size_bytes\": 22590,\n    \"theorem_count\": 28,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 40\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean\",\n      \"sha256\": \"9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/SlotSelection.lean"
+      ]
+    }
+  ]
+}

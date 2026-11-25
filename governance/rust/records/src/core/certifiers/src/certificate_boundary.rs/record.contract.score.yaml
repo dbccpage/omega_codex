@@ -1,0 +1,152 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/certifiers/src/certificate_boundary.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/certifiers/src/certificate_boundary.rs",
+      "sha256": "43554978183f61534e9cbfc6666a2f549fcbc51ec60a2604fd03ac826241e5ea"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_certifiers:code-rust-src-core-certifiers-src-certificate_boundary.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module certificate_boundary.rs in crate engine_certifiers.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AuthorityVerdict",
+      "certify_checked_packet",
+      "BoundaryRecord856d8bb1",
+      "BoundaryError856d8bb1",
+      "from_certificate",
+      "none_record",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "r",
+      "exact_evidence",
+      "args",
+      "all_true_is_auth",
+      "certificate",
+      "certify_checked_packet_seals_none_effect_evidence",
+      "authority_verdict_transcribes_certificate_without_promoting",
+      "authority_verdict_none_record_leaves_evidence_fields_empty",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1581,
+      "original_paths": [
+        "code/rust/src/core/certifiers/src/certificate_boundary.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/certifiers/src/certificate_boundary.rs\",\n    \"sha256\": \"43554978183f61534e9cbfc6666a2f549fcbc51ec60a2604fd03ac826241e5ea\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_certifiers:code-rust-src-core-certifiers-src-certificate_boundary.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module certificate_boundary.rs in crate engine_certifiers.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"AuthorityVerdict\",\n    \"certify_checked_packet\",\n    \"BoundaryRecord856d8bb1\",\n    \"BoundaryError856d8bb1\",\n    \"from_certificate\",\n    \"none_record\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"r\",\n    \"exact_evidence\",\n    \"args\",\n    \"all_true_is_auth\",\n    \"certificate\",\n    \"certify_checked_packet_seals_none_effect_evidence\",\n    \"authority_verdict_transcribes_certificate_without_promoting\",\n    \"authority_verdict_none_record_leaves_evidence_fields_empty\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/certifiers/src/certificate_boundary.rs",
+          "sha256": "43554978183f61534e9cbfc6666a2f549fcbc51ec60a2604fd03ac826241e5ea"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_certifiers:code-rust-src-core-certifiers-src-certificate_boundary.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module certificate_boundary.rs in crate engine_certifiers.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AuthorityVerdict",
+          "certify_checked_packet",
+          "BoundaryRecord856d8bb1",
+          "BoundaryError856d8bb1",
+          "from_certificate",
+          "none_record",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "r",
+          "exact_evidence",
+          "args",
+          "all_true_is_auth",
+          "certificate",
+          "certify_checked_packet_seals_none_effect_evidence",
+          "authority_verdict_transcribes_certificate_without_promoting",
+          "authority_verdict_none_record_leaves_evidence_fields_empty",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "07df9f05652fe44b3aa4535133e41cad44596dbde6e351b29e6239d485ff0737"
+    }
+  ],
+  "current_contract": "07df9f05652fe44b3aa4535133e41cad44596dbde6e351b29e6239d485ff0737",
+  "current_scoring": "68b44c8b639344ed6a6836dfa2eb74a076878da7e1cc7a799d395c228d417c96",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1501,
+      "original_paths": [
+        "code/rust/src/core/certifiers/src/certificate_boundary.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/certifiers/src/certificate_boundary.rs\",\n    \"sha256\": \"43554978183f61534e9cbfc6666a2f549fcbc51ec60a2604fd03ac826241e5ea\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/certifiers/src/certificate_boundary.rs\",\n      \"sha256\": \"43554978183f61534e9cbfc6666a2f549fcbc51ec60a2604fd03ac826241e5ea\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/certifiers/src/certificate_boundary.rs",
+          "sha256": "43554978183f61534e9cbfc6666a2f549fcbc51ec60a2604fd03ac826241e5ea"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/certifiers/src/certificate_boundary.rs",
+            "sha256": "43554978183f61534e9cbfc6666a2f549fcbc51ec60a2604fd03ac826241e5ea"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "68b44c8b639344ed6a6836dfa2eb74a076878da7e1cc7a799d395c228d417c96"
+    }
+  ]
+}

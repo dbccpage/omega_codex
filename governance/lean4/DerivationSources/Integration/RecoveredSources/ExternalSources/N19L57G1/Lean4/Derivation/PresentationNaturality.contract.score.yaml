@@ -1,0 +1,397 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean",
+      "sha256": "f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:PresentationNaturality",
+    "symbols": [
+      "stands",
+      "Bij",
+      "Bij.rfl'",
+      "Bij.symm",
+      "Bij.trans",
+      "Bij.fwd_injective",
+      "PresIso",
+      "zeroRel_transport",
+      "PresIso.refl",
+      "PresIso.symm",
+      "PresIso.trans",
+      "refl_car",
+      "trans_car",
+      "symm_car_left",
+      "symm_car_right",
+      "symm_symm_car",
+      "Viable",
+      "PresIso.mapPair",
+      "viable_transport",
+      "Family",
+      "Sec",
+      "IsNatural",
+      "autoFamily",
+      "no_natural_section_of_fixed_point_free",
+      "fixed_pair_of_natural_section",
+      "notBij",
+      "negIso",
+      "negIso_fixed_point_free",
+      "no_natural_section_boolEq",
+      "boolEqPair",
+      "boolEqRawSection",
+      "selection_is_possible_naturality_is_not",
+      "Card4",
+      "tw",
+      "tw_involutive",
+      "twBij",
+      "card4Obs",
+      "twPairBij",
+      "twIso",
+      "card4Pair",
+      "card4Section",
+      "card4_natural_section",
+      "card4_has_natural_section",
+      "naturality_separates_presentations",
+      "bool_obstruction_and_sealed_selector",
+      "mapPair_refl",
+      "mapPair_trans",
+      "mapPair_symm_left",
+      "mapPair_symm_right",
+      "HFamily",
+      "HSec",
+      "HIsNatural",
+      "no_natural_section_of_endo",
+      "hAutoFamily",
+      "hAuto_iff_auto",
+      "Two",
+      "twoCar",
+      "twoRes",
+      "twoObs",
+      "twoHom"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean at sha256 f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean",
+        "sha256": "f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea"
+      }
+    ]
+  },
+  "current_contract": "0c9330c1c8632bbc96064df3706df945068cd88af4759512ddacd028dd5578c9",
+  "current_scoring": "88a57b36b224821c4fdf32108c0b331d7741e71849f712325d383f042eca189c",
+  "contract_history": [
+    {
+      "sha256": "f191214b9a3bbbeccc78066f8e7274436e2c41e582a48407c9c6aa727ad1f6ef",
+      "bytes": 2909,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean",
+          "sha256": "f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:PresentationNaturality",
+        "symbols": [
+          "stands",
+          "Bij",
+          "Bij.rfl'",
+          "Bij.symm",
+          "Bij.trans",
+          "Bij.fwd_injective",
+          "PresIso",
+          "zeroRel_transport",
+          "PresIso.refl",
+          "PresIso.symm",
+          "PresIso.trans",
+          "refl_car",
+          "trans_car",
+          "symm_car_left",
+          "symm_car_right",
+          "symm_symm_car",
+          "Viable",
+          "PresIso.mapPair",
+          "viable_transport",
+          "Family",
+          "Sec",
+          "IsNatural",
+          "autoFamily",
+          "no_natural_section_of_fixed_point_free",
+          "fixed_pair_of_natural_section",
+          "notBij",
+          "negIso",
+          "negIso_fixed_point_free",
+          "no_natural_section_boolEq",
+          "boolEqPair",
+          "boolEqRawSection",
+          "selection_is_possible_naturality_is_not",
+          "Card4",
+          "tw",
+          "tw_involutive",
+          "twBij",
+          "card4Obs",
+          "twPairBij",
+          "twIso",
+          "card4Pair",
+          "card4Section",
+          "card4_natural_section",
+          "card4_has_natural_section",
+          "naturality_separates_presentations",
+          "bool_obstruction_and_sealed_selector",
+          "mapPair_refl",
+          "mapPair_trans",
+          "mapPair_symm_left",
+          "mapPair_symm_right",
+          "HFamily",
+          "HSec",
+          "HIsNatural",
+          "no_natural_section_of_endo",
+          "hAutoFamily",
+          "hAuto_iff_auto",
+          "Two",
+          "twoCar",
+          "twoRes",
+          "twoObs",
+          "twoHom",
+          "twoIsoNeg",
+          "twoFamilyNeg",
+          "twoFamilyNeg_no_section",
+          "twoIsoPos",
+          "twoFamilyPos",
+          "twoSectionPos",
+          "twIso_fixes_card4Pair",
+          "twoFamilyPos_natural",
+          "twoFamilyPos_has_section",
+          "heterogeneous_naturality_separates"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean at sha256 f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean",
+            "sha256": "f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean\",\n    \"sha256\": \"f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:PresentationNaturality\",\n  \"symbols\": [\n    \"stands\",\n    \"Bij\",\n    \"Bij.rfl'\",\n    \"Bij.symm\",\n    \"Bij.trans\",\n    \"Bij.fwd_injective\",\n    \"PresIso\",\n    \"zeroRel_transport\",\n    \"PresIso.refl\",\n    \"PresIso.symm\",\n    \"PresIso.trans\",\n    \"refl_car\",\n    \"trans_car\",\n    \"symm_car_left\",\n    \"symm_car_right\",\n    \"symm_symm_car\",\n    \"Viable\",\n    \"PresIso.mapPair\",\n    \"viable_transport\",\n    \"Family\",\n    \"Sec\",\n    \"IsNatural\",\n    \"autoFamily\",\n    \"no_natural_section_of_fixed_point_free\",\n    \"fixed_pair_of_natural_section\",\n    \"notBij\",\n    \"negIso\",\n    \"negIso_fixed_point_free\",\n    \"no_natural_section_boolEq\",\n    \"boolEqPair\",\n    \"boolEqRawSection\",\n    \"selection_is_possible_naturality_is_not\",\n    \"Card4\",\n    \"tw\",\n    \"tw_involutive\",\n    \"twBij\",\n    \"card4Obs\",\n    \"twPairBij\",\n    \"twIso\",\n    \"card4Pair\",\n    \"card4Section\",\n    \"card4_natural_section\",\n    \"card4_has_natural_section\",\n    \"naturality_separates_presentations\",\n    \"bool_obstruction_and_sealed_selector\",\n    \"mapPair_refl\",\n    \"mapPair_trans\",\n    \"mapPair_symm_left\",\n    \"mapPair_symm_right\",\n    \"HFamily\",\n    \"HSec\",\n    \"HIsNatural\",\n    \"no_natural_section_of_endo\",\n    \"hAutoFamily\",\n    \"hAuto_iff_auto\",\n    \"Two\",\n    \"twoCar\",\n    \"twoRes\",\n    \"twoObs\",\n    \"twoHom\",\n    \"twoIsoNeg\",\n    \"twoFamilyNeg\",\n    \"twoFamilyNeg_no_section\",\n    \"twoIsoPos\",\n    \"twoFamilyPos\",\n    \"twoSectionPos\",\n    \"twIso_fixes_card4Pair\",\n    \"twoFamilyPos_natural\",\n    \"twoFamilyPos_has_section\",\n    \"heterogeneous_naturality_separates\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean at sha256 f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean\",\n      \"sha256\": \"f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean"
+      ]
+    },
+    {
+      "sha256": "0c9330c1c8632bbc96064df3706df945068cd88af4759512ddacd028dd5578c9",
+      "bytes": 2648,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean",
+          "sha256": "f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:PresentationNaturality",
+        "symbols": [
+          "stands",
+          "Bij",
+          "Bij.rfl'",
+          "Bij.symm",
+          "Bij.trans",
+          "Bij.fwd_injective",
+          "PresIso",
+          "zeroRel_transport",
+          "PresIso.refl",
+          "PresIso.symm",
+          "PresIso.trans",
+          "refl_car",
+          "trans_car",
+          "symm_car_left",
+          "symm_car_right",
+          "symm_symm_car",
+          "Viable",
+          "PresIso.mapPair",
+          "viable_transport",
+          "Family",
+          "Sec",
+          "IsNatural",
+          "autoFamily",
+          "no_natural_section_of_fixed_point_free",
+          "fixed_pair_of_natural_section",
+          "notBij",
+          "negIso",
+          "negIso_fixed_point_free",
+          "no_natural_section_boolEq",
+          "boolEqPair",
+          "boolEqRawSection",
+          "selection_is_possible_naturality_is_not",
+          "Card4",
+          "tw",
+          "tw_involutive",
+          "twBij",
+          "card4Obs",
+          "twPairBij",
+          "twIso",
+          "card4Pair",
+          "card4Section",
+          "card4_natural_section",
+          "card4_has_natural_section",
+          "naturality_separates_presentations",
+          "bool_obstruction_and_sealed_selector",
+          "mapPair_refl",
+          "mapPair_trans",
+          "mapPair_symm_left",
+          "mapPair_symm_right",
+          "HFamily",
+          "HSec",
+          "HIsNatural",
+          "no_natural_section_of_endo",
+          "hAutoFamily",
+          "hAuto_iff_auto",
+          "Two",
+          "twoCar",
+          "twoRes",
+          "twoObs",
+          "twoHom"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean at sha256 f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean",
+            "sha256": "f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean\",\n    \"sha256\": \"f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:PresentationNaturality\",\n  \"symbols\": [\n    \"stands\",\n    \"Bij\",\n    \"Bij.rfl'\",\n    \"Bij.symm\",\n    \"Bij.trans\",\n    \"Bij.fwd_injective\",\n    \"PresIso\",\n    \"zeroRel_transport\",\n    \"PresIso.refl\",\n    \"PresIso.symm\",\n    \"PresIso.trans\",\n    \"refl_car\",\n    \"trans_car\",\n    \"symm_car_left\",\n    \"symm_car_right\",\n    \"symm_symm_car\",\n    \"Viable\",\n    \"PresIso.mapPair\",\n    \"viable_transport\",\n    \"Family\",\n    \"Sec\",\n    \"IsNatural\",\n    \"autoFamily\",\n    \"no_natural_section_of_fixed_point_free\",\n    \"fixed_pair_of_natural_section\",\n    \"notBij\",\n    \"negIso\",\n    \"negIso_fixed_point_free\",\n    \"no_natural_section_boolEq\",\n    \"boolEqPair\",\n    \"boolEqRawSection\",\n    \"selection_is_possible_naturality_is_not\",\n    \"Card4\",\n    \"tw\",\n    \"tw_involutive\",\n    \"twBij\",\n    \"card4Obs\",\n    \"twPairBij\",\n    \"twIso\",\n    \"card4Pair\",\n    \"card4Section\",\n    \"card4_natural_section\",\n    \"card4_has_natural_section\",\n    \"naturality_separates_presentations\",\n    \"bool_obstruction_and_sealed_selector\",\n    \"mapPair_refl\",\n    \"mapPair_trans\",\n    \"mapPair_symm_left\",\n    \"mapPair_symm_right\",\n    \"HFamily\",\n    \"HSec\",\n    \"HIsNatural\",\n    \"no_natural_section_of_endo\",\n    \"hAutoFamily\",\n    \"hAuto_iff_auto\",\n    \"Two\",\n    \"twoCar\",\n    \"twoRes\",\n    \"twoObs\",\n    \"twoHom\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean at sha256 f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean\",\n      \"sha256\": \"f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "51dc42ce9e8e5287867bb08eb0a994a6e9fea2849c40c6965a6db0ee6c7f3fe0",
+      "bytes": 1331,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean",
+          "sha256": "f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 665,
+          "size_bytes": 27079,
+          "theorem_count": 29,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 70
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean",
+            "sha256": "f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean\",\n    \"sha256\": \"f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 665,\n    \"size_bytes\": 27079,\n    \"theorem_count\": 29,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 70\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean\",\n      \"sha256\": \"f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean"
+      ]
+    },
+    {
+      "sha256": "88a57b36b224821c4fdf32108c0b331d7741e71849f712325d383f042eca189c",
+      "bytes": 1329,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean",
+          "sha256": "f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 665,
+          "size_bytes": 27079,
+          "theorem_count": 30,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 70
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean",
+            "sha256": "f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean\",\n    \"sha256\": \"f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 665,\n    \"size_bytes\": 27079,\n    \"theorem_count\": 30,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 70\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean\",\n      \"sha256\": \"f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PresentationNaturality.lean"
+      ]
+    }
+  ]
+}

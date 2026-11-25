@@ -1,0 +1,200 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean",
+      "sha256": "7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:Mub6TransitionBalanceSyzygy",
+    "symbols": [
+      "contract.mub6_transition_balance_syzygy."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean at sha256 7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean",
+        "sha256": "7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "f96ad5900b8ef3435ae5f2d4ee1046ac4c022f763f4c1ad86274220d7a8b7ee8",
+      "bytes": 1059,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/mub6_transition_balance_syzygy.lean",
+          "sha256": "7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/mub6_transition_balance_syzygy",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.mub6_transition_balance_syzygy.«MUB.GaugeSyzygy.row_balance_syzygy»",
+          "contract.mub6_transition_balance_syzygy.«MUB.GaugeSyzygy.column_balance_syzygy»",
+          "contract.mub6_transition_balance_syzygy.«MUB.GaugeSyzygy.balanceResidual_zero»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/mub6_transition_balance_syzygy.lean\",\n    \"sha256\": \"7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/mub6_transition_balance_syzygy\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.mub6_transition_balance_syzygy.«MUB.GaugeSyzygy.row_balance_syzygy»\",\n    \"contract.mub6_transition_balance_syzygy.«MUB.GaugeSyzygy.column_balance_syzygy»\",\n    \"contract.mub6_transition_balance_syzygy.«MUB.GaugeSyzygy.balanceResidual_zero»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/mub6_transition_balance_syzygy.lean"
+      ]
+    },
+    {
+      "sha256": "67ddcee4b44e136401d7355036213438dd7ebde97ec9c9d0d413e3ed3f5b40fa",
+      "bytes": 1207,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean",
+          "sha256": "7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:Mub6TransitionBalanceSyzygy",
+        "symbols": [
+          "contract.mub6_transition_balance_syzygy."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean at sha256 7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean",
+            "sha256": "7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean\",\n    \"sha256\": \"7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:Mub6TransitionBalanceSyzygy\",\n  \"symbols\": [\n    \"contract.mub6_transition_balance_syzygy.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean at sha256 7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean\",\n      \"sha256\": \"7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean"
+      ]
+    }
+  ],
+  "current_contract": "67ddcee4b44e136401d7355036213438dd7ebde97ec9c9d0d413e3ed3f5b40fa",
+  "current_scoring": "b9488f2061f551f67afcc47a3274804c92fc4c2df6f116ce526d840c266aa201",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "24152aa576a77f5c6f87830c1f05b346b34de8073de0bd5ce00a0b89e637d1f8",
+      "bytes": 865,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/mub6_transition_balance_syzygy.lean",
+          "sha256": "7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 35,
+          "size_bytes": 1983,
+          "sorry_count": 3,
+          "theorem_count": 3
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/mub6_transition_balance_syzygy.lean\",\n    \"sha256\": \"7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 35,\n    \"size_bytes\": 1983,\n    \"sorry_count\": 3,\n    \"theorem_count\": 3\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/mub6_transition_balance_syzygy.lean"
+      ]
+    },
+    {
+      "sha256": "b9488f2061f551f67afcc47a3274804c92fc4c2df6f116ce526d840c266aa201",
+      "bytes": 1245,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean",
+          "sha256": "7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 35,
+          "size_bytes": 1983,
+          "theorem_count": 3,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean",
+            "sha256": "7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean\",\n    \"sha256\": \"7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 35,\n    \"size_bytes\": 1983,\n    \"theorem_count\": 3,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean\",\n      \"sha256\": \"7b3084d877a5c516ed6e1da843fdd9b0304b382638f52d8e8a58648492c9b434\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/Mub6TransitionBalanceSyzygy.lean"
+      ]
+    }
+  ]
+}

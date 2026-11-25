@@ -1,0 +1,234 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/prompt_civilization/src/pharmacy.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/prompt_civilization/src/pharmacy.rs",
+      "sha256": "d7565675784813b8c2701e18ad3634ea82a1591a1f6f318225dc7684e649fff7"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-pharmacy.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The anti-skill pharmacy: typed detector operations over candidate packets. Merge spec section 8. An anti-skill is an ordinary zero-authority review operation that consumes a typed candidate an...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "FailureClass",
+      "Disposition",
+      "Finding",
+      "HostReplayReceipt",
+      "DetectorReport",
+      "DetectionContext",
+      "semantic_payload_bytes",
+      "semantic_payload_digest",
+      "detect",
+      "detect_with_raw_bytes",
+      "HostIngestError",
+      "decode_candidate_bytes",
+      "ingest_and_detect",
+      "execute_raw_receipt",
+      "code_secondary",
+      "code",
+      "disposition",
+      "as_str",
+      "new",
+      "is_clean",
+      "strongest_disposition",
+      "authority_effect",
+      "normalize_for_authority_check",
+      "scan_persona_value",
+      "looks_like_digest",
+      "walk_strings",
+      "walk_keys",
+      "scan_host_and_persona_keys",
+      "scan_string_markers",
+      "scan_theorem_and_exhaustion",
+      "has_nonempty_array_field",
+      "is_host_replay_certified",
+      "check_structural_and_context_findings",
+      "check_duplication_and_preload",
+      "deserialize",
+      "expecting",
+      "visit_bool",
+      "visit_i64",
+      "visit_u64",
+      "visit_f64",
+      "visit_str",
+      "visit_unit",
+      "visit_seq",
+      "visit_map",
+      "check_bom_signatures",
+      "check_bomless_utf16_utf32",
+      "is_valid_sha256_prefixed",
+      "validate_raw_receipt_request",
+      "hash_raw_receipt_bytes",
+      "a_prompt_that_fixes_the_conclusion_is_caught",
+      "findings_carry_no_repair_field",
+      "dispositions_are_ordered_by_severity",
+      "detection_is_deterministic",
+      "nested_violations_are_found_with_their_path",
+      "persona_authority_leak_is_detected",
+      "persona_authority_leak_nested_object_is_detected"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2607,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/src/pharmacy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/src/pharmacy.rs\",\n    \"sha256\": \"d7565675784813b8c2701e18ad3634ea82a1591a1f6f318225dc7684e649fff7\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-pharmacy.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The anti-skill pharmacy: typed detector operations over candidate packets. Merge spec section 8. An anti-skill is an ordinary zero-authority review operation that consumes a typed candidate an...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"FailureClass\",\n    \"Disposition\",\n    \"Finding\",\n    \"HostReplayReceipt\",\n    \"DetectorReport\",\n    \"DetectionContext\",\n    \"semantic_payload_bytes\",\n    \"semantic_payload_digest\",\n    \"detect\",\n    \"detect_with_raw_bytes\",\n    \"HostIngestError\",\n    \"decode_candidate_bytes\",\n    \"ingest_and_detect\",\n    \"execute_raw_receipt\",\n    \"code_secondary\",\n    \"code\",\n    \"disposition\",\n    \"as_str\",\n    \"new\",\n    \"is_clean\",\n    \"strongest_disposition\",\n    \"authority_effect\",\n    \"normalize_for_authority_check\",\n    \"scan_persona_value\",\n    \"looks_like_digest\",\n    \"walk_strings\",\n    \"walk_keys\",\n    \"scan_host_and_persona_keys\",\n    \"scan_string_markers\",\n    \"scan_theorem_and_exhaustion\",\n    \"has_nonempty_array_field\",\n    \"is_host_replay_certified\",\n    \"check_structural_and_context_findings\",\n    \"check_duplication_and_preload\",\n    \"deserialize\",\n    \"expecting\",\n    \"visit_bool\",\n    \"visit_i64\",\n    \"visit_u64\",\n    \"visit_f64\",\n    \"visit_str\",\n    \"visit_unit\",\n    \"visit_seq\",\n    \"visit_map\",\n    \"check_bom_signatures\",\n    \"check_bomless_utf16_utf32\",\n    \"is_valid_sha256_prefixed\",\n    \"validate_raw_receipt_request\",\n    \"hash_raw_receipt_bytes\",\n    \"a_prompt_that_fixes_the_conclusion_is_caught\",\n    \"findings_carry_no_repair_field\",\n    \"dispositions_are_ordered_by_severity\",\n    \"detection_is_deterministic\",\n    \"nested_violations_are_found_with_their_path\",\n    \"persona_authority_leak_is_detected\",\n    \"persona_authority_leak_nested_object_is_detected\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/src/pharmacy.rs",
+          "sha256": "d7565675784813b8c2701e18ad3634ea82a1591a1f6f318225dc7684e649fff7"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-pharmacy.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The anti-skill pharmacy: typed detector operations over candidate packets. Merge spec section 8. An anti-skill is an ordinary zero-authority review operation that consumes a typed candidate an...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FailureClass",
+          "Disposition",
+          "Finding",
+          "HostReplayReceipt",
+          "DetectorReport",
+          "DetectionContext",
+          "semantic_payload_bytes",
+          "semantic_payload_digest",
+          "detect",
+          "detect_with_raw_bytes",
+          "HostIngestError",
+          "decode_candidate_bytes",
+          "ingest_and_detect",
+          "execute_raw_receipt",
+          "code_secondary",
+          "code",
+          "disposition",
+          "as_str",
+          "new",
+          "is_clean",
+          "strongest_disposition",
+          "authority_effect",
+          "normalize_for_authority_check",
+          "scan_persona_value",
+          "looks_like_digest",
+          "walk_strings",
+          "walk_keys",
+          "scan_host_and_persona_keys",
+          "scan_string_markers",
+          "scan_theorem_and_exhaustion",
+          "has_nonempty_array_field",
+          "is_host_replay_certified",
+          "check_structural_and_context_findings",
+          "check_duplication_and_preload",
+          "deserialize",
+          "expecting",
+          "visit_bool",
+          "visit_i64",
+          "visit_u64",
+          "visit_f64",
+          "visit_str",
+          "visit_unit",
+          "visit_seq",
+          "visit_map",
+          "check_bom_signatures",
+          "check_bomless_utf16_utf32",
+          "is_valid_sha256_prefixed",
+          "validate_raw_receipt_request",
+          "hash_raw_receipt_bytes",
+          "a_prompt_that_fixes_the_conclusion_is_caught",
+          "findings_carry_no_repair_field",
+          "dispositions_are_ordered_by_severity",
+          "detection_is_deterministic",
+          "nested_violations_are_found_with_their_path",
+          "persona_authority_leak_is_detected",
+          "persona_authority_leak_nested_object_is_detected"
+        ]
+      },
+      "sha256": "06ed2ae5f7c215a1ee96e6cf2da1e27263696c2cae1f088e2dc7ce1e150883b1"
+    }
+  ],
+  "current_contract": "06ed2ae5f7c215a1ee96e6cf2da1e27263696c2cae1f088e2dc7ce1e150883b1",
+  "current_scoring": "235799fa8323f099af22156f04f77bf6b8247e3c1030b4b3ac1603ce938c5d37",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2063,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/src/pharmacy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/src/pharmacy.rs\",\n    \"sha256\": \"d7565675784813b8c2701e18ad3634ea82a1591a1f6f318225dc7684e649fff7\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=28 and attributed_external=36; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=52, cognitive_upper_bound=124, max_nesting=6 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/src/pharmacy.rs\",\n      \"sha256\": \"d7565675784813b8c2701e18ad3634ea82a1591a1f6f318225dc7684e649fff7\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/tests/adversarial_authority_fuzz.rs\",\n      \"sha256\": \"bcb0e617ed901a089fa2b8c52c397c1bbe49405f577434fab6e676c249d1d59b\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/tests/pharmacy_overlap.rs\",\n      \"sha256\": \"f46bd98134fa926e00ba723ca42a7f86f6032f14451e9b784cf8fd82adac0dce\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/tests/pharmacy_raw_binding_contract.rs\",\n      \"sha256\": \"48a6021e4a5f64d08d4c871d7c24fca911ca863d7752d68be13c5e10256b9f7f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/src/pharmacy.rs",
+          "sha256": "d7565675784813b8c2701e18ad3634ea82a1591a1f6f318225dc7684e649fff7"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=28 and attributed_external=36; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=52, cognitive_upper_bound=124, max_nesting=6 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/src/pharmacy.rs",
+            "sha256": "d7565675784813b8c2701e18ad3634ea82a1591a1f6f318225dc7684e649fff7"
+          },
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/tests/adversarial_authority_fuzz.rs",
+            "sha256": "bcb0e617ed901a089fa2b8c52c397c1bbe49405f577434fab6e676c249d1d59b"
+          },
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/tests/pharmacy_overlap.rs",
+            "sha256": "f46bd98134fa926e00ba723ca42a7f86f6032f14451e9b784cf8fd82adac0dce"
+          },
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/tests/pharmacy_raw_binding_contract.rs",
+            "sha256": "48a6021e4a5f64d08d4c871d7c24fca911ca863d7752d68be13c5e10256b9f7f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "235799fa8323f099af22156f04f77bf6b8247e3c1030b4b3ac1603ce938c5d37"
+    }
+  ]
+}

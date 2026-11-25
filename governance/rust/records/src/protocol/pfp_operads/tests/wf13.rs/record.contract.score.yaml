@@ -1,0 +1,147 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/wf13.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/wf13.rs",
+      "sha256": "a4f484a10bffaf1296ec9520c999d81034c5cf6b1de3341282f73ade05d7b59b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf13.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF13, exact-domain capsule battery: registration before dispatch, one checker per capsule, and a denominator that a missing or unreadable reply cannot shrink. AuthorityEffect: None. Contract:...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha",
+      "capsules",
+      "task",
+      "good",
+      "request",
+      "run",
+      "all",
+      "turn",
+      "bad_task",
+      "predicate",
+      "the_family_is_registered_under_its_names",
+      "each_capsule_is_asked_on_its_own_under_the_task_s_statement",
+      "a_capsule_s_own_statement_never_replaces_the_task_s",
+      "a_reply_the_checker_cannot_read_counts_as_failed_with_the_reason",
+      "a_wrong_answer_fails_its_own_capsule_and_no_other",
+      "capsules_of_one_domain_share_a_tally",
+      "a_battery_needs_a_nonempty_list_of_well_formed_capsules"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1617,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf13.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf13.rs\",\n    \"sha256\": \"a4f484a10bffaf1296ec9520c999d81034c5cf6b1de3341282f73ade05d7b59b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf13.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF13, exact-domain capsule battery: registration before dispatch, one checker per capsule, and a denominator that a missing or unreadable reply cannot shrink. AuthorityEffect: None. Contract:...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha\",\n    \"capsules\",\n    \"task\",\n    \"good\",\n    \"request\",\n    \"run\",\n    \"all\",\n    \"turn\",\n    \"bad_task\",\n    \"predicate\",\n    \"the_family_is_registered_under_its_names\",\n    \"each_capsule_is_asked_on_its_own_under_the_task_s_statement\",\n    \"a_capsule_s_own_statement_never_replaces_the_task_s\",\n    \"a_reply_the_checker_cannot_read_counts_as_failed_with_the_reason\",\n    \"a_wrong_answer_fails_its_own_capsule_and_no_other\",\n    \"capsules_of_one_domain_share_a_tally\",\n    \"a_battery_needs_a_nonempty_list_of_well_formed_capsules\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf13.rs",
+          "sha256": "a4f484a10bffaf1296ec9520c999d81034c5cf6b1de3341282f73ade05d7b59b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf13.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF13, exact-domain capsule battery: registration before dispatch, one checker per capsule, and a denominator that a missing or unreadable reply cannot shrink. AuthorityEffect: None. Contract:...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha",
+          "capsules",
+          "task",
+          "good",
+          "request",
+          "run",
+          "all",
+          "turn",
+          "bad_task",
+          "predicate",
+          "the_family_is_registered_under_its_names",
+          "each_capsule_is_asked_on_its_own_under_the_task_s_statement",
+          "a_capsule_s_own_statement_never_replaces_the_task_s",
+          "a_reply_the_checker_cannot_read_counts_as_failed_with_the_reason",
+          "a_wrong_answer_fails_its_own_capsule_and_no_other",
+          "capsules_of_one_domain_share_a_tally",
+          "a_battery_needs_a_nonempty_list_of_well_formed_capsules"
+        ]
+      },
+      "sha256": "811543151730cc6fe753c34e08f04ae443fe95cae0c4e900fd5fa4b5cc8e1581"
+    }
+  ],
+  "current_contract": "811543151730cc6fe753c34e08f04ae443fe95cae0c4e900fd5fa4b5cc8e1581",
+  "current_scoring": "92cab94c8f7fca7315be99c1a4404cb9321229a22928d63c9d59589b288ef568",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf13.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf13.rs\",\n    \"sha256\": \"a4f484a10bffaf1296ec9520c999d81034c5cf6b1de3341282f73ade05d7b59b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=3, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf13.rs\",\n      \"sha256\": \"a4f484a10bffaf1296ec9520c999d81034c5cf6b1de3341282f73ade05d7b59b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf13.rs",
+          "sha256": "a4f484a10bffaf1296ec9520c999d81034c5cf6b1de3341282f73ade05d7b59b"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=3, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf13.rs",
+            "sha256": "a4f484a10bffaf1296ec9520c999d81034c5cf6b1de3341282f73ade05d7b59b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "92cab94c8f7fca7315be99c1a4404cb9321229a22928d63c9d59589b288ef568"
+    }
+  ]
+}

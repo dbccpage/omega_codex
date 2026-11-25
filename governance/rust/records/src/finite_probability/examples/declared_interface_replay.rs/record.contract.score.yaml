@@ -3,40 +3,24 @@
   "artifact": "code/rust/src/finite_probability/examples/declared_interface_replay.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/examples/declared_interface_replay.rs",
-      "sha256": "8a11aae6f8c56ba9ddcf7ef0324fae5a7ab30ce656cd7cda906bc9eca306d93e"
+      "sha256": "0a3a3c9cdec35311d17d6ee223e565d5d041bc0d93cc079bd302a9206b02614d"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/examples/declared_interface_replay.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/finite_probability/examples/declared_interface_replay.rs",
-        "sha256": "8a11aae6f8c56ba9ddcf7ef0324fae5a7ab30ce656cd7cda906bc9eca306d93e"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:source:src:finite_probability:examples:declared_interface_replay",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Source module code/rust/src/finite_probability/examples/declared_interface_replay.rs in crate engine_finite_probability.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "8a11aae6f8c56ba9ddcf7ef0324fae5a7ab30ce656cd7cda906bc9eca306d93e",
-    "subject": "code/rust/src/finite_probability/examples/declared_interface_replay.rs"
+    "symbols": []
   },
   "contract_history": [
     {
@@ -114,10 +98,38 @@
         "subject": "code/rust/src/finite_probability/examples/declared_interface_replay.rs"
       },
       "sha256": "97d2c0b710a5788945a2c0d0544a2ecdf36c3f353bee9bc6a56141e5193c964a"
+    },
+    {
+      "bytes": 1005,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/declared_interface_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/declared_interface_replay.rs\",\n    \"sha256\": \"0a3a3c9cdec35311d17d6ee223e565d5d041bc0d93cc079bd302a9206b02614d\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/examples/declared_interface_replay.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:examples:declared_interface_replay\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/finite_probability/examples/declared_interface_replay.rs in crate engine_finite_probability.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/declared_interface_replay.rs",
+          "sha256": "0a3a3c9cdec35311d17d6ee223e565d5d041bc0d93cc079bd302a9206b02614d"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/examples/declared_interface_replay.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:examples:declared_interface_replay",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/finite_probability/examples/declared_interface_replay.rs in crate engine_finite_probability.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "01223d0a141959e365b8250924b2f614967a4813c3b8250a991b0f9a7499d809"
     }
   ],
-  "current_contract": "97d2c0b710a5788945a2c0d0544a2ecdf36c3f353bee9bc6a56141e5193c964a",
-  "current_scoring": "f6e09fab4dbd4355d90ebabae6c9608f3fe92b09b7e5a162e1900821c924cea0",
+  "current_contract": "01223d0a141959e365b8250924b2f614967a4813c3b8250a991b0f9a7499d809",
+  "current_scoring": "31e8e0bc40b066fb9be0627831a84049703849ad199729e0b50dc9e17aca2a5f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/examples/declared_interface_replay.rs.contract.yaml": "c77cfdaa45e03fb489bd9640091f76f6bf3bd99399431a64058f7768a4d12322",
@@ -351,6 +363,58 @@
         "score_token": null
       },
       "sha256": "f6e09fab4dbd4355d90ebabae6c9608f3fe92b09b7e5a162e1900821c924cea0"
+    },
+    {
+      "bytes": 1465,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/declared_interface_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/declared_interface_replay.rs\",\n    \"sha256\": \"0a3a3c9cdec35311d17d6ee223e565d5d041bc0d93cc079bd302a9206b02614d\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=5, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=12, max_nesting=4 -> B.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Standard Rust helper/module (nloc=43, methods=2).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 12,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 43,\n    \"max_nesting\": 4,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/declared_interface_replay.rs",
+          "sha256": "0a3a3c9cdec35311d17d6ee223e565d5d041bc0d93cc079bd302a9206b02614d"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Reachable production path contains prod_unwrap_count=5, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=12, max_nesting=4 -> B."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "B"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Standard Rust helper/module (nloc=43, methods=2).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 12,
+          "file_max_ccn": 6,
+          "file_nloc": 43,
+          "max_nesting": 4,
+          "own_tests": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "sha256": "31e8e0bc40b066fb9be0627831a84049703849ad199729e0b50dc9e17aca2a5f"
     }
   ]
 }

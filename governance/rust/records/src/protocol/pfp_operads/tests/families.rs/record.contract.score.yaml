@@ -1,0 +1,201 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/families.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/families.rs",
+      "sha256": "7864edbc51b2030364ff8207a014ed62b1b8a94976d9fda028ced641f9bfeaab"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-families.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The family protocol: what the host asks next, what it refuses, and the report of a verdict. AuthorityEffect: None. Contract: urn:pfp-operads:families-tests:v1",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha",
+      "task",
+      "request",
+      "passed",
+      "failed",
+      "refusal",
+      "the_host_lists_its_families_in_workflow_order",
+      "a_run_with_no_reply_is_told_what_to_ask",
+      "a_run_with_every_reply_has_nothing_left_to_ask",
+      "a_certified_run_reports_its_predicates_and_passes",
+      "a_typed_refusal_passes_and_a_refused_verdict_fails",
+      "a_missing_reply_is_a_refused_verdict_with_no_predicate",
+      "a_reply_that_cannot_be_read_is_a_malformed_candidate",
+      "a_verdict_is_refused_while_a_step_waits_for_its_reply",
+      "more_replies_than_steps_are_refused",
+      "a_reply_is_null_or_an_object_with_the_one_key_content",
+      "a_request_that_is_not_the_request_shape_is_refused",
+      "a_family_this_host_does_not_check_is_refused_by_name",
+      "a_task_or_sealed_part_of_the_wrong_kind_is_refused",
+      "a_task_the_family_cannot_read_is_refused_with_the_family_s_reason",
+      "a_prompt_that_carries_a_sealed_value_is_never_handed_out",
+      "a_sealed_value_that_is_not_in_the_prompt_changes_nothing",
+      "the_default_prompt_is_the_family_the_statement_and_the_rest_of_the_task",
+      "a_predicate_is_recorded_once_under_its_name",
+      "a_name_recorded_twice_is_kept_as_a_failed_predicate",
+      "the_first_failed_predicate_names_the_refusal",
+      "nothing_recorded_certifies_nothing",
+      "every_predicate_passing_certifies_under_the_family_s_code",
+      "the_verdict_builders_set_the_kind_and_keep_the_code_and_detail",
+      "require_stops_the_walk_with_its_reason_only_when_the_condition_fails",
+      "cli",
+      "the_command_line_runs_the_three_family_commands",
+      "the_shipped_examples_ask_one_step_and_certify_its_answer",
+      "any_task",
+      "obedient",
+      "partwise",
+      "told",
+      "a_walk_cannot_certify_without_a_recorded_predicate",
+      "a_walk_cannot_certify_past_a_failed_predicate",
+      "a_walk_s_verdict_stands_when_every_recorded_predicate_passed",
+      "a_walk_s_own_refusal_is_kept_as_it_is",
+      "a_registry_checks_only_its_own_families",
+      "a_verdict_names_what_no_predicate_covers",
+      "the_default_prompt_can_be_written_for_a_part_of_the_task"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3127,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/families.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/families.rs\",\n    \"sha256\": \"7864edbc51b2030364ff8207a014ed62b1b8a94976d9fda028ced641f9bfeaab\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-families.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The family protocol: what the host asks next, what it refuses, and the report of a verdict. AuthorityEffect: None. Contract: urn:pfp-operads:families-tests:v1\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha\",\n    \"task\",\n    \"request\",\n    \"passed\",\n    \"failed\",\n    \"refusal\",\n    \"the_host_lists_its_families_in_workflow_order\",\n    \"a_run_with_no_reply_is_told_what_to_ask\",\n    \"a_run_with_every_reply_has_nothing_left_to_ask\",\n    \"a_certified_run_reports_its_predicates_and_passes\",\n    \"a_typed_refusal_passes_and_a_refused_verdict_fails\",\n    \"a_missing_reply_is_a_refused_verdict_with_no_predicate\",\n    \"a_reply_that_cannot_be_read_is_a_malformed_candidate\",\n    \"a_verdict_is_refused_while_a_step_waits_for_its_reply\",\n    \"more_replies_than_steps_are_refused\",\n    \"a_reply_is_null_or_an_object_with_the_one_key_content\",\n    \"a_request_that_is_not_the_request_shape_is_refused\",\n    \"a_family_this_host_does_not_check_is_refused_by_name\",\n    \"a_task_or_sealed_part_of_the_wrong_kind_is_refused\",\n    \"a_task_the_family_cannot_read_is_refused_with_the_family_s_reason\",\n    \"a_prompt_that_carries_a_sealed_value_is_never_handed_out\",\n    \"a_sealed_value_that_is_not_in_the_prompt_changes_nothing\",\n    \"the_default_prompt_is_the_family_the_statement_and_the_rest_of_the_task\",\n    \"a_predicate_is_recorded_once_under_its_name\",\n    \"a_name_recorded_twice_is_kept_as_a_failed_predicate\",\n    \"the_first_failed_predicate_names_the_refusal\",\n    \"nothing_recorded_certifies_nothing\",\n    \"every_predicate_passing_certifies_under_the_family_s_code\",\n    \"the_verdict_builders_set_the_kind_and_keep_the_code_and_detail\",\n    \"require_stops_the_walk_with_its_reason_only_when_the_condition_fails\",\n    \"cli\",\n    \"the_command_line_runs_the_three_family_commands\",\n    \"the_shipped_examples_ask_one_step_and_certify_its_answer\",\n    \"any_task\",\n    \"obedient\",\n    \"partwise\",\n    \"told\",\n    \"a_walk_cannot_certify_without_a_recorded_predicate\",\n    \"a_walk_cannot_certify_past_a_failed_predicate\",\n    \"a_walk_s_verdict_stands_when_every_recorded_predicate_passed\",\n    \"a_walk_s_own_refusal_is_kept_as_it_is\",\n    \"a_registry_checks_only_its_own_families\",\n    \"a_verdict_names_what_no_predicate_covers\",\n    \"the_default_prompt_can_be_written_for_a_part_of_the_task\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/families.rs",
+          "sha256": "7864edbc51b2030364ff8207a014ed62b1b8a94976d9fda028ced641f9bfeaab"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-families.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The family protocol: what the host asks next, what it refuses, and the report of a verdict. AuthorityEffect: None. Contract: urn:pfp-operads:families-tests:v1",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha",
+          "task",
+          "request",
+          "passed",
+          "failed",
+          "refusal",
+          "the_host_lists_its_families_in_workflow_order",
+          "a_run_with_no_reply_is_told_what_to_ask",
+          "a_run_with_every_reply_has_nothing_left_to_ask",
+          "a_certified_run_reports_its_predicates_and_passes",
+          "a_typed_refusal_passes_and_a_refused_verdict_fails",
+          "a_missing_reply_is_a_refused_verdict_with_no_predicate",
+          "a_reply_that_cannot_be_read_is_a_malformed_candidate",
+          "a_verdict_is_refused_while_a_step_waits_for_its_reply",
+          "more_replies_than_steps_are_refused",
+          "a_reply_is_null_or_an_object_with_the_one_key_content",
+          "a_request_that_is_not_the_request_shape_is_refused",
+          "a_family_this_host_does_not_check_is_refused_by_name",
+          "a_task_or_sealed_part_of_the_wrong_kind_is_refused",
+          "a_task_the_family_cannot_read_is_refused_with_the_family_s_reason",
+          "a_prompt_that_carries_a_sealed_value_is_never_handed_out",
+          "a_sealed_value_that_is_not_in_the_prompt_changes_nothing",
+          "the_default_prompt_is_the_family_the_statement_and_the_rest_of_the_task",
+          "a_predicate_is_recorded_once_under_its_name",
+          "a_name_recorded_twice_is_kept_as_a_failed_predicate",
+          "the_first_failed_predicate_names_the_refusal",
+          "nothing_recorded_certifies_nothing",
+          "every_predicate_passing_certifies_under_the_family_s_code",
+          "the_verdict_builders_set_the_kind_and_keep_the_code_and_detail",
+          "require_stops_the_walk_with_its_reason_only_when_the_condition_fails",
+          "cli",
+          "the_command_line_runs_the_three_family_commands",
+          "the_shipped_examples_ask_one_step_and_certify_its_answer",
+          "any_task",
+          "obedient",
+          "partwise",
+          "told",
+          "a_walk_cannot_certify_without_a_recorded_predicate",
+          "a_walk_cannot_certify_past_a_failed_predicate",
+          "a_walk_s_verdict_stands_when_every_recorded_predicate_passed",
+          "a_walk_s_own_refusal_is_kept_as_it_is",
+          "a_registry_checks_only_its_own_families",
+          "a_verdict_names_what_no_predicate_covers",
+          "the_default_prompt_can_be_written_for_a_part_of_the_task"
+        ]
+      },
+      "sha256": "20254b4642a5e4212e937313e31f42578dcca3706ffaa3f06f11b7d7ffdad9ed"
+    }
+  ],
+  "current_contract": "20254b4642a5e4212e937313e31f42578dcca3706ffaa3f06f11b7d7ffdad9ed",
+  "current_scoring": "e059705f0eda12467a03702f35f9d164bf81b97b6cef035b5d0fa9833654bdea",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1528,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/families.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/families.rs\",\n    \"sha256\": \"7864edbc51b2030364ff8207a014ed62b1b8a94976d9fda028ced641f9bfeaab\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=33 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=7, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/families.rs\",\n      \"sha256\": \"7864edbc51b2030364ff8207a014ed62b1b8a94976d9fda028ced641f9bfeaab\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 7\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/families.rs",
+          "sha256": "7864edbc51b2030364ff8207a014ed62b1b8a94976d9fda028ced641f9bfeaab"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=33 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=7, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/families.rs",
+            "sha256": "7864edbc51b2030364ff8207a014ed62b1b8a94976d9fda028ced641f9bfeaab"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 7
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "e059705f0eda12467a03702f35f9d164bf81b97b6cef035b5d0fa9833654bdea"
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+      "sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Research:UnnamedStructure:C2:UnnamedStructure",
+    "symbols": [
+      "Ends",
+      "U0",
+      "PairLabel",
+      "SamePair",
+      "UnorderedOccurrence",
+      "PairLabel.swapped",
+      "occurrence_forgets_labels",
+      "SinglePair",
+      "FullSupport",
+      "Ends.ofLabel",
+      "occurrence_iff_ends",
+      "relation_iff_ends",
+      "U0.Orbit",
+      "unique_occurrence",
+      "boolModel",
+      "IsIso",
+      "Map",
+      "Map.swapped",
+      "MapClass",
+      "raw_maps_not_unique",
+      "unique_map_class",
+      "InvariantSelection",
+      "no_invariant_selection",
+      "orient",
+      "orient_initial",
+      "oriented_iso_oneOcc",
+      "BinarySelection",
+      "PairInput",
+      "UnorderedExtraction",
+      "extraction_iff_binary_selection",
+      "binary_selection_implies_unique_choice",
+      "partner_supported",
+      "rehouse_partner",
+      "iso_bool",
+      "selection_orients"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean at sha256 50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+        "sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
+      }
+    ]
+  },
+  "current_contract": "fadeee1cde2bfaed6b27202f25afe5e4417a3bc788e7ea3115b6ff57ebd1d2c1",
+  "current_scoring": "60a058db1279c7fe76546f887e255691b977fe42633ad65722bbf9dec35e2ad4",
+  "contract_history": [
+    {
+      "sha256": "1a770c7a4caaafd6483845913c6b43bb2cbe7fcb40525b2bcc844b8e4a4795f6",
+      "bytes": 1916,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/research/unnamed_structure/C2/UnnamedStructure.lean",
+          "sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:research:unnamed_structure:C2:UnnamedStructure",
+        "symbols": [
+          "Ends",
+          "U0",
+          "PairLabel",
+          "SamePair",
+          "UnorderedOccurrence",
+          "PairLabel.swapped",
+          "occurrence_forgets_labels",
+          "SinglePair",
+          "FullSupport",
+          "Ends.ofLabel",
+          "occurrence_iff_ends",
+          "relation_iff_ends",
+          "U0.Orbit",
+          "unique_occurrence",
+          "boolModel",
+          "IsIso",
+          "Map",
+          "Map.swapped",
+          "MapClass",
+          "raw_maps_not_unique",
+          "unique_map_class",
+          "InvariantSelection",
+          "no_invariant_selection",
+          "orient",
+          "orient_initial",
+          "oriented_iso_oneOcc",
+          "BinarySelection",
+          "PairInput",
+          "UnorderedExtraction",
+          "extraction_iff_binary_selection",
+          "binary_selection_implies_unique_choice",
+          "partner_supported",
+          "rehouse_partner",
+          "iso_bool",
+          "selection_orients"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/research/unnamed_structure/C2/UnnamedStructure.lean at sha256 50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/research/unnamed_structure/C2/UnnamedStructure.lean",
+            "sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/research/unnamed_structure/C2/UnnamedStructure.lean\",\n    \"sha256\": \"50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:research:unnamed_structure:C2:UnnamedStructure\",\n  \"symbols\": [\n    \"Ends\",\n    \"U0\",\n    \"PairLabel\",\n    \"SamePair\",\n    \"UnorderedOccurrence\",\n    \"PairLabel.swapped\",\n    \"occurrence_forgets_labels\",\n    \"SinglePair\",\n    \"FullSupport\",\n    \"Ends.ofLabel\",\n    \"occurrence_iff_ends\",\n    \"relation_iff_ends\",\n    \"U0.Orbit\",\n    \"unique_occurrence\",\n    \"boolModel\",\n    \"IsIso\",\n    \"Map\",\n    \"Map.swapped\",\n    \"MapClass\",\n    \"raw_maps_not_unique\",\n    \"unique_map_class\",\n    \"InvariantSelection\",\n    \"no_invariant_selection\",\n    \"orient\",\n    \"orient_initial\",\n    \"oriented_iso_oneOcc\",\n    \"BinarySelection\",\n    \"PairInput\",\n    \"UnorderedExtraction\",\n    \"extraction_iff_binary_selection\",\n    \"binary_selection_implies_unique_choice\",\n    \"partner_supported\",\n    \"rehouse_partner\",\n    \"iso_bool\",\n    \"selection_orients\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/research/unnamed_structure/C2/UnnamedStructure.lean at sha256 50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/research/unnamed_structure/C2/UnnamedStructure.lean\",\n      \"sha256\": \"50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/research/unnamed_structure/C2/UnnamedStructure.lean"
+      ]
+    },
+    {
+      "sha256": "fadeee1cde2bfaed6b27202f25afe5e4417a3bc788e7ea3115b6ff57ebd1d2c1",
+      "bytes": 1912,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Research:UnnamedStructure:C2:UnnamedStructure",
+        "symbols": [
+          "Ends",
+          "U0",
+          "PairLabel",
+          "SamePair",
+          "UnorderedOccurrence",
+          "PairLabel.swapped",
+          "occurrence_forgets_labels",
+          "SinglePair",
+          "FullSupport",
+          "Ends.ofLabel",
+          "occurrence_iff_ends",
+          "relation_iff_ends",
+          "U0.Orbit",
+          "unique_occurrence",
+          "boolModel",
+          "IsIso",
+          "Map",
+          "Map.swapped",
+          "MapClass",
+          "raw_maps_not_unique",
+          "unique_map_class",
+          "InvariantSelection",
+          "no_invariant_selection",
+          "orient",
+          "orient_initial",
+          "oriented_iso_oneOcc",
+          "BinarySelection",
+          "PairInput",
+          "UnorderedExtraction",
+          "extraction_iff_binary_selection",
+          "binary_selection_implies_unique_choice",
+          "partner_supported",
+          "rehouse_partner",
+          "iso_bool",
+          "selection_orients"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean at sha256 50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+            "sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean\",\n    \"sha256\": \"50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Research:UnnamedStructure:C2:UnnamedStructure\",\n  \"symbols\": [\n    \"Ends\",\n    \"U0\",\n    \"PairLabel\",\n    \"SamePair\",\n    \"UnorderedOccurrence\",\n    \"PairLabel.swapped\",\n    \"occurrence_forgets_labels\",\n    \"SinglePair\",\n    \"FullSupport\",\n    \"Ends.ofLabel\",\n    \"occurrence_iff_ends\",\n    \"relation_iff_ends\",\n    \"U0.Orbit\",\n    \"unique_occurrence\",\n    \"boolModel\",\n    \"IsIso\",\n    \"Map\",\n    \"Map.swapped\",\n    \"MapClass\",\n    \"raw_maps_not_unique\",\n    \"unique_map_class\",\n    \"InvariantSelection\",\n    \"no_invariant_selection\",\n    \"orient\",\n    \"orient_initial\",\n    \"oriented_iso_oneOcc\",\n    \"BinarySelection\",\n    \"PairInput\",\n    \"UnorderedExtraction\",\n    \"extraction_iff_binary_selection\",\n    \"binary_selection_implies_unique_choice\",\n    \"partner_supported\",\n    \"rehouse_partner\",\n    \"iso_bool\",\n    \"selection_orients\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean at sha256 50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean\",\n      \"sha256\": \"50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "20340c37590df2680b938be6dde36c0067629ac30360a7c26f71a3012751d813",
+      "bytes": 1199,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/research/unnamed_structure/C2/UnnamedStructure.lean",
+          "sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 380,
+          "size_bytes": 14899,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 35
+        },
+        "evidence": [
+          {
+            "path": "lean4/research/unnamed_structure/C2/UnnamedStructure.lean",
+            "sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/research/unnamed_structure/C2/UnnamedStructure.lean\",\n    \"sha256\": \"50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 380,\n    \"size_bytes\": 14899,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 35\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/research/unnamed_structure/C2/UnnamedStructure.lean\",\n      \"sha256\": \"50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/research/unnamed_structure/C2/UnnamedStructure.lean"
+      ]
+    },
+    {
+      "sha256": "60a058db1279c7fe76546f887e255691b977fe42633ad65722bbf9dec35e2ad4",
+      "bytes": 1197,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 380,
+          "size_bytes": 14899,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 35
+        },
+        "evidence": [
+          {
+            "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+            "sha256": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean\",\n    \"sha256\": \"50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 380,\n    \"size_bytes\": 14899,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 35\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean\",\n      \"sha256\": \"50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean"
+      ]
+    }
+  ]
+}

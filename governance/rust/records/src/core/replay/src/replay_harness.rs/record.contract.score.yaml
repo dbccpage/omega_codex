@@ -1,0 +1,168 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/replay/src/replay_harness.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/replay/src/replay_harness.rs",
+      "sha256": "601bd9a8aa7db921702cba1df2e3a9b771a0e91d54975334dd67855eb49f4ee1"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-replay_harness.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "T3 primal-dual identity replay over exact rationals. The packet carries a complete claim: `d0`, `omega`, the repair `alpha`, the primal residual, the dual witness `phi`, and the reported value...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ReplayPacket",
+      "VerificationAudit",
+      "VerificationStatus",
+      "ReplayPacketValidationError",
+      "T3Verifier",
+      "reason_code",
+      "certificate_shape_refusal",
+      "certificate_refusal",
+      "canonical_rational",
+      "hash_len",
+      "hash_rational",
+      "hash_vector",
+      "validate",
+      "compute_hash",
+      "certificate",
+      "verify",
+      "q",
+      "ints",
+      "toy_packet",
+      "test_toy_parity_verification",
+      "test_validation_dimension_mismatch",
+      "test_validation_zero_denominator",
+      "test_validation_empty_packet",
+      "test_near_miss_is_rejected_not_admitted",
+      "test_well_formed_but_rejected",
+      "test_dual_not_annihilating_is_rejected",
+      "test_hash_is_canonical_over_equal_rationals",
+      "test_hash_binds_shape",
+      "test_packet_round_trips_through_json"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1876,
+      "original_paths": [
+        "code/rust/src/core/replay/src/replay_harness.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/replay_harness.rs\",\n    \"sha256\": \"601bd9a8aa7db921702cba1df2e3a9b771a0e91d54975334dd67855eb49f4ee1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_replay:code-rust-src-core-replay-src-replay_harness.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"T3 primal-dual identity replay over exact rationals. The packet carries a complete claim: `d0`, `omega`, the repair `alpha`, the primal residual, the dual witness `phi`, and the reported value...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ReplayPacket\",\n    \"VerificationAudit\",\n    \"VerificationStatus\",\n    \"ReplayPacketValidationError\",\n    \"T3Verifier\",\n    \"reason_code\",\n    \"certificate_shape_refusal\",\n    \"certificate_refusal\",\n    \"canonical_rational\",\n    \"hash_len\",\n    \"hash_rational\",\n    \"hash_vector\",\n    \"validate\",\n    \"compute_hash\",\n    \"certificate\",\n    \"verify\",\n    \"q\",\n    \"ints\",\n    \"toy_packet\",\n    \"test_toy_parity_verification\",\n    \"test_validation_dimension_mismatch\",\n    \"test_validation_zero_denominator\",\n    \"test_validation_empty_packet\",\n    \"test_near_miss_is_rejected_not_admitted\",\n    \"test_well_formed_but_rejected\",\n    \"test_dual_not_annihilating_is_rejected\",\n    \"test_hash_is_canonical_over_equal_rationals\",\n    \"test_hash_binds_shape\",\n    \"test_packet_round_trips_through_json\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/replay_harness.rs",
+          "sha256": "601bd9a8aa7db921702cba1df2e3a9b771a0e91d54975334dd67855eb49f4ee1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-replay_harness.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "T3 primal-dual identity replay over exact rationals. The packet carries a complete claim: `d0`, `omega`, the repair `alpha`, the primal residual, the dual witness `phi`, and the reported value...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ReplayPacket",
+          "VerificationAudit",
+          "VerificationStatus",
+          "ReplayPacketValidationError",
+          "T3Verifier",
+          "reason_code",
+          "certificate_shape_refusal",
+          "certificate_refusal",
+          "canonical_rational",
+          "hash_len",
+          "hash_rational",
+          "hash_vector",
+          "validate",
+          "compute_hash",
+          "certificate",
+          "verify",
+          "q",
+          "ints",
+          "toy_packet",
+          "test_toy_parity_verification",
+          "test_validation_dimension_mismatch",
+          "test_validation_zero_denominator",
+          "test_validation_empty_packet",
+          "test_near_miss_is_rejected_not_admitted",
+          "test_well_formed_but_rejected",
+          "test_dual_not_annihilating_is_rejected",
+          "test_hash_is_canonical_over_equal_rationals",
+          "test_hash_binds_shape",
+          "test_packet_round_trips_through_json"
+        ]
+      },
+      "sha256": "20fd079cbdfee913e8194af6282a0f0f0ef158e82712337b317d8022f9811e2c"
+    }
+  ],
+  "current_contract": "20fd079cbdfee913e8194af6282a0f0f0ef158e82712337b317d8022f9811e2c",
+  "current_scoring": "ab295a09d9d42b381afeb609c8c6b42a44a608e563e7a30111bbdad3d6b711bf",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1469,
+      "original_paths": [
+        "code/rust/src/core/replay/src/replay_harness.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/replay_harness.rs\",\n    \"sha256\": \"601bd9a8aa7db921702cba1df2e3a9b771a0e91d54975334dd67855eb49f4ee1\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=18, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/replay/src/replay_harness.rs\",\n      \"sha256\": \"601bd9a8aa7db921702cba1df2e3a9b771a0e91d54975334dd67855eb49f4ee1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/replay_harness.rs",
+          "sha256": "601bd9a8aa7db921702cba1df2e3a9b771a0e91d54975334dd67855eb49f4ee1"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=18, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/replay/src/replay_harness.rs",
+            "sha256": "601bd9a8aa7db921702cba1df2e3a9b771a0e91d54975334dd67855eb49f4ee1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "ab295a09d9d42b381afeb609c8c6b42a44a608e563e7a30111bbdad3d6b711bf"
+    }
+  ]
+}

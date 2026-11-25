@@ -1,0 +1,156 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean",
+      "sha256": "3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrIPacketInsufficiency.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean",
+        "sha256": "3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/LggrIPacketInsufficiency.lean (124 lines, 5773 bytes): 16 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "localRedGlobalRedTriple",
+      "diagnostic_dashboard_zero_implies_defect_packet_eq",
+      "defect_packet_eq_does_not_imply_diagnostic_dashboard_zero",
+      "same_defect_packet_can_have_different_local_and_global_verdicts",
+      "defect_packet_does_not_determine_local_pass_count",
+      "defect_packet_does_not_determine_global_verdict",
+      "E13_defect_packet_non_sufficiency",
+      "omega_packet_eq_iff_delta_eq",
+      "source_packet_eq_iff_omega_kind",
+      "omega_packet_not_determine_local",
+      "omega_packet_not_determine_global",
+      "source_verdicts",
+      "omega_exact_witness",
+      "source_local_no_factor",
+      "source_global_no_factor",
+      "omega_local_no_factor",
+      "omega_global_no_factor"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1777,
+      "original_paths": [
+        "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/LggrIPacketInsufficiency.lean\",\n    \"sha256\": \"3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LggrIPacketInsufficiency.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/LggrIPacketInsufficiency.lean\",\n      \"sha256\": \"3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/LggrIPacketInsufficiency.lean (124 lines, 5773 bytes): 16 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"localRedGlobalRedTriple\",\n    \"diagnostic_dashboard_zero_implies_defect_packet_eq\",\n    \"defect_packet_eq_does_not_imply_diagnostic_dashboard_zero\",\n    \"same_defect_packet_can_have_different_local_and_global_verdicts\",\n    \"defect_packet_does_not_determine_local_pass_count\",\n    \"defect_packet_does_not_determine_global_verdict\",\n    \"E13_defect_packet_non_sufficiency\",\n    \"omega_packet_eq_iff_delta_eq\",\n    \"source_packet_eq_iff_omega_kind\",\n    \"omega_packet_not_determine_local\",\n    \"omega_packet_not_determine_global\",\n    \"source_verdicts\",\n    \"omega_exact_witness\",\n    \"source_local_no_factor\",\n    \"source_global_no_factor\",\n    \"omega_local_no_factor\",\n    \"omega_global_no_factor\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean",
+          "sha256": "3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LggrIPacketInsufficiency.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean",
+            "sha256": "3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/LggrIPacketInsufficiency.lean (124 lines, 5773 bytes): 16 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "localRedGlobalRedTriple",
+          "diagnostic_dashboard_zero_implies_defect_packet_eq",
+          "defect_packet_eq_does_not_imply_diagnostic_dashboard_zero",
+          "same_defect_packet_can_have_different_local_and_global_verdicts",
+          "defect_packet_does_not_determine_local_pass_count",
+          "defect_packet_does_not_determine_global_verdict",
+          "E13_defect_packet_non_sufficiency",
+          "omega_packet_eq_iff_delta_eq",
+          "source_packet_eq_iff_omega_kind",
+          "omega_packet_not_determine_local",
+          "omega_packet_not_determine_global",
+          "source_verdicts",
+          "omega_exact_witness",
+          "source_local_no_factor",
+          "source_global_no_factor",
+          "omega_local_no_factor",
+          "omega_global_no_factor"
+        ]
+      },
+      "sha256": "0fb8520e7deff8b619955736b154ba7e53ee8de2d826be8caf714d50ef14f1b3"
+    }
+  ],
+  "current_contract": "0fb8520e7deff8b619955736b154ba7e53ee8de2d826be8caf714d50ef14f1b3",
+  "current_scoring": "59892f683253ab7a2d1c97122d1951968c57710fea7d8c49c865469bb19dfe44",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1048,
+      "original_paths": [
+        "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/LggrIPacketInsufficiency.lean\",\n    \"sha256\": \"3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/LggrIPacketInsufficiency.lean\",\n      \"sha256\": \"3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 1,\n    \"line_count\": 124,\n    \"size_bytes\": 5773,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 16\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean",
+          "sha256": "3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/LggrIPacketInsufficiency.lean",
+            "sha256": "3ca1f4881200a017c0557cdccffbbe041b670dd4084a8723e26de5fbd5fb5d45"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 1,
+          "line_count": 124,
+          "size_bytes": 5773,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 16
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "59892f683253ab7a2d1c97122d1951968c57710fea7d8c49c865469bb19dfe44"
+    }
+  ]
+}

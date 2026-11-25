@@ -1,0 +1,240 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean",
+      "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:ProposalFidelityProtocolPfp:Papers:N004RoleNonImpersonationAndAuthorityPreservation:Lean4:AuthorityDescent",
+    "symbols": [
+      "all_q",
+      "pullback",
+      "entails",
+      "lawvere_adjunction",
+      "descent_soundness",
+      "descent_maximality",
+      "FiberConstant",
+      "exact_preservation_iff_fiber_constant",
+      "mixed_fiber_obstruction",
+      "descent_composition",
+      "descent_conjunction"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean at sha256 237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean",
+        "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5"
+      }
+    ]
+  },
+  "current_contract": "30ab4c059063bdd69d1d83ed0b2c95b7363602938b856c60e6610df83d216d47",
+  "current_scoring": "a7373b1dba0d724d157fb479aa62ad0cc525d0ca9a1ca1836c0b408796c64e04",
+  "contract_history": [
+    {
+      "sha256": "4d5a35f23b3888ffc4b264e3752fa6f37a454a9cb2efc5671743fed5ec774fbf",
+      "bytes": 1943,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean",
+          "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:proposal_fidelity_protocol_pfp:papers:004_role_non_impersonation_and_authority_preservation:lean4:AuthorityDescent",
+        "symbols": [
+          "all_q",
+          "pullback",
+          "entails",
+          "lawvere_adjunction",
+          "descent_soundness",
+          "descent_maximality",
+          "FiberConstant",
+          "exact_preservation_iff_fiber_constant",
+          "mixed_fiber_obstruction",
+          "descent_composition",
+          "descent_conjunction"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean at sha256 237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean",
+            "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean\",\n    \"sha256\": \"237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:proposal_fidelity_protocol_pfp:papers:004_role_non_impersonation_and_authority_preservation:lean4:AuthorityDescent\",\n  \"symbols\": [\n    \"all_q\",\n    \"pullback\",\n    \"entails\",\n    \"lawvere_adjunction\",\n    \"descent_soundness\",\n    \"descent_maximality\",\n    \"FiberConstant\",\n    \"exact_preservation_iff_fiber_constant\",\n    \"mixed_fiber_obstruction\",\n    \"descent_composition\",\n    \"descent_conjunction\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean at sha256 237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean\",\n      \"sha256\": \"237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean"
+      ]
+    },
+    {
+      "sha256": "30ab4c059063bdd69d1d83ed0b2c95b7363602938b856c60e6610df83d216d47",
+      "bytes": 1903,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean",
+          "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:ProposalFidelityProtocolPfp:Papers:N004RoleNonImpersonationAndAuthorityPreservation:Lean4:AuthorityDescent",
+        "symbols": [
+          "all_q",
+          "pullback",
+          "entails",
+          "lawvere_adjunction",
+          "descent_soundness",
+          "descent_maximality",
+          "FiberConstant",
+          "exact_preservation_iff_fiber_constant",
+          "mixed_fiber_obstruction",
+          "descent_composition",
+          "descent_conjunction"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean at sha256 237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean",
+            "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean\",\n    \"sha256\": \"237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:ProposalFidelityProtocolPfp:Papers:N004RoleNonImpersonationAndAuthorityPreservation:Lean4:AuthorityDescent\",\n  \"symbols\": [\n    \"all_q\",\n    \"pullback\",\n    \"entails\",\n    \"lawvere_adjunction\",\n    \"descent_soundness\",\n    \"descent_maximality\",\n    \"FiberConstant\",\n    \"exact_preservation_iff_fiber_constant\",\n    \"mixed_fiber_obstruction\",\n    \"descent_composition\",\n    \"descent_conjunction\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean at sha256 237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean\",\n      \"sha256\": \"237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "6a60fe979877dddd7a146d369abc21c94c19726935cbc83cd4728604b337e2a0",
+      "bytes": 1463,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean",
+          "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 130,
+          "size_bytes": 4912,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 11
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean",
+            "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean\",\n    \"sha256\": \"237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 130,\n    \"size_bytes\": 4912,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 11\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean\",\n      \"sha256\": \"237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean"
+      ]
+    },
+    {
+      "sha256": "a7373b1dba0d724d157fb479aa62ad0cc525d0ca9a1ca1836c0b408796c64e04",
+      "bytes": 1443,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean",
+          "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 130,
+          "size_bytes": 4912,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 11
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean",
+            "sha256": "237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean\",\n    \"sha256\": \"237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 130,\n    \"size_bytes\": 4912,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 11\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean\",\n      \"sha256\": \"237c5a4397d5edcdabb5c7dafc5c9c650b0a4d584474b0aa4f93125aba1becb5\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/AuthorityDescent.lean"
+      ]
+    }
+  ]
+}

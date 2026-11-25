@@ -1,0 +1,602 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/FiniteWignerTheorem.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/FiniteWignerTheorem.lean",
+      "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:FiniteWignerTheorem",
+    "symbols": [
+      "TpPreserving",
+      "p",
+      "qs",
+      "star_smul_I",
+      "normSq_smul_I",
+      "ip_p_left",
+      "ip_qs_left",
+      "p_apply",
+      "qs_apply",
+      "vnorm_p",
+      "vnorm_qs",
+      "p_ne_zero",
+      "qs_ne_zero",
+      "p_apply_i",
+      "p_apply_j",
+      "p_apply_other",
+      "qs_apply_i",
+      "qs_apply_j",
+      "qs_apply_other",
+      "tp_e_left",
+      "smul_inv_apply_self",
+      "normSq_inv",
+      "normSq_div",
+      "vnorm_add_of_ip_zero",
+      "tp_e_qs",
+      "tp_ej_qs",
+      "tp_p_qs",
+      "eq_smul_I_of_normSq",
+      "normSq_ip_qs",
+      "normSq_ip_p",
+      "coord_rigidity",
+      "coord_zero",
+      "g",
+      "align",
+      "f",
+      "F",
+      "d",
+      "sgn",
+      "align_i",
+      "align_of_ne",
+      "f_i",
+      "F_mulVec_e",
+      "g_ne_zero",
+      "ip_g_g",
+      "d_pos",
+      "d_ne_zero",
+      "expansion_g",
+      "ip_g_eq",
+      "tp_g_T",
+      "coords_g_eq_zero",
+      "p_coord_eq",
+      "p_coord_ne_zero",
+      "align_ne_zero",
+      "f_ne_zero",
+      "ip_f_f",
+      "vnorm_f",
+      "similarity_F",
+      "expansion_f",
+      "T_e_eq",
+      "T_p_eq",
+      "tp_transport",
+      "tp_e_transport",
+      "tp_p_transport",
+      "vnorm_coords_eq",
+      "coords_f_eq_zero",
+      "coords_f_ne_zero",
+      "sgn_spec",
+      "tp_qs_transport",
+      "normalised_data",
+      "stage1",
+      "T_r_eq",
+      "sgn_consistent",
+      "stage2",
+      "induced_of_sign",
+      "exists_sign",
+      "finite_wigner",
+      "finite_wigner_cases",
+      "tpPreserving_of_similarity",
+      "similarity_bijective"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/FiniteWignerTheorem.lean at sha256 77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/FiniteWignerTheorem.lean",
+        "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527"
+      },
+      {
+        "path": "lean4/FiniteWignerTheorem.lean.doc.yaml",
+        "sha256": "33360882a9f5936b8021fbb2ddfb3b5f178c662cbcf1b7c35883935fcc729d67"
+      }
+    ]
+  },
+  "current_contract": "0dbc4013aa32c4da04f41836b8044193404c5f4b46462538181a4c566fbd2fdb",
+  "current_scoring": "d54533819387b3c1bc9dc04af2cea32b8d8fb15b450c85134902d7c53d864168",
+  "contract_history": [
+    {
+      "sha256": "35cdf7d3216fb0e193f460a9593c76a7ac24fb0f0262d1874caee0901028a05c",
+      "bytes": 1868,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/FiniteWignerTheorem.lean",
+        "source_sha256": "e5607f83c82f2c1febca950388b9aac6c2ce1f4b5ed41eb32a05181631fd6187",
+        "authority_effect": "None",
+        "contract_urn": "urn:finite-qm:pfp:finite-wigner:e5607f83c82f2c1febca",
+        "symbols": [
+          "F",
+          "F_mulVec_e",
+          "T_e_eq",
+          "T_p_eq",
+          "T_r_eq",
+          "TpPreserving",
+          "align",
+          "align_i₀",
+          "align_ne_zero",
+          "align_of_ne",
+          "coord_rigidity",
+          "coord_zero",
+          "coords_f_eq_zero",
+          "coords_f_ne_zero",
+          "coords_g_eq_zero",
+          "d",
+          "d_ne_zero",
+          "d_pos",
+          "eq_smul_I_of_normSq",
+          "exists_sign",
+          "expansion_f",
+          "expansion_g",
+          "f",
+          "f_i₀",
+          "f_ne_zero",
+          "finite_wigner",
+          "finite_wigner_cases",
+          "g",
+          "g_ne_zero",
+          "induced_of_sign",
+          "ip_f_f",
+          "ip_g_eq",
+          "ip_g_g",
+          "ip_p_left",
+          "ip_qs_left",
+          "normSq_div",
+          "normSq_inv",
+          "normSq_ip_p",
+          "normSq_ip_qs",
+          "normSq_smul_I",
+          "normalised_data",
+          "p",
+          "p_apply",
+          "p_apply_i₀",
+          "p_apply_j",
+          "p_apply_other",
+          "p_coord_eq",
+          "p_coord_ne_zero",
+          "p_ne_zero",
+          "qs",
+          "qs_apply",
+          "qs_apply_i₀",
+          "qs_apply_j",
+          "qs_apply_other",
+          "qs_ne_zero",
+          "sgn",
+          "sgn_consistent",
+          "sgn_spec",
+          "similarity_F",
+          "similarity_bijective",
+          "smul_inv_apply_self",
+          "stage1",
+          "stage2",
+          "star_smul_I",
+          "tpPreserving_of_similarity",
+          "tp_e_left",
+          "tp_e_qs",
+          "tp_e_transport",
+          "tp_ej_qs",
+          "tp_g_T",
+          "tp_p_qs",
+          "tp_p_transport",
+          "tp_qs_transport",
+          "tp_transport",
+          "vnorm_add_of_ip_zero",
+          "vnorm_coords_eq",
+          "vnorm_f",
+          "vnorm_p",
+          "vnorm_qs"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "boundaries": [
+          "Transition-probability preservation (the operational law) is a hypothesis; the scalar field Q(i) is a choice of carrier.",
+          "The similarity scale d > 0 is not claimed to be a norm from Q(i); see FiniteWignerSimilarity."
+        ],
+        "evidence": [
+          "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/FiniteWignerTheorem.lean\nsource_sha256: e5607f83c82f2c1febca950388b9aac6c2ce1f4b5ed41eb32a05181631fd6187\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:finite-wigner:e5607f83c82f2c1febca\nsymbols:\n- F\n- F_mulVec_e\n- T_e_eq\n- T_p_eq\n- T_r_eq\n- TpPreserving\n- align\n- align_i₀\n- align_ne_zero\n- align_of_ne\n- coord_rigidity\n- coord_zero\n- coords_f_eq_zero\n- coords_f_ne_zero\n- coords_g_eq_zero\n- d\n- d_ne_zero\n- d_pos\n- eq_smul_I_of_normSq\n- exists_sign\n- expansion_f\n- expansion_g\n- f\n- f_i₀\n- f_ne_zero\n- finite_wigner\n- finite_wigner_cases\n- g\n- g_ne_zero\n- induced_of_sign\n- ip_f_f\n- ip_g_eq\n- ip_g_g\n- ip_p_left\n- ip_qs_left\n- normSq_div\n- normSq_inv\n- normSq_ip_p\n- normSq_ip_qs\n- normSq_smul_I\n- normalised_data\n- p\n- p_apply\n- p_apply_i₀\n- p_apply_j\n- p_apply_other\n- p_coord_eq\n- p_coord_ne_zero\n- p_ne_zero\n- qs\n- qs_apply\n- qs_apply_i₀\n- qs_apply_j\n- qs_apply_other\n- qs_ne_zero\n- sgn\n- sgn_consistent\n- sgn_spec\n- similarity_F\n- similarity_bijective\n- smul_inv_apply_self\n- stage1\n- stage2\n- star_smul_I\n- tpPreserving_of_similarity\n- tp_e_left\n- tp_e_qs\n- tp_e_transport\n- tp_ej_qs\n- tp_g_T\n- tp_p_qs\n- tp_p_transport\n- tp_qs_transport\n- tp_transport\n- vnorm_add_of_ip_zero\n- vnorm_coords_eq\n- vnorm_f\n- vnorm_p\n- vnorm_qs\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Transition-probability preservation (the operational law) is a hypothesis; the scalar field Q(i) is\n  a choice of carrier.\n- The similarity scale d > 0 is not claimed to be a norm from Q(i); see FiniteWignerSimilarity.\nevidence:\n- dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md\n",
+      "original_paths": [
+        "lean4/FiniteWignerTheorem.lean.contract.yaml"
+      ]
+    },
+    {
+      "sha256": "622ef335823d3c53eae83e7790f82338af94f4a16a1ed7ccb34c543e26e04667",
+      "bytes": 1868,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/FiniteWignerTheorem.lean",
+        "source_sha256": "b2474d25f679caeb99da3348c7bed0b5f0fe408d9b93667016fc8da9ebeb8292",
+        "authority_effect": "None",
+        "contract_urn": "urn:finite-qm:pfp:finite-wigner:b2474d25f679caeb99da",
+        "symbols": [
+          "F",
+          "F_mulVec_e",
+          "T_e_eq",
+          "T_p_eq",
+          "T_r_eq",
+          "TpPreserving",
+          "align",
+          "align_i₀",
+          "align_ne_zero",
+          "align_of_ne",
+          "coord_rigidity",
+          "coord_zero",
+          "coords_f_eq_zero",
+          "coords_f_ne_zero",
+          "coords_g_eq_zero",
+          "d",
+          "d_ne_zero",
+          "d_pos",
+          "eq_smul_I_of_normSq",
+          "exists_sign",
+          "expansion_f",
+          "expansion_g",
+          "f",
+          "f_i₀",
+          "f_ne_zero",
+          "finite_wigner",
+          "finite_wigner_cases",
+          "g",
+          "g_ne_zero",
+          "induced_of_sign",
+          "ip_f_f",
+          "ip_g_eq",
+          "ip_g_g",
+          "ip_p_left",
+          "ip_qs_left",
+          "normSq_div",
+          "normSq_inv",
+          "normSq_ip_p",
+          "normSq_ip_qs",
+          "normSq_smul_I",
+          "normalised_data",
+          "p",
+          "p_apply",
+          "p_apply_i₀",
+          "p_apply_j",
+          "p_apply_other",
+          "p_coord_eq",
+          "p_coord_ne_zero",
+          "p_ne_zero",
+          "qs",
+          "qs_apply",
+          "qs_apply_i₀",
+          "qs_apply_j",
+          "qs_apply_other",
+          "qs_ne_zero",
+          "sgn",
+          "sgn_consistent",
+          "sgn_spec",
+          "similarity_F",
+          "similarity_bijective",
+          "smul_inv_apply_self",
+          "stage1",
+          "stage2",
+          "star_smul_I",
+          "tpPreserving_of_similarity",
+          "tp_e_left",
+          "tp_e_qs",
+          "tp_e_transport",
+          "tp_ej_qs",
+          "tp_g_T",
+          "tp_p_qs",
+          "tp_p_transport",
+          "tp_qs_transport",
+          "tp_transport",
+          "vnorm_add_of_ip_zero",
+          "vnorm_coords_eq",
+          "vnorm_f",
+          "vnorm_p",
+          "vnorm_qs"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "boundaries": [
+          "Transition-probability preservation (the operational law) is a hypothesis; the scalar field Q(i) is a choice of carrier.",
+          "The similarity scale d > 0 is not claimed to be a norm from Q(i); see FiniteWignerSimilarity."
+        ],
+        "evidence": [
+          "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/FiniteWignerTheorem.lean\nsource_sha256: b2474d25f679caeb99da3348c7bed0b5f0fe408d9b93667016fc8da9ebeb8292\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:finite-wigner:b2474d25f679caeb99da\nsymbols:\n- F\n- F_mulVec_e\n- T_e_eq\n- T_p_eq\n- T_r_eq\n- TpPreserving\n- align\n- align_i₀\n- align_ne_zero\n- align_of_ne\n- coord_rigidity\n- coord_zero\n- coords_f_eq_zero\n- coords_f_ne_zero\n- coords_g_eq_zero\n- d\n- d_ne_zero\n- d_pos\n- eq_smul_I_of_normSq\n- exists_sign\n- expansion_f\n- expansion_g\n- f\n- f_i₀\n- f_ne_zero\n- finite_wigner\n- finite_wigner_cases\n- g\n- g_ne_zero\n- induced_of_sign\n- ip_f_f\n- ip_g_eq\n- ip_g_g\n- ip_p_left\n- ip_qs_left\n- normSq_div\n- normSq_inv\n- normSq_ip_p\n- normSq_ip_qs\n- normSq_smul_I\n- normalised_data\n- p\n- p_apply\n- p_apply_i₀\n- p_apply_j\n- p_apply_other\n- p_coord_eq\n- p_coord_ne_zero\n- p_ne_zero\n- qs\n- qs_apply\n- qs_apply_i₀\n- qs_apply_j\n- qs_apply_other\n- qs_ne_zero\n- sgn\n- sgn_consistent\n- sgn_spec\n- similarity_F\n- similarity_bijective\n- smul_inv_apply_self\n- stage1\n- stage2\n- star_smul_I\n- tpPreserving_of_similarity\n- tp_e_left\n- tp_e_qs\n- tp_e_transport\n- tp_ej_qs\n- tp_g_T\n- tp_p_qs\n- tp_p_transport\n- tp_qs_transport\n- tp_transport\n- vnorm_add_of_ip_zero\n- vnorm_coords_eq\n- vnorm_f\n- vnorm_p\n- vnorm_qs\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Transition-probability preservation (the operational law) is a hypothesis; the scalar field Q(i) is\n  a choice of carrier.\n- The similarity scale d > 0 is not claimed to be a norm from Q(i); see FiniteWignerSimilarity.\nevidence:\n- dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md\n",
+      "original_paths": [
+        "lean4/FiniteWignerTheorem.lean.contract.yaml"
+      ]
+    },
+    {
+      "sha256": "0dbc4013aa32c4da04f41836b8044193404c5f4b46462538181a4c566fbd2fdb",
+      "bytes": 2612,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/FiniteWignerTheorem.lean",
+          "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:FiniteWignerTheorem",
+        "symbols": [
+          "TpPreserving",
+          "p",
+          "qs",
+          "star_smul_I",
+          "normSq_smul_I",
+          "ip_p_left",
+          "ip_qs_left",
+          "p_apply",
+          "qs_apply",
+          "vnorm_p",
+          "vnorm_qs",
+          "p_ne_zero",
+          "qs_ne_zero",
+          "p_apply_i",
+          "p_apply_j",
+          "p_apply_other",
+          "qs_apply_i",
+          "qs_apply_j",
+          "qs_apply_other",
+          "tp_e_left",
+          "smul_inv_apply_self",
+          "normSq_inv",
+          "normSq_div",
+          "vnorm_add_of_ip_zero",
+          "tp_e_qs",
+          "tp_ej_qs",
+          "tp_p_qs",
+          "eq_smul_I_of_normSq",
+          "normSq_ip_qs",
+          "normSq_ip_p",
+          "coord_rigidity",
+          "coord_zero",
+          "g",
+          "align",
+          "f",
+          "F",
+          "d",
+          "sgn",
+          "align_i",
+          "align_of_ne",
+          "f_i",
+          "F_mulVec_e",
+          "g_ne_zero",
+          "ip_g_g",
+          "d_pos",
+          "d_ne_zero",
+          "expansion_g",
+          "ip_g_eq",
+          "tp_g_T",
+          "coords_g_eq_zero",
+          "p_coord_eq",
+          "p_coord_ne_zero",
+          "align_ne_zero",
+          "f_ne_zero",
+          "ip_f_f",
+          "vnorm_f",
+          "similarity_F",
+          "expansion_f",
+          "T_e_eq",
+          "T_p_eq",
+          "tp_transport",
+          "tp_e_transport",
+          "tp_p_transport",
+          "vnorm_coords_eq",
+          "coords_f_eq_zero",
+          "coords_f_ne_zero",
+          "sgn_spec",
+          "tp_qs_transport",
+          "normalised_data",
+          "stage1",
+          "T_r_eq",
+          "sgn_consistent",
+          "stage2",
+          "induced_of_sign",
+          "exists_sign",
+          "finite_wigner",
+          "finite_wigner_cases",
+          "tpPreserving_of_similarity",
+          "similarity_bijective"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/FiniteWignerTheorem.lean at sha256 77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/FiniteWignerTheorem.lean",
+            "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527"
+          },
+          {
+            "path": "lean4/FiniteWignerTheorem.lean.doc.yaml",
+            "sha256": "33360882a9f5936b8021fbb2ddfb3b5f178c662cbcf1b7c35883935fcc729d67"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/FiniteWignerTheorem.lean\",\n    \"sha256\": \"77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:FiniteWignerTheorem\",\n  \"symbols\": [\n    \"TpPreserving\",\n    \"p\",\n    \"qs\",\n    \"star_smul_I\",\n    \"normSq_smul_I\",\n    \"ip_p_left\",\n    \"ip_qs_left\",\n    \"p_apply\",\n    \"qs_apply\",\n    \"vnorm_p\",\n    \"vnorm_qs\",\n    \"p_ne_zero\",\n    \"qs_ne_zero\",\n    \"p_apply_i\",\n    \"p_apply_j\",\n    \"p_apply_other\",\n    \"qs_apply_i\",\n    \"qs_apply_j\",\n    \"qs_apply_other\",\n    \"tp_e_left\",\n    \"smul_inv_apply_self\",\n    \"normSq_inv\",\n    \"normSq_div\",\n    \"vnorm_add_of_ip_zero\",\n    \"tp_e_qs\",\n    \"tp_ej_qs\",\n    \"tp_p_qs\",\n    \"eq_smul_I_of_normSq\",\n    \"normSq_ip_qs\",\n    \"normSq_ip_p\",\n    \"coord_rigidity\",\n    \"coord_zero\",\n    \"g\",\n    \"align\",\n    \"f\",\n    \"F\",\n    \"d\",\n    \"sgn\",\n    \"align_i\",\n    \"align_of_ne\",\n    \"f_i\",\n    \"F_mulVec_e\",\n    \"g_ne_zero\",\n    \"ip_g_g\",\n    \"d_pos\",\n    \"d_ne_zero\",\n    \"expansion_g\",\n    \"ip_g_eq\",\n    \"tp_g_T\",\n    \"coords_g_eq_zero\",\n    \"p_coord_eq\",\n    \"p_coord_ne_zero\",\n    \"align_ne_zero\",\n    \"f_ne_zero\",\n    \"ip_f_f\",\n    \"vnorm_f\",\n    \"similarity_F\",\n    \"expansion_f\",\n    \"T_e_eq\",\n    \"T_p_eq\",\n    \"tp_transport\",\n    \"tp_e_transport\",\n    \"tp_p_transport\",\n    \"vnorm_coords_eq\",\n    \"coords_f_eq_zero\",\n    \"coords_f_ne_zero\",\n    \"sgn_spec\",\n    \"tp_qs_transport\",\n    \"normalised_data\",\n    \"stage1\",\n    \"T_r_eq\",\n    \"sgn_consistent\",\n    \"stage2\",\n    \"induced_of_sign\",\n    \"exists_sign\",\n    \"finite_wigner\",\n    \"finite_wigner_cases\",\n    \"tpPreserving_of_similarity\",\n    \"similarity_bijective\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/FiniteWignerTheorem.lean at sha256 77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/FiniteWignerTheorem.lean\",\n      \"sha256\": \"77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527\"\n    },\n    {\n      \"path\": \"lean4/FiniteWignerTheorem.lean.doc.yaml\",\n      \"sha256\": \"33360882a9f5936b8021fbb2ddfb3b5f178c662cbcf1b7c35883935fcc729d67\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/FiniteWignerTheorem.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "d4af393e2526eed9a6cf574079419b6124de8ff0fbb94546d2c844ce4eb430e1",
+      "bytes": 917,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/FiniteWignerTheorem.lean",
+        "source_sha256": "e5607f83c82f2c1febca950388b9aac6c2ce1f4b5ed41eb32a05181631fd6187",
+        "authority_effect": "None",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "capability_level": null,
+        "engineering_grade": null,
+        "composite_score": null,
+        "assessment_status": "formal_scoring_not_performed",
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "evidence": [
+          "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/FiniteWignerTheorem.lean\nsource_sha256: e5607f83c82f2c1febca950388b9aac6c2ce1f4b5ed41eb32a05181631fd6187\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md\n",
+      "original_paths": [
+        "lean4/FiniteWignerTheorem.lean.score.yaml"
+      ]
+    },
+    {
+      "sha256": "bd5c6039be3ed9b0ac283560105c5139bd7b13a6e6be9c47640e7f5bdb94e486",
+      "bytes": 917,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/FiniteWignerTheorem.lean",
+        "source_sha256": "b2474d25f679caeb99da3348c7bed0b5f0fe408d9b93667016fc8da9ebeb8292",
+        "authority_effect": "None",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "capability_level": null,
+        "engineering_grade": null,
+        "composite_score": null,
+        "assessment_status": "formal_scoring_not_performed",
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "evidence": [
+          "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/FiniteWignerTheorem.lean\nsource_sha256: b2474d25f679caeb99da3348c7bed0b5f0fe408d9b93667016fc8da9ebeb8292\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/README.md\n",
+      "original_paths": [
+        "lean4/FiniteWignerTheorem.lean.score.yaml"
+      ]
+    },
+    {
+      "sha256": "d54533819387b3c1bc9dc04af2cea32b8d8fb15b450c85134902d7c53d864168",
+      "bytes": 1298,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/FiniteWignerTheorem.lean",
+          "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 914,
+          "size_bytes": 43120,
+          "theorem_count": 70,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 79
+        },
+        "evidence": [
+          {
+            "path": "lean4/FiniteWignerTheorem.lean",
+            "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527"
+          },
+          {
+            "path": "lean4/FiniteWignerTheorem.lean.doc.yaml",
+            "sha256": "33360882a9f5936b8021fbb2ddfb3b5f178c662cbcf1b7c35883935fcc729d67"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/FiniteWignerTheorem.lean\",\n    \"sha256\": \"77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 914,\n    \"size_bytes\": 43120,\n    \"theorem_count\": 70,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 79\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/FiniteWignerTheorem.lean\",\n      \"sha256\": \"77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527\"\n    },\n    {\n      \"path\": \"lean4/FiniteWignerTheorem.lean.doc.yaml\",\n      \"sha256\": \"33360882a9f5936b8021fbb2ddfb3b5f178c662cbcf1b7c35883935fcc729d67\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/FiniteWignerTheorem.lean"
+      ]
+    }
+  ],
+  "legacy_paths": {
+    "lean4/FiniteWignerTheorem.lean.contract.yaml": "622ef335823d3c53eae83e7790f82338af94f4a16a1ed7ccb34c543e26e04667",
+    "lean4/FiniteWignerTheorem.lean.score.yaml": "bd5c6039be3ed9b0ac283560105c5139bd7b13a6e6be9c47640e7f5bdb94e486"
+  },
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "assurance": "Storage migration only; imported grades and claims are not independently verified or promoted."
+}

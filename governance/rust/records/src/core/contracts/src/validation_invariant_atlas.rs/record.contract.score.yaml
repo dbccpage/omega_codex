@@ -1,0 +1,224 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/contracts/src/validation_invariant_atlas.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/contracts/src/validation_invariant_atlas.rs",
+      "sha256": "51bfc8fddff3527f7f60df4898d93c1173c8d4cb86e01adce93807b9b1946052"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-validation_invariant_atlas.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module validation_invariant_atlas.rs in crate engine_contracts.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SCHEMA_GATE_VALIDATOR_ID",
+      "SCHEMA_GATE_VERSION",
+      "SCHEMA_GATE_SUBJECT",
+      "SCHEMA_GATE_PROPERTY",
+      "SCHEMA_GATE_SCHEMA_HASH",
+      "InvariantAtlasStoreError",
+      "InvariantAtlasEntry",
+      "InvariantAtlasStore",
+      "SchemaGate",
+      "SchemaGateWitness",
+      "SchemaGateViolationKind",
+      "SchemaGateViolation",
+      "checked_invariant_2f0f43d4",
+      "new",
+      "validate",
+      "canonical",
+      "from_entries",
+      "insert",
+      "get",
+      "contains",
+      "len",
+      "is_empty",
+      "entries",
+      "from_yaml_str",
+      "to_yaml_string",
+      "load_yaml",
+      "save_yaml",
+      "deserialize",
+      "expecting",
+      "visit_map",
+      "default",
+      "atlas",
+      "validate_packet",
+      "validate_transition",
+      "admit_packet",
+      "admit_transition",
+      "packet_violations",
+      "descriptor",
+      "validate_erased",
+      "for_packet",
+      "for_transition",
+      "property",
+      "class",
+      "witness_certainty",
+      "code",
+      "packet_checked_fields",
+      "transition_checked_fields",
+      "push_transition_mutation",
+      "normalize_nonempty",
+      "packet_hash",
+      "transition_hash",
+      "atlas_row_hash",
+      "update_hash_part",
+      "packet",
+      "canonical_gate_accepts_matching_packet",
+      "store_round_trips_as_yaml",
+      "yaml_duplicate_invariant_ids_are_rejected"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2275,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/validation_invariant_atlas.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/validation_invariant_atlas.rs\",\n    \"sha256\": \"51bfc8fddff3527f7f60df4898d93c1173c8d4cb86e01adce93807b9b1946052\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-validation_invariant_atlas.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module validation_invariant_atlas.rs in crate engine_contracts.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SCHEMA_GATE_VALIDATOR_ID\",\n    \"SCHEMA_GATE_VERSION\",\n    \"SCHEMA_GATE_SUBJECT\",\n    \"SCHEMA_GATE_PROPERTY\",\n    \"SCHEMA_GATE_SCHEMA_HASH\",\n    \"InvariantAtlasStoreError\",\n    \"InvariantAtlasEntry\",\n    \"InvariantAtlasStore\",\n    \"SchemaGate\",\n    \"SchemaGateWitness\",\n    \"SchemaGateViolationKind\",\n    \"SchemaGateViolation\",\n    \"checked_invariant_2f0f43d4\",\n    \"new\",\n    \"validate\",\n    \"canonical\",\n    \"from_entries\",\n    \"insert\",\n    \"get\",\n    \"contains\",\n    \"len\",\n    \"is_empty\",\n    \"entries\",\n    \"from_yaml_str\",\n    \"to_yaml_string\",\n    \"load_yaml\",\n    \"save_yaml\",\n    \"deserialize\",\n    \"expecting\",\n    \"visit_map\",\n    \"default\",\n    \"atlas\",\n    \"validate_packet\",\n    \"validate_transition\",\n    \"admit_packet\",\n    \"admit_transition\",\n    \"packet_violations\",\n    \"descriptor\",\n    \"validate_erased\",\n    \"for_packet\",\n    \"for_transition\",\n    \"property\",\n    \"class\",\n    \"witness_certainty\",\n    \"code\",\n    \"packet_checked_fields\",\n    \"transition_checked_fields\",\n    \"push_transition_mutation\",\n    \"normalize_nonempty\",\n    \"packet_hash\",\n    \"transition_hash\",\n    \"atlas_row_hash\",\n    \"update_hash_part\",\n    \"packet\",\n    \"canonical_gate_accepts_matching_packet\",\n    \"store_round_trips_as_yaml\",\n    \"yaml_duplicate_invariant_ids_are_rejected\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/validation_invariant_atlas.rs",
+          "sha256": "51bfc8fddff3527f7f60df4898d93c1173c8d4cb86e01adce93807b9b1946052"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-validation_invariant_atlas.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module validation_invariant_atlas.rs in crate engine_contracts.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SCHEMA_GATE_VALIDATOR_ID",
+          "SCHEMA_GATE_VERSION",
+          "SCHEMA_GATE_SUBJECT",
+          "SCHEMA_GATE_PROPERTY",
+          "SCHEMA_GATE_SCHEMA_HASH",
+          "InvariantAtlasStoreError",
+          "InvariantAtlasEntry",
+          "InvariantAtlasStore",
+          "SchemaGate",
+          "SchemaGateWitness",
+          "SchemaGateViolationKind",
+          "SchemaGateViolation",
+          "checked_invariant_2f0f43d4",
+          "new",
+          "validate",
+          "canonical",
+          "from_entries",
+          "insert",
+          "get",
+          "contains",
+          "len",
+          "is_empty",
+          "entries",
+          "from_yaml_str",
+          "to_yaml_string",
+          "load_yaml",
+          "save_yaml",
+          "deserialize",
+          "expecting",
+          "visit_map",
+          "default",
+          "atlas",
+          "validate_packet",
+          "validate_transition",
+          "admit_packet",
+          "admit_transition",
+          "packet_violations",
+          "descriptor",
+          "validate_erased",
+          "for_packet",
+          "for_transition",
+          "property",
+          "class",
+          "witness_certainty",
+          "code",
+          "packet_checked_fields",
+          "transition_checked_fields",
+          "push_transition_mutation",
+          "normalize_nonempty",
+          "packet_hash",
+          "transition_hash",
+          "atlas_row_hash",
+          "update_hash_part",
+          "packet",
+          "canonical_gate_accepts_matching_packet",
+          "store_round_trips_as_yaml",
+          "yaml_duplicate_invariant_ids_are_rejected"
+        ]
+      },
+      "sha256": "5a963dc28e24e85a323ec1d68fed2463bb4647919678203e1b3cf31ab9f5efb2"
+    }
+  ],
+  "current_contract": "5a963dc28e24e85a323ec1d68fed2463bb4647919678203e1b3cf31ab9f5efb2",
+  "current_scoring": "6e0637d32a4b09d542f3c72b88d343f7b33f88102ae49e0e3514706a5b439769",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1486,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/validation_invariant_atlas.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/validation_invariant_atlas.rs\",\n    \"sha256\": \"51bfc8fddff3527f7f60df4898d93c1173c8d4cb86e01adce93807b9b1946052\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=35, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/contracts/src/validation_invariant_atlas.rs\",\n      \"sha256\": \"51bfc8fddff3527f7f60df4898d93c1173c8d4cb86e01adce93807b9b1946052\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/validation_invariant_atlas.rs",
+          "sha256": "51bfc8fddff3527f7f60df4898d93c1173c8d4cb86e01adce93807b9b1946052"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=35, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/contracts/src/validation_invariant_atlas.rs",
+            "sha256": "51bfc8fddff3527f7f60df4898d93c1173c8d4cb86e01adce93807b9b1946052"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "6e0637d32a4b09d542f3c72b88d343f7b33f88102ae49e0e3514706a5b439769"
+    }
+  ]
+}

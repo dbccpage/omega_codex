@@ -1,0 +1,147 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/number_theory/src/cyclotomic120.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/number_theory/src/cyclotomic120.rs",
+      "sha256": "6bb87cd3024c571a7e774ed9fbec66eb0c6b0430b274c96e497d805bcb98c34c"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/number_theory/src/cyclotomic120.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:number_theory:src:cyclotomic120",
+    "evidence": [
+      {
+        "path": "code/rust/src/number_theory/src/cyclotomic120.rs",
+        "sha256": "6bb87cd3024c571a7e774ed9fbec66eb0c6b0430b274c96e497d805bcb98c34c"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Clean-room exact arithmetic in `Q(zeta_120)`. This field is used only for finite MUB control lanes that need fifth roots of unity while preserving the existing d=2/d=3/d=4 phases.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Cyc120",
+      "c1_120",
+      "icyc_120",
+      "sqrt2_120",
+      "sqrt5_120",
+      "BoundaryRecord997924c7",
+      "BoundaryError997924c7"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1319,
+      "original_paths": [
+        "code/rust/src/number_theory/src/cyclotomic120.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/cyclotomic120.rs\",\n    \"sha256\": \"6bb87cd3024c571a7e774ed9fbec66eb0c6b0430b274c96e497d805bcb98c34c\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/number_theory/src/cyclotomic120.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:number_theory:src:cyclotomic120\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Clean-room exact arithmetic in `Q(zeta_120)`. This field is used only for finite MUB control lanes that need fifth roots of unity while preserving the existing d=2/d=3/d=4 phases.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Cyc120\",\n    \"c1_120\",\n    \"icyc_120\",\n    \"sqrt2_120\",\n    \"sqrt5_120\",\n    \"BoundaryRecord997924c7\",\n    \"BoundaryError997924c7\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/cyclotomic120.rs\",\n      \"sha256\": \"6bb87cd3024c571a7e774ed9fbec66eb0c6b0430b274c96e497d805bcb98c34c\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/cyclotomic120.rs",
+          "sha256": "6bb87cd3024c571a7e774ed9fbec66eb0c6b0430b274c96e497d805bcb98c34c"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/number_theory/src/cyclotomic120.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:number_theory:src:cyclotomic120",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/cyclotomic120.rs",
+            "sha256": "6bb87cd3024c571a7e774ed9fbec66eb0c6b0430b274c96e497d805bcb98c34c"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Clean-room exact arithmetic in `Q(zeta_120)`. This field is used only for finite MUB control lanes that need fifth roots of unity while preserving the existing d=2/d=3/d=4 phases.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Cyc120",
+          "c1_120",
+          "icyc_120",
+          "sqrt2_120",
+          "sqrt5_120",
+          "BoundaryRecord997924c7",
+          "BoundaryError997924c7"
+        ]
+      },
+      "sha256": "b9887a819ec092e1aa24c3f7bb285603afe7fa329c61c16308f499781e5d2122"
+    }
+  ],
+  "current_contract": "b9887a819ec092e1aa24c3f7bb285603afe7fa329c61c16308f499781e5d2122",
+  "current_scoring": "ec8b26ddca0537ab80faae7dff8b731415630c2a612c23bb08116e3b8f389d4e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1624,
+      "original_paths": [
+        "code/rust/src/number_theory/src/cyclotomic120.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/cyclotomic120.rs\",\n    \"sha256\": \"6bb87cd3024c571a7e774ed9fbec66eb0c6b0430b274c96e497d805bcb98c34c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=57, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/cyclotomic120.rs\",\n      \"sha256\": \"6bb87cd3024c571a7e774ed9fbec66eb0c6b0430b274c96e497d805bcb98c34c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=297, methods=30, public_symbols=7).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 57,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 297,\n    \"max_nesting\": 4,\n    \"own_tests\": 4,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/cyclotomic120.rs",
+          "sha256": "6bb87cd3024c571a7e774ed9fbec66eb0c6b0430b274c96e497d805bcb98c34c"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=57, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/cyclotomic120.rs",
+            "sha256": "6bb87cd3024c571a7e774ed9fbec66eb0c6b0430b274c96e497d805bcb98c34c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=297, methods=30, public_symbols=7).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 57,
+          "file_max_ccn": 9,
+          "file_nloc": 297,
+          "max_nesting": 4,
+          "own_tests": 4
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "ec8b26ddca0537ab80faae7dff8b731415630c2a612c23bb08116e3b8f389d4e"
+    }
+  ]
+}

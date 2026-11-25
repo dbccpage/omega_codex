@@ -1,0 +1,141 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/lifts/src/lift_primitive.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/lifts/src/lift_primitive.rs",
+      "sha256": "6123086b611f6d851ab9e107bcf29e36756d08a4dec6e9bf6433522524e0e0b8"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/lifts/src/lift_primitive.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:lifts:src:lift_primitive",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/lifts/src/lift_primitive.rs",
+        "sha256": "6123086b611f6d851ab9e107bcf29e36756d08a4dec6e9bf6433522524e0e0b8"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "# Lift Primitives Four structural mutations on `FiniteDirectedGraph + Section`, classified by what they can do to the exact defect Φ1 (written proofs, not mechanized; see `omega_engine/ideas/obstruction_transfer_ideas.md` §5b and §5c): - **CycleHub** (diagnostic extension, NOT resolving): the implem",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LiftPrimitive",
+      "LiftResult",
+      "LiftContractViolation",
+      "enforce_lift_contract"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1407,
+      "original_paths": [
+        "code/rust/src/runtime/lifts/src/lift_primitive.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/lifts/src/lift_primitive.rs\",\n    \"sha256\": \"6123086b611f6d851ab9e107bcf29e36756d08a4dec6e9bf6433522524e0e0b8\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/lifts/src/lift_primitive.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:lifts:src:lift_primitive\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"# Lift Primitives Four structural mutations on `FiniteDirectedGraph + Section`, classified by what they can do to the exact defect Φ1 (written proofs, not mechanized; see `omega_engine/ideas/obstruction_transfer_ideas.md` §5b and §5c): - **CycleHub** (diagnostic extension, NOT resolving): the implem\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LiftPrimitive\",\n    \"LiftResult\",\n    \"LiftContractViolation\",\n    \"enforce_lift_contract\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/lifts/src/lift_primitive.rs\",\n      \"sha256\": \"6123086b611f6d851ab9e107bcf29e36756d08a4dec6e9bf6433522524e0e0b8\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/lifts/src/lift_primitive.rs",
+          "sha256": "6123086b611f6d851ab9e107bcf29e36756d08a4dec6e9bf6433522524e0e0b8"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/lifts/src/lift_primitive.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:lifts:src:lift_primitive",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/lifts/src/lift_primitive.rs",
+            "sha256": "6123086b611f6d851ab9e107bcf29e36756d08a4dec6e9bf6433522524e0e0b8"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "# Lift Primitives Four structural mutations on `FiniteDirectedGraph + Section`, classified by what they can do to the exact defect Φ1 (written proofs, not mechanized; see `omega_engine/ideas/obstruction_transfer_ideas.md` §5b and §5c): - **CycleHub** (diagnostic extension, NOT resolving): the implem",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LiftPrimitive",
+          "LiftResult",
+          "LiftContractViolation",
+          "enforce_lift_contract"
+        ]
+      },
+      "sha256": "d891fcb310ef9493ec2f9191c0fae90c9a24d9f54d805938a451d7277f535138"
+    }
+  ],
+  "current_contract": "d891fcb310ef9493ec2f9191c0fae90c9a24d9f54d805938a451d7277f535138",
+  "current_scoring": "f28b77c030dad6140e8ee45dc8d1e8e28ea1ae0903b4e2dd87f9010d08205451",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1630,
+      "original_paths": [
+        "code/rust/src/runtime/lifts/src/lift_primitive.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/lifts/src/lift_primitive.rs\",\n    \"sha256\": \"6123086b611f6d851ab9e107bcf29e36756d08a4dec6e9bf6433522524e0e0b8\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=10, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=14, cognitive_upper_bound=18, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/lifts/src/lift_primitive.rs\",\n      \"sha256\": \"6123086b611f6d851ab9e107bcf29e36756d08a4dec6e9bf6433522524e0e0b8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=299, methods=22, public_symbols=4).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 18,\n    \"file_max_ccn\": 14,\n    \"file_nloc\": 299,\n    \"max_nesting\": 2,\n    \"own_tests\": 10,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/lifts/src/lift_primitive.rs",
+          "sha256": "6123086b611f6d851ab9e107bcf29e36756d08a4dec6e9bf6433522524e0e0b8"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=10, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=14, cognitive_upper_bound=18, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/lifts/src/lift_primitive.rs",
+            "sha256": "6123086b611f6d851ab9e107bcf29e36756d08a4dec6e9bf6433522524e0e0b8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=299, methods=22, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 18,
+          "file_max_ccn": 14,
+          "file_nloc": 299,
+          "max_nesting": 2,
+          "own_tests": 10
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "f28b77c030dad6140e8ee45dc8d1e8e28ea1ae0903b4e2dd87f9010d08205451"
+    }
+  ]
+}

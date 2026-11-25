@@ -1,0 +1,258 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/LocalStrategyCapacity.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/LocalStrategyCapacity.lean",
+      "sha256": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:LocalStrategyCapacity",
+    "symbols": [
+      "collision_of_lt",
+      "collision_forced_iff",
+      "encode",
+      "digit_split",
+      "encode_lt",
+      "encode_inj",
+      "mem_ball_iff",
+      "ball_left_clipped",
+      "window_on_chain",
+      "colourBall",
+      "colourBall_length",
+      "colourBall_bounded",
+      "ViewLocal",
+      "local_view_blind",
+      "colour_window_collision",
+      "capacity_bound",
+      "point_code_local",
+      "colour_bound_needed",
+      "locality_needed",
+      "mod_separates",
+      "local_view_can_separate",
+      "deBruijnColour",
+      "radius_one_separates_below_threshold",
+      "LocalStrategy",
+      "FiniteDeclaration",
+      "BaseObstructed",
+      "ClearsOn",
+      "Clears",
+      "IdentityGrade",
+      "baseObstructed_iff",
+      "inherited_obstruction_iff",
+      "all_index_locality_collapses",
+      "clearsOn_of_lt_three",
+      "identityGrade_implies_clears",
+      "strategy_capacity_collision",
+      "clearing_alphabet_lower_bound",
+      "finite_local_not_clears",
+      "g1_class_exclusion",
+      "boolCode",
+      "profileCode",
+      "structuralColour",
+      "structuralColour_lt_eight",
+      "zeroRadius",
+      "bare",
+      "presence",
+      "depthTwo",
+      "stagewiseFreshMark",
+      "valued",
+      "bare_clearsOn_iff",
+      "presence_same_kernel",
+      "depthTwo_clearsOn_iff",
+      "bare_classification",
+      "presence_classification",
+      "depthTwo_classification",
+      "stagewise_classification",
+      "valued_classification",
+      "radius_zero_minimum_alphabet",
+      "radiusTwoColour",
+      "radiusTwoCentre",
+      "radiusTwoMember",
+      "radiusTwo_classification",
+      "class_nonvacuity",
+      "clears_does_not_imply_not_fires",
+      "bits",
+      "bits_length",
+      "bits_inj",
+      "signature_capacity",
+      "signature_capacity_exact"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/LocalStrategyCapacity.lean at sha256 461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/LocalStrategyCapacity.lean",
+        "sha256": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb"
+      }
+    ]
+  },
+  "current_contract": "1c8f54f87dff337c5d18058099dfa0e786e3aa227d5dd5b83aea657d68096537",
+  "current_scoring": "16b7863cf5feb8d824461256764b86c7603fa59e0c22abb86dfb51d30855b0b0",
+  "contract_history": [
+    {
+      "sha256": "1c8f54f87dff337c5d18058099dfa0e786e3aa227d5dd5b83aea657d68096537",
+      "bytes": 2719,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/LocalStrategyCapacity.lean",
+          "sha256": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:LocalStrategyCapacity",
+        "symbols": [
+          "collision_of_lt",
+          "collision_forced_iff",
+          "encode",
+          "digit_split",
+          "encode_lt",
+          "encode_inj",
+          "mem_ball_iff",
+          "ball_left_clipped",
+          "window_on_chain",
+          "colourBall",
+          "colourBall_length",
+          "colourBall_bounded",
+          "ViewLocal",
+          "local_view_blind",
+          "colour_window_collision",
+          "capacity_bound",
+          "point_code_local",
+          "colour_bound_needed",
+          "locality_needed",
+          "mod_separates",
+          "local_view_can_separate",
+          "deBruijnColour",
+          "radius_one_separates_below_threshold",
+          "LocalStrategy",
+          "FiniteDeclaration",
+          "BaseObstructed",
+          "ClearsOn",
+          "Clears",
+          "IdentityGrade",
+          "baseObstructed_iff",
+          "inherited_obstruction_iff",
+          "all_index_locality_collapses",
+          "clearsOn_of_lt_three",
+          "identityGrade_implies_clears",
+          "strategy_capacity_collision",
+          "clearing_alphabet_lower_bound",
+          "finite_local_not_clears",
+          "g1_class_exclusion",
+          "boolCode",
+          "profileCode",
+          "structuralColour",
+          "structuralColour_lt_eight",
+          "zeroRadius",
+          "bare",
+          "presence",
+          "depthTwo",
+          "stagewiseFreshMark",
+          "valued",
+          "bare_clearsOn_iff",
+          "presence_same_kernel",
+          "depthTwo_clearsOn_iff",
+          "bare_classification",
+          "presence_classification",
+          "depthTwo_classification",
+          "stagewise_classification",
+          "valued_classification",
+          "radius_zero_minimum_alphabet",
+          "radiusTwoColour",
+          "radiusTwoCentre",
+          "radiusTwoMember",
+          "radiusTwo_classification",
+          "class_nonvacuity",
+          "clears_does_not_imply_not_fires",
+          "bits",
+          "bits_length",
+          "bits_inj",
+          "signature_capacity",
+          "signature_capacity_exact"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/LocalStrategyCapacity.lean at sha256 461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/LocalStrategyCapacity.lean",
+            "sha256": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/LocalStrategyCapacity.lean\",\n    \"sha256\": \"461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:LocalStrategyCapacity\",\n  \"symbols\": [\n    \"collision_of_lt\",\n    \"collision_forced_iff\",\n    \"encode\",\n    \"digit_split\",\n    \"encode_lt\",\n    \"encode_inj\",\n    \"mem_ball_iff\",\n    \"ball_left_clipped\",\n    \"window_on_chain\",\n    \"colourBall\",\n    \"colourBall_length\",\n    \"colourBall_bounded\",\n    \"ViewLocal\",\n    \"local_view_blind\",\n    \"colour_window_collision\",\n    \"capacity_bound\",\n    \"point_code_local\",\n    \"colour_bound_needed\",\n    \"locality_needed\",\n    \"mod_separates\",\n    \"local_view_can_separate\",\n    \"deBruijnColour\",\n    \"radius_one_separates_below_threshold\",\n    \"LocalStrategy\",\n    \"FiniteDeclaration\",\n    \"BaseObstructed\",\n    \"ClearsOn\",\n    \"Clears\",\n    \"IdentityGrade\",\n    \"baseObstructed_iff\",\n    \"inherited_obstruction_iff\",\n    \"all_index_locality_collapses\",\n    \"clearsOn_of_lt_three\",\n    \"identityGrade_implies_clears\",\n    \"strategy_capacity_collision\",\n    \"clearing_alphabet_lower_bound\",\n    \"finite_local_not_clears\",\n    \"g1_class_exclusion\",\n    \"boolCode\",\n    \"profileCode\",\n    \"structuralColour\",\n    \"structuralColour_lt_eight\",\n    \"zeroRadius\",\n    \"bare\",\n    \"presence\",\n    \"depthTwo\",\n    \"stagewiseFreshMark\",\n    \"valued\",\n    \"bare_clearsOn_iff\",\n    \"presence_same_kernel\",\n    \"depthTwo_clearsOn_iff\",\n    \"bare_classification\",\n    \"presence_classification\",\n    \"depthTwo_classification\",\n    \"stagewise_classification\",\n    \"valued_classification\",\n    \"radius_zero_minimum_alphabet\",\n    \"radiusTwoColour\",\n    \"radiusTwoCentre\",\n    \"radiusTwoMember\",\n    \"radiusTwo_classification\",\n    \"class_nonvacuity\",\n    \"clears_does_not_imply_not_fires\",\n    \"bits\",\n    \"bits_length\",\n    \"bits_inj\",\n    \"signature_capacity\",\n    \"signature_capacity_exact\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/LocalStrategyCapacity.lean at sha256 461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/LocalStrategyCapacity.lean\",\n      \"sha256\": \"461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/LocalStrategyCapacity.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "16b7863cf5feb8d824461256764b86c7603fa59e0c22abb86dfb51d30855b0b0",
+      "bytes": 1150,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/LocalStrategyCapacity.lean",
+          "sha256": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1108,
+          "size_bytes": 56276,
+          "theorem_count": 45,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 68
+        },
+        "evidence": [
+          {
+            "path": "lean4/LocalStrategyCapacity.lean",
+            "sha256": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/LocalStrategyCapacity.lean\",\n    \"sha256\": \"461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1108,\n    \"size_bytes\": 56276,\n    \"theorem_count\": 45,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 68\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/LocalStrategyCapacity.lean\",\n      \"sha256\": \"461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/LocalStrategyCapacity.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/algebraic_fields/src/smith_form.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/algebraic_fields/src/smith_form.rs",
+      "sha256": "c81c9199f519b675478cfaf05ac1d144a7e6b0547486219ca39e4ebcc409817b"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/algebraic_fields/src/smith_form.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:algebraic_fields:src:smith_form",
+    "evidence": [
+      {
+        "path": "code/rust/src/algebraic_fields/src/smith_form.rs",
+        "sha256": "c81c9199f519b675478cfaf05ac1d144a7e6b0547486219ca39e4ebcc409817b"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/algebraic_fields/src/smith_form.rs in crate algebraic_fields.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SmithError",
+      "SmithDiagonal",
+      "SmithNormalForm",
+      "smith_normal_form_checked",
+      "SmithLimits",
+      "smith_normal_form_with_limits",
+      "from_rational64_integer_matrix",
+      "from_bigrational_integer_matrix",
+      "SparseMatrixError",
+      "SparseColMatrix",
+      "DEFAULT_SPARSE_OUTPUT_LIMIT",
+      "SPARSE_GCD_HEURISTIC_WARNING",
+      "SparseColumnGcdProfile",
+      "sparse_column_gcd_heuristic",
+      "sparse_column_gcd_heuristic_with_limit"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1550,
+      "original_paths": [
+        "code/rust/src/algebraic_fields/src/smith_form.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/algebraic_fields/src/smith_form.rs\",\n    \"sha256\": \"c81c9199f519b675478cfaf05ac1d144a7e6b0547486219ca39e4ebcc409817b\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/algebraic_fields/src/smith_form.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:algebraic_fields:src:smith_form\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/algebraic_fields/src/smith_form.rs in crate algebraic_fields.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SmithError\",\n    \"SmithDiagonal\",\n    \"SmithNormalForm\",\n    \"smith_normal_form_checked\",\n    \"SmithLimits\",\n    \"smith_normal_form_with_limits\",\n    \"from_rational64_integer_matrix\",\n    \"from_bigrational_integer_matrix\",\n    \"SparseMatrixError\",\n    \"SparseColMatrix\",\n    \"DEFAULT_SPARSE_OUTPUT_LIMIT\",\n    \"SPARSE_GCD_HEURISTIC_WARNING\",\n    \"SparseColumnGcdProfile\",\n    \"sparse_column_gcd_heuristic\",\n    \"sparse_column_gcd_heuristic_with_limit\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/algebraic_fields/src/smith_form.rs\",\n      \"sha256\": \"c81c9199f519b675478cfaf05ac1d144a7e6b0547486219ca39e4ebcc409817b\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/algebraic_fields/src/smith_form.rs",
+          "sha256": "c81c9199f519b675478cfaf05ac1d144a7e6b0547486219ca39e4ebcc409817b"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/algebraic_fields/src/smith_form.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:algebraic_fields:src:smith_form",
+        "evidence": [
+          {
+            "path": "code/rust/src/algebraic_fields/src/smith_form.rs",
+            "sha256": "c81c9199f519b675478cfaf05ac1d144a7e6b0547486219ca39e4ebcc409817b"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/algebraic_fields/src/smith_form.rs in crate algebraic_fields.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SmithError",
+          "SmithDiagonal",
+          "SmithNormalForm",
+          "smith_normal_form_checked",
+          "SmithLimits",
+          "smith_normal_form_with_limits",
+          "from_rational64_integer_matrix",
+          "from_bigrational_integer_matrix",
+          "SparseMatrixError",
+          "SparseColMatrix",
+          "DEFAULT_SPARSE_OUTPUT_LIMIT",
+          "SPARSE_GCD_HEURISTIC_WARNING",
+          "SparseColumnGcdProfile",
+          "sparse_column_gcd_heuristic",
+          "sparse_column_gcd_heuristic_with_limit"
+        ]
+      },
+      "sha256": "2066f7ff9b60dc39ae7f757035ce19d8abda9d8acc85daabfd3aae8be2a773ef"
+    }
+  ],
+  "current_contract": "2066f7ff9b60dc39ae7f757035ce19d8abda9d8acc85daabfd3aae8be2a773ef",
+  "current_scoring": "86df3121d7c614aaa51c1548a586b1f207f6f2e81f63a4147c48c3e8bfd2d4c3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1630,
+      "original_paths": [
+        "code/rust/src/algebraic_fields/src/smith_form.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/algebraic_fields/src/smith_form.rs\",\n    \"sha256\": \"c81c9199f519b675478cfaf05ac1d144a7e6b0547486219ca39e4ebcc409817b\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=49, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=111, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/algebraic_fields/src/smith_form.rs\",\n      \"sha256\": \"c81c9199f519b675478cfaf05ac1d144a7e6b0547486219ca39e4ebcc409817b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=1716, methods=118, public_symbols=15).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 111,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 1716,\n    \"max_nesting\": 3,\n    \"own_tests\": 49,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/algebraic_fields/src/smith_form.rs",
+          "sha256": "c81c9199f519b675478cfaf05ac1d144a7e6b0547486219ca39e4ebcc409817b"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=49, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=111, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/algebraic_fields/src/smith_form.rs",
+            "sha256": "c81c9199f519b675478cfaf05ac1d144a7e6b0547486219ca39e4ebcc409817b"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=1716, methods=118, public_symbols=15).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 111,
+          "file_max_ccn": 9,
+          "file_nloc": 1716,
+          "max_nesting": 3,
+          "own_tests": 49
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "86df3121d7c614aaa51c1548a586b1f207f6f2e81f63a4147c48c3e8bfd2d4c3"
+    }
+  ]
+}

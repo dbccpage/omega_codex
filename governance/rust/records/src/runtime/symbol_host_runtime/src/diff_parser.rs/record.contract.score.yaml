@@ -1,0 +1,147 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs",
+      "sha256": "de8bfb80d577a4dd4e15297b5901a340aed5347fae7bf8b0cf3affdfed70a69a"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:diff_parser",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs",
+        "sha256": "de8bfb80d577a4dd4e15297b5901a340aed5347fae7bf8b0cf3affdfed70a69a"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Strict unified diff parser and security path validation. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "WINDOWS_RESERVED_NAMES",
+      "DiffParseResult",
+      "validate_path_security",
+      "is_path_contained_in_root",
+      "parse_unified_diff",
+      "BoundaryRecordaecbe3a4",
+      "BoundaryErroraecbe3a4"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1331,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs\",\n    \"sha256\": \"de8bfb80d577a4dd4e15297b5901a340aed5347fae7bf8b0cf3affdfed70a69a\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:symbol_host_runtime:src:diff_parser\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Strict unified diff parser and security path validation. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"WINDOWS_RESERVED_NAMES\",\n    \"DiffParseResult\",\n    \"validate_path_security\",\n    \"is_path_contained_in_root\",\n    \"parse_unified_diff\",\n    \"BoundaryRecordaecbe3a4\",\n    \"BoundaryErroraecbe3a4\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs\",\n      \"sha256\": \"de8bfb80d577a4dd4e15297b5901a340aed5347fae7bf8b0cf3affdfed70a69a\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs",
+          "sha256": "de8bfb80d577a4dd4e15297b5901a340aed5347fae7bf8b0cf3affdfed70a69a"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:diff_parser",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs",
+            "sha256": "de8bfb80d577a4dd4e15297b5901a340aed5347fae7bf8b0cf3affdfed70a69a"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Strict unified diff parser and security path validation. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "WINDOWS_RESERVED_NAMES",
+          "DiffParseResult",
+          "validate_path_security",
+          "is_path_contained_in_root",
+          "parse_unified_diff",
+          "BoundaryRecordaecbe3a4",
+          "BoundaryErroraecbe3a4"
+        ]
+      },
+      "sha256": "54eb18dfdc309c98212848f67f040ea97dc50c2587418ab9cdca1b7e26a9298f"
+    }
+  ],
+  "current_contract": "54eb18dfdc309c98212848f67f040ea97dc50c2587418ab9cdca1b7e26a9298f",
+  "current_scoring": "16d1bc55abc3627775ef550bd6c1979ed2e2159610405a0fdb0b2ca39ef43b39",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1658,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs\",\n    \"sha256\": \"de8bfb80d577a4dd4e15297b5901a340aed5347fae7bf8b0cf3affdfed70a69a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=103, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs\",\n      \"sha256\": \"de8bfb80d577a4dd4e15297b5901a340aed5347fae7bf8b0cf3affdfed70a69a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=501, methods=35, public_symbols=7).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 103,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 501,\n    \"max_nesting\": 3,\n    \"own_tests\": 3,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs",
+          "sha256": "de8bfb80d577a4dd4e15297b5901a340aed5347fae7bf8b0cf3affdfed70a69a"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=103, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/symbol_host_runtime/src/diff_parser.rs",
+            "sha256": "de8bfb80d577a4dd4e15297b5901a340aed5347fae7bf8b0cf3affdfed70a69a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=501, methods=35, public_symbols=7).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 103,
+          "file_max_ccn": 10,
+          "file_nloc": 501,
+          "max_nesting": 3,
+          "own_tests": 3
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "16d1bc55abc3627775ef550bd6c1979ed2e2159610405a0fdb0b2ca39ef43b39"
+    }
+  ]
+}

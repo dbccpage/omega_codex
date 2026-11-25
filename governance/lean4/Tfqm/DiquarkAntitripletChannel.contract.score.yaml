@@ -1,0 +1,527 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/DiquarkAntitripletChannel.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/DiquarkAntitripletChannel.lean",
+      "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:DiquarkAntitripletChannel",
+    "symbols": [
+      "c2Fund",
+      "c2Antitriplet",
+      "c2Sextet",
+      "antitripletDiquarkCasimir",
+      "sextetDiquarkCasimir",
+      "su3_qq_diquark_casimir_channels",
+      "diquark_to_qqbar_singlet_half_strength_rule",
+      "su3_three_quark_dimension_decomposition",
+      "eps3",
+      "levi_civita_3d_antisymmetry_and_six_nonzero_permutations",
+      "eps3NormSq",
+      "eps3Contract2",
+      "levi_civita_contracted_square_and_norm_six",
+      "baryonEpsilonContract",
+      "det3Color",
+      "colorRed",
+      "colorGreen",
+      "colorBlue",
+      "three_index_epsilon_contraction_equals_det3",
+      "baryon_contraction_vanishes_on_identical_color_states",
+      "baryon_singlet_total_pairwise_casimir_equals_minus_two",
+      "exteriorColorDim",
+      "two_index_diquark_not_three_index_baryon_singlet_fence",
+      "Tfq0033ScopeLedger",
+      "tfq0033RepoLedger",
+      "tfq0033_baryon_contraction_scope_ledger_fence"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/DiquarkAntitripletChannel.lean at sha256 d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/DiquarkAntitripletChannel.lean",
+        "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1689,
+      "original_paths": [
+        "#merge-tfq-0033-registration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignTfq0033FiniteQcd.lean\",\n    \"sha256\": \"f25cf13aab578e1c67f1436aeb5bbf7a5efc0985e2da24f1415ac979b0ea464b\"\n  },\n  \"boundaries\": [\n    \"Scope restricted to the declared finite algebraic and combinatorial counterparts for TFQ-0033; continuum or unbuilt obligations remain fenced.\"\n  ],\n  \"contract_id\": \"merge-tfq-0033-registration\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-0033_lean_replay.json\",\n      \"sha256\": \"9c877ff286dd3ae088bd061bc9977ad875fb9e563719131b0adfbfeb6b629d95\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0033_lean_mutation.json\",\n      \"sha256\": \"eced40b64a77b46e71b8f4366d356a294ffd7b09826627b41d0d1b24a4aae3ce\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0033_independent.json\",\n      \"sha256\": \"a0afe3f48b2653bc4e6a45b698ca79a59d1c04e679a482a07f19680f966e76ba\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_campaign-tfq-0033-precommit.md\",\n      \"sha256\": \"7df7e9ab343be72105ade9617733ca33a01f15c124437052cf04891aaa08d3c3\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"All exported theorems in CampaignTfq0033FiniteQcd compile under Lean 4 without sorry or custom axioms.\",\n    \"6/6 semantic mutations in CampaignTfq0033FiniteQcd are killed by Lake and paired with independent Python verification for TFQ-0033.\"\n  ],\n  \"purpose\": \"Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0033 (CampaignTfq0033FiniteQcd).\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignTfq0033FiniteQcd.lean",
+          "sha256": "f25cf13aab578e1c67f1436aeb5bbf7a5efc0985e2da24f1415ac979b0ea464b"
+        },
+        "boundaries": [
+          "Scope restricted to the declared finite algebraic and combinatorial counterparts for TFQ-0033; continuum or unbuilt obligations remain fenced."
+        ],
+        "contract_id": "merge-tfq-0033-registration",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_tfq-0033_lean_replay.json",
+            "sha256": "9c877ff286dd3ae088bd061bc9977ad875fb9e563719131b0adfbfeb6b629d95"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0033_lean_mutation.json",
+            "sha256": "eced40b64a77b46e71b8f4366d356a294ffd7b09826627b41d0d1b24a4aae3ce"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0033_independent.json",
+            "sha256": "a0afe3f48b2653bc4e6a45b698ca79a59d1c04e679a482a07f19680f966e76ba"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_campaign-tfq-0033-precommit.md",
+            "sha256": "7df7e9ab343be72105ade9617733ca33a01f15c124437052cf04891aaa08d3c3"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "owned_invariants": [
+          "All exported theorems in CampaignTfq0033FiniteQcd compile under Lean 4 without sorry or custom axioms.",
+          "6/6 semantic mutations in CampaignTfq0033FiniteQcd are killed by Lake and paired with independent Python verification for TFQ-0033."
+        ],
+        "purpose": "Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0033 (CampaignTfq0033FiniteQcd).",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "914db67eae73ec5d69f3634ae9b1a2d0664087166b5b7133722f16e3b49adc48"
+    },
+    {
+      "bytes": 1693,
+      "original_paths": [
+        "lean4/DiquarkAntitripletChannel.contract.score.yaml#merge-tfq-0033-registration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/DiquarkAntitripletChannel.lean\",\n    \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\"\n  },\n  \"boundaries\": [\n    \"Scope restricted to the declared finite algebraic and combinatorial counterparts for TFQ-0033; continuum or unbuilt obligations remain fenced.\"\n  ],\n  \"contract_id\": \"merge-tfq-0033-registration\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-0033_lean_replay.json\",\n      \"sha256\": \"e436d2319fbf5afa91067ec5c6e1880e22b0ea82cd3b62ef76bc44a32548efc8\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0033_lean_mutation.json\",\n      \"sha256\": \"eae71de4f8d552cb5664c107515e3c267cf7e59a809c8bf532a2202278e9d8dd\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0033_independent.json\",\n      \"sha256\": \"a0afe3f48b2653bc4e6a45b698ca79a59d1c04e679a482a07f19680f966e76ba\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_campaign-tfq-0033-precommit.md\",\n      \"sha256\": \"7df7e9ab343be72105ade9617733ca33a01f15c124437052cf04891aaa08d3c3\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"All exported theorems in DiquarkAntitripletChannel compile under Lean 4 without sorry or custom axioms.\",\n    \"6/6 semantic mutations in DiquarkAntitripletChannel are killed by Lake and paired with independent Python verification for TFQ-0033.\"\n  ],\n  \"purpose\": \"Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0033 (DiquarkAntitripletChannel).\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/DiquarkAntitripletChannel.lean",
+          "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6"
+        },
+        "boundaries": [
+          "Scope restricted to the declared finite algebraic and combinatorial counterparts for TFQ-0033; continuum or unbuilt obligations remain fenced."
+        ],
+        "contract_id": "merge-tfq-0033-registration",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_tfq-0033_lean_replay.json",
+            "sha256": "e436d2319fbf5afa91067ec5c6e1880e22b0ea82cd3b62ef76bc44a32548efc8"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0033_lean_mutation.json",
+            "sha256": "eae71de4f8d552cb5664c107515e3c267cf7e59a809c8bf532a2202278e9d8dd"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0033_independent.json",
+            "sha256": "a0afe3f48b2653bc4e6a45b698ca79a59d1c04e679a482a07f19680f966e76ba"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_campaign-tfq-0033-precommit.md",
+            "sha256": "7df7e9ab343be72105ade9617733ca33a01f15c124437052cf04891aaa08d3c3"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "owned_invariants": [
+          "All exported theorems in DiquarkAntitripletChannel compile under Lean 4 without sorry or custom axioms.",
+          "6/6 semantic mutations in DiquarkAntitripletChannel are killed by Lake and paired with independent Python verification for TFQ-0033."
+        ],
+        "purpose": "Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0033 (DiquarkAntitripletChannel).",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "30ad6dcb2365eb386401d0fb69a39aafbde60f8bc44f45da2b543b18467c48b2"
+    },
+    {
+      "sha256": "ce7d1678397b6c7461958f9ed21a7c2c8c896332e47efe07f16a0493a169e6aa",
+      "bytes": 1638,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/DiquarkAntitripletChannel.lean",
+          "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/DiquarkAntitripletChannel",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "c2Fund",
+          "c2Antitriplet",
+          "c2Sextet",
+          "antitripletDiquarkCasimir",
+          "sextetDiquarkCasimir",
+          "su3_qq_diquark_casimir_channels",
+          "diquark_to_qqbar_singlet_half_strength_rule",
+          "su3_three_quark_dimension_decomposition",
+          "eps3",
+          "levi_civita_3d_antisymmetry_and_six_nonzero_permutations",
+          "eps3NormSq",
+          "eps3Contract2",
+          "levi_civita_contracted_square_and_norm_six",
+          "baryonEpsilonContract",
+          "det3Color",
+          "colorRed",
+          "colorGreen",
+          "colorBlue",
+          "three_index_epsilon_contraction_equals_det3",
+          "baryon_contraction_vanishes_on_identical_color_states",
+          "baryon_singlet_total_pairwise_casimir_equals_minus_two",
+          "exteriorColorDim",
+          "two_index_diquark_not_three_index_baryon_singlet_fence",
+          "Tfq0033ScopeLedger",
+          "tfq0033RepoLedger",
+          "tfq0033_baryon_contraction_scope_ledger_fence"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/DiquarkAntitripletChannel.lean\",\n    \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/DiquarkAntitripletChannel\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"c2Fund\",\n    \"c2Antitriplet\",\n    \"c2Sextet\",\n    \"antitripletDiquarkCasimir\",\n    \"sextetDiquarkCasimir\",\n    \"su3_qq_diquark_casimir_channels\",\n    \"diquark_to_qqbar_singlet_half_strength_rule\",\n    \"su3_three_quark_dimension_decomposition\",\n    \"eps3\",\n    \"levi_civita_3d_antisymmetry_and_six_nonzero_permutations\",\n    \"eps3NormSq\",\n    \"eps3Contract2\",\n    \"levi_civita_contracted_square_and_norm_six\",\n    \"baryonEpsilonContract\",\n    \"det3Color\",\n    \"colorRed\",\n    \"colorGreen\",\n    \"colorBlue\",\n    \"three_index_epsilon_contraction_equals_det3\",\n    \"baryon_contraction_vanishes_on_identical_color_states\",\n    \"baryon_singlet_total_pairwise_casimir_equals_minus_two\",\n    \"exteriorColorDim\",\n    \"two_index_diquark_not_three_index_baryon_singlet_fence\",\n    \"Tfq0033ScopeLedger\",\n    \"tfq0033RepoLedger\",\n    \"tfq0033_baryon_contraction_scope_ledger_fence\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/DiquarkAntitripletChannel.lean"
+      ]
+    },
+    {
+      "sha256": "5f8c6be1260994929e859ce945f4fe7a2676226659cc87feb0dc5bd38e2775cb",
+      "bytes": 1950,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/DiquarkAntitripletChannel.lean",
+          "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DiquarkAntitripletChannel",
+        "symbols": [
+          "c2Fund",
+          "c2Antitriplet",
+          "c2Sextet",
+          "antitripletDiquarkCasimir",
+          "sextetDiquarkCasimir",
+          "su3_qq_diquark_casimir_channels",
+          "diquark_to_qqbar_singlet_half_strength_rule",
+          "su3_three_quark_dimension_decomposition",
+          "eps3",
+          "levi_civita_3d_antisymmetry_and_six_nonzero_permutations",
+          "eps3NormSq",
+          "eps3Contract2",
+          "levi_civita_contracted_square_and_norm_six",
+          "baryonEpsilonContract",
+          "det3Color",
+          "colorRed",
+          "colorGreen",
+          "colorBlue",
+          "three_index_epsilon_contraction_equals_det3",
+          "baryon_contraction_vanishes_on_identical_color_states",
+          "baryon_singlet_total_pairwise_casimir_equals_minus_two",
+          "exteriorColorDim",
+          "two_index_diquark_not_three_index_baryon_singlet_fence",
+          "Tfq0033ScopeLedger",
+          "tfq0033RepoLedger",
+          "tfq0033_baryon_contraction_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/DiquarkAntitripletChannel.lean at sha256 d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/DiquarkAntitripletChannel.lean",
+            "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/DiquarkAntitripletChannel.lean\",\n    \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DiquarkAntitripletChannel\",\n  \"symbols\": [\n    \"c2Fund\",\n    \"c2Antitriplet\",\n    \"c2Sextet\",\n    \"antitripletDiquarkCasimir\",\n    \"sextetDiquarkCasimir\",\n    \"su3_qq_diquark_casimir_channels\",\n    \"diquark_to_qqbar_singlet_half_strength_rule\",\n    \"su3_three_quark_dimension_decomposition\",\n    \"eps3\",\n    \"levi_civita_3d_antisymmetry_and_six_nonzero_permutations\",\n    \"eps3NormSq\",\n    \"eps3Contract2\",\n    \"levi_civita_contracted_square_and_norm_six\",\n    \"baryonEpsilonContract\",\n    \"det3Color\",\n    \"colorRed\",\n    \"colorGreen\",\n    \"colorBlue\",\n    \"three_index_epsilon_contraction_equals_det3\",\n    \"baryon_contraction_vanishes_on_identical_color_states\",\n    \"baryon_singlet_total_pairwise_casimir_equals_minus_two\",\n    \"exteriorColorDim\",\n    \"two_index_diquark_not_three_index_baryon_singlet_fence\",\n    \"Tfq0033ScopeLedger\",\n    \"tfq0033RepoLedger\",\n    \"tfq0033_baryon_contraction_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/DiquarkAntitripletChannel.lean at sha256 d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/DiquarkAntitripletChannel.lean\",\n      \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/DiquarkAntitripletChannel.lean"
+      ]
+    }
+  ],
+  "current_contract": "5f8c6be1260994929e859ce945f4fe7a2676226659cc87feb0dc5bd38e2775cb",
+  "current_scoring": "13b0dc5cb2fde6ba3e4e84080eae4d0c0cd5051382010013b0dc6e2e59fb6540",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "#merge-tfq-0033-registration": "914db67eae73ec5d69f3634ae9b1a2d0664087166b5b7133722f16e3b49adc48",
+    "#merge-tfq-0033-scoring": "bd433f901d060577edbc4ccaeda8f2cfc24044f2ebfb795fa3758f263d4a6390"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2687,
+      "original_paths": [
+        "#merge-tfq-0033-scoring"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignTfq0033FiniteQcd.lean\",\n    \"sha256\": \"f25cf13aab578e1c67f1436aeb5bbf7a5efc0985e2da24f1415ac979b0ea464b\"\n  },\n  \"assessment_id\": \"merge-tfq-0033-registration\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"The recorded identities, the ulp-absorption mismatch, the binary64 split, and the 11-simplex counts are the stated bounds. An 11D supergravity triangulation stays open.\",\n    \"G2\": \"The existing replay receipt records a passing build of CampaignTfq0033FiniteQcd. This merge did not run a new Lake build.\",\n    \"G3\": \"The finite fences stay separate from an 11D supergravity triangulation and from a continuum limit.\",\n    \"G4\": \"The recorded mutation receipt is 6 of 6. The Nat monotonicity loop, the duplicated addition-associativity product, the 2n!=1 loop, the 11-2==9 literal, and the r+(-r)==0 loops were removed from the independent checker, and that checker was rerun at this merge.\",\n    \"G5\": \"Adds the non-default CampaignTfq0033FiniteQcd registration. This merge did not run a new Lake build.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-24T15:03:26.714841+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-0033_lean_replay.json\",\n      \"sha256\": \"9c877ff286dd3ae088bd061bc9977ad875fb9e563719131b0adfbfeb6b629d95\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0033_lean_mutation.json\",\n      \"sha256\": \"eced40b64a77b46e71b8f4366d356a294ffd7b09826627b41d0d1b24a4aae3ce\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0033_independent.json\",\n      \"sha256\": \"a0afe3f48b2653bc4e6a45b698ca79a59d1c04e679a482a07f19680f966e76ba\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_campaign-tfq-0033-precommit.md\",\n      \"sha256\": \"7df7e9ab343be72105ade9617733ca33a01f15c124437052cf04891aaa08d3c3\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0033 in CampaignTfq0033FiniteQcd.\",\n  \"open_higher_grade_findings\": [\n    \"Full open/continuum obligations beyond the finite scope of TFQ-0033 remain fenced.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignTfq0033FiniteQcd.lean",
+          "sha256": "f25cf13aab578e1c67f1436aeb5bbf7a5efc0985e2da24f1415ac979b0ea464b"
+        },
+        "assessment_id": "merge-tfq-0033-registration",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "The recorded identities, the ulp-absorption mismatch, the binary64 split, and the 11-simplex counts are the stated bounds. An 11D supergravity triangulation stays open.",
+          "G2": "The existing replay receipt records a passing build of CampaignTfq0033FiniteQcd. This merge did not run a new Lake build.",
+          "G3": "The finite fences stay separate from an 11D supergravity triangulation and from a continuum limit.",
+          "G4": "The recorded mutation receipt is 6 of 6. The Nat monotonicity loop, the duplicated addition-associativity product, the 2n!=1 loop, the 11-2==9 literal, and the r+(-r)==0 loops were removed from the independent checker, and that checker was rerun at this merge.",
+          "G5": "Adds the non-default CampaignTfq0033FiniteQcd registration. This merge did not run a new Lake build."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-24T15:03:26.714841+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_tfq-0033_lean_replay.json",
+            "sha256": "9c877ff286dd3ae088bd061bc9977ad875fb9e563719131b0adfbfeb6b629d95"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0033_lean_mutation.json",
+            "sha256": "eced40b64a77b46e71b8f4366d356a294ffd7b09826627b41d0d1b24a4aae3ce"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0033_independent.json",
+            "sha256": "a0afe3f48b2653bc4e6a45b698ca79a59d1c04e679a482a07f19680f966e76ba"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_campaign-tfq-0033-precommit.md",
+            "sha256": "7df7e9ab343be72105ade9617733ca33a01f15c124437052cf04891aaa08d3c3"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0033 in CampaignTfq0033FiniteQcd.",
+        "open_higher_grade_findings": [
+          "Full open/continuum obligations beyond the finite scope of TFQ-0033 remain fenced."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "bd433f901d060577edbc4ccaeda8f2cfc24044f2ebfb795fa3758f263d4a6390"
+    },
+    {
+      "bytes": 3128,
+      "original_paths": [
+        "lean4/DiquarkAntitripletChannel.contract.score.yaml#merge-tfq-0033-registration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/DiquarkAntitripletChannel.lean\",\n    \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\"\n  },\n  \"assessment_id\": \"merge-tfq-0033-registration\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"The recorded identities, the ulp-absorption mismatch, the binary64 split, and the 11-simplex counts are the stated bounds. An 11D supergravity triangulation stays open.\",\n    \"G2\": \"The existing replay receipt records a passing build of DiquarkAntitripletChannel. This merge did not run a new Lake build.\",\n    \"G3\": \"The finite fences stay separate from an 11D supergravity triangulation and from a continuum limit.\",\n    \"G4\": \"The recorded mutation receipt is 6 of 6. The Nat monotonicity loop, the duplicated addition-associativity product, the 2n!=1 loop, the 11-2==9 literal, and the r+(-r)==0 loops were removed from the independent checker, and that checker was rerun at this merge.\",\n    \"G5\": \"Adds the non-default DiquarkAntitripletChannel registration. This merge did not run a new Lake build.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-24T15:03:26.714841+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-0033_lean_replay.json\",\n      \"sha256\": \"e436d2319fbf5afa91067ec5c6e1880e22b0ea82cd3b62ef76bc44a32548efc8\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0033_lean_mutation.json\",\n      \"sha256\": \"eae71de4f8d552cb5664c107515e3c267cf7e59a809c8bf532a2202278e9d8dd\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0033_independent.json\",\n      \"sha256\": \"a0afe3f48b2653bc4e6a45b698ca79a59d1c04e679a482a07f19680f966e76ba\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_campaign-tfq-0033-precommit.md\",\n      \"sha256\": \"7df7e9ab343be72105ade9617733ca33a01f15c124437052cf04891aaa08d3c3\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0033 in DiquarkAntitripletChannel.\",\n  \"open_higher_grade_findings\": [\n    \"Full open/continuum obligations beyond the finite scope of TFQ-0033 remain fenced.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/CampaignTfq0033FiniteQcd.lean\",\n    \"from_sha256\": \"f25cf13aab578e1c67f1436aeb5bbf7a5efc0985e2da24f1415ac979b0ea464b\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/DiquarkAntitripletChannel.lean",
+          "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6"
+        },
+        "assessment_id": "merge-tfq-0033-registration",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "The recorded identities, the ulp-absorption mismatch, the binary64 split, and the 11-simplex counts are the stated bounds. An 11D supergravity triangulation stays open.",
+          "G2": "The existing replay receipt records a passing build of DiquarkAntitripletChannel. This merge did not run a new Lake build.",
+          "G3": "The finite fences stay separate from an 11D supergravity triangulation and from a continuum limit.",
+          "G4": "The recorded mutation receipt is 6 of 6. The Nat monotonicity loop, the duplicated addition-associativity product, the 2n!=1 loop, the 11-2==9 literal, and the r+(-r)==0 loops were removed from the independent checker, and that checker was rerun at this merge.",
+          "G5": "Adds the non-default DiquarkAntitripletChannel registration. This merge did not run a new Lake build."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-24T15:03:26.714841+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_tfq-0033_lean_replay.json",
+            "sha256": "e436d2319fbf5afa91067ec5c6e1880e22b0ea82cd3b62ef76bc44a32548efc8"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0033_lean_mutation.json",
+            "sha256": "eae71de4f8d552cb5664c107515e3c267cf7e59a809c8bf532a2202278e9d8dd"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0033_independent.json",
+            "sha256": "a0afe3f48b2653bc4e6a45b698ca79a59d1c04e679a482a07f19680f966e76ba"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_campaign-tfq-0033-precommit.md",
+            "sha256": "7df7e9ab343be72105ade9617733ca33a01f15c124437052cf04891aaa08d3c3"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0033 in DiquarkAntitripletChannel.",
+        "open_higher_grade_findings": [
+          "Full open/continuum obligations beyond the finite scope of TFQ-0033 remain fenced."
+        ],
+        "profile": "Symbolic/Formal",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/CampaignTfq0033FiniteQcd.lean",
+          "from_sha256": "f25cf13aab578e1c67f1436aeb5bbf7a5efc0985e2da24f1415ac979b0ea464b",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "720e3697bf6c4240a5a1f90a18054a34ad193a379dbcc5bb4ee12b911c8b2b43"
+    },
+    {
+      "sha256": "b6c49eb1b53b8129b7ce31b9d38285ec6235ece8c15f4040362c67cff475f253",
+      "bytes": 1003,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/DiquarkAntitripletChannel.lean",
+          "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/DiquarkAntitripletChannel.lean",
+            "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 233,
+          "size_bytes": 11450,
+          "sorry_count": 0,
+          "theorem_count": 10
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/DiquarkAntitripletChannel.lean\",\n    \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/DiquarkAntitripletChannel.lean\",\n      \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 233,\n    \"size_bytes\": 11450,\n    \"sorry_count\": 0,\n    \"theorem_count\": 10\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/DiquarkAntitripletChannel.lean"
+      ]
+    },
+    {
+      "sha256": "13b0dc5cb2fde6ba3e4e84080eae4d0c0cd5051382010013b0dc6e2e59fb6540",
+      "bytes": 1167,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/DiquarkAntitripletChannel.lean",
+          "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 233,
+          "size_bytes": 11450,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 26
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/DiquarkAntitripletChannel.lean",
+            "sha256": "d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/DiquarkAntitripletChannel.lean\",\n    \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 233,\n    \"size_bytes\": 11450,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 26\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/DiquarkAntitripletChannel.lean\",\n      \"sha256\": \"d3835f52e396d0c9494d1b5041dfda3af0be5c2553c4e1ab9e2c4b58243906e6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/DiquarkAntitripletChannel.lean"
+      ]
+    }
+  ]
+}

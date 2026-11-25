@@ -1,0 +1,333 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean",
+      "sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ConfluenceFlip",
+    "symbols": [
+      "Symbol",
+      "a_ne_c",
+      "a_ne_b",
+      "b_ne_c",
+      "Word",
+      "s",
+      "Rule",
+      "applyAt",
+      "RedexStep",
+      "Step",
+      "StarStep",
+      "IsNF",
+      "Joinable",
+      "drop_nil",
+      "drop_two_elem",
+      "applyAt_of_drop_nil",
+      "r1",
+      "r2",
+      "R_orig",
+      "r_orig_branch1",
+      "r_orig_branch2",
+      "step_r_orig_branch1",
+      "step_r_orig_branch2",
+      "applyAt_cc_none",
+      "cc_is_nf_orig",
+      "applyAt_aa_none",
+      "aa_is_nf_orig",
+      "cc_ne_aa",
+      "starStep_from_nf",
+      "r_orig_not_joinable",
+      "r1_mut",
+      "r2_mut",
+      "R_mut",
+      "r_mut_branch1",
+      "r_mut_branch2",
+      "step_r_mut_branch1",
+      "step_r_mut_branch2",
+      "applyAt_ac_none",
+      "ac_is_nf_mut",
+      "r_mut_joinable",
+      "adv_qm_h12_confluence_flip",
+      "confluence_flip_diamond"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean at sha256 34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean",
+        "sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970"
+      }
+    ]
+  },
+  "current_contract": "7a2ed016e2fc6e8c1bacc85a98c1c931ce1e145c33ac41a217548d43cd6be963",
+  "current_scoring": "b785b075798846b9b2c9a2435414f75a2022f6e600fb60802ef2090fd2cd7dd8",
+  "contract_history": [
+    {
+      "sha256": "f0ffc90fff1d3e4bf42cb7d973ce7e3fb785a1cbd79e7bb6b1a67e84fa8a0256",
+      "bytes": 2124,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean",
+          "sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:ConfluenceFlip",
+        "symbols": [
+          "Symbol",
+          "a_ne_c",
+          "a_ne_b",
+          "b_ne_c",
+          "Word",
+          "s",
+          "Rule",
+          "applyAt",
+          "RedexStep",
+          "Step",
+          "StarStep",
+          "IsNF",
+          "Joinable",
+          "drop_nil",
+          "drop_two_elem",
+          "applyAt_of_drop_nil",
+          "r1",
+          "r2",
+          "R_orig",
+          "r_orig_branch1",
+          "r_orig_branch2",
+          "step_r_orig_branch1",
+          "step_r_orig_branch2",
+          "applyAt_cc_none",
+          "cc_is_nf_orig",
+          "applyAt_aa_none",
+          "aa_is_nf_orig",
+          "cc_ne_aa",
+          "starStep_from_nf",
+          "r_orig_not_joinable",
+          "r1_mut",
+          "r2_mut",
+          "R_mut",
+          "r_mut_branch1",
+          "r_mut_branch2",
+          "step_r_mut_branch1",
+          "step_r_mut_branch2",
+          "applyAt_ac_none",
+          "ac_is_nf_mut",
+          "r_mut_joinable",
+          "adv_qm_h12_confluence_flip",
+          "confluence_flip_diamond"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean at sha256 34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean",
+            "sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean\",\n    \"sha256\": \"34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:ConfluenceFlip\",\n  \"symbols\": [\n    \"Symbol\",\n    \"a_ne_c\",\n    \"a_ne_b\",\n    \"b_ne_c\",\n    \"Word\",\n    \"s\",\n    \"Rule\",\n    \"applyAt\",\n    \"RedexStep\",\n    \"Step\",\n    \"StarStep\",\n    \"IsNF\",\n    \"Joinable\",\n    \"drop_nil\",\n    \"drop_two_elem\",\n    \"applyAt_of_drop_nil\",\n    \"r1\",\n    \"r2\",\n    \"R_orig\",\n    \"r_orig_branch1\",\n    \"r_orig_branch2\",\n    \"step_r_orig_branch1\",\n    \"step_r_orig_branch2\",\n    \"applyAt_cc_none\",\n    \"cc_is_nf_orig\",\n    \"applyAt_aa_none\",\n    \"aa_is_nf_orig\",\n    \"cc_ne_aa\",\n    \"starStep_from_nf\",\n    \"r_orig_not_joinable\",\n    \"r1_mut\",\n    \"r2_mut\",\n    \"R_mut\",\n    \"r_mut_branch1\",\n    \"r_mut_branch2\",\n    \"step_r_mut_branch1\",\n    \"step_r_mut_branch2\",\n    \"applyAt_ac_none\",\n    \"ac_is_nf_mut\",\n    \"r_mut_joinable\",\n    \"adv_qm_h12_confluence_flip\",\n    \"confluence_flip_diamond\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean at sha256 34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean\",\n      \"sha256\": \"34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean"
+      ]
+    },
+    {
+      "sha256": "7a2ed016e2fc6e8c1bacc85a98c1c931ce1e145c33ac41a217548d43cd6be963",
+      "bytes": 2116,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean",
+          "sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ConfluenceFlip",
+        "symbols": [
+          "Symbol",
+          "a_ne_c",
+          "a_ne_b",
+          "b_ne_c",
+          "Word",
+          "s",
+          "Rule",
+          "applyAt",
+          "RedexStep",
+          "Step",
+          "StarStep",
+          "IsNF",
+          "Joinable",
+          "drop_nil",
+          "drop_two_elem",
+          "applyAt_of_drop_nil",
+          "r1",
+          "r2",
+          "R_orig",
+          "r_orig_branch1",
+          "r_orig_branch2",
+          "step_r_orig_branch1",
+          "step_r_orig_branch2",
+          "applyAt_cc_none",
+          "cc_is_nf_orig",
+          "applyAt_aa_none",
+          "aa_is_nf_orig",
+          "cc_ne_aa",
+          "starStep_from_nf",
+          "r_orig_not_joinable",
+          "r1_mut",
+          "r2_mut",
+          "R_mut",
+          "r_mut_branch1",
+          "r_mut_branch2",
+          "step_r_mut_branch1",
+          "step_r_mut_branch2",
+          "applyAt_ac_none",
+          "ac_is_nf_mut",
+          "r_mut_joinable",
+          "adv_qm_h12_confluence_flip",
+          "confluence_flip_diamond"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean at sha256 34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean",
+            "sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean\",\n    \"sha256\": \"34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ConfluenceFlip\",\n  \"symbols\": [\n    \"Symbol\",\n    \"a_ne_c\",\n    \"a_ne_b\",\n    \"b_ne_c\",\n    \"Word\",\n    \"s\",\n    \"Rule\",\n    \"applyAt\",\n    \"RedexStep\",\n    \"Step\",\n    \"StarStep\",\n    \"IsNF\",\n    \"Joinable\",\n    \"drop_nil\",\n    \"drop_two_elem\",\n    \"applyAt_of_drop_nil\",\n    \"r1\",\n    \"r2\",\n    \"R_orig\",\n    \"r_orig_branch1\",\n    \"r_orig_branch2\",\n    \"step_r_orig_branch1\",\n    \"step_r_orig_branch2\",\n    \"applyAt_cc_none\",\n    \"cc_is_nf_orig\",\n    \"applyAt_aa_none\",\n    \"aa_is_nf_orig\",\n    \"cc_ne_aa\",\n    \"starStep_from_nf\",\n    \"r_orig_not_joinable\",\n    \"r1_mut\",\n    \"r2_mut\",\n    \"R_mut\",\n    \"r_mut_branch1\",\n    \"r_mut_branch2\",\n    \"step_r_mut_branch1\",\n    \"step_r_mut_branch2\",\n    \"applyAt_ac_none\",\n    \"ac_is_nf_mut\",\n    \"r_mut_joinable\",\n    \"adv_qm_h12_confluence_flip\",\n    \"confluence_flip_diamond\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean at sha256 34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean\",\n      \"sha256\": \"34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "7d6d67ceefc13a1b95240ee9abee86544849cf45d038856d158809d27c34e082",
+      "bytes": 1295,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean",
+          "sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 306,
+          "size_bytes": 10166,
+          "theorem_count": 26,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 42
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean",
+            "sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean\",\n    \"sha256\": \"34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 306,\n    \"size_bytes\": 10166,\n    \"theorem_count\": 26,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 42\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean\",\n      \"sha256\": \"34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean"
+      ]
+    },
+    {
+      "sha256": "b785b075798846b9b2c9a2435414f75a2022f6e600fb60802ef2090fd2cd7dd8",
+      "bytes": 1291,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean",
+          "sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 306,
+          "size_bytes": 10166,
+          "theorem_count": 26,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 42
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean",
+            "sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean\",\n    \"sha256\": \"34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 306,\n    \"size_bytes\": 10166,\n    \"theorem_count\": 26,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 42\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean\",\n      \"sha256\": \"34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ConfluenceFlip.lean"
+      ]
+    }
+  ]
+}

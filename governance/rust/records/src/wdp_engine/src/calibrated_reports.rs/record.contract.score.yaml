@@ -1,0 +1,160 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/calibrated_reports.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/calibrated_reports.rs",
+      "sha256": "0aec57021057b2e27600fe34f6d15f2c6e5b32522eb5ce7c7db6cb6764dfb27f"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-calibrated_reports.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module calibrated_reports.rs in crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "COST_DOMAIN",
+      "MAX_CANDIDATES",
+      "MAX_CHANNELS",
+      "CalibratedError",
+      "transported_radius",
+      "Channel",
+      "RawReading",
+      "RecoveryStatus",
+      "RecoveryEvaluation",
+      "CalibratedModel",
+      "support",
+      "separates",
+      "validate_channel",
+      "new",
+      "channels",
+      "evaluate",
+      "status",
+      "alphabet",
+      "finite_lift",
+      "unresolved_pairs",
+      "fixed_robust_cost",
+      "adaptive_robust_cost",
+      "worst_branch_cost",
+      "recursion",
+      "rejects_invalid_boundary_mutant"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1464,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/calibrated_reports.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/calibrated_reports.rs\",\n    \"sha256\": \"0aec57021057b2e27600fe34f6d15f2c6e5b32522eb5ce7c7db6cb6764dfb27f\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-calibrated_reports.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module calibrated_reports.rs in crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"COST_DOMAIN\",\n    \"MAX_CANDIDATES\",\n    \"MAX_CHANNELS\",\n    \"CalibratedError\",\n    \"transported_radius\",\n    \"Channel\",\n    \"RawReading\",\n    \"RecoveryStatus\",\n    \"RecoveryEvaluation\",\n    \"CalibratedModel\",\n    \"support\",\n    \"separates\",\n    \"validate_channel\",\n    \"new\",\n    \"channels\",\n    \"evaluate\",\n    \"status\",\n    \"alphabet\",\n    \"finite_lift\",\n    \"unresolved_pairs\",\n    \"fixed_robust_cost\",\n    \"adaptive_robust_cost\",\n    \"worst_branch_cost\",\n    \"recursion\",\n    \"rejects_invalid_boundary_mutant\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/calibrated_reports.rs",
+          "sha256": "0aec57021057b2e27600fe34f6d15f2c6e5b32522eb5ce7c7db6cb6764dfb27f"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-calibrated_reports.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module calibrated_reports.rs in crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "COST_DOMAIN",
+          "MAX_CANDIDATES",
+          "MAX_CHANNELS",
+          "CalibratedError",
+          "transported_radius",
+          "Channel",
+          "RawReading",
+          "RecoveryStatus",
+          "RecoveryEvaluation",
+          "CalibratedModel",
+          "support",
+          "separates",
+          "validate_channel",
+          "new",
+          "channels",
+          "evaluate",
+          "status",
+          "alphabet",
+          "finite_lift",
+          "unresolved_pairs",
+          "fixed_robust_cost",
+          "adaptive_robust_cost",
+          "worst_branch_cost",
+          "recursion",
+          "rejects_invalid_boundary_mutant"
+        ]
+      },
+      "sha256": "aa752830f5ff032b03cb3c1c5ff1e40e55ba6ded5149d6317b7867044705c1a7"
+    }
+  ],
+  "current_contract": "aa752830f5ff032b03cb3c1c5ff1e40e55ba6ded5149d6317b7867044705c1a7",
+  "current_scoring": "b1a8910245ad142f394e44a9873c2ad870b589fa13b46f3fe279cd34a861040d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1489,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/calibrated_reports.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/calibrated_reports.rs\",\n    \"sha256\": \"0aec57021057b2e27600fe34f6d15f2c6e5b32522eb5ce7c7db6cb6764dfb27f\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=59, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/calibrated_reports.rs\",\n      \"sha256\": \"0aec57021057b2e27600fe34f6d15f2c6e5b32522eb5ce7c7db6cb6764dfb27f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/calibrated_reports.rs",
+          "sha256": "0aec57021057b2e27600fe34f6d15f2c6e5b32522eb5ce7c7db6cb6764dfb27f"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=59, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/calibrated_reports.rs",
+            "sha256": "0aec57021057b2e27600fe34f6d15f2c6e5b32522eb5ce7c7db6cb6764dfb27f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "b1a8910245ad142f394e44a9873c2ad870b589fa13b46f3fe279cd34a861040d"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/prompt_civilization/src/immune/mod.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/prompt_civilization/src/immune/mod.rs",
+      "sha256": "d5d9ee1a609d7b69cbdf73db71440b611ed82f703d349f33a1a29ae1e6ec4398"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-immune-mod.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Omega Engine Exact Immune System (OEEIS) Kernel (U16). Complete suite of biological and exact rational immune operations: 1. DangerGate: Dual-signal gating (Signal 1 + Signal 2 required for qu...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "allostery",
+      "clonal",
+      "complement",
+      "danger_gate",
+      "mhc",
+      "proofreading",
+      "thymus",
+      "treg",
+      "HillError",
+      "AdmittedHillQuorum",
+      "fmt",
+      "hill_gcd",
+      "validate_hill_params",
+      "try_new",
+      "numer",
+      "denom",
+      "coefficient",
+      "gates",
+      "a_reduced_half_on_two_gates_is_admitted",
+      "an_unreduced_fraction_is_refused"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1496,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/src/immune/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/src/immune/mod.rs\",\n    \"sha256\": \"d5d9ee1a609d7b69cbdf73db71440b611ed82f703d349f33a1a29ae1e6ec4398\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-immune-mod.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Omega Engine Exact Immune System (OEEIS) Kernel (U16). Complete suite of biological and exact rational immune operations: 1. DangerGate: Dual-signal gating (Signal 1 + Signal 2 required for qu...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"allostery\",\n    \"clonal\",\n    \"complement\",\n    \"danger_gate\",\n    \"mhc\",\n    \"proofreading\",\n    \"thymus\",\n    \"treg\",\n    \"HillError\",\n    \"AdmittedHillQuorum\",\n    \"fmt\",\n    \"hill_gcd\",\n    \"validate_hill_params\",\n    \"try_new\",\n    \"numer\",\n    \"denom\",\n    \"coefficient\",\n    \"gates\",\n    \"a_reduced_half_on_two_gates_is_admitted\",\n    \"an_unreduced_fraction_is_refused\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/src/immune/mod.rs",
+          "sha256": "d5d9ee1a609d7b69cbdf73db71440b611ed82f703d349f33a1a29ae1e6ec4398"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-immune-mod.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Omega Engine Exact Immune System (OEEIS) Kernel (U16). Complete suite of biological and exact rational immune operations: 1. DangerGate: Dual-signal gating (Signal 1 + Signal 2 required for qu...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "allostery",
+          "clonal",
+          "complement",
+          "danger_gate",
+          "mhc",
+          "proofreading",
+          "thymus",
+          "treg",
+          "HillError",
+          "AdmittedHillQuorum",
+          "fmt",
+          "hill_gcd",
+          "validate_hill_params",
+          "try_new",
+          "numer",
+          "denom",
+          "coefficient",
+          "gates",
+          "a_reduced_half_on_two_gates_is_admitted",
+          "an_unreduced_fraction_is_refused"
+        ]
+      },
+      "sha256": "2a0c21e796bff593228a27a4a173f4358cdfb5f044b43d72f941f800f70c690c"
+    }
+  ],
+  "current_contract": "2a0c21e796bff593228a27a4a173f4358cdfb5f044b43d72f941f800f70c690c",
+  "current_scoring": "fb1a65360ec6fa3cfc6907844cf81813cd45f61d4e962bec4759f0895cb4e75b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1672,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/src/immune/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/src/immune/mod.rs\",\n    \"sha256\": \"d5d9ee1a609d7b69cbdf73db71440b611ed82f703d349f33a1a29ae1e6ec4398\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=9; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=11, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/src/immune/mod.rs\",\n      \"sha256\": \"d5d9ee1a609d7b69cbdf73db71440b611ed82f703d349f33a1a29ae1e6ec4398\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/tests/oeeis_kernel.rs\",\n      \"sha256\": \"88e08e961131ed8e46d29879c0b50b8f0b67e43ecbfdaac319c12c982cef35cb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/src/immune/mod.rs",
+          "sha256": "d5d9ee1a609d7b69cbdf73db71440b611ed82f703d349f33a1a29ae1e6ec4398"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=9; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=11, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/src/immune/mod.rs",
+            "sha256": "d5d9ee1a609d7b69cbdf73db71440b611ed82f703d349f33a1a29ae1e6ec4398"
+          },
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/tests/oeeis_kernel.rs",
+            "sha256": "88e08e961131ed8e46d29879c0b50b8f0b67e43ecbfdaac319c12c982cef35cb"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "fb1a65360ec6fa3cfc6907844cf81813cd45f61d4e962bec4759f0895cb4e75b"
+    }
+  ]
+}

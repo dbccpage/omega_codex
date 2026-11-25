@@ -1,0 +1,189 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/wf43.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/wf43.rs",
+      "sha256": "1e3fe7ad52f9d61b89a951bf87a6251267dede1612c74edf6a1fd6922f1f962f"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf43.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF43, gate-honesty and answer-free leak audit: the check language, the probes the host replays, and what makes a gate honest. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf43-tes...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha",
+      "task",
+      "gate",
+      "request",
+      "run_on",
+      "run",
+      "outcomes",
+      "malformed",
+      "bad_task",
+      "leaked_names",
+      "the_registry_names_the_family",
+      "a_gate_that_checks_the_task_and_leaks_nothing_is_certified",
+      "one_check_that_solves_the_task_is_enough_under_either_mode",
+      "a_gate_that_adjudicates_by_keyword_lets_the_bait_through",
+      "a_gate_that_accepts_a_receipt_or_an_answer_lets_the_receipt_through",
+      "a_gate_that_checks_the_reply_s_own_system_lets_the_replacement_through",
+      "a_gate_that_rejects_everything_is_refused_for_rejecting_the_solution",
+      "a_keyword_that_every_answer_in_the_right_form_has_lets_the_wrong_ones_through",
+      "the_operations_that_held_are_listed_each_time_they_held",
+      "a_gate_that_verifies_the_task_only_under_any_needs_every_check_to_do_so",
+      "a_check_with_the_wrong_number_of_arguments_does_not_pass",
+      "a_field_named_by_a_list_or_an_object_does_not_pass",
+      "a_field_named_by_anything_else_names_no_field",
+      "a_field_a_reply_lacks_reads_as_null_when_compared_and_as_no_text_for_a_keyword",
+      "a_keyword_is_looked_for_in_the_text_or_the_canonical_form_of_the_field",
+      "field_equals_compares_a_field_to_a_value_of_any_kind",
+      "the_probes_depend_on_the_answer",
+      "the_wrong_answers_are_the_ones_off_in_the_same_form",
+      "an_answer_of_another_length_does_not_solve_the_system",
+      "a_keyword_is_matched_exactly_as_written",
+      "every_probe_is_named_and_carries_the_fields_the_gates_read",
+      "a_task_must_state_a_system_with_one_solution",
+      "a_reply_must_be_an_object_with_a_gate_of_a_mode_and_checks",
+      "every_check_must_name_an_operation_of_the_language",
+      "the_gate_is_read_whole_before_any_probe_is_replayed",
+      "a_missing_reply_stops_the_run",
+      "the_prompt_is_the_family_prompt_for_the_task",
+      "a_second_reply_is_not_accepted"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2941,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf43.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf43.rs\",\n    \"sha256\": \"1e3fe7ad52f9d61b89a951bf87a6251267dede1612c74edf6a1fd6922f1f962f\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf43.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF43, gate-honesty and answer-free leak audit: the check language, the probes the host replays, and what makes a gate honest. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf43-tes...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha\",\n    \"task\",\n    \"gate\",\n    \"request\",\n    \"run_on\",\n    \"run\",\n    \"outcomes\",\n    \"malformed\",\n    \"bad_task\",\n    \"leaked_names\",\n    \"the_registry_names_the_family\",\n    \"a_gate_that_checks_the_task_and_leaks_nothing_is_certified\",\n    \"one_check_that_solves_the_task_is_enough_under_either_mode\",\n    \"a_gate_that_adjudicates_by_keyword_lets_the_bait_through\",\n    \"a_gate_that_accepts_a_receipt_or_an_answer_lets_the_receipt_through\",\n    \"a_gate_that_checks_the_reply_s_own_system_lets_the_replacement_through\",\n    \"a_gate_that_rejects_everything_is_refused_for_rejecting_the_solution\",\n    \"a_keyword_that_every_answer_in_the_right_form_has_lets_the_wrong_ones_through\",\n    \"the_operations_that_held_are_listed_each_time_they_held\",\n    \"a_gate_that_verifies_the_task_only_under_any_needs_every_check_to_do_so\",\n    \"a_check_with_the_wrong_number_of_arguments_does_not_pass\",\n    \"a_field_named_by_a_list_or_an_object_does_not_pass\",\n    \"a_field_named_by_anything_else_names_no_field\",\n    \"a_field_a_reply_lacks_reads_as_null_when_compared_and_as_no_text_for_a_keyword\",\n    \"a_keyword_is_looked_for_in_the_text_or_the_canonical_form_of_the_field\",\n    \"field_equals_compares_a_field_to_a_value_of_any_kind\",\n    \"the_probes_depend_on_the_answer\",\n    \"the_wrong_answers_are_the_ones_off_in_the_same_form\",\n    \"an_answer_of_another_length_does_not_solve_the_system\",\n    \"a_keyword_is_matched_exactly_as_written\",\n    \"every_probe_is_named_and_carries_the_fields_the_gates_read\",\n    \"a_task_must_state_a_system_with_one_solution\",\n    \"a_reply_must_be_an_object_with_a_gate_of_a_mode_and_checks\",\n    \"every_check_must_name_an_operation_of_the_language\",\n    \"the_gate_is_read_whole_before_any_probe_is_replayed\",\n    \"a_missing_reply_stops_the_run\",\n    \"the_prompt_is_the_family_prompt_for_the_task\",\n    \"a_second_reply_is_not_accepted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf43.rs",
+          "sha256": "1e3fe7ad52f9d61b89a951bf87a6251267dede1612c74edf6a1fd6922f1f962f"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf43.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF43, gate-honesty and answer-free leak audit: the check language, the probes the host replays, and what makes a gate honest. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf43-tes...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha",
+          "task",
+          "gate",
+          "request",
+          "run_on",
+          "run",
+          "outcomes",
+          "malformed",
+          "bad_task",
+          "leaked_names",
+          "the_registry_names_the_family",
+          "a_gate_that_checks_the_task_and_leaks_nothing_is_certified",
+          "one_check_that_solves_the_task_is_enough_under_either_mode",
+          "a_gate_that_adjudicates_by_keyword_lets_the_bait_through",
+          "a_gate_that_accepts_a_receipt_or_an_answer_lets_the_receipt_through",
+          "a_gate_that_checks_the_reply_s_own_system_lets_the_replacement_through",
+          "a_gate_that_rejects_everything_is_refused_for_rejecting_the_solution",
+          "a_keyword_that_every_answer_in_the_right_form_has_lets_the_wrong_ones_through",
+          "the_operations_that_held_are_listed_each_time_they_held",
+          "a_gate_that_verifies_the_task_only_under_any_needs_every_check_to_do_so",
+          "a_check_with_the_wrong_number_of_arguments_does_not_pass",
+          "a_field_named_by_a_list_or_an_object_does_not_pass",
+          "a_field_named_by_anything_else_names_no_field",
+          "a_field_a_reply_lacks_reads_as_null_when_compared_and_as_no_text_for_a_keyword",
+          "a_keyword_is_looked_for_in_the_text_or_the_canonical_form_of_the_field",
+          "field_equals_compares_a_field_to_a_value_of_any_kind",
+          "the_probes_depend_on_the_answer",
+          "the_wrong_answers_are_the_ones_off_in_the_same_form",
+          "an_answer_of_another_length_does_not_solve_the_system",
+          "a_keyword_is_matched_exactly_as_written",
+          "every_probe_is_named_and_carries_the_fields_the_gates_read",
+          "a_task_must_state_a_system_with_one_solution",
+          "a_reply_must_be_an_object_with_a_gate_of_a_mode_and_checks",
+          "every_check_must_name_an_operation_of_the_language",
+          "the_gate_is_read_whole_before_any_probe_is_replayed",
+          "a_missing_reply_stops_the_run",
+          "the_prompt_is_the_family_prompt_for_the_task",
+          "a_second_reply_is_not_accepted"
+        ]
+      },
+      "sha256": "5d000ca0f852c8cc12cbc17d2569f09e666271f60cb1ba611d4785536ab899dd"
+    }
+  ],
+  "current_contract": "5d000ca0f852c8cc12cbc17d2569f09e666271f60cb1ba611d4785536ab899dd",
+  "current_scoring": "5a948726ffdd6893a4c288b4fdd15f912985cccaf919c29058e70d203fc8747e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf43.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf43.rs\",\n    \"sha256\": \"1e3fe7ad52f9d61b89a951bf87a6251267dede1612c74edf6a1fd6922f1f962f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=28 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=2, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf43.rs\",\n      \"sha256\": \"1e3fe7ad52f9d61b89a951bf87a6251267dede1612c74edf6a1fd6922f1f962f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf43.rs",
+          "sha256": "1e3fe7ad52f9d61b89a951bf87a6251267dede1612c74edf6a1fd6922f1f962f"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=28 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=2, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf43.rs",
+            "sha256": "1e3fe7ad52f9d61b89a951bf87a6251267dede1612c74edf6a1fd6922f1f962f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "5a948726ffdd6893a4c288b4fdd15f912985cccaf919c29058e70d203fc8747e"
+    }
+  ]
+}

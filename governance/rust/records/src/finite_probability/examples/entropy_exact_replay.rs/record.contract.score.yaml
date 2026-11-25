@@ -3,40 +3,24 @@
   "artifact": "code/rust/src/finite_probability/examples/entropy_exact_replay.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/examples/entropy_exact_replay.rs",
-      "sha256": "72b39329b7cd2bf3f8f72a94c0ad9e4b1a76d5ec19d24608b82d1d202d1dc2f4"
+      "sha256": "298178d4e49ac39506f231d0a40bbbb1f4fd8476f6f965cb4d9905de1eee5306"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/examples/entropy_exact_replay.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/finite_probability/examples/entropy_exact_replay.rs",
-        "sha256": "72b39329b7cd2bf3f8f72a94c0ad9e4b1a76d5ec19d24608b82d1d202d1dc2f4"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:source:src:finite_probability:examples:entropy_exact_replay",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Source module code/rust/src/finite_probability/examples/entropy_exact_replay.rs in crate engine_finite_probability.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "72b39329b7cd2bf3f8f72a94c0ad9e4b1a76d5ec19d24608b82d1d202d1dc2f4",
-    "subject": "code/rust/src/finite_probability/examples/entropy_exact_replay.rs"
+    "symbols": []
   },
   "contract_history": [
     {
@@ -114,10 +98,38 @@
         "subject": "code/rust/src/finite_probability/examples/entropy_exact_replay.rs"
       },
       "sha256": "78dc593fd12c7d13e7aae78cf37ec1be3e6af2ea03793ac2d36233b60c428f77"
+    },
+    {
+      "bytes": 985,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/entropy_exact_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/entropy_exact_replay.rs\",\n    \"sha256\": \"298178d4e49ac39506f231d0a40bbbb1f4fd8476f6f965cb4d9905de1eee5306\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/examples/entropy_exact_replay.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:examples:entropy_exact_replay\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/finite_probability/examples/entropy_exact_replay.rs in crate engine_finite_probability.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/entropy_exact_replay.rs",
+          "sha256": "298178d4e49ac39506f231d0a40bbbb1f4fd8476f6f965cb4d9905de1eee5306"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/examples/entropy_exact_replay.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:examples:entropy_exact_replay",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/finite_probability/examples/entropy_exact_replay.rs in crate engine_finite_probability.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "fd84dc377af9b46b032fa346088f89936860ed0d26943c76425e54e39bd799e9"
     }
   ],
-  "current_contract": "78dc593fd12c7d13e7aae78cf37ec1be3e6af2ea03793ac2d36233b60c428f77",
-  "current_scoring": "10ccfc76a88a15f7cc14e29318da5a3011828226192420fe68a659e6a8ee4723",
+  "current_contract": "fd84dc377af9b46b032fa346088f89936860ed0d26943c76425e54e39bd799e9",
+  "current_scoring": "e453033a198571d858554bde4e7f341bd023bc43a008afde9d2a2620133f45b3",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/examples/entropy_exact_replay.rs.contract.yaml": "a5ca5cfc3dd58e665076b266e4d3a28a8158dabf1b99b83cd099b8fc936de672",
@@ -335,6 +347,58 @@
         "score_token": null
       },
       "sha256": "10ccfc76a88a15f7cc14e29318da5a3011828226192420fe68a659e6a8ee4723"
+    },
+    {
+      "bytes": 1460,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/entropy_exact_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/entropy_exact_replay.rs\",\n    \"sha256\": \"298178d4e49ac39506f231d0a40bbbb1f4fd8476f6f965cb4d9905de1eee5306\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=5, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=14, max_nesting=3 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Standard Rust helper/module (nloc=50, methods=2).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 14,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 50,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/entropy_exact_replay.rs",
+          "sha256": "298178d4e49ac39506f231d0a40bbbb1f4fd8476f6f965cb4d9905de1eee5306"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Reachable production path contains prod_unwrap_count=5, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=14, max_nesting=3 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Standard Rust helper/module (nloc=50, methods=2).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 14,
+          "file_max_ccn": 8,
+          "file_nloc": 50,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "sha256": "e453033a198571d858554bde4e7f341bd023bc43a008afde9d2a2620133f45b3"
     }
   ]
 }

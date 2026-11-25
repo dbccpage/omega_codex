@@ -1,0 +1,542 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean",
+      "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:FiniteQcdColorWilsonLoops",
+    "symbols": [
+      "casimirFund",
+      "casimirAdj",
+      "channelSinglet",
+      "channelOctet",
+      "channelSextet",
+      "channelAntitriplet",
+      "su3_color_casimir_and_fierz_channel_identities",
+      "wilsonArea",
+      "wilsonPerim",
+      "wilson_plaquette_creutz_ratio_area_vs_perimeter_and_3x3_betti",
+      "qcdBeta0",
+      "qcdBeta1",
+      "qcd_beta0_asymptotic_freedom_window_and_beta1_banks_zaks",
+      "naiveDiracDoublerCount",
+      "naive_lattice_dirac_doubling_obstruction_and_wilson_lift",
+      "nonabelian_su3_klein_four_gribov_copies_and_spanning_tree_gauge",
+      "ArtifactArithmeticKind",
+      "authorizesFiniteStatement",
+      "exact_rational_certificate_vs_float_benchmark_epistemic_separation_fence",
+      "ContinuumConfinementStatus",
+      "evaluateFiniteWilsonBeta0ConfinementRelation",
+      "finite_wilson_beta0_control_not_continuum_confinement_fence",
+      "DiracDoublingStatus",
+      "repoDiracDoublingPolicy",
+      "lattice_dirac_doubling_recorded_as_explicit_obstruction_fence",
+      "F002ContinuumQcdStatus",
+      "f002ContinuumQcdStatus",
+      "f002_continuum_qcd_remains_open_interface_fence",
+      "Tfq0011ScopeLedger",
+      "tfq0011RepoLedger",
+      "tfq0011_finite_qcd_shadow_scope_ledger_fence"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/FiniteQcdColorWilsonLoops.lean at sha256 8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean",
+        "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1689,
+      "original_paths": [
+        "#merge-tfq-0011-registration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignTfq0011FiniteQcd.lean\",\n    \"sha256\": \"06a4d41d42e28da3886868943ab03ad5f3098f97a117c48d1c11a3b5c60c02ec\"\n  },\n  \"boundaries\": [\n    \"Scope restricted to the declared finite algebraic and combinatorial counterparts for TFQ-0011; continuum or unbuilt obligations remain fenced.\"\n  ],\n  \"contract_id\": \"merge-tfq-0011-registration\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-0011_lean_replay.json\",\n      \"sha256\": \"ba8764570b48245ed08f30fcc24d67aa62f73c64491fa36573b8a39a836233cb\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0011_lean_mutation.json\",\n      \"sha256\": \"5bf5f1a189db6964dc199a7a71ab0945d4e41d4d1869f83c315ba31c39eb6ce0\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0011_independent.json\",\n      \"sha256\": \"276489090f15ba77a7f36e362895f009adff7779117d01885eca05d4f5a07085\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_campaign-tfq-0011-precommit.md\",\n      \"sha256\": \"43114835dd697353dd6deb01e441d662f5258b4cfbaa11cf12b1a2b89dacbd4a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"All exported theorems in CampaignTfq0011FiniteQcd compile under Lean 4 without sorry or custom axioms.\",\n    \"6/6 semantic mutations in CampaignTfq0011FiniteQcd are killed by Lake and paired with independent Python verification for TFQ-0011.\"\n  ],\n  \"purpose\": \"Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0011 (CampaignTfq0011FiniteQcd).\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignTfq0011FiniteQcd.lean",
+          "sha256": "06a4d41d42e28da3886868943ab03ad5f3098f97a117c48d1c11a3b5c60c02ec"
+        },
+        "boundaries": [
+          "Scope restricted to the declared finite algebraic and combinatorial counterparts for TFQ-0011; continuum or unbuilt obligations remain fenced."
+        ],
+        "contract_id": "merge-tfq-0011-registration",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_tfq-0011_lean_replay.json",
+            "sha256": "ba8764570b48245ed08f30fcc24d67aa62f73c64491fa36573b8a39a836233cb"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0011_lean_mutation.json",
+            "sha256": "5bf5f1a189db6964dc199a7a71ab0945d4e41d4d1869f83c315ba31c39eb6ce0"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0011_independent.json",
+            "sha256": "276489090f15ba77a7f36e362895f009adff7779117d01885eca05d4f5a07085"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_campaign-tfq-0011-precommit.md",
+            "sha256": "43114835dd697353dd6deb01e441d662f5258b4cfbaa11cf12b1a2b89dacbd4a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "owned_invariants": [
+          "All exported theorems in CampaignTfq0011FiniteQcd compile under Lean 4 without sorry or custom axioms.",
+          "6/6 semantic mutations in CampaignTfq0011FiniteQcd are killed by Lake and paired with independent Python verification for TFQ-0011."
+        ],
+        "purpose": "Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0011 (CampaignTfq0011FiniteQcd).",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "bbf3848c7279dd9f1538264737a15f952f553308655298ad69a8dccf21897cca"
+    },
+    {
+      "bytes": 1693,
+      "original_paths": [
+        "lean4/FiniteQcdColorWilsonLoops.contract.score.yaml#merge-tfq-0011-registration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/FiniteQcdColorWilsonLoops.lean\",\n    \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\"\n  },\n  \"boundaries\": [\n    \"Scope restricted to the declared finite algebraic and combinatorial counterparts for TFQ-0011; continuum or unbuilt obligations remain fenced.\"\n  ],\n  \"contract_id\": \"merge-tfq-0011-registration\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-0011_lean_replay.json\",\n      \"sha256\": \"14d4438a2102dc459516f27d51b12e419180c21c9a19630075ead013514c0c36\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0011_lean_mutation.json\",\n      \"sha256\": \"f6664ab789e5d9e206357cff1488e18c9abbbae420db91b1936848986b4bd106\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0011_independent.json\",\n      \"sha256\": \"276489090f15ba77a7f36e362895f009adff7779117d01885eca05d4f5a07085\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_campaign-tfq-0011-precommit.md\",\n      \"sha256\": \"43114835dd697353dd6deb01e441d662f5258b4cfbaa11cf12b1a2b89dacbd4a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"All exported theorems in FiniteQcdColorWilsonLoops compile under Lean 4 without sorry or custom axioms.\",\n    \"6/6 semantic mutations in FiniteQcdColorWilsonLoops are killed by Lake and paired with independent Python verification for TFQ-0011.\"\n  ],\n  \"purpose\": \"Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0011 (FiniteQcdColorWilsonLoops).\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/FiniteQcdColorWilsonLoops.lean",
+          "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c"
+        },
+        "boundaries": [
+          "Scope restricted to the declared finite algebraic and combinatorial counterparts for TFQ-0011; continuum or unbuilt obligations remain fenced."
+        ],
+        "contract_id": "merge-tfq-0011-registration",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_tfq-0011_lean_replay.json",
+            "sha256": "14d4438a2102dc459516f27d51b12e419180c21c9a19630075ead013514c0c36"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0011_lean_mutation.json",
+            "sha256": "f6664ab789e5d9e206357cff1488e18c9abbbae420db91b1936848986b4bd106"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0011_independent.json",
+            "sha256": "276489090f15ba77a7f36e362895f009adff7779117d01885eca05d4f5a07085"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_campaign-tfq-0011-precommit.md",
+            "sha256": "43114835dd697353dd6deb01e441d662f5258b4cfbaa11cf12b1a2b89dacbd4a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "owned_invariants": [
+          "All exported theorems in FiniteQcdColorWilsonLoops compile under Lean 4 without sorry or custom axioms.",
+          "6/6 semantic mutations in FiniteQcdColorWilsonLoops are killed by Lake and paired with independent Python verification for TFQ-0011."
+        ],
+        "purpose": "Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0011 (FiniteQcdColorWilsonLoops).",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "93a922bcd85d8c44673947c36002dc0daa1ac9d5be5b6abaf0fd1930cd1f7fef"
+    },
+    {
+      "sha256": "ff3f7189a5d0fb2088dde959e27662ff38f3ecc2ef9c059491e040108a729504",
+      "bytes": 1951,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/FiniteQcdColorWilsonLoops.lean",
+          "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/FiniteQcdColorWilsonLoops",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "casimirFund",
+          "casimirAdj",
+          "channelSinglet",
+          "channelOctet",
+          "channelSextet",
+          "channelAntitriplet",
+          "su3_color_casimir_and_fierz_channel_identities",
+          "wilsonArea",
+          "wilsonPerim",
+          "wilson_plaquette_creutz_ratio_area_vs_perimeter_and_3x3_betti",
+          "qcdBeta0",
+          "qcdBeta1",
+          "qcd_beta0_asymptotic_freedom_window_and_beta1_banks_zaks",
+          "naiveDiracDoublerCount",
+          "naive_lattice_dirac_doubling_obstruction_and_wilson_lift",
+          "nonabelian_su3_klein_four_gribov_copies_and_spanning_tree_gauge",
+          "ArtifactArithmeticKind",
+          "authorizesFiniteStatement",
+          "exact_rational_certificate_vs_float_benchmark_epistemic_separation_fence",
+          "ContinuumConfinementStatus",
+          "evaluateFiniteWilsonBeta0ConfinementRelation",
+          "finite_wilson_beta0_control_not_continuum_confinement_fence",
+          "DiracDoublingStatus",
+          "repoDiracDoublingPolicy",
+          "lattice_dirac_doubling_recorded_as_explicit_obstruction_fence",
+          "F002ContinuumQcdStatus",
+          "f002ContinuumQcdStatus",
+          "f002_continuum_qcd_remains_open_interface_fence",
+          "Tfq0011ScopeLedger",
+          "tfq0011RepoLedger",
+          "tfq0011_finite_qcd_shadow_scope_ledger_fence"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/FiniteQcdColorWilsonLoops.lean\",\n    \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/FiniteQcdColorWilsonLoops\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"casimirFund\",\n    \"casimirAdj\",\n    \"channelSinglet\",\n    \"channelOctet\",\n    \"channelSextet\",\n    \"channelAntitriplet\",\n    \"su3_color_casimir_and_fierz_channel_identities\",\n    \"wilsonArea\",\n    \"wilsonPerim\",\n    \"wilson_plaquette_creutz_ratio_area_vs_perimeter_and_3x3_betti\",\n    \"qcdBeta0\",\n    \"qcdBeta1\",\n    \"qcd_beta0_asymptotic_freedom_window_and_beta1_banks_zaks\",\n    \"naiveDiracDoublerCount\",\n    \"naive_lattice_dirac_doubling_obstruction_and_wilson_lift\",\n    \"nonabelian_su3_klein_four_gribov_copies_and_spanning_tree_gauge\",\n    \"ArtifactArithmeticKind\",\n    \"authorizesFiniteStatement\",\n    \"exact_rational_certificate_vs_float_benchmark_epistemic_separation_fence\",\n    \"ContinuumConfinementStatus\",\n    \"evaluateFiniteWilsonBeta0ConfinementRelation\",\n    \"finite_wilson_beta0_control_not_continuum_confinement_fence\",\n    \"DiracDoublingStatus\",\n    \"repoDiracDoublingPolicy\",\n    \"lattice_dirac_doubling_recorded_as_explicit_obstruction_fence\",\n    \"F002ContinuumQcdStatus\",\n    \"f002ContinuumQcdStatus\",\n    \"f002_continuum_qcd_remains_open_interface_fence\",\n    \"Tfq0011ScopeLedger\",\n    \"tfq0011RepoLedger\",\n    \"tfq0011_finite_qcd_shadow_scope_ledger_fence\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/FiniteQcdColorWilsonLoops.lean"
+      ]
+    },
+    {
+      "sha256": "a62eb940563e5fa774119663887edafa9ab3e81404c6ec0c273486aa6fb096f6",
+      "bytes": 2263,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean",
+          "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:FiniteQcdColorWilsonLoops",
+        "symbols": [
+          "casimirFund",
+          "casimirAdj",
+          "channelSinglet",
+          "channelOctet",
+          "channelSextet",
+          "channelAntitriplet",
+          "su3_color_casimir_and_fierz_channel_identities",
+          "wilsonArea",
+          "wilsonPerim",
+          "wilson_plaquette_creutz_ratio_area_vs_perimeter_and_3x3_betti",
+          "qcdBeta0",
+          "qcdBeta1",
+          "qcd_beta0_asymptotic_freedom_window_and_beta1_banks_zaks",
+          "naiveDiracDoublerCount",
+          "naive_lattice_dirac_doubling_obstruction_and_wilson_lift",
+          "nonabelian_su3_klein_four_gribov_copies_and_spanning_tree_gauge",
+          "ArtifactArithmeticKind",
+          "authorizesFiniteStatement",
+          "exact_rational_certificate_vs_float_benchmark_epistemic_separation_fence",
+          "ContinuumConfinementStatus",
+          "evaluateFiniteWilsonBeta0ConfinementRelation",
+          "finite_wilson_beta0_control_not_continuum_confinement_fence",
+          "DiracDoublingStatus",
+          "repoDiracDoublingPolicy",
+          "lattice_dirac_doubling_recorded_as_explicit_obstruction_fence",
+          "F002ContinuumQcdStatus",
+          "f002ContinuumQcdStatus",
+          "f002_continuum_qcd_remains_open_interface_fence",
+          "Tfq0011ScopeLedger",
+          "tfq0011RepoLedger",
+          "tfq0011_finite_qcd_shadow_scope_ledger_fence"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/FiniteQcdColorWilsonLoops.lean at sha256 8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean",
+            "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/FiniteQcdColorWilsonLoops.lean\",\n    \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:FiniteQcdColorWilsonLoops\",\n  \"symbols\": [\n    \"casimirFund\",\n    \"casimirAdj\",\n    \"channelSinglet\",\n    \"channelOctet\",\n    \"channelSextet\",\n    \"channelAntitriplet\",\n    \"su3_color_casimir_and_fierz_channel_identities\",\n    \"wilsonArea\",\n    \"wilsonPerim\",\n    \"wilson_plaquette_creutz_ratio_area_vs_perimeter_and_3x3_betti\",\n    \"qcdBeta0\",\n    \"qcdBeta1\",\n    \"qcd_beta0_asymptotic_freedom_window_and_beta1_banks_zaks\",\n    \"naiveDiracDoublerCount\",\n    \"naive_lattice_dirac_doubling_obstruction_and_wilson_lift\",\n    \"nonabelian_su3_klein_four_gribov_copies_and_spanning_tree_gauge\",\n    \"ArtifactArithmeticKind\",\n    \"authorizesFiniteStatement\",\n    \"exact_rational_certificate_vs_float_benchmark_epistemic_separation_fence\",\n    \"ContinuumConfinementStatus\",\n    \"evaluateFiniteWilsonBeta0ConfinementRelation\",\n    \"finite_wilson_beta0_control_not_continuum_confinement_fence\",\n    \"DiracDoublingStatus\",\n    \"repoDiracDoublingPolicy\",\n    \"lattice_dirac_doubling_recorded_as_explicit_obstruction_fence\",\n    \"F002ContinuumQcdStatus\",\n    \"f002ContinuumQcdStatus\",\n    \"f002_continuum_qcd_remains_open_interface_fence\",\n    \"Tfq0011ScopeLedger\",\n    \"tfq0011RepoLedger\",\n    \"tfq0011_finite_qcd_shadow_scope_ledger_fence\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/FiniteQcdColorWilsonLoops.lean at sha256 8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/FiniteQcdColorWilsonLoops.lean\",\n      \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean"
+      ]
+    }
+  ],
+  "current_contract": "a62eb940563e5fa774119663887edafa9ab3e81404c6ec0c273486aa6fb096f6",
+  "current_scoring": "7c374776278a08eeddf3a6b5bcdf346236ea31cc2e6ef8d03a8b2864da012aa5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "#merge-tfq-0011-registration": "bbf3848c7279dd9f1538264737a15f952f553308655298ad69a8dccf21897cca",
+    "#merge-tfq-0011-scoring": "4e9421680d4f604437f2779c10bfb865267e17c1466a5ccfd4c4703e50c784f7"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2687,
+      "original_paths": [
+        "#merge-tfq-0011-scoring"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignTfq0011FiniteQcd.lean\",\n    \"sha256\": \"06a4d41d42e28da3886868943ab03ad5f3098f97a117c48d1c11a3b5c60c02ec\"\n  },\n  \"assessment_id\": \"merge-tfq-0011-registration\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"The recorded identities, the ulp-absorption mismatch, the binary64 split, and the 11-simplex counts are the stated bounds. An 11D supergravity triangulation stays open.\",\n    \"G2\": \"The existing replay receipt records a passing build of CampaignTfq0011FiniteQcd. This merge did not run a new Lake build.\",\n    \"G3\": \"The finite fences stay separate from an 11D supergravity triangulation and from a continuum limit.\",\n    \"G4\": \"The recorded mutation receipt is 6 of 6. The Nat monotonicity loop, the duplicated addition-associativity product, the 2n!=1 loop, the 11-2==9 literal, and the r+(-r)==0 loops were removed from the independent checker, and that checker was rerun at this merge.\",\n    \"G5\": \"Adds the non-default CampaignTfq0011FiniteQcd registration. This merge did not run a new Lake build.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-24T15:03:26.714841+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-0011_lean_replay.json\",\n      \"sha256\": \"ba8764570b48245ed08f30fcc24d67aa62f73c64491fa36573b8a39a836233cb\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0011_lean_mutation.json\",\n      \"sha256\": \"5bf5f1a189db6964dc199a7a71ab0945d4e41d4d1869f83c315ba31c39eb6ce0\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0011_independent.json\",\n      \"sha256\": \"276489090f15ba77a7f36e362895f009adff7779117d01885eca05d4f5a07085\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_campaign-tfq-0011-precommit.md\",\n      \"sha256\": \"43114835dd697353dd6deb01e441d662f5258b4cfbaa11cf12b1a2b89dacbd4a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0011 in CampaignTfq0011FiniteQcd.\",\n  \"open_higher_grade_findings\": [\n    \"Full open/continuum obligations beyond the finite scope of TFQ-0011 remain fenced.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignTfq0011FiniteQcd.lean",
+          "sha256": "06a4d41d42e28da3886868943ab03ad5f3098f97a117c48d1c11a3b5c60c02ec"
+        },
+        "assessment_id": "merge-tfq-0011-registration",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "The recorded identities, the ulp-absorption mismatch, the binary64 split, and the 11-simplex counts are the stated bounds. An 11D supergravity triangulation stays open.",
+          "G2": "The existing replay receipt records a passing build of CampaignTfq0011FiniteQcd. This merge did not run a new Lake build.",
+          "G3": "The finite fences stay separate from an 11D supergravity triangulation and from a continuum limit.",
+          "G4": "The recorded mutation receipt is 6 of 6. The Nat monotonicity loop, the duplicated addition-associativity product, the 2n!=1 loop, the 11-2==9 literal, and the r+(-r)==0 loops were removed from the independent checker, and that checker was rerun at this merge.",
+          "G5": "Adds the non-default CampaignTfq0011FiniteQcd registration. This merge did not run a new Lake build."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-24T15:03:26.714841+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_tfq-0011_lean_replay.json",
+            "sha256": "ba8764570b48245ed08f30fcc24d67aa62f73c64491fa36573b8a39a836233cb"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0011_lean_mutation.json",
+            "sha256": "5bf5f1a189db6964dc199a7a71ab0945d4e41d4d1869f83c315ba31c39eb6ce0"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0011_independent.json",
+            "sha256": "276489090f15ba77a7f36e362895f009adff7779117d01885eca05d4f5a07085"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_campaign-tfq-0011-precommit.md",
+            "sha256": "43114835dd697353dd6deb01e441d662f5258b4cfbaa11cf12b1a2b89dacbd4a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0011 in CampaignTfq0011FiniteQcd.",
+        "open_higher_grade_findings": [
+          "Full open/continuum obligations beyond the finite scope of TFQ-0011 remain fenced."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "4e9421680d4f604437f2779c10bfb865267e17c1466a5ccfd4c4703e50c784f7"
+    },
+    {
+      "bytes": 3128,
+      "original_paths": [
+        "lean4/FiniteQcdColorWilsonLoops.contract.score.yaml#merge-tfq-0011-registration"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/FiniteQcdColorWilsonLoops.lean\",\n    \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\"\n  },\n  \"assessment_id\": \"merge-tfq-0011-registration\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"The recorded identities, the ulp-absorption mismatch, the binary64 split, and the 11-simplex counts are the stated bounds. An 11D supergravity triangulation stays open.\",\n    \"G2\": \"The existing replay receipt records a passing build of FiniteQcdColorWilsonLoops. This merge did not run a new Lake build.\",\n    \"G3\": \"The finite fences stay separate from an 11D supergravity triangulation and from a continuum limit.\",\n    \"G4\": \"The recorded mutation receipt is 6 of 6. The Nat monotonicity loop, the duplicated addition-associativity product, the 2n!=1 loop, the 11-2==9 literal, and the r+(-r)==0 loops were removed from the independent checker, and that checker was rerun at this merge.\",\n    \"G5\": \"Adds the non-default FiniteQcdColorWilsonLoops registration. This merge did not run a new Lake build.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-24T15:03:26.714841+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_tfq-0011_lean_replay.json\",\n      \"sha256\": \"14d4438a2102dc459516f27d51b12e419180c21c9a19630075ead013514c0c36\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0011_lean_mutation.json\",\n      \"sha256\": \"f6664ab789e5d9e206357cff1488e18c9abbbae420db91b1936848986b4bd106\"\n    },\n    {\n      \"path\": \"dag/research/campaign_tfq-0011_independent.json\",\n      \"sha256\": \"276489090f15ba77a7f36e362895f009adff7779117d01885eca05d4f5a07085\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_campaign-tfq-0011-precommit.md\",\n      \"sha256\": \"43114835dd697353dd6deb01e441d662f5258b4cfbaa11cf12b1a2b89dacbd4a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0011 in FiniteQcdColorWilsonLoops.\",\n  \"open_higher_grade_findings\": [\n    \"Full open/continuum obligations beyond the finite scope of TFQ-0011 remain fenced.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/CampaignTfq0011FiniteQcd.lean\",\n    \"from_sha256\": \"06a4d41d42e28da3886868943ab03ad5f3098f97a117c48d1c11a3b5c60c02ec\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/FiniteQcdColorWilsonLoops.lean",
+          "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c"
+        },
+        "assessment_id": "merge-tfq-0011-registration",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "The recorded identities, the ulp-absorption mismatch, the binary64 split, and the 11-simplex counts are the stated bounds. An 11D supergravity triangulation stays open.",
+          "G2": "The existing replay receipt records a passing build of FiniteQcdColorWilsonLoops. This merge did not run a new Lake build.",
+          "G3": "The finite fences stay separate from an 11D supergravity triangulation and from a continuum limit.",
+          "G4": "The recorded mutation receipt is 6 of 6. The Nat monotonicity loop, the duplicated addition-associativity product, the 2n!=1 loop, the 11-2==9 literal, and the r+(-r)==0 loops were removed from the independent checker, and that checker was rerun at this merge.",
+          "G5": "Adds the non-default FiniteQcdColorWilsonLoops registration. This merge did not run a new Lake build."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-24T15:03:26.714841+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_tfq-0011_lean_replay.json",
+            "sha256": "14d4438a2102dc459516f27d51b12e419180c21c9a19630075ead013514c0c36"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0011_lean_mutation.json",
+            "sha256": "f6664ab789e5d9e206357cff1488e18c9abbbae420db91b1936848986b4bd106"
+          },
+          {
+            "path": "dag/research/campaign_tfq-0011_independent.json",
+            "sha256": "276489090f15ba77a7f36e362895f009adff7779117d01885eca05d4f5a07085"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_campaign-tfq-0011-precommit.md",
+            "sha256": "43114835dd697353dd6deb01e441d662f5258b4cfbaa11cf12b1a2b89dacbd4a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Recorded finite counterparts, exact algebraic identities, and scope fences for TFQ-0011 in FiniteQcdColorWilsonLoops.",
+        "open_higher_grade_findings": [
+          "Full open/continuum obligations beyond the finite scope of TFQ-0011 remain fenced."
+        ],
+        "profile": "Symbolic/Formal",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/CampaignTfq0011FiniteQcd.lean",
+          "from_sha256": "06a4d41d42e28da3886868943ab03ad5f3098f97a117c48d1c11a3b5c60c02ec",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "1dbde2947b7d04871c47181af7616f0a0e798fff01a64258ceb70e2949dc38b6"
+    },
+    {
+      "sha256": "c4d8bcf933e525071c4f2922f1224316f3b109e755f7c72801431cf53111cc7f",
+      "bytes": 1003,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/FiniteQcdColorWilsonLoops.lean",
+          "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/FiniteQcdColorWilsonLoops.lean",
+            "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 255,
+          "size_bytes": 12954,
+          "sorry_count": 0,
+          "theorem_count": 10
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/FiniteQcdColorWilsonLoops.lean\",\n    \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/FiniteQcdColorWilsonLoops.lean\",\n      \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 255,\n    \"size_bytes\": 12954,\n    \"sorry_count\": 0,\n    \"theorem_count\": 10\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/FiniteQcdColorWilsonLoops.lean"
+      ]
+    },
+    {
+      "sha256": "7c374776278a08eeddf3a6b5bcdf346236ea31cc2e6ef8d03a8b2864da012aa5",
+      "bytes": 1167,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean",
+          "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 255,
+          "size_bytes": 12954,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 31
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean",
+            "sha256": "8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/FiniteQcdColorWilsonLoops.lean\",\n    \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 255,\n    \"size_bytes\": 12954,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 31\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/FiniteQcdColorWilsonLoops.lean\",\n      \"sha256\": \"8fd2e561e6663909bb23b374d530cea436ce3522c7166b14804d07fe490cd75c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/FiniteQcdColorWilsonLoops.lean"
+      ]
+    }
+  ]
+}

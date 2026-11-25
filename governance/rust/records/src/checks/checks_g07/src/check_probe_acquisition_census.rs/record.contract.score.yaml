@@ -1,0 +1,186 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs",
+      "sha256": "0109309cf9b68274ca38336d124f959d07d02d3ba159184e5d709fe069956dea"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Finite computation: worst-case equality-probe cost of acquiring a partition, for the family of all partitions, the family \"exactly N classes\" and the family \"at most N classes\". Port of the former `scripts/check_probe_acquisition_census.py`",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LABEL",
+      "BOUND_PATH1",
+      "BOUND_PATH2",
+      "BOUND",
+      "Partition",
+      "Pair",
+      "Transcript",
+      "partitions",
+      "pairs_of",
+      "class_count",
+      "FamKey",
+      "families",
+      "family",
+      "promised_count",
+      "value_masks",
+      "consistent_members",
+      "value_transcripts",
+      "acquires",
+      "complete_table",
+      "verify_unacquired_witness",
+      "short_table_case",
+      "adversary_pair_for_order",
+      "Census",
+      "census",
+      "negative_cases",
+      "Expected",
+      "expected",
+      "Mismatch",
+      "Report",
+      "run_checks"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1752,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs\",\n    \"sha256\": \"0109309cf9b68274ca38336d124f959d07d02d3ba159184e5d709fe069956dea\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Finite computation: worst-case equality-probe cost of acquiring a partition, for the family of all partitions, the family \\\"exactly N classes\\\" and the family \\\"at most N classes\\\". Port of the former `scripts/check_probe_acquisition_census.py`\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LABEL\",\n    \"BOUND_PATH1\",\n    \"BOUND_PATH2\",\n    \"BOUND\",\n    \"Partition\",\n    \"Pair\",\n    \"Transcript\",\n    \"partitions\",\n    \"pairs_of\",\n    \"class_count\",\n    \"FamKey\",\n    \"families\",\n    \"family\",\n    \"promised_count\",\n    \"value_masks\",\n    \"consistent_members\",\n    \"value_transcripts\",\n    \"acquires\",\n    \"complete_table\",\n    \"verify_unacquired_witness\",\n    \"short_table_case\",\n    \"adversary_pair_for_order\",\n    \"Census\",\n    \"census\",\n    \"negative_cases\",\n    \"Expected\",\n    \"expected\",\n    \"Mismatch\",\n    \"Report\",\n    \"run_checks\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs",
+          "sha256": "0109309cf9b68274ca38336d124f959d07d02d3ba159184e5d709fe069956dea"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Finite computation: worst-case equality-probe cost of acquiring a partition, for the family of all partitions, the family \"exactly N classes\" and the family \"at most N classes\". Port of the former `scripts/check_probe_acquisition_census.py`",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LABEL",
+          "BOUND_PATH1",
+          "BOUND_PATH2",
+          "BOUND",
+          "Partition",
+          "Pair",
+          "Transcript",
+          "partitions",
+          "pairs_of",
+          "class_count",
+          "FamKey",
+          "families",
+          "family",
+          "promised_count",
+          "value_masks",
+          "consistent_members",
+          "value_transcripts",
+          "acquires",
+          "complete_table",
+          "verify_unacquired_witness",
+          "short_table_case",
+          "adversary_pair_for_order",
+          "Census",
+          "census",
+          "negative_cases",
+          "Expected",
+          "expected",
+          "Mismatch",
+          "Report",
+          "run_checks"
+        ]
+      },
+      "sha256": "ec69a7bb52ba1f0ec12b7e520095e480efc2a5582d1d4f3bce5e07d893ceeaba"
+    }
+  ],
+  "current_contract": "ec69a7bb52ba1f0ec12b7e520095e480efc2a5582d1d4f3bce5e07d893ceeaba",
+  "current_scoring": "70c30b8f54258852209fc42cd418ad72dfb7b5b8c83db96cd0270d462ace75b2",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1693,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs\",\n    \"sha256\": \"0109309cf9b68274ca38336d124f959d07d02d3ba159184e5d709fe069956dea\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=0, attributed_external_tests=11; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=18, cognitive_upper_bound=109, max_nesting=4\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs\",\n      \"sha256\": \"0109309cf9b68274ca38336d124f959d07d02d3ba159184e5d709fe069956dea\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_check_probe_acquisition_census.rs\",\n      \"sha256\": \"eeb6554fabcc0ca2559c6c3f29a5a0f2aa23678ebfe87c6ab35f53cce79a1b7a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 109,\n    \"file_max_ccn\": 18,\n    \"file_nloc\": 561,\n    \"max_nesting\": 4,\n    \"tests_attributed_external\": 11,\n    \"tests_own\": 0,\n    \"tests_total\": 11\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs",
+          "sha256": "0109309cf9b68274ca38336d124f959d07d02d3ba159184e5d709fe069956dea"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=0, attributed_external_tests=11; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=18, cognitive_upper_bound=109, max_nesting=4"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs",
+            "sha256": "0109309cf9b68274ca38336d124f959d07d02d3ba159184e5d709fe069956dea"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_check_probe_acquisition_census.rs",
+            "sha256": "eeb6554fabcc0ca2559c6c3f29a5a0f2aa23678ebfe87c6ab35f53cce79a1b7a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 109,
+          "file_max_ccn": 18,
+          "file_nloc": 561,
+          "max_nesting": 4,
+          "tests_attributed_external": 11,
+          "tests_own": 0,
+          "tests_total": 11
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "70c30b8f54258852209fc42cd418ad72dfb7b5b8c83db96cd0270d462ace75b2"
+    }
+  ]
+}

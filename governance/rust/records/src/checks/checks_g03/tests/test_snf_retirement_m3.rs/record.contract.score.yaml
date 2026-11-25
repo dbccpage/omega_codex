@@ -1,0 +1,176 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+      "sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Milestone m3: derivation contracts from the pinned source yaml. One test function per owed id. A test fails when the receipt hash or the obligation text does not match that yaml.",
+    "role": "test or verification harness",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "blob",
+      "nodes_for",
+      "check_obl",
+      "test_owe_7100_aonf_two_rule",
+      "test_owe_7101_aonf_proposal",
+      "test_owe_7102_aonf_extension",
+      "test_owe_7103_aonf_refusal",
+      "test_owe_7104_aonf_station",
+      "test_owe_7105_apnf_equivalence",
+      "test_owe_7106_apnf_exhaustion",
+      "test_owe_7107_obnf_collision",
+      "test_owe_7108_obnf_irreflexivity",
+      "test_owe_7109_pdnf_distinctness",
+      "test_owe_7110_pdnf_subsingleton",
+      "test_owe_7111_pdnf_two_element",
+      "test_owe_7112_pdnf_horn",
+      "test_owe_7113_pdnf_initiality",
+      "test_owe_7114_pdnf_witness_types",
+      "test_owe_7115_rpnf_replay",
+      "test_owe_7116_rpnf_presentation",
+      "test_owe_7117_rpnf_reading",
+      "test_owe_7118_scnf_separation",
+      "test_owe_7119_scnf_tied",
+      "test_owe_7120_scnf_lexicographic",
+      "test_owe_7121_scnf_declared",
+      "test_owe_7122_sernf_retraction",
+      "test_m3_receipts_without_open_obligation"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2042,
+      "original_paths": [
+        "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs\",\n    \"sha256\": \"dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Milestone m3: derivation contracts from the pinned source yaml. One test function per owed id. A test fails when the receipt hash or the obligation text does not match that yaml.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"blob\",\n    \"nodes_for\",\n    \"check_obl\",\n    \"test_owe_7100_aonf_two_rule\",\n    \"test_owe_7101_aonf_proposal\",\n    \"test_owe_7102_aonf_extension\",\n    \"test_owe_7103_aonf_refusal\",\n    \"test_owe_7104_aonf_station\",\n    \"test_owe_7105_apnf_equivalence\",\n    \"test_owe_7106_apnf_exhaustion\",\n    \"test_owe_7107_obnf_collision\",\n    \"test_owe_7108_obnf_irreflexivity\",\n    \"test_owe_7109_pdnf_distinctness\",\n    \"test_owe_7110_pdnf_subsingleton\",\n    \"test_owe_7111_pdnf_two_element\",\n    \"test_owe_7112_pdnf_horn\",\n    \"test_owe_7113_pdnf_initiality\",\n    \"test_owe_7114_pdnf_witness_types\",\n    \"test_owe_7115_rpnf_replay\",\n    \"test_owe_7116_rpnf_presentation\",\n    \"test_owe_7117_rpnf_reading\",\n    \"test_owe_7118_scnf_separation\",\n    \"test_owe_7119_scnf_tied\",\n    \"test_owe_7120_scnf_lexicographic\",\n    \"test_owe_7121_scnf_declared\",\n    \"test_owe_7122_sernf_retraction\",\n    \"test_m3_receipts_without_open_obligation\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+          "sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Milestone m3: derivation contracts from the pinned source yaml. One test function per owed id. A test fails when the receipt hash or the obligation text does not match that yaml.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "blob",
+          "nodes_for",
+          "check_obl",
+          "test_owe_7100_aonf_two_rule",
+          "test_owe_7101_aonf_proposal",
+          "test_owe_7102_aonf_extension",
+          "test_owe_7103_aonf_refusal",
+          "test_owe_7104_aonf_station",
+          "test_owe_7105_apnf_equivalence",
+          "test_owe_7106_apnf_exhaustion",
+          "test_owe_7107_obnf_collision",
+          "test_owe_7108_obnf_irreflexivity",
+          "test_owe_7109_pdnf_distinctness",
+          "test_owe_7110_pdnf_subsingleton",
+          "test_owe_7111_pdnf_two_element",
+          "test_owe_7112_pdnf_horn",
+          "test_owe_7113_pdnf_initiality",
+          "test_owe_7114_pdnf_witness_types",
+          "test_owe_7115_rpnf_replay",
+          "test_owe_7116_rpnf_presentation",
+          "test_owe_7117_rpnf_reading",
+          "test_owe_7118_scnf_separation",
+          "test_owe_7119_scnf_tied",
+          "test_owe_7120_scnf_lexicographic",
+          "test_owe_7121_scnf_declared",
+          "test_owe_7122_sernf_retraction",
+          "test_m3_receipts_without_open_obligation"
+        ]
+      },
+      "sha256": "45204997198ca9d43c720f81005b2f52090354d3bf289d31c9796afa1e675084"
+    }
+  ],
+  "current_contract": "45204997198ca9d43c720f81005b2f52090354d3bf289d31c9796afa1e675084",
+  "current_scoring": "7f7abf3808a03be5563826ff1e23eef7abf247879ead25f113ed23019b062300",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1496,
+      "original_paths": [
+        "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs\",\n    \"sha256\": \"dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=24, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceiling on file_max_ccn=12 (lizard max_ccn across test file, nloc=212) -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs\",\n      \"sha256\": \"dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 3,\n    \"file_max_ccn\": 12,\n    \"file_nloc\": 212,\n    \"max_nesting\": 2,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 24,\n    \"tests_total\": 24\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+          "sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=24, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceiling on file_max_ccn=12 (lizard max_ccn across test file, nloc=212) -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs",
+            "sha256": "dfbee33883b81f80257637c8cbe63de1308937bea6d5ad99beca003fc9e5fb98"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 3,
+          "file_max_ccn": 12,
+          "file_nloc": 212,
+          "max_nesting": 2,
+          "tests_attributed_external": 0,
+          "tests_own": 24,
+          "tests_total": 24
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "7f7abf3808a03be5563826ff1e23eef7abf247879ead25f113ed23019b062300"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/orbit_edit_clock.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/orbit_edit_clock.rs",
+      "sha256": "7560f4063fa14aa4bffed97ae41b47f517e8416dd58a71c62ebd2a31d8e2453d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-orbit_edit_clock.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16225 (`ORBITEDITCLOCK`). Finite census of `lean4/WitnessedDifference/OrbitEditClock.lean`. The Lean file is unchanged. It imports `WitnessedDifference.OrbitCalibration`. This census does...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LENGTH_MAX",
+      "TARGET_ENTRY_MAX",
+      "SEARCH_ENTRY_MAX",
+      "PROFILES",
+      "ONE_STEP_EDITS",
+      "PRICE_11",
+      "PRICE_21",
+      "WEIGHT_A",
+      "WEIGHT_B",
+      "RETURN_LEN",
+      "STAY_LEN",
+      "RETURN_WITNESSES",
+      "Census",
+      "target_row",
+      "search_state",
+      "profile_sum",
+      "path_edits",
+      "target_profiles",
+      "one_step_edits",
+      "increment_path",
+      "first_seen_depth",
+      "return_from_zero",
+      "two_cycle_weights",
+      "orbit_edit_clock_census",
+      "add_coordinate",
+      "remove_coordinate",
+      "one_coordinate_step",
+      "sum_changes_by_one",
+      "class_size",
+      "orbit_edit_clock_census_counts",
+      "orbit_edit_clock_outside_rows_are_not_counted"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1767,
+      "original_paths": [
+        "code/rust/src/spine/succession/orbit_edit_clock.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/orbit_edit_clock.rs\",\n    \"sha256\": \"7560f4063fa14aa4bffed97ae41b47f517e8416dd58a71c62ebd2a31d8e2453d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-orbit_edit_clock.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16225 (`ORBITEDITCLOCK`). Finite census of `lean4/WitnessedDifference/OrbitEditClock.lean`. The Lean file is unchanged. It imports `WitnessedDifference.OrbitCalibration`. This census does...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LENGTH_MAX\",\n    \"TARGET_ENTRY_MAX\",\n    \"SEARCH_ENTRY_MAX\",\n    \"PROFILES\",\n    \"ONE_STEP_EDITS\",\n    \"PRICE_11\",\n    \"PRICE_21\",\n    \"WEIGHT_A\",\n    \"WEIGHT_B\",\n    \"RETURN_LEN\",\n    \"STAY_LEN\",\n    \"RETURN_WITNESSES\",\n    \"Census\",\n    \"target_row\",\n    \"search_state\",\n    \"profile_sum\",\n    \"path_edits\",\n    \"target_profiles\",\n    \"one_step_edits\",\n    \"increment_path\",\n    \"first_seen_depth\",\n    \"return_from_zero\",\n    \"two_cycle_weights\",\n    \"orbit_edit_clock_census\",\n    \"add_coordinate\",\n    \"remove_coordinate\",\n    \"one_coordinate_step\",\n    \"sum_changes_by_one\",\n    \"class_size\",\n    \"orbit_edit_clock_census_counts\",\n    \"orbit_edit_clock_outside_rows_are_not_counted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/orbit_edit_clock.rs",
+          "sha256": "7560f4063fa14aa4bffed97ae41b47f517e8416dd58a71c62ebd2a31d8e2453d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-orbit_edit_clock.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16225 (`ORBITEDITCLOCK`). Finite census of `lean4/WitnessedDifference/OrbitEditClock.lean`. The Lean file is unchanged. It imports `WitnessedDifference.OrbitCalibration`. This census does...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LENGTH_MAX",
+          "TARGET_ENTRY_MAX",
+          "SEARCH_ENTRY_MAX",
+          "PROFILES",
+          "ONE_STEP_EDITS",
+          "PRICE_11",
+          "PRICE_21",
+          "WEIGHT_A",
+          "WEIGHT_B",
+          "RETURN_LEN",
+          "STAY_LEN",
+          "RETURN_WITNESSES",
+          "Census",
+          "target_row",
+          "search_state",
+          "profile_sum",
+          "path_edits",
+          "target_profiles",
+          "one_step_edits",
+          "increment_path",
+          "first_seen_depth",
+          "return_from_zero",
+          "two_cycle_weights",
+          "orbit_edit_clock_census",
+          "add_coordinate",
+          "remove_coordinate",
+          "one_coordinate_step",
+          "sum_changes_by_one",
+          "class_size",
+          "orbit_edit_clock_census_counts",
+          "orbit_edit_clock_outside_rows_are_not_counted"
+        ]
+      },
+      "sha256": "41c83a381d9840d68f8dbda70f73bea4e02a4e57fc4bc44d784e45c519242f6a"
+    }
+  ],
+  "current_contract": "41c83a381d9840d68f8dbda70f73bea4e02a4e57fc4bc44d784e45c519242f6a",
+  "current_scoring": "030343607afc216b0b547f1b2c7b83a4f8738ce0178c6d48b6e87348a245e92c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1502,
+      "original_paths": [
+        "code/rust/src/spine/succession/orbit_edit_clock.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/orbit_edit_clock.rs\",\n    \"sha256\": \"7560f4063fa14aa4bffed97ae41b47f517e8416dd58a71c62ebd2a31d8e2453d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=47, cognitive_upper_bound=109, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/orbit_edit_clock.rs\",\n      \"sha256\": \"7560f4063fa14aa4bffed97ae41b47f517e8416dd58a71c62ebd2a31d8e2453d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/orbit_edit_clock.rs",
+          "sha256": "7560f4063fa14aa4bffed97ae41b47f517e8416dd58a71c62ebd2a31d8e2453d"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=47, cognitive_upper_bound=109, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/orbit_edit_clock.rs",
+            "sha256": "7560f4063fa14aa4bffed97ae41b47f517e8416dd58a71c62ebd2a31d8e2453d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "030343607afc216b0b547f1b2c7b83a4f8738ce0178c6d48b6e87348a245e92c"
+    }
+  ]
+}

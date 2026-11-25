@@ -1,0 +1,164 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/change_cost.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/change_cost.rs",
+      "sha256": "bdbe15f00a6bb470deaea845bfde16e39ed4479c5464f839803e9197fe37f2e2"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-change_cost.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-88, DER-99, DER-97. Exact change minima on the two-relation change system: the state itself costs its size, the pair-excess class costs `n + sum |excess|`, and the seed-23 class costs `n`...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Atom",
+      "glue",
+      "St",
+      "distances",
+      "shift_sum",
+      "least_shift",
+      "cost3",
+      "state_of_shift",
+      "new",
+      "empty",
+      "wf",
+      "size",
+      "excess",
+      "excess_table",
+      "phi",
+      "same",
+      "identify",
+      "raise",
+      "steps",
+      "one_term",
+      "pair_state",
+      "fewest_changes_is_size",
+      "pair_excess_minimum",
+      "fixtures_22_and_two_relation",
+      "seed23_cost_by_search",
+      "seed23_fixtures",
+      "four_single_terms_do_not_find_the_fewest"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1558,
+      "original_paths": [
+        "code/rust/src/spine/information/change_cost.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/change_cost.rs\",\n    \"sha256\": \"bdbe15f00a6bb470deaea845bfde16e39ed4479c5464f839803e9197fe37f2e2\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-change_cost.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-88, DER-99, DER-97. Exact change minima on the two-relation change system: the state itself costs its size, the pair-excess class costs `n + sum |excess|`, and the seed-23 class costs `n`...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Atom\",\n    \"glue\",\n    \"St\",\n    \"distances\",\n    \"shift_sum\",\n    \"least_shift\",\n    \"cost3\",\n    \"state_of_shift\",\n    \"new\",\n    \"empty\",\n    \"wf\",\n    \"size\",\n    \"excess\",\n    \"excess_table\",\n    \"phi\",\n    \"same\",\n    \"identify\",\n    \"raise\",\n    \"steps\",\n    \"one_term\",\n    \"pair_state\",\n    \"fewest_changes_is_size\",\n    \"pair_excess_minimum\",\n    \"fixtures_22_and_two_relation\",\n    \"seed23_cost_by_search\",\n    \"seed23_fixtures\",\n    \"four_single_terms_do_not_find_the_fewest\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/change_cost.rs",
+          "sha256": "bdbe15f00a6bb470deaea845bfde16e39ed4479c5464f839803e9197fe37f2e2"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-change_cost.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-88, DER-99, DER-97. Exact change minima on the two-relation change system: the state itself costs its size, the pair-excess class costs `n + sum |excess|`, and the seed-23 class costs `n`...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Atom",
+          "glue",
+          "St",
+          "distances",
+          "shift_sum",
+          "least_shift",
+          "cost3",
+          "state_of_shift",
+          "new",
+          "empty",
+          "wf",
+          "size",
+          "excess",
+          "excess_table",
+          "phi",
+          "same",
+          "identify",
+          "raise",
+          "steps",
+          "one_term",
+          "pair_state",
+          "fewest_changes_is_size",
+          "pair_excess_minimum",
+          "fixtures_22_and_two_relation",
+          "seed23_cost_by_search",
+          "seed23_fixtures",
+          "four_single_terms_do_not_find_the_fewest"
+        ]
+      },
+      "sha256": "0503c6dca8bf6e050ae71d23c34ac70a8aa80b9ff4d6c4fd5dab7e77ecac5010"
+    }
+  ],
+  "current_contract": "0503c6dca8bf6e050ae71d23c34ac70a8aa80b9ff4d6c4fd5dab7e77ecac5010",
+  "current_scoring": "58a491b475f4d9cbf8d9f64d0cffa04357a2f99bbb6f163e0103a6ee9b23c824",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1493,
+      "original_paths": [
+        "code/rust/src/spine/information/change_cost.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/change_cost.rs\",\n    \"sha256\": \"bdbe15f00a6bb470deaea845bfde16e39ed4479c5464f839803e9197fe37f2e2\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=48, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/change_cost.rs\",\n      \"sha256\": \"bdbe15f00a6bb470deaea845bfde16e39ed4479c5464f839803e9197fe37f2e2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/change_cost.rs",
+          "sha256": "bdbe15f00a6bb470deaea845bfde16e39ed4479c5464f839803e9197fe37f2e2"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=48, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/change_cost.rs",
+            "sha256": "bdbe15f00a6bb470deaea845bfde16e39ed4479c5464f839803e9197fe37f2e2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "58a491b475f4d9cbf8d9f64d0cffa04357a2f99bbb6f163e0103a6ee9b23c824"
+    }
+  ]
+}

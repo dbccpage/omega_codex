@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs",
+      "sha256": "b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Finite checks for Test 1c (`H_refinement` Reasoning leg + exploratory `H_participation`, `DER-15020`, `DER-15021`, `DER-15022`), Rust module `omega_codex_kernels::spine::information::residue_refinement`. Scope: Regime A fixed-record monoton",
+    "role": "test or verification harness",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "der15020_regime_a_monotonicity_sharpness_and_mult20_countercheck",
+      "der15021_regime_b_sample_coverage_and_regime_c_drift_stalls",
+      "der15022_exploratory_finite_continuation_recovery",
+      "test1c_checked_arithmetic_ordering_and_refusal_paths"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1432,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs\",\n    \"sha256\": \"b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Finite checks for Test 1c (`H_refinement` Reasoning leg + exploratory `H_participation`, `DER-15020`, `DER-15021`, `DER-15022`), Rust module `omega_codex_kernels::spine::information::residue_refinement`. Scope: Regime A fixed-record monoton\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"der15020_regime_a_monotonicity_sharpness_and_mult20_countercheck\",\n    \"der15021_regime_b_sample_coverage_and_regime_c_drift_stalls\",\n    \"der15022_exploratory_finite_continuation_recovery\",\n    \"test1c_checked_arithmetic_ordering_and_refusal_paths\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs",
+          "sha256": "b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Finite checks for Test 1c (`H_refinement` Reasoning leg + exploratory `H_participation`, `DER-15020`, `DER-15021`, `DER-15022`), Rust module `omega_codex_kernels::spine::information::residue_refinement`. Scope: Regime A fixed-record monoton",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "der15020_regime_a_monotonicity_sharpness_and_mult20_countercheck",
+          "der15021_regime_b_sample_coverage_and_regime_c_drift_stalls",
+          "der15022_exploratory_finite_continuation_recovery",
+          "test1c_checked_arithmetic_ordering_and_refusal_paths"
+        ]
+      },
+      "sha256": "df651cd2e305b26fa6107c45405bbc121e312a1e51342782a8c5072555db9fd5"
+    }
+  ],
+  "current_contract": "df651cd2e305b26fa6107c45405bbc121e312a1e51342782a8c5072555db9fd5",
+  "current_scoring": "c960a009df8d5f615345ac1292c7634d246e8acc669839a18a7c9f164211d8aa",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1483,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs\",\n    \"sha256\": \"b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Exact static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=4, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceiling on file_max_ccn=13 (lizard max_ccn across test file, nloc=416) -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs\",\n      \"sha256\": \"b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 0,\n    \"file_max_ccn\": 13,\n    \"file_nloc\": 416,\n    \"max_nesting\": 0,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 4,\n    \"tests_total\": 4\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs",
+          "sha256": "b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Exact static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=4, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceiling on file_max_ccn=13 (lizard max_ccn across test file, nloc=416) -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_residue_refinement.rs",
+            "sha256": "b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 13,
+          "file_nloc": 416,
+          "max_nesting": 0,
+          "tests_attributed_external": 0,
+          "tests_own": 4,
+          "tests_total": 4
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "c960a009df8d5f615345ac1292c7634d246e8acc669839a18a7c9f164211d8aa"
+    }
+  ]
+}

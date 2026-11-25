@@ -1,0 +1,139 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/operad_theory/src/applications/mod.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/operad_theory/src/applications/mod.rs",
+      "sha256": "275d803b1d79ec38775424c89bcd2396f0b17c428ed90dbd1b44df8af006755a"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/operad_theory/src/applications/mod.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:operad_theory:src:applications:mod",
+    "evidence": [
+      {
+        "path": "code/rust/src/operad_theory/src/applications/mod.rs",
+        "sha256": "275d803b1d79ec38775424c89bcd2396f0b17c428ed90dbd1b44df8af006755a"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Applications Tier for Operad Theory. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "oeas_workflow_operad",
+      "SubstitutionLawError",
+      "SubstitutionArityWitness"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1162,
+      "original_paths": [
+        "code/rust/src/operad_theory/src/applications/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/operad_theory/src/applications/mod.rs\",\n    \"sha256\": \"275d803b1d79ec38775424c89bcd2396f0b17c428ed90dbd1b44df8af006755a\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/operad_theory/src/applications/mod.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:operad_theory:src:applications:mod\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Applications Tier for Operad Theory. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"oeas_workflow_operad\",\n    \"SubstitutionLawError\",\n    \"SubstitutionArityWitness\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/operad_theory/src/applications/mod.rs\",\n      \"sha256\": \"275d803b1d79ec38775424c89bcd2396f0b17c428ed90dbd1b44df8af006755a\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/operad_theory/src/applications/mod.rs",
+          "sha256": "275d803b1d79ec38775424c89bcd2396f0b17c428ed90dbd1b44df8af006755a"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/operad_theory/src/applications/mod.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:operad_theory:src:applications:mod",
+        "evidence": [
+          {
+            "path": "code/rust/src/operad_theory/src/applications/mod.rs",
+            "sha256": "275d803b1d79ec38775424c89bcd2396f0b17c428ed90dbd1b44df8af006755a"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Applications Tier for Operad Theory. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "oeas_workflow_operad",
+          "SubstitutionLawError",
+          "SubstitutionArityWitness"
+        ]
+      },
+      "sha256": "2af4fae0b68e3533cda48b6b606b0ee6034d9b05e3f71ebc0f709a2a311bb8b8"
+    }
+  ],
+  "current_contract": "2af4fae0b68e3533cda48b6b606b0ee6034d9b05e3f71ebc0f709a2a311bb8b8",
+  "current_scoring": "19490bc66cdf69ec17c294cdd75122db58c52f113fde40c9a9bda719f5301fda",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1635,
+      "original_paths": [
+        "code/rust/src/operad_theory/src/applications/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/operad_theory/src/applications/mod.rs\",\n    \"sha256\": \"275d803b1d79ec38775424c89bcd2396f0b17c428ed90dbd1b44df8af006755a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=10, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/operad_theory/src/applications/mod.rs\",\n      \"sha256\": \"275d803b1d79ec38775424c89bcd2396f0b17c428ed90dbd1b44df8af006755a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=48, methods=5, public_symbols=3).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 10,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 48,\n    \"max_nesting\": 2,\n    \"own_tests\": 2,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/operad_theory/src/applications/mod.rs",
+          "sha256": "275d803b1d79ec38775424c89bcd2396f0b17c428ed90dbd1b44df8af006755a"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=10, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/operad_theory/src/applications/mod.rs",
+            "sha256": "275d803b1d79ec38775424c89bcd2396f0b17c428ed90dbd1b44df8af006755a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=48, methods=5, public_symbols=3).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 10,
+          "file_max_ccn": 10,
+          "file_nloc": 48,
+          "max_nesting": 2,
+          "own_tests": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "19490bc66cdf69ec17c294cdd75122db58c52f113fde40c9a9bda719f5301fda"
+    }
+  ]
+}

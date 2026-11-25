@@ -1,0 +1,156 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+      "sha256": "92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:FiniteToContinuum:EnclosureAlgebra",
+    "symbols": [
+      "add_encloses",
+      "neg_encloses",
+      "sub_encloses",
+      "mul_encloses_nonneg",
+      "round_down_le",
+      "round_up_ge",
+      "carrier_encloses",
+      "refinement_encloses",
+      "partialSum",
+      "trapScaled",
+      "sq",
+      "sumSq",
+      "trapScaled_square",
+      "trapezoid_square_error",
+      "understated_constant_misses",
+      "neville_two_node_exact",
+      "neville_wrong_power"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/FiniteToContinuum/EnclosureAlgebra.lean at sha256 92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+        "sha256": "92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88"
+      }
+    ]
+  },
+  "current_contract": "d39ebc7863fbd75c633e510c1c90af29f30ba7ac918b49f3a797a03922eaa29c",
+  "current_scoring": "2cfb84e77d93a771e0cc4f8bf5c583eb5c5b1042d5357b207e0c24f4f7e71441",
+  "contract_history": [
+    {
+      "sha256": "d39ebc7863fbd75c633e510c1c90af29f30ba7ac918b49f3a797a03922eaa29c",
+      "bytes": 1475,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+          "sha256": "92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:FiniteToContinuum:EnclosureAlgebra",
+        "symbols": [
+          "add_encloses",
+          "neg_encloses",
+          "sub_encloses",
+          "mul_encloses_nonneg",
+          "round_down_le",
+          "round_up_ge",
+          "carrier_encloses",
+          "refinement_encloses",
+          "partialSum",
+          "trapScaled",
+          "sq",
+          "sumSq",
+          "trapScaled_square",
+          "trapezoid_square_error",
+          "understated_constant_misses",
+          "neville_two_node_exact",
+          "neville_wrong_power"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/FiniteToContinuum/EnclosureAlgebra.lean at sha256 92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+            "sha256": "92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/FiniteToContinuum/EnclosureAlgebra.lean\",\n    \"sha256\": \"92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:FiniteToContinuum:EnclosureAlgebra\",\n  \"symbols\": [\n    \"add_encloses\",\n    \"neg_encloses\",\n    \"sub_encloses\",\n    \"mul_encloses_nonneg\",\n    \"round_down_le\",\n    \"round_up_ge\",\n    \"carrier_encloses\",\n    \"refinement_encloses\",\n    \"partialSum\",\n    \"trapScaled\",\n    \"sq\",\n    \"sumSq\",\n    \"trapScaled_square\",\n    \"trapezoid_square_error\",\n    \"understated_constant_misses\",\n    \"neville_two_node_exact\",\n    \"neville_wrong_power\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/FiniteToContinuum/EnclosureAlgebra.lean at sha256 92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/FiniteToContinuum/EnclosureAlgebra.lean\",\n      \"sha256\": \"92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/FiniteToContinuum/EnclosureAlgebra.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "2cfb84e77d93a771e0cc4f8bf5c583eb5c5b1042d5357b207e0c24f4f7e71441",
+      "bytes": 1174,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+          "sha256": "92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 131,
+          "size_bytes": 6386,
+          "theorem_count": 13,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 17
+        },
+        "evidence": [
+          {
+            "path": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+            "sha256": "92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/FiniteToContinuum/EnclosureAlgebra.lean\",\n    \"sha256\": \"92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 131,\n    \"size_bytes\": 6386,\n    \"theorem_count\": 13,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 17\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/FiniteToContinuum/EnclosureAlgebra.lean\",\n      \"sha256\": \"92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/FiniteToContinuum/EnclosureAlgebra.lean"
+      ]
+    }
+  ]
+}

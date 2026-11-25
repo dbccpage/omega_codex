@@ -1,0 +1,134 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/ranking_trial.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/ranking_trial.rs",
+      "sha256": "850aec7abe2359f1d274569cc721cc8897bde7cfad9156610b2f64d35db92f78"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/ranking_trial.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:ranking_trial",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Budgeted ranking trial over a supplied synthetic task.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "METHODS",
+      "OBSERVATION_BUDGETS",
+      "COMPUTE_BUDGET",
+      "Assignment",
+      "assignments",
+      "Trial",
+      "execute",
+      "execute_metered",
+      "check_action"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1059,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/ranking_trial.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/ranking_trial.rs\",\n    \"sha256\": \"850aec7abe2359f1d274569cc721cc8897bde7cfad9156610b2f64d35db92f78\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/ranking_trial.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:ranking_trial\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Budgeted ranking trial over a supplied synthetic task.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"METHODS\",\n    \"OBSERVATION_BUDGETS\",\n    \"COMPUTE_BUDGET\",\n    \"Assignment\",\n    \"assignments\",\n    \"Trial\",\n    \"execute\",\n    \"execute_metered\",\n    \"check_action\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/ranking_trial.rs",
+          "sha256": "850aec7abe2359f1d274569cc721cc8897bde7cfad9156610b2f64d35db92f78"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/ranking_trial.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:ranking_trial",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Budgeted ranking trial over a supplied synthetic task.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "METHODS",
+          "OBSERVATION_BUDGETS",
+          "COMPUTE_BUDGET",
+          "Assignment",
+          "assignments",
+          "Trial",
+          "execute",
+          "execute_metered",
+          "check_action"
+        ]
+      },
+      "sha256": "acf0f9467efa0fc9af2894a62cdf132f735cc8a18890cfd8cebb771faf136a24"
+    }
+  ],
+  "current_contract": "acf0f9467efa0fc9af2894a62cdf132f735cc8a18890cfd8cebb771faf136a24",
+  "current_scoring": "9fc29192d1218e8da259fa1fdc118c7d82ee2e6c1588537e68e27e4e1ada8959",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1452,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/ranking_trial.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/ranking_trial.rs\",\n    \"sha256\": \"850aec7abe2359f1d274569cc721cc8897bde7cfad9156610b2f64d35db92f78\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Floating-point types used without formal numerical error-bound verification.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=49, cognitive_upper_bound=75, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=416, methods=8, public_symbols=9).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 75,\n    \"file_max_ccn\": 49,\n    \"file_nloc\": 416,\n    \"max_nesting\": 5,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/ranking_trial.rs",
+          "sha256": "850aec7abe2359f1d274569cc721cc8897bde7cfad9156610b2f64d35db92f78"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Floating-point types used without formal numerical error-bound verification.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=49, cognitive_upper_bound=75, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=416, methods=8, public_symbols=9).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 75,
+          "file_max_ccn": 49,
+          "file_nloc": 416,
+          "max_nesting": 5,
+          "own_tests": 0
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "9fc29192d1218e8da259fa1fdc118c7d82ee2e6c1588537e68e27e4e1ada8959"
+    }
+  ]
+}

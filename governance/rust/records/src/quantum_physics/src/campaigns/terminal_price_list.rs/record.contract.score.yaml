@@ -1,0 +1,148 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs",
+      "sha256": "8ab683bbe628f583c2c99467180fb5b2e453b70524a3c592cbf60b3c9e0b8c8f"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:campaigns:terminal_price_list.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs and live SHA-256 8ab683bbe628f583c2c99467180fb5b2e453b70524a3c592cbf60b3c9e0b8c8f.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs in crate engine_quantum_physics.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Declaration",
+      "FormalRefusal",
+      "BORN_STATUS",
+      "DYNAMICS_STATUS",
+      "CONTINUUM_STATUS",
+      "TERMINAL_CLAIM",
+      "get_declarations",
+      "get_declaration_count",
+      "inventory_index_mass",
+      "any_declaration_named_born_rule",
+      "get_formal_refusals",
+      "get_refusal_count",
+      "Block10VerificationReport",
+      "run_block_10_verification"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1499,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs\",\n    \"sha256\": \"8ab683bbe628f583c2c99467180fb5b2e453b70524a3c592cbf60b3c9e0b8c8f\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:campaigns:terminal_price_list.rs\",\n  \"purpose\": \"Rust source module code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs in crate engine_quantum_physics.\",\n  \"symbols\": [\n    \"Declaration\",\n    \"FormalRefusal\",\n    \"BORN_STATUS\",\n    \"DYNAMICS_STATUS\",\n    \"CONTINUUM_STATUS\",\n    \"TERMINAL_CLAIM\",\n    \"get_declarations\",\n    \"get_declaration_count\",\n    \"inventory_index_mass\",\n    \"any_declaration_named_born_rule\",\n    \"get_formal_refusals\",\n    \"get_refusal_count\",\n    \"Block10VerificationReport\",\n    \"run_block_10_verification\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs and live SHA-256 8ab683bbe628f583c2c99467180fb5b2e453b70524a3c592cbf60b3c9e0b8c8f.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs",
+          "sha256": "8ab683bbe628f583c2c99467180fb5b2e453b70524a3c592cbf60b3c9e0b8c8f"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:campaigns:terminal_price_list.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs and live SHA-256 8ab683bbe628f583c2c99467180fb5b2e453b70524a3c592cbf60b3c9e0b8c8f.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs in crate engine_quantum_physics.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Declaration",
+          "FormalRefusal",
+          "BORN_STATUS",
+          "DYNAMICS_STATUS",
+          "CONTINUUM_STATUS",
+          "TERMINAL_CLAIM",
+          "get_declarations",
+          "get_declaration_count",
+          "inventory_index_mass",
+          "any_declaration_named_born_rule",
+          "get_formal_refusals",
+          "get_refusal_count",
+          "Block10VerificationReport",
+          "run_block_10_verification"
+        ]
+      },
+      "sha256": "038fa097781cdc1df9061aba311ece936479d63ee3d494fe662755215c9474f8"
+    }
+  ],
+  "current_contract": "038fa097781cdc1df9061aba311ece936479d63ee3d494fe662755215c9474f8",
+  "current_scoring": "2df44eb04ae80b6cff445d9b0c89073f556349e84f2683851251cc4001b77478",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1899,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs\",\n    \"sha256\": \"8ab683bbe628f583c2c99467180fb5b2e453b70524a3c592cbf60b3c9e0b8c8f\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:campaigns:terminal_price_list.rs, AuthorityEffect=None, and 14 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=5, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=18, max_nesting=2 -> B.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 245,\n    \"file_total_ccn\": 30,\n    \"file_max_ccn\": 7,\n    \"cognitive_upper_bound\": 18,\n    \"max_nesting\": 2,\n    \"method_count\": 14\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs\",\n      \"sha256\": \"8ab683bbe628f583c2c99467180fb5b2e453b70524a3c592cbf60b3c9e0b8c8f\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs",
+          "sha256": "8ab683bbe628f583c2c99467180fb5b2e453b70524a3c592cbf60b3c9e0b8c8f"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:campaigns:terminal_price_list.rs, AuthorityEffect=None, and 14 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=5, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=18, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/campaigns/terminal_price_list.rs",
+            "sha256": "8ab683bbe628f583c2c99467180fb5b2e453b70524a3c592cbf60b3c9e0b8c8f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 18,
+          "file_max_ccn": 7,
+          "file_nloc": 245,
+          "file_total_ccn": 30,
+          "max_nesting": 2,
+          "method_count": 14
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "2df44eb04ae80b6cff445d9b0c89073f556349e84f2683851251cc4001b77478"
+    }
+  ]
+}

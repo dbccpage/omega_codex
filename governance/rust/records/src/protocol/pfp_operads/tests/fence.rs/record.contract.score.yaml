@@ -1,0 +1,137 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/fence.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/fence.rs",
+      "sha256": "a29101a0e054c9f23eb16468dddba4c39249d7e92edeba7680031f066c717e40"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-fence.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Fences: where a pair of marks fences a statement, what a text must carry to keep the fence, and what a byte range may not touch. AuthorityEffect: None. Contract: urn:pfp-operads:families-fence...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "marks",
+      "fence",
+      "a_fence_runs_from_the_begin_mark_to_the_end_of_the_end_mark",
+      "offsets_count_bytes_and_not_characters",
+      "the_first_end_mark_after_the_begin_mark_closes_the_fence",
+      "a_begin_mark_that_occurs_twice_makes_no_fence",
+      "a_missing_mark_makes_no_fence",
+      "the_end_mark_may_start_inside_the_begin_mark",
+      "one_mark_cannot_open_and_close_a_fence",
+      "a_text_keeps_a_fence_when_it_carries_the_fenced_text_once",
+      "occurrences_that_overlap_count_once",
+      "a_range_touches_a_fence_when_they_share_a_byte"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1630,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/fence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/fence.rs\",\n    \"sha256\": \"a29101a0e054c9f23eb16468dddba4c39249d7e92edeba7680031f066c717e40\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-fence.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Fences: where a pair of marks fences a statement, what a text must carry to keep the fence, and what a byte range may not touch. AuthorityEffect: None. Contract: urn:pfp-operads:families-fence...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"marks\",\n    \"fence\",\n    \"a_fence_runs_from_the_begin_mark_to_the_end_of_the_end_mark\",\n    \"offsets_count_bytes_and_not_characters\",\n    \"the_first_end_mark_after_the_begin_mark_closes_the_fence\",\n    \"a_begin_mark_that_occurs_twice_makes_no_fence\",\n    \"a_missing_mark_makes_no_fence\",\n    \"the_end_mark_may_start_inside_the_begin_mark\",\n    \"one_mark_cannot_open_and_close_a_fence\",\n    \"a_text_keeps_a_fence_when_it_carries_the_fenced_text_once\",\n    \"occurrences_that_overlap_count_once\",\n    \"a_range_touches_a_fence_when_they_share_a_byte\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/fence.rs",
+          "sha256": "a29101a0e054c9f23eb16468dddba4c39249d7e92edeba7680031f066c717e40"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-fence.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Fences: where a pair of marks fences a statement, what a text must carry to keep the fence, and what a byte range may not touch. AuthorityEffect: None. Contract: urn:pfp-operads:families-fence...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "marks",
+          "fence",
+          "a_fence_runs_from_the_begin_mark_to_the_end_of_the_end_mark",
+          "offsets_count_bytes_and_not_characters",
+          "the_first_end_mark_after_the_begin_mark_closes_the_fence",
+          "a_begin_mark_that_occurs_twice_makes_no_fence",
+          "a_missing_mark_makes_no_fence",
+          "the_end_mark_may_start_inside_the_begin_mark",
+          "one_mark_cannot_open_and_close_a_fence",
+          "a_text_keeps_a_fence_when_it_carries_the_fenced_text_once",
+          "occurrences_that_overlap_count_once",
+          "a_range_touches_a_fence_when_they_share_a_byte"
+        ]
+      },
+      "sha256": "730022ff83c2b1b94026f858e3695a70f7309156a5ffc9ab6553c2f4666a7d4a"
+    }
+  ],
+  "current_contract": "730022ff83c2b1b94026f858e3695a70f7309156a5ffc9ab6553c2f4666a7d4a",
+  "current_scoring": "77d20c81fa1e5c6f89d1bdafd894e12b6350b7d2eb4220ef9bfde0899306adac",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1522,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/fence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/fence.rs\",\n    \"sha256\": \"a29101a0e054c9f23eb16468dddba4c39249d7e92edeba7680031f066c717e40\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/fence.rs\",\n      \"sha256\": \"a29101a0e054c9f23eb16468dddba4c39249d7e92edeba7680031f066c717e40\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 2\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/fence.rs",
+          "sha256": "a29101a0e054c9f23eb16468dddba4c39249d7e92edeba7680031f066c717e40"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/fence.rs",
+            "sha256": "a29101a0e054c9f23eb16468dddba4c39249d7e92edeba7680031f066c717e40"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "77d20c81fa1e5c6f89d1bdafd894e12b6350b7d2eb4220ef9bfde0899306adac"
+    }
+  ]
+}

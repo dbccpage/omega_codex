@@ -1,0 +1,200 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+      "sha256": "a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WalkTransportCovariance.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+        "sha256": "a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/WalkTransportCovariance.lean (401 lines, 21036 bytes): 21 theorems/lemmas, 15 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "regaugeWalk",
+      "unregaugeWalk",
+      "regauge_unregauge",
+      "Repres.fwd_step",
+      "Repres.bwd_step",
+      "transport_regauge",
+      "loopFixed_regauge_iff",
+      "Word",
+      "composite",
+      "regaugeT",
+      "composite_congr",
+      "composite_regauge_intertwine",
+      "composite_regauge",
+      "loopHom",
+      "loopT",
+      "loopWord",
+      "down",
+      "up",
+      "down_up",
+      "left_law_needed",
+      "right_law_needed",
+      "Corner",
+      "TriLink",
+      "perm3",
+      "triT",
+      "triGauge",
+      "walkAB",
+      "loopABC",
+      "triGauge_inv",
+      "tri_composite",
+      "tri_moved",
+      "tri_recomposite",
+      "oneEndT",
+      "oneEnd_open_walk_agrees",
+      "tri_loop_composite",
+      "tri_loop_fixed_point_free",
+      "oneEnd_loop_involution",
+      "oneEnd_not_regauge",
+      "oneEnd_realized_without_inverse"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1873,
+      "original_paths": [
+        "lean4/WitnessedDifference/WalkTransportCovariance.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/WalkTransportCovariance.lean\",\n    \"sha256\": \"a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/WalkTransportCovariance.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/WalkTransportCovariance.lean\",\n      \"sha256\": \"a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/WalkTransportCovariance.lean (401 lines, 21036 bytes): 21 theorems/lemmas, 15 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"regaugeWalk\",\n    \"unregaugeWalk\",\n    \"regauge_unregauge\",\n    \"Repres.fwd_step\",\n    \"Repres.bwd_step\",\n    \"transport_regauge\",\n    \"loopFixed_regauge_iff\",\n    \"Word\",\n    \"composite\",\n    \"regaugeT\",\n    \"composite_congr\",\n    \"composite_regauge_intertwine\",\n    \"composite_regauge\",\n    \"loopHom\",\n    \"loopT\",\n    \"loopWord\",\n    \"down\",\n    \"up\",\n    \"down_up\",\n    \"left_law_needed\",\n    \"right_law_needed\",\n    \"Corner\",\n    \"TriLink\",\n    \"perm3\",\n    \"triT\",\n    \"triGauge\",\n    \"walkAB\",\n    \"loopABC\",\n    \"triGauge_inv\",\n    \"tri_composite\",\n    \"tri_moved\",\n    \"tri_recomposite\",\n    \"oneEndT\",\n    \"oneEnd_open_walk_agrees\",\n    \"tri_loop_composite\",\n    \"tri_loop_fixed_point_free\",\n    \"oneEnd_loop_involution\",\n    \"oneEnd_not_regauge\",\n    \"oneEnd_realized_without_inverse\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+          "sha256": "a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WalkTransportCovariance.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+            "sha256": "a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/WalkTransportCovariance.lean (401 lines, 21036 bytes): 21 theorems/lemmas, 15 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "regaugeWalk",
+          "unregaugeWalk",
+          "regauge_unregauge",
+          "Repres.fwd_step",
+          "Repres.bwd_step",
+          "transport_regauge",
+          "loopFixed_regauge_iff",
+          "Word",
+          "composite",
+          "regaugeT",
+          "composite_congr",
+          "composite_regauge_intertwine",
+          "composite_regauge",
+          "loopHom",
+          "loopT",
+          "loopWord",
+          "down",
+          "up",
+          "down_up",
+          "left_law_needed",
+          "right_law_needed",
+          "Corner",
+          "TriLink",
+          "perm3",
+          "triT",
+          "triGauge",
+          "walkAB",
+          "loopABC",
+          "triGauge_inv",
+          "tri_composite",
+          "tri_moved",
+          "tri_recomposite",
+          "oneEndT",
+          "oneEnd_open_walk_agrees",
+          "tri_loop_composite",
+          "tri_loop_fixed_point_free",
+          "oneEnd_loop_involution",
+          "oneEnd_not_regauge",
+          "oneEnd_realized_without_inverse"
+        ]
+      },
+      "sha256": "1a757edb7087e79baf48c97efee30d2b0fafe7a8f8c00ce76016bd97dfa6987b"
+    }
+  ],
+  "current_contract": "1a757edb7087e79baf48c97efee30d2b0fafe7a8f8c00ce76016bd97dfa6987b",
+  "current_scoring": "7512cd710f6d772cd1a4bd7945e41e7b60c8db10daf700db37bb4cd205c5d111",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1048,
+      "original_paths": [
+        "lean4/WitnessedDifference/WalkTransportCovariance.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/WalkTransportCovariance.lean\",\n    \"sha256\": \"a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/WalkTransportCovariance.lean\",\n      \"sha256\": \"a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 15,\n    \"line_count\": 401,\n    \"size_bytes\": 21036,\n    \"sorry_count\": 0,\n    \"struct_count\": 3,\n    \"theorem_count\": 21\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+          "sha256": "a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/WalkTransportCovariance.lean",
+            "sha256": "a2dc436f74c4fd8582a6df442e8e328910c3fe4114736dee0cb45eec4b34ff1c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 15,
+          "line_count": 401,
+          "size_bytes": 21036,
+          "sorry_count": 0,
+          "struct_count": 3,
+          "theorem_count": 21
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "7512cd710f6d772cd1a4bd7945e41e7b60c8db10daf700db37bb4cd205c5d111"
+    }
+  ]
+}

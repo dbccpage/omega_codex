@@ -1,0 +1,144 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/BoxSubdivision.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/BoxSubdivision.lean",
+      "sha256": "10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/BoxSubdivision.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/BoxSubdivision.lean",
+        "sha256": "10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/BoxSubdivision.lean (38 lines, 1595 bytes): 3 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Cell",
+      "Octant",
+      "splitAxis",
+      "parentAxis",
+      "side",
+      "child",
+      "locate",
+      "locate_child",
+      "child_locate",
+      "volumeDenominator",
+      "volume_conservation"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1223,
+      "original_paths": [
+        "lean4/WitnessedDifference/BoxSubdivision.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/BoxSubdivision.lean\",\n    \"sha256\": \"10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/BoxSubdivision.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/BoxSubdivision.lean\",\n      \"sha256\": \"10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/BoxSubdivision.lean (38 lines, 1595 bytes): 3 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Cell\",\n    \"Octant\",\n    \"splitAxis\",\n    \"parentAxis\",\n    \"side\",\n    \"child\",\n    \"locate\",\n    \"locate_child\",\n    \"child_locate\",\n    \"volumeDenominator\",\n    \"volume_conservation\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/BoxSubdivision.lean",
+          "sha256": "10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/BoxSubdivision.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/BoxSubdivision.lean",
+            "sha256": "10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/BoxSubdivision.lean (38 lines, 1595 bytes): 3 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Cell",
+          "Octant",
+          "splitAxis",
+          "parentAxis",
+          "side",
+          "child",
+          "locate",
+          "locate_child",
+          "child_locate",
+          "volumeDenominator",
+          "volume_conservation"
+        ]
+      },
+      "sha256": "13e81811b63443f6fcadfea0ca9e25a7159ff6c88d2ba605d8b8d5104bf4f414"
+    }
+  ],
+  "current_contract": "13e81811b63443f6fcadfea0ca9e25a7159ff6c88d2ba605d8b8d5104bf4f414",
+  "current_scoring": "f8e5ce325678bf5ed108b4ca579568e0b89f7d9defc813a3c05d477e3e637ca3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1026,
+      "original_paths": [
+        "lean4/WitnessedDifference/BoxSubdivision.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/BoxSubdivision.lean\",\n    \"sha256\": \"10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/BoxSubdivision.lean\",\n      \"sha256\": \"10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 8,\n    \"line_count\": 38,\n    \"size_bytes\": 1595,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 3\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/BoxSubdivision.lean",
+          "sha256": "10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/BoxSubdivision.lean",
+            "sha256": "10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 8,
+          "line_count": 38,
+          "size_bytes": 1595,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 3
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "f8e5ce325678bf5ed108b4ca579568e0b89f7d9defc813a3c05d477e3e637ca3"
+    }
+  ]
+}

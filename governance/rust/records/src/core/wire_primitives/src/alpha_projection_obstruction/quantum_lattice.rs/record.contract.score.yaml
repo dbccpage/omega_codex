@@ -1,0 +1,212 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/quantum_lattice.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/quantum_lattice.rs",
+      "sha256": "c30ac01631384a6b80c4d6a2ad43c962fcf2729fde2731e420c5ba5951516704"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-alpha_projection_obstruction-quantum_lattice.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "§§5–6 — finite quantum-lattice numerical replays: a one-/two-local Hamiltonian on finite local Hilbert spaces with a product initial state; the full incident norm `g = max_v Σ_{X∋v} ‖h_X‖`; th...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DEFAULT_VALIDATION_ATOL",
+      "DEFAULT_COMPARISON_ATOL",
+      "LocalHamiltonianTerm",
+      "IncidentNormReplay",
+      "EdgeNormalRateReplay",
+      "EdgeEvolutionReplay",
+      "ShortTimeBoundReplay",
+      "FiniteQuantumLattice",
+      "two_qubit_xx_lattice",
+      "TwoQubitXXExampleReplay",
+      "two_qubit_xx_example",
+      "TFIMNormalRateReplay",
+      "tfim_normal_rate_example",
+      "pass45_counterexample_lattice",
+      "Pass45CounterexampleReplay",
+      "pass45_counterexample_replay",
+      "BoundaryRecord3ef81630",
+      "BoundaryError3ef81630",
+      "checked_invariant_3ef81630",
+      "new",
+      "validate_terms",
+      "validate_product_states",
+      "dims",
+      "position",
+      "total_dimension",
+      "initial_state",
+      "canonical_edge",
+      "embed_operator",
+      "selected_terms",
+      "hamiltonian",
+      "partial_trace",
+      "incident_norm_replay",
+      "global_derivative",
+      "apply_p_e",
+      "normal_rate_replay",
+      "edge_evolution_replay",
+      "short_time_bound_replay",
+      "half_slope_window",
+      "build_tfim_terms",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "close",
+      "pass45_premise_inventory",
+      "the_pass45_counterexample_and_the_positive_rhs_check",
+      "worked_examples_reproduce_the_closed_forms",
+      "premises_are_validated_at_construction",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2572,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/quantum_lattice.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/quantum_lattice.rs\",\n    \"sha256\": \"c30ac01631384a6b80c4d6a2ad43c962fcf2729fde2731e420c5ba5951516704\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-alpha_projection_obstruction-quantum_lattice.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"§§5–6 — finite quantum-lattice numerical replays: a one-/two-local Hamiltonian on finite local Hilbert spaces with a product initial state; the full incident norm `g = max_v Σ_{X∋v} ‖h_X‖`; th...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DEFAULT_VALIDATION_ATOL\",\n    \"DEFAULT_COMPARISON_ATOL\",\n    \"LocalHamiltonianTerm\",\n    \"IncidentNormReplay\",\n    \"EdgeNormalRateReplay\",\n    \"EdgeEvolutionReplay\",\n    \"ShortTimeBoundReplay\",\n    \"FiniteQuantumLattice\",\n    \"two_qubit_xx_lattice\",\n    \"TwoQubitXXExampleReplay\",\n    \"two_qubit_xx_example\",\n    \"TFIMNormalRateReplay\",\n    \"tfim_normal_rate_example\",\n    \"pass45_counterexample_lattice\",\n    \"Pass45CounterexampleReplay\",\n    \"pass45_counterexample_replay\",\n    \"BoundaryRecord3ef81630\",\n    \"BoundaryError3ef81630\",\n    \"checked_invariant_3ef81630\",\n    \"new\",\n    \"validate_terms\",\n    \"validate_product_states\",\n    \"dims\",\n    \"position\",\n    \"total_dimension\",\n    \"initial_state\",\n    \"canonical_edge\",\n    \"embed_operator\",\n    \"selected_terms\",\n    \"hamiltonian\",\n    \"partial_trace\",\n    \"incident_norm_replay\",\n    \"global_derivative\",\n    \"apply_p_e\",\n    \"normal_rate_replay\",\n    \"edge_evolution_replay\",\n    \"short_time_bound_replay\",\n    \"half_slope_window\",\n    \"build_tfim_terms\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"close\",\n    \"pass45_premise_inventory\",\n    \"the_pass45_counterexample_and_the_positive_rhs_check\",\n    \"worked_examples_reproduce_the_closed_forms\",\n    \"premises_are_validated_at_construction\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/quantum_lattice.rs",
+          "sha256": "c30ac01631384a6b80c4d6a2ad43c962fcf2729fde2731e420c5ba5951516704"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-alpha_projection_obstruction-quantum_lattice.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "§§5–6 — finite quantum-lattice numerical replays: a one-/two-local Hamiltonian on finite local Hilbert spaces with a product initial state; the full incident norm `g = max_v Σ_{X∋v} ‖h_X‖`; th...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DEFAULT_VALIDATION_ATOL",
+          "DEFAULT_COMPARISON_ATOL",
+          "LocalHamiltonianTerm",
+          "IncidentNormReplay",
+          "EdgeNormalRateReplay",
+          "EdgeEvolutionReplay",
+          "ShortTimeBoundReplay",
+          "FiniteQuantumLattice",
+          "two_qubit_xx_lattice",
+          "TwoQubitXXExampleReplay",
+          "two_qubit_xx_example",
+          "TFIMNormalRateReplay",
+          "tfim_normal_rate_example",
+          "pass45_counterexample_lattice",
+          "Pass45CounterexampleReplay",
+          "pass45_counterexample_replay",
+          "BoundaryRecord3ef81630",
+          "BoundaryError3ef81630",
+          "checked_invariant_3ef81630",
+          "new",
+          "validate_terms",
+          "validate_product_states",
+          "dims",
+          "position",
+          "total_dimension",
+          "initial_state",
+          "canonical_edge",
+          "embed_operator",
+          "selected_terms",
+          "hamiltonian",
+          "partial_trace",
+          "incident_norm_replay",
+          "global_derivative",
+          "apply_p_e",
+          "normal_rate_replay",
+          "edge_evolution_replay",
+          "short_time_bound_replay",
+          "half_slope_window",
+          "build_tfim_terms",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "close",
+          "pass45_premise_inventory",
+          "the_pass45_counterexample_and_the_positive_rhs_check",
+          "worked_examples_reproduce_the_closed_forms",
+          "premises_are_validated_at_construction",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "e4a1d3217bf6f2abd032782f2d5d391812b55fbd3d7e622e7f36385cfeb21f01"
+    }
+  ],
+  "current_contract": "e4a1d3217bf6f2abd032782f2d5d391812b55fbd3d7e622e7f36385cfeb21f01",
+  "current_scoring": "115f9991641af0963054083f11aa0408a380228becb619f8088620dfb230dc2c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1522,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/quantum_lattice.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/quantum_lattice.rs\",\n    \"sha256\": \"c30ac01631384a6b80c4d6a2ad43c962fcf2729fde2731e420c5ba5951516704\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Floating-point calculations include finiteness/range guards.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=70, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/quantum_lattice.rs\",\n      \"sha256\": \"c30ac01631384a6b80c4d6a2ad43c962fcf2729fde2731e420c5ba5951516704\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/quantum_lattice.rs",
+          "sha256": "c30ac01631384a6b80c4d6a2ad43c962fcf2729fde2731e420c5ba5951516704"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Floating-point calculations include finiteness/range guards.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=70, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/quantum_lattice.rs",
+            "sha256": "c30ac01631384a6b80c4d6a2ad43c962fcf2729fde2731e420c5ba5951516704"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "115f9991641af0963054083f11aa0408a380228becb619f8088620dfb230dc2c"
+    }
+  ]
+}

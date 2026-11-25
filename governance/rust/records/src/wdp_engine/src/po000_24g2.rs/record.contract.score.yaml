@@ -1,0 +1,234 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/po000_24g2.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/po000_24g2.rs",
+      "sha256": "4459543c0723cd51fa890c446daf51d9bf5a1002540707a107852cba6cf0c2a2"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-po000_24g2.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "PO-000 §5.2--§5.4.1 and §5.8 (J = 1): the `24 g^2` short-time defect chain, computed exactly on declared qubit instances. Paper: `projection_obstruction.md` (external atlas, paper 002). * Lemm...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ORIGIN",
+      "CLAIM",
+      "AUTHORITY_EFFECT_TEXT",
+      "MUTATION_KILLS",
+      "CountingConstants",
+      "support_count_first",
+      "support_count_second",
+      "counting_constants",
+      "lemma54_site_coeff",
+      "lemma54_residual_coeff",
+      "theorem55_remainder_coeff",
+      "Local",
+      "Jump",
+      "Instance",
+      "Prepared",
+      "reduce",
+      "tangent",
+      "EdgeRate",
+      "edge_rate",
+      "residual_jets",
+      "TermNormal",
+      "per_term_normal",
+      "series_order",
+      "DefectEnclosure",
+      "defect_at",
+      "BoundCheck",
+      "check_bound",
+      "needed_coeff_hi",
+      "pauli",
+      "xx_pair",
+      "factorial",
+      "binom",
+      "eps",
+      "valid_support",
+      "valid_qubit_state",
+      "new",
+      "hamiltonian_part",
+      "dissipator_part",
+      "generator",
+      "jets",
+      "term_norms",
+      "incident_norm",
+      "strengths",
+      "incident_strength",
+      "branch_first",
+      "branch_second",
+      "residual_branch_bound",
+      "double_commutator",
+      "generator_bound",
+      "pp",
+      "term",
+      "state",
+      "ket0",
+      "plus",
+      "instance",
+      "tfim_chain4",
+      "mixed_chain3",
+      "tangent_pair",
+      "zz_product_pair",
+      "strong_field_pair",
+      "damped_pair",
+      "edges"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2254,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/po000_24g2.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/po000_24g2.rs\",\n    \"sha256\": \"4459543c0723cd51fa890c446daf51d9bf5a1002540707a107852cba6cf0c2a2\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-po000_24g2.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"PO-000 §5.2--§5.4.1 and §5.8 (J = 1): the `24 g^2` short-time defect chain, computed exactly on declared qubit instances. Paper: `projection_obstruction.md` (external atlas, paper 002). * Lemm...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ORIGIN\",\n    \"CLAIM\",\n    \"AUTHORITY_EFFECT_TEXT\",\n    \"MUTATION_KILLS\",\n    \"CountingConstants\",\n    \"support_count_first\",\n    \"support_count_second\",\n    \"counting_constants\",\n    \"lemma54_site_coeff\",\n    \"lemma54_residual_coeff\",\n    \"theorem55_remainder_coeff\",\n    \"Local\",\n    \"Jump\",\n    \"Instance\",\n    \"Prepared\",\n    \"reduce\",\n    \"tangent\",\n    \"EdgeRate\",\n    \"edge_rate\",\n    \"residual_jets\",\n    \"TermNormal\",\n    \"per_term_normal\",\n    \"series_order\",\n    \"DefectEnclosure\",\n    \"defect_at\",\n    \"BoundCheck\",\n    \"check_bound\",\n    \"needed_coeff_hi\",\n    \"pauli\",\n    \"xx_pair\",\n    \"factorial\",\n    \"binom\",\n    \"eps\",\n    \"valid_support\",\n    \"valid_qubit_state\",\n    \"new\",\n    \"hamiltonian_part\",\n    \"dissipator_part\",\n    \"generator\",\n    \"jets\",\n    \"term_norms\",\n    \"incident_norm\",\n    \"strengths\",\n    \"incident_strength\",\n    \"branch_first\",\n    \"branch_second\",\n    \"residual_branch_bound\",\n    \"double_commutator\",\n    \"generator_bound\",\n    \"pp\",\n    \"term\",\n    \"state\",\n    \"ket0\",\n    \"plus\",\n    \"instance\",\n    \"tfim_chain4\",\n    \"mixed_chain3\",\n    \"tangent_pair\",\n    \"zz_product_pair\",\n    \"strong_field_pair\",\n    \"damped_pair\",\n    \"edges\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/po000_24g2.rs",
+          "sha256": "4459543c0723cd51fa890c446daf51d9bf5a1002540707a107852cba6cf0c2a2"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-po000_24g2.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "PO-000 §5.2--§5.4.1 and §5.8 (J = 1): the `24 g^2` short-time defect chain, computed exactly on declared qubit instances. Paper: `projection_obstruction.md` (external atlas, paper 002). * Lemm...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ORIGIN",
+          "CLAIM",
+          "AUTHORITY_EFFECT_TEXT",
+          "MUTATION_KILLS",
+          "CountingConstants",
+          "support_count_first",
+          "support_count_second",
+          "counting_constants",
+          "lemma54_site_coeff",
+          "lemma54_residual_coeff",
+          "theorem55_remainder_coeff",
+          "Local",
+          "Jump",
+          "Instance",
+          "Prepared",
+          "reduce",
+          "tangent",
+          "EdgeRate",
+          "edge_rate",
+          "residual_jets",
+          "TermNormal",
+          "per_term_normal",
+          "series_order",
+          "DefectEnclosure",
+          "defect_at",
+          "BoundCheck",
+          "check_bound",
+          "needed_coeff_hi",
+          "pauli",
+          "xx_pair",
+          "factorial",
+          "binom",
+          "eps",
+          "valid_support",
+          "valid_qubit_state",
+          "new",
+          "hamiltonian_part",
+          "dissipator_part",
+          "generator",
+          "jets",
+          "term_norms",
+          "incident_norm",
+          "strengths",
+          "incident_strength",
+          "branch_first",
+          "branch_second",
+          "residual_branch_bound",
+          "double_commutator",
+          "generator_bound",
+          "pp",
+          "term",
+          "state",
+          "ket0",
+          "plus",
+          "instance",
+          "tfim_chain4",
+          "mixed_chain3",
+          "tangent_pair",
+          "zz_product_pair",
+          "strong_field_pair",
+          "damped_pair",
+          "edges"
+        ]
+      },
+      "sha256": "34686bc4af429f97dc971aaedc53bac89541665ec031ed96034d71d5b7042bcf"
+    }
+  ],
+  "current_contract": "34686bc4af429f97dc971aaedc53bac89541665ec031ed96034d71d5b7042bcf",
+  "current_scoring": "9907398ae54850a5f3a5466e72b16470cf7a281b8cfc9ceea39e8351a65cbbaa",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1486,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/po000_24g2.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/po000_24g2.rs\",\n    \"sha256\": \"4459543c0723cd51fa890c446daf51d9bf5a1002540707a107852cba6cf0c2a2\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=16 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=17, cognitive_upper_bound=79, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/po000_24g2.rs\",\n      \"sha256\": \"4459543c0723cd51fa890c446daf51d9bf5a1002540707a107852cba6cf0c2a2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/po000_24g2.rs",
+          "sha256": "4459543c0723cd51fa890c446daf51d9bf5a1002540707a107852cba6cf0c2a2"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=16 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=17, cognitive_upper_bound=79, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/po000_24g2.rs",
+            "sha256": "4459543c0723cd51fa890c446daf51d9bf5a1002540707a107852cba6cf0c2a2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "9907398ae54850a5f3a5466e72b16470cf7a281b8cfc9ceea39e8351a65cbbaa"
+    }
+  ]
+}

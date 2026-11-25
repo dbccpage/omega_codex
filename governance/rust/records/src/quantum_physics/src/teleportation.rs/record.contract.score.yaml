@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/teleportation.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/teleportation.rs",
+      "sha256": "df9980e57416df0df1a52f34526ace30997891248ece78c1f5f37ba314df0050"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:teleportation.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/teleportation.rs and live SHA-256 df9980e57416df0df1a52f34526ace30997891248ece78c1f5f37ba314df0050.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Quantum teleportation of a qubit, derived from the three-qubit state. Alice holds the input qubit `A` in `|psi> = alpha|0> + beta|1>` and half `B` of the pair `|Phi+>_BC = (|00> + |11>)/sqrt 2`; Bob holds `C`. For a Bell state `|mu>_AB` the",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AUTHORITY_FENCE",
+      "TeleportationError",
+      "AliceBellMeasurementOutcome",
+      "TeleportationResult",
+      "Teleportation",
+      "ExactTeleportationOutcome",
+      "ExactTeleportationError",
+      "QuditTeleportationOutcome",
+      "teleport_qudit"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1458,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/teleportation.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/teleportation.rs\",\n    \"sha256\": \"df9980e57416df0df1a52f34526ace30997891248ece78c1f5f37ba314df0050\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:teleportation.rs\",\n  \"purpose\": \"Quantum teleportation of a qubit, derived from the three-qubit state. Alice holds the input qubit `A` in `|psi> = alpha|0> + beta|1>` and half `B` of the pair `|Phi+>_BC = (|00> + |11>)/sqrt 2`; Bob holds `C`. For a Bell state `|mu>_AB` the\",\n  \"symbols\": [\n    \"AUTHORITY_FENCE\",\n    \"TeleportationError\",\n    \"AliceBellMeasurementOutcome\",\n    \"TeleportationResult\",\n    \"Teleportation\",\n    \"ExactTeleportationOutcome\",\n    \"ExactTeleportationError\",\n    \"QuditTeleportationOutcome\",\n    \"teleport_qudit\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/teleportation.rs and live SHA-256 df9980e57416df0df1a52f34526ace30997891248ece78c1f5f37ba314df0050.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/teleportation.rs",
+          "sha256": "df9980e57416df0df1a52f34526ace30997891248ece78c1f5f37ba314df0050"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:teleportation.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/teleportation.rs and live SHA-256 df9980e57416df0df1a52f34526ace30997891248ece78c1f5f37ba314df0050.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Quantum teleportation of a qubit, derived from the three-qubit state. Alice holds the input qubit `A` in `|psi> = alpha|0> + beta|1>` and half `B` of the pair `|Phi+>_BC = (|00> + |11>)/sqrt 2`; Bob holds `C`. For a Bell state `|mu>_AB` the",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AUTHORITY_FENCE",
+          "TeleportationError",
+          "AliceBellMeasurementOutcome",
+          "TeleportationResult",
+          "Teleportation",
+          "ExactTeleportationOutcome",
+          "ExactTeleportationError",
+          "QuditTeleportationOutcome",
+          "teleport_qudit"
+        ]
+      },
+      "sha256": "f4b3f430f04932e8e27c49d75df945a031d4138f020efebb845c75dc6231ef43"
+    }
+  ],
+  "current_contract": "f4b3f430f04932e8e27c49d75df945a031d4138f020efebb845c75dc6231ef43",
+  "current_scoring": "50b27fa13e8b0c27d5bb06f754b8b2843e7fe3e47ddc2c9dfbdd17575be72d1e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1859,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/teleportation.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/teleportation.rs\",\n    \"sha256\": \"df9980e57416df0df1a52f34526ace30997891248ece78c1f5f37ba314df0050\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Numerical\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:teleportation.rs, AuthorityEffect=None, and 9 extracted symbols.\",\n    \"G2\": \"Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=7, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=51, max_nesting=4 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 533,\n    \"file_total_ccn\": 103,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 51,\n    \"max_nesting\": 4,\n    \"method_count\": 32\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/teleportation.rs\",\n      \"sha256\": \"df9980e57416df0df1a52f34526ace30997891248ece78c1f5f37ba314df0050\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/teleportation.rs",
+          "sha256": "df9980e57416df0df1a52f34526ace30997891248ece78c1f5f37ba314df0050"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:teleportation.rs, AuthorityEffect=None, and 9 extracted symbols.",
+          "G2": "Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=7, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=51, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/teleportation.rs",
+            "sha256": "df9980e57416df0df1a52f34526ace30997891248ece78c1f5f37ba314df0050"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 51,
+          "file_max_ccn": 9,
+          "file_nloc": 533,
+          "file_total_ccn": 103,
+          "max_nesting": 4,
+          "method_count": 32
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "50b27fa13e8b0c27d5bb06f754b8b2843e7fe3e47ddc2c9dfbdd17575be72d1e"
+    }
+  ]
+}

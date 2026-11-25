@@ -1,0 +1,174 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/tm_projection.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/tm_projection.rs",
+      "sha256": "754570f0e9574d36ad02bf00bc4913bbfe31c45bd46d992247a84e6cb4aa4f34"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-tm_projection.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16222 (`TMPROJECTION`). Finite census of `lean4/Computation/TMProjection.lean`. The Lean file is unchanged. `eraseRun`, `scanRun`, and every longer word stay there. This census does not cl...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "STATES",
+      "WORD_LEN_MAX",
+      "WORDS",
+      "PAIR_LEN_MAX",
+      "PAIR_WORDS",
+      "PAIRS",
+      "BLANK_SKIP_ROWS",
+      "Cell",
+      "Stmt",
+      "Trans",
+      "Cfg",
+      "Census",
+      "word_in_census",
+      "component_in_census",
+      "fst_machine",
+      "initial",
+      "tape_order",
+      "output",
+      "step",
+      "clock",
+      "dec",
+      "tpair",
+      "projection_budget",
+      "fst_all_holds",
+      "fst_pair_holds",
+      "blank_between_true_and_false",
+      "census_words",
+      "tm_projection_census",
+      "cons",
+      "tail",
+      "tm_projection_census_counts",
+      "tm_projection_outside_rows_are_not_counted"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1675,
+      "original_paths": [
+        "code/rust/src/spine/succession/tm_projection.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/tm_projection.rs\",\n    \"sha256\": \"754570f0e9574d36ad02bf00bc4913bbfe31c45bd46d992247a84e6cb4aa4f34\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-tm_projection.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16222 (`TMPROJECTION`). Finite census of `lean4/Computation/TMProjection.lean`. The Lean file is unchanged. `eraseRun`, `scanRun`, and every longer word stay there. This census does not cl...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"STATES\",\n    \"WORD_LEN_MAX\",\n    \"WORDS\",\n    \"PAIR_LEN_MAX\",\n    \"PAIR_WORDS\",\n    \"PAIRS\",\n    \"BLANK_SKIP_ROWS\",\n    \"Cell\",\n    \"Stmt\",\n    \"Trans\",\n    \"Cfg\",\n    \"Census\",\n    \"word_in_census\",\n    \"component_in_census\",\n    \"fst_machine\",\n    \"initial\",\n    \"tape_order\",\n    \"output\",\n    \"step\",\n    \"clock\",\n    \"dec\",\n    \"tpair\",\n    \"projection_budget\",\n    \"fst_all_holds\",\n    \"fst_pair_holds\",\n    \"blank_between_true_and_false\",\n    \"census_words\",\n    \"tm_projection_census\",\n    \"cons\",\n    \"tail\",\n    \"tm_projection_census_counts\",\n    \"tm_projection_outside_rows_are_not_counted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/tm_projection.rs",
+          "sha256": "754570f0e9574d36ad02bf00bc4913bbfe31c45bd46d992247a84e6cb4aa4f34"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-tm_projection.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16222 (`TMPROJECTION`). Finite census of `lean4/Computation/TMProjection.lean`. The Lean file is unchanged. `eraseRun`, `scanRun`, and every longer word stay there. This census does not cl...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "STATES",
+          "WORD_LEN_MAX",
+          "WORDS",
+          "PAIR_LEN_MAX",
+          "PAIR_WORDS",
+          "PAIRS",
+          "BLANK_SKIP_ROWS",
+          "Cell",
+          "Stmt",
+          "Trans",
+          "Cfg",
+          "Census",
+          "word_in_census",
+          "component_in_census",
+          "fst_machine",
+          "initial",
+          "tape_order",
+          "output",
+          "step",
+          "clock",
+          "dec",
+          "tpair",
+          "projection_budget",
+          "fst_all_holds",
+          "fst_pair_holds",
+          "blank_between_true_and_false",
+          "census_words",
+          "tm_projection_census",
+          "cons",
+          "tail",
+          "tm_projection_census_counts",
+          "tm_projection_outside_rows_are_not_counted"
+        ]
+      },
+      "sha256": "b8708fb6a200e96966b3809edc46ca8a7b8d12a5bc32f24d770ca043883d4d4e"
+    }
+  ],
+  "current_contract": "b8708fb6a200e96966b3809edc46ca8a7b8d12a5bc32f24d770ca043883d4d4e",
+  "current_scoring": "5a77fe393f372a621b3e4dea22b448ca6e12bfc304230343bad6fa5b167c5d53",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1495,
+      "original_paths": [
+        "code/rust/src/spine/succession/tm_projection.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/tm_projection.rs\",\n    \"sha256\": \"754570f0e9574d36ad02bf00bc4913bbfe31c45bd46d992247a84e6cb4aa4f34\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=24, cognitive_upper_bound=65, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/tm_projection.rs\",\n      \"sha256\": \"754570f0e9574d36ad02bf00bc4913bbfe31c45bd46d992247a84e6cb4aa4f34\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/tm_projection.rs",
+          "sha256": "754570f0e9574d36ad02bf00bc4913bbfe31c45bd46d992247a84e6cb4aa4f34"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=24, cognitive_upper_bound=65, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/tm_projection.rs",
+            "sha256": "754570f0e9574d36ad02bf00bc4913bbfe31c45bd46d992247a84e6cb4aa4f34"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "5a77fe393f372a621b3e4dea22b448ca6e12bfc304230343bad6fa5b167c5d53"
+    }
+  ]
+}

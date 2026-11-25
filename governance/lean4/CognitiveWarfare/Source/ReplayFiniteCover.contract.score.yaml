@@ -1,0 +1,268 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+      "sha256": "3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:ReplayFiniteCover",
+    "symbols": [
+      "suffixes",
+      "dirs",
+      "attempts",
+      "bellDirs",
+      "policyDirs",
+      "files",
+      "manifest",
+      "manifest_partition",
+      "replay_partition",
+      "AuthorityEffect",
+      "Ledger",
+      "raiseOnly",
+      "policyReplay",
+      "salience_gate",
+      "Box",
+      "Row",
+      "plus",
+      "scale",
+      "zeroBox",
+      "white",
+      "ma",
+      "mb",
+      "Normal",
+      "ZeroCoboundary",
+      "overlap_necessary",
+      "prodNum",
+      "overlap_product",
+      "Atom",
+      "alice",
+      "bob",
+      "det",
+      "corr",
+      "chsh",
+      "atom_facts",
+      "compatible_add",
+      "total",
+      "mass",
+      "local_overlap",
+      "corr_add",
+      "corr_scale",
+      "chsh_scale",
+      "Weights",
+      "value",
+      "canonical",
+      "canonical_value",
+      "value_add",
+      "value_zero",
+      "Feasible",
+      "canonical_feasible",
+      "mixture_bound",
+      "dual_criterion",
+      "zeros",
+      "all_plus_infeasible",
+      "HasJoint",
+      "joint_bound",
+      "facets",
+      "excess",
+      "pr",
+      "hardy",
+      "finite_boxes",
+      "no_global_joint",
+      "Supported",
+      "hardy_event",
+      "whiteMix",
+      "mix_corr",
+      "mix_score",
+      "visibility_to_bound",
+      "nearBox",
+      "visibility_example",
+      "Job",
+      "Input",
+      "inScope",
+      "scope_separation"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean at sha256 3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+        "sha256": "3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957"
+      }
+    ]
+  },
+  "current_contract": "145288535a7a0abbfa83f790401b947f9b5c8b002f645b6618667cf68d9ce929",
+  "current_scoring": "65e16f63dd4a1a4846606dee9dbc5a4ed259e7decaab66fd5055703c21610c13",
+  "contract_history": [
+    {
+      "sha256": "145288535a7a0abbfa83f790401b947f9b5c8b002f645b6618667cf68d9ce929",
+      "bytes": 2347,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+          "sha256": "3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:ReplayFiniteCover",
+        "symbols": [
+          "suffixes",
+          "dirs",
+          "attempts",
+          "bellDirs",
+          "policyDirs",
+          "files",
+          "manifest",
+          "manifest_partition",
+          "replay_partition",
+          "AuthorityEffect",
+          "Ledger",
+          "raiseOnly",
+          "policyReplay",
+          "salience_gate",
+          "Box",
+          "Row",
+          "plus",
+          "scale",
+          "zeroBox",
+          "white",
+          "ma",
+          "mb",
+          "Normal",
+          "ZeroCoboundary",
+          "overlap_necessary",
+          "prodNum",
+          "overlap_product",
+          "Atom",
+          "alice",
+          "bob",
+          "det",
+          "corr",
+          "chsh",
+          "atom_facts",
+          "compatible_add",
+          "total",
+          "mass",
+          "local_overlap",
+          "corr_add",
+          "corr_scale",
+          "chsh_scale",
+          "Weights",
+          "value",
+          "canonical",
+          "canonical_value",
+          "value_add",
+          "value_zero",
+          "Feasible",
+          "canonical_feasible",
+          "mixture_bound",
+          "dual_criterion",
+          "zeros",
+          "all_plus_infeasible",
+          "HasJoint",
+          "joint_bound",
+          "facets",
+          "excess",
+          "pr",
+          "hardy",
+          "finite_boxes",
+          "no_global_joint",
+          "Supported",
+          "hardy_event",
+          "whiteMix",
+          "mix_corr",
+          "mix_score",
+          "visibility_to_bound",
+          "nearBox",
+          "visibility_example",
+          "Job",
+          "Input",
+          "inScope",
+          "scope_separation"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean at sha256 3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+            "sha256": "3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean\",\n    \"sha256\": \"3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:Source:ReplayFiniteCover\",\n  \"symbols\": [\n    \"suffixes\",\n    \"dirs\",\n    \"attempts\",\n    \"bellDirs\",\n    \"policyDirs\",\n    \"files\",\n    \"manifest\",\n    \"manifest_partition\",\n    \"replay_partition\",\n    \"AuthorityEffect\",\n    \"Ledger\",\n    \"raiseOnly\",\n    \"policyReplay\",\n    \"salience_gate\",\n    \"Box\",\n    \"Row\",\n    \"plus\",\n    \"scale\",\n    \"zeroBox\",\n    \"white\",\n    \"ma\",\n    \"mb\",\n    \"Normal\",\n    \"ZeroCoboundary\",\n    \"overlap_necessary\",\n    \"prodNum\",\n    \"overlap_product\",\n    \"Atom\",\n    \"alice\",\n    \"bob\",\n    \"det\",\n    \"corr\",\n    \"chsh\",\n    \"atom_facts\",\n    \"compatible_add\",\n    \"total\",\n    \"mass\",\n    \"local_overlap\",\n    \"corr_add\",\n    \"corr_scale\",\n    \"chsh_scale\",\n    \"Weights\",\n    \"value\",\n    \"canonical\",\n    \"canonical_value\",\n    \"value_add\",\n    \"value_zero\",\n    \"Feasible\",\n    \"canonical_feasible\",\n    \"mixture_bound\",\n    \"dual_criterion\",\n    \"zeros\",\n    \"all_plus_infeasible\",\n    \"HasJoint\",\n    \"joint_bound\",\n    \"facets\",\n    \"excess\",\n    \"pr\",\n    \"hardy\",\n    \"finite_boxes\",\n    \"no_global_joint\",\n    \"Supported\",\n    \"hardy_event\",\n    \"whiteMix\",\n    \"mix_corr\",\n    \"mix_score\",\n    \"visibility_to_bound\",\n    \"nearBox\",\n    \"visibility_example\",\n    \"Job\",\n    \"Input\",\n    \"inScope\",\n    \"scope_separation\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean at sha256 3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean\",\n      \"sha256\": \"3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "65e16f63dd4a1a4846606dee9dbc5a4ed259e7decaab66fd5055703c21610c13",
+      "bytes": 1189,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+          "sha256": "3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 360,
+          "size_bytes": 12494,
+          "theorem_count": 27,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 73
+        },
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+            "sha256": "3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean\",\n    \"sha256\": \"3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 360,\n    \"size_bytes\": 12494,\n    \"theorem_count\": 27,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 73\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean\",\n      \"sha256\": \"3a2c8ec4a2f7b31bf4b225d56b3a282bea17e8a534d92a826227a3070ed6f957\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean"
+      ]
+    }
+  ]
+}

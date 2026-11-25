@@ -1,0 +1,202 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean",
+      "sha256": "7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:CtFiniteDistinguishabilityReportFibers",
+    "symbols": [
+      "contract.ct_finite_distinguishability_report_fibers."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean at sha256 7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean",
+        "sha256": "7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "0cc15129c1199faf470ef6b4939b9c8ca284bf5df8a558a4b28415e13323590f",
+      "bytes": 1461,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/ct_finite_distinguishability_report_fibers.lean",
+          "sha256": "7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/ct_finite_distinguishability_report_fibers",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.ct_finite_distinguishability_report_fibers.«FrontierDistinguishability.separatedByTask_imp_disjoint_image»",
+          "contract.ct_finite_distinguishability_report_fibers.«FrontierDistinguishability.disjoint_image_imp_separatedByTask»",
+          "contract.ct_finite_distinguishability_report_fibers.«FrontierDistinguishability.separatedByTask_iff_disjoint_image»",
+          "contract.ct_finite_distinguishability_report_fibers.«FrontierDistinguishability.fiberConstant_indicator_of_disjoint_image»",
+          "contract.ct_finite_distinguishability_report_fibers.«FrontierDistinguishability.exhaustive_distinguishability_check_le4_le3»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/ct_finite_distinguishability_report_fibers.lean\",\n    \"sha256\": \"7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/ct_finite_distinguishability_report_fibers\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.ct_finite_distinguishability_report_fibers.«FrontierDistinguishability.separatedByTask_imp_disjoint_image»\",\n    \"contract.ct_finite_distinguishability_report_fibers.«FrontierDistinguishability.disjoint_image_imp_separatedByTask»\",\n    \"contract.ct_finite_distinguishability_report_fibers.«FrontierDistinguishability.separatedByTask_iff_disjoint_image»\",\n    \"contract.ct_finite_distinguishability_report_fibers.«FrontierDistinguishability.fiberConstant_indicator_of_disjoint_image»\",\n    \"contract.ct_finite_distinguishability_report_fibers.«FrontierDistinguishability.exhaustive_distinguishability_check_le4_le3»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/ct_finite_distinguishability_report_fibers.lean"
+      ]
+    },
+    {
+      "sha256": "7fc477d6a0fb7927ab1c00e07afcb784d88dca2295dbca73eef807d15b2acccc",
+      "bytes": 1263,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean",
+          "sha256": "7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:CtFiniteDistinguishabilityReportFibers",
+        "symbols": [
+          "contract.ct_finite_distinguishability_report_fibers."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean at sha256 7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean",
+            "sha256": "7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean\",\n    \"sha256\": \"7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:CtFiniteDistinguishabilityReportFibers\",\n  \"symbols\": [\n    \"contract.ct_finite_distinguishability_report_fibers.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean at sha256 7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean\",\n      \"sha256\": \"7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean"
+      ]
+    }
+  ],
+  "current_contract": "7fc477d6a0fb7927ab1c00e07afcb784d88dca2295dbca73eef807d15b2acccc",
+  "current_scoring": "f26997f0447124f6e76ee8deb743b691a5038e9316ca01cff96602d0cce3aea3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "20a052e5aa307c482ae51f57574573ef8fb56b34a402308bc710041b47f64e99",
+      "bytes": 877,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/ct_finite_distinguishability_report_fibers.lean",
+          "sha256": "7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 44,
+          "size_bytes": 3139,
+          "sorry_count": 5,
+          "theorem_count": 5
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/ct_finite_distinguishability_report_fibers.lean\",\n    \"sha256\": \"7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 44,\n    \"size_bytes\": 3139,\n    \"sorry_count\": 5,\n    \"theorem_count\": 5\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/ct_finite_distinguishability_report_fibers.lean"
+      ]
+    },
+    {
+      "sha256": "f26997f0447124f6e76ee8deb743b691a5038e9316ca01cff96602d0cce3aea3",
+      "bytes": 1278,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean",
+          "sha256": "7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 44,
+          "size_bytes": 3139,
+          "theorem_count": 5,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean",
+            "sha256": "7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean\",\n    \"sha256\": \"7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 44,\n    \"size_bytes\": 3139,\n    \"theorem_count\": 5,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean\",\n      \"sha256\": \"7679b724c4a6973f4d3bccdd54fba5903b86232052f904b84ac6faed483eef66\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/CtFiniteDistinguishabilityReportFibers.lean"
+      ]
+    }
+  ]
+}

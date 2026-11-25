@@ -3,40 +3,33 @@
   "artifact": "code/rust/src/holonomy/connection.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/holonomy/connection.rs",
-      "sha256": "b60e735889c51ac40e346a90f260e0a10fa7b4fb699c7ac7a09a7130d49d93ad"
+      "sha256": "73e90de2e3f43122b3b06ddfb4303c421d11164d723be22e02bacd5bbe0cbabf"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/holonomy/connection.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
+    "contract_urn": "urn:tfqm:source:src:holonomy:connection",
     "evidence": [
       {
         "path": "code/rust/src/holonomy/connection.rs",
-        "sha256": "b60e735889c51ac40e346a90f260e0a10fa7b4fb699c7ac7a09a7130d49d93ad"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        "sha256": "73e90de2e3f43122b3b06ddfb4303c421d11164d723be22e02bacd5bbe0cbabf"
       }
     ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Discrete connection (lattice gauge field) mapping oriented edges to exact rational matrices GL(d, Q). AuthorityEffect: None. Governing Rule: RULE[user_global] (Edge inversion law U(v, u) = U(u, v)^-1, Zero-Float Law).",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "b60e735889c51ac40e346a90f260e0a10fa7b4fb699c7ac7a09a7130d49d93ad",
-    "subject": "code/rust/src/holonomy/connection.rs"
+    "symbols": [
+      "DiscreteConnection",
+      "Connection"
+    ]
   },
   "contract_history": [
     {
@@ -860,10 +853,47 @@
         "subject": "code/rust/src/holonomy/connection.rs"
       },
       "sha256": "36c1bc75014a21f33531d4a7350cd0e960cf6c884bb689ac2369a231a9dc7ac5"
+    },
+    {
+      "bytes": 1216,
+      "original_paths": [
+        "code/rust/src/holonomy/connection.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/connection.rs\",\n    \"sha256\": \"73e90de2e3f43122b3b06ddfb4303c421d11164d723be22e02bacd5bbe0cbabf\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/holonomy/connection.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:holonomy:connection\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Discrete connection (lattice gauge field) mapping oriented edges to exact rational matrices GL(d, Q). AuthorityEffect: None. Governing Rule: RULE[user_global] (Edge inversion law U(v, u) = U(u, v)^-1, Zero-Float Law).\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DiscreteConnection\",\n    \"Connection\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/holonomy/connection.rs\",\n      \"sha256\": \"73e90de2e3f43122b3b06ddfb4303c421d11164d723be22e02bacd5bbe0cbabf\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/connection.rs",
+          "sha256": "73e90de2e3f43122b3b06ddfb4303c421d11164d723be22e02bacd5bbe0cbabf"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/holonomy/connection.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:holonomy:connection",
+        "evidence": [
+          {
+            "path": "code/rust/src/holonomy/connection.rs",
+            "sha256": "73e90de2e3f43122b3b06ddfb4303c421d11164d723be22e02bacd5bbe0cbabf"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Discrete connection (lattice gauge field) mapping oriented edges to exact rational matrices GL(d, Q). AuthorityEffect: None. Governing Rule: RULE[user_global] (Edge inversion law U(v, u) = U(u, v)^-1, Zero-Float Law).",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DiscreteConnection",
+          "Connection"
+        ]
+      },
+      "sha256": "212aff30b5659dc246ae782d1a0ce9ebf92d29a142548e3f59f2b30e7612d625"
     }
   ],
-  "current_contract": "36c1bc75014a21f33531d4a7350cd0e960cf6c884bb689ac2369a231a9dc7ac5",
-  "current_scoring": "6c11825214188ddb05d04c354982954acf45bd716fa5aca7364c11774adbe93a",
+  "current_contract": "212aff30b5659dc246ae782d1a0ce9ebf92d29a142548e3f59f2b30e7612d625",
+  "current_scoring": "1f692d292f65a990bd39be9b1e9810be1994c1746e2dd747acff0c3fde078cf8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/holonomy/connection.rs.contract.yaml": "e8c2ed2acb98269f6a99a76d0f4d13ce242605a32a76616fd7c3a92253687638",
@@ -2263,6 +2293,63 @@
         "score_token": null
       },
       "sha256": "6c11825214188ddb05d04c354982954acf45bd716fa5aca7364c11774adbe93a"
+    },
+    {
+      "bytes": 1602,
+      "original_paths": [
+        "code/rust/src/holonomy/connection.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/connection.rs\",\n    \"sha256\": \"73e90de2e3f43122b3b06ddfb4303c421d11164d723be22e02bacd5bbe0cbabf\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=13, cognitive_upper_bound=27, max_nesting=2 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/holonomy/connection.rs\",\n      \"sha256\": \"73e90de2e3f43122b3b06ddfb4303c421d11164d723be22e02bacd5bbe0cbabf\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=203, methods=10, public_symbols=2).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 27,\n    \"file_max_ccn\": 13,\n    \"file_nloc\": 203,\n    \"max_nesting\": 2,\n    \"own_tests\": 3,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/connection.rs",
+          "sha256": "73e90de2e3f43122b3b06ddfb4303c421d11164d723be22e02bacd5bbe0cbabf"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=13, cognitive_upper_bound=27, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/holonomy/connection.rs",
+            "sha256": "73e90de2e3f43122b3b06ddfb4303c421d11164d723be22e02bacd5bbe0cbabf"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=203, methods=10, public_symbols=2).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 27,
+          "file_max_ccn": 13,
+          "file_nloc": 203,
+          "max_nesting": 2,
+          "own_tests": 3
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "1f692d292f65a990bd39be9b1e9810be1994c1746e2dd747acff0c3fde078cf8"
     }
   ]
 }

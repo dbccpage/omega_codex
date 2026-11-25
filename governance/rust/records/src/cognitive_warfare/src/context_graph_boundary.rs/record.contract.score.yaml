@@ -1,0 +1,141 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/context_graph_boundary.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/context_graph_boundary.rs",
+      "sha256": "8bda78c83b6d48d529895505a2157c05b3de6f0fd7269647bfbb5d3367d92751"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/context_graph_boundary.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:context_graph_boundary",
+    "evidence": [
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/context_graph_boundary.rs",
+        "sha256": "3efb3ed4a49cb008ff0f9e9caf74bcf182aa711addda78a9af5a23d86a90ac61"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Exact binary incidence boundaries on finite undirected graphs.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError",
+      "BoundaryCertificate",
+      "boundary",
+      "nearest_boundary"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1207,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/context_graph_boundary.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/context_graph_boundary.rs\",\n    \"sha256\": \"8bda78c83b6d48d529895505a2157c05b3de6f0fd7269647bfbb5d3367d92751\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/context_graph_boundary.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:context_graph_boundary\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact binary incidence boundaries on finite undirected graphs.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryError\",\n    \"BoundaryCertificate\",\n    \"boundary\",\n    \"nearest_boundary\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/context_graph_boundary.rs\",\n      \"sha256\": \"3efb3ed4a49cb008ff0f9e9caf74bcf182aa711addda78a9af5a23d86a90ac61\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/context_graph_boundary.rs",
+          "sha256": "8bda78c83b6d48d529895505a2157c05b3de6f0fd7269647bfbb5d3367d92751"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/context_graph_boundary.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:context_graph_boundary",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/context_graph_boundary.rs",
+            "sha256": "3efb3ed4a49cb008ff0f9e9caf74bcf182aa711addda78a9af5a23d86a90ac61"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact binary incidence boundaries on finite undirected graphs.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError",
+          "BoundaryCertificate",
+          "boundary",
+          "nearest_boundary"
+        ]
+      },
+      "sha256": "76c3ca5b5039f80a560746c44ec1907f40bd8b109803a71e2fb3b8655271fae1"
+    }
+  ],
+  "current_contract": "76c3ca5b5039f80a560746c44ec1907f40bd8b109803a71e2fb3b8655271fae1",
+  "current_scoring": "9795cacd28dce5dfe8c0350483ba7141311d6fe9decff9e94563674d5411afdb",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1657,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/context_graph_boundary.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/context_graph_boundary.rs\",\n    \"sha256\": \"8bda78c83b6d48d529895505a2157c05b3de6f0fd7269647bfbb5d3367d92751\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=0, external=5) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=11, cognitive_upper_bound=27, max_nesting=4 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/context_graph_boundary.rs\",\n      \"sha256\": \"3efb3ed4a49cb008ff0f9e9caf74bcf182aa711addda78a9af5a23d86a90ac61\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=88, methods=3, public_symbols=4).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 27,\n    \"file_max_ccn\": 11,\n    \"file_nloc\": 88,\n    \"max_nesting\": 4,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 5\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/context_graph_boundary.rs",
+          "sha256": "8bda78c83b6d48d529895505a2157c05b3de6f0fd7269647bfbb5d3367d92751"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=0, external=5) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=11, cognitive_upper_bound=27, max_nesting=4 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/context_graph_boundary.rs",
+            "sha256": "3efb3ed4a49cb008ff0f9e9caf74bcf182aa711addda78a9af5a23d86a90ac61"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=88, methods=3, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 5,
+          "cognitive_upper_bound": 27,
+          "file_max_ccn": 11,
+          "file_nloc": 88,
+          "max_nesting": 4,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "9795cacd28dce5dfe8c0350483ba7141311d6fe9decff9e94563674d5411afdb"
+    }
+  ]
+}

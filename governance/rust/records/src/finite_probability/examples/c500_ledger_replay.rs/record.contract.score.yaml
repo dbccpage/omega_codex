@@ -3,40 +3,24 @@
   "artifact": "code/rust/src/finite_probability/examples/c500_ledger_replay.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/examples/c500_ledger_replay.rs",
-      "sha256": "bccf73daa4d4d34fbfe982ffac979959ececd8b8d56a70c80a1831f9f98d4f26"
+      "sha256": "e9b31286ca84014ff39727e37698ddf7073827366ff514a05e2f104b576c9e32"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/examples/c500_ledger_replay.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/finite_probability/examples/c500_ledger_replay.rs",
-        "sha256": "bccf73daa4d4d34fbfe982ffac979959ececd8b8d56a70c80a1831f9f98d4f26"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:source:src:finite_probability:examples:c500_ledger_replay",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Source module code/rust/src/finite_probability/examples/c500_ledger_replay.rs in crate engine_finite_probability.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "bccf73daa4d4d34fbfe982ffac979959ececd8b8d56a70c80a1831f9f98d4f26",
-    "subject": "code/rust/src/finite_probability/examples/c500_ledger_replay.rs"
+    "symbols": []
   },
   "contract_history": [
     {
@@ -114,10 +98,38 @@
         "subject": "code/rust/src/finite_probability/examples/c500_ledger_replay.rs"
       },
       "sha256": "daa821d16eba618a0b8b148f2fda8a85cc8fb31d5af09b9e05dbdc5c00ffa84d"
+    },
+    {
+      "bytes": 977,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/c500_ledger_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/c500_ledger_replay.rs\",\n    \"sha256\": \"e9b31286ca84014ff39727e37698ddf7073827366ff514a05e2f104b576c9e32\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/examples/c500_ledger_replay.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:examples:c500_ledger_replay\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/finite_probability/examples/c500_ledger_replay.rs in crate engine_finite_probability.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/c500_ledger_replay.rs",
+          "sha256": "e9b31286ca84014ff39727e37698ddf7073827366ff514a05e2f104b576c9e32"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/examples/c500_ledger_replay.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:examples:c500_ledger_replay",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/finite_probability/examples/c500_ledger_replay.rs in crate engine_finite_probability.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "96016c20ee05c13fe29cf29e92362645a7e9fa3918e20cbafae72fe561517172"
     }
   ],
-  "current_contract": "daa821d16eba618a0b8b148f2fda8a85cc8fb31d5af09b9e05dbdc5c00ffa84d",
-  "current_scoring": "82a1370aa51dad64c3453bc4b8abd0a7170ebb1a48fba5b44770cfbed91dd306",
+  "current_contract": "96016c20ee05c13fe29cf29e92362645a7e9fa3918e20cbafae72fe561517172",
+  "current_scoring": "422e9c49746ba04b20758e98df8604b4568340ac8e8423ac9b1a5498d4fc7dc9",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/examples/c500_ledger_replay.rs.contract.yaml": "306431aeb04bd2bdcbc634bd0db7dcd1311958becdbfcef668b85503aa59da64",
@@ -353,6 +365,58 @@
         "score_token": null
       },
       "sha256": "82a1370aa51dad64c3453bc4b8abd0a7170ebb1a48fba5b44770cfbed91dd306"
+    },
+    {
+      "bytes": 1462,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/c500_ledger_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/c500_ledger_replay.rs\",\n    \"sha256\": \"e9b31286ca84014ff39727e37698ddf7073827366ff514a05e2f104b576c9e32\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=6, prod_panic_count=1 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=8, max_nesting=3 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Standard Rust helper/module (nloc=46, methods=1).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 8,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 46,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/c500_ledger_replay.rs",
+          "sha256": "e9b31286ca84014ff39727e37698ddf7073827366ff514a05e2f104b576c9e32"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Reachable production path contains prod_unwrap_count=6, prod_panic_count=1 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=8, max_nesting=3 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Standard Rust helper/module (nloc=46, methods=1).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 8,
+          "file_max_ccn": 6,
+          "file_nloc": 46,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "sha256": "422e9c49746ba04b20758e98df8604b4568340ac8e8423ac9b1a5498d4fc7dc9"
     }
   ]
 }

@@ -1,0 +1,158 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs",
+      "sha256": "8dd84c1c3dbe0bb0b975523de44209935248c382edfe36ddbb17831c1a834ec4"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Unit tests and negative-control mutations for the One Way of Seeing seam.",
+    "role": "test or verification harness",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ints",
+      "pairs",
+      "counting_account_values",
+      "independence_one_way",
+      "certificates",
+      "bit_clause_tables",
+      "signed_permutations_exactly_eight",
+      "quartic_not_conserved_quadratic_conserved",
+      "conjugate_state",
+      "conservation_grid",
+      "polarization_and_gram",
+      "boundaries",
+      "rt2_pos_strict_at_zero",
+      "q1_vs_h1_and_weight_separation_recurrence",
+      "gauge_normalization_not_cost_preserving_and_readout_nonnegative",
+      "review_recurrence_controls",
+      "mutations_rejected",
+      "run_all_reports_ten_checks_in_order"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1572,
+      "original_paths": [
+        "code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs\",\n    \"sha256\": \"8dd84c1c3dbe0bb0b975523de44209935248c382edfe36ddbb17831c1a834ec4\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Unit tests and negative-control mutations for the One Way of Seeing seam.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ints\",\n    \"pairs\",\n    \"counting_account_values\",\n    \"independence_one_way\",\n    \"certificates\",\n    \"bit_clause_tables\",\n    \"signed_permutations_exactly_eight\",\n    \"quartic_not_conserved_quadratic_conserved\",\n    \"conjugate_state\",\n    \"conservation_grid\",\n    \"polarization_and_gram\",\n    \"boundaries\",\n    \"rt2_pos_strict_at_zero\",\n    \"q1_vs_h1_and_weight_separation_recurrence\",\n    \"gauge_normalization_not_cost_preserving_and_readout_nonnegative\",\n    \"review_recurrence_controls\",\n    \"mutations_rejected\",\n    \"run_all_reports_ten_checks_in_order\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs",
+          "sha256": "8dd84c1c3dbe0bb0b975523de44209935248c382edfe36ddbb17831c1a834ec4"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Unit tests and negative-control mutations for the One Way of Seeing seam.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ints",
+          "pairs",
+          "counting_account_values",
+          "independence_one_way",
+          "certificates",
+          "bit_clause_tables",
+          "signed_permutations_exactly_eight",
+          "quartic_not_conserved_quadratic_conserved",
+          "conjugate_state",
+          "conservation_grid",
+          "polarization_and_gram",
+          "boundaries",
+          "rt2_pos_strict_at_zero",
+          "q1_vs_h1_and_weight_separation_recurrence",
+          "gauge_normalization_not_cost_preserving_and_readout_nonnegative",
+          "review_recurrence_controls",
+          "mutations_rejected",
+          "run_all_reports_ten_checks_in_order"
+        ]
+      },
+      "sha256": "08786d00432e8c5114a3c279840e4b559683621b89770709f22440dbe988237f"
+    }
+  ],
+  "current_contract": "08786d00432e8c5114a3c279840e4b559683621b89770709f22440dbe988237f",
+  "current_scoring": "7f85474bc441150f111f55db7e712d181b9377dfc15deabc14c18241a6b787ed",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1483,
+      "original_paths": [
+        "code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs\",\n    \"sha256\": \"8dd84c1c3dbe0bb0b975523de44209935248c382edfe36ddbb17831c1a834ec4\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=16, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs\",\n      \"sha256\": \"8dd84c1c3dbe0bb0b975523de44209935248c382edfe36ddbb17831c1a834ec4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 0,\n    \"file_max_ccn\": 1,\n    \"file_nloc\": 132,\n    \"max_nesting\": 0,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 16,\n    \"tests_total\": 16\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs",
+          "sha256": "8dd84c1c3dbe0bb0b975523de44209935248c382edfe36ddbb17831c1a834ec4"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=16, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g06/tests/test_omega_codex_seam.rs",
+            "sha256": "8dd84c1c3dbe0bb0b975523de44209935248c382edfe36ddbb17831c1a834ec4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 1,
+          "file_nloc": 132,
+          "max_nesting": 0,
+          "tests_attributed_external": 0,
+          "tests_own": 16,
+          "tests_total": 16
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "7f85474bc441150f111f55db7e712d181b9377dfc15deabc14c18241a6b787ed"
+    }
+  ]
+}

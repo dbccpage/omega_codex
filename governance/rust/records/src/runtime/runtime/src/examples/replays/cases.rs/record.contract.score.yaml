@@ -1,0 +1,151 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/runtime/src/examples/replays/cases.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/runtime/src/examples/replays/cases.rs",
+      "sha256": "422095ad2ac47e1fb3026707e58a6aea5b3fc64d1c55902493b647b37376c566"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/runtime/src/examples/replays/cases.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:runtime:src:examples:replays:cases",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/runtime/src/examples/replays/cases.rs",
+        "sha256": "422095ad2ac47e1fb3026707e58a6aea5b3fc64d1c55902493b647b37376c566"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/runtime/runtime/src/examples/replays/cases.rs in crate engine_runtime.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "FixtureCase",
+      "DemoState",
+      "DemoAdapter",
+      "default_budget",
+      "budget_for_case",
+      "operator_registry",
+      "all_cases",
+      "BoundaryRecord76bb3495",
+      "BoundaryError76bb3495"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1346,
+      "original_paths": [
+        "code/rust/src/runtime/runtime/src/examples/replays/cases.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/runtime/src/examples/replays/cases.rs\",\n    \"sha256\": \"422095ad2ac47e1fb3026707e58a6aea5b3fc64d1c55902493b647b37376c566\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/runtime/src/examples/replays/cases.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:runtime:src:examples:replays:cases\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/runtime/runtime/src/examples/replays/cases.rs in crate engine_runtime.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"FixtureCase\",\n    \"DemoState\",\n    \"DemoAdapter\",\n    \"default_budget\",\n    \"budget_for_case\",\n    \"operator_registry\",\n    \"all_cases\",\n    \"BoundaryRecord76bb3495\",\n    \"BoundaryError76bb3495\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/runtime/src/examples/replays/cases.rs\",\n      \"sha256\": \"422095ad2ac47e1fb3026707e58a6aea5b3fc64d1c55902493b647b37376c566\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/runtime/src/examples/replays/cases.rs",
+          "sha256": "422095ad2ac47e1fb3026707e58a6aea5b3fc64d1c55902493b647b37376c566"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/runtime/src/examples/replays/cases.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:runtime:src:examples:replays:cases",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/runtime/src/examples/replays/cases.rs",
+            "sha256": "422095ad2ac47e1fb3026707e58a6aea5b3fc64d1c55902493b647b37376c566"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/runtime/runtime/src/examples/replays/cases.rs in crate engine_runtime.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FixtureCase",
+          "DemoState",
+          "DemoAdapter",
+          "default_budget",
+          "budget_for_case",
+          "operator_registry",
+          "all_cases",
+          "BoundaryRecord76bb3495",
+          "BoundaryError76bb3495"
+        ]
+      },
+      "sha256": "10c52ce69223c95d469150b9d8db2c4f828e55dccec0277ae2e8cd6fed4ef2ac"
+    }
+  ],
+  "current_contract": "10c52ce69223c95d469150b9d8db2c4f828e55dccec0277ae2e8cd6fed4ef2ac",
+  "current_scoring": "a4dd47e7e6d23dbaab218c57f6764d0d54e99eceab9dbf07c30351950acf2300",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1652,
+      "original_paths": [
+        "code/rust/src/runtime/runtime/src/examples/replays/cases.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/runtime/src/examples/replays/cases.rs\",\n    \"sha256\": \"422095ad2ac47e1fb3026707e58a6aea5b3fc64d1c55902493b647b37376c566\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=13, cognitive_upper_bound=30, max_nesting=2 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/runtime/src/examples/replays/cases.rs\",\n      \"sha256\": \"422095ad2ac47e1fb3026707e58a6aea5b3fc64d1c55902493b647b37376c566\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=657, methods=35, public_symbols=9).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 30,\n    \"file_max_ccn\": 13,\n    \"file_nloc\": 657,\n    \"max_nesting\": 2,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/runtime/src/examples/replays/cases.rs",
+          "sha256": "422095ad2ac47e1fb3026707e58a6aea5b3fc64d1c55902493b647b37376c566"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=13, cognitive_upper_bound=30, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/runtime/src/examples/replays/cases.rs",
+            "sha256": "422095ad2ac47e1fb3026707e58a6aea5b3fc64d1c55902493b647b37376c566"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=657, methods=35, public_symbols=9).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 30,
+          "file_max_ccn": 13,
+          "file_nloc": 657,
+          "max_nesting": 2,
+          "own_tests": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "a4dd47e7e6d23dbaab218c57f6764d0d54e99eceab9dbf07c30351950acf2300"
+    }
+  ]
+}

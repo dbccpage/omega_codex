@@ -1,0 +1,258 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/CertificateVerifier.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/CertificateVerifier.lean",
+      "sha256": "41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:CertificateVerifier",
+    "symbols": [
+      "encNat",
+      "decNat",
+      "decNat_enc",
+      "encNat_length",
+      "decNat_len",
+      "encMarks",
+      "decMarks",
+      "decMarks_enc",
+      "decMarks_spec",
+      "encList",
+      "decList",
+      "decList_enc",
+      "decList_spec",
+      "encBodies",
+      "decBodies",
+      "decBodies_enc",
+      "decBodies_spec",
+      "encRules",
+      "decRules",
+      "decRules_enc",
+      "decRules_spec",
+      "encPairs",
+      "decPairs",
+      "decPairs_enc",
+      "decPairs_spec",
+      "encCert",
+      "decCert",
+      "decCert_enc",
+      "decCert_spec",
+      "encInput",
+      "encInstance",
+      "decInput",
+      "decInput_enc",
+      "decInput_bounds",
+      "verifyCounted",
+      "eqC_cost_pos",
+      "getC_cost_pos",
+      "applyMoveC_cost_pos",
+      "runC_none_pos",
+      "checkC_cost_pos",
+      "encPiece_pos",
+      "encInput_min",
+      "token_not_encoded",
+      "verify_encoded",
+      "verify_cost_pos",
+      "cube_mul",
+      "one_le_cubic",
+      "verify_cost_le",
+      "certOut",
+      "certSteps",
+      "verify_nil",
+      "verify_token",
+      "certOut_idem",
+      "certOut_length",
+      "certModel",
+      "Accepts",
+      "checker_poly",
+      "decides_accepts",
+      "accepts_inP",
+      "verifier_budget_poly",
+      "HasShortWitness",
+      "short_witness_np",
+      "verify_iff_check",
+      "verify_sound",
+      "swap3_verifier_cost",
+      "swap_wrong_refused",
+      "swap3_has_short_witness",
+      "token_is_not_a_certificate"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/CertificateVerifier.lean at sha256 41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/CertificateVerifier.lean",
+        "sha256": "41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2"
+      }
+    ]
+  },
+  "current_contract": "3308398ac17732d5ba77f481ad4a029c1b2104a9a85f4070754deb71c858b7e7",
+  "current_scoring": "3fa47f8437eb0943ae293aea5b945a69b0d1793166e1fe19c77585f59fd765c0",
+  "contract_history": [
+    {
+      "sha256": "3308398ac17732d5ba77f481ad4a029c1b2104a9a85f4070754deb71c858b7e7",
+      "bytes": 2436,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/CertificateVerifier.lean",
+          "sha256": "41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:CertificateVerifier",
+        "symbols": [
+          "encNat",
+          "decNat",
+          "decNat_enc",
+          "encNat_length",
+          "decNat_len",
+          "encMarks",
+          "decMarks",
+          "decMarks_enc",
+          "decMarks_spec",
+          "encList",
+          "decList",
+          "decList_enc",
+          "decList_spec",
+          "encBodies",
+          "decBodies",
+          "decBodies_enc",
+          "decBodies_spec",
+          "encRules",
+          "decRules",
+          "decRules_enc",
+          "decRules_spec",
+          "encPairs",
+          "decPairs",
+          "decPairs_enc",
+          "decPairs_spec",
+          "encCert",
+          "decCert",
+          "decCert_enc",
+          "decCert_spec",
+          "encInput",
+          "encInstance",
+          "decInput",
+          "decInput_enc",
+          "decInput_bounds",
+          "verifyCounted",
+          "eqC_cost_pos",
+          "getC_cost_pos",
+          "applyMoveC_cost_pos",
+          "runC_none_pos",
+          "checkC_cost_pos",
+          "encPiece_pos",
+          "encInput_min",
+          "token_not_encoded",
+          "verify_encoded",
+          "verify_cost_pos",
+          "cube_mul",
+          "one_le_cubic",
+          "verify_cost_le",
+          "certOut",
+          "certSteps",
+          "verify_nil",
+          "verify_token",
+          "certOut_idem",
+          "certOut_length",
+          "certModel",
+          "Accepts",
+          "checker_poly",
+          "decides_accepts",
+          "accepts_inP",
+          "verifier_budget_poly",
+          "HasShortWitness",
+          "short_witness_np",
+          "verify_iff_check",
+          "verify_sound",
+          "swap3_verifier_cost",
+          "swap_wrong_refused",
+          "swap3_has_short_witness",
+          "token_is_not_a_certificate"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/CertificateVerifier.lean at sha256 41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/CertificateVerifier.lean",
+            "sha256": "41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/CertificateVerifier.lean\",\n    \"sha256\": \"41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:CertificateVerifier\",\n  \"symbols\": [\n    \"encNat\",\n    \"decNat\",\n    \"decNat_enc\",\n    \"encNat_length\",\n    \"decNat_len\",\n    \"encMarks\",\n    \"decMarks\",\n    \"decMarks_enc\",\n    \"decMarks_spec\",\n    \"encList\",\n    \"decList\",\n    \"decList_enc\",\n    \"decList_spec\",\n    \"encBodies\",\n    \"decBodies\",\n    \"decBodies_enc\",\n    \"decBodies_spec\",\n    \"encRules\",\n    \"decRules\",\n    \"decRules_enc\",\n    \"decRules_spec\",\n    \"encPairs\",\n    \"decPairs\",\n    \"decPairs_enc\",\n    \"decPairs_spec\",\n    \"encCert\",\n    \"decCert\",\n    \"decCert_enc\",\n    \"decCert_spec\",\n    \"encInput\",\n    \"encInstance\",\n    \"decInput\",\n    \"decInput_enc\",\n    \"decInput_bounds\",\n    \"verifyCounted\",\n    \"eqC_cost_pos\",\n    \"getC_cost_pos\",\n    \"applyMoveC_cost_pos\",\n    \"runC_none_pos\",\n    \"checkC_cost_pos\",\n    \"encPiece_pos\",\n    \"encInput_min\",\n    \"token_not_encoded\",\n    \"verify_encoded\",\n    \"verify_cost_pos\",\n    \"cube_mul\",\n    \"one_le_cubic\",\n    \"verify_cost_le\",\n    \"certOut\",\n    \"certSteps\",\n    \"verify_nil\",\n    \"verify_token\",\n    \"certOut_idem\",\n    \"certOut_length\",\n    \"certModel\",\n    \"Accepts\",\n    \"checker_poly\",\n    \"decides_accepts\",\n    \"accepts_inP\",\n    \"verifier_budget_poly\",\n    \"HasShortWitness\",\n    \"short_witness_np\",\n    \"verify_iff_check\",\n    \"verify_sound\",\n    \"swap3_verifier_cost\",\n    \"swap_wrong_refused\",\n    \"swap3_has_short_witness\",\n    \"token_is_not_a_certificate\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/CertificateVerifier.lean at sha256 41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/CertificateVerifier.lean\",\n      \"sha256\": \"41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/CertificateVerifier.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "3fa47f8437eb0943ae293aea5b945a69b0d1793166e1fe19c77585f59fd765c0",
+      "bytes": 1169,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/CertificateVerifier.lean",
+          "sha256": "41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 685,
+          "size_bytes": 25520,
+          "theorem_count": 45,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 68
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/CertificateVerifier.lean",
+            "sha256": "41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/CertificateVerifier.lean\",\n    \"sha256\": \"41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 685,\n    \"size_bytes\": 25520,\n    \"theorem_count\": 45,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 68\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/CertificateVerifier.lean\",\n      \"sha256\": \"41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/CertificateVerifier.lean"
+      ]
+    }
+  ]
+}

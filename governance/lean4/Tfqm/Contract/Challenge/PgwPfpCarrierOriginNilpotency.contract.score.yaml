@@ -1,0 +1,199 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean",
+      "sha256": "6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwPfpCarrierOriginNilpotency",
+    "symbols": [
+      "contract.pgw_pfp_carrier_origin_nilpotency."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean at sha256 6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean",
+        "sha256": "6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "88e17a1b472ae3c0224617fa1bbf10b2dbac5d031e8e208d6fef9d2c5b19bce0",
+      "bytes": 1010,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pgw_pfp_carrier_origin_nilpotency.lean",
+          "sha256": "6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/pgw_pfp_carrier_origin_nilpotency",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pgw_pfp_carrier_origin_nilpotency.«SymbolCarrier.V02.no_difference_without_distinguishability»",
+          "contract.pgw_pfp_carrier_origin_nilpotency.«SymbolCarrier.V02.nilpotency_composition»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pgw_pfp_carrier_origin_nilpotency.lean\",\n    \"sha256\": \"6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/pgw_pfp_carrier_origin_nilpotency\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pgw_pfp_carrier_origin_nilpotency.«SymbolCarrier.V02.no_difference_without_distinguishability»\",\n    \"contract.pgw_pfp_carrier_origin_nilpotency.«SymbolCarrier.V02.nilpotency_composition»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pgw_pfp_carrier_origin_nilpotency.lean"
+      ]
+    },
+    {
+      "sha256": "d359df8e3b66b6a4193715c54d508b656f08d8264e78bc78aab6a3d7b707a90a",
+      "bytes": 1218,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean",
+          "sha256": "6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwPfpCarrierOriginNilpotency",
+        "symbols": [
+          "contract.pgw_pfp_carrier_origin_nilpotency."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean at sha256 6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean",
+            "sha256": "6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean\",\n    \"sha256\": \"6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwPfpCarrierOriginNilpotency\",\n  \"symbols\": [\n    \"contract.pgw_pfp_carrier_origin_nilpotency.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean at sha256 6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean\",\n      \"sha256\": \"6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean"
+      ]
+    }
+  ],
+  "current_contract": "d359df8e3b66b6a4193715c54d508b656f08d8264e78bc78aab6a3d7b707a90a",
+  "current_scoring": "3934c6fa81dc3cfdbbef8fc3b9441cca81270b3b6537479adb969affb58dbad1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "0ca34d5ecb6ab450372d62ae97e4bbe18e674661383cfa5b405f3f4d42df2e2e",
+      "bytes": 867,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pgw_pfp_carrier_origin_nilpotency.lean",
+          "sha256": "6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 16,
+          "size_bytes": 856,
+          "sorry_count": 2,
+          "theorem_count": 2
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pgw_pfp_carrier_origin_nilpotency.lean\",\n    \"sha256\": \"6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 16,\n    \"size_bytes\": 856,\n    \"sorry_count\": 2,\n    \"theorem_count\": 2\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pgw_pfp_carrier_origin_nilpotency.lean"
+      ]
+    },
+    {
+      "sha256": "3934c6fa81dc3cfdbbef8fc3b9441cca81270b3b6537479adb969affb58dbad1",
+      "bytes": 1250,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean",
+          "sha256": "6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 16,
+          "size_bytes": 856,
+          "theorem_count": 2,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean",
+            "sha256": "6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean\",\n    \"sha256\": \"6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 16,\n    \"size_bytes\": 856,\n    \"theorem_count\": 2,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean\",\n      \"sha256\": \"6f44f093fe83f3a021f0feae8df7a467e6aa73082c91ae4915d27bcfb3e8e7a1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgwPfpCarrierOriginNilpotency.lean"
+      ]
+    }
+  ]
+}

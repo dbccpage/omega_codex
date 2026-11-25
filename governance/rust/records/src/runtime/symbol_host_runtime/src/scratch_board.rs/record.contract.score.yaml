@@ -1,0 +1,149 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs",
+      "sha256": "886bb1dafdcc23d9d667bfd9b034e334d6522c8b57477bbec1a563dfe2ce51e4"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:scratch_board",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs",
+        "sha256": "886bb1dafdcc23d9d667bfd9b034e334d6522c8b57477bbec1a563dfe2ce51e4"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Host Scratch Space and Working Memory (U12). Tracks blackboard state and detects AM-4 stationary attractors across turn histories. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ATTRACTOR_REPORT_SCHEMA",
+      "TurnRecord",
+      "AttractorFinding",
+      "AttractorReport",
+      "DetectStationaryAttractorRequest",
+      "detect_stationary_attractor",
+      "BoundaryRecord2af20c03",
+      "BoundaryError2af20c03"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1442,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs\",\n    \"sha256\": \"886bb1dafdcc23d9d667bfd9b034e334d6522c8b57477bbec1a563dfe2ce51e4\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:symbol_host_runtime:src:scratch_board\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Host Scratch Space and Working Memory (U12). Tracks blackboard state and detects AM-4 stationary attractors across turn histories. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ATTRACTOR_REPORT_SCHEMA\",\n    \"TurnRecord\",\n    \"AttractorFinding\",\n    \"AttractorReport\",\n    \"DetectStationaryAttractorRequest\",\n    \"detect_stationary_attractor\",\n    \"BoundaryRecord2af20c03\",\n    \"BoundaryError2af20c03\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs\",\n      \"sha256\": \"886bb1dafdcc23d9d667bfd9b034e334d6522c8b57477bbec1a563dfe2ce51e4\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs",
+          "sha256": "886bb1dafdcc23d9d667bfd9b034e334d6522c8b57477bbec1a563dfe2ce51e4"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:scratch_board",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs",
+            "sha256": "886bb1dafdcc23d9d667bfd9b034e334d6522c8b57477bbec1a563dfe2ce51e4"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Host Scratch Space and Working Memory (U12). Tracks blackboard state and detects AM-4 stationary attractors across turn histories. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ATTRACTOR_REPORT_SCHEMA",
+          "TurnRecord",
+          "AttractorFinding",
+          "AttractorReport",
+          "DetectStationaryAttractorRequest",
+          "detect_stationary_attractor",
+          "BoundaryRecord2af20c03",
+          "BoundaryError2af20c03"
+        ]
+      },
+      "sha256": "2e72aff9ba5692c5d6b81bd385a7ff6e824def35cef1f11747b8db36377c270a"
+    }
+  ],
+  "current_contract": "2e72aff9ba5692c5d6b81bd385a7ff6e824def35cef1f11747b8db36377c270a",
+  "current_scoring": "f3be3ae64493b52888a5c8d634232ac60454c9bd66b368771fd78ef560262de5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1658,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs\",\n    \"sha256\": \"886bb1dafdcc23d9d667bfd9b034e334d6522c8b57477bbec1a563dfe2ce51e4\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=25, max_nesting=2 -> C.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs\",\n      \"sha256\": \"886bb1dafdcc23d9d667bfd9b034e334d6522c8b57477bbec1a563dfe2ce51e4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=317, methods=13, public_symbols=8).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 25,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 317,\n    \"max_nesting\": 2,\n    \"own_tests\": 4,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs",
+          "sha256": "886bb1dafdcc23d9d667bfd9b034e334d6522c8b57477bbec1a563dfe2ce51e4"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=25, max_nesting=2 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/symbol_host_runtime/src/scratch_board.rs",
+            "sha256": "886bb1dafdcc23d9d667bfd9b034e334d6522c8b57477bbec1a563dfe2ce51e4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=317, methods=13, public_symbols=8).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 25,
+          "file_max_ccn": 8,
+          "file_nloc": 317,
+          "max_nesting": 2,
+          "own_tests": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "f3be3ae64493b52888a5c8d634232ac60454c9bd66b368771fd78ef560262de5"
+    }
+  ]
+}

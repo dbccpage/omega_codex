@@ -1,0 +1,393 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean",
+      "sha256": "4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:N01Pregenesis:Der19:Evidence:MinimalChain:N11Oq05ToOq08",
+    "symbols": [
+      "Inst",
+      "insertNew",
+      "Regime",
+      "Ctx",
+      "plug",
+      "derivable",
+      "derivableBool",
+      "slotOk",
+      "wfCtx",
+      "collapsed",
+      "separable",
+      "separable_not_collapsed",
+      "ctxKernel",
+      "oq05_ctxKernel_zeroRel_iff",
+      "oq05_ctxKernel_equivalence",
+      "oq05_collapsed_iff_all_ctxKernel_zero",
+      "collapsedSetoid",
+      "collapsedKernel",
+      "oq05_collapsed_equivalence",
+      "ExplicitQRun",
+      "oq05_explicit_pair_round_bound",
+      "QuotRefRun",
+      "oq05_quotient_refinement_bound",
+      "oq05_quotient_refinement_from_one",
+      "oq05_strict_gap_for_n_ge_3",
+      "R3_after_round1",
+      "ctxUnary0",
+      "oq05_n3_unary_splits_two_pairs",
+      "oq05_collapsed4_iff_collapsed4Bool",
+      "oq05_separable4_iff_collapsed4Bool_false",
+      "oq05_regime4_strict_class_count_growth",
+      "oq05_applyDelta4_freshUnaryDelta4",
+      "oq05_stepFreshUnary4_strict_transition",
+      "oq05_stepFreshUnary4_class_count_growth",
+      "oq05_regimeRefinementRun4_to_quotRefRun",
+      "oq05_regimeRefinementRun4_round_bound",
+      "oq05_rt09_class_count_comparison",
+      "decodeFin",
+      "decode_implies_fiber_const",
+      "fiber_const_implies_decodeFin_exact",
+      "oq06_history_report_criterion_fin",
+      "Weight3",
+      "Cochain3",
+      "validRepair",
+      "weightedL1",
+      "wAsym1",
+      "wAsym2",
+      "basis1",
+      "basis2",
+      "basis3",
+      "rotEdge",
+      "rotEdge_preserves_validRepair",
+      "oq07_weights_not_forced_without_symmetry",
+      "oq07_transitive_symmetry_forces_equal_weights",
+      "HEv",
+      "HWorld",
+      "stepHWorld",
+      "GateCosts",
+      "WDPWorld",
+      "stepWDPWorld"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean at sha256 4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean",
+        "sha256": "4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31"
+      }
+    ]
+  },
+  "current_contract": "5fc84e982b851e12fad86d4be0d8f945dd2955ed24bd038cd4e0f15dca09b10f",
+  "current_scoring": "6d5d4ae784584b78be02351e38bab9782e624c8391b6828a3c3ed154a94df282",
+  "contract_history": [
+    {
+      "sha256": "7b3fb52e7ac4ebd4a0cf11942e78fed0a4c49cb02b3fbde629af17ab109d7240",
+      "bytes": 3095,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean",
+          "sha256": "4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:01_pregenesis:der_19:evidence:minimal_chain:11_oq05_to_oq08",
+        "symbols": [
+          "Inst",
+          "insertNew",
+          "Regime",
+          "Ctx",
+          "plug",
+          "derivable",
+          "derivableBool",
+          "slotOk",
+          "wfCtx",
+          "collapsed",
+          "separable",
+          "separable_not_collapsed",
+          "ctxKernel",
+          "oq05_ctxKernel_zeroRel_iff",
+          "oq05_ctxKernel_equivalence",
+          "oq05_collapsed_iff_all_ctxKernel_zero",
+          "collapsedSetoid",
+          "collapsedKernel",
+          "oq05_collapsed_equivalence",
+          "ExplicitQRun",
+          "oq05_explicit_pair_round_bound",
+          "QuotRefRun",
+          "oq05_quotient_refinement_bound",
+          "oq05_quotient_refinement_from_one",
+          "oq05_strict_gap_for_n_ge_3",
+          "R3_after_round1",
+          "ctxUnary0",
+          "oq05_n3_unary_splits_two_pairs",
+          "oq05_collapsed4_iff_collapsed4Bool",
+          "oq05_separable4_iff_collapsed4Bool_false",
+          "oq05_regime4_strict_class_count_growth",
+          "oq05_applyDelta4_freshUnaryDelta4",
+          "oq05_stepFreshUnary4_strict_transition",
+          "oq05_stepFreshUnary4_class_count_growth",
+          "oq05_regimeRefinementRun4_to_quotRefRun",
+          "oq05_regimeRefinementRun4_round_bound",
+          "oq05_rt09_class_count_comparison",
+          "decodeFin",
+          "decode_implies_fiber_const",
+          "fiber_const_implies_decodeFin_exact",
+          "oq06_history_report_criterion_fin",
+          "Weight3",
+          "Cochain3",
+          "validRepair",
+          "weightedL1",
+          "wAsym1",
+          "wAsym2",
+          "basis1",
+          "basis2",
+          "basis3",
+          "rotEdge",
+          "rotEdge_preserves_validRepair",
+          "oq07_weights_not_forced_without_symmetry",
+          "oq07_transitive_symmetry_forces_equal_weights",
+          "HEv",
+          "HWorld",
+          "stepHWorld",
+          "GateCosts",
+          "WDPWorld",
+          "stepWDPWorld",
+          "projToHorizon",
+          "horizonSpecializationCosts",
+          "oq08_refinement_commutes_at_zero_adm_ret_cost",
+          "oq08_trace_commutes_at_zero_adm_ret_cost",
+          "wdpEmptyZeroLedger",
+          "oq08_five_gate_strictly_finer_when_adm_priced"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean at sha256 4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean",
+            "sha256": "4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean\",\n    \"sha256\": \"4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:01_pregenesis:der_19:evidence:minimal_chain:11_oq05_to_oq08\",\n  \"symbols\": [\n    \"Inst\",\n    \"insertNew\",\n    \"Regime\",\n    \"Ctx\",\n    \"plug\",\n    \"derivable\",\n    \"derivableBool\",\n    \"slotOk\",\n    \"wfCtx\",\n    \"collapsed\",\n    \"separable\",\n    \"separable_not_collapsed\",\n    \"ctxKernel\",\n    \"oq05_ctxKernel_zeroRel_iff\",\n    \"oq05_ctxKernel_equivalence\",\n    \"oq05_collapsed_iff_all_ctxKernel_zero\",\n    \"collapsedSetoid\",\n    \"collapsedKernel\",\n    \"oq05_collapsed_equivalence\",\n    \"ExplicitQRun\",\n    \"oq05_explicit_pair_round_bound\",\n    \"QuotRefRun\",\n    \"oq05_quotient_refinement_bound\",\n    \"oq05_quotient_refinement_from_one\",\n    \"oq05_strict_gap_for_n_ge_3\",\n    \"R3_after_round1\",\n    \"ctxUnary0\",\n    \"oq05_n3_unary_splits_two_pairs\",\n    \"oq05_collapsed4_iff_collapsed4Bool\",\n    \"oq05_separable4_iff_collapsed4Bool_false\",\n    \"oq05_regime4_strict_class_count_growth\",\n    \"oq05_applyDelta4_freshUnaryDelta4\",\n    \"oq05_stepFreshUnary4_strict_transition\",\n    \"oq05_stepFreshUnary4_class_count_growth\",\n    \"oq05_regimeRefinementRun4_to_quotRefRun\",\n    \"oq05_regimeRefinementRun4_round_bound\",\n    \"oq05_rt09_class_count_comparison\",\n    \"decodeFin\",\n    \"decode_implies_fiber_const\",\n    \"fiber_const_implies_decodeFin_exact\",\n    \"oq06_history_report_criterion_fin\",\n    \"Weight3\",\n    \"Cochain3\",\n    \"validRepair\",\n    \"weightedL1\",\n    \"wAsym1\",\n    \"wAsym2\",\n    \"basis1\",\n    \"basis2\",\n    \"basis3\",\n    \"rotEdge\",\n    \"rotEdge_preserves_validRepair\",\n    \"oq07_weights_not_forced_without_symmetry\",\n    \"oq07_transitive_symmetry_forces_equal_weights\",\n    \"HEv\",\n    \"HWorld\",\n    \"stepHWorld\",\n    \"GateCosts\",\n    \"WDPWorld\",\n    \"stepWDPWorld\",\n    \"projToHorizon\",\n    \"horizonSpecializationCosts\",\n    \"oq08_refinement_commutes_at_zero_adm_ret_cost\",\n    \"oq08_trace_commutes_at_zero_adm_ret_cost\",\n    \"wdpEmptyZeroLedger\",\n    \"oq08_five_gate_strictly_finer_when_adm_priced\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean at sha256 4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean\",\n      \"sha256\": \"4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean"
+      ]
+    },
+    {
+      "sha256": "5fc84e982b851e12fad86d4be0d8f945dd2955ed24bd038cd4e0f15dca09b10f",
+      "bytes": 2844,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean",
+          "sha256": "4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N01Pregenesis:Der19:Evidence:MinimalChain:N11Oq05ToOq08",
+        "symbols": [
+          "Inst",
+          "insertNew",
+          "Regime",
+          "Ctx",
+          "plug",
+          "derivable",
+          "derivableBool",
+          "slotOk",
+          "wfCtx",
+          "collapsed",
+          "separable",
+          "separable_not_collapsed",
+          "ctxKernel",
+          "oq05_ctxKernel_zeroRel_iff",
+          "oq05_ctxKernel_equivalence",
+          "oq05_collapsed_iff_all_ctxKernel_zero",
+          "collapsedSetoid",
+          "collapsedKernel",
+          "oq05_collapsed_equivalence",
+          "ExplicitQRun",
+          "oq05_explicit_pair_round_bound",
+          "QuotRefRun",
+          "oq05_quotient_refinement_bound",
+          "oq05_quotient_refinement_from_one",
+          "oq05_strict_gap_for_n_ge_3",
+          "R3_after_round1",
+          "ctxUnary0",
+          "oq05_n3_unary_splits_two_pairs",
+          "oq05_collapsed4_iff_collapsed4Bool",
+          "oq05_separable4_iff_collapsed4Bool_false",
+          "oq05_regime4_strict_class_count_growth",
+          "oq05_applyDelta4_freshUnaryDelta4",
+          "oq05_stepFreshUnary4_strict_transition",
+          "oq05_stepFreshUnary4_class_count_growth",
+          "oq05_regimeRefinementRun4_to_quotRefRun",
+          "oq05_regimeRefinementRun4_round_bound",
+          "oq05_rt09_class_count_comparison",
+          "decodeFin",
+          "decode_implies_fiber_const",
+          "fiber_const_implies_decodeFin_exact",
+          "oq06_history_report_criterion_fin",
+          "Weight3",
+          "Cochain3",
+          "validRepair",
+          "weightedL1",
+          "wAsym1",
+          "wAsym2",
+          "basis1",
+          "basis2",
+          "basis3",
+          "rotEdge",
+          "rotEdge_preserves_validRepair",
+          "oq07_weights_not_forced_without_symmetry",
+          "oq07_transitive_symmetry_forces_equal_weights",
+          "HEv",
+          "HWorld",
+          "stepHWorld",
+          "GateCosts",
+          "WDPWorld",
+          "stepWDPWorld"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean at sha256 4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean",
+            "sha256": "4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean\",\n    \"sha256\": \"4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N01Pregenesis:Der19:Evidence:MinimalChain:N11Oq05ToOq08\",\n  \"symbols\": [\n    \"Inst\",\n    \"insertNew\",\n    \"Regime\",\n    \"Ctx\",\n    \"plug\",\n    \"derivable\",\n    \"derivableBool\",\n    \"slotOk\",\n    \"wfCtx\",\n    \"collapsed\",\n    \"separable\",\n    \"separable_not_collapsed\",\n    \"ctxKernel\",\n    \"oq05_ctxKernel_zeroRel_iff\",\n    \"oq05_ctxKernel_equivalence\",\n    \"oq05_collapsed_iff_all_ctxKernel_zero\",\n    \"collapsedSetoid\",\n    \"collapsedKernel\",\n    \"oq05_collapsed_equivalence\",\n    \"ExplicitQRun\",\n    \"oq05_explicit_pair_round_bound\",\n    \"QuotRefRun\",\n    \"oq05_quotient_refinement_bound\",\n    \"oq05_quotient_refinement_from_one\",\n    \"oq05_strict_gap_for_n_ge_3\",\n    \"R3_after_round1\",\n    \"ctxUnary0\",\n    \"oq05_n3_unary_splits_two_pairs\",\n    \"oq05_collapsed4_iff_collapsed4Bool\",\n    \"oq05_separable4_iff_collapsed4Bool_false\",\n    \"oq05_regime4_strict_class_count_growth\",\n    \"oq05_applyDelta4_freshUnaryDelta4\",\n    \"oq05_stepFreshUnary4_strict_transition\",\n    \"oq05_stepFreshUnary4_class_count_growth\",\n    \"oq05_regimeRefinementRun4_to_quotRefRun\",\n    \"oq05_regimeRefinementRun4_round_bound\",\n    \"oq05_rt09_class_count_comparison\",\n    \"decodeFin\",\n    \"decode_implies_fiber_const\",\n    \"fiber_const_implies_decodeFin_exact\",\n    \"oq06_history_report_criterion_fin\",\n    \"Weight3\",\n    \"Cochain3\",\n    \"validRepair\",\n    \"weightedL1\",\n    \"wAsym1\",\n    \"wAsym2\",\n    \"basis1\",\n    \"basis2\",\n    \"basis3\",\n    \"rotEdge\",\n    \"rotEdge_preserves_validRepair\",\n    \"oq07_weights_not_forced_without_symmetry\",\n    \"oq07_transitive_symmetry_forces_equal_weights\",\n    \"HEv\",\n    \"HWorld\",\n    \"stepHWorld\",\n    \"GateCosts\",\n    \"WDPWorld\",\n    \"stepWDPWorld\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean at sha256 4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean\",\n      \"sha256\": \"4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "52b093c8aeacb1822a218c1606db15072887ea911dcc915bb85e474703a24c3a",
+      "bytes": 1261,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean",
+          "sha256": "4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 595,
+          "size_bytes": 25767,
+          "theorem_count": 28,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 66
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean",
+            "sha256": "4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean\",\n    \"sha256\": \"4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 595,\n    \"size_bytes\": 25767,\n    \"theorem_count\": 28,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 66\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean\",\n      \"sha256\": \"4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08.lean"
+      ]
+    },
+    {
+      "sha256": "6d5d4ae784584b78be02351e38bab9782e624c8391b6828a3c3ed154a94df282",
+      "bytes": 1253,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean",
+          "sha256": "4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 595,
+          "size_bytes": 25767,
+          "theorem_count": 28,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 66
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean",
+            "sha256": "4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean\",\n    \"sha256\": \"4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 595,\n    \"size_bytes\": 25767,\n    \"theorem_count\": 28,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 66\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean\",\n      \"sha256\": \"4508f82f90a0e7c16bcf73a49185aabd2c96c14d1be373507d31192cad8bbb31\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean"
+      ]
+    }
+  ]
+}

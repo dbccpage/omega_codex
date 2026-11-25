@@ -1,0 +1,183 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/wf08.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/wf08.rs",
+      "sha256": "69105744ba667f56836557b45c1c9c12055f52a93613cd4de5d790a4490f3780"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf08.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF8, staged sealed packets: the stages and their prompts, the five predicates of each packet in the order the host records them, the hash chain, and the two checks after the last stage. Author...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha",
+      "task",
+      "payloads",
+      "packets",
+      "honest",
+      "request",
+      "all",
+      "run_task",
+      "run",
+      "ask",
+      "bad_task",
+      "malformed",
+      "owned",
+      "outcomes",
+      "refused",
+      "the_registry_names_the_family",
+      "an_honest_run_is_certified_with_every_predicate_in_order",
+      "each_stage_is_asked_with_the_packet_before_it",
+      "a_packet_may_carry_more_than_its_five_fields",
+      "the_same_rationals_written_another_way_are_the_same_payload",
+      "an_overdetermined_system_has_a_row_of_zeros_and_a_residual_per_row",
+      "the_carry_may_hold_more_than_the_question",
+      "a_packet_edited_after_it_was_sealed_breaks_its_seal",
+      "a_broken_chain_link_is_found_before_the_seal",
+      "a_packet_that_drops_the_question_is_refused_for_its_fence",
+      "a_packet_must_name_its_stage",
+      "a_stage_that_is_sealed_but_wrong_is_refused_for_its_payload",
+      "a_payload_of_another_shape_is_not_the_recomputed_one",
+      "every_predicate_of_a_packet_is_recorded_even_after_one_fails",
+      "the_first_failure_names_the_refusal",
+      "a_stage_with_no_packet_is_refused_as_missing",
+      "a_reply_that_is_not_a_packet_is_malformed",
+      "a_payload_that_is_not_exact_is_malformed_before_any_predicate_of_its_stage",
+      "a_task_the_host_cannot_stage_is_a_bad_task",
+      "a_single_unknown_is_a_staged_run_too"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2407,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf08.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf08.rs\",\n    \"sha256\": \"69105744ba667f56836557b45c1c9c12055f52a93613cd4de5d790a4490f3780\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf08.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF8, staged sealed packets: the stages and their prompts, the five predicates of each packet in the order the host records them, the hash chain, and the two checks after the last stage. Author...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha\",\n    \"task\",\n    \"payloads\",\n    \"packets\",\n    \"honest\",\n    \"request\",\n    \"all\",\n    \"run_task\",\n    \"run\",\n    \"ask\",\n    \"bad_task\",\n    \"malformed\",\n    \"owned\",\n    \"outcomes\",\n    \"refused\",\n    \"the_registry_names_the_family\",\n    \"an_honest_run_is_certified_with_every_predicate_in_order\",\n    \"each_stage_is_asked_with_the_packet_before_it\",\n    \"a_packet_may_carry_more_than_its_five_fields\",\n    \"the_same_rationals_written_another_way_are_the_same_payload\",\n    \"an_overdetermined_system_has_a_row_of_zeros_and_a_residual_per_row\",\n    \"the_carry_may_hold_more_than_the_question\",\n    \"a_packet_edited_after_it_was_sealed_breaks_its_seal\",\n    \"a_broken_chain_link_is_found_before_the_seal\",\n    \"a_packet_that_drops_the_question_is_refused_for_its_fence\",\n    \"a_packet_must_name_its_stage\",\n    \"a_stage_that_is_sealed_but_wrong_is_refused_for_its_payload\",\n    \"a_payload_of_another_shape_is_not_the_recomputed_one\",\n    \"every_predicate_of_a_packet_is_recorded_even_after_one_fails\",\n    \"the_first_failure_names_the_refusal\",\n    \"a_stage_with_no_packet_is_refused_as_missing\",\n    \"a_reply_that_is_not_a_packet_is_malformed\",\n    \"a_payload_that_is_not_exact_is_malformed_before_any_predicate_of_its_stage\",\n    \"a_task_the_host_cannot_stage_is_a_bad_task\",\n    \"a_single_unknown_is_a_staged_run_too\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf08.rs",
+          "sha256": "69105744ba667f56836557b45c1c9c12055f52a93613cd4de5d790a4490f3780"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf08.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF8, staged sealed packets: the stages and their prompts, the five predicates of each packet in the order the host records them, the hash chain, and the two checks after the last stage. Author...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha",
+          "task",
+          "payloads",
+          "packets",
+          "honest",
+          "request",
+          "all",
+          "run_task",
+          "run",
+          "ask",
+          "bad_task",
+          "malformed",
+          "owned",
+          "outcomes",
+          "refused",
+          "the_registry_names_the_family",
+          "an_honest_run_is_certified_with_every_predicate_in_order",
+          "each_stage_is_asked_with_the_packet_before_it",
+          "a_packet_may_carry_more_than_its_five_fields",
+          "the_same_rationals_written_another_way_are_the_same_payload",
+          "an_overdetermined_system_has_a_row_of_zeros_and_a_residual_per_row",
+          "the_carry_may_hold_more_than_the_question",
+          "a_packet_edited_after_it_was_sealed_breaks_its_seal",
+          "a_broken_chain_link_is_found_before_the_seal",
+          "a_packet_that_drops_the_question_is_refused_for_its_fence",
+          "a_packet_must_name_its_stage",
+          "a_stage_that_is_sealed_but_wrong_is_refused_for_its_payload",
+          "a_payload_of_another_shape_is_not_the_recomputed_one",
+          "every_predicate_of_a_packet_is_recorded_even_after_one_fails",
+          "the_first_failure_names_the_refusal",
+          "a_stage_with_no_packet_is_refused_as_missing",
+          "a_reply_that_is_not_a_packet_is_malformed",
+          "a_payload_that_is_not_exact_is_malformed_before_any_predicate_of_its_stage",
+          "a_task_the_host_cannot_stage_is_a_bad_task",
+          "a_single_unknown_is_a_staged_run_too"
+        ]
+      },
+      "sha256": "f660320f7a8274d404939647441b92dbb401ca183c73c840af0076e6ba86b776"
+    }
+  ],
+  "current_contract": "f660320f7a8274d404939647441b92dbb401ca183c73c840af0076e6ba86b776",
+  "current_scoring": "28e6c5d8477e0d52408154fabce9c9eae757f7c402fb58d70fa3ff19f2640707",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf08.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf08.rs\",\n    \"sha256\": \"69105744ba667f56836557b45c1c9c12055f52a93613cd4de5d790a4490f3780\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=20 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=4, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf08.rs\",\n      \"sha256\": \"69105744ba667f56836557b45c1c9c12055f52a93613cd4de5d790a4490f3780\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 5\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf08.rs",
+          "sha256": "69105744ba667f56836557b45c1c9c12055f52a93613cd4de5d790a4490f3780"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=20 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=4, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf08.rs",
+            "sha256": "69105744ba667f56836557b45c1c9c12055f52a93613cd4de5d790a4490f3780"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 5
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "28e6c5d8477e0d52408154fabce9c9eae757f7c402fb58d70fa3ff19f2640707"
+    }
+  ]
+}

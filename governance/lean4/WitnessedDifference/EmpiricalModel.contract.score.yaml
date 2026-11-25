@@ -1,0 +1,200 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/EmpiricalModel.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/EmpiricalModel.lean",
+      "sha256": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/EmpiricalModel.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/EmpiricalModel.lean",
+        "sha256": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/EmpiricalModel.lean (175 lines, 5977 bytes): 23 theorems/lemmas, 14 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "GlobalAssignment",
+      "ChshContext",
+      "evalContext",
+      "marginal_global_val",
+      "marginal_global",
+      "compatible_of_global",
+      "sum4",
+      "sum_global",
+      "sum_global_mul",
+      "IsNormalized4",
+      "isGlobalSection_iff",
+      "not_noncontextual_of_strongly",
+      "freq",
+      "freq_nonneg",
+      "sum_freq",
+      "adapt",
+      "adapt_eq_inr_iff",
+      "adapt_succeeds_iff",
+      "chsh",
+      "chshInt",
+      "IsBinaryPM1",
+      "chsh_deterministic_le",
+      "noncontextual_of_global_table",
+      "noncontextual_iff_global_table",
+      "chsh_le_two_of_noncontextual",
+      "prWeight",
+      "prWeight_nonneg",
+      "sum_prWeight",
+      "prWeight_eq_global",
+      "prSigned0",
+      "prSigned1",
+      "prSigned2",
+      "prSigned3",
+      "sum_prSigned",
+      "prBox_stronglyContextual",
+      "chsh_prBox",
+      "prBox_signed_not_nonneg",
+      "chsh_le_two_of_global_table",
+      "pr_box_packet_table"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1923,
+      "original_paths": [
+        "lean4/WitnessedDifference/EmpiricalModel.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/EmpiricalModel.lean\",\n    \"sha256\": \"cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/EmpiricalModel.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/EmpiricalModel.lean\",\n      \"sha256\": \"cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/EmpiricalModel.lean (175 lines, 5977 bytes): 23 theorems/lemmas, 14 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"GlobalAssignment\",\n    \"ChshContext\",\n    \"evalContext\",\n    \"marginal_global_val\",\n    \"marginal_global\",\n    \"compatible_of_global\",\n    \"sum4\",\n    \"sum_global\",\n    \"sum_global_mul\",\n    \"IsNormalized4\",\n    \"isGlobalSection_iff\",\n    \"not_noncontextual_of_strongly\",\n    \"freq\",\n    \"freq_nonneg\",\n    \"sum_freq\",\n    \"adapt\",\n    \"adapt_eq_inr_iff\",\n    \"adapt_succeeds_iff\",\n    \"chsh\",\n    \"chshInt\",\n    \"IsBinaryPM1\",\n    \"chsh_deterministic_le\",\n    \"noncontextual_of_global_table\",\n    \"noncontextual_iff_global_table\",\n    \"chsh_le_two_of_noncontextual\",\n    \"prWeight\",\n    \"prWeight_nonneg\",\n    \"sum_prWeight\",\n    \"prWeight_eq_global\",\n    \"prSigned0\",\n    \"prSigned1\",\n    \"prSigned2\",\n    \"prSigned3\",\n    \"sum_prSigned\",\n    \"prBox_stronglyContextual\",\n    \"chsh_prBox\",\n    \"prBox_signed_not_nonneg\",\n    \"chsh_le_two_of_global_table\",\n    \"pr_box_packet_table\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/EmpiricalModel.lean",
+          "sha256": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/EmpiricalModel.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/EmpiricalModel.lean",
+            "sha256": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/EmpiricalModel.lean (175 lines, 5977 bytes): 23 theorems/lemmas, 14 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GlobalAssignment",
+          "ChshContext",
+          "evalContext",
+          "marginal_global_val",
+          "marginal_global",
+          "compatible_of_global",
+          "sum4",
+          "sum_global",
+          "sum_global_mul",
+          "IsNormalized4",
+          "isGlobalSection_iff",
+          "not_noncontextual_of_strongly",
+          "freq",
+          "freq_nonneg",
+          "sum_freq",
+          "adapt",
+          "adapt_eq_inr_iff",
+          "adapt_succeeds_iff",
+          "chsh",
+          "chshInt",
+          "IsBinaryPM1",
+          "chsh_deterministic_le",
+          "noncontextual_of_global_table",
+          "noncontextual_iff_global_table",
+          "chsh_le_two_of_noncontextual",
+          "prWeight",
+          "prWeight_nonneg",
+          "sum_prWeight",
+          "prWeight_eq_global",
+          "prSigned0",
+          "prSigned1",
+          "prSigned2",
+          "prSigned3",
+          "sum_prSigned",
+          "prBox_stronglyContextual",
+          "chsh_prBox",
+          "prBox_signed_not_nonneg",
+          "chsh_le_two_of_global_table",
+          "pr_box_packet_table"
+        ]
+      },
+      "sha256": "5cd5aba858f5c9df368ad5350f178d9f6b37fd90eaf70c2ae338678634679d40"
+    }
+  ],
+  "current_contract": "5cd5aba858f5c9df368ad5350f178d9f6b37fd90eaf70c2ae338678634679d40",
+  "current_scoring": "137f8ce680c25196519901b46811f1d4875eee8eaec50647d0c0bd34fc5506ef",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1029,
+      "original_paths": [
+        "lean4/WitnessedDifference/EmpiricalModel.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/EmpiricalModel.lean\",\n    \"sha256\": \"cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/EmpiricalModel.lean\",\n      \"sha256\": \"cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 14,\n    \"line_count\": 175,\n    \"size_bytes\": 5977,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 23\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/EmpiricalModel.lean",
+          "sha256": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/EmpiricalModel.lean",
+            "sha256": "cccec2f0c65d2807621688accb2ee86cf3409c5011689e3b1d99f01439fe19e4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 14,
+          "line_count": 175,
+          "size_bytes": 5977,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 23
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "137f8ce680c25196519901b46811f1d4875eee8eaec50647d0c0bd34fc5506ef"
+    }
+  ]
+}

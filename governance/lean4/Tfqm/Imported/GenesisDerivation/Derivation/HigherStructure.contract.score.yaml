@@ -1,0 +1,489 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+      "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:GenesisDerivation:Derivation:HigherStructure",
+    "symbols": [
+      "growBlock",
+      "growHist",
+      "graphAt",
+      "pathState",
+      "grow_fresh",
+      "grow_wit_not_mem",
+      "grow_col_not_mem",
+      "grow_cols_blind",
+      "grow_col_separates",
+      "grow_pair_separated",
+      "grow_zero",
+      "pstep_admit",
+      "pstep_assert",
+      "pstep_wit",
+      "pstep_prot",
+      "pstep_budget",
+      "pstep_addCol",
+      "colOk_some",
+      "g1",
+      "gA",
+      "g2",
+      "preCol",
+      "grow_len",
+      "g3",
+      "assert_guard",
+      "wit_guard",
+      "prot_guard",
+      "reach_preCol",
+      "round_obstruction",
+      "instantiated",
+      "round_two_rule",
+      "round_resolution",
+      "round_creation_record",
+      "graphAt_spec",
+      "graph_growth",
+      "graphAt_quiescent",
+      "path_connectivity_residue",
+      "Complex",
+      "emptyComplex",
+      "shell1",
+      "edgeIn",
+      "shell2",
+      "triIn",
+      "shell3",
+      "CEvent",
+      "cstep",
+      "creplay",
+      "ladder_dim2",
+      "ladder_dim3",
+      "shell_guard_load_bearing",
+      "k4PassageHist",
+      "k4_skeleton_from_passage",
+      "k4Events",
+      "k4",
+      "k4Boundary",
+      "k4_builds",
+      "k4_skeleton_agrees",
+      "filling_not_forced",
+      "altNum",
+      "altNum_stages"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean at sha256 b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+        "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1687,
+      "original_paths": [
+        "lean4/Imported/GenesisDerivation/Derivation/HigherStructure.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n    \"sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n      \"sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\",\n  \"subject\": \"lean4/Imported/GenesisDerivation/Derivation/HigherStructure.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+          "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+            "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e",
+        "subject": "lean4/Imported/GenesisDerivation/Derivation/HigherStructure.lean"
+      },
+      "sha256": "dea6e522eb11cba27f1161896aeb8ac07dfe3a96e6e77933b90a7c8899b4c2e1"
+    },
+    {
+      "bytes": 2337,
+      "original_paths": [
+        "lean4/tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n    \"sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n      \"sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean (825 lines, 32789 bytes): 39 theorems/lemmas, 32 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"growBlock\",\n    \"growHist\",\n    \"graphAt\",\n    \"pathState\",\n    \"grow_fresh\",\n    \"grow_wit_not_mem\",\n    \"grow_col_not_mem\",\n    \"grow_cols_blind\",\n    \"grow_col_separates\",\n    \"grow_pair_separated\",\n    \"grow_zero\",\n    \"pstep_admit\",\n    \"pstep_assert\",\n    \"pstep_wit\",\n    \"pstep_prot\",\n    \"pstep_budget\",\n    \"pstep_addCol\",\n    \"colOk_some\",\n    \"g1\",\n    \"gA\",\n    \"g2\",\n    \"preCol\",\n    \"grow_len\",\n    \"g3\",\n    \"assert_guard\",\n    \"wit_guard\",\n    \"prot_guard\",\n    \"reach_preCol\",\n    \"round_obstruction\",\n    \"instantiated\",\n    \"round_two_rule\",\n    \"round_resolution\",\n    \"round_creation_record\",\n    \"graphAt_spec\",\n    \"graph_growth\",\n    \"graphAt_quiescent\",\n    \"path_connectivity_residue\",\n    \"Complex\",\n    \"emptyComplex\",\n    \"shell1\",\n    \"edgeIn\",\n    \"shell2\",\n    \"triIn\",\n    \"shell3\",\n    \"CEvent\",\n    \"cstep\",\n    \"creplay\",\n    \"ladder_dim2\",\n    \"ladder_dim3\",\n    \"shell_guard_load_bearing\",\n    \"k4PassageHist\",\n    \"k4_skeleton_from_passage\",\n    \"k4Events\",\n    \"k4\",\n    \"k4Boundary\",\n    \"k4_builds\",\n    \"k4_skeleton_agrees\",\n    \"filling_not_forced\",\n    \"altNum\",\n    \"altNum_stages\",\n    \"subsetsOf\",\n    \"cutCensus\",\n    \"cut_census_growth\",\n    \"bd1\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+          "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+            "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean (825 lines, 32789 bytes): 39 theorems/lemmas, 32 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "growBlock",
+          "growHist",
+          "graphAt",
+          "pathState",
+          "grow_fresh",
+          "grow_wit_not_mem",
+          "grow_col_not_mem",
+          "grow_cols_blind",
+          "grow_col_separates",
+          "grow_pair_separated",
+          "grow_zero",
+          "pstep_admit",
+          "pstep_assert",
+          "pstep_wit",
+          "pstep_prot",
+          "pstep_budget",
+          "pstep_addCol",
+          "colOk_some",
+          "g1",
+          "gA",
+          "g2",
+          "preCol",
+          "grow_len",
+          "g3",
+          "assert_guard",
+          "wit_guard",
+          "prot_guard",
+          "reach_preCol",
+          "round_obstruction",
+          "instantiated",
+          "round_two_rule",
+          "round_resolution",
+          "round_creation_record",
+          "graphAt_spec",
+          "graph_growth",
+          "graphAt_quiescent",
+          "path_connectivity_residue",
+          "Complex",
+          "emptyComplex",
+          "shell1",
+          "edgeIn",
+          "shell2",
+          "triIn",
+          "shell3",
+          "CEvent",
+          "cstep",
+          "creplay",
+          "ladder_dim2",
+          "ladder_dim3",
+          "shell_guard_load_bearing",
+          "k4PassageHist",
+          "k4_skeleton_from_passage",
+          "k4Events",
+          "k4",
+          "k4Boundary",
+          "k4_builds",
+          "k4_skeleton_agrees",
+          "filling_not_forced",
+          "altNum",
+          "altNum_stages",
+          "subsetsOf",
+          "cutCensus",
+          "cut_census_growth",
+          "bd1"
+        ]
+      },
+      "sha256": "865a1803f51cad3b56a6cb40bd4da306ad0985e7c2e7c52dcf940f0d4b40620d"
+    },
+    {
+      "sha256": "acb744fb1d22a9859bcc8d791d730a8c5f76068d3611295be7f3b662312eda24",
+      "bytes": 2323,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+          "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:GenesisDerivation:Derivation:HigherStructure",
+        "symbols": [
+          "growBlock",
+          "growHist",
+          "graphAt",
+          "pathState",
+          "grow_fresh",
+          "grow_wit_not_mem",
+          "grow_col_not_mem",
+          "grow_cols_blind",
+          "grow_col_separates",
+          "grow_pair_separated",
+          "grow_zero",
+          "pstep_admit",
+          "pstep_assert",
+          "pstep_wit",
+          "pstep_prot",
+          "pstep_budget",
+          "pstep_addCol",
+          "colOk_some",
+          "g1",
+          "gA",
+          "g2",
+          "preCol",
+          "grow_len",
+          "g3",
+          "assert_guard",
+          "wit_guard",
+          "prot_guard",
+          "reach_preCol",
+          "round_obstruction",
+          "instantiated",
+          "round_two_rule",
+          "round_resolution",
+          "round_creation_record",
+          "graphAt_spec",
+          "graph_growth",
+          "graphAt_quiescent",
+          "path_connectivity_residue",
+          "Complex",
+          "emptyComplex",
+          "shell1",
+          "edgeIn",
+          "shell2",
+          "triIn",
+          "shell3",
+          "CEvent",
+          "cstep",
+          "creplay",
+          "ladder_dim2",
+          "ladder_dim3",
+          "shell_guard_load_bearing",
+          "k4PassageHist",
+          "k4_skeleton_from_passage",
+          "k4Events",
+          "k4",
+          "k4Boundary",
+          "k4_builds",
+          "k4_skeleton_agrees",
+          "filling_not_forced",
+          "altNum",
+          "altNum_stages"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean at sha256 b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+            "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n    \"sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Imported:GenesisDerivation:Derivation:HigherStructure\",\n  \"symbols\": [\n    \"growBlock\",\n    \"growHist\",\n    \"graphAt\",\n    \"pathState\",\n    \"grow_fresh\",\n    \"grow_wit_not_mem\",\n    \"grow_col_not_mem\",\n    \"grow_cols_blind\",\n    \"grow_col_separates\",\n    \"grow_pair_separated\",\n    \"grow_zero\",\n    \"pstep_admit\",\n    \"pstep_assert\",\n    \"pstep_wit\",\n    \"pstep_prot\",\n    \"pstep_budget\",\n    \"pstep_addCol\",\n    \"colOk_some\",\n    \"g1\",\n    \"gA\",\n    \"g2\",\n    \"preCol\",\n    \"grow_len\",\n    \"g3\",\n    \"assert_guard\",\n    \"wit_guard\",\n    \"prot_guard\",\n    \"reach_preCol\",\n    \"round_obstruction\",\n    \"instantiated\",\n    \"round_two_rule\",\n    \"round_resolution\",\n    \"round_creation_record\",\n    \"graphAt_spec\",\n    \"graph_growth\",\n    \"graphAt_quiescent\",\n    \"path_connectivity_residue\",\n    \"Complex\",\n    \"emptyComplex\",\n    \"shell1\",\n    \"edgeIn\",\n    \"shell2\",\n    \"triIn\",\n    \"shell3\",\n    \"CEvent\",\n    \"cstep\",\n    \"creplay\",\n    \"ladder_dim2\",\n    \"ladder_dim3\",\n    \"shell_guard_load_bearing\",\n    \"k4PassageHist\",\n    \"k4_skeleton_from_passage\",\n    \"k4Events\",\n    \"k4\",\n    \"k4Boundary\",\n    \"k4_builds\",\n    \"k4_skeleton_agrees\",\n    \"filling_not_forced\",\n    \"altNum\",\n    \"altNum_stages\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean at sha256 b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n      \"sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean"
+      ]
+    }
+  ],
+  "current_contract": "acb744fb1d22a9859bcc8d791d730a8c5f76068d3611295be7f3b662312eda24",
+  "current_scoring": "8f8da98fee709b2fa848aa52d8108bfa1f7ee8dbdc09de057af40b69050a2afe",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1648,
+      "original_paths": [
+        "lean4/Imported/GenesisDerivation/Derivation/HigherStructure.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n    \"sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n      \"sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+          "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+            "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "abb1f9d0e6078e83091ff8b557617c442d2e7be251dfb6f8332592040b5170b9"
+    },
+    {
+      "bytes": 1078,
+      "original_paths": [
+        "lean4/tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n    \"sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n      \"sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 32,\n    \"line_count\": 825,\n    \"size_bytes\": 32789,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 39\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+          "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+            "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 32,
+          "line_count": 825,
+          "size_bytes": 32789,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 39
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "92de971333a877ae44286e7cb2b8fea19d7efd30cd55f206dd1496f05f707393"
+    },
+    {
+      "sha256": "8f8da98fee709b2fa848aa52d8108bfa1f7ee8dbdc09de057af40b69050a2afe",
+      "bytes": 1223,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+          "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 825,
+          "size_bytes": 32789,
+          "theorem_count": 40,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 74
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean",
+            "sha256": "b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n    \"sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 825,\n    \"size_bytes\": 32789,\n    \"theorem_count\": 40,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 74\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean\",\n      \"sha256\": \"b1470c25b3598b6a44770d99fd1ca2638c69d5b0c03df69aa6260f0878782e9e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Imported/GenesisDerivation/Derivation/HigherStructure.lean"
+      ]
+    }
+  ]
+}

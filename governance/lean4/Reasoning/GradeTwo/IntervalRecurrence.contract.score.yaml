@@ -1,0 +1,392 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+      "sha256": "057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Reasoning:GradeTwo:IntervalRecurrence",
+    "symbols": [
+      "sameAnswer",
+      "meet",
+      "selectSome",
+      "qmin",
+      "qmax",
+      "le_of_not_le",
+      "le_of_not_lt",
+      "qmin_le_left",
+      "qmin_le_right",
+      "le_qmin",
+      "qmin_mem",
+      "le_qmax_left",
+      "le_qmax_right",
+      "qmax_le",
+      "qmax_mem",
+      "qmax_comm",
+      "qmax_right_of_le",
+      "add_le_add_right",
+      "add_le_add_left",
+      "le_add_of_nonneg_left",
+      "add_nonneg",
+      "worst",
+      "worst_nil",
+      "worst_singleton",
+      "worst_mem",
+      "le_worst_mem",
+      "worst_le",
+      "worst_nonneg",
+      "le_foldl_qmax_start",
+      "le_foldl_qmax_mem",
+      "foldl_qmax_le",
+      "fold_zero_eq_worst",
+      "allSomeCons",
+      "allSome",
+      "worstOpt",
+      "allSome_map",
+      "worstOpt_map",
+      "bestStep",
+      "best",
+      "best_nil",
+      "best_some_mem",
+      "best_of_minimum",
+      "best_spec",
+      "best_le_of_mem",
+      "best_nonneg",
+      "length_erase_mem",
+      "mem_erase_of_ne",
+      "not_mem_of_not_mem_erase",
+      "childOpts",
+      "queryCost",
+      "rustAccumStep",
+      "rustAccum",
+      "rustStep",
+      "bestPresent",
+      "valueFuel",
+      "value",
+      "nil_of_length_zero",
+      "map_congr",
+      "selectSome_congr",
+      "selectSome_mem"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Reasoning/GradeTwo/IntervalRecurrence.lean at sha256 057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+        "sha256": "057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2281,
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeTwo/IntervalRecurrence.lean\",\n    \"sha256\": \"701b549d80332d5beba4ee42ae9023008f32f0d90c7a4e5a018d98185faac36a\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeTwo/IntervalRecurrence.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/IntervalRecurrence.lean\",\n      \"sha256\": \"701b549d80332d5beba4ee42ae9023008f32f0d90c7a4e5a018d98185faac36a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeTwo/IntervalRecurrence.lean (1642 lines, 67645 bytes): 101 theorems/lemmas, 39 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sameAnswer\",\n    \"meet\",\n    \"selectSome\",\n    \"qmin\",\n    \"qmax\",\n    \"le_of_not_le\",\n    \"le_of_not_lt\",\n    \"qmin_le_left\",\n    \"qmin_le_right\",\n    \"le_qmin\",\n    \"qmin_mem\",\n    \"le_qmax_left\",\n    \"le_qmax_right\",\n    \"qmax_le\",\n    \"qmax_mem\",\n    \"qmax_comm\",\n    \"qmax_right_of_le\",\n    \"add_le_add_right\",\n    \"add_le_add_left\",\n    \"le_add_of_nonneg_left\",\n    \"add_nonneg\",\n    \"worst\",\n    \"worst_nil\",\n    \"worst_singleton\",\n    \"worst_mem\",\n    \"le_worst_mem\",\n    \"worst_le\",\n    \"worst_nonneg\",\n    \"le_foldl_qmax_start\",\n    \"le_foldl_qmax_mem\",\n    \"foldl_qmax_le\",\n    \"fold_zero_eq_worst\",\n    \"allSomeCons\",\n    \"allSome\",\n    \"worstOpt\",\n    \"allSome_map\",\n    \"worstOpt_map\",\n    \"bestStep\",\n    \"best\",\n    \"best_nil\",\n    \"best_some_mem\",\n    \"best_of_minimum\",\n    \"best_spec\",\n    \"best_le_of_mem\",\n    \"best_nonneg\",\n    \"length_erase_mem\",\n    \"mem_erase_of_ne\",\n    \"not_mem_of_not_mem_erase\",\n    \"childOpts\",\n    \"queryCost\",\n    \"rustAccumStep\",\n    \"rustAccum\",\n    \"rustStep\",\n    \"bestPresent\",\n    \"valueFuel\",\n    \"value\",\n    \"nil_of_length_zero\",\n    \"map_congr\",\n    \"selectSome_congr\",\n    \"selectSome_mem\",\n    \"valueFuel_resolved\",\n    \"value_resolved\",\n    \"Plan\",\n    \"mem_meet\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+          "sha256": "701b549d80332d5beba4ee42ae9023008f32f0d90c7a4e5a018d98185faac36a"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/IntervalRecurrence.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+            "sha256": "701b549d80332d5beba4ee42ae9023008f32f0d90c7a4e5a018d98185faac36a"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeTwo/IntervalRecurrence.lean (1642 lines, 67645 bytes): 101 theorems/lemmas, 39 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sameAnswer",
+          "meet",
+          "selectSome",
+          "qmin",
+          "qmax",
+          "le_of_not_le",
+          "le_of_not_lt",
+          "qmin_le_left",
+          "qmin_le_right",
+          "le_qmin",
+          "qmin_mem",
+          "le_qmax_left",
+          "le_qmax_right",
+          "qmax_le",
+          "qmax_mem",
+          "qmax_comm",
+          "qmax_right_of_le",
+          "add_le_add_right",
+          "add_le_add_left",
+          "le_add_of_nonneg_left",
+          "add_nonneg",
+          "worst",
+          "worst_nil",
+          "worst_singleton",
+          "worst_mem",
+          "le_worst_mem",
+          "worst_le",
+          "worst_nonneg",
+          "le_foldl_qmax_start",
+          "le_foldl_qmax_mem",
+          "foldl_qmax_le",
+          "fold_zero_eq_worst",
+          "allSomeCons",
+          "allSome",
+          "worstOpt",
+          "allSome_map",
+          "worstOpt_map",
+          "bestStep",
+          "best",
+          "best_nil",
+          "best_some_mem",
+          "best_of_minimum",
+          "best_spec",
+          "best_le_of_mem",
+          "best_nonneg",
+          "length_erase_mem",
+          "mem_erase_of_ne",
+          "not_mem_of_not_mem_erase",
+          "childOpts",
+          "queryCost",
+          "rustAccumStep",
+          "rustAccum",
+          "rustStep",
+          "bestPresent",
+          "valueFuel",
+          "value",
+          "nil_of_length_zero",
+          "map_congr",
+          "selectSome_congr",
+          "selectSome_mem",
+          "valueFuel_resolved",
+          "value_resolved",
+          "Plan",
+          "mem_meet"
+        ]
+      },
+      "sha256": "032c950d0ef08641eb7411731a25364e2d2a96f9bc7655b5b10a657c4360677f"
+    },
+    {
+      "sha256": "4060a4ba8cc00c3aa61d4471cd29f8c3331693d92e2182c9b571231a0ccd5ef6",
+      "bytes": 2259,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+          "sha256": "057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Reasoning:GradeTwo:IntervalRecurrence",
+        "symbols": [
+          "sameAnswer",
+          "meet",
+          "selectSome",
+          "qmin",
+          "qmax",
+          "le_of_not_le",
+          "le_of_not_lt",
+          "qmin_le_left",
+          "qmin_le_right",
+          "le_qmin",
+          "qmin_mem",
+          "le_qmax_left",
+          "le_qmax_right",
+          "qmax_le",
+          "qmax_mem",
+          "qmax_comm",
+          "qmax_right_of_le",
+          "add_le_add_right",
+          "add_le_add_left",
+          "le_add_of_nonneg_left",
+          "add_nonneg",
+          "worst",
+          "worst_nil",
+          "worst_singleton",
+          "worst_mem",
+          "le_worst_mem",
+          "worst_le",
+          "worst_nonneg",
+          "le_foldl_qmax_start",
+          "le_foldl_qmax_mem",
+          "foldl_qmax_le",
+          "fold_zero_eq_worst",
+          "allSomeCons",
+          "allSome",
+          "worstOpt",
+          "allSome_map",
+          "worstOpt_map",
+          "bestStep",
+          "best",
+          "best_nil",
+          "best_some_mem",
+          "best_of_minimum",
+          "best_spec",
+          "best_le_of_mem",
+          "best_nonneg",
+          "length_erase_mem",
+          "mem_erase_of_ne",
+          "not_mem_of_not_mem_erase",
+          "childOpts",
+          "queryCost",
+          "rustAccumStep",
+          "rustAccum",
+          "rustStep",
+          "bestPresent",
+          "valueFuel",
+          "value",
+          "nil_of_length_zero",
+          "map_congr",
+          "selectSome_congr",
+          "selectSome_mem"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Reasoning/GradeTwo/IntervalRecurrence.lean at sha256 057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+            "sha256": "057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Reasoning/GradeTwo/IntervalRecurrence.lean\",\n    \"sha256\": \"057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning:GradeTwo:IntervalRecurrence\",\n  \"symbols\": [\n    \"sameAnswer\",\n    \"meet\",\n    \"selectSome\",\n    \"qmin\",\n    \"qmax\",\n    \"le_of_not_le\",\n    \"le_of_not_lt\",\n    \"qmin_le_left\",\n    \"qmin_le_right\",\n    \"le_qmin\",\n    \"qmin_mem\",\n    \"le_qmax_left\",\n    \"le_qmax_right\",\n    \"qmax_le\",\n    \"qmax_mem\",\n    \"qmax_comm\",\n    \"qmax_right_of_le\",\n    \"add_le_add_right\",\n    \"add_le_add_left\",\n    \"le_add_of_nonneg_left\",\n    \"add_nonneg\",\n    \"worst\",\n    \"worst_nil\",\n    \"worst_singleton\",\n    \"worst_mem\",\n    \"le_worst_mem\",\n    \"worst_le\",\n    \"worst_nonneg\",\n    \"le_foldl_qmax_start\",\n    \"le_foldl_qmax_mem\",\n    \"foldl_qmax_le\",\n    \"fold_zero_eq_worst\",\n    \"allSomeCons\",\n    \"allSome\",\n    \"worstOpt\",\n    \"allSome_map\",\n    \"worstOpt_map\",\n    \"bestStep\",\n    \"best\",\n    \"best_nil\",\n    \"best_some_mem\",\n    \"best_of_minimum\",\n    \"best_spec\",\n    \"best_le_of_mem\",\n    \"best_nonneg\",\n    \"length_erase_mem\",\n    \"mem_erase_of_ne\",\n    \"not_mem_of_not_mem_erase\",\n    \"childOpts\",\n    \"queryCost\",\n    \"rustAccumStep\",\n    \"rustAccum\",\n    \"rustStep\",\n    \"bestPresent\",\n    \"valueFuel\",\n    \"value\",\n    \"nil_of_length_zero\",\n    \"map_congr\",\n    \"selectSome_congr\",\n    \"selectSome_mem\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Reasoning/GradeTwo/IntervalRecurrence.lean at sha256 057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/IntervalRecurrence.lean\",\n      \"sha256\": \"057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean"
+      ]
+    }
+  ],
+  "current_contract": "4060a4ba8cc00c3aa61d4471cd29f8c3331693d92e2182c9b571231a0ccd5ef6",
+  "current_scoring": "db22d1c6c995612d3b82aae1499b272d709eb894276e574a1b9153709952cf68",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1038,
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeTwo/IntervalRecurrence.lean\",\n    \"sha256\": \"701b549d80332d5beba4ee42ae9023008f32f0d90c7a4e5a018d98185faac36a\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/IntervalRecurrence.lean\",\n      \"sha256\": \"701b549d80332d5beba4ee42ae9023008f32f0d90c7a4e5a018d98185faac36a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 39,\n    \"line_count\": 1642,\n    \"size_bytes\": 67645,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 101\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+          "sha256": "701b549d80332d5beba4ee42ae9023008f32f0d90c7a4e5a018d98185faac36a"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+            "sha256": "701b549d80332d5beba4ee42ae9023008f32f0d90c7a4e5a018d98185faac36a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 39,
+          "line_count": 1642,
+          "size_bytes": 67645,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 101
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "934d24e42449c5fac906dd1e8d71c9bfb790e099d2cba23f24a208adc4beddfc"
+    },
+    {
+      "sha256": "db22d1c6c995612d3b82aae1499b272d709eb894276e574a1b9153709952cf68",
+      "bytes": 1184,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+          "sha256": "057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1642,
+          "size_bytes": 67650,
+          "theorem_count": 101,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 142
+        },
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean",
+            "sha256": "057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Reasoning/GradeTwo/IntervalRecurrence.lean\",\n    \"sha256\": \"057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1642,\n    \"size_bytes\": 67650,\n    \"theorem_count\": 101,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 142\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/IntervalRecurrence.lean\",\n      \"sha256\": \"057f14a9071f4dd5ed85ccf6e0b8d641939ea77f6564f33e4818dc9a70a99a64\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/IntervalRecurrence.lean"
+      ]
+    }
+  ]
+}

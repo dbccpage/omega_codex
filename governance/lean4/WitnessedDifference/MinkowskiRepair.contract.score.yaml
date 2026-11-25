@@ -1,0 +1,216 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/MinkowskiRepair.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/MinkowskiRepair.lean",
+      "sha256": "6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/MinkowskiRepair.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/MinkowskiRepair.lean",
+        "sha256": "6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/MinkowskiRepair.lean (555 lines, 23348 bytes): 41 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "resid",
+      "l1",
+      "l2sq",
+      "linf",
+      "diagLine",
+      "skewLine",
+      "sq_nonneg",
+      "sq_eq_zero",
+      "diag_l1_eq_cycle_cost",
+      "diag_l1_ge",
+      "diag_l1_iff",
+      "diag_l2_cleared",
+      "diag_l2_ge",
+      "diag_l2_iff",
+      "diag_linf_ge",
+      "diag_linf_iff",
+      "diag_attained",
+      "diag_mid_attains_all",
+      "diag_zero_l1_iff",
+      "diag_zero_l2_iff",
+      "diag_zero_linf_iff",
+      "diag_vanish_iff",
+      "skew_l1_ge_weighted",
+      "skew_l1_ge",
+      "skew_l1_iff",
+      "skew_l2_cleared",
+      "skew_l2_ge",
+      "skew_l2_iff",
+      "skew_linf_ge",
+      "skew_linf_iff",
+      "skew_attained",
+      "skew_zero_l1_iff",
+      "skew_zero_l2_iff",
+      "skew_zero_linf_iff",
+      "skew_vanish_iff",
+      "skew_common_minimiser_iff",
+      "omega_not_exact",
+      "repair_mass_ge_two_scaled",
+      "repair_mass_set_scaled",
+      "repair_mass_ge_two",
+      "repair_mass_attained",
+      "r2_l2_iff",
+      "r2_linf_iff",
+      "skew_pair_values",
+      "skew_pair_no_common_minimiser",
+      "l1_set_wider_than_l2",
+      "diag_linf_needs_half"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2074,
+      "original_paths": [
+        "lean4/WitnessedDifference/MinkowskiRepair.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/MinkowskiRepair.lean\",\n    \"sha256\": \"6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/MinkowskiRepair.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/MinkowskiRepair.lean\",\n      \"sha256\": \"6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/MinkowskiRepair.lean (555 lines, 23348 bytes): 41 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"resid\",\n    \"l1\",\n    \"l2sq\",\n    \"linf\",\n    \"diagLine\",\n    \"skewLine\",\n    \"sq_nonneg\",\n    \"sq_eq_zero\",\n    \"diag_l1_eq_cycle_cost\",\n    \"diag_l1_ge\",\n    \"diag_l1_iff\",\n    \"diag_l2_cleared\",\n    \"diag_l2_ge\",\n    \"diag_l2_iff\",\n    \"diag_linf_ge\",\n    \"diag_linf_iff\",\n    \"diag_attained\",\n    \"diag_mid_attains_all\",\n    \"diag_zero_l1_iff\",\n    \"diag_zero_l2_iff\",\n    \"diag_zero_linf_iff\",\n    \"diag_vanish_iff\",\n    \"skew_l1_ge_weighted\",\n    \"skew_l1_ge\",\n    \"skew_l1_iff\",\n    \"skew_l2_cleared\",\n    \"skew_l2_ge\",\n    \"skew_l2_iff\",\n    \"skew_linf_ge\",\n    \"skew_linf_iff\",\n    \"skew_attained\",\n    \"skew_zero_l1_iff\",\n    \"skew_zero_l2_iff\",\n    \"skew_zero_linf_iff\",\n    \"skew_vanish_iff\",\n    \"skew_common_minimiser_iff\",\n    \"omega_not_exact\",\n    \"repair_mass_ge_two_scaled\",\n    \"repair_mass_set_scaled\",\n    \"repair_mass_ge_two\",\n    \"repair_mass_attained\",\n    \"r2_l2_iff\",\n    \"r2_linf_iff\",\n    \"skew_pair_values\",\n    \"skew_pair_no_common_minimiser\",\n    \"l1_set_wider_than_l2\",\n    \"diag_linf_needs_half\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/MinkowskiRepair.lean",
+          "sha256": "6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/MinkowskiRepair.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/MinkowskiRepair.lean",
+            "sha256": "6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/MinkowskiRepair.lean (555 lines, 23348 bytes): 41 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "resid",
+          "l1",
+          "l2sq",
+          "linf",
+          "diagLine",
+          "skewLine",
+          "sq_nonneg",
+          "sq_eq_zero",
+          "diag_l1_eq_cycle_cost",
+          "diag_l1_ge",
+          "diag_l1_iff",
+          "diag_l2_cleared",
+          "diag_l2_ge",
+          "diag_l2_iff",
+          "diag_linf_ge",
+          "diag_linf_iff",
+          "diag_attained",
+          "diag_mid_attains_all",
+          "diag_zero_l1_iff",
+          "diag_zero_l2_iff",
+          "diag_zero_linf_iff",
+          "diag_vanish_iff",
+          "skew_l1_ge_weighted",
+          "skew_l1_ge",
+          "skew_l1_iff",
+          "skew_l2_cleared",
+          "skew_l2_ge",
+          "skew_l2_iff",
+          "skew_linf_ge",
+          "skew_linf_iff",
+          "skew_attained",
+          "skew_zero_l1_iff",
+          "skew_zero_l2_iff",
+          "skew_zero_linf_iff",
+          "skew_vanish_iff",
+          "skew_common_minimiser_iff",
+          "omega_not_exact",
+          "repair_mass_ge_two_scaled",
+          "repair_mass_set_scaled",
+          "repair_mass_ge_two",
+          "repair_mass_attained",
+          "r2_l2_iff",
+          "r2_linf_iff",
+          "skew_pair_values",
+          "skew_pair_no_common_minimiser",
+          "l1_set_wider_than_l2",
+          "diag_linf_needs_half"
+        ]
+      },
+      "sha256": "aabe91fe30223ab98dff21373ec9c947f3fed2765073640902a2136013697d00"
+    }
+  ],
+  "current_contract": "aabe91fe30223ab98dff21373ec9c947f3fed2765073640902a2136013697d00",
+  "current_scoring": "b58e061814ba3d8ef29efe09d70c03004ad2c671805860d3e5be68540e239fea",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1031,
+      "original_paths": [
+        "lean4/WitnessedDifference/MinkowskiRepair.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/MinkowskiRepair.lean\",\n    \"sha256\": \"6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/MinkowskiRepair.lean\",\n      \"sha256\": \"6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 6,\n    \"line_count\": 555,\n    \"size_bytes\": 23348,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 41\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/MinkowskiRepair.lean",
+          "sha256": "6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/MinkowskiRepair.lean",
+            "sha256": "6f5a2f14ce7638ad8ac9abb9dd9290f816b83a5a96896337f773e546b3dc4277"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 6,
+          "line_count": 555,
+          "size_bytes": 23348,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 41
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "b58e061814ba3d8ef29efe09d70c03004ad2c671805860d3e5be68540e239fea"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean",
+      "sha256": "74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:CompC3VerdictSound",
+    "symbols": [
+      "contract.comp_c3_verdict_sound."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean at sha256 74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean",
+        "sha256": "74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "cdb6dbe6707065884e61dce62a7f65ad295e6e9db9e0af92a1b19c453d83bbe2",
+      "bytes": 1370,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/comp_c3_verdict_sound.lean",
+          "sha256": "74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/solution/comp_c3_verdict_sound",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.comp_c3_verdict_sound.«GenesisComputation.verdict_reachable_sound»",
+          "contract.comp_c3_verdict_sound.«GenesisComputation.verdict_unreachable_sound»",
+          "contract.comp_c3_verdict_sound.«GenesisComputation.verdict_boundExceeded_witness»",
+          "contract.comp_c3_verdict_sound.«GenesisComputation.closed_reach»",
+          "contract.comp_c3_verdict_sound.«GenesisComputation.reach_iff_reachB_of_closed»",
+          "contract.comp_c3_verdict_sound.«GenesisComputation.Reach.exists_bound»",
+          "contract.comp_c3_verdict_sound.«GenesisComputation.ReachB.reach»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/comp_c3_verdict_sound.lean\",\n    \"sha256\": \"74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/solution/comp_c3_verdict_sound\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.comp_c3_verdict_sound.«GenesisComputation.verdict_reachable_sound»\",\n    \"contract.comp_c3_verdict_sound.«GenesisComputation.verdict_unreachable_sound»\",\n    \"contract.comp_c3_verdict_sound.«GenesisComputation.verdict_boundExceeded_witness»\",\n    \"contract.comp_c3_verdict_sound.«GenesisComputation.closed_reach»\",\n    \"contract.comp_c3_verdict_sound.«GenesisComputation.reach_iff_reachB_of_closed»\",\n    \"contract.comp_c3_verdict_sound.«GenesisComputation.Reach.exists_bound»\",\n    \"contract.comp_c3_verdict_sound.«GenesisComputation.ReachB.reach»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/comp_c3_verdict_sound.lean"
+      ]
+    },
+    {
+      "sha256": "62bd1c5d1f8120f3caad4bc7a39fe62ed3bc2e049ea977fd1da7ff698d92d3b9",
+      "bytes": 1158,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean",
+          "sha256": "74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:CompC3VerdictSound",
+        "symbols": [
+          "contract.comp_c3_verdict_sound."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean at sha256 74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean",
+            "sha256": "74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean\",\n    \"sha256\": \"74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Solution:CompC3VerdictSound\",\n  \"symbols\": [\n    \"contract.comp_c3_verdict_sound.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean at sha256 74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean\",\n      \"sha256\": \"74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean"
+      ]
+    }
+  ],
+  "current_contract": "62bd1c5d1f8120f3caad4bc7a39fe62ed3bc2e049ea977fd1da7ff698d92d3b9",
+  "current_scoring": "93f070eae10f9f582d176d7e8219d7ba43c981e2f0cb50788992d471b7d4b337",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "fcc5d2b7e8a47e60014661c54378adf487100e979bf035583ae28051e23f4216",
+      "bytes": 1028,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/comp_c3_verdict_sound.lean",
+          "sha256": "74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/contract/solution/comp_c3_verdict_sound.lean",
+            "sha256": "74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 63,
+          "size_bytes": 3686,
+          "sorry_count": 0,
+          "theorem_count": 7
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/comp_c3_verdict_sound.lean\",\n    \"sha256\": \"74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/contract/solution/comp_c3_verdict_sound.lean\",\n      \"sha256\": \"74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 63,\n    \"size_bytes\": 3686,\n    \"sorry_count\": 0,\n    \"theorem_count\": 7\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/comp_c3_verdict_sound.lean"
+      ]
+    },
+    {
+      "sha256": "93f070eae10f9f582d176d7e8219d7ba43c981e2f0cb50788992d471b7d4b337",
+      "bytes": 1185,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean",
+          "sha256": "74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 63,
+          "size_bytes": 3686,
+          "theorem_count": 7,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean",
+            "sha256": "74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean\",\n    \"sha256\": \"74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 63,\n    \"size_bytes\": 3686,\n    \"theorem_count\": 7,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean\",\n      \"sha256\": \"74864ce6a59244d9533818e0687308d45b7cd822bb093a849837e91f48e9d34e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/CompC3VerdictSound.lean"
+      ]
+    }
+  ]
+}

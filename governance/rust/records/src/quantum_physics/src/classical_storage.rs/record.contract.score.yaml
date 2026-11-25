@@ -1,0 +1,128 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/classical_storage.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/classical_storage.rs",
+      "sha256": "5bcde42ac5549f6720ed5ef21acc76acda8467919cca8c1e90cd62c40ff8e371"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:classical_storage.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/classical_storage.rs and live SHA-256 5bcde42ac5549f6720ed5ef21acc76acda8467919cca8c1e90cd62c40ff8e371.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/quantum_physics/src/classical_storage.rs in crate engine_quantum_physics.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ClassicalStorageError",
+      "ExactMeasurePrepare",
+      "xz_states",
+      "XzStorageCertificate"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1186,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/classical_storage.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/classical_storage.rs\",\n    \"sha256\": \"5bcde42ac5549f6720ed5ef21acc76acda8467919cca8c1e90cd62c40ff8e371\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:classical_storage.rs\",\n  \"purpose\": \"Rust source module code/rust/src/quantum_physics/src/classical_storage.rs in crate engine_quantum_physics.\",\n  \"symbols\": [\n    \"ClassicalStorageError\",\n    \"ExactMeasurePrepare\",\n    \"xz_states\",\n    \"XzStorageCertificate\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/classical_storage.rs and live SHA-256 5bcde42ac5549f6720ed5ef21acc76acda8467919cca8c1e90cd62c40ff8e371.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/classical_storage.rs",
+          "sha256": "5bcde42ac5549f6720ed5ef21acc76acda8467919cca8c1e90cd62c40ff8e371"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:classical_storage.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/classical_storage.rs and live SHA-256 5bcde42ac5549f6720ed5ef21acc76acda8467919cca8c1e90cd62c40ff8e371.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/quantum_physics/src/classical_storage.rs in crate engine_quantum_physics.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ClassicalStorageError",
+          "ExactMeasurePrepare",
+          "xz_states",
+          "XzStorageCertificate"
+        ]
+      },
+      "sha256": "04df7b68138fec3bdd6a6359da6ffba7bddf173292d44ee54432dcc269b109c6"
+    }
+  ],
+  "current_contract": "04df7b68138fec3bdd6a6359da6ffba7bddf173292d44ee54432dcc269b109c6",
+  "current_scoring": "7305890092df365549c0f832f83f9b0e2f04e36110d817f05235575162e3b6ff",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1862,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/classical_storage.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/classical_storage.rs\",\n    \"sha256\": \"5bcde42ac5549f6720ed5ef21acc76acda8467919cca8c1e90cd62c40ff8e371\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:classical_storage.rs, AuthorityEffect=None, and 4 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=19, max_nesting=2 -> B.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 265,\n    \"file_total_ccn\": 77,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 19,\n    \"max_nesting\": 2,\n    \"method_count\": 20\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/classical_storage.rs\",\n      \"sha256\": \"5bcde42ac5549f6720ed5ef21acc76acda8467919cca8c1e90cd62c40ff8e371\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/classical_storage.rs",
+          "sha256": "5bcde42ac5549f6720ed5ef21acc76acda8467919cca8c1e90cd62c40ff8e371"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:classical_storage.rs, AuthorityEffect=None, and 4 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=19, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/classical_storage.rs",
+            "sha256": "5bcde42ac5549f6720ed5ef21acc76acda8467919cca8c1e90cd62c40ff8e371"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 19,
+          "file_max_ccn": 9,
+          "file_nloc": 265,
+          "file_total_ccn": 77,
+          "max_nesting": 2,
+          "method_count": 20
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "7305890092df365549c0f832f83f9b0e2f04e36110d817f05235575162e3b6ff"
+    }
+  ]
+}

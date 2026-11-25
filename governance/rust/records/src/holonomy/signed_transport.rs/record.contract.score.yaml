@@ -3,40 +3,32 @@
   "artifact": "code/rust/src/holonomy/signed_transport.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/holonomy/signed_transport.rs",
-      "sha256": "195c34e4ed674bcb51d952f1f5ae503af7419738ea8ee3f9b02981872b13a54e"
+      "sha256": "b038f79a1b9adb0cf1c9f1093e7898fc66e566ac5debd734bd1fd611ee015432"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/holonomy/signed_transport.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/holonomy/signed_transport.rs",
-        "sha256": "195c34e4ed674bcb51d952f1f5ae503af7419738ea8ee3f9b02981872b13a54e"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:source:src:holonomy:signed_transport",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Exact finite signed transport certificates on COMPLETE supplied coefficients. AuthorityEffect: None. The only gauge class is diagonal +/-1. A Hamiltonian interpretation, path partition or sampler is not inferred from this graph.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "195c34e4ed674bcb51d952f1f5ae503af7419738ea8ee3f9b02981872b13a54e",
-    "subject": "code/rust/src/holonomy/signed_transport.rs"
+    "symbols": [
+      "SignedTransportError",
+      "SignedCoefficientGraph",
+      "ForestGauge",
+      "SignedTransportOutcome",
+      "SignedTransportCertificate",
+      "certify_signed_transport",
+      "compare_realizing_gauges"
+    ]
   },
   "contract_history": [
     {
@@ -1181,10 +1173,46 @@
         "subject": "code/rust/src/holonomy/signed_transport.rs"
       },
       "sha256": "4ba4e6216578a9949d6f50ca0d9ef08f47f9b6d261220b6a74db119d3ed27ade"
+    },
+    {
+      "bytes": 1236,
+      "original_paths": [
+        "code/rust/src/holonomy/signed_transport.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/signed_transport.rs\",\n    \"sha256\": \"b038f79a1b9adb0cf1c9f1093e7898fc66e566ac5debd734bd1fd611ee015432\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/holonomy/signed_transport.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:holonomy:signed_transport\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact finite signed transport certificates on COMPLETE supplied coefficients. AuthorityEffect: None. The only gauge class is diagonal +/-1. A Hamiltonian interpretation, path partition or sampler is not inferred from this graph.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SignedTransportError\",\n    \"SignedCoefficientGraph\",\n    \"ForestGauge\",\n    \"SignedTransportOutcome\",\n    \"SignedTransportCertificate\",\n    \"certify_signed_transport\",\n    \"compare_realizing_gauges\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/signed_transport.rs",
+          "sha256": "b038f79a1b9adb0cf1c9f1093e7898fc66e566ac5debd734bd1fd611ee015432"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/holonomy/signed_transport.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:holonomy:signed_transport",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact finite signed transport certificates on COMPLETE supplied coefficients. AuthorityEffect: None. The only gauge class is diagonal +/-1. A Hamiltonian interpretation, path partition or sampler is not inferred from this graph.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SignedTransportError",
+          "SignedCoefficientGraph",
+          "ForestGauge",
+          "SignedTransportOutcome",
+          "SignedTransportCertificate",
+          "certify_signed_transport",
+          "compare_realizing_gauges"
+        ]
+      },
+      "sha256": "a9850d9d17e0f58a39e3b5c2e62f60e8f1b670d095175bf7940b8fc5eda6f8a7"
     }
   ],
-  "current_contract": "4ba4e6216578a9949d6f50ca0d9ef08f47f9b6d261220b6a74db119d3ed27ade",
-  "current_scoring": "5e8013c3c73463df6a653cf3fd83c274dc6125e4b2d4773dca38051dc9ccd0d9",
+  "current_contract": "a9850d9d17e0f58a39e3b5c2e62f60e8f1b670d095175bf7940b8fc5eda6f8a7",
+  "current_scoring": "ae6bb4eb51e432b417fe81b4aab009436cdcaffb53ea9f09efe749e01cedfd69",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/holonomy/signed_transport.rs.contract.yaml": "0c3c77030782b4fc9c55067703e00870e2636a2132d55abd641cca3a2a5831ec",
@@ -3091,6 +3119,58 @@
         "score_token": null
       },
       "sha256": "5e8013c3c73463df6a653cf3fd83c274dc6125e4b2d4773dca38051dc9ccd0d9"
+    },
+    {
+      "bytes": 1441,
+      "original_paths": [
+        "code/rust/src/holonomy/signed_transport.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/signed_transport.rs\",\n    \"sha256\": \"b038f79a1b9adb0cf1c9f1093e7898fc66e566ac5debd734bd1fd611ee015432\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=7, cognitive_upper_bound=73, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=304, methods=19, public_symbols=7).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 73,\n    \"file_max_ccn\": 7,\n    \"file_nloc\": 304,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/signed_transport.rs",
+          "sha256": "b038f79a1b9adb0cf1c9f1093e7898fc66e566ac5debd734bd1fd611ee015432"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=7, cognitive_upper_bound=73, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=304, methods=19, public_symbols=7).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 73,
+          "file_max_ccn": 7,
+          "file_nloc": 304,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "ae6bb4eb51e432b417fe81b4aab009436cdcaffb53ea9f09efe749e01cedfd69"
     }
   ]
 }

@@ -1,0 +1,146 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/obstruction.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/obstruction.rs",
+      "sha256": "a737a50f58f1f2ef7b94f039be29435bae3b7861bc61fc47e77d4d13d3060986"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-obstruction.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module obstruction.rs in crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Cochain0",
+      "Cochain1",
+      "DualWitnessCertificate",
+      "CertificateVerificationError",
+      "solve_exact_potential_weighted",
+      "solve_exact_potential",
+      "checked_invariant_01566749",
+      "get",
+      "l1_norm",
+      "verify",
+      "empty_edges_certificate",
+      "build_d0_problem",
+      "build_d0_row",
+      "map_edge_cochain",
+      "triangle_complex",
+      "test_exact_cochain_zero_dual",
+      "test_obstructed_cycle_dual_annihilation",
+      "test_weighted_chord_optimal_simplex"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1411,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/obstruction.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/obstruction.rs\",\n    \"sha256\": \"a737a50f58f1f2ef7b94f039be29435bae3b7861bc61fc47e77d4d13d3060986\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-obstruction.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module obstruction.rs in crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Cochain0\",\n    \"Cochain1\",\n    \"DualWitnessCertificate\",\n    \"CertificateVerificationError\",\n    \"solve_exact_potential_weighted\",\n    \"solve_exact_potential\",\n    \"checked_invariant_01566749\",\n    \"get\",\n    \"l1_norm\",\n    \"verify\",\n    \"empty_edges_certificate\",\n    \"build_d0_problem\",\n    \"build_d0_row\",\n    \"map_edge_cochain\",\n    \"triangle_complex\",\n    \"test_exact_cochain_zero_dual\",\n    \"test_obstructed_cycle_dual_annihilation\",\n    \"test_weighted_chord_optimal_simplex\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/obstruction.rs",
+          "sha256": "a737a50f58f1f2ef7b94f039be29435bae3b7861bc61fc47e77d4d13d3060986"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-obstruction.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module obstruction.rs in crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Cochain0",
+          "Cochain1",
+          "DualWitnessCertificate",
+          "CertificateVerificationError",
+          "solve_exact_potential_weighted",
+          "solve_exact_potential",
+          "checked_invariant_01566749",
+          "get",
+          "l1_norm",
+          "verify",
+          "empty_edges_certificate",
+          "build_d0_problem",
+          "build_d0_row",
+          "map_edge_cochain",
+          "triangle_complex",
+          "test_exact_cochain_zero_dual",
+          "test_obstructed_cycle_dual_annihilation",
+          "test_weighted_chord_optimal_simplex"
+        ]
+      },
+      "sha256": "925cbf45e525a423cdca06c20142f6a7328b94445640be9c18ab9f4e06aa784c"
+    }
+  ],
+  "current_contract": "925cbf45e525a423cdca06c20142f6a7328b94445640be9c18ab9f4e06aa784c",
+  "current_scoring": "3df5f043d13274607af2627dc802e26693222ea1ec6df863447498546a266446",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1474,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/obstruction.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/obstruction.rs\",\n    \"sha256\": \"a737a50f58f1f2ef7b94f039be29435bae3b7861bc61fc47e77d4d13d3060986\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=14, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/obstruction.rs\",\n      \"sha256\": \"a737a50f58f1f2ef7b94f039be29435bae3b7861bc61fc47e77d4d13d3060986\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/obstruction.rs",
+          "sha256": "a737a50f58f1f2ef7b94f039be29435bae3b7861bc61fc47e77d4d13d3060986"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=14, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/obstruction.rs",
+            "sha256": "a737a50f58f1f2ef7b94f039be29435bae3b7861bc61fc47e77d4d13d3060986"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "3df5f043d13274607af2627dc802e26693222ea1ec6df863447498546a266446"
+    }
+  ]
+}

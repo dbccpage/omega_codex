@@ -1,0 +1,144 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/category_theory/src/cat_functor.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/category_theory/src/cat_functor.rs",
+      "sha256": "d2abb1a80cdd1276291737753f89e52a098d98a5aa5d2cc9f1ec9352649af501"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:cat_functor.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/category_theory/src/cat_functor.rs and live SHA-256 d2abb1a80cdd1276291737753f89e52a098d98a5aa5d2cc9f1ec9352649af501.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "CatFunctor, ContravariantFunctor, and DeclaredFiniteFunctor. Spec references: Sections 1A, 1B, 1D, 3, 4. Laws (CatFunctor): F(id_A) = id_{F(A)} F(g ∘ f) = F(g) ∘ F(f) source(F(f)) = F(source(f)) target(F(f)) = F(target(f)) Laws (Contravaria",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CompositionTable",
+      "CatFunctor",
+      "ContravariantFunctor",
+      "DeclaredFiniteFunctor",
+      "Category",
+      "check_identity_law",
+      "check_composition_law",
+      "check_object_totality",
+      "check_morphism_totality",
+      "check_boundary_preservation",
+      "BoundaryRecord8a018d0e",
+      "BoundaryError8a018d0e"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1529,
+      "original_paths": [
+        "code/rust/src/category_theory/src/cat_functor.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/cat_functor.rs\",\n    \"sha256\": \"d2abb1a80cdd1276291737753f89e52a098d98a5aa5d2cc9f1ec9352649af501\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_category_theory:src:category_theory:src:cat_functor.rs\",\n  \"purpose\": \"CatFunctor, ContravariantFunctor, and DeclaredFiniteFunctor. Spec references: Sections 1A, 1B, 1D, 3, 4. Laws (CatFunctor): F(id_A) = id_{F(A)} F(g ∘ f) = F(g) ∘ F(f) source(F(f)) = F(source(f)) target(F(f)) = F(target(f)) Laws (Contravaria\",\n  \"symbols\": [\n    \"CompositionTable\",\n    \"CatFunctor\",\n    \"ContravariantFunctor\",\n    \"DeclaredFiniteFunctor\",\n    \"Category\",\n    \"check_identity_law\",\n    \"check_composition_law\",\n    \"check_object_totality\",\n    \"check_morphism_totality\",\n    \"check_boundary_preservation\",\n    \"BoundaryRecord8a018d0e\",\n    \"BoundaryError8a018d0e\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/category_theory/src/cat_functor.rs and live SHA-256 d2abb1a80cdd1276291737753f89e52a098d98a5aa5d2cc9f1ec9352649af501.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/cat_functor.rs",
+          "sha256": "d2abb1a80cdd1276291737753f89e52a098d98a5aa5d2cc9f1ec9352649af501"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:cat_functor.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/category_theory/src/cat_functor.rs and live SHA-256 d2abb1a80cdd1276291737753f89e52a098d98a5aa5d2cc9f1ec9352649af501.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "CatFunctor, ContravariantFunctor, and DeclaredFiniteFunctor. Spec references: Sections 1A, 1B, 1D, 3, 4. Laws (CatFunctor): F(id_A) = id_{F(A)} F(g ∘ f) = F(g) ∘ F(f) source(F(f)) = F(source(f)) target(F(f)) = F(target(f)) Laws (Contravaria",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CompositionTable",
+          "CatFunctor",
+          "ContravariantFunctor",
+          "DeclaredFiniteFunctor",
+          "Category",
+          "check_identity_law",
+          "check_composition_law",
+          "check_object_totality",
+          "check_morphism_totality",
+          "check_boundary_preservation",
+          "BoundaryRecord8a018d0e",
+          "BoundaryError8a018d0e"
+        ]
+      },
+      "sha256": "c710aa7ed67140c4679af1ff3fe7d0fa43374fda6a9bed363a3fb0264ebd3c27"
+    }
+  ],
+  "current_contract": "c710aa7ed67140c4679af1ff3fe7d0fa43374fda6a9bed363a3fb0264ebd3c27",
+  "current_scoring": "f615c74c08d4966305af19d560e64ade44c229fa04fad7087e031f50050cb390",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1845,
+      "original_paths": [
+        "code/rust/src/category_theory/src/cat_functor.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/cat_functor.rs\",\n    \"sha256\": \"d2abb1a80cdd1276291737753f89e52a098d98a5aa5d2cc9f1ec9352649af501\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:cat_functor.rs, AuthorityEffect=None, and 12 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=5, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=45, max_nesting=2 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 329,\n    \"file_total_ccn\": 52,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 45,\n    \"max_nesting\": 2,\n    \"method_count\": 23\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/category_theory/src/cat_functor.rs\",\n      \"sha256\": \"d2abb1a80cdd1276291737753f89e52a098d98a5aa5d2cc9f1ec9352649af501\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/cat_functor.rs",
+          "sha256": "d2abb1a80cdd1276291737753f89e52a098d98a5aa5d2cc9f1ec9352649af501"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:cat_functor.rs, AuthorityEffect=None, and 12 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=5, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=45, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/category_theory/src/cat_functor.rs",
+            "sha256": "d2abb1a80cdd1276291737753f89e52a098d98a5aa5d2cc9f1ec9352649af501"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 45,
+          "file_max_ccn": 9,
+          "file_nloc": 329,
+          "file_total_ccn": 52,
+          "max_nesting": 2,
+          "method_count": 23
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "f615c74c08d4966305af19d560e64ade44c229fa04fad7087e031f50050cb390"
+    }
+  ]
+}

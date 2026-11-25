@@ -3,40 +3,24 @@
   "artifact": "code/rust/src/finite_probability/examples/bell_operad_replay.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/examples/bell_operad_replay.rs",
-      "sha256": "cce915501193494b30d9a95c34a0ab342bc1aa8e1ea1d5d961cf9c1b80a6d667"
+      "sha256": "988f1339caa7fef5c6763dae45b3bd485494519077e21130f42cd11be8fe274c"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/examples/bell_operad_replay.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/finite_probability/examples/bell_operad_replay.rs",
-        "sha256": "cce915501193494b30d9a95c34a0ab342bc1aa8e1ea1d5d961cf9c1b80a6d667"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:source:src:finite_probability:examples:bell_operad_replay",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Replays the P0 public laws as exact rationals, emitting TSV for independent comparison. Generated from the retained P0 inputs, with no expected certificate values.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "cce915501193494b30d9a95c34a0ab342bc1aa8e1ea1d5d961cf9c1b80a6d667",
-    "subject": "code/rust/src/finite_probability/examples/bell_operad_replay.rs"
+    "symbols": []
   },
   "contract_history": [
     {
@@ -114,10 +98,38 @@
         "subject": "code/rust/src/finite_probability/examples/bell_operad_replay.rs"
       },
       "sha256": "06329f3ab592b6dcbb2315c2fed4d00e8bac72488e0e1e3680d31ca7d2b3b2c6"
+    },
+    {
+      "bytes": 1027,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/bell_operad_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/bell_operad_replay.rs\",\n    \"sha256\": \"988f1339caa7fef5c6763dae45b3bd485494519077e21130f42cd11be8fe274c\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/examples/bell_operad_replay.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:examples:bell_operad_replay\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Replays the P0 public laws as exact rationals, emitting TSV for independent comparison. Generated from the retained P0 inputs, with no expected certificate values.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/bell_operad_replay.rs",
+          "sha256": "988f1339caa7fef5c6763dae45b3bd485494519077e21130f42cd11be8fe274c"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/examples/bell_operad_replay.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:examples:bell_operad_replay",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Replays the P0 public laws as exact rationals, emitting TSV for independent comparison. Generated from the retained P0 inputs, with no expected certificate values.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "cb33c03df9790f95ddbe4506de87a2be7b28a8091665ce7b61dddad2eafaf9b4"
     }
   ],
-  "current_contract": "06329f3ab592b6dcbb2315c2fed4d00e8bac72488e0e1e3680d31ca7d2b3b2c6",
-  "current_scoring": "bfc257af018112cbd3b630a78ad95842b3bf04ae4e54dbd8cd4d1a8b2dee6c37",
+  "current_contract": "cb33c03df9790f95ddbe4506de87a2be7b28a8091665ce7b61dddad2eafaf9b4",
+  "current_scoring": "5136cb54d6c8bbae141d3ea33cdf51469445e3f70938ef22fd585049648d3e40",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/examples/bell_operad_replay.rs.contract.yaml": "7f704c70f6c85c321242fa6239f66a308ee913490b6ad15b5328cb01e8e30de7",
@@ -353,6 +365,58 @@
         "score_token": null
       },
       "sha256": "bfc257af018112cbd3b630a78ad95842b3bf04ae4e54dbd8cd4d1a8b2dee6c37"
+    },
+    {
+      "bytes": 1456,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/bell_operad_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/bell_operad_replay.rs\",\n    \"sha256\": \"988f1339caa7fef5c6763dae45b3bd485494519077e21130f42cd11be8fe274c\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=6, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=3, cognitive_upper_bound=4, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Standard Rust helper/module (nloc=38, methods=3).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 4,\n    \"file_max_ccn\": 3,\n    \"file_nloc\": 38,\n    \"max_nesting\": 2,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/bell_operad_replay.rs",
+          "sha256": "988f1339caa7fef5c6763dae45b3bd485494519077e21130f42cd11be8fe274c"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Reachable production path contains prod_unwrap_count=6, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=3, cognitive_upper_bound=4, max_nesting=2 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Standard Rust helper/module (nloc=38, methods=3).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 4,
+          "file_max_ccn": 3,
+          "file_nloc": 38,
+          "max_nesting": 2,
+          "own_tests": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "sha256": "5136cb54d6c8bbae141d3ea33cdf51469445e3f70938ef22fd585049648d3e40"
     }
   ]
 }

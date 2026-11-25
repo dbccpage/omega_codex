@@ -1,0 +1,120 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/lggr/recovery/batch01/host.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/lggr/recovery/batch01/host.rs",
+      "sha256": "df73a3594cbe1cc117aa6a49e9641959cdc8741deaf7b5bbfeeac3957a72f0e1"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/lggr/recovery/batch01/host.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:lggr:recovery:batch01:host",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Host elimination rule over a finite hypothesis space. Each hypothesis predicts an outcome for every check and has a contract verdict. Observations eliminate hypotheses whose prediction disagrees. The host accepts only if every surviving hypothesis passes, rejects only if every one fails, defers on a",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Decision",
+      "Space"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1135,
+      "original_paths": [
+        "code/rust/src/lggr/recovery/batch01/host.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lggr/recovery/batch01/host.rs\",\n    \"sha256\": \"df73a3594cbe1cc117aa6a49e9641959cdc8741deaf7b5bbfeeac3957a72f0e1\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/lggr/recovery/batch01/host.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:lggr:recovery:batch01:host\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Host elimination rule over a finite hypothesis space. Each hypothesis predicts an outcome for every check and has a contract verdict. Observations eliminate hypotheses whose prediction disagrees. The host accepts only if every surviving hypothesis passes, rejects only if every one fails, defers on a\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Decision\",\n    \"Space\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lggr/recovery/batch01/host.rs",
+          "sha256": "df73a3594cbe1cc117aa6a49e9641959cdc8741deaf7b5bbfeeac3957a72f0e1"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/lggr/recovery/batch01/host.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:lggr:recovery:batch01:host",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Host elimination rule over a finite hypothesis space. Each hypothesis predicts an outcome for every check and has a contract verdict. Observations eliminate hypotheses whose prediction disagrees. The host accepts only if every surviving hypothesis passes, rejects only if every one fails, defers on a",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Decision",
+          "Space"
+        ]
+      },
+      "sha256": "75ba200acac5c96737b020e5bae34483100c0a59021ddad2a4f443f4b73d0204"
+    }
+  ],
+  "current_contract": "75ba200acac5c96737b020e5bae34483100c0a59021ddad2a4f443f4b73d0204",
+  "current_scoring": "b9a2bb190ee292654a3a1929f158a055f1a303035016a6a549ddb744c6b46acc",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1442,
+      "original_paths": [
+        "code/rust/src/lggr/recovery/batch01/host.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lggr/recovery/batch01/host.rs\",\n    \"sha256\": \"df73a3594cbe1cc117aa6a49e9641959cdc8741deaf7b5bbfeeac3957a72f0e1\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=1, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=16, cognitive_upper_bound=22, max_nesting=3 -> C.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Standard Rust helper/module (nloc=63, methods=4).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 22,\n    \"file_max_ccn\": 16,\n    \"file_nloc\": 63,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lggr/recovery/batch01/host.rs",
+          "sha256": "df73a3594cbe1cc117aa6a49e9641959cdc8741deaf7b5bbfeeac3957a72f0e1"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Reachable production path contains prod_unwrap_count=1, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=16, cognitive_upper_bound=22, max_nesting=3 -> C."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "C"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Standard Rust helper/module (nloc=63, methods=4).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 22,
+          "file_max_ccn": 16,
+          "file_nloc": 63,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "sha256": "b9a2bb190ee292654a3a1929f158a055f1a303035016a6a549ddb744c6b46acc"
+    }
+  ]
+}

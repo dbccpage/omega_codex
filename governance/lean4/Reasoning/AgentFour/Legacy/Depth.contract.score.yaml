@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/Legacy/Depth.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/Legacy/Depth.lean",
+      "sha256": "a49f8b899e921a16631f408a9091d1774bc6459225760377c937184a025a1131"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Depth.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/Legacy/Depth.lean",
+        "sha256": "a49f8b899e921a16631f408a9091d1774bc6459225760377c937184a025a1131"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/Legacy/Depth.lean (759 lines, 33148 bytes): 44 theorems/lemmas, 22 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "formsOf",
+      "formsOf_length",
+      "formsOf_getD_binary",
+      "formsOf_getD_ternary",
+      "formsOf_pos",
+      "Recorded2",
+      "R2Step",
+      "carrierTriples",
+      "mem_carrierTriples",
+      "rec2Insts",
+      "mem_rec2Insts",
+      "r2program",
+      "mem_r2program",
+      "encodeR2",
+      "encodeR2_wf",
+      "r2enabled",
+      "r2enabled_iff",
+      "r2enabled_r2program",
+      "r2enabledAt",
+      "mem_r2enabledAt",
+      "before",
+      "lookup_r2program_op",
+      "r2stepDet",
+      "r2next",
+      "r2iter",
+      "r2obs",
+      "r2init",
+      "r2successors",
+      "mem_r2successors",
+      "r2successors_sound",
+      "lift2",
+      "lift2_R2Step",
+      "twist2",
+      "twist2_tape",
+      "twist2_repeats_a_pair",
+      "no_record_run_realises",
+      "depth_two_is_deeper",
+      "r2nextOf",
+      "r2stepDet_spec",
+      "r2next_of_inl",
+      "r2next_of_inr",
+      "quadsOf",
+      "lastThree",
+      "lastThree_reverse",
+      "lastThree_ne_none",
+      "quadsOf_snoc_none",
+      "quadsOf_snoc",
+      "R2Chain",
+      "r2chain_functional",
+      "before_of_reverse",
+      "r2next_chain",
+      "r2iter_succ",
+      "r2iter_chain",
+      "r2init_chain",
+      "r2obs_functional",
+      "pairsOf_of_triplesOf",
+      "triplesOf_of_quadsOf",
+      "triples_of_pairs",
+      "quads_of_triples",
+      "twist_repeats_an_entry",
+      "the_ladder",
+      "depthReader",
+      "r2stepDet_is_generic",
+      "r2next_is_generic"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2370,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/Depth.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/Depth.lean\",\n    \"sha256\": \"a49f8b899e921a16631f408a9091d1774bc6459225760377c937184a025a1131\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Depth.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/Depth.lean\",\n      \"sha256\": \"a49f8b899e921a16631f408a9091d1774bc6459225760377c937184a025a1131\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/Legacy/Depth.lean (759 lines, 33148 bytes): 44 theorems/lemmas, 22 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"formsOf\",\n    \"formsOf_length\",\n    \"formsOf_getD_binary\",\n    \"formsOf_getD_ternary\",\n    \"formsOf_pos\",\n    \"Recorded2\",\n    \"R2Step\",\n    \"carrierTriples\",\n    \"mem_carrierTriples\",\n    \"rec2Insts\",\n    \"mem_rec2Insts\",\n    \"r2program\",\n    \"mem_r2program\",\n    \"encodeR2\",\n    \"encodeR2_wf\",\n    \"r2enabled\",\n    \"r2enabled_iff\",\n    \"r2enabled_r2program\",\n    \"r2enabledAt\",\n    \"mem_r2enabledAt\",\n    \"before\",\n    \"lookup_r2program_op\",\n    \"r2stepDet\",\n    \"r2next\",\n    \"r2iter\",\n    \"r2obs\",\n    \"r2init\",\n    \"r2successors\",\n    \"mem_r2successors\",\n    \"r2successors_sound\",\n    \"lift2\",\n    \"lift2_R2Step\",\n    \"twist2\",\n    \"twist2_tape\",\n    \"twist2_repeats_a_pair\",\n    \"no_record_run_realises\",\n    \"depth_two_is_deeper\",\n    \"r2nextOf\",\n    \"r2stepDet_spec\",\n    \"r2next_of_inl\",\n    \"r2next_of_inr\",\n    \"quadsOf\",\n    \"lastThree\",\n    \"lastThree_reverse\",\n    \"lastThree_ne_none\",\n    \"quadsOf_snoc_none\",\n    \"quadsOf_snoc\",\n    \"R2Chain\",\n    \"r2chain_functional\",\n    \"before_of_reverse\",\n    \"r2next_chain\",\n    \"r2iter_succ\",\n    \"r2iter_chain\",\n    \"r2init_chain\",\n    \"r2obs_functional\",\n    \"pairsOf_of_triplesOf\",\n    \"triplesOf_of_quadsOf\",\n    \"triples_of_pairs\",\n    \"quads_of_triples\",\n    \"twist_repeats_an_entry\",\n    \"the_ladder\",\n    \"depthReader\",\n    \"r2stepDet_is_generic\",\n    \"r2next_is_generic\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/Depth.lean",
+          "sha256": "a49f8b899e921a16631f408a9091d1774bc6459225760377c937184a025a1131"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Depth.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/Depth.lean",
+            "sha256": "a49f8b899e921a16631f408a9091d1774bc6459225760377c937184a025a1131"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/Legacy/Depth.lean (759 lines, 33148 bytes): 44 theorems/lemmas, 22 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "formsOf",
+          "formsOf_length",
+          "formsOf_getD_binary",
+          "formsOf_getD_ternary",
+          "formsOf_pos",
+          "Recorded2",
+          "R2Step",
+          "carrierTriples",
+          "mem_carrierTriples",
+          "rec2Insts",
+          "mem_rec2Insts",
+          "r2program",
+          "mem_r2program",
+          "encodeR2",
+          "encodeR2_wf",
+          "r2enabled",
+          "r2enabled_iff",
+          "r2enabled_r2program",
+          "r2enabledAt",
+          "mem_r2enabledAt",
+          "before",
+          "lookup_r2program_op",
+          "r2stepDet",
+          "r2next",
+          "r2iter",
+          "r2obs",
+          "r2init",
+          "r2successors",
+          "mem_r2successors",
+          "r2successors_sound",
+          "lift2",
+          "lift2_R2Step",
+          "twist2",
+          "twist2_tape",
+          "twist2_repeats_a_pair",
+          "no_record_run_realises",
+          "depth_two_is_deeper",
+          "r2nextOf",
+          "r2stepDet_spec",
+          "r2next_of_inl",
+          "r2next_of_inr",
+          "quadsOf",
+          "lastThree",
+          "lastThree_reverse",
+          "lastThree_ne_none",
+          "quadsOf_snoc_none",
+          "quadsOf_snoc",
+          "R2Chain",
+          "r2chain_functional",
+          "before_of_reverse",
+          "r2next_chain",
+          "r2iter_succ",
+          "r2iter_chain",
+          "r2init_chain",
+          "r2obs_functional",
+          "pairsOf_of_triplesOf",
+          "triplesOf_of_quadsOf",
+          "triples_of_pairs",
+          "quads_of_triples",
+          "twist_repeats_an_entry",
+          "the_ladder",
+          "depthReader",
+          "r2stepDet_is_generic",
+          "r2next_is_generic"
+        ]
+      },
+      "sha256": "7c31733cb8d096bbe8d0de537e2bd0ad6d62e00f45bd58441d47e2cc237e300a"
+    }
+  ],
+  "current_contract": "7c31733cb8d096bbe8d0de537e2bd0ad6d62e00f45bd58441d47e2cc237e300a",
+  "current_scoring": "a915615249accfac6d5039698d3ee36c34d7a355e55704d193757c077b1e0663",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1026,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/Depth.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/Depth.lean\",\n    \"sha256\": \"a49f8b899e921a16631f408a9091d1774bc6459225760377c937184a025a1131\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/Depth.lean\",\n      \"sha256\": \"a49f8b899e921a16631f408a9091d1774bc6459225760377c937184a025a1131\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 22,\n    \"line_count\": 759,\n    \"size_bytes\": 33148,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 44\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/Depth.lean",
+          "sha256": "a49f8b899e921a16631f408a9091d1774bc6459225760377c937184a025a1131"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/Depth.lean",
+            "sha256": "a49f8b899e921a16631f408a9091d1774bc6459225760377c937184a025a1131"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 22,
+          "line_count": 759,
+          "size_bytes": 33148,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 44
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a915615249accfac6d5039698d3ee36c34d7a355e55704d193757c077b1e0663"
+    }
+  ]
+}

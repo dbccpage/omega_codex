@@ -586,14 +586,14 @@
           "Windows evidence replayed; POSIX process cleanup and complete optional Rust workspace build were not replayed.",
           "Historical 150-candidate campaign had 137 killed, 2 survived, 10 invalid and 1 inconclusive; its source hashes are prior to support-policy additions. Current selected support-boundary campaign kills 3/3; no full current-source ratio is inferred."
         ],
+        "previous_assessment_sha256": "f92fe87db9c9e23c8bb0c75521c4f65acc396470405cccb610e428f19f9e40b0",
         "profile": "Non-Numeric",
         "rubric": {
           "path": "governance/tfqm/SCORING.md",
           "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
         },
         "schema_version": "2.0.0",
-        "score_token": "L4D",
-        "previous_assessment_sha256": "f92fe87db9c9e23c8bb0c75521c4f65acc396470405cccb610e428f19f9e40b0"
+        "score_token": "L4D"
       },
       "sha256": "04796806d752561820347145e225b281914559f1a53f00f840e154be60928742"
     }

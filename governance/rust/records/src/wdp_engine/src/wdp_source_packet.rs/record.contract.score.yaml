@@ -1,0 +1,238 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/wdp_source_packet.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/wdp_source_packet.rs",
+      "sha256": "a5882dbb064e628c185c04c2fad00dc795c7742114baca3fbcae4c1ef7410e56"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-wdp_source_packet.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Source-bound, finite exact operational packets. AuthorityEffect: None. Source SHA-256 binds the supplied raw bytes, without parsing or claiming that their prose derives the independently decla...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "WDP_SOURCE_PACKET_SCHEMA_V1",
+      "WDP_SOURCE_RESULT_SCHEMA_V1",
+      "WDP_SOURCE_REPLAY_SCHEMA_V1",
+      "WDP_PACKET_REQUEST_DOMAIN_V1",
+      "WDP_PACKET_CARRIER_DOMAIN_V1",
+      "WDP_PACKET_RESULT_DOMAIN_V1",
+      "MAX_SOURCE_BYTES",
+      "MAX_PACKET_ELEMENTS",
+      "MAX_PACKET_SCALAR_OPS",
+      "MAX_PACKET_BITS",
+      "MAX_CHANNEL_DIMENSION",
+      "MAX_KRAUS_TERMS",
+      "SourceBindingV1",
+      "VerifiedSourceBindingV1",
+      "WdpPacketResourceLimitsV1",
+      "WdpPacketHeaderV1",
+      "GaussianRationalV1",
+      "GaussianMatrixV1",
+      "WeightedKrausTermV1",
+      "WdpPacketOperationV1",
+      "WdpSourcePacketRequestV1",
+      "WdpPacketOutputV1",
+      "WdpSourcePacketResultV1",
+      "WdpSourcePacketReplayV1",
+      "WdpPacketRefusalCodeV1",
+      "WdpPacketRefusalV1",
+      "raw_source_sha256",
+      "packet_digest",
+      "evaluate_source_packet",
+      "replay_source_packet",
+      "rational_limits",
+      "decode",
+      "encode",
+      "wire",
+      "code_label",
+      "code_label_envelope",
+      "code_label_premises",
+      "code_label_bindings_and_ops",
+      "refuse",
+      "arithmetic_refusal",
+      "hodge_refusal",
+      "channel_refusal",
+      "is_lowercase_hex_64",
+      "verify_source",
+      "result_digest",
+      "validate_header",
+      "preflight_rational_matrix",
+      "is_valid_channel_shape",
+      "preflight_hodge_carrier",
+      "preflight_kraus_carrier",
+      "preflight_carrier",
+      "preflight_output",
+      "hodge_request",
+      "channel_image",
+      "compute_packet_output",
+      "validate_replay_bindings",
+      "verify_replay_operation",
+      "verify_kraus_replay",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2744,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/wdp_source_packet.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/wdp_source_packet.rs\",\n    \"sha256\": \"a5882dbb064e628c185c04c2fad00dc795c7742114baca3fbcae4c1ef7410e56\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-wdp_source_packet.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Source-bound, finite exact operational packets. AuthorityEffect: None. Source SHA-256 binds the supplied raw bytes, without parsing or claiming that their prose derives the independently decla...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"WDP_SOURCE_PACKET_SCHEMA_V1\",\n    \"WDP_SOURCE_RESULT_SCHEMA_V1\",\n    \"WDP_SOURCE_REPLAY_SCHEMA_V1\",\n    \"WDP_PACKET_REQUEST_DOMAIN_V1\",\n    \"WDP_PACKET_CARRIER_DOMAIN_V1\",\n    \"WDP_PACKET_RESULT_DOMAIN_V1\",\n    \"MAX_SOURCE_BYTES\",\n    \"MAX_PACKET_ELEMENTS\",\n    \"MAX_PACKET_SCALAR_OPS\",\n    \"MAX_PACKET_BITS\",\n    \"MAX_CHANNEL_DIMENSION\",\n    \"MAX_KRAUS_TERMS\",\n    \"SourceBindingV1\",\n    \"VerifiedSourceBindingV1\",\n    \"WdpPacketResourceLimitsV1\",\n    \"WdpPacketHeaderV1\",\n    \"GaussianRationalV1\",\n    \"GaussianMatrixV1\",\n    \"WeightedKrausTermV1\",\n    \"WdpPacketOperationV1\",\n    \"WdpSourcePacketRequestV1\",\n    \"WdpPacketOutputV1\",\n    \"WdpSourcePacketResultV1\",\n    \"WdpSourcePacketReplayV1\",\n    \"WdpPacketRefusalCodeV1\",\n    \"WdpPacketRefusalV1\",\n    \"raw_source_sha256\",\n    \"packet_digest\",\n    \"evaluate_source_packet\",\n    \"replay_source_packet\",\n    \"rational_limits\",\n    \"decode\",\n    \"encode\",\n    \"wire\",\n    \"code_label\",\n    \"code_label_envelope\",\n    \"code_label_premises\",\n    \"code_label_bindings_and_ops\",\n    \"refuse\",\n    \"arithmetic_refusal\",\n    \"hodge_refusal\",\n    \"channel_refusal\",\n    \"is_lowercase_hex_64\",\n    \"verify_source\",\n    \"result_digest\",\n    \"validate_header\",\n    \"preflight_rational_matrix\",\n    \"is_valid_channel_shape\",\n    \"preflight_hodge_carrier\",\n    \"preflight_kraus_carrier\",\n    \"preflight_carrier\",\n    \"preflight_output\",\n    \"hodge_request\",\n    \"channel_image\",\n    \"compute_packet_output\",\n    \"validate_replay_bindings\",\n    \"verify_replay_operation\",\n    \"verify_kraus_replay\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/wdp_source_packet.rs",
+          "sha256": "a5882dbb064e628c185c04c2fad00dc795c7742114baca3fbcae4c1ef7410e56"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-wdp_source_packet.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Source-bound, finite exact operational packets. AuthorityEffect: None. Source SHA-256 binds the supplied raw bytes, without parsing or claiming that their prose derives the independently decla...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "WDP_SOURCE_PACKET_SCHEMA_V1",
+          "WDP_SOURCE_RESULT_SCHEMA_V1",
+          "WDP_SOURCE_REPLAY_SCHEMA_V1",
+          "WDP_PACKET_REQUEST_DOMAIN_V1",
+          "WDP_PACKET_CARRIER_DOMAIN_V1",
+          "WDP_PACKET_RESULT_DOMAIN_V1",
+          "MAX_SOURCE_BYTES",
+          "MAX_PACKET_ELEMENTS",
+          "MAX_PACKET_SCALAR_OPS",
+          "MAX_PACKET_BITS",
+          "MAX_CHANNEL_DIMENSION",
+          "MAX_KRAUS_TERMS",
+          "SourceBindingV1",
+          "VerifiedSourceBindingV1",
+          "WdpPacketResourceLimitsV1",
+          "WdpPacketHeaderV1",
+          "GaussianRationalV1",
+          "GaussianMatrixV1",
+          "WeightedKrausTermV1",
+          "WdpPacketOperationV1",
+          "WdpSourcePacketRequestV1",
+          "WdpPacketOutputV1",
+          "WdpSourcePacketResultV1",
+          "WdpSourcePacketReplayV1",
+          "WdpPacketRefusalCodeV1",
+          "WdpPacketRefusalV1",
+          "raw_source_sha256",
+          "packet_digest",
+          "evaluate_source_packet",
+          "replay_source_packet",
+          "rational_limits",
+          "decode",
+          "encode",
+          "wire",
+          "code_label",
+          "code_label_envelope",
+          "code_label_premises",
+          "code_label_bindings_and_ops",
+          "refuse",
+          "arithmetic_refusal",
+          "hodge_refusal",
+          "channel_refusal",
+          "is_lowercase_hex_64",
+          "verify_source",
+          "result_digest",
+          "validate_header",
+          "preflight_rational_matrix",
+          "is_valid_channel_shape",
+          "preflight_hodge_carrier",
+          "preflight_kraus_carrier",
+          "preflight_carrier",
+          "preflight_output",
+          "hodge_request",
+          "channel_image",
+          "compute_packet_output",
+          "validate_replay_bindings",
+          "verify_replay_operation",
+          "verify_kraus_replay",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity"
+        ]
+      },
+      "sha256": "a9fe5c6453216bd8c85dd7743a9893bcb01d8e9f7531532885c6ebf51075e854"
+    }
+  ],
+  "current_contract": "a9fe5c6453216bd8c85dd7743a9893bcb01d8e9f7531532885c6ebf51075e854",
+  "current_scoring": "da39fe3da10841ff8c0e5f809220964756318ff7860656d56c6ee4275181afd6",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1499,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/wdp_source_packet.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/wdp_source_packet.rs\",\n    \"sha256\": \"a5882dbb064e628c185c04c2fad00dc795c7742114baca3fbcae4c1ef7410e56\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=67, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/wdp_source_packet.rs\",\n      \"sha256\": \"a5882dbb064e628c185c04c2fad00dc795c7742114baca3fbcae4c1ef7410e56\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/wdp_source_packet.rs",
+          "sha256": "a5882dbb064e628c185c04c2fad00dc795c7742114baca3fbcae4c1ef7410e56"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=67, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/wdp_source_packet.rs",
+            "sha256": "a5882dbb064e628c185c04c2fad00dc795c7742114baca3fbcae4c1ef7410e56"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "da39fe3da10841ff8c0e5f809220964756318ff7860656d56c6ee4275181afd6"
+    }
+  ]
+}

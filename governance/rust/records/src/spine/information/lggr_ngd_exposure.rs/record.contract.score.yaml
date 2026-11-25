@@ -1,0 +1,290 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+      "sha256": "24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lggr_ngd_exposure.rs",
+    "evidence": [
+      {
+        "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+        "sha256": "24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "E11: local-green occurrences split into locally/globally green and NGD occurrences.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Exposure",
+      "Refusal",
+      "validate_counts",
+      "exposure",
+      "conditional_ngd",
+      "comparison_texts"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1363,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_ngd_exposure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_ngd_exposure.rs\",\n    \"sha256\": \"111b81fb9a2dbab335605648fbdf130a6f602180fd1f6adf9d44dfb613766ba7\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-lggr_ngd_exposure.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"E11: local-green occurrences split into locally/globally green and NGD occurrences.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Exposure\",\n    \"Refusal\",\n    \"validate_counts\",\n    \"exposure\",\n    \"conditional_ngd\",\n    \"comparison_texts\",\n    \"point\",\n    \"sample\",\n    \"e11_empty_and_all_boolean_singletons\",\n    \"e11_exact_conditional_rate_and_duplicates\",\n    \"e11_invalid_counts_overflow_and_trace_identity_boundary\",\n    \"e11_exhaustive_decomposition_bound_and_e1_rate_agreement\",\n    \"e11_actual_lean_comparison\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+          "sha256": "111b81fb9a2dbab335605648fbdf130a6f602180fd1f6adf9d44dfb613766ba7"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lggr_ngd_exposure.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "E11: local-green occurrences split into locally/globally green and NGD occurrences.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Exposure",
+          "Refusal",
+          "validate_counts",
+          "exposure",
+          "conditional_ngd",
+          "comparison_texts",
+          "point",
+          "sample",
+          "e11_empty_and_all_boolean_singletons",
+          "e11_exact_conditional_rate_and_duplicates",
+          "e11_invalid_counts_overflow_and_trace_identity_boundary",
+          "e11_exhaustive_decomposition_bound_and_e1_rate_agreement",
+          "e11_actual_lean_comparison"
+        ]
+      },
+      "sha256": "535550e995b81d24254b9bed68de4db8008ac839fd37b3d7b550fb62674103d6"
+    },
+    {
+      "bytes": 1268,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_ngd_exposure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_ngd_exposure.rs\",\n    \"sha256\": \"24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-lggr_ngd_exposure.rs\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_ngd_exposure.rs\",\n      \"sha256\": \"24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"E11: local-green occurrences split into locally/globally green and NGD occurrences.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Exposure\",\n    \"Refusal\",\n    \"validate_counts\",\n    \"exposure\",\n    \"conditional_ngd\",\n    \"comparison_texts\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+          "sha256": "24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lggr_ngd_exposure.rs",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+            "sha256": "24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "E11: local-green occurrences split into locally/globally green and NGD occurrences.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Exposure",
+          "Refusal",
+          "validate_counts",
+          "exposure",
+          "conditional_ngd",
+          "comparison_texts"
+        ]
+      },
+      "sha256": "39b1e65f1594cab3543294e865d7d7de72665f9305e5cf4a281be50bca35f945"
+    }
+  ],
+  "current_contract": "39b1e65f1594cab3543294e865d7d7de72665f9305e5cf4a281be50bca35f945",
+  "current_scoring": "8ddca5d60c4052d9fdc77b455eeda2274ce3a92c4c1050be6ecd4a82f322185b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1506,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_ngd_exposure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_ngd_exposure.rs\",\n    \"sha256\": \"111b81fb9a2dbab335605648fbdf130a6f602180fd1f6adf9d44dfb613766ba7\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Non-test Rust source contains prod_unwrap_count=6, prod_panic_count=0 (SCORING.md s3.3 E).\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=11, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_ngd_exposure.rs\",\n      \"sha256\": \"111b81fb9a2dbab335605648fbdf130a6f602180fd1f6adf9d44dfb613766ba7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+          "sha256": "111b81fb9a2dbab335605648fbdf130a6f602180fd1f6adf9d44dfb613766ba7"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Non-test Rust source contains prod_unwrap_count=6, prod_panic_count=0 (SCORING.md s3.3 E).",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=11, max_nesting=2 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+            "sha256": "111b81fb9a2dbab335605648fbdf130a6f602180fd1f6adf9d44dfb613766ba7"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "8e2a2a6cf938db0e04c9af2fca707b6aa07246909a677bbc6258eaedb7d861e2"
+    },
+    {
+      "bytes": 1619,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_ngd_exposure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_ngd_exposure.rs\",\n    \"sha256\": \"24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 unsafe, 0 panic!, 6 unwrap/expect -> E.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, eff_ccn=6, cognitive_upper_bound=7, max_nesting=3 -> A+.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_ngd_exposure.rs\",\n      \"sha256\": \"24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=402, methods=11, public_symbols=6).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 7,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 402,\n    \"max_nesting\": 3,\n    \"own_tests\": 5\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+          "sha256": "24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 unsafe, 0 panic!, 6 unwrap/expect -> E.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, eff_ccn=6, cognitive_upper_bound=7, max_nesting=3 -> A+."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+            "sha256": "24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=402, methods=11, public_symbols=6).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 7,
+          "file_max_ccn": 8,
+          "file_nloc": 402,
+          "max_nesting": 3,
+          "own_tests": 5
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "981cc58731d3dbf67c1ca8120b9b165790a238657d497e75b83f6278f32c7c89"
+    },
+    {
+      "bytes": 1608,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_ngd_exposure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_ngd_exposure.rs\",\n    \"sha256\": \"24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 unsafe, 0 panic!, 6 unwrap/expect -> E.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=11, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_ngd_exposure.rs\",\n      \"sha256\": \"24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=402, methods=11, public_symbols=6).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 11,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 402,\n    \"max_nesting\": 2,\n    \"own_tests\": 5\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+          "sha256": "24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 unsafe, 0 panic!, 6 unwrap/expect -> E.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=11, max_nesting=2 -> B."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+            "sha256": "24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=402, methods=11, public_symbols=6).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 11,
+          "file_max_ccn": 6,
+          "file_nloc": 402,
+          "max_nesting": 2,
+          "own_tests": 5
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "8ddca5d60c4052d9fdc77b455eeda2274ce3a92c4c1050be6ecd4a82f322185b"
+    }
+  ]
+}

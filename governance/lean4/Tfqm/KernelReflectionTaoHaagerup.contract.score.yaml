@@ -1,0 +1,452 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/KernelReflectionTaoHaagerup.lean",
+  "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/KernelReflectionTaoHaagerup.lean",
+      "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:KernelReflectionTaoHaagerup",
+    "symbols": [
+      "tao_schema_version",
+      "haagerup_schema_version",
+      "num_tao_boxes",
+      "num_haagerup_boxes",
+      "tao_region_desc",
+      "haagerup_region_desc",
+      "tao_pairs",
+      "haagerup_pairs",
+      "tao_pairs_length",
+      "haagerup_pairs_length",
+      "tao_min_gap_num",
+      "tao_min_gap_den",
+      "tao_min_gap_rat",
+      "tao_min_gap_real",
+      "tao_min_gap_rat_pos",
+      "tao_min_gap_real_pos",
+      "haagerup_min_gap_num",
+      "haagerup_min_gap_den",
+      "haagerup_min_gap_rat",
+      "haagerup_min_gap_real",
+      "haagerup_min_gap_rat_pos",
+      "haagerup_min_gap_real_pos",
+      "rat_div_pos_of_pos",
+      "check_pairs",
+      "all_pos_of_check_pairs",
+      "tao_pairs_all_pos_verified",
+      "haagerup_pairs_all_pos_verified",
+      "tao_box_gap",
+      "tao_box_gap_real",
+      "tao_box_gap_pos",
+      "tao_box_gap_real_pos",
+      "haagerup_box_gap",
+      "haagerup_box_gap_real",
+      "haagerup_box_gap_pos",
+      "haagerup_box_gap_real_pos",
+      "TaoComplexCertificate",
+      "TaoCoverCertificate",
+      "HaagerupComplexCertificate",
+      "HaagerupCoverCertificate",
+      "tao_complex_curvature_mass_pos",
+      "tao_complex_no_mu_vector",
+      "tao_complex_no_mu_vector_alt",
+      "tao_basis_patch",
+      "tao_basis_complex",
+      "tao_complex_no_fourth_basis_in_cover",
+      "haagerup_complex_curvature_mass_pos",
+      "haagerup_complex_no_mu_vector",
+      "haagerup_complex_no_mu_vector_alt",
+      "haagerup_basis_patch",
+      "haagerup_basis_complex",
+      "haagerup_complex_no_fourth_basis_in_cover"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/KernelReflectionTaoHaagerup.lean at sha256 ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/KernelReflectionTaoHaagerup.lean",
+        "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1609,
+      "original_paths": [
+        "lean4/KernelReflectionTaoHaagerup.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/KernelReflectionTaoHaagerup.lean\",\n    \"sha256\": \"ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/KernelReflectionTaoHaagerup.lean\",\n      \"sha256\": \"ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e\",\n  \"subject\": \"lean4/KernelReflectionTaoHaagerup.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/KernelReflectionTaoHaagerup.lean",
+          "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/KernelReflectionTaoHaagerup.lean",
+            "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e",
+        "subject": "lean4/KernelReflectionTaoHaagerup.lean"
+      },
+      "sha256": "dc6d70ac54e138126fab034a55fc7b1f3eeefdd7107f413dcb7c99114b2d3c34"
+    },
+    {
+      "sha256": "76d11ee9efe7ad927af97a0af8a9717ba57b2ee9803c22c0489645100f59cfec",
+      "bytes": 2244,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/KernelReflectionTaoHaagerup.lean",
+          "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/KernelReflectionTaoHaagerup",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "tao_schema_version",
+          "haagerup_schema_version",
+          "num_tao_boxes",
+          "num_haagerup_boxes",
+          "tao_region_desc",
+          "haagerup_region_desc",
+          "tao_pairs",
+          "haagerup_pairs",
+          "tao_pairs_length",
+          "haagerup_pairs_length",
+          "tao_min_gap_num",
+          "tao_min_gap_den",
+          "tao_min_gap_rat",
+          "tao_min_gap_real",
+          "tao_min_gap_rat_pos",
+          "tao_min_gap_real_pos",
+          "haagerup_min_gap_num",
+          "haagerup_min_gap_den",
+          "haagerup_min_gap_rat",
+          "haagerup_min_gap_real",
+          "haagerup_min_gap_rat_pos",
+          "haagerup_min_gap_real_pos",
+          "rat_div_pos_of_pos",
+          "check_pairs",
+          "all_pos_of_check_pairs",
+          "tao_pairs_all_pos_verified",
+          "haagerup_pairs_all_pos_verified",
+          "tao_box_gap",
+          "tao_box_gap_real",
+          "tao_box_gap_pos",
+          "tao_box_gap_real_pos",
+          "haagerup_box_gap",
+          "haagerup_box_gap_real",
+          "haagerup_box_gap_pos",
+          "haagerup_box_gap_real_pos",
+          "TaoComplexCertificate",
+          "TaoCoverCertificate",
+          "HaagerupComplexCertificate",
+          "HaagerupCoverCertificate",
+          "tao_complex_curvature_mass_pos",
+          "tao_complex_no_mu_vector",
+          "tao_complex_no_mu_vector_alt",
+          "tao_basis_patch",
+          "tao_basis_complex",
+          "tao_complex_no_fourth_basis_in_cover",
+          "haagerup_complex_curvature_mass_pos",
+          "haagerup_complex_no_mu_vector",
+          "haagerup_complex_no_mu_vector_alt",
+          "haagerup_basis_patch",
+          "haagerup_basis_complex",
+          "haagerup_complex_no_fourth_basis_in_cover"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/KernelReflectionTaoHaagerup.lean\",\n    \"sha256\": \"ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/KernelReflectionTaoHaagerup\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"tao_schema_version\",\n    \"haagerup_schema_version\",\n    \"num_tao_boxes\",\n    \"num_haagerup_boxes\",\n    \"tao_region_desc\",\n    \"haagerup_region_desc\",\n    \"tao_pairs\",\n    \"haagerup_pairs\",\n    \"tao_pairs_length\",\n    \"haagerup_pairs_length\",\n    \"tao_min_gap_num\",\n    \"tao_min_gap_den\",\n    \"tao_min_gap_rat\",\n    \"tao_min_gap_real\",\n    \"tao_min_gap_rat_pos\",\n    \"tao_min_gap_real_pos\",\n    \"haagerup_min_gap_num\",\n    \"haagerup_min_gap_den\",\n    \"haagerup_min_gap_rat\",\n    \"haagerup_min_gap_real\",\n    \"haagerup_min_gap_rat_pos\",\n    \"haagerup_min_gap_real_pos\",\n    \"rat_div_pos_of_pos\",\n    \"check_pairs\",\n    \"all_pos_of_check_pairs\",\n    \"tao_pairs_all_pos_verified\",\n    \"haagerup_pairs_all_pos_verified\",\n    \"tao_box_gap\",\n    \"tao_box_gap_real\",\n    \"tao_box_gap_pos\",\n    \"tao_box_gap_real_pos\",\n    \"haagerup_box_gap\",\n    \"haagerup_box_gap_real\",\n    \"haagerup_box_gap_pos\",\n    \"haagerup_box_gap_real_pos\",\n    \"TaoComplexCertificate\",\n    \"TaoCoverCertificate\",\n    \"HaagerupComplexCertificate\",\n    \"HaagerupCoverCertificate\",\n    \"tao_complex_curvature_mass_pos\",\n    \"tao_complex_no_mu_vector\",\n    \"tao_complex_no_mu_vector_alt\",\n    \"tao_basis_patch\",\n    \"tao_basis_complex\",\n    \"tao_complex_no_fourth_basis_in_cover\",\n    \"haagerup_complex_curvature_mass_pos\",\n    \"haagerup_complex_no_mu_vector\",\n    \"haagerup_complex_no_mu_vector_alt\",\n    \"haagerup_basis_patch\",\n    \"haagerup_basis_complex\",\n    \"haagerup_complex_no_fourth_basis_in_cover\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/KernelReflectionTaoHaagerup.lean"
+      ]
+    },
+    {
+      "sha256": "3b796e514504a238f04dc26811f73afbd5a1a859baa7336e1a56f99d2dc4610a",
+      "bytes": 2560,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/KernelReflectionTaoHaagerup.lean",
+          "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:KernelReflectionTaoHaagerup",
+        "symbols": [
+          "tao_schema_version",
+          "haagerup_schema_version",
+          "num_tao_boxes",
+          "num_haagerup_boxes",
+          "tao_region_desc",
+          "haagerup_region_desc",
+          "tao_pairs",
+          "haagerup_pairs",
+          "tao_pairs_length",
+          "haagerup_pairs_length",
+          "tao_min_gap_num",
+          "tao_min_gap_den",
+          "tao_min_gap_rat",
+          "tao_min_gap_real",
+          "tao_min_gap_rat_pos",
+          "tao_min_gap_real_pos",
+          "haagerup_min_gap_num",
+          "haagerup_min_gap_den",
+          "haagerup_min_gap_rat",
+          "haagerup_min_gap_real",
+          "haagerup_min_gap_rat_pos",
+          "haagerup_min_gap_real_pos",
+          "rat_div_pos_of_pos",
+          "check_pairs",
+          "all_pos_of_check_pairs",
+          "tao_pairs_all_pos_verified",
+          "haagerup_pairs_all_pos_verified",
+          "tao_box_gap",
+          "tao_box_gap_real",
+          "tao_box_gap_pos",
+          "tao_box_gap_real_pos",
+          "haagerup_box_gap",
+          "haagerup_box_gap_real",
+          "haagerup_box_gap_pos",
+          "haagerup_box_gap_real_pos",
+          "TaoComplexCertificate",
+          "TaoCoverCertificate",
+          "HaagerupComplexCertificate",
+          "HaagerupCoverCertificate",
+          "tao_complex_curvature_mass_pos",
+          "tao_complex_no_mu_vector",
+          "tao_complex_no_mu_vector_alt",
+          "tao_basis_patch",
+          "tao_basis_complex",
+          "tao_complex_no_fourth_basis_in_cover",
+          "haagerup_complex_curvature_mass_pos",
+          "haagerup_complex_no_mu_vector",
+          "haagerup_complex_no_mu_vector_alt",
+          "haagerup_basis_patch",
+          "haagerup_basis_complex",
+          "haagerup_complex_no_fourth_basis_in_cover"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/KernelReflectionTaoHaagerup.lean at sha256 ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/KernelReflectionTaoHaagerup.lean",
+            "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/KernelReflectionTaoHaagerup.lean\",\n    \"sha256\": \"ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:KernelReflectionTaoHaagerup\",\n  \"symbols\": [\n    \"tao_schema_version\",\n    \"haagerup_schema_version\",\n    \"num_tao_boxes\",\n    \"num_haagerup_boxes\",\n    \"tao_region_desc\",\n    \"haagerup_region_desc\",\n    \"tao_pairs\",\n    \"haagerup_pairs\",\n    \"tao_pairs_length\",\n    \"haagerup_pairs_length\",\n    \"tao_min_gap_num\",\n    \"tao_min_gap_den\",\n    \"tao_min_gap_rat\",\n    \"tao_min_gap_real\",\n    \"tao_min_gap_rat_pos\",\n    \"tao_min_gap_real_pos\",\n    \"haagerup_min_gap_num\",\n    \"haagerup_min_gap_den\",\n    \"haagerup_min_gap_rat\",\n    \"haagerup_min_gap_real\",\n    \"haagerup_min_gap_rat_pos\",\n    \"haagerup_min_gap_real_pos\",\n    \"rat_div_pos_of_pos\",\n    \"check_pairs\",\n    \"all_pos_of_check_pairs\",\n    \"tao_pairs_all_pos_verified\",\n    \"haagerup_pairs_all_pos_verified\",\n    \"tao_box_gap\",\n    \"tao_box_gap_real\",\n    \"tao_box_gap_pos\",\n    \"tao_box_gap_real_pos\",\n    \"haagerup_box_gap\",\n    \"haagerup_box_gap_real\",\n    \"haagerup_box_gap_pos\",\n    \"haagerup_box_gap_real_pos\",\n    \"TaoComplexCertificate\",\n    \"TaoCoverCertificate\",\n    \"HaagerupComplexCertificate\",\n    \"HaagerupCoverCertificate\",\n    \"tao_complex_curvature_mass_pos\",\n    \"tao_complex_no_mu_vector\",\n    \"tao_complex_no_mu_vector_alt\",\n    \"tao_basis_patch\",\n    \"tao_basis_complex\",\n    \"tao_complex_no_fourth_basis_in_cover\",\n    \"haagerup_complex_curvature_mass_pos\",\n    \"haagerup_complex_no_mu_vector\",\n    \"haagerup_complex_no_mu_vector_alt\",\n    \"haagerup_basis_patch\",\n    \"haagerup_basis_complex\",\n    \"haagerup_complex_no_fourth_basis_in_cover\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/KernelReflectionTaoHaagerup.lean at sha256 ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/KernelReflectionTaoHaagerup.lean\",\n      \"sha256\": \"ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/KernelReflectionTaoHaagerup.lean"
+      ]
+    }
+  ],
+  "current_contract": "3b796e514504a238f04dc26811f73afbd5a1a859baa7336e1a56f99d2dc4610a",
+  "current_scoring": "b951146e9d9b60d482dd9904f5595721137e7df5f0d4e197322cc35737875c7f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1596,
+      "original_paths": [
+        "lean4/KernelReflectionTaoHaagerup.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/KernelReflectionTaoHaagerup.lean\",\n    \"sha256\": \"ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/KernelReflectionTaoHaagerup.lean\",\n      \"sha256\": \"ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/KernelReflectionTaoHaagerup.lean",
+          "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/KernelReflectionTaoHaagerup.lean",
+            "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "8650cf6ae7b64450b6f67d6cd6c0fd6c03361989d5746c32e3ae866adf1b649e"
+    },
+    {
+      "sha256": "eb1de5d50c6d99172e33335303b505b7de3de3285d8217f405f322a3f5e48872",
+      "bytes": 1007,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/KernelReflectionTaoHaagerup.lean",
+          "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/KernelReflectionTaoHaagerup.lean",
+            "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 550,
+          "size_bytes": 41780,
+          "sorry_count": 0,
+          "theorem_count": 22
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/KernelReflectionTaoHaagerup.lean\",\n    \"sha256\": \"ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/KernelReflectionTaoHaagerup.lean\",\n      \"sha256\": \"ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 550,\n    \"size_bytes\": 41780,\n    \"sorry_count\": 0,\n    \"theorem_count\": 22\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/KernelReflectionTaoHaagerup.lean"
+      ]
+    },
+    {
+      "sha256": "b951146e9d9b60d482dd9904f5595721137e7df5f0d4e197322cc35737875c7f",
+      "bytes": 1171,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/KernelReflectionTaoHaagerup.lean",
+          "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 550,
+          "size_bytes": 41780,
+          "theorem_count": 22,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 51
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/KernelReflectionTaoHaagerup.lean",
+            "sha256": "ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/KernelReflectionTaoHaagerup.lean\",\n    \"sha256\": \"ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 550,\n    \"size_bytes\": 41780,\n    \"theorem_count\": 22,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 51\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/KernelReflectionTaoHaagerup.lean\",\n      \"sha256\": \"ff17df78f98edcc2bc020b3cf2da1a03890db4b89732ff5f52d05ff3ccc3110e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/KernelReflectionTaoHaagerup.lean"
+      ]
+    }
+  ]
+}

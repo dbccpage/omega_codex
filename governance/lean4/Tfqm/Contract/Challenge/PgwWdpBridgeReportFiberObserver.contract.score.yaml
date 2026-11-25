@@ -1,0 +1,205 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean",
+      "sha256": "07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwWdpBridgeReportFiberObserver",
+    "symbols": [
+      "contract.pgw_wdp_bridge_report_fiber_observer."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean at sha256 07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean",
+        "sha256": "07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "36a0d8c21a4b518c6a32e1d460b77ada957299dfad60718a14aab65f8c751834",
+      "bytes": 1689,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pgw_wdp_bridge_report_fiber_observer.lean",
+          "sha256": "07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/pgw_wdp_bridge_report_fiber_observer",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pgw_wdp_bridge_report_fiber_observer.«WitnessedDifference.ProposalAdmissionBridge.factorization_iff_fiber_constancy»",
+          "contract.pgw_wdp_bridge_report_fiber_observer.«ReportFiberDescent.unique_decoder_iff»",
+          "contract.pgw_wdp_bridge_report_fiber_observer.«ReportFiberDescent.postprocess_obstruction»",
+          "contract.pgw_wdp_bridge_report_fiber_observer.«ReportFiberDescent.joint_report_sufficient»",
+          "contract.pgw_wdp_bridge_report_fiber_observer.«ReportFiberDescent.lost_bit_obstruction»",
+          "contract.pgw_wdp_bridge_report_fiber_observer.«WitnessedDifference.WdpBatch4.report_fiber_decoder_iff»",
+          "contract.pgw_wdp_bridge_report_fiber_observer.«WitnessedDifference.WdpBatch4.event_multiset_loses_final_state»",
+          "contract.pgw_wdp_bridge_report_fiber_observer.«WitnessedDifference.WdpBatch4.final_state_loses_occurrence_count»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pgw_wdp_bridge_report_fiber_observer.lean\",\n    \"sha256\": \"07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/pgw_wdp_bridge_report_fiber_observer\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pgw_wdp_bridge_report_fiber_observer.«WitnessedDifference.ProposalAdmissionBridge.factorization_iff_fiber_constancy»\",\n    \"contract.pgw_wdp_bridge_report_fiber_observer.«ReportFiberDescent.unique_decoder_iff»\",\n    \"contract.pgw_wdp_bridge_report_fiber_observer.«ReportFiberDescent.postprocess_obstruction»\",\n    \"contract.pgw_wdp_bridge_report_fiber_observer.«ReportFiberDescent.joint_report_sufficient»\",\n    \"contract.pgw_wdp_bridge_report_fiber_observer.«ReportFiberDescent.lost_bit_obstruction»\",\n    \"contract.pgw_wdp_bridge_report_fiber_observer.«WitnessedDifference.WdpBatch4.report_fiber_decoder_iff»\",\n    \"contract.pgw_wdp_bridge_report_fiber_observer.«WitnessedDifference.WdpBatch4.event_multiset_loses_final_state»\",\n    \"contract.pgw_wdp_bridge_report_fiber_observer.«WitnessedDifference.WdpBatch4.final_state_loses_occurrence_count»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pgw_wdp_bridge_report_fiber_observer.lean"
+      ]
+    },
+    {
+      "sha256": "46088628e8c0538162f3f1291babd5881b1a5f4f62c2ed4b87184dc00aae1215",
+      "bytes": 1229,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean",
+          "sha256": "07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwWdpBridgeReportFiberObserver",
+        "symbols": [
+          "contract.pgw_wdp_bridge_report_fiber_observer."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean at sha256 07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean",
+            "sha256": "07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean\",\n    \"sha256\": \"07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwWdpBridgeReportFiberObserver\",\n  \"symbols\": [\n    \"contract.pgw_wdp_bridge_report_fiber_observer.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean at sha256 07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean\",\n      \"sha256\": \"07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean"
+      ]
+    }
+  ],
+  "current_contract": "46088628e8c0538162f3f1291babd5881b1a5f4f62c2ed4b87184dc00aae1215",
+  "current_scoring": "c9e64718ee2f70ca67ac9fa4a06c7b5a11d9d3fb4d0cf4e405292b32d9ec8928",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "c220db598fbfb97072c886589da9a4506898d606fc93c52f3a9441887c01bea2",
+      "bytes": 871,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pgw_wdp_bridge_report_fiber_observer.lean",
+          "sha256": "07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 64,
+          "size_bytes": 3831,
+          "sorry_count": 8,
+          "theorem_count": 8
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pgw_wdp_bridge_report_fiber_observer.lean\",\n    \"sha256\": \"07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 64,\n    \"size_bytes\": 3831,\n    \"sorry_count\": 8,\n    \"theorem_count\": 8\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pgw_wdp_bridge_report_fiber_observer.lean"
+      ]
+    },
+    {
+      "sha256": "c9e64718ee2f70ca67ac9fa4a06c7b5a11d9d3fb4d0cf4e405292b32d9ec8928",
+      "bytes": 1257,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean",
+          "sha256": "07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L3E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 64,
+          "size_bytes": 3831,
+          "theorem_count": 8,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean",
+            "sha256": "07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean\",\n    \"sha256\": \"07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 64,\n    \"size_bytes\": 3831,\n    \"theorem_count\": 8,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean\",\n      \"sha256\": \"07e38862aa1be140e3e7c7bb57137f43337a67f80f5f79fecf16f7d8511e1968\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgwWdpBridgeReportFiberObserver.lean"
+      ]
+    }
+  ]
+}

@@ -42,11 +42,11 @@
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
     "purpose": "Command-line driver that prints the CHSH norm-admission replay JSON.",
+    "rebind_note": "Relocated package. Existing evidence and assessment retained.",
     "role": "command-line driver",
     "schema_id": "tfqm.source-contract.v1",
     "source_sha256": "f46a0e33b7ae016697849f9ce960680990e714a98c6cccf71931d7cb873dbdc4",
-    "subject": "code/rust/src/chsh_norm_admission/main.rs",
-    "rebind_note": "Relocated package. Existing evidence and assessment retained."
+    "subject": "code/rust/src/chsh_norm_admission/main.rs"
   },
   "contract_history": [
     {
@@ -201,11 +201,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "Command-line driver that prints the CHSH norm-admission replay JSON.",
+        "rebind_note": "Omega relocation of the source and its evidence. The historical assessment and mutation counts are retained.",
         "role": "command-line driver",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "f46a0e33b7ae016697849f9ce960680990e714a98c6cccf71931d7cb873dbdc4",
-        "subject": "code/rust/src/tfqm_import/chsh_norm_admission/main.rs",
-        "rebind_note": "Omega relocation of the source and its evidence. The historical assessment and mutation counts are retained."
+        "subject": "code/rust/src/tfqm_import/chsh_norm_admission/main.rs"
       },
       "sha256": "509b56f8833832ce53a1c15e738c01c891db84de59f7ef1d78b5d05b7b683685"
     },
@@ -255,11 +255,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "Command-line driver that prints the CHSH norm-admission replay JSON.",
+        "rebind_note": "Relocated package. Existing evidence and assessment retained.",
         "role": "command-line driver",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "f46a0e33b7ae016697849f9ce960680990e714a98c6cccf71931d7cb873dbdc4",
-        "subject": "code/rust/src/chsh_norm_admission/main.rs",
-        "rebind_note": "Relocated package. Existing evidence and assessment retained."
+        "subject": "code/rust/src/chsh_norm_admission/main.rs"
       },
       "sha256": "b3ce956793688ae02b988ce5380215804e68c1af0a61abadec5bb031f225a9aa"
     }

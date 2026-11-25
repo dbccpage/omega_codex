@@ -1,0 +1,166 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/forest_cut_potential.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/forest_cut_potential.rs",
+      "sha256": "d6db8eb63dc849857075589ec3b357f3a707af14c65e1ad3b6f69da3a0b6a56f"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-forest_cut_potential.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16204 (`FORESTCUTPOTENTIAL`). Finite census of `lean4/WitnessedDifference/ForestCutPotential.lean`. The Lean file is not changed. `potential`, `integer_exact`, and `rational_exact` stay th...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "VERTEX_MAX",
+      "EDGE_LEN_MAX",
+      "INTEGER_WEIGHTS",
+      "RATIONAL_WEIGHTS",
+      "ENDPOINTS",
+      "Edge",
+      "CutCensus",
+      "StructuralCensus",
+      "least_cut_side",
+      "is_forest",
+      "cut_potential",
+      "edge_differences_match",
+      "structural_census",
+      "integer_census",
+      "rational_census",
+      "vertex_in_census",
+      "integer_weight_in_census",
+      "rational_weight_in_census",
+      "zero",
+      "add",
+      "sub",
+      "side_of",
+      "head_side",
+      "forest_edges",
+      "census_for",
+      "record",
+      "forest_cut_potential_census",
+      "forest_cut_potential_outside_rows_are_not_counted"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1695,
+      "original_paths": [
+        "code/rust/src/spine/succession/forest_cut_potential.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/forest_cut_potential.rs\",\n    \"sha256\": \"d6db8eb63dc849857075589ec3b357f3a707af14c65e1ad3b6f69da3a0b6a56f\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-forest_cut_potential.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16204 (`FORESTCUTPOTENTIAL`). Finite census of `lean4/WitnessedDifference/ForestCutPotential.lean`. The Lean file is not changed. `potential`, `integer_exact`, and `rational_exact` stay th...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"VERTEX_MAX\",\n    \"EDGE_LEN_MAX\",\n    \"INTEGER_WEIGHTS\",\n    \"RATIONAL_WEIGHTS\",\n    \"ENDPOINTS\",\n    \"Edge\",\n    \"CutCensus\",\n    \"StructuralCensus\",\n    \"least_cut_side\",\n    \"is_forest\",\n    \"cut_potential\",\n    \"edge_differences_match\",\n    \"structural_census\",\n    \"integer_census\",\n    \"rational_census\",\n    \"vertex_in_census\",\n    \"integer_weight_in_census\",\n    \"rational_weight_in_census\",\n    \"zero\",\n    \"add\",\n    \"sub\",\n    \"side_of\",\n    \"head_side\",\n    \"forest_edges\",\n    \"census_for\",\n    \"record\",\n    \"forest_cut_potential_census\",\n    \"forest_cut_potential_outside_rows_are_not_counted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/forest_cut_potential.rs",
+          "sha256": "d6db8eb63dc849857075589ec3b357f3a707af14c65e1ad3b6f69da3a0b6a56f"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-forest_cut_potential.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16204 (`FORESTCUTPOTENTIAL`). Finite census of `lean4/WitnessedDifference/ForestCutPotential.lean`. The Lean file is not changed. `potential`, `integer_exact`, and `rational_exact` stay th...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "VERTEX_MAX",
+          "EDGE_LEN_MAX",
+          "INTEGER_WEIGHTS",
+          "RATIONAL_WEIGHTS",
+          "ENDPOINTS",
+          "Edge",
+          "CutCensus",
+          "StructuralCensus",
+          "least_cut_side",
+          "is_forest",
+          "cut_potential",
+          "edge_differences_match",
+          "structural_census",
+          "integer_census",
+          "rational_census",
+          "vertex_in_census",
+          "integer_weight_in_census",
+          "rational_weight_in_census",
+          "zero",
+          "add",
+          "sub",
+          "side_of",
+          "head_side",
+          "forest_edges",
+          "census_for",
+          "record",
+          "forest_cut_potential_census",
+          "forest_cut_potential_outside_rows_are_not_counted"
+        ]
+      },
+      "sha256": "bc085f6e5c4413347a70b7193c6dfda229096ea519115f8ca8fba8123385a020"
+    }
+  ],
+  "current_contract": "bc085f6e5c4413347a70b7193c6dfda229096ea519115f8ca8fba8123385a020",
+  "current_scoring": "2a6cbbab03f834f83f23c44967fa88d95715d176576de3fb0162a2629713ae27",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1509,
+      "original_paths": [
+        "code/rust/src/spine/succession/forest_cut_potential.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/forest_cut_potential.rs\",\n    \"sha256\": \"d6db8eb63dc849857075589ec3b357f3a707af14c65e1ad3b6f69da3a0b6a56f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=14, cognitive_upper_bound=63, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/forest_cut_potential.rs\",\n      \"sha256\": \"d6db8eb63dc849857075589ec3b357f3a707af14c65e1ad3b6f69da3a0b6a56f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/forest_cut_potential.rs",
+          "sha256": "d6db8eb63dc849857075589ec3b357f3a707af14c65e1ad3b6f69da3a0b6a56f"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=14, cognitive_upper_bound=63, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/forest_cut_potential.rs",
+            "sha256": "d6db8eb63dc849857075589ec3b357f3a707af14c65e1ad3b6f69da3a0b6a56f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "2a6cbbab03f834f83f23c44967fa88d95715d176576de3fb0162a2629713ae27"
+    }
+  ]
+}

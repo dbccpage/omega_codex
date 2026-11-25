@@ -1,0 +1,139 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/shared_report_ranking.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/shared_report_ranking.rs",
+      "sha256": "62cdb9bf8e2227217d44acb846ecb1e11478fe009459564364b460d79d782ff8"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/shared_report_ranking.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:shared_report_ranking",
+    "evidence": [
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/shared_report_ranking.rs",
+        "sha256": "ecaeb079c371aa3900225f5ebb7302378322bdd2fb68181a608deda693e738ea"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/cognitive_warfare/src/shared_report_ranking.rs in crate inquiry-boundary.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SharedRanking",
+      "rank_traces",
+      "verify_shared_ranking"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1223,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/shared_report_ranking.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/shared_report_ranking.rs\",\n    \"sha256\": \"62cdb9bf8e2227217d44acb846ecb1e11478fe009459564364b460d79d782ff8\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/shared_report_ranking.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:shared_report_ranking\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/cognitive_warfare/src/shared_report_ranking.rs in crate inquiry-boundary.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SharedRanking\",\n    \"rank_traces\",\n    \"verify_shared_ranking\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/shared_report_ranking.rs\",\n      \"sha256\": \"ecaeb079c371aa3900225f5ebb7302378322bdd2fb68181a608deda693e738ea\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/shared_report_ranking.rs",
+          "sha256": "62cdb9bf8e2227217d44acb846ecb1e11478fe009459564364b460d79d782ff8"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/shared_report_ranking.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:shared_report_ranking",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/shared_report_ranking.rs",
+            "sha256": "ecaeb079c371aa3900225f5ebb7302378322bdd2fb68181a608deda693e738ea"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/cognitive_warfare/src/shared_report_ranking.rs in crate inquiry-boundary.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SharedRanking",
+          "rank_traces",
+          "verify_shared_ranking"
+        ]
+      },
+      "sha256": "d9a2f580bfd0ce554042b5b090173c0d45a3841cb664d591669d314c32f4a782"
+    }
+  ],
+  "current_contract": "d9a2f580bfd0ce554042b5b090173c0d45a3841cb664d591669d314c32f4a782",
+  "current_scoring": "26b5760e14649d83dc326822bbc39110d32d56856ec0dc34a79f6a093d09b4b9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1653,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/shared_report_ranking.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/shared_report_ranking.rs\",\n    \"sha256\": \"62cdb9bf8e2227217d44acb846ecb1e11478fe009459564364b460d79d782ff8\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=0, external=3) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=11, cognitive_upper_bound=17, max_nesting=3 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/shared_report_ranking.rs\",\n      \"sha256\": \"ecaeb079c371aa3900225f5ebb7302378322bdd2fb68181a608deda693e738ea\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=81, methods=2, public_symbols=3).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 17,\n    \"file_max_ccn\": 11,\n    \"file_nloc\": 81,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 3\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/shared_report_ranking.rs",
+          "sha256": "62cdb9bf8e2227217d44acb846ecb1e11478fe009459564364b460d79d782ff8"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=0, external=3) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=11, cognitive_upper_bound=17, max_nesting=3 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/shared_report_ranking.rs",
+            "sha256": "ecaeb079c371aa3900225f5ebb7302378322bdd2fb68181a608deda693e738ea"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=81, methods=2, public_symbols=3).",
+        "metrics": {
+          "attributed_external_tests": 3,
+          "cognitive_upper_bound": 17,
+          "file_max_ccn": 11,
+          "file_nloc": 81,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "26b5760e14649d83dc326822bbc39110d32d56856ec0dc34a79f6a093d09b4b9"
+    }
+  ]
+}

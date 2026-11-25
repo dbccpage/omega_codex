@@ -1,0 +1,137 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/po/simplicial.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/po/simplicial.rs",
+      "sha256": "4be50012d6de513ed980af2128554457bfe5952113ff58d01e5261312148ff74"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:po:code-rust-src-po-simplicial.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Finite abstract simplicial complexes with exact boundary, coboundary and combinatorial Laplacian matrices. Ported from `code/python/src/po/simplicial.py` (omega_codex, 2026-11-12). Reconstruct...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Simplex",
+      "SimplicialComplex",
+      "all_zero",
+      "face_without",
+      "new",
+      "simplices",
+      "max_dim",
+      "simplices_of_dim",
+      "boundary_matrix",
+      "coboundary_matrix",
+      "check_nilpotence",
+      "laplacian",
+      "triangle",
+      "unfilled_triangle",
+      "cycle",
+      "tetrahedron"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1335,
+      "original_paths": [
+        "code/rust/src/po/simplicial.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/po/simplicial.rs\",\n    \"sha256\": \"4be50012d6de513ed980af2128554457bfe5952113ff58d01e5261312148ff74\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:po:code-rust-src-po-simplicial.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Finite abstract simplicial complexes with exact boundary, coboundary and combinatorial Laplacian matrices. Ported from `code/python/src/po/simplicial.py` (omega_codex, 2026-11-12). Reconstruct...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Simplex\",\n    \"SimplicialComplex\",\n    \"all_zero\",\n    \"face_without\",\n    \"new\",\n    \"simplices\",\n    \"max_dim\",\n    \"simplices_of_dim\",\n    \"boundary_matrix\",\n    \"coboundary_matrix\",\n    \"check_nilpotence\",\n    \"laplacian\",\n    \"triangle\",\n    \"unfilled_triangle\",\n    \"cycle\",\n    \"tetrahedron\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/po/simplicial.rs",
+          "sha256": "4be50012d6de513ed980af2128554457bfe5952113ff58d01e5261312148ff74"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:po:code-rust-src-po-simplicial.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Finite abstract simplicial complexes with exact boundary, coboundary and combinatorial Laplacian matrices. Ported from `code/python/src/po/simplicial.py` (omega_codex, 2026-11-12). Reconstruct...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Simplex",
+          "SimplicialComplex",
+          "all_zero",
+          "face_without",
+          "new",
+          "simplices",
+          "max_dim",
+          "simplices_of_dim",
+          "boundary_matrix",
+          "coboundary_matrix",
+          "check_nilpotence",
+          "laplacian",
+          "triangle",
+          "unfilled_triangle",
+          "cycle",
+          "tetrahedron"
+        ]
+      },
+      "sha256": "99197477e3a595559714be2918207c205cdd7a436115d0dd8c8599dc3d5fc1dc"
+    }
+  ],
+  "current_contract": "99197477e3a595559714be2918207c205cdd7a436115d0dd8c8599dc3d5fc1dc",
+  "current_scoring": "663dc90c41ed1f135c201973d3844ae3c9e4b4cc28d49e375daf6e311318264e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1228,
+      "original_paths": [
+        "code/rust/src/po/simplicial.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/po/simplicial.rs\",\n    \"sha256\": \"4be50012d6de513ed980af2128554457bfe5952113ff58d01e5261312148ff74\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=43, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/po/simplicial.rs",
+          "sha256": "4be50012d6de513ed980af2128554457bfe5952113ff58d01e5261312148ff74"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=43, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "663dc90c41ed1f135c201973d3844ae3c9e4b4cc28d49e375daf6e311318264e"
+    }
+  ]
+}

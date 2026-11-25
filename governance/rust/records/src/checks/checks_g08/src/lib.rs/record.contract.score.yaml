@@ -1,0 +1,184 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g08/src/lib.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g08/src/lib.rs",
+      "sha256": "7cd8907648f2113b5f8606e1cf5cb1fd45e51136b23cc3b0142a9c844de5c1e3"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g08/src/lib.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Omega Codex repository checks, group 08. Finite censuses (chord square, morphism classes, exchange sign, one way of seeing), the exact rational interval calculus and Neville extrapolation checks, the Genesis record verifier, the Codex spine",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "chord_square",
+      "codex_spine",
+      "dag_evidence_class",
+      "exchange_sign",
+      "frontmatter",
+      "ftc_interval_calculus",
+      "ftc_neville",
+      "ftc_rational_intervals",
+      "genesis_record",
+      "lean_mutation",
+      "m5_papers",
+      "m5_template",
+      "morphism_classes",
+      "mutation_census",
+      "one_way_of_seeing",
+      "oq05_to_oq08",
+      "po_papers",
+      "proc",
+      "pyjson",
+      "wave2_dag_nodes",
+      "presentation_identity_census"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1593,
+      "original_paths": [
+        "code/rust/src/checks/checks_g08/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g08/src/lib.rs\",\n    \"sha256\": \"7cd8907648f2113b5f8606e1cf5cb1fd45e51136b23cc3b0142a9c844de5c1e3\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g08/src/lib.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Omega Codex repository checks, group 08. Finite censuses (chord square, morphism classes, exchange sign, one way of seeing), the exact rational interval calculus and Neville extrapolation checks, the Genesis record verifier, the Codex spine\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"chord_square\",\n    \"codex_spine\",\n    \"dag_evidence_class\",\n    \"exchange_sign\",\n    \"frontmatter\",\n    \"ftc_interval_calculus\",\n    \"ftc_neville\",\n    \"ftc_rational_intervals\",\n    \"genesis_record\",\n    \"lean_mutation\",\n    \"m5_papers\",\n    \"m5_template\",\n    \"morphism_classes\",\n    \"mutation_census\",\n    \"one_way_of_seeing\",\n    \"oq05_to_oq08\",\n    \"po_papers\",\n    \"proc\",\n    \"pyjson\",\n    \"wave2_dag_nodes\",\n    \"presentation_identity_census\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g08/src/lib.rs",
+          "sha256": "7cd8907648f2113b5f8606e1cf5cb1fd45e51136b23cc3b0142a9c844de5c1e3"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g08/src/lib.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Omega Codex repository checks, group 08. Finite censuses (chord square, morphism classes, exchange sign, one way of seeing), the exact rational interval calculus and Neville extrapolation checks, the Genesis record verifier, the Codex spine",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "chord_square",
+          "codex_spine",
+          "dag_evidence_class",
+          "exchange_sign",
+          "frontmatter",
+          "ftc_interval_calculus",
+          "ftc_neville",
+          "ftc_rational_intervals",
+          "genesis_record",
+          "lean_mutation",
+          "m5_papers",
+          "m5_template",
+          "morphism_classes",
+          "mutation_census",
+          "one_way_of_seeing",
+          "oq05_to_oq08",
+          "po_papers",
+          "proc",
+          "pyjson",
+          "wave2_dag_nodes",
+          "presentation_identity_census"
+        ]
+      },
+      "sha256": "ace09cf84fac5a7fb2c3e38a6cde0c5e93f13d4c49a0ef217acd1dc158e75c21"
+    }
+  ],
+  "current_contract": "ace09cf84fac5a7fb2c3e38a6cde0c5e93f13d4c49a0ef217acd1dc158e75c21",
+  "current_scoring": "f0d4aceaf02498e903fcd8cc8cad4e8e03464f2fd3d4c0c3aab6faae00f53dda",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2333,
+      "original_paths": [
+        "code/rust/src/checks/checks_g08/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g08/src/lib.rs\",\n    \"sha256\": \"7cd8907648f2113b5f8606e1cf5cb1fd45e51136b23cc3b0142a9c844de5c1e3\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=0, attributed_external_tests=54; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g08/src/lib.rs\",\n      \"sha256\": \"7cd8907648f2113b5f8606e1cf5cb1fd45e51136b23cc3b0142a9c844de5c1e3\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g08/tests/test_certificate_verifier.rs\",\n      \"sha256\": \"08cceca8c447cd7ba36a1e460af067f120d2c5225e8ea61502ff7826eccf9120\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g08/tests/test_check_reach_certificate.rs\",\n      \"sha256\": \"bd688ae1987b2a2545302823a7073bfbf934fd87c3c4e18ed5d68c36bbd1ff44\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g08/tests/test_check_search_cost.rs\",\n      \"sha256\": \"5f3b17bd16fb5a1230f805c3b112386240b963b398bace6f9c46c8b67d3fca73\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g08/tests/test_effect_ack_crash.rs\",\n      \"sha256\": \"95a788006befa050605f184d16cae27837145f1b70967ccca699ca4ded2ea195\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g08/tests/test_engine_evidence.rs\",\n      \"sha256\": \"be1ef8fc0e05da717cb54f66e494ae6290f4786519a8ba936a49111274d30dad\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 0,\n    \"file_max_ccn\": 0,\n    \"file_nloc\": 21,\n    \"max_nesting\": 0,\n    \"tests_attributed_external\": 54,\n    \"tests_own\": 0,\n    \"tests_total\": 54\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g08/src/lib.rs",
+          "sha256": "7cd8907648f2113b5f8606e1cf5cb1fd45e51136b23cc3b0142a9c844de5c1e3"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=0, attributed_external_tests=54; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g08/src/lib.rs",
+            "sha256": "7cd8907648f2113b5f8606e1cf5cb1fd45e51136b23cc3b0142a9c844de5c1e3"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g08/tests/test_certificate_verifier.rs",
+            "sha256": "08cceca8c447cd7ba36a1e460af067f120d2c5225e8ea61502ff7826eccf9120"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g08/tests/test_check_reach_certificate.rs",
+            "sha256": "bd688ae1987b2a2545302823a7073bfbf934fd87c3c4e18ed5d68c36bbd1ff44"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g08/tests/test_check_search_cost.rs",
+            "sha256": "5f3b17bd16fb5a1230f805c3b112386240b963b398bace6f9c46c8b67d3fca73"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g08/tests/test_effect_ack_crash.rs",
+            "sha256": "95a788006befa050605f184d16cae27837145f1b70967ccca699ca4ded2ea195"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g08/tests/test_engine_evidence.rs",
+            "sha256": "be1ef8fc0e05da717cb54f66e494ae6290f4786519a8ba936a49111274d30dad"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L1",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 0,
+          "file_nloc": 21,
+          "max_nesting": 0,
+          "tests_attributed_external": 54,
+          "tests_own": 0,
+          "tests_total": 54
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1D"
+      },
+      "sha256": "f0d4aceaf02498e903fcd8cc8cad4e8e03464f2fd3d4c0c3aab6faae00f53dda"
+    }
+  ]
+}

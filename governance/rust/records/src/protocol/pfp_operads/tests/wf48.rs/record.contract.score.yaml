@@ -1,0 +1,209 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/wf48.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/wf48.rs",
+      "sha256": "086e137555300d98431a7469fe46d01fb99f9c591b5134b968a58034582cfcf1"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf48.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF48, commit-reveal with a hostile mutation gate: the manifest commitment, the commit and reveal, the three registered checkers and the mutants they must reject. AuthorityEffect: None. Contrac...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha",
+      "commit",
+      "manifest",
+      "standard",
+      "task_with",
+      "task",
+      "sealed",
+      "phi",
+      "committed",
+      "revealed",
+      "request",
+      "run_with",
+      "run_task",
+      "run",
+      "outcomes",
+      "malformed",
+      "bad_task",
+      "the_registry_names_the_family",
+      "a_committed_artifact_that_both_checkers_hold_to_is_certified",
+      "the_commit_and_the_reveal_are_asked_in_turn_with_the_commitment_between",
+      "task_on",
+      "the_residual_lets_each_part_of_a_graph_float_and_the_tree_integral_does_not",
+      "a_checker_that_only_counts_values_counts_the_vertices_and_not_the_edges",
+      "a_graph_with_one_vertex_has_its_potential_read_at_that_vertex",
+      "an_artifact_shifted_by_a_constant_is_the_same_potential",
+      "a_reveal_that_is_not_what_was_committed_is_refused",
+      "the_reveal_must_use_the_salt_that_was_committed_with",
+      "the_commitment_is_a_zero_byte_between_the_salt_and_the_artifact",
+      "an_artifact_that_is_not_the_potential_is_refused_by_both_checkers",
+      "only_the_mutant_that_lowers_a_wrong_entry_back_to_the_potential_is_accepted",
+      "a_potential_of_the_wrong_length_is_rejected_whatever_it_holds",
+      "a_checker_that_only_counts_values_lets_every_mutant_but_one_live",
+      "the_mutants_are_the_bumps_the_unequal_swaps_and_the_truncation",
+      "a_tree_checker_that_sees_an_inexact_cochain_rejects_what_the_tree_fits",
+      "the_checkers_are_judged_in_the_order_the_manifest_gives_them",
+      "a_manifest_that_was_swapped_after_it_was_committed_is_refused_before_anything_is_asked",
+      "a_manifest_committed_under_another_salt_does_not_match",
+      "a_manifest_committed_without_a_salt_matches_a_run_with_none",
+      "the_whole_manifest_is_committed_not_only_its_checkers",
+      "a_manifest_needs_two_different_registered_checkers",
+      "both_manifest_failures_are_listed_and_the_first_names_the_refusal",
+      "the_three_registered_checkers_are_the_pairs_a_manifest_may_name",
+      "the_commit_reply_must_be_an_object_with_a_commitment_that_is_text",
+      "the_reveal_must_be_an_object_with_an_artifact_of_integers_and_a_salt",
+      "a_run_that_loses_a_reply_says_which_step",
+      "a_task_must_commit_a_manifest_and_state_a_cochain",
+      "a_second_reply_after_the_reveal_is_not_accepted",
+      "the_sealed_salt_is_never_put_in_a_prompt"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3364,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf48.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf48.rs\",\n    \"sha256\": \"086e137555300d98431a7469fe46d01fb99f9c591b5134b968a58034582cfcf1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf48.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF48, commit-reveal with a hostile mutation gate: the manifest commitment, the commit and reveal, the three registered checkers and the mutants they must reject. AuthorityEffect: None. Contrac...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha\",\n    \"commit\",\n    \"manifest\",\n    \"standard\",\n    \"task_with\",\n    \"task\",\n    \"sealed\",\n    \"phi\",\n    \"committed\",\n    \"revealed\",\n    \"request\",\n    \"run_with\",\n    \"run_task\",\n    \"run\",\n    \"outcomes\",\n    \"malformed\",\n    \"bad_task\",\n    \"the_registry_names_the_family\",\n    \"a_committed_artifact_that_both_checkers_hold_to_is_certified\",\n    \"the_commit_and_the_reveal_are_asked_in_turn_with_the_commitment_between\",\n    \"task_on\",\n    \"the_residual_lets_each_part_of_a_graph_float_and_the_tree_integral_does_not\",\n    \"a_checker_that_only_counts_values_counts_the_vertices_and_not_the_edges\",\n    \"a_graph_with_one_vertex_has_its_potential_read_at_that_vertex\",\n    \"an_artifact_shifted_by_a_constant_is_the_same_potential\",\n    \"a_reveal_that_is_not_what_was_committed_is_refused\",\n    \"the_reveal_must_use_the_salt_that_was_committed_with\",\n    \"the_commitment_is_a_zero_byte_between_the_salt_and_the_artifact\",\n    \"an_artifact_that_is_not_the_potential_is_refused_by_both_checkers\",\n    \"only_the_mutant_that_lowers_a_wrong_entry_back_to_the_potential_is_accepted\",\n    \"a_potential_of_the_wrong_length_is_rejected_whatever_it_holds\",\n    \"a_checker_that_only_counts_values_lets_every_mutant_but_one_live\",\n    \"the_mutants_are_the_bumps_the_unequal_swaps_and_the_truncation\",\n    \"a_tree_checker_that_sees_an_inexact_cochain_rejects_what_the_tree_fits\",\n    \"the_checkers_are_judged_in_the_order_the_manifest_gives_them\",\n    \"a_manifest_that_was_swapped_after_it_was_committed_is_refused_before_anything_is_asked\",\n    \"a_manifest_committed_under_another_salt_does_not_match\",\n    \"a_manifest_committed_without_a_salt_matches_a_run_with_none\",\n    \"the_whole_manifest_is_committed_not_only_its_checkers\",\n    \"a_manifest_needs_two_different_registered_checkers\",\n    \"both_manifest_failures_are_listed_and_the_first_names_the_refusal\",\n    \"the_three_registered_checkers_are_the_pairs_a_manifest_may_name\",\n    \"the_commit_reply_must_be_an_object_with_a_commitment_that_is_text\",\n    \"the_reveal_must_be_an_object_with_an_artifact_of_integers_and_a_salt\",\n    \"a_run_that_loses_a_reply_says_which_step\",\n    \"a_task_must_commit_a_manifest_and_state_a_cochain\",\n    \"a_second_reply_after_the_reveal_is_not_accepted\",\n    \"the_sealed_salt_is_never_put_in_a_prompt\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf48.rs",
+          "sha256": "086e137555300d98431a7469fe46d01fb99f9c591b5134b968a58034582cfcf1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf48.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF48, commit-reveal with a hostile mutation gate: the manifest commitment, the commit and reveal, the three registered checkers and the mutants they must reject. AuthorityEffect: None. Contrac...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha",
+          "commit",
+          "manifest",
+          "standard",
+          "task_with",
+          "task",
+          "sealed",
+          "phi",
+          "committed",
+          "revealed",
+          "request",
+          "run_with",
+          "run_task",
+          "run",
+          "outcomes",
+          "malformed",
+          "bad_task",
+          "the_registry_names_the_family",
+          "a_committed_artifact_that_both_checkers_hold_to_is_certified",
+          "the_commit_and_the_reveal_are_asked_in_turn_with_the_commitment_between",
+          "task_on",
+          "the_residual_lets_each_part_of_a_graph_float_and_the_tree_integral_does_not",
+          "a_checker_that_only_counts_values_counts_the_vertices_and_not_the_edges",
+          "a_graph_with_one_vertex_has_its_potential_read_at_that_vertex",
+          "an_artifact_shifted_by_a_constant_is_the_same_potential",
+          "a_reveal_that_is_not_what_was_committed_is_refused",
+          "the_reveal_must_use_the_salt_that_was_committed_with",
+          "the_commitment_is_a_zero_byte_between_the_salt_and_the_artifact",
+          "an_artifact_that_is_not_the_potential_is_refused_by_both_checkers",
+          "only_the_mutant_that_lowers_a_wrong_entry_back_to_the_potential_is_accepted",
+          "a_potential_of_the_wrong_length_is_rejected_whatever_it_holds",
+          "a_checker_that_only_counts_values_lets_every_mutant_but_one_live",
+          "the_mutants_are_the_bumps_the_unequal_swaps_and_the_truncation",
+          "a_tree_checker_that_sees_an_inexact_cochain_rejects_what_the_tree_fits",
+          "the_checkers_are_judged_in_the_order_the_manifest_gives_them",
+          "a_manifest_that_was_swapped_after_it_was_committed_is_refused_before_anything_is_asked",
+          "a_manifest_committed_under_another_salt_does_not_match",
+          "a_manifest_committed_without_a_salt_matches_a_run_with_none",
+          "the_whole_manifest_is_committed_not_only_its_checkers",
+          "a_manifest_needs_two_different_registered_checkers",
+          "both_manifest_failures_are_listed_and_the_first_names_the_refusal",
+          "the_three_registered_checkers_are_the_pairs_a_manifest_may_name",
+          "the_commit_reply_must_be_an_object_with_a_commitment_that_is_text",
+          "the_reveal_must_be_an_object_with_an_artifact_of_integers_and_a_salt",
+          "a_run_that_loses_a_reply_says_which_step",
+          "a_task_must_commit_a_manifest_and_state_a_cochain",
+          "a_second_reply_after_the_reveal_is_not_accepted",
+          "the_sealed_salt_is_never_put_in_a_prompt"
+        ]
+      },
+      "sha256": "9c04914e30d77edef50816d5b92393974c382cdf71c7507f5db9b80ab9d2baf9"
+    }
+  ],
+  "current_contract": "9c04914e30d77edef50816d5b92393974c382cdf71c7507f5db9b80ab9d2baf9",
+  "current_scoring": "69b9b8e612ede9663e983f8a8184b22e97ed0415ce9f9519db2f6f9c4f5e0356",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf48.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf48.rs\",\n    \"sha256\": \"086e137555300d98431a7469fe46d01fb99f9c591b5134b968a58034582cfcf1\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=30 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=2, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf48.rs\",\n      \"sha256\": \"086e137555300d98431a7469fe46d01fb99f9c591b5134b968a58034582cfcf1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf48.rs",
+          "sha256": "086e137555300d98431a7469fe46d01fb99f9c591b5134b968a58034582cfcf1"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=30 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=2, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf48.rs",
+            "sha256": "086e137555300d98431a7469fe46d01fb99f9c591b5134b968a58034582cfcf1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "69b9b8e612ede9663e983f8a8184b22e97ed0415ce9f9519db2f6f9c4f5e0356"
+    }
+  ]
+}

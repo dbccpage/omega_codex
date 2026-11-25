@@ -1,0 +1,164 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/prefix_threads.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/prefix_threads.rs",
+      "sha256": "86fe4365d91ca96039601000e0dc5aa6edce273be3c39e6311eda493694b56af"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-prefix_threads.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-126 (L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY) and DER-168 (FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS). Lean module mirrored on finite instances: `lean4/WitnessedDifference/Pre...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "prefix_of",
+      "bond",
+      "eventual_fam",
+      "twin_lo",
+      "twin_hi",
+      "dval",
+      "orbit_states",
+      "period_by_visit_map",
+      "period_by_scan",
+      "cycle_map",
+      "chain_map",
+      "OPS",
+      "FUEL",
+      "function_table",
+      "realised_tape",
+      "tape_repeats",
+      "CensusA",
+      "census_a",
+      "census_b",
+      "admissible_pairs",
+      "threads_are_sequences_and_entries_are_stable",
+      "shift_is_not_local_on_two_prefixes_but_is_on_three",
+      "stepwise_maps_commute_with_bond_and_compose",
+      "twins_agree_below_differ_at_and_differ_by_one_in_value",
+      "census_a_matches_the_recorded_tallies",
+      "census_b_matches_the_recorded_tallies",
+      "cycle_fixture_and_the_refuted_smaller_bound"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1784,
+      "original_paths": [
+        "code/rust/src/spine/succession/prefix_threads.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/prefix_threads.rs\",\n    \"sha256\": \"86fe4365d91ca96039601000e0dc5aa6edce273be3c39e6311eda493694b56af\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-prefix_threads.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-126 (L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY) and DER-168 (FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS). Lean module mirrored on finite instances: `lean4/WitnessedDifference/Pre...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"prefix_of\",\n    \"bond\",\n    \"eventual_fam\",\n    \"twin_lo\",\n    \"twin_hi\",\n    \"dval\",\n    \"orbit_states\",\n    \"period_by_visit_map\",\n    \"period_by_scan\",\n    \"cycle_map\",\n    \"chain_map\",\n    \"OPS\",\n    \"FUEL\",\n    \"function_table\",\n    \"realised_tape\",\n    \"tape_repeats\",\n    \"CensusA\",\n    \"census_a\",\n    \"census_b\",\n    \"admissible_pairs\",\n    \"threads_are_sequences_and_entries_are_stable\",\n    \"shift_is_not_local_on_two_prefixes_but_is_on_three\",\n    \"stepwise_maps_commute_with_bond_and_compose\",\n    \"twins_agree_below_differ_at_and_differ_by_one_in_value\",\n    \"census_a_matches_the_recorded_tallies\",\n    \"census_b_matches_the_recorded_tallies\",\n    \"cycle_fixture_and_the_refuted_smaller_bound\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/prefix_threads.rs",
+          "sha256": "86fe4365d91ca96039601000e0dc5aa6edce273be3c39e6311eda493694b56af"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-prefix_threads.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-126 (L57-PREFIX-THREADS-TWIN-QUOTIENT-ORBIT-PERIODICITY) and DER-168 (FINITE-COMPUTATION-ORBIT-PERIODICITY-CENSUS). Lean module mirrored on finite instances: `lean4/WitnessedDifference/Pre...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "prefix_of",
+          "bond",
+          "eventual_fam",
+          "twin_lo",
+          "twin_hi",
+          "dval",
+          "orbit_states",
+          "period_by_visit_map",
+          "period_by_scan",
+          "cycle_map",
+          "chain_map",
+          "OPS",
+          "FUEL",
+          "function_table",
+          "realised_tape",
+          "tape_repeats",
+          "CensusA",
+          "census_a",
+          "census_b",
+          "admissible_pairs",
+          "threads_are_sequences_and_entries_are_stable",
+          "shift_is_not_local_on_two_prefixes_but_is_on_three",
+          "stepwise_maps_commute_with_bond_and_compose",
+          "twins_agree_below_differ_at_and_differ_by_one_in_value",
+          "census_a_matches_the_recorded_tallies",
+          "census_b_matches_the_recorded_tallies",
+          "cycle_fixture_and_the_refuted_smaller_bound"
+        ]
+      },
+      "sha256": "f0d959a6cd4d3e30276a51b5df415054dfc9722839a1822a830cafcd5ad4b731"
+    }
+  ],
+  "current_contract": "f0d959a6cd4d3e30276a51b5df415054dfc9722839a1822a830cafcd5ad4b731",
+  "current_scoring": "fff9b99f2fb31c2fcdb4e12222b6ac67b774e25470a6c7ad31b98a8ef3275568",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1498,
+      "original_paths": [
+        "code/rust/src/spine/succession/prefix_threads.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/prefix_threads.rs\",\n    \"sha256\": \"86fe4365d91ca96039601000e0dc5aa6edce273be3c39e6311eda493694b56af\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Non-test Rust source contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md s3.3 E).\",\n    \"G4\": \"M1 static test inventory records own=7 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=35, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/prefix_threads.rs\",\n      \"sha256\": \"86fe4365d91ca96039601000e0dc5aa6edce273be3c39e6311eda493694b56af\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/prefix_threads.rs",
+          "sha256": "86fe4365d91ca96039601000e0dc5aa6edce273be3c39e6311eda493694b56af"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Non-test Rust source contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md s3.3 E).",
+          "G4": "M1 static test inventory records own=7 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=35, max_nesting=3 -> D."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/prefix_threads.rs",
+            "sha256": "86fe4365d91ca96039601000e0dc5aa6edce273be3c39e6311eda493694b56af"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "fff9b99f2fb31c2fcdb4e12222b6ac67b774e25470a6c7ad31b98a8ef3275568"
+    }
+  ]
+}

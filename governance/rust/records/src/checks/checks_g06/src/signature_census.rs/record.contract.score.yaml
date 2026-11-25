@@ -1,0 +1,186 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g06/src/signature_census.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g06/src/signature_census.rs",
+      "sha256": "4f53f17fea643f91755afbed64ea1387d452db6b12b3e46cf2dabaa1cd8f4799"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g06/src/signature_census.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Brute-force replay of the retention (64 -> 19) and functional (32 -> 20) signature censuses of lean4/WitnessedDifference/SignatureCensus.lean. Every figure is FINITE_COMPUTATION. (Port of `scripts/check_signature_census.py`.) Sources (read-",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "RETENTION_FIELDS",
+      "FUNCTIONAL_FIELDS",
+      "RSig",
+      "FSig",
+      "rcrit",
+      "fcrit",
+      "all_r",
+      "all_f",
+      "behavioral_classes",
+      "retention_signature",
+      "RModel",
+      "FModel",
+      "retention_models",
+      "functional_signature",
+      "functional_models",
+      "LEAN_SOURCE_REL",
+      "lean_source_text",
+      "Arm",
+      "parse_lean_table",
+      "lookup",
+      "LEAN_RULES",
+      "lean_rwit",
+      "lean_fwit",
+      "implication_countermodel",
+      "search_retention",
+      "search_functional",
+      "Case",
+      "run_cases",
+      "USAGE",
+      "main_output"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1736,
+      "original_paths": [
+        "code/rust/src/checks/checks_g06/src/signature_census.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g06/src/signature_census.rs\",\n    \"sha256\": \"4f53f17fea643f91755afbed64ea1387d452db6b12b3e46cf2dabaa1cd8f4799\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g06/src/signature_census.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Brute-force replay of the retention (64 -> 19) and functional (32 -> 20) signature censuses of lean4/WitnessedDifference/SignatureCensus.lean. Every figure is FINITE_COMPUTATION. (Port of `scripts/check_signature_census.py`.) Sources (read-\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"RETENTION_FIELDS\",\n    \"FUNCTIONAL_FIELDS\",\n    \"RSig\",\n    \"FSig\",\n    \"rcrit\",\n    \"fcrit\",\n    \"all_r\",\n    \"all_f\",\n    \"behavioral_classes\",\n    \"retention_signature\",\n    \"RModel\",\n    \"FModel\",\n    \"retention_models\",\n    \"functional_signature\",\n    \"functional_models\",\n    \"LEAN_SOURCE_REL\",\n    \"lean_source_text\",\n    \"Arm\",\n    \"parse_lean_table\",\n    \"lookup\",\n    \"LEAN_RULES\",\n    \"lean_rwit\",\n    \"lean_fwit\",\n    \"implication_countermodel\",\n    \"search_retention\",\n    \"search_functional\",\n    \"Case\",\n    \"run_cases\",\n    \"USAGE\",\n    \"main_output\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g06/src/signature_census.rs",
+          "sha256": "4f53f17fea643f91755afbed64ea1387d452db6b12b3e46cf2dabaa1cd8f4799"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g06/src/signature_census.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Brute-force replay of the retention (64 -> 19) and functional (32 -> 20) signature censuses of lean4/WitnessedDifference/SignatureCensus.lean. Every figure is FINITE_COMPUTATION. (Port of `scripts/check_signature_census.py`.) Sources (read-",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "RETENTION_FIELDS",
+          "FUNCTIONAL_FIELDS",
+          "RSig",
+          "FSig",
+          "rcrit",
+          "fcrit",
+          "all_r",
+          "all_f",
+          "behavioral_classes",
+          "retention_signature",
+          "RModel",
+          "FModel",
+          "retention_models",
+          "functional_signature",
+          "functional_models",
+          "LEAN_SOURCE_REL",
+          "lean_source_text",
+          "Arm",
+          "parse_lean_table",
+          "lookup",
+          "LEAN_RULES",
+          "lean_rwit",
+          "lean_fwit",
+          "implication_countermodel",
+          "search_retention",
+          "search_functional",
+          "Case",
+          "run_cases",
+          "USAGE",
+          "main_output"
+        ]
+      },
+      "sha256": "aae4fbcdce0569a39a63183ad88bc2a750f73a4bb3d27204f50589cbcf29e642"
+    }
+  ],
+  "current_contract": "aae4fbcdce0569a39a63183ad88bc2a750f73a4bb3d27204f50589cbcf29e642",
+  "current_scoring": "e5b73548684ac5ca365d1f5f2a890079a2cbb6e5e66bf61ef55eb286b2fdcd3c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1651,
+      "original_paths": [
+        "code/rust/src/checks/checks_g06/src/signature_census.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g06/src/signature_census.rs\",\n    \"sha256\": \"4f53f17fea643f91755afbed64ea1387d452db6b12b3e46cf2dabaa1cd8f4799\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=0, attributed_external_tests=10; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=37, cognitive_upper_bound=160, max_nesting=4\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g06/src/signature_census.rs\",\n      \"sha256\": \"4f53f17fea643f91755afbed64ea1387d452db6b12b3e46cf2dabaa1cd8f4799\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g06/tests/test_signature_census.rs\",\n      \"sha256\": \"b69d05229014e593f06975bb3d3db12cde878c91501e48b3718be55dd2386421\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 160,\n    \"file_max_ccn\": 37,\n    \"file_nloc\": 561,\n    \"max_nesting\": 4,\n    \"tests_attributed_external\": 10,\n    \"tests_own\": 0,\n    \"tests_total\": 10\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g06/src/signature_census.rs",
+          "sha256": "4f53f17fea643f91755afbed64ea1387d452db6b12b3e46cf2dabaa1cd8f4799"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=0, attributed_external_tests=10; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=37, cognitive_upper_bound=160, max_nesting=4"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g06/src/signature_census.rs",
+            "sha256": "4f53f17fea643f91755afbed64ea1387d452db6b12b3e46cf2dabaa1cd8f4799"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g06/tests/test_signature_census.rs",
+            "sha256": "b69d05229014e593f06975bb3d3db12cde878c91501e48b3718be55dd2386421"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 160,
+          "file_max_ccn": 37,
+          "file_nloc": 561,
+          "max_nesting": 4,
+          "tests_attributed_external": 10,
+          "tests_own": 0,
+          "tests_total": 10
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "e5b73548684ac5ca365d1f5f2a890079a2cbb6e5e66bf61ef55eb286b2fdcd3c"
+    }
+  ]
+}

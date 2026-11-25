@@ -1,0 +1,181 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/state/src/application_convergence.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/state/src/application_convergence.rs",
+      "sha256": "e97dcad9d2ec872053aa3879bf2c5f9bdd76ad284aa3fcd091063e624eb4ed8e"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/state/src/application_convergence.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:state:src:application_convergence",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/state/src/application_convergence.rs",
+        "sha256": "e97dcad9d2ec872053aa3879bf2c5f9bdd76ad284aa3fcd091063e624eb4ed8e"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "S16-005 eleven-lane convergence evidence. This module verifies a finite application-lane packet, residual union, hostile-fault matrix, and four-role receipt DAG. It is evidence-only: it cannot activate a production route, issue a host capability, record a human promotion, or construct an `Authorized",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "APPLICATION_CONVERGENCE_PACKET_SCHEMA_V1",
+      "APPLICATION_CONVERGENCE_RECEIPT_SCHEMA_V1",
+      "APPLICATION_CONVERGENCE_VERIFICATION_SCHEMA_V1",
+      "ApplicationLaneV1",
+      "LaneConvergenceReceiptV1",
+      "ResidualUnionEntryV1",
+      "ConvergenceWitnessPlanV1",
+      "ApplicationConvergencePacketV1",
+      "ConvergenceReceiptKindV1",
+      "ConvergenceReceiptParentV1",
+      "ConvergenceReceiptMaterialV1",
+      "ConvergenceReceiptV1",
+      "HostileFaultV1",
+      "HostileFaultOutcomeV1",
+      "HostileFaultMatrixV1",
+      "HumanDecisionStateV1",
+      "ApplicationConvergenceVerificationV1",
+      "ApplicationConvergenceError",
+      "application_convergence_packet_sha256_v1",
+      "route_hostile_fault_v1",
+      "canonical_hostile_fault_matrix_v1",
+      "build_application_convergence_receipt_dag_v1",
+      "validate_application_convergence_receipt_dag_v1",
+      "verify_application_convergence_v1"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2232,
+      "original_paths": [
+        "code/rust/src/runtime/state/src/application_convergence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/state/src/application_convergence.rs\",\n    \"sha256\": \"e97dcad9d2ec872053aa3879bf2c5f9bdd76ad284aa3fcd091063e624eb4ed8e\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/state/src/application_convergence.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:state:src:application_convergence\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"S16-005 eleven-lane convergence evidence. This module verifies a finite application-lane packet, residual union, hostile-fault matrix, and four-role receipt DAG. It is evidence-only: it cannot activate a production route, issue a host capability, record a human promotion, or construct an `Authorized\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"APPLICATION_CONVERGENCE_PACKET_SCHEMA_V1\",\n    \"APPLICATION_CONVERGENCE_RECEIPT_SCHEMA_V1\",\n    \"APPLICATION_CONVERGENCE_VERIFICATION_SCHEMA_V1\",\n    \"ApplicationLaneV1\",\n    \"LaneConvergenceReceiptV1\",\n    \"ResidualUnionEntryV1\",\n    \"ConvergenceWitnessPlanV1\",\n    \"ApplicationConvergencePacketV1\",\n    \"ConvergenceReceiptKindV1\",\n    \"ConvergenceReceiptParentV1\",\n    \"ConvergenceReceiptMaterialV1\",\n    \"ConvergenceReceiptV1\",\n    \"HostileFaultV1\",\n    \"HostileFaultOutcomeV1\",\n    \"HostileFaultMatrixV1\",\n    \"HumanDecisionStateV1\",\n    \"ApplicationConvergenceVerificationV1\",\n    \"ApplicationConvergenceError\",\n    \"application_convergence_packet_sha256_v1\",\n    \"route_hostile_fault_v1\",\n    \"canonical_hostile_fault_matrix_v1\",\n    \"build_application_convergence_receipt_dag_v1\",\n    \"validate_application_convergence_receipt_dag_v1\",\n    \"verify_application_convergence_v1\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/state/src/application_convergence.rs\",\n      \"sha256\": \"e97dcad9d2ec872053aa3879bf2c5f9bdd76ad284aa3fcd091063e624eb4ed8e\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/state/src/application_convergence.rs",
+          "sha256": "e97dcad9d2ec872053aa3879bf2c5f9bdd76ad284aa3fcd091063e624eb4ed8e"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/state/src/application_convergence.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:state:src:application_convergence",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/state/src/application_convergence.rs",
+            "sha256": "e97dcad9d2ec872053aa3879bf2c5f9bdd76ad284aa3fcd091063e624eb4ed8e"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "S16-005 eleven-lane convergence evidence. This module verifies a finite application-lane packet, residual union, hostile-fault matrix, and four-role receipt DAG. It is evidence-only: it cannot activate a production route, issue a host capability, record a human promotion, or construct an `Authorized",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "APPLICATION_CONVERGENCE_PACKET_SCHEMA_V1",
+          "APPLICATION_CONVERGENCE_RECEIPT_SCHEMA_V1",
+          "APPLICATION_CONVERGENCE_VERIFICATION_SCHEMA_V1",
+          "ApplicationLaneV1",
+          "LaneConvergenceReceiptV1",
+          "ResidualUnionEntryV1",
+          "ConvergenceWitnessPlanV1",
+          "ApplicationConvergencePacketV1",
+          "ConvergenceReceiptKindV1",
+          "ConvergenceReceiptParentV1",
+          "ConvergenceReceiptMaterialV1",
+          "ConvergenceReceiptV1",
+          "HostileFaultV1",
+          "HostileFaultOutcomeV1",
+          "HostileFaultMatrixV1",
+          "HumanDecisionStateV1",
+          "ApplicationConvergenceVerificationV1",
+          "ApplicationConvergenceError",
+          "application_convergence_packet_sha256_v1",
+          "route_hostile_fault_v1",
+          "canonical_hostile_fault_matrix_v1",
+          "build_application_convergence_receipt_dag_v1",
+          "validate_application_convergence_receipt_dag_v1",
+          "verify_application_convergence_v1"
+        ]
+      },
+      "sha256": "a3b4101ce3b0c96584876c2108c18ba97155ae1bbb3b08af982a0822656238c5"
+    }
+  ],
+  "current_contract": "a3b4101ce3b0c96584876c2108c18ba97155ae1bbb3b08af982a0822656238c5",
+  "current_scoring": "a8e931b7e686b1ab08c392cbf5ba9d64e9e1116280a8f9050e415416727a385e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1653,
+      "original_paths": [
+        "code/rust/src/runtime/state/src/application_convergence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/state/src/application_convergence.rs\",\n    \"sha256\": \"e97dcad9d2ec872053aa3879bf2c5f9bdd76ad284aa3fcd091063e624eb4ed8e\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=15, cognitive_upper_bound=72, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/state/src/application_convergence.rs\",\n      \"sha256\": \"e97dcad9d2ec872053aa3879bf2c5f9bdd76ad284aa3fcd091063e624eb4ed8e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=786, methods=37, public_symbols=24).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 72,\n    \"file_max_ccn\": 15,\n    \"file_nloc\": 786,\n    \"max_nesting\": 3,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/state/src/application_convergence.rs",
+          "sha256": "e97dcad9d2ec872053aa3879bf2c5f9bdd76ad284aa3fcd091063e624eb4ed8e"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=15, cognitive_upper_bound=72, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/state/src/application_convergence.rs",
+            "sha256": "e97dcad9d2ec872053aa3879bf2c5f9bdd76ad284aa3fcd091063e624eb4ed8e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=786, methods=37, public_symbols=24).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 72,
+          "file_max_ccn": 15,
+          "file_nloc": 786,
+          "max_nesting": 3,
+          "own_tests": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a8e931b7e686b1ab08c392cbf5ba9d64e9e1116280a8f9050e415416727a385e"
+    }
+  ]
+}

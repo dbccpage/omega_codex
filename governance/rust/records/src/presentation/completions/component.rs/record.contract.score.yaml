@@ -1,0 +1,201 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/presentation/completions/component.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/presentation/completions/component.rs",
+      "sha256": "5b081e72a0bf8e99ae94406afd7fd0c4b027151f96852c74e4897dcb02ac2054"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-completions-component.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Component completion by dyadic bisection, distinct-image completion counts, and the completion-relative 2-adic obstruction (TFQ-0658, TFQ-0666, DER-163).",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "qabs",
+      "Bracket",
+      "start",
+      "rational_sqrt_two_candidates",
+      "Vector",
+      "int_vector",
+      "report",
+      "DistinctImageProblem",
+      "DimensionFacts",
+      "MAX_STAGE",
+      "geo_sum",
+      "thread_x",
+      "thread_identity_holds",
+      "solves_stage",
+      "stage_compatible",
+      "first_failing_stage",
+      "solves_shifted_stage",
+      "stage_collision",
+      "decode",
+      "decoder_agrees_on",
+      "moving_witnesses",
+      "desc_below",
+      "mul3",
+      "new",
+      "mid",
+      "width",
+      "endpoints",
+      "inv",
+      "step",
+      "iter",
+      "contains_scaled_root",
+      "mid_close",
+      "is_zero",
+      "rref",
+      "span",
+      "null_space",
+      "intersect",
+      "contained",
+      "check_rows",
+      "analyze",
+      "joint_kernel",
+      "raw_holds",
+      "quotient_holds",
+      "realizable_quotient_holds",
+      "annihilates_repair",
+      "neg_two_pow",
+      "two_pow",
+      "stage_value"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1931,
+      "original_paths": [
+        "code/rust/src/presentation/completions/component.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/completions/component.rs\",\n    \"sha256\": \"5b081e72a0bf8e99ae94406afd7fd0c4b027151f96852c74e4897dcb02ac2054\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:presentation:code-rust-src-presentation-completions-component.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Component completion by dyadic bisection, distinct-image completion counts, and the completion-relative 2-adic obstruction (TFQ-0658, TFQ-0666, DER-163).\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"qabs\",\n    \"Bracket\",\n    \"start\",\n    \"rational_sqrt_two_candidates\",\n    \"Vector\",\n    \"int_vector\",\n    \"report\",\n    \"DistinctImageProblem\",\n    \"DimensionFacts\",\n    \"MAX_STAGE\",\n    \"geo_sum\",\n    \"thread_x\",\n    \"thread_identity_holds\",\n    \"solves_stage\",\n    \"stage_compatible\",\n    \"first_failing_stage\",\n    \"solves_shifted_stage\",\n    \"stage_collision\",\n    \"decode\",\n    \"decoder_agrees_on\",\n    \"moving_witnesses\",\n    \"desc_below\",\n    \"mul3\",\n    \"new\",\n    \"mid\",\n    \"width\",\n    \"endpoints\",\n    \"inv\",\n    \"step\",\n    \"iter\",\n    \"contains_scaled_root\",\n    \"mid_close\",\n    \"is_zero\",\n    \"rref\",\n    \"span\",\n    \"null_space\",\n    \"intersect\",\n    \"contained\",\n    \"check_rows\",\n    \"analyze\",\n    \"joint_kernel\",\n    \"raw_holds\",\n    \"quotient_holds\",\n    \"realizable_quotient_holds\",\n    \"annihilates_repair\",\n    \"neg_two_pow\",\n    \"two_pow\",\n    \"stage_value\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/completions/component.rs",
+          "sha256": "5b081e72a0bf8e99ae94406afd7fd0c4b027151f96852c74e4897dcb02ac2054"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-completions-component.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Component completion by dyadic bisection, distinct-image completion counts, and the completion-relative 2-adic obstruction (TFQ-0658, TFQ-0666, DER-163).",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "qabs",
+          "Bracket",
+          "start",
+          "rational_sqrt_two_candidates",
+          "Vector",
+          "int_vector",
+          "report",
+          "DistinctImageProblem",
+          "DimensionFacts",
+          "MAX_STAGE",
+          "geo_sum",
+          "thread_x",
+          "thread_identity_holds",
+          "solves_stage",
+          "stage_compatible",
+          "first_failing_stage",
+          "solves_shifted_stage",
+          "stage_collision",
+          "decode",
+          "decoder_agrees_on",
+          "moving_witnesses",
+          "desc_below",
+          "mul3",
+          "new",
+          "mid",
+          "width",
+          "endpoints",
+          "inv",
+          "step",
+          "iter",
+          "contains_scaled_root",
+          "mid_close",
+          "is_zero",
+          "rref",
+          "span",
+          "null_space",
+          "intersect",
+          "contained",
+          "check_rows",
+          "analyze",
+          "joint_kernel",
+          "raw_holds",
+          "quotient_holds",
+          "realizable_quotient_holds",
+          "annihilates_repair",
+          "neg_two_pow",
+          "two_pow",
+          "stage_value"
+        ]
+      },
+      "sha256": "6b35052fa2ad97a0338e312249c9256190d1eb6bee475902e077a62184216842"
+    }
+  ],
+  "current_contract": "6b35052fa2ad97a0338e312249c9256190d1eb6bee475902e077a62184216842",
+  "current_scoring": "13bae74c5478ac6406cecff46b7fd7050e545584a2d2512775b0f41bc7ed032e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1250,
+      "original_paths": [
+        "code/rust/src/presentation/completions/component.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/completions/component.rs\",\n    \"sha256\": \"5b081e72a0bf8e99ae94406afd7fd0c4b027151f96852c74e4897dcb02ac2054\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=12, cognitive_upper_bound=76, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/completions/component.rs",
+          "sha256": "5b081e72a0bf8e99ae94406afd7fd0c4b027151f96852c74e4897dcb02ac2054"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=12, cognitive_upper_bound=76, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "13bae74c5478ac6406cecff46b7fd7050e545584a2d2512775b0f41bc7ed032e"
+    }
+  ]
+}

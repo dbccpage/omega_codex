@@ -1,0 +1,254 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+      "sha256": "b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Paper002Institutions",
+    "symbols": [
+      "Status",
+      "boundedSearch",
+      "failed_pair_is_not_a_certificate",
+      "empty_search_is_not_certified",
+      "found_outside_a_failed_prefix",
+      "relative_non_identification",
+      "bitAdmitted",
+      "bool_values_separate",
+      "separateStatus",
+      "unverified_is_not_certified",
+      "verified_difference_is_certified",
+      "verified_equality_is_not_certified",
+      "findAnswer",
+      "consistent",
+      "consistent_tail",
+      "stored_answer_agrees",
+      "nat_beq_refl",
+      "lookup_head",
+      "collision_blocks",
+      "voteRows",
+      "vote_count_inconsistent",
+      "Bit3",
+      "nbit",
+      "sum3",
+      "pack",
+      "oneA",
+      "oneB",
+      "same_sum_different_order",
+      "profile_splits",
+      "constTrue",
+      "profile_not_constant",
+      "chainSat",
+      "joint_chain_empty",
+      "pair01",
+      "pair02",
+      "pair12",
+      "pair_locals",
+      "equality_cycle_false",
+      "containsN",
+      "inAll",
+      "shutdown_in_both",
+      "repair_not_shared",
+      "opposed_actions_empty",
+      "in_all_implies_head",
+      "reasons_stay_distinct",
+      "hits",
+      "relEq",
+      "relNeq",
+      "projections_cover",
+      "Mandate",
+      "permitted",
+      "signed",
+      "unsigned",
+      "missing_mandate_refuses",
+      "unsigned_refuses",
+      "signed_accepts",
+      "wrong_action_refuses",
+      "wrong_executor_refuses",
+      "expired_refuses",
+      "reaches",
+      "pathBefore",
+      "pathCut",
+      "pathRepair",
+      "cut_drops_reach",
+      "repair_restores_reach",
+      "archive_edge_remains"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/CognitiveWarfare/Paper002Institutions.lean at sha256 b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+        "sha256": "b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b"
+      }
+    ]
+  },
+  "current_contract": "d681b94329eeb13b3b3cbbeb2d8d4bb02fc5d7b7a6d7e6e42f442005fe0b6432",
+  "current_scoring": "9042d41b745393bacdc63024b03b01b8a62b9af2bb7a78c37e217f1f9c3e7e6c",
+  "contract_history": [
+    {
+      "sha256": "d681b94329eeb13b3b3cbbeb2d8d4bb02fc5d7b7a6d7e6e42f442005fe0b6432",
+      "bytes": 2565,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+          "sha256": "b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Paper002Institutions",
+        "symbols": [
+          "Status",
+          "boundedSearch",
+          "failed_pair_is_not_a_certificate",
+          "empty_search_is_not_certified",
+          "found_outside_a_failed_prefix",
+          "relative_non_identification",
+          "bitAdmitted",
+          "bool_values_separate",
+          "separateStatus",
+          "unverified_is_not_certified",
+          "verified_difference_is_certified",
+          "verified_equality_is_not_certified",
+          "findAnswer",
+          "consistent",
+          "consistent_tail",
+          "stored_answer_agrees",
+          "nat_beq_refl",
+          "lookup_head",
+          "collision_blocks",
+          "voteRows",
+          "vote_count_inconsistent",
+          "Bit3",
+          "nbit",
+          "sum3",
+          "pack",
+          "oneA",
+          "oneB",
+          "same_sum_different_order",
+          "profile_splits",
+          "constTrue",
+          "profile_not_constant",
+          "chainSat",
+          "joint_chain_empty",
+          "pair01",
+          "pair02",
+          "pair12",
+          "pair_locals",
+          "equality_cycle_false",
+          "containsN",
+          "inAll",
+          "shutdown_in_both",
+          "repair_not_shared",
+          "opposed_actions_empty",
+          "in_all_implies_head",
+          "reasons_stay_distinct",
+          "hits",
+          "relEq",
+          "relNeq",
+          "projections_cover",
+          "Mandate",
+          "permitted",
+          "signed",
+          "unsigned",
+          "missing_mandate_refuses",
+          "unsigned_refuses",
+          "signed_accepts",
+          "wrong_action_refuses",
+          "wrong_executor_refuses",
+          "expired_refuses",
+          "reaches",
+          "pathBefore",
+          "pathCut",
+          "pathRepair",
+          "cut_drops_reach",
+          "repair_restores_reach",
+          "archive_edge_remains"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/CognitiveWarfare/Paper002Institutions.lean at sha256 b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+            "sha256": "b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/Paper002Institutions.lean\",\n    \"sha256\": \"b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:Paper002Institutions\",\n  \"symbols\": [\n    \"Status\",\n    \"boundedSearch\",\n    \"failed_pair_is_not_a_certificate\",\n    \"empty_search_is_not_certified\",\n    \"found_outside_a_failed_prefix\",\n    \"relative_non_identification\",\n    \"bitAdmitted\",\n    \"bool_values_separate\",\n    \"separateStatus\",\n    \"unverified_is_not_certified\",\n    \"verified_difference_is_certified\",\n    \"verified_equality_is_not_certified\",\n    \"findAnswer\",\n    \"consistent\",\n    \"consistent_tail\",\n    \"stored_answer_agrees\",\n    \"nat_beq_refl\",\n    \"lookup_head\",\n    \"collision_blocks\",\n    \"voteRows\",\n    \"vote_count_inconsistent\",\n    \"Bit3\",\n    \"nbit\",\n    \"sum3\",\n    \"pack\",\n    \"oneA\",\n    \"oneB\",\n    \"same_sum_different_order\",\n    \"profile_splits\",\n    \"constTrue\",\n    \"profile_not_constant\",\n    \"chainSat\",\n    \"joint_chain_empty\",\n    \"pair01\",\n    \"pair02\",\n    \"pair12\",\n    \"pair_locals\",\n    \"equality_cycle_false\",\n    \"containsN\",\n    \"inAll\",\n    \"shutdown_in_both\",\n    \"repair_not_shared\",\n    \"opposed_actions_empty\",\n    \"in_all_implies_head\",\n    \"reasons_stay_distinct\",\n    \"hits\",\n    \"relEq\",\n    \"relNeq\",\n    \"projections_cover\",\n    \"Mandate\",\n    \"permitted\",\n    \"signed\",\n    \"unsigned\",\n    \"missing_mandate_refuses\",\n    \"unsigned_refuses\",\n    \"signed_accepts\",\n    \"wrong_action_refuses\",\n    \"wrong_executor_refuses\",\n    \"expired_refuses\",\n    \"reaches\",\n    \"pathBefore\",\n    \"pathCut\",\n    \"pathRepair\",\n    \"cut_drops_reach\",\n    \"repair_restores_reach\",\n    \"archive_edge_remains\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/CognitiveWarfare/Paper002Institutions.lean at sha256 b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/Paper002Institutions.lean\",\n      \"sha256\": \"b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/Paper002Institutions.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "9042d41b745393bacdc63024b03b01b8a62b9af2bb7a78c37e217f1f9c3e7e6c",
+      "bytes": 1180,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+          "sha256": "b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 275,
+          "size_bytes": 8148,
+          "theorem_count": 35,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 66
+        },
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/Paper002Institutions.lean",
+            "sha256": "b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/Paper002Institutions.lean\",\n    \"sha256\": \"b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 275,\n    \"size_bytes\": 8148,\n    \"theorem_count\": 35,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 66\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/Paper002Institutions.lean\",\n      \"sha256\": \"b3b9e47f8eba19505dd0f67c0142a4479bcfa272ec7ecfd36dd25fa2a065f21b\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/Paper002Institutions.lean"
+      ]
+    }
+  ]
+}

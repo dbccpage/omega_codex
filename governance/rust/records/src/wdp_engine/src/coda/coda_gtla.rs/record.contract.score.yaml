@@ -1,0 +1,192 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/coda/coda_gtla.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/coda/coda_gtla.rs",
+      "sha256": "8a615413264834864ca26f3e35c1ed8a0f690b71b283da944d3e7eb89fb5b4b6"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-coda_gtla.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Canonical finite Rust composition of the CODA diagnostic path and the CODA_GTLA-governed authority boundary. This module owns no domain algorithm. It composes the existing owners in the one-en...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "PrimitiveDifferenceReceipt",
+      "PrimitiveDifferenceReceiptError",
+      "validate_primitive_difference",
+      "DomainEvidenceBindingError",
+      "DomainEvidenceBinding",
+      "bind_domain_evidence",
+      "CodaExactInput",
+      "CodaGtlaEvaluationError",
+      "CodaGtlaEvaluation",
+      "evaluate_exact",
+      "declared_carrier_hash",
+      "domain_len",
+      "quotient_class_count",
+      "carrier_hash",
+      "into_packet_args",
+      "domain_hash",
+      "new",
+      "primitive_receipt",
+      "phi1",
+      "gamma2",
+      "trichotomy",
+      "status",
+      "checked_packet",
+      "certify_certificate",
+      "delta",
+      "zero",
+      "r",
+      "receipt",
+      "packet_args",
+      "exact_repair_input",
+      "survivor_input",
+      "all_true_is_auth",
+      "primitive_receipt_replays_zero_laws_and_delta_congruence",
+      "exact_path_classifies_before_authority_is_considered",
+      "carrier_manifest_mismatch_refuses_before_exact_replay",
+      "exact_repair_yields_only_packet_bound_certificate_evidence",
+      "stabilized_survivor_cannot_cross_the_authority_gate",
+      "domain_evidence_binding_is_deterministic_and_carrier_bound",
+      "domain_evidence_binding_refuses_unbound_inputs",
+      "split_d0_rails_are_refused_before_replay",
+      "split_residual_rails_are_refused_before_replay"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2325,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/coda/coda_gtla.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/coda/coda_gtla.rs\",\n    \"sha256\": \"8a615413264834864ca26f3e35c1ed8a0f690b71b283da944d3e7eb89fb5b4b6\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-coda_gtla.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Canonical finite Rust composition of the CODA diagnostic path and the CODA_GTLA-governed authority boundary. This module owns no domain algorithm. It composes the existing owners in the one-en...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"PrimitiveDifferenceReceipt\",\n    \"PrimitiveDifferenceReceiptError\",\n    \"validate_primitive_difference\",\n    \"DomainEvidenceBindingError\",\n    \"DomainEvidenceBinding\",\n    \"bind_domain_evidence\",\n    \"CodaExactInput\",\n    \"CodaGtlaEvaluationError\",\n    \"CodaGtlaEvaluation\",\n    \"evaluate_exact\",\n    \"declared_carrier_hash\",\n    \"domain_len\",\n    \"quotient_class_count\",\n    \"carrier_hash\",\n    \"into_packet_args\",\n    \"domain_hash\",\n    \"new\",\n    \"primitive_receipt\",\n    \"phi1\",\n    \"gamma2\",\n    \"trichotomy\",\n    \"status\",\n    \"checked_packet\",\n    \"certify_certificate\",\n    \"delta\",\n    \"zero\",\n    \"r\",\n    \"receipt\",\n    \"packet_args\",\n    \"exact_repair_input\",\n    \"survivor_input\",\n    \"all_true_is_auth\",\n    \"primitive_receipt_replays_zero_laws_and_delta_congruence\",\n    \"exact_path_classifies_before_authority_is_considered\",\n    \"carrier_manifest_mismatch_refuses_before_exact_replay\",\n    \"exact_repair_yields_only_packet_bound_certificate_evidence\",\n    \"stabilized_survivor_cannot_cross_the_authority_gate\",\n    \"domain_evidence_binding_is_deterministic_and_carrier_bound\",\n    \"domain_evidence_binding_refuses_unbound_inputs\",\n    \"split_d0_rails_are_refused_before_replay\",\n    \"split_residual_rails_are_refused_before_replay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/coda/coda_gtla.rs",
+          "sha256": "8a615413264834864ca26f3e35c1ed8a0f690b71b283da944d3e7eb89fb5b4b6"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-coda_gtla.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Canonical finite Rust composition of the CODA diagnostic path and the CODA_GTLA-governed authority boundary. This module owns no domain algorithm. It composes the existing owners in the one-en...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "PrimitiveDifferenceReceipt",
+          "PrimitiveDifferenceReceiptError",
+          "validate_primitive_difference",
+          "DomainEvidenceBindingError",
+          "DomainEvidenceBinding",
+          "bind_domain_evidence",
+          "CodaExactInput",
+          "CodaGtlaEvaluationError",
+          "CodaGtlaEvaluation",
+          "evaluate_exact",
+          "declared_carrier_hash",
+          "domain_len",
+          "quotient_class_count",
+          "carrier_hash",
+          "into_packet_args",
+          "domain_hash",
+          "new",
+          "primitive_receipt",
+          "phi1",
+          "gamma2",
+          "trichotomy",
+          "status",
+          "checked_packet",
+          "certify_certificate",
+          "delta",
+          "zero",
+          "r",
+          "receipt",
+          "packet_args",
+          "exact_repair_input",
+          "survivor_input",
+          "all_true_is_auth",
+          "primitive_receipt_replays_zero_laws_and_delta_congruence",
+          "exact_path_classifies_before_authority_is_considered",
+          "carrier_manifest_mismatch_refuses_before_exact_replay",
+          "exact_repair_yields_only_packet_bound_certificate_evidence",
+          "stabilized_survivor_cannot_cross_the_authority_gate",
+          "domain_evidence_binding_is_deterministic_and_carrier_bound",
+          "domain_evidence_binding_refuses_unbound_inputs",
+          "split_d0_rails_are_refused_before_replay",
+          "split_residual_rails_are_refused_before_replay"
+        ]
+      },
+      "sha256": "0fbfdaefddb6482de1699fcdd4d6f1e890a487e07b8f3ba608c3e858f2cfa390"
+    }
+  ],
+  "current_contract": "0fbfdaefddb6482de1699fcdd4d6f1e890a487e07b8f3ba608c3e858f2cfa390",
+  "current_scoring": "7d3bf7fba1c58c2056b61973b9ab582c407a21f3cb627ac99ad67c1526b3dcd2",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1493,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/coda/coda_gtla.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/coda/coda_gtla.rs\",\n    \"sha256\": \"8a615413264834864ca26f3e35c1ed8a0f690b71b283da944d3e7eb89fb5b4b6\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=9 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=10, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/coda/coda_gtla.rs\",\n      \"sha256\": \"8a615413264834864ca26f3e35c1ed8a0f690b71b283da944d3e7eb89fb5b4b6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/coda/coda_gtla.rs",
+          "sha256": "8a615413264834864ca26f3e35c1ed8a0f690b71b283da944d3e7eb89fb5b4b6"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=9 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=10, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/coda/coda_gtla.rs",
+            "sha256": "8a615413264834864ca26f3e35c1ed8a0f690b71b283da944d3e7eb89fb5b4b6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "7d3bf7fba1c58c2056b61973b9ab582c407a21f3cb627ac99ad67c1526b3dcd2"
+    }
+  ]
+}

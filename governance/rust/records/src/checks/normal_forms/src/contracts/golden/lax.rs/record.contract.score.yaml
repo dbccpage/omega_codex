@@ -1,0 +1,159 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs",
+      "sha256": "460db8ea5c674a8bb65b6fd71092a69ecf28ff017a70aa019facc79df6f88365"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Field readers that follow pydantic v2 lax-mode validation. The golden schema files are pydantic models. Validation there collects every field issue with its location instead of stopping at the first, coerces in lax mode (`\"yes\"` to `True`, ",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SchemaIssue",
+      "SchemaIssues",
+      "Issues",
+      "join",
+      "as_model",
+      "forbid_extra",
+      "extra_of",
+      "required",
+      "with_default",
+      "optional",
+      "required_nullable",
+      "read_str",
+      "lax_bool",
+      "read_bool",
+      "read_int",
+      "read_literal",
+      "read_list",
+      "read_any_list",
+      "read_str_list",
+      "read_any_dict",
+      "read_dict"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1553,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs\",\n    \"sha256\": \"460db8ea5c674a8bb65b6fd71092a69ecf28ff017a70aa019facc79df6f88365\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Field readers that follow pydantic v2 lax-mode validation. The golden schema files are pydantic models. Validation there collects every field issue with its location instead of stopping at the first, coerces in lax mode (`\\\"yes\\\"` to `True`, \",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SchemaIssue\",\n    \"SchemaIssues\",\n    \"Issues\",\n    \"join\",\n    \"as_model\",\n    \"forbid_extra\",\n    \"extra_of\",\n    \"required\",\n    \"with_default\",\n    \"optional\",\n    \"required_nullable\",\n    \"read_str\",\n    \"lax_bool\",\n    \"read_bool\",\n    \"read_int\",\n    \"read_literal\",\n    \"read_list\",\n    \"read_any_list\",\n    \"read_str_list\",\n    \"read_any_dict\",\n    \"read_dict\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs",
+          "sha256": "460db8ea5c674a8bb65b6fd71092a69ecf28ff017a70aa019facc79df6f88365"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Field readers that follow pydantic v2 lax-mode validation. The golden schema files are pydantic models. Validation there collects every field issue with its location instead of stopping at the first, coerces in lax mode (`\"yes\"` to `True`, ",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SchemaIssue",
+          "SchemaIssues",
+          "Issues",
+          "join",
+          "as_model",
+          "forbid_extra",
+          "extra_of",
+          "required",
+          "with_default",
+          "optional",
+          "required_nullable",
+          "read_str",
+          "lax_bool",
+          "read_bool",
+          "read_int",
+          "read_literal",
+          "read_list",
+          "read_any_list",
+          "read_str_list",
+          "read_any_dict",
+          "read_dict"
+        ]
+      },
+      "sha256": "2c979422cf23e4ae8fa9bbc1353220dabbedad4d72983f0dd740c26d1bad1944"
+    }
+  ],
+  "current_contract": "2c979422cf23e4ae8fa9bbc1353220dabbedad4d72983f0dd740c26d1bad1944",
+  "current_scoring": "b218266ffcd49e930ed870ffcca31720908e9988e884c7db18d8f619f9f55884",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1261,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs\",\n    \"sha256\": \"460db8ea5c674a8bb65b6fd71092a69ecf28ff017a70aa019facc79df6f88365\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Numerical static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"zero own and attributed external tests in M1 extraction\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=21, cognitive_upper_bound=44, max_nesting=2\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 44,\n    \"file_max_ccn\": 21,\n    \"file_nloc\": 255,\n    \"max_nesting\": 2,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 0,\n    \"tests_total\": 0\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs",
+          "sha256": "460db8ea5c674a8bb65b6fd71092a69ecf28ff017a70aa019facc79df6f88365"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Numerical static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "zero own and attributed external tests in M1 extraction",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=21, cognitive_upper_bound=44, max_nesting=2"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 44,
+          "file_max_ccn": 21,
+          "file_nloc": 255,
+          "max_nesting": 2,
+          "tests_attributed_external": 0,
+          "tests_own": 0,
+          "tests_total": 0
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "b218266ffcd49e930ed870ffcca31720908e9988e884c7db18d8f619f9f55884"
+    }
+  ]
+}

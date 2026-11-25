@@ -1,0 +1,127 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/normal_forms/src/composition/watermark.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/normal_forms/src/composition/watermark.rs",
+      "sha256": "dfa88f4ed1913f8a2ba0b8fd1872ac61914ccf815a8e7f85a212c614ad7d81e9"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/composition/watermark.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Watermarked out-of-order CDC streams coupled to the observer freshness poset. Ports `WatermarkSpec`, `WatermarkedStepReceipt`, `WatermarkedStreamReceipt`, `_snapshot_quantile_cochain` and `evaluate_watermarked_cdc_stream_with_observer_poset",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "WatermarkSpec",
+      "WatermarkedStepReceipt",
+      "WatermarkedStreamReceipt",
+      "snapshot_quantile_cochain",
+      "evaluate_watermarked_cdc_stream_with_observer_poset"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1352,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/composition/watermark.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/composition/watermark.rs\",\n    \"sha256\": \"dfa88f4ed1913f8a2ba0b8fd1872ac61914ccf815a8e7f85a212c614ad7d81e9\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/normal_forms/src/composition/watermark.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Watermarked out-of-order CDC streams coupled to the observer freshness poset. Ports `WatermarkSpec`, `WatermarkedStepReceipt`, `WatermarkedStreamReceipt`, `_snapshot_quantile_cochain` and `evaluate_watermarked_cdc_stream_with_observer_poset\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"WatermarkSpec\",\n    \"WatermarkedStepReceipt\",\n    \"WatermarkedStreamReceipt\",\n    \"snapshot_quantile_cochain\",\n    \"evaluate_watermarked_cdc_stream_with_observer_poset\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/composition/watermark.rs",
+          "sha256": "dfa88f4ed1913f8a2ba0b8fd1872ac61914ccf815a8e7f85a212c614ad7d81e9"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/composition/watermark.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Watermarked out-of-order CDC streams coupled to the observer freshness poset. Ports `WatermarkSpec`, `WatermarkedStepReceipt`, `WatermarkedStreamReceipt`, `_snapshot_quantile_cochain` and `evaluate_watermarked_cdc_stream_with_observer_poset",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "WatermarkSpec",
+          "WatermarkedStepReceipt",
+          "WatermarkedStreamReceipt",
+          "snapshot_quantile_cochain",
+          "evaluate_watermarked_cdc_stream_with_observer_poset"
+        ]
+      },
+      "sha256": "a4bfca4636eaafb662aa01e39ae8154ad42c6432d75a551c418d561cec417dba"
+    }
+  ],
+  "current_contract": "a4bfca4636eaafb662aa01e39ae8154ad42c6432d75a551c418d561cec417dba",
+  "current_scoring": "733f621d256a253a46f7006d15ec1d2e611c0ba3f5b6c551c0e198d9acd259c9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1264,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/composition/watermark.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/composition/watermark.rs\",\n    \"sha256\": \"dfa88f4ed1913f8a2ba0b8fd1872ac61914ccf815a8e7f85a212c614ad7d81e9\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Numerical static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"zero own and attributed external tests in M1 extraction\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=93, cognitive_upper_bound=159, max_nesting=6\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 159,\n    \"file_max_ccn\": 93,\n    \"file_nloc\": 537,\n    \"max_nesting\": 6,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 0,\n    \"tests_total\": 0\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/composition/watermark.rs",
+          "sha256": "dfa88f4ed1913f8a2ba0b8fd1872ac61914ccf815a8e7f85a212c614ad7d81e9"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Numerical static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "zero own and attributed external tests in M1 extraction",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=93, cognitive_upper_bound=159, max_nesting=6"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 159,
+          "file_max_ccn": 93,
+          "file_nloc": 537,
+          "max_nesting": 6,
+          "tests_attributed_external": 0,
+          "tests_own": 0,
+          "tests_total": 0
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "733f621d256a253a46f7006d15ec1d2e611c0ba3f5b6c551c0e198d9acd259c9"
+    }
+  ]
+}

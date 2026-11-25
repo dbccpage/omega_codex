@@ -1,0 +1,216 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/AuthIncompleteness/MathlibBridge.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/AuthIncompleteness/MathlibBridge.lean",
+      "sha256": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:AuthIncompleteness:MathlibBridge",
+    "symbols": [
+      "halting_has_no_computable_decider",
+      "computable_closed_under_computable_reduction",
+      "no_computable_authorizer_of_computable_reduction",
+      "haltingIdentityReduction",
+      "halting_transport_instance"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/AuthIncompleteness/MathlibBridge.lean at sha256 ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/AuthIncompleteness/MathlibBridge.lean",
+        "sha256": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49"
+      }
+    ]
+  },
+  "current_contract": "5a58286b99733e4ec6f9498b7301c43f76383f18cea6e70c3d42531faba90dc3",
+  "current_scoring": "8143bb61a7aacddd0b5d1439ae30bd28dda547ab841f0ea1b979a8baa8a44bfa",
+  "contract_history": [
+    {
+      "sha256": "8c7614432249cfd5728d03f3e6f6a1ab516467d8ea94ce0e4d6e6f9d328439d8",
+      "bytes": 987,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/AuthIncompleteness/MathlibBridge.lean",
+        "source_sha256": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49",
+        "authority_effect": "None",
+        "contract_urn": "urn:finite-qm:authincomp:recovery:ca675198cccf4d30999c",
+        "symbols": [
+          "computable_closed_under_computable_reduction",
+          "haltingIdentityReduction",
+          "halting_has_no_computable_decider",
+          "halting_transport_instance",
+          "no_computable_authorizer_of_computable_reduction"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and kernel or test receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "boundaries": [
+          "Written during recovery, not part of the source folder; compiled with lean against the Mathlib build, not a lakefile root.",
+          "Gives a no-computable-decider transport for halting only; no Rice instance."
+        ],
+        "evidence": [
+          "papers/foundations/authorization_incompleteness/evidence/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/AuthIncompleteness/MathlibBridge.lean\nsource_sha256: ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49\nauthority_effect: None\ncontract_urn: urn:finite-qm:authincomp:recovery:ca675198cccf4d30999c\nsymbols:\n- computable_closed_under_computable_reduction\n- haltingIdentityReduction\n- halting_has_no_computable_decider\n- halting_transport_instance\n- no_computable_authorizer_of_computable_reduction\nowned_invariants:\n- Only the literal definitions and declared bounded replay contract of this source are claimed.\n- Source bytes and kernel or test receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Written during recovery, not part of the source folder; compiled with lean against the Mathlib build,\n  not a lakefile root.\n- Gives a no-computable-decider transport for halting only; no Rice instance.\nevidence:\n- papers/foundations/authorization_incompleteness/evidence/README.md\n",
+      "original_paths": [
+        "lean4/AuthIncompleteness/MathlibBridge.lean.contract.yaml"
+      ]
+    },
+    {
+      "sha256": "5a58286b99733e4ec6f9498b7301c43f76383f18cea6e70c3d42531faba90dc3",
+      "bytes": 1298,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/AuthIncompleteness/MathlibBridge.lean",
+          "sha256": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:AuthIncompleteness:MathlibBridge",
+        "symbols": [
+          "halting_has_no_computable_decider",
+          "computable_closed_under_computable_reduction",
+          "no_computable_authorizer_of_computable_reduction",
+          "haltingIdentityReduction",
+          "halting_transport_instance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/AuthIncompleteness/MathlibBridge.lean at sha256 ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/AuthIncompleteness/MathlibBridge.lean",
+            "sha256": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/AuthIncompleteness/MathlibBridge.lean\",\n    \"sha256\": \"ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:AuthIncompleteness:MathlibBridge\",\n  \"symbols\": [\n    \"halting_has_no_computable_decider\",\n    \"computable_closed_under_computable_reduction\",\n    \"no_computable_authorizer_of_computable_reduction\",\n    \"haltingIdentityReduction\",\n    \"halting_transport_instance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/AuthIncompleteness/MathlibBridge.lean at sha256 ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/AuthIncompleteness/MathlibBridge.lean\",\n      \"sha256\": \"ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/AuthIncompleteness/MathlibBridge.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "922eb92b0fdf3a719187ec5ec66e0694b176e2664b89555a7f6148e5961a9c93",
+      "bytes": 895,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/AuthIncompleteness/MathlibBridge.lean",
+        "source_sha256": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49",
+        "authority_effect": "None",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "capability_level": null,
+        "engineering_grade": null,
+        "composite_score": null,
+        "assessment_status": "formal_scoring_not_performed",
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel and test receipts support only their stated bounded scopes.",
+        "evidence": [
+          "papers/foundations/authorization_incompleteness/evidence/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/AuthIncompleteness/MathlibBridge.lean\nsource_sha256: ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel and test receipts support\n  only their stated bounded scopes.\nevidence:\n- papers/foundations/authorization_incompleteness/evidence/README.md\n",
+      "original_paths": [
+        "lean4/AuthIncompleteness/MathlibBridge.lean.score.yaml"
+      ]
+    },
+    {
+      "sha256": "8143bb61a7aacddd0b5d1439ae30bd28dda547ab841f0ea1b979a8baa8a44bfa",
+      "bytes": 1167,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/AuthIncompleteness/MathlibBridge.lean",
+          "sha256": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 76,
+          "size_bytes": 3969,
+          "theorem_count": 4,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 5
+        },
+        "evidence": [
+          {
+            "path": "lean4/AuthIncompleteness/MathlibBridge.lean",
+            "sha256": "ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/AuthIncompleteness/MathlibBridge.lean\",\n    \"sha256\": \"ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 76,\n    \"size_bytes\": 3969,\n    \"theorem_count\": 4,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 5\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/AuthIncompleteness/MathlibBridge.lean\",\n      \"sha256\": \"ca675198cccf4d30999c8a63a6469ba0d63f2d6f6e0fc09f081069cc17ff9b49\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/AuthIncompleteness/MathlibBridge.lean"
+      ]
+    }
+  ],
+  "legacy_paths": {
+    "lean4/AuthIncompleteness/MathlibBridge.lean.contract.yaml": "8c7614432249cfd5728d03f3e6f6a1ab516467d8ea94ce0e4d6e6f9d328439d8",
+    "lean4/AuthIncompleteness/MathlibBridge.lean.score.yaml": "922eb92b0fdf3a719187ec5ec66e0694b176e2664b89555a7f6148e5961a9c93"
+  },
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "assurance": "Storage migration only; imported grades and claims are not independently verified or promoted."
+}

@@ -1,0 +1,193 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/symbol_host_runtime/src/code_change.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/symbol_host_runtime/src/code_change.rs",
+      "sha256": "ce8c354add2fbc4656b6296279a7fa1872c901af50ffaedd212136e5c42bb9fc"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/code_change.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:code_change",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/symbol_host_runtime/src/code_change.rs",
+        "sha256": "ce8c354add2fbc4656b6296279a7fa1872c901af50ffaedd212136e5c42bb9fc"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Code Change Proposal, Patch candidate submission, and Gate validation. # What the run root binds, and what it cannot A run root carries two keyless digests: * `task_packet_sha256` binds the task id, the proposal payload and the path manifest root ([`native_task_packet_digest`]); * `run_root_digest` ",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError_1add80d6",
+      "BoundaryResult_1add80d6",
+      "CODE_CHANGE_PATCH_SCHEMA",
+      "CODE_CHANGE_PROPOSAL_SCHEMA",
+      "CODE_CHANGE_RUN_ROOT_SCHEMA",
+      "CANDIDATE_ARTIFACT_SCHEMA",
+      "GATE_RECEIPT_SCHEMA",
+      "REFUSAL_TOUCHED_OUTSIDE_OWNED",
+      "REFUSAL_PROTECTED_FILE_PATCHED",
+      "REFUSAL_CODE_CHANGE_REQUEST_INVALID",
+      "REFUSAL_RUN_ROOT_BINDING_MISMATCH",
+      "REFUSAL_PATCH_NOT_BOUND",
+      "REFUSAL_EXPECTED_TASK_DIGEST_MISMATCH",
+      "REFUSAL_EXPECTED_RUN_ROOT_DIGEST_MISMATCH",
+      "PATH_MANIFEST_DOMAIN",
+      "NATIVE_TASK_PACKET_DOMAIN",
+      "RUN_ROOT_CHAIN_DOMAIN",
+      "NATIVE_GATE_IDS",
+      "MAX_CODE_CHANGE_PATHS",
+      "MAX_CANDIDATE_BUDGET",
+      "MAX_OPERATION_BUDGET",
+      "MAX_CODE_CHANGE_ID_LENGTH",
+      "CodeChangeProposalPayloadV1",
+      "CandidateArtifactV1",
+      "CodeChangePatchArtifactV1",
+      "GateReceiptV1",
+      "CodeChangeRunRootV1",
+      "path_manifest_root",
+      "native_task_packet_digest",
+      "derive_run_root_digest"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2321,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/code_change.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/code_change.rs\",\n    \"sha256\": \"ce8c354add2fbc4656b6296279a7fa1872c901af50ffaedd212136e5c42bb9fc\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/code_change.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:symbol_host_runtime:src:code_change\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Code Change Proposal, Patch candidate submission, and Gate validation. # What the run root binds, and what it cannot A run root carries two keyless digests: * `task_packet_sha256` binds the task id, the proposal payload and the path manifest root ([`native_task_packet_digest`]); * `run_root_digest` \",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryError_1add80d6\",\n    \"BoundaryResult_1add80d6\",\n    \"CODE_CHANGE_PATCH_SCHEMA\",\n    \"CODE_CHANGE_PROPOSAL_SCHEMA\",\n    \"CODE_CHANGE_RUN_ROOT_SCHEMA\",\n    \"CANDIDATE_ARTIFACT_SCHEMA\",\n    \"GATE_RECEIPT_SCHEMA\",\n    \"REFUSAL_TOUCHED_OUTSIDE_OWNED\",\n    \"REFUSAL_PROTECTED_FILE_PATCHED\",\n    \"REFUSAL_CODE_CHANGE_REQUEST_INVALID\",\n    \"REFUSAL_RUN_ROOT_BINDING_MISMATCH\",\n    \"REFUSAL_PATCH_NOT_BOUND\",\n    \"REFUSAL_EXPECTED_TASK_DIGEST_MISMATCH\",\n    \"REFUSAL_EXPECTED_RUN_ROOT_DIGEST_MISMATCH\",\n    \"PATH_MANIFEST_DOMAIN\",\n    \"NATIVE_TASK_PACKET_DOMAIN\",\n    \"RUN_ROOT_CHAIN_DOMAIN\",\n    \"NATIVE_GATE_IDS\",\n    \"MAX_CODE_CHANGE_PATHS\",\n    \"MAX_CANDIDATE_BUDGET\",\n    \"MAX_OPERATION_BUDGET\",\n    \"MAX_CODE_CHANGE_ID_LENGTH\",\n    \"CodeChangeProposalPayloadV1\",\n    \"CandidateArtifactV1\",\n    \"CodeChangePatchArtifactV1\",\n    \"GateReceiptV1\",\n    \"CodeChangeRunRootV1\",\n    \"path_manifest_root\",\n    \"native_task_packet_digest\",\n    \"derive_run_root_digest\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/code_change.rs\",\n      \"sha256\": \"ce8c354add2fbc4656b6296279a7fa1872c901af50ffaedd212136e5c42bb9fc\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/code_change.rs",
+          "sha256": "ce8c354add2fbc4656b6296279a7fa1872c901af50ffaedd212136e5c42bb9fc"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/code_change.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:code_change",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/symbol_host_runtime/src/code_change.rs",
+            "sha256": "ce8c354add2fbc4656b6296279a7fa1872c901af50ffaedd212136e5c42bb9fc"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Code Change Proposal, Patch candidate submission, and Gate validation. # What the run root binds, and what it cannot A run root carries two keyless digests: * `task_packet_sha256` binds the task id, the proposal payload and the path manifest root ([`native_task_packet_digest`]); * `run_root_digest` ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError_1add80d6",
+          "BoundaryResult_1add80d6",
+          "CODE_CHANGE_PATCH_SCHEMA",
+          "CODE_CHANGE_PROPOSAL_SCHEMA",
+          "CODE_CHANGE_RUN_ROOT_SCHEMA",
+          "CANDIDATE_ARTIFACT_SCHEMA",
+          "GATE_RECEIPT_SCHEMA",
+          "REFUSAL_TOUCHED_OUTSIDE_OWNED",
+          "REFUSAL_PROTECTED_FILE_PATCHED",
+          "REFUSAL_CODE_CHANGE_REQUEST_INVALID",
+          "REFUSAL_RUN_ROOT_BINDING_MISMATCH",
+          "REFUSAL_PATCH_NOT_BOUND",
+          "REFUSAL_EXPECTED_TASK_DIGEST_MISMATCH",
+          "REFUSAL_EXPECTED_RUN_ROOT_DIGEST_MISMATCH",
+          "PATH_MANIFEST_DOMAIN",
+          "NATIVE_TASK_PACKET_DOMAIN",
+          "RUN_ROOT_CHAIN_DOMAIN",
+          "NATIVE_GATE_IDS",
+          "MAX_CODE_CHANGE_PATHS",
+          "MAX_CANDIDATE_BUDGET",
+          "MAX_OPERATION_BUDGET",
+          "MAX_CODE_CHANGE_ID_LENGTH",
+          "CodeChangeProposalPayloadV1",
+          "CandidateArtifactV1",
+          "CodeChangePatchArtifactV1",
+          "GateReceiptV1",
+          "CodeChangeRunRootV1",
+          "path_manifest_root",
+          "native_task_packet_digest",
+          "derive_run_root_digest"
+        ]
+      },
+      "sha256": "a60b4b07d9d55791cb8c9ce2c7bada6791e9c1b9c10ee63a36b6020a9da024a0"
+    }
+  ],
+  "current_contract": "a60b4b07d9d55791cb8c9ce2c7bada6791e9c1b9c10ee63a36b6020a9da024a0",
+  "current_scoring": "4de8af3b6d641b55465469f969256a151e20bca398f960b45ddee7d19ba27feb",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1655,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/code_change.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/code_change.rs\",\n    \"sha256\": \"ce8c354add2fbc4656b6296279a7fa1872c901af50ffaedd212136e5c42bb9fc\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=20, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/code_change.rs\",\n      \"sha256\": \"ce8c354add2fbc4656b6296279a7fa1872c901af50ffaedd212136e5c42bb9fc\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=327, methods=16, public_symbols=30).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 20,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 327,\n    \"max_nesting\": 2,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/code_change.rs",
+          "sha256": "ce8c354add2fbc4656b6296279a7fa1872c901af50ffaedd212136e5c42bb9fc"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=20, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/symbol_host_runtime/src/code_change.rs",
+            "sha256": "ce8c354add2fbc4656b6296279a7fa1872c901af50ffaedd212136e5c42bb9fc"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=327, methods=16, public_symbols=30).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 20,
+          "file_max_ccn": 8,
+          "file_nloc": 327,
+          "max_nesting": 2,
+          "own_tests": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "4de8af3b6d641b55465469f969256a151e20bca398f960b45ddee7d19ba27feb"
+    }
+  ]
+}

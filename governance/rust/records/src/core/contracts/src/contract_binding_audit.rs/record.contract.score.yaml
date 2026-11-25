@@ -1,0 +1,142 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/contracts/src/contract_binding_audit.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/contracts/src/contract_binding_audit.rs",
+      "sha256": "5cbb30148403c3e51e6bdb650eae0d9262406d03e709debc23292a80feda4dd2"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-contract_binding_audit.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Bounded stdin/stdout adapter for the strict static source-binding checker. It reads supplied bytes, never source paths or providers. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryRecord6311961b",
+      "BoundaryError6311961b",
+      "read_bounded",
+      "evaluate",
+      "main",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "read",
+      "rejection_consumes_only_limit_plus_one",
+      "exact_limit_and_empty_stream_are_not_size_refusals",
+      "duplicate_fields_are_not_erased_by_json_parsing",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1513,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/contract_binding_audit.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/contract_binding_audit.rs\",\n    \"sha256\": \"5cbb30148403c3e51e6bdb650eae0d9262406d03e709debc23292a80feda4dd2\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-contract_binding_audit.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Bounded stdin/stdout adapter for the strict static source-binding checker. It reads supplied bytes, never source paths or providers. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryRecord6311961b\",\n    \"BoundaryError6311961b\",\n    \"read_bounded\",\n    \"evaluate\",\n    \"main\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"read\",\n    \"rejection_consumes_only_limit_plus_one\",\n    \"exact_limit_and_empty_stream_are_not_size_refusals\",\n    \"duplicate_fields_are_not_erased_by_json_parsing\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/contract_binding_audit.rs",
+          "sha256": "5cbb30148403c3e51e6bdb650eae0d9262406d03e709debc23292a80feda4dd2"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-contract_binding_audit.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Bounded stdin/stdout adapter for the strict static source-binding checker. It reads supplied bytes, never source paths or providers. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryRecord6311961b",
+          "BoundaryError6311961b",
+          "read_bounded",
+          "evaluate",
+          "main",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "read",
+          "rejection_consumes_only_limit_plus_one",
+          "exact_limit_and_empty_stream_are_not_size_refusals",
+          "duplicate_fields_are_not_erased_by_json_parsing",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "0f71f935aeb4ada1fadb5de826a966ccd45311b4b6bf8a114323c72e9fe2c6c7"
+    }
+  ],
+  "current_contract": "0f71f935aeb4ada1fadb5de826a966ccd45311b4b6bf8a114323c72e9fe2c6c7",
+  "current_scoring": "577be097d606333bec072545842d5d3a5f52fbac3cd189b13a8f1d3a4babb80d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1490,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/contract_binding_audit.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/contract_binding_audit.rs\",\n    \"sha256\": \"5cbb30148403c3e51e6bdb650eae0d9262406d03e709debc23292a80feda4dd2\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=12, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/contracts/src/contract_binding_audit.rs\",\n      \"sha256\": \"5cbb30148403c3e51e6bdb650eae0d9262406d03e709debc23292a80feda4dd2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/contract_binding_audit.rs",
+          "sha256": "5cbb30148403c3e51e6bdb650eae0d9262406d03e709debc23292a80feda4dd2"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=12, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/contracts/src/contract_binding_audit.rs",
+            "sha256": "5cbb30148403c3e51e6bdb650eae0d9262406d03e709debc23292a80feda4dd2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "577be097d606333bec072545842d5d3a5f52fbac3cd189b13a8f1d3a4babb80d"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean",
+      "sha256": "7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:Mub6CauchyBinetMinorBound",
+    "symbols": [
+      "contract.mub6_cauchy_binet_minor_bound."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean at sha256 7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean",
+        "sha256": "7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "20c2af05d086b23d0f92c6ee1ef3f5daffd91fcd4502fbaea1dece7055fbd06c",
+      "bytes": 1076,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/mub6_cauchy_binet_minor_bound.lean",
+          "sha256": "7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/solution/mub6_cauchy_binet_minor_bound",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.mub6_cauchy_binet_minor_bound.«MUB.MinorChart.exists_minor_norm_ge»",
+          "contract.mub6_cauchy_binet_minor_bound.«MUB.MinorChart.inverse_entry_normSq_le»",
+          "contract.mub6_cauchy_binet_minor_bound.«MUB.MinorChart.exists_bounded_inverse_minor»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/mub6_cauchy_binet_minor_bound.lean\",\n    \"sha256\": \"7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/solution/mub6_cauchy_binet_minor_bound\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.mub6_cauchy_binet_minor_bound.«MUB.MinorChart.exists_minor_norm_ge»\",\n    \"contract.mub6_cauchy_binet_minor_bound.«MUB.MinorChart.inverse_entry_normSq_le»\",\n    \"contract.mub6_cauchy_binet_minor_bound.«MUB.MinorChart.exists_bounded_inverse_minor»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/mub6_cauchy_binet_minor_bound.lean"
+      ]
+    },
+    {
+      "sha256": "c8a69b21142aec14bcc27b946383e36c6ea23c25dfb22e4171816b7688d46400",
+      "bytes": 1194,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean",
+          "sha256": "7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:Mub6CauchyBinetMinorBound",
+        "symbols": [
+          "contract.mub6_cauchy_binet_minor_bound."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean at sha256 7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean",
+            "sha256": "7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean\",\n    \"sha256\": \"7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Solution:Mub6CauchyBinetMinorBound\",\n  \"symbols\": [\n    \"contract.mub6_cauchy_binet_minor_bound.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean at sha256 7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean\",\n      \"sha256\": \"7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean"
+      ]
+    }
+  ],
+  "current_contract": "c8a69b21142aec14bcc27b946383e36c6ea23c25dfb22e4171816b7688d46400",
+  "current_scoring": "d1057466f6bac139d034aac09a7a8f5ae7a8ee0a69dba2b4cdcb95b8b482849b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "42d0bc65f343dd1bd9ce08bd179045897a9ec4484d653d338cd91163a2128767",
+      "bytes": 1044,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/mub6_cauchy_binet_minor_bound.lean",
+          "sha256": "7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/contract/solution/mub6_cauchy_binet_minor_bound.lean",
+            "sha256": "7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 31,
+          "size_bytes": 1900,
+          "sorry_count": 0,
+          "theorem_count": 3
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/mub6_cauchy_binet_minor_bound.lean\",\n    \"sha256\": \"7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/contract/solution/mub6_cauchy_binet_minor_bound.lean\",\n      \"sha256\": \"7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 31,\n    \"size_bytes\": 1900,\n    \"sorry_count\": 0,\n    \"theorem_count\": 3\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/mub6_cauchy_binet_minor_bound.lean"
+      ]
+    },
+    {
+      "sha256": "d1057466f6bac139d034aac09a7a8f5ae7a8ee0a69dba2b4cdcb95b8b482849b",
+      "bytes": 1199,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean",
+          "sha256": "7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 31,
+          "size_bytes": 1900,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean",
+            "sha256": "7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean\",\n    \"sha256\": \"7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 31,\n    \"size_bytes\": 1900,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean\",\n      \"sha256\": \"7682ce2236fc0af08e3fc329ecbe61de5cf2ed080d7dcf5fb466fdfd11a8e3bb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/Mub6CauchyBinetMinorBound.lean"
+      ]
+    }
+  ]
+}

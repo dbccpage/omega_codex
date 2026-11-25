@@ -1,0 +1,228 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean",
+      "sha256": "8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:Der9128:Evidence:PoeOracle",
+    "symbols": [
+      "require",
+      "raw",
+      "fraction",
+      "fields",
+      "values",
+      "parseVector",
+      "main"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean at sha256 8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean",
+        "sha256": "8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96"
+      }
+    ]
+  },
+  "current_contract": "630e5f7a47f485814dc563b77d42f7ac4eaa603dd4424b6b87eff04dbcece12e",
+  "current_scoring": "d72cc87f0343cd073d8b1b133d4a706af2604ed4897198ca6772b613fa768011",
+  "contract_history": [
+    {
+      "sha256": "7f87e068b21e5da960d3add754098cfcc42ac1e851c9ab19841a75e8f361ee1d",
+      "bytes": 1296,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean",
+          "sha256": "8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:09_information:der_9128:evidence:PoeOracle",
+        "symbols": [
+          "require",
+          "raw",
+          "fraction",
+          "fields",
+          "values",
+          "parseVector",
+          "main"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean at sha256 8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean",
+            "sha256": "8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean\",\n    \"sha256\": \"8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:09_information:der_9128:evidence:PoeOracle\",\n  \"symbols\": [\n    \"require\",\n    \"raw\",\n    \"fraction\",\n    \"fields\",\n    \"values\",\n    \"parseVector\",\n    \"main\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean at sha256 8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean\",\n      \"sha256\": \"8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean"
+      ]
+    },
+    {
+      "sha256": "630e5f7a47f485814dc563b77d42f7ac4eaa603dd4424b6b87eff04dbcece12e",
+      "bytes": 1292,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean",
+          "sha256": "8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:Der9128:Evidence:PoeOracle",
+        "symbols": [
+          "require",
+          "raw",
+          "fraction",
+          "fields",
+          "values",
+          "parseVector",
+          "main"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean at sha256 8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean",
+            "sha256": "8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean\",\n    \"sha256\": \"8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N09Information:Der9128:Evidence:PoeOracle\",\n  \"symbols\": [\n    \"require\",\n    \"raw\",\n    \"fraction\",\n    \"fields\",\n    \"values\",\n    \"parseVector\",\n    \"main\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean at sha256 8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean\",\n      \"sha256\": \"8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "d31a2f9500870b676a188edd2457bd86654b71e38d757a339af2d3ccddbc011c",
+      "bytes": 1223,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean",
+          "sha256": "8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 62,
+          "size_bytes": 3026,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 7
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean",
+            "sha256": "8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean\",\n    \"sha256\": \"8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 62,\n    \"size_bytes\": 3026,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 7\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean\",\n      \"sha256\": \"8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean"
+      ]
+    },
+    {
+      "sha256": "d72cc87f0343cd073d8b1b133d4a706af2604ed4897198ca6772b613fa768011",
+      "bytes": 1221,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean",
+          "sha256": "8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 62,
+          "size_bytes": 3026,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 7
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean",
+            "sha256": "8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean\",\n    \"sha256\": \"8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 62,\n    \"size_bytes\": 3026,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 7\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean\",\n      \"sha256\": \"8e1931d935100333dfc49afacf99964f01a0d0395c8df850707c727a97076f96\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N09Information/Der9128/Evidence/PoeOracle.lean"
+      ]
+    }
+  ]
+}

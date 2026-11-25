@@ -1,0 +1,285 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean",
+      "sha256": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:N20261106AuthorizationIncompleteness:Formal:TapeControlAuthorizationModels",
+    "symbols": [
+      "TapeCell",
+      "ControlOutcome",
+      "TapeControlPresentation",
+      "haltingBlankPresentation",
+      "haltingMarkedPresentation",
+      "controlReport",
+      "ReadControl",
+      "ReadReport",
+      "readCell",
+      "readReport",
+      "SemanticAdapter",
+      "blankAcceptingAdapter",
+      "blankRejectingAdapter",
+      "contentContract",
+      "TerminalPolicy",
+      "acceptHalt",
+      "rejectAll",
+      "blank_is_a_declared_tape_cell",
+      "halting_presentations_share_control_report",
+      "read_is_syntactic_selection",
+      "unread_report_forgets_scanned_cell",
+      "same_read_token_allows_distinct_semantic_adapters",
+      "shared_halt_control_splits_content_contract",
+      "syntactic_halt_does_not_select_terminal_policy",
+      "same_halt_control_blocks_control_only_decider",
+      "unread_report_blocks_content_decider"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean at sha256 c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean",
+        "sha256": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df"
+      }
+    ]
+  },
+  "current_contract": "2d1c64a6285c56696ce25e09ed729b47e13de59b3f4f2c696e39850f6a0fe420",
+  "current_scoring": "8eaa9ea84b5cc1eace0f644b7df70cbc1e98beab36f77426e70660c0b490c292",
+  "contract_history": [
+    {
+      "sha256": "49eb6404265fc5e7bef55c1d0b8e9d1d04f12ca1e90285f00b55c0270a6b3bb9",
+      "bytes": 2277,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_control_authorization_models.lean",
+          "sha256": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:2026-11-06-authorization-incompleteness:formal:tape_control_authorization_models",
+        "symbols": [
+          "TapeCell",
+          "ControlOutcome",
+          "TapeControlPresentation",
+          "haltingBlankPresentation",
+          "haltingMarkedPresentation",
+          "controlReport",
+          "ReadControl",
+          "ReadReport",
+          "readCell",
+          "readReport",
+          "SemanticAdapter",
+          "blankAcceptingAdapter",
+          "blankRejectingAdapter",
+          "contentContract",
+          "TerminalPolicy",
+          "acceptHalt",
+          "rejectAll",
+          "blank_is_a_declared_tape_cell",
+          "halting_presentations_share_control_report",
+          "read_is_syntactic_selection",
+          "unread_report_forgets_scanned_cell",
+          "same_read_token_allows_distinct_semantic_adapters",
+          "shared_halt_control_splits_content_contract",
+          "syntactic_halt_does_not_select_terminal_policy",
+          "same_halt_control_blocks_control_only_decider",
+          "unread_report_blocks_content_decider"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_control_authorization_models.lean at sha256 c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_control_authorization_models.lean",
+            "sha256": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_control_authorization_models.lean\",\n    \"sha256\": \"c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:2026-11-06-authorization-incompleteness:formal:tape_control_authorization_models\",\n  \"symbols\": [\n    \"TapeCell\",\n    \"ControlOutcome\",\n    \"TapeControlPresentation\",\n    \"haltingBlankPresentation\",\n    \"haltingMarkedPresentation\",\n    \"controlReport\",\n    \"ReadControl\",\n    \"ReadReport\",\n    \"readCell\",\n    \"readReport\",\n    \"SemanticAdapter\",\n    \"blankAcceptingAdapter\",\n    \"blankRejectingAdapter\",\n    \"contentContract\",\n    \"TerminalPolicy\",\n    \"acceptHalt\",\n    \"rejectAll\",\n    \"blank_is_a_declared_tape_cell\",\n    \"halting_presentations_share_control_report\",\n    \"read_is_syntactic_selection\",\n    \"unread_report_forgets_scanned_cell\",\n    \"same_read_token_allows_distinct_semantic_adapters\",\n    \"shared_halt_control_splits_content_contract\",\n    \"syntactic_halt_does_not_select_terminal_policy\",\n    \"same_halt_control_blocks_control_only_decider\",\n    \"unread_report_blocks_content_decider\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_control_authorization_models.lean at sha256 c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_control_authorization_models.lean\",\n      \"sha256\": \"c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_control_authorization_models.lean"
+      ]
+    },
+    {
+      "sha256": "2d1c64a6285c56696ce25e09ed729b47e13de59b3f4f2c696e39850f6a0fe420",
+      "bytes": 2249,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean",
+          "sha256": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:N20261106AuthorizationIncompleteness:Formal:TapeControlAuthorizationModels",
+        "symbols": [
+          "TapeCell",
+          "ControlOutcome",
+          "TapeControlPresentation",
+          "haltingBlankPresentation",
+          "haltingMarkedPresentation",
+          "controlReport",
+          "ReadControl",
+          "ReadReport",
+          "readCell",
+          "readReport",
+          "SemanticAdapter",
+          "blankAcceptingAdapter",
+          "blankRejectingAdapter",
+          "contentContract",
+          "TerminalPolicy",
+          "acceptHalt",
+          "rejectAll",
+          "blank_is_a_declared_tape_cell",
+          "halting_presentations_share_control_report",
+          "read_is_syntactic_selection",
+          "unread_report_forgets_scanned_cell",
+          "same_read_token_allows_distinct_semantic_adapters",
+          "shared_halt_control_splits_content_contract",
+          "syntactic_halt_does_not_select_terminal_policy",
+          "same_halt_control_blocks_control_only_decider",
+          "unread_report_blocks_content_decider"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean at sha256 c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean",
+            "sha256": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean\",\n    \"sha256\": \"c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:N20261106AuthorizationIncompleteness:Formal:TapeControlAuthorizationModels\",\n  \"symbols\": [\n    \"TapeCell\",\n    \"ControlOutcome\",\n    \"TapeControlPresentation\",\n    \"haltingBlankPresentation\",\n    \"haltingMarkedPresentation\",\n    \"controlReport\",\n    \"ReadControl\",\n    \"ReadReport\",\n    \"readCell\",\n    \"readReport\",\n    \"SemanticAdapter\",\n    \"blankAcceptingAdapter\",\n    \"blankRejectingAdapter\",\n    \"contentContract\",\n    \"TerminalPolicy\",\n    \"acceptHalt\",\n    \"rejectAll\",\n    \"blank_is_a_declared_tape_cell\",\n    \"halting_presentations_share_control_report\",\n    \"read_is_syntactic_selection\",\n    \"unread_report_forgets_scanned_cell\",\n    \"same_read_token_allows_distinct_semantic_adapters\",\n    \"shared_halt_control_splits_content_contract\",\n    \"syntactic_halt_does_not_select_terminal_policy\",\n    \"same_halt_control_blocks_control_only_decider\",\n    \"unread_report_blocks_content_decider\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean at sha256 c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean\",\n      \"sha256\": \"c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "71c85f56afcad39751ab029546f2065892424779090fd1db7f8df0b4dd6962de",
+      "bytes": 1361,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_control_authorization_models.lean",
+          "sha256": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 196,
+          "size_bytes": 7525,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 26
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_control_authorization_models.lean",
+            "sha256": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_control_authorization_models.lean\",\n    \"sha256\": \"c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 196,\n    \"size_bytes\": 7525,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 26\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_control_authorization_models.lean\",\n      \"sha256\": \"c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/2026-11-06-authorization-incompleteness/formal/tape_control_authorization_models.lean"
+      ]
+    },
+    {
+      "sha256": "8eaa9ea84b5cc1eace0f644b7df70cbc1e98beab36f77426e70660c0b490c292",
+      "bytes": 1347,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean",
+          "sha256": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 196,
+          "size_bytes": 7525,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 26
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean",
+            "sha256": "c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean\",\n    \"sha256\": \"c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 196,\n    \"size_bytes\": 7525,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 26\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean\",\n      \"sha256\": \"c6d4e136cd5e0c8f696383518cee4657bd58e3354b07960f5525216b28af87df\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/N20261106AuthorizationIncompleteness/Formal/TapeControlAuthorizationModels.lean"
+      ]
+    }
+  ]
+}

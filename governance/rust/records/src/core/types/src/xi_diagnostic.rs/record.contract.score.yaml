@@ -1,0 +1,146 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/xi_diagnostic.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/xi_diagnostic.rs",
+      "sha256": "7c7c246c83792632d4b51f36b9636af9584879907d7f3de05a255cdfc09e7d92"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-xi_diagnostic.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "§ 12.3: Xi Diagnostic $$\\Xi = \\|\\rho(h_1^*) - \\rho(\\varphi^*)\\|_1$$ $\\Xi$ is not a new obstruction norm, not a quantum score, not an observer-independent invariant, and not a replacement for $...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AuthorityCeiling",
+      "XiDiagnostic",
+      "XiDiagnosticRef",
+      "XiDiagnosticError",
+      "new",
+      "r",
+      "verified_phi1",
+      "hashes",
+      "tie_breaker",
+      "positive_phi1",
+      "make_diagnostic",
+      "xi_diagnostic_rejects_invalid_computation",
+      "xi_diagnostic_rejects_non_finite_display_value",
+      "xi_diagnostic_rejects_out_of_range_precision",
+      "xi_diagnostic_rejects_negative_display_value",
+      "xi_diagnostic_accepts_finite_nonnegative_tie_breaker",
+      "xi_diagnostic_accepts_exact_zero_computation",
+      "xi_cannot_be_rebound_to_another_verified_phi1"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1660,
+      "original_paths": [
+        "code/rust/src/core/types/src/xi_diagnostic.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/xi_diagnostic.rs\",\n    \"sha256\": \"7c7c246c83792632d4b51f36b9636af9584879907d7f3de05a255cdfc09e7d92\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-xi_diagnostic.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"§ 12.3: Xi Diagnostic $$\\\\Xi = \\\\|\\\\rho(h_1^*) - \\\\rho(\\\\varphi^*)\\\\|_1$$ $\\\\Xi$ is not a new obstruction norm, not a quantum score, not an observer-independent invariant, and not a replacement for $...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"AuthorityCeiling\",\n    \"XiDiagnostic\",\n    \"XiDiagnosticRef\",\n    \"XiDiagnosticError\",\n    \"new\",\n    \"r\",\n    \"verified_phi1\",\n    \"hashes\",\n    \"tie_breaker\",\n    \"positive_phi1\",\n    \"make_diagnostic\",\n    \"xi_diagnostic_rejects_invalid_computation\",\n    \"xi_diagnostic_rejects_non_finite_display_value\",\n    \"xi_diagnostic_rejects_out_of_range_precision\",\n    \"xi_diagnostic_rejects_negative_display_value\",\n    \"xi_diagnostic_accepts_finite_nonnegative_tie_breaker\",\n    \"xi_diagnostic_accepts_exact_zero_computation\",\n    \"xi_cannot_be_rebound_to_another_verified_phi1\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/xi_diagnostic.rs",
+          "sha256": "7c7c246c83792632d4b51f36b9636af9584879907d7f3de05a255cdfc09e7d92"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-xi_diagnostic.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "§ 12.3: Xi Diagnostic $$\\Xi = \\|\\rho(h_1^*) - \\rho(\\varphi^*)\\|_1$$ $\\Xi$ is not a new obstruction norm, not a quantum score, not an observer-independent invariant, and not a replacement for $...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AuthorityCeiling",
+          "XiDiagnostic",
+          "XiDiagnosticRef",
+          "XiDiagnosticError",
+          "new",
+          "r",
+          "verified_phi1",
+          "hashes",
+          "tie_breaker",
+          "positive_phi1",
+          "make_diagnostic",
+          "xi_diagnostic_rejects_invalid_computation",
+          "xi_diagnostic_rejects_non_finite_display_value",
+          "xi_diagnostic_rejects_out_of_range_precision",
+          "xi_diagnostic_rejects_negative_display_value",
+          "xi_diagnostic_accepts_finite_nonnegative_tie_breaker",
+          "xi_diagnostic_accepts_exact_zero_computation",
+          "xi_cannot_be_rebound_to_another_verified_phi1"
+        ]
+      },
+      "sha256": "99052824ecd371641a501ade8fa136abfd5cdd5e0cee6dbf1654cdb647a63511"
+    }
+  ],
+  "current_contract": "99052824ecd371641a501ade8fa136abfd5cdd5e0cee6dbf1654cdb647a63511",
+  "current_scoring": "91ff3da06b96e6c112066fe9a84d7c697c8efc175166d704196cd565aaf3222b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1489,
+      "original_paths": [
+        "code/rust/src/core/types/src/xi_diagnostic.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/xi_diagnostic.rs\",\n    \"sha256\": \"7c7c246c83792632d4b51f36b9636af9584879907d7f3de05a255cdfc09e7d92\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=7 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=2, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/xi_diagnostic.rs\",\n      \"sha256\": \"7c7c246c83792632d4b51f36b9636af9584879907d7f3de05a255cdfc09e7d92\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/xi_diagnostic.rs",
+          "sha256": "7c7c246c83792632d4b51f36b9636af9584879907d7f3de05a255cdfc09e7d92"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=7 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=2, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/xi_diagnostic.rs",
+            "sha256": "7c7c246c83792632d4b51f36b9636af9584879907d7f3de05a255cdfc09e7d92"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "91ff3da06b96e6c112066fe9a84d7c697c8efc175166d704196cd565aaf3222b"
+    }
+  ]
+}

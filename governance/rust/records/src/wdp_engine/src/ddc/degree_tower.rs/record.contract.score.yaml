@@ -1,0 +1,180 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/ddc/degree_tower.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/ddc/degree_tower.rs",
+      "sha256": "6d7fe8590ed945f048e1454bdc3ba5f3ccb65b3cd8b88165c45ae5557a9177a1"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-ddc-degree_tower.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module degree_tower.rs in crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_EXHAUSTIVE_DOMAIN_DIM",
+      "MAX_SIMPLEX_DEGREE",
+      "DegreeTowerError",
+      "BinaryLinearMap",
+      "DegreeTrichotomy",
+      "DegreeDiagnostic",
+      "BinaryCochainSegment",
+      "DdaOperationKind",
+      "DetectThenRepairPacket",
+      "simplex_boundary_segment",
+      "simplex_boundary_unit_packet",
+      "fmt",
+      "from",
+      "from_rows",
+      "zero",
+      "domain_dim",
+      "codomain_dim",
+      "rows",
+      "apply",
+      "apply_unchecked",
+      "is_in_image",
+      "min_hamming_distance_to_image",
+      "new",
+      "residual_dim",
+      "diagnose",
+      "verify",
+      "hamming_weight",
+      "is_subset",
+      "combinations",
+      "visit",
+      "rejects_nonzero_boundary_of_boundary",
+      "classifies_exact_survivor_and_open",
+      "triangle_tetrahedron_and_four_simplex_packets_replay",
+      "unit_packet_runtime_ascent_reaches_structural_ceiling",
+      "exact_search_refuses_unbounded_multi_bit_enumeration"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1832,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/ddc/degree_tower.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/ddc/degree_tower.rs\",\n    \"sha256\": \"6d7fe8590ed945f048e1454bdc3ba5f3ccb65b3cd8b88165c45ae5557a9177a1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-ddc-degree_tower.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module degree_tower.rs in crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_EXHAUSTIVE_DOMAIN_DIM\",\n    \"MAX_SIMPLEX_DEGREE\",\n    \"DegreeTowerError\",\n    \"BinaryLinearMap\",\n    \"DegreeTrichotomy\",\n    \"DegreeDiagnostic\",\n    \"BinaryCochainSegment\",\n    \"DdaOperationKind\",\n    \"DetectThenRepairPacket\",\n    \"simplex_boundary_segment\",\n    \"simplex_boundary_unit_packet\",\n    \"fmt\",\n    \"from\",\n    \"from_rows\",\n    \"zero\",\n    \"domain_dim\",\n    \"codomain_dim\",\n    \"rows\",\n    \"apply\",\n    \"apply_unchecked\",\n    \"is_in_image\",\n    \"min_hamming_distance_to_image\",\n    \"new\",\n    \"residual_dim\",\n    \"diagnose\",\n    \"verify\",\n    \"hamming_weight\",\n    \"is_subset\",\n    \"combinations\",\n    \"visit\",\n    \"rejects_nonzero_boundary_of_boundary\",\n    \"classifies_exact_survivor_and_open\",\n    \"triangle_tetrahedron_and_four_simplex_packets_replay\",\n    \"unit_packet_runtime_ascent_reaches_structural_ceiling\",\n    \"exact_search_refuses_unbounded_multi_bit_enumeration\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/ddc/degree_tower.rs",
+          "sha256": "6d7fe8590ed945f048e1454bdc3ba5f3ccb65b3cd8b88165c45ae5557a9177a1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-ddc-degree_tower.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module degree_tower.rs in crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_EXHAUSTIVE_DOMAIN_DIM",
+          "MAX_SIMPLEX_DEGREE",
+          "DegreeTowerError",
+          "BinaryLinearMap",
+          "DegreeTrichotomy",
+          "DegreeDiagnostic",
+          "BinaryCochainSegment",
+          "DdaOperationKind",
+          "DetectThenRepairPacket",
+          "simplex_boundary_segment",
+          "simplex_boundary_unit_packet",
+          "fmt",
+          "from",
+          "from_rows",
+          "zero",
+          "domain_dim",
+          "codomain_dim",
+          "rows",
+          "apply",
+          "apply_unchecked",
+          "is_in_image",
+          "min_hamming_distance_to_image",
+          "new",
+          "residual_dim",
+          "diagnose",
+          "verify",
+          "hamming_weight",
+          "is_subset",
+          "combinations",
+          "visit",
+          "rejects_nonzero_boundary_of_boundary",
+          "classifies_exact_survivor_and_open",
+          "triangle_tetrahedron_and_four_simplex_packets_replay",
+          "unit_packet_runtime_ascent_reaches_structural_ceiling",
+          "exact_search_refuses_unbounded_multi_bit_enumeration"
+        ]
+      },
+      "sha256": "0dc861a4cc7112e002324a4673e15da77e272a725cda49b9abf7340eae04fe2f"
+    }
+  ],
+  "current_contract": "0dc861a4cc7112e002324a4673e15da77e272a725cda49b9abf7340eae04fe2f",
+  "current_scoring": "eea91c85b71dc8838b8adfa3b31f353267cc2e1373f1be95256ed88e1f585c85",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1484,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/ddc/degree_tower.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/ddc/degree_tower.rs\",\n    \"sha256\": \"6d7fe8590ed945f048e1454bdc3ba5f3ccb65b3cd8b88165c45ae5557a9177a1\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=26, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/ddc/degree_tower.rs\",\n      \"sha256\": \"6d7fe8590ed945f048e1454bdc3ba5f3ccb65b3cd8b88165c45ae5557a9177a1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/ddc/degree_tower.rs",
+          "sha256": "6d7fe8590ed945f048e1454bdc3ba5f3ccb65b3cd8b88165c45ae5557a9177a1"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=26, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/ddc/degree_tower.rs",
+            "sha256": "6d7fe8590ed945f048e1454bdc3ba5f3ccb65b3cd8b88165c45ae5557a9177a1"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "eea91c85b71dc8838b8adfa3b31f353267cc2e1373f1be95256ed88e1f585c85"
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/CountDerivLowerBounds.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/CountDerivLowerBounds.lean",
+      "sha256": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:CountDerivLowerBounds",
+    "symbols": [
+      "reportPortList",
+      "mem_mergePorts_left",
+      "mem_mergePorts_right",
+      "mem_mergePorts_iff",
+      "mem_removePort_iff",
+      "length_erase_of_mem",
+      "mem_erase_of_ne",
+      "nodup_subset_length",
+      "countDeriv_ports_le_peakArity",
+      "countDeriv_pow_ports_le_totalEntries",
+      "countDeriv_local",
+      "ContractionDeriv",
+      "ContractionDeriv.toCountDeriv",
+      "ContractionDeriv.ports_eq",
+      "ContractionDeriv.leaves_nodup",
+      "ContractionDeriv.elimVars",
+      "absorbedWeight",
+      "absorbedWeight_append",
+      "absorbedWeight_upd_unused",
+      "absorbedWeight_congr",
+      "marginalSum",
+      "updPort_comm",
+      "marginalSum_mul_const_left",
+      "marginalSum_congr",
+      "marginalSum_upd_unused",
+      "ContractionDeriv.port_origin",
+      "ContractionDeriv.elim_closed",
+      "ContractionDeriv.elimVars_nodup_and_disjoint",
+      "contractionDeriv_eval_eq_marginal",
+      "double_projection_guard_and_overcount_witness",
+      "shared_port_mem_ports",
+      "contraction_balanced_subtree",
+      "IsBoundaryPort",
+      "contraction_lower_bound_of_balanced_boundary",
+      "ag23TenFinReports",
+      "ag23TenFinGet",
+      "ag23InteriorSplitCheck",
+      "ag23InteriorSplitCheck_true",
+      "fin10MaskOf",
+      "testBit_fin10MaskOf",
+      "ag23Ten_interior_connected",
+      "graphPortNat",
+      "graphPortNat_injective",
+      "graphAssemblyNat",
+      "graphAssemblyNat_length",
+      "flatMap_const_get",
+      "graphAssemblyNat_get",
+      "edge_endpoints_in_block",
+      "fin_eq_of_beq",
+      "nat_beq_false",
+      "nat_beq_self",
+      "fin_beq_self",
+      "eq_false_of_not_eq_true",
+      "nodup_map_of_inj_on",
+      "filter_length_eq_finRange",
+      "graphAssembly_balanced_boundary_from_cut",
+      "liftCountDeriv",
+      "liftCountDeriv_props",
+      "chainBlockCountDeriv",
+      "mergePorts_length_le_add"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/CountDerivLowerBounds.lean at sha256 bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/CountDerivLowerBounds.lean",
+        "sha256": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26"
+      }
+    ]
+  },
+  "current_contract": "37fcd4d1ee98d65086497df711665e9bc8ef76e1b3d9bb7a67260bddc9b1647f",
+  "current_scoring": "3e537a2a276ae3a51353f0b0abae5de94bb256d738daad4d41bd9968ce731cc2",
+  "contract_history": [
+    {
+      "sha256": "d9c80458915f3fb78bf5d3d5d9d59ccc0d46dd1c92a2e604af5b6c167a3e15bb",
+      "bytes": 3672,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/CountDerivLowerBounds.lean",
+          "sha256": "251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:CountDerivLowerBounds",
+        "symbols": [
+          "reportPortList",
+          "mem_mergePorts_left",
+          "mem_mergePorts_right",
+          "mem_mergePorts_iff",
+          "mem_removePort_iff",
+          "length_erase_of_mem",
+          "mem_erase_of_ne",
+          "nodup_subset_length",
+          "countDeriv_ports_le_peakArity",
+          "countDeriv_pow_ports_le_totalEntries",
+          "countDeriv_local",
+          "ContractionDeriv",
+          "ContractionDeriv.toCountDeriv",
+          "ContractionDeriv.leaves_nodup",
+          "shared_port_mem_ports",
+          "contraction_balanced_subtree",
+          "IsBoundaryPort",
+          "contraction_lower_bound_of_balanced_boundary",
+          "ag23TenFinReports",
+          "ag23TenFinGet",
+          "ag23InteriorSplitCheck",
+          "ag23InteriorSplitCheck_true",
+          "fin10MaskOf",
+          "testBit_fin10MaskOf",
+          "ag23Ten_interior_connected",
+          "graphPortNat",
+          "graphPortNat_injective",
+          "graphAssemblyNat",
+          "graphAssemblyNat_length",
+          "flatMap_const_get",
+          "graphAssemblyNat_get",
+          "edge_endpoints_in_block",
+          "fin_eq_of_beq",
+          "nat_beq_false",
+          "nat_beq_self",
+          "fin_beq_self",
+          "eq_false_of_not_eq_true",
+          "nodup_map_of_inj_on",
+          "filter_length_eq_finRange",
+          "graphAssembly_balanced_boundary_from_cut",
+          "liftCountDeriv",
+          "liftCountDeriv_props",
+          "chainBlockCountDeriv",
+          "mergePorts_length_le_add",
+          "removePort_length_le",
+          "ports_subset_nine",
+          "mergePorts_nodup",
+          "removePort_nodup",
+          "countDeriv_ports_nodup_of_uniform",
+          "chainBlockReports_uniform",
+          "maxEntries9",
+          "chainBlockCountDeriv_peak_le_9",
+          "updPort_ne",
+          "updPort_eq",
+          "chainBlockCountDeriv_eval",
+          "chainCountDeriv",
+          "chain_countDeriv_bounded_arity",
+          "finSum",
+          "finSum_congr",
+          "finSum_zero",
+          "finSum_add",
+          "finSum_mul_left",
+          "finSum_mul_right",
+          "finSum_swap",
+          "finSum_delta",
+          "HasFactorRank",
+          "div_lt_of_lt_mul_right",
+          "lt_of_mul_zero_absurd",
+          "finSum_prod_index",
+          "hasFactorRank_mul",
+          "hasFactorRank_project_left",
+          "hasFactorRank_project_right",
+          "findNonzeroFin",
+          "findNonzeroFin_some",
+          "findNonzeroFin_none",
+          "skipIdx",
+          "skipIdx_ne",
+          "finSum_extract",
+          "int_linear_dep_of_lt",
+          "identity_factor_rank_ge",
+          "bitsOfFin",
+          "finOfBits",
+          "bitsOfFin_finOfBits",
+          "bitsOfFin_injective",
+          "eqAssign",
+          "eqAssign_eq_true_iff",
+          "parallel_eq_factor_rank_ge_two_pow",
+          "dedupNat",
+          "mem_dedupNat_iff",
+          "dedupNat_nodup",
+          "findIdxNat",
+          "findIdxNat_get_of_nodup",
+          "splitAssign",
+          "countDeriv_factorRank_le_left",
+          "countDeriv_factorRank_le_right",
+          "parallel_eq_countDeriv_ports_ge"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/CountDerivLowerBounds.lean at sha256 251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/CountDerivLowerBounds.lean",
+            "sha256": "251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/CountDerivLowerBounds.lean\",\n    \"sha256\": \"251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:CountDerivLowerBounds\",\n  \"symbols\": [\n    \"reportPortList\",\n    \"mem_mergePorts_left\",\n    \"mem_mergePorts_right\",\n    \"mem_mergePorts_iff\",\n    \"mem_removePort_iff\",\n    \"length_erase_of_mem\",\n    \"mem_erase_of_ne\",\n    \"nodup_subset_length\",\n    \"countDeriv_ports_le_peakArity\",\n    \"countDeriv_pow_ports_le_totalEntries\",\n    \"countDeriv_local\",\n    \"ContractionDeriv\",\n    \"ContractionDeriv.toCountDeriv\",\n    \"ContractionDeriv.leaves_nodup\",\n    \"shared_port_mem_ports\",\n    \"contraction_balanced_subtree\",\n    \"IsBoundaryPort\",\n    \"contraction_lower_bound_of_balanced_boundary\",\n    \"ag23TenFinReports\",\n    \"ag23TenFinGet\",\n    \"ag23InteriorSplitCheck\",\n    \"ag23InteriorSplitCheck_true\",\n    \"fin10MaskOf\",\n    \"testBit_fin10MaskOf\",\n    \"ag23Ten_interior_connected\",\n    \"graphPortNat\",\n    \"graphPortNat_injective\",\n    \"graphAssemblyNat\",\n    \"graphAssemblyNat_length\",\n    \"flatMap_const_get\",\n    \"graphAssemblyNat_get\",\n    \"edge_endpoints_in_block\",\n    \"fin_eq_of_beq\",\n    \"nat_beq_false\",\n    \"nat_beq_self\",\n    \"fin_beq_self\",\n    \"eq_false_of_not_eq_true\",\n    \"nodup_map_of_inj_on\",\n    \"filter_length_eq_finRange\",\n    \"graphAssembly_balanced_boundary_from_cut\",\n    \"liftCountDeriv\",\n    \"liftCountDeriv_props\",\n    \"chainBlockCountDeriv\",\n    \"mergePorts_length_le_add\",\n    \"removePort_length_le\",\n    \"ports_subset_nine\",\n    \"mergePorts_nodup\",\n    \"removePort_nodup\",\n    \"countDeriv_ports_nodup_of_uniform\",\n    \"chainBlockReports_uniform\",\n    \"maxEntries9\",\n    \"chainBlockCountDeriv_peak_le_9\",\n    \"updPort_ne\",\n    \"updPort_eq\",\n    \"chainBlockCountDeriv_eval\",\n    \"chainCountDeriv\",\n    \"chain_countDeriv_bounded_arity\",\n    \"finSum\",\n    \"finSum_congr\",\n    \"finSum_zero\",\n    \"finSum_add\",\n    \"finSum_mul_left\",\n    \"finSum_mul_right\",\n    \"finSum_swap\",\n    \"finSum_delta\",\n    \"HasFactorRank\",\n    \"div_lt_of_lt_mul_right\",\n    \"lt_of_mul_zero_absurd\",\n    \"finSum_prod_index\",\n    \"hasFactorRank_mul\",\n    \"hasFactorRank_project_left\",\n    \"hasFactorRank_project_right\",\n    \"findNonzeroFin\",\n    \"findNonzeroFin_some\",\n    \"findNonzeroFin_none\",\n    \"skipIdx\",\n    \"skipIdx_ne\",\n    \"finSum_extract\",\n    \"int_linear_dep_of_lt\",\n    \"identity_factor_rank_ge\",\n    \"bitsOfFin\",\n    \"finOfBits\",\n    \"bitsOfFin_finOfBits\",\n    \"bitsOfFin_injective\",\n    \"eqAssign\",\n    \"eqAssign_eq_true_iff\",\n    \"parallel_eq_factor_rank_ge_two_pow\",\n    \"dedupNat\",\n    \"mem_dedupNat_iff\",\n    \"dedupNat_nodup\",\n    \"findIdxNat\",\n    \"findIdxNat_get_of_nodup\",\n    \"splitAssign\",\n    \"countDeriv_factorRank_le_left\",\n    \"countDeriv_factorRank_le_right\",\n    \"parallel_eq_countDeriv_ports_ge\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/CountDerivLowerBounds.lean at sha256 251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/CountDerivLowerBounds.lean\",\n      \"sha256\": \"251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/CountDerivLowerBounds.lean"
+      ]
+    },
+    {
+      "sha256": "37fcd4d1ee98d65086497df711665e9bc8ef76e1b3d9bb7a67260bddc9b1647f",
+      "bytes": 2870,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/CountDerivLowerBounds.lean",
+          "sha256": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:CountDerivLowerBounds",
+        "symbols": [
+          "reportPortList",
+          "mem_mergePorts_left",
+          "mem_mergePorts_right",
+          "mem_mergePorts_iff",
+          "mem_removePort_iff",
+          "length_erase_of_mem",
+          "mem_erase_of_ne",
+          "nodup_subset_length",
+          "countDeriv_ports_le_peakArity",
+          "countDeriv_pow_ports_le_totalEntries",
+          "countDeriv_local",
+          "ContractionDeriv",
+          "ContractionDeriv.toCountDeriv",
+          "ContractionDeriv.ports_eq",
+          "ContractionDeriv.leaves_nodup",
+          "ContractionDeriv.elimVars",
+          "absorbedWeight",
+          "absorbedWeight_append",
+          "absorbedWeight_upd_unused",
+          "absorbedWeight_congr",
+          "marginalSum",
+          "updPort_comm",
+          "marginalSum_mul_const_left",
+          "marginalSum_congr",
+          "marginalSum_upd_unused",
+          "ContractionDeriv.port_origin",
+          "ContractionDeriv.elim_closed",
+          "ContractionDeriv.elimVars_nodup_and_disjoint",
+          "contractionDeriv_eval_eq_marginal",
+          "double_projection_guard_and_overcount_witness",
+          "shared_port_mem_ports",
+          "contraction_balanced_subtree",
+          "IsBoundaryPort",
+          "contraction_lower_bound_of_balanced_boundary",
+          "ag23TenFinReports",
+          "ag23TenFinGet",
+          "ag23InteriorSplitCheck",
+          "ag23InteriorSplitCheck_true",
+          "fin10MaskOf",
+          "testBit_fin10MaskOf",
+          "ag23Ten_interior_connected",
+          "graphPortNat",
+          "graphPortNat_injective",
+          "graphAssemblyNat",
+          "graphAssemblyNat_length",
+          "flatMap_const_get",
+          "graphAssemblyNat_get",
+          "edge_endpoints_in_block",
+          "fin_eq_of_beq",
+          "nat_beq_false",
+          "nat_beq_self",
+          "fin_beq_self",
+          "eq_false_of_not_eq_true",
+          "nodup_map_of_inj_on",
+          "filter_length_eq_finRange",
+          "graphAssembly_balanced_boundary_from_cut",
+          "liftCountDeriv",
+          "liftCountDeriv_props",
+          "chainBlockCountDeriv",
+          "mergePorts_length_le_add"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/CountDerivLowerBounds.lean at sha256 bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/CountDerivLowerBounds.lean",
+            "sha256": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/CountDerivLowerBounds.lean\",\n    \"sha256\": \"bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:CountDerivLowerBounds\",\n  \"symbols\": [\n    \"reportPortList\",\n    \"mem_mergePorts_left\",\n    \"mem_mergePorts_right\",\n    \"mem_mergePorts_iff\",\n    \"mem_removePort_iff\",\n    \"length_erase_of_mem\",\n    \"mem_erase_of_ne\",\n    \"nodup_subset_length\",\n    \"countDeriv_ports_le_peakArity\",\n    \"countDeriv_pow_ports_le_totalEntries\",\n    \"countDeriv_local\",\n    \"ContractionDeriv\",\n    \"ContractionDeriv.toCountDeriv\",\n    \"ContractionDeriv.ports_eq\",\n    \"ContractionDeriv.leaves_nodup\",\n    \"ContractionDeriv.elimVars\",\n    \"absorbedWeight\",\n    \"absorbedWeight_append\",\n    \"absorbedWeight_upd_unused\",\n    \"absorbedWeight_congr\",\n    \"marginalSum\",\n    \"updPort_comm\",\n    \"marginalSum_mul_const_left\",\n    \"marginalSum_congr\",\n    \"marginalSum_upd_unused\",\n    \"ContractionDeriv.port_origin\",\n    \"ContractionDeriv.elim_closed\",\n    \"ContractionDeriv.elimVars_nodup_and_disjoint\",\n    \"contractionDeriv_eval_eq_marginal\",\n    \"double_projection_guard_and_overcount_witness\",\n    \"shared_port_mem_ports\",\n    \"contraction_balanced_subtree\",\n    \"IsBoundaryPort\",\n    \"contraction_lower_bound_of_balanced_boundary\",\n    \"ag23TenFinReports\",\n    \"ag23TenFinGet\",\n    \"ag23InteriorSplitCheck\",\n    \"ag23InteriorSplitCheck_true\",\n    \"fin10MaskOf\",\n    \"testBit_fin10MaskOf\",\n    \"ag23Ten_interior_connected\",\n    \"graphPortNat\",\n    \"graphPortNat_injective\",\n    \"graphAssemblyNat\",\n    \"graphAssemblyNat_length\",\n    \"flatMap_const_get\",\n    \"graphAssemblyNat_get\",\n    \"edge_endpoints_in_block\",\n    \"fin_eq_of_beq\",\n    \"nat_beq_false\",\n    \"nat_beq_self\",\n    \"fin_beq_self\",\n    \"eq_false_of_not_eq_true\",\n    \"nodup_map_of_inj_on\",\n    \"filter_length_eq_finRange\",\n    \"graphAssembly_balanced_boundary_from_cut\",\n    \"liftCountDeriv\",\n    \"liftCountDeriv_props\",\n    \"chainBlockCountDeriv\",\n    \"mergePorts_length_le_add\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/CountDerivLowerBounds.lean at sha256 bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/CountDerivLowerBounds.lean\",\n      \"sha256\": \"bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/CountDerivLowerBounds.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "0cf9304dd4982957f813ccffbc4da484cd00be360542fbd2514dc557de0438ba",
+      "bytes": 1175,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/CountDerivLowerBounds.lean",
+          "sha256": "251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 2382,
+          "size_bytes": 119948,
+          "theorem_count": 72,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 96
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/CountDerivLowerBounds.lean",
+            "sha256": "251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/CountDerivLowerBounds.lean\",\n    \"sha256\": \"251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 2382,\n    \"size_bytes\": 119948,\n    \"theorem_count\": 72,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 96\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/CountDerivLowerBounds.lean\",\n      \"sha256\": \"251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/CountDerivLowerBounds.lean"
+      ]
+    },
+    {
+      "sha256": "3e537a2a276ae3a51353f0b0abae5de94bb256d738daad4d41bd9968ce731cc2",
+      "bytes": 1176,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/CountDerivLowerBounds.lean",
+          "sha256": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 2868,
+          "size_bytes": 144055,
+          "theorem_count": 97,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 127
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/CountDerivLowerBounds.lean",
+            "sha256": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/CountDerivLowerBounds.lean\",\n    \"sha256\": \"bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 2868,\n    \"size_bytes\": 144055,\n    \"theorem_count\": 97,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 127\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/CountDerivLowerBounds.lean\",\n      \"sha256\": \"bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/CountDerivLowerBounds.lean"
+      ]
+    }
+  ]
+}

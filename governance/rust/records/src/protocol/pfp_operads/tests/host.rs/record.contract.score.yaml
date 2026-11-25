@@ -1,0 +1,159 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/host.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/host.rs",
+      "sha256": "4080c688acbb2e25aab55186d2eea2f2a31b76e2c82ac45035cacf6b107ede98"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-host.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The host entry points and the `pfp_operad` command: typed requests in, one typed outcome out. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sum_request",
+      "codes",
+      "dispositions",
+      "a_candidate_with_a_body_and_a_passing_host_check_is_verified",
+      "a_wrong_answer_or_a_colour_outside_the_canon_is_refused",
+      "ids_letters_and_references_are_checked",
+      "requests_are_closed_and_typed",
+      "laws_request",
+      "the_law_battery_runs_from_a_request",
+      "failure_record",
+      "status",
+      "respond_reports_pass_fail_and_refused",
+      "the_ledger_is_reachable_through_respond",
+      "scratch",
+      "run",
+      "the_command_exits_0_1_or_2_and_prints_one_outcome",
+      "the_command_appends_only_lawful_records_to_the_ledger_file",
+      "defaults_are_planar_and_the_declared_cost_is_used",
+      "neither_copy_of_a_duplicated_operation_stays_typed",
+      "the_shipped_examples_pass",
+      "stored_turn",
+      "stored_turns_and_loaded_seeds_are_reachable_through_respond",
+      "the_command_reads_stored_turns_and_loads_seeds_from_a_ledger_file"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1909,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/host.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/host.rs\",\n    \"sha256\": \"4080c688acbb2e25aab55186d2eea2f2a31b76e2c82ac45035cacf6b107ede98\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-host.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The host entry points and the `pfp_operad` command: typed requests in, one typed outcome out. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sum_request\",\n    \"codes\",\n    \"dispositions\",\n    \"a_candidate_with_a_body_and_a_passing_host_check_is_verified\",\n    \"a_wrong_answer_or_a_colour_outside_the_canon_is_refused\",\n    \"ids_letters_and_references_are_checked\",\n    \"requests_are_closed_and_typed\",\n    \"laws_request\",\n    \"the_law_battery_runs_from_a_request\",\n    \"failure_record\",\n    \"status\",\n    \"respond_reports_pass_fail_and_refused\",\n    \"the_ledger_is_reachable_through_respond\",\n    \"scratch\",\n    \"run\",\n    \"the_command_exits_0_1_or_2_and_prints_one_outcome\",\n    \"the_command_appends_only_lawful_records_to_the_ledger_file\",\n    \"defaults_are_planar_and_the_declared_cost_is_used\",\n    \"neither_copy_of_a_duplicated_operation_stays_typed\",\n    \"the_shipped_examples_pass\",\n    \"stored_turn\",\n    \"stored_turns_and_loaded_seeds_are_reachable_through_respond\",\n    \"the_command_reads_stored_turns_and_loads_seeds_from_a_ledger_file\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/host.rs",
+          "sha256": "4080c688acbb2e25aab55186d2eea2f2a31b76e2c82ac45035cacf6b107ede98"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-host.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The host entry points and the `pfp_operad` command: typed requests in, one typed outcome out. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sum_request",
+          "codes",
+          "dispositions",
+          "a_candidate_with_a_body_and_a_passing_host_check_is_verified",
+          "a_wrong_answer_or_a_colour_outside_the_canon_is_refused",
+          "ids_letters_and_references_are_checked",
+          "requests_are_closed_and_typed",
+          "laws_request",
+          "the_law_battery_runs_from_a_request",
+          "failure_record",
+          "status",
+          "respond_reports_pass_fail_and_refused",
+          "the_ledger_is_reachable_through_respond",
+          "scratch",
+          "run",
+          "the_command_exits_0_1_or_2_and_prints_one_outcome",
+          "the_command_appends_only_lawful_records_to_the_ledger_file",
+          "defaults_are_planar_and_the_declared_cost_is_used",
+          "neither_copy_of_a_duplicated_operation_stays_typed",
+          "the_shipped_examples_pass",
+          "stored_turn",
+          "stored_turns_and_loaded_seeds_are_reachable_through_respond",
+          "the_command_reads_stored_turns_and_loads_seeds_from_a_ledger_file"
+        ]
+      },
+      "sha256": "ccd4f644a8eba10341a2cf27187873e999c77dc9393c9c71d5072126e4c802ea"
+    }
+  ],
+  "current_contract": "ccd4f644a8eba10341a2cf27187873e999c77dc9393c9c71d5072126e4c802ea",
+  "current_scoring": "2c10f1cc762cb878d58f7a47e9b88667cf56782fd1548f5c419011ea73c5f175",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/host.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/host.rs\",\n    \"sha256\": \"4080c688acbb2e25aab55186d2eea2f2a31b76e2c82ac45035cacf6b107ede98\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=14 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=1, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/host.rs\",\n      \"sha256\": \"4080c688acbb2e25aab55186d2eea2f2a31b76e2c82ac45035cacf6b107ede98\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/host.rs",
+          "sha256": "4080c688acbb2e25aab55186d2eea2f2a31b76e2c82ac45035cacf6b107ede98"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=14 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=1, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/host.rs",
+            "sha256": "4080c688acbb2e25aab55186d2eea2f2a31b76e2c82ac45035cacf6b107ede98"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "2c10f1cc762cb878d58f7a47e9b88667cf56782fd1548f5c419011ea73c5f175"
+    }
+  ]
+}

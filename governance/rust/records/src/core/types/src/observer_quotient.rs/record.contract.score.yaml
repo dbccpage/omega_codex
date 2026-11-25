@@ -1,0 +1,150 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/observer_quotient.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/observer_quotient.rs",
+      "sha256": "6cb0749a3934a5e03b1318b5d064ea08dabcc02551de2cd6a701d9a4cf98eb0e"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-observer_quotient.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "§ 5: Observer Quotient $Q^1_{\\mathcal{O}}$ The observer-visible quotient is $Q^1_{\\mathcal{O}} = Q^1 / \\sim_{\\mathcal{O}}$ where $\\sim_{\\mathcal{O}}$ is the observer-induced equivalence relation.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ObserverQuotientError",
+      "ObserverQuotient",
+      "ReadoutLengthMismatch",
+      "HiddenSeparation",
+      "hidden_separation",
+      "pair_observer",
+      "new",
+      "try_new_with_observer",
+      "get_valid_inputs",
+      "test_observer_quotient_requires_observer_map_hash",
+      "test_observer_quotient_visible_dim_cannot_exceed_source_dim",
+      "test_observer_quotient_requires_equivalence_relation_hash",
+      "test_observer_quotient_carrier_matches_source_quotient",
+      "test_observer_quotient_rejects_empty_observer_ref",
+      "test_observer_quotient_requires_source_quotient_hash",
+      "test_observer_quotient_requires_carrier_hash",
+      "test_observer_quotient_requires_replay_hash",
+      "verified_observer",
+      "test_observer_quotient_try_new_with_observer_rejects_zero_replay",
+      "hidden_readouts_and_product_observers_replay_their_separations"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1939,
+      "original_paths": [
+        "code/rust/src/core/types/src/observer_quotient.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/observer_quotient.rs\",\n    \"sha256\": \"6cb0749a3934a5e03b1318b5d064ea08dabcc02551de2cd6a701d9a4cf98eb0e\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-observer_quotient.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"§ 5: Observer Quotient $Q^1_{\\\\mathcal{O}}$ The observer-visible quotient is $Q^1_{\\\\mathcal{O}} = Q^1 / \\\\sim_{\\\\mathcal{O}}$ where $\\\\sim_{\\\\mathcal{O}}$ is the observer-induced equivalence relation.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ObserverQuotientError\",\n    \"ObserverQuotient\",\n    \"ReadoutLengthMismatch\",\n    \"HiddenSeparation\",\n    \"hidden_separation\",\n    \"pair_observer\",\n    \"new\",\n    \"try_new_with_observer\",\n    \"get_valid_inputs\",\n    \"test_observer_quotient_requires_observer_map_hash\",\n    \"test_observer_quotient_visible_dim_cannot_exceed_source_dim\",\n    \"test_observer_quotient_requires_equivalence_relation_hash\",\n    \"test_observer_quotient_carrier_matches_source_quotient\",\n    \"test_observer_quotient_rejects_empty_observer_ref\",\n    \"test_observer_quotient_requires_source_quotient_hash\",\n    \"test_observer_quotient_requires_carrier_hash\",\n    \"test_observer_quotient_requires_replay_hash\",\n    \"verified_observer\",\n    \"test_observer_quotient_try_new_with_observer_rejects_zero_replay\",\n    \"hidden_readouts_and_product_observers_replay_their_separations\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/observer_quotient.rs",
+          "sha256": "6cb0749a3934a5e03b1318b5d064ea08dabcc02551de2cd6a701d9a4cf98eb0e"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-observer_quotient.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "§ 5: Observer Quotient $Q^1_{\\mathcal{O}}$ The observer-visible quotient is $Q^1_{\\mathcal{O}} = Q^1 / \\sim_{\\mathcal{O}}$ where $\\sim_{\\mathcal{O}}$ is the observer-induced equivalence relation.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ObserverQuotientError",
+          "ObserverQuotient",
+          "ReadoutLengthMismatch",
+          "HiddenSeparation",
+          "hidden_separation",
+          "pair_observer",
+          "new",
+          "try_new_with_observer",
+          "get_valid_inputs",
+          "test_observer_quotient_requires_observer_map_hash",
+          "test_observer_quotient_visible_dim_cannot_exceed_source_dim",
+          "test_observer_quotient_requires_equivalence_relation_hash",
+          "test_observer_quotient_carrier_matches_source_quotient",
+          "test_observer_quotient_rejects_empty_observer_ref",
+          "test_observer_quotient_requires_source_quotient_hash",
+          "test_observer_quotient_requires_carrier_hash",
+          "test_observer_quotient_requires_replay_hash",
+          "verified_observer",
+          "test_observer_quotient_try_new_with_observer_rejects_zero_replay",
+          "hidden_readouts_and_product_observers_replay_their_separations"
+        ]
+      },
+      "sha256": "d4aabae5647e05aa3f5342d04e3f5e6d4f80ab1315f0abb4d72c59b5747abe3c"
+    }
+  ],
+  "current_contract": "d4aabae5647e05aa3f5342d04e3f5e6d4f80ab1315f0abb4d72c59b5747abe3c",
+  "current_scoring": "a70e19749f77b1b8bd9a7dcede372f1d1b24f60350b7386ceaf8d8c41d291493",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1499,
+      "original_paths": [
+        "code/rust/src/core/types/src/observer_quotient.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/observer_quotient.rs\",\n    \"sha256\": \"6cb0749a3934a5e03b1318b5d064ea08dabcc02551de2cd6a701d9a4cf98eb0e\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=17, max_nesting=3 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/observer_quotient.rs\",\n      \"sha256\": \"6cb0749a3934a5e03b1318b5d064ea08dabcc02551de2cd6a701d9a4cf98eb0e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/observer_quotient.rs",
+          "sha256": "6cb0749a3934a5e03b1318b5d064ea08dabcc02551de2cd6a701d9a4cf98eb0e"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=17, max_nesting=3 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/observer_quotient.rs",
+            "sha256": "6cb0749a3934a5e03b1318b5d064ea08dabcc02551de2cd6a701d9a4cf98eb0e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "a70e19749f77b1b8bd9a7dcede372f1d1b24f60350b7386ceaf8d8c41d291493"
+    }
+  ]
+}

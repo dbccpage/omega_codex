@@ -1,0 +1,248 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/Regime4Uncollapse.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/Regime4Uncollapse.lean",
+      "sha256": "d7ac6ed13af7859ad70003998228576097074911882716baf75bcb54c92e8def"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/Regime4Uncollapse.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/Regime4Uncollapse.lean",
+        "sha256": "d7ac6ed13af7859ad70003998228576097074911882716baf75bcb54c92e8def"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/Regime4Uncollapse.lean (771 lines, 39281 bytes): 49 theorems/lemmas, 14 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "names",
+      "Wf4",
+      "collapsed4_self",
+      "applyDelta4_nil",
+      "applyDelta4_cons",
+      "mem_plug4_args",
+      "hole_reflects4",
+      "plug4_inj_datum",
+      "slotsOk_of_derivable",
+      "applyItem4_newDatum_eq",
+      "applyItem4_newForm_eq",
+      "applyItem4_newInst_eq",
+      "wf4_applyItem4",
+      "wf4_applyDelta4",
+      "collapsed4_newDatum",
+      "collapsed4_newInst_unmentioned",
+      "uncollapse_item_only_by_mention",
+      "uncollapse_delta_only_by_mention",
+      "uncollapse_item_only_by_new_mention",
+      "holeAt4",
+      "holeAt4_plug",
+      "holeAt4_has_hole",
+      "newInst_mention_separates",
+      "uncollapse_item_iff_new_mention",
+      "one_instance_separates_iff_mentions",
+      "ctx_unary4",
+      "ctx_binary4",
+      "slotOk4_one",
+      "rangeBad",
+      "formBad",
+      "wf_range_clause_needed",
+      "wf_form_clause_needed",
+      "bothMarked",
+      "unmarked",
+      "mention_not_sufficient",
+      "delta_mentions_not_sufficient",
+      "iff_needs_distinct_pair",
+      "one_instance_fixture_separates",
+      "U0both4",
+      "U0new4",
+      "recollapse_by_instance",
+      "not_validResponse4_of_collapsed_req",
+      "not_validResponse4_of_collapsed_target",
+      "recollapse_not_validResponse4",
+      "recollapse_breaks_requirement",
+      "collapsed4_unadmitted_pair",
+      "separable4_unadmitted_audit",
+      "collapsedIn4",
+      "collapsedIn4_cons",
+      "family_uncollapse_iff_separates",
+      "markA",
+      "swapRen01",
+      "markB",
+      "family_index_dependence",
+      "collapsedInR4",
+      "family_index_repaired",
+      "collapsedInR4_rename_cons",
+      "genesis_delta_length",
+      "genesis_floor_two_items",
+      "genesis_valid_response_floor",
+      "genesis_two_items_attained",
+      "genesis_floor_needs_no_form",
+      "genesis_floor_needs_no_instance"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2781,
+      "original_paths": [
+        "lean4/WitnessedDifference/Regime4Uncollapse.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/Regime4Uncollapse.lean\",\n    \"sha256\": \"d7ac6ed13af7859ad70003998228576097074911882716baf75bcb54c92e8def\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/Regime4Uncollapse.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/Regime4Uncollapse.lean\",\n      \"sha256\": \"d7ac6ed13af7859ad70003998228576097074911882716baf75bcb54c92e8def\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/Regime4Uncollapse.lean (771 lines, 39281 bytes): 49 theorems/lemmas, 14 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"names\",\n    \"Wf4\",\n    \"collapsed4_self\",\n    \"applyDelta4_nil\",\n    \"applyDelta4_cons\",\n    \"mem_plug4_args\",\n    \"hole_reflects4\",\n    \"plug4_inj_datum\",\n    \"slotsOk_of_derivable\",\n    \"applyItem4_newDatum_eq\",\n    \"applyItem4_newForm_eq\",\n    \"applyItem4_newInst_eq\",\n    \"wf4_applyItem4\",\n    \"wf4_applyDelta4\",\n    \"collapsed4_newDatum\",\n    \"collapsed4_newInst_unmentioned\",\n    \"uncollapse_item_only_by_mention\",\n    \"uncollapse_delta_only_by_mention\",\n    \"uncollapse_item_only_by_new_mention\",\n    \"holeAt4\",\n    \"holeAt4_plug\",\n    \"holeAt4_has_hole\",\n    \"newInst_mention_separates\",\n    \"uncollapse_item_iff_new_mention\",\n    \"one_instance_separates_iff_mentions\",\n    \"ctx_unary4\",\n    \"ctx_binary4\",\n    \"slotOk4_one\",\n    \"rangeBad\",\n    \"formBad\",\n    \"wf_range_clause_needed\",\n    \"wf_form_clause_needed\",\n    \"bothMarked\",\n    \"unmarked\",\n    \"mention_not_sufficient\",\n    \"delta_mentions_not_sufficient\",\n    \"iff_needs_distinct_pair\",\n    \"one_instance_fixture_separates\",\n    \"U0both4\",\n    \"U0new4\",\n    \"recollapse_by_instance\",\n    \"not_validResponse4_of_collapsed_req\",\n    \"not_validResponse4_of_collapsed_target\",\n    \"recollapse_not_validResponse4\",\n    \"recollapse_breaks_requirement\",\n    \"collapsed4_unadmitted_pair\",\n    \"separable4_unadmitted_audit\",\n    \"collapsedIn4\",\n    \"collapsedIn4_cons\",\n    \"family_uncollapse_iff_separates\",\n    \"markA\",\n    \"swapRen01\",\n    \"markB\",\n    \"family_index_dependence\",\n    \"collapsedInR4\",\n    \"family_index_repaired\",\n    \"collapsedInR4_rename_cons\",\n    \"genesis_delta_length\",\n    \"genesis_floor_two_items\",\n    \"genesis_valid_response_floor\",\n    \"genesis_two_items_attained\",\n    \"genesis_floor_needs_no_form\",\n    \"genesis_floor_needs_no_instance\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/Regime4Uncollapse.lean",
+          "sha256": "d7ac6ed13af7859ad70003998228576097074911882716baf75bcb54c92e8def"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/Regime4Uncollapse.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/Regime4Uncollapse.lean",
+            "sha256": "d7ac6ed13af7859ad70003998228576097074911882716baf75bcb54c92e8def"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/Regime4Uncollapse.lean (771 lines, 39281 bytes): 49 theorems/lemmas, 14 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "names",
+          "Wf4",
+          "collapsed4_self",
+          "applyDelta4_nil",
+          "applyDelta4_cons",
+          "mem_plug4_args",
+          "hole_reflects4",
+          "plug4_inj_datum",
+          "slotsOk_of_derivable",
+          "applyItem4_newDatum_eq",
+          "applyItem4_newForm_eq",
+          "applyItem4_newInst_eq",
+          "wf4_applyItem4",
+          "wf4_applyDelta4",
+          "collapsed4_newDatum",
+          "collapsed4_newInst_unmentioned",
+          "uncollapse_item_only_by_mention",
+          "uncollapse_delta_only_by_mention",
+          "uncollapse_item_only_by_new_mention",
+          "holeAt4",
+          "holeAt4_plug",
+          "holeAt4_has_hole",
+          "newInst_mention_separates",
+          "uncollapse_item_iff_new_mention",
+          "one_instance_separates_iff_mentions",
+          "ctx_unary4",
+          "ctx_binary4",
+          "slotOk4_one",
+          "rangeBad",
+          "formBad",
+          "wf_range_clause_needed",
+          "wf_form_clause_needed",
+          "bothMarked",
+          "unmarked",
+          "mention_not_sufficient",
+          "delta_mentions_not_sufficient",
+          "iff_needs_distinct_pair",
+          "one_instance_fixture_separates",
+          "U0both4",
+          "U0new4",
+          "recollapse_by_instance",
+          "not_validResponse4_of_collapsed_req",
+          "not_validResponse4_of_collapsed_target",
+          "recollapse_not_validResponse4",
+          "recollapse_breaks_requirement",
+          "collapsed4_unadmitted_pair",
+          "separable4_unadmitted_audit",
+          "collapsedIn4",
+          "collapsedIn4_cons",
+          "family_uncollapse_iff_separates",
+          "markA",
+          "swapRen01",
+          "markB",
+          "family_index_dependence",
+          "collapsedInR4",
+          "family_index_repaired",
+          "collapsedInR4_rename_cons",
+          "genesis_delta_length",
+          "genesis_floor_two_items",
+          "genesis_valid_response_floor",
+          "genesis_two_items_attained",
+          "genesis_floor_needs_no_form",
+          "genesis_floor_needs_no_instance"
+        ]
+      },
+      "sha256": "012763c52da18a0e615ab9c9fea090db35b67c5f0a8c78b8548796589496f00f"
+    }
+  ],
+  "current_contract": "012763c52da18a0e615ab9c9fea090db35b67c5f0a8c78b8548796589496f00f",
+  "current_scoring": "4e7088837a1f93828380542bc42a10f04fa52de320757e9ce6a228b9cca742ef",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1036,
+      "original_paths": [
+        "lean4/WitnessedDifference/Regime4Uncollapse.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/Regime4Uncollapse.lean\",\n    \"sha256\": \"d7ac6ed13af7859ad70003998228576097074911882716baf75bcb54c92e8def\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/Regime4Uncollapse.lean\",\n      \"sha256\": \"d7ac6ed13af7859ad70003998228576097074911882716baf75bcb54c92e8def\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 14,\n    \"line_count\": 771,\n    \"size_bytes\": 39281,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 49\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/Regime4Uncollapse.lean",
+          "sha256": "d7ac6ed13af7859ad70003998228576097074911882716baf75bcb54c92e8def"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/Regime4Uncollapse.lean",
+            "sha256": "d7ac6ed13af7859ad70003998228576097074911882716baf75bcb54c92e8def"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 14,
+          "line_count": 771,
+          "size_bytes": 39281,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 49
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "4e7088837a1f93828380542bc42a10f04fa52de320757e9ce6a228b9cca742ef"
+    }
+  ]
+}

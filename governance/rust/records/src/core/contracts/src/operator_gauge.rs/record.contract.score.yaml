@@ -1,0 +1,192 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/contracts/src/operator_gauge.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/contracts/src/operator_gauge.rs",
+      "sha256": "53e34f3b76c255b35f4b5948b1c8b75c0fcea969156012b21e1aad929d4c81f5"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-operator_gauge.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Canonical conductor operator manifests and runtime gauge bindings. These types close the S02-001 contract surface. They describe bounded transformations and gauge substitutions; they do not ac...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "OPERATOR_MANIFEST_SCHEMA_VERSION",
+      "GAUGE_BINDING_SCHEMA_VERSION",
+      "OPERATOR_REGISTRY_SCHEMA_VERSION",
+      "OPERATOR_INPUT_SCHEMA_VERSION",
+      "OPERATOR_OUTPUT_SCHEMA_VERSION",
+      "OPERATOR_REGISTRY_MAX_OPERATORS",
+      "OPERATOR_REGISTRY_MAX_BINDINGS",
+      "OperatorOperationV1",
+      "OperatorCapabilityV1",
+      "OperatorPermissionV1",
+      "OperatorWitnessRequirementV1",
+      "ModelProviderV1",
+      "ModelGaugeProfileV1",
+      "RuntimeGaugeV1",
+      "GaugeExecutionModeV1",
+      "OperatorInputV1",
+      "OperatorOutputV1",
+      "OperatorManifestV1",
+      "GaugeBindingV1",
+      "OperatorRegistryV1",
+      "validate_substitution",
+      "OperatorRegistryContractError",
+      "validate",
+      "validate_manifest_lists",
+      "validate_binding_identities",
+      "validate_binding_fields",
+      "validate_security_fences",
+      "within_registry_budget",
+      "validate_manifests_canonical",
+      "validate_bindings_canonical",
+      "manifest",
+      "binding",
+      "require_schema",
+      "require_text",
+      "require_nonempty_map",
+      "require_nonempty_sorted_texts",
+      "require_sorted_texts",
+      "require_nonempty_sorted",
+      "require_nonempty_sorted_paths",
+      "require_relative_file_path",
+      "require_sha256"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2294,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/operator_gauge.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/operator_gauge.rs\",\n    \"sha256\": \"53e34f3b76c255b35f4b5948b1c8b75c0fcea969156012b21e1aad929d4c81f5\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-operator_gauge.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Canonical conductor operator manifests and runtime gauge bindings. These types close the S02-001 contract surface. They describe bounded transformations and gauge substitutions; they do not ac...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"OPERATOR_MANIFEST_SCHEMA_VERSION\",\n    \"GAUGE_BINDING_SCHEMA_VERSION\",\n    \"OPERATOR_REGISTRY_SCHEMA_VERSION\",\n    \"OPERATOR_INPUT_SCHEMA_VERSION\",\n    \"OPERATOR_OUTPUT_SCHEMA_VERSION\",\n    \"OPERATOR_REGISTRY_MAX_OPERATORS\",\n    \"OPERATOR_REGISTRY_MAX_BINDINGS\",\n    \"OperatorOperationV1\",\n    \"OperatorCapabilityV1\",\n    \"OperatorPermissionV1\",\n    \"OperatorWitnessRequirementV1\",\n    \"ModelProviderV1\",\n    \"ModelGaugeProfileV1\",\n    \"RuntimeGaugeV1\",\n    \"GaugeExecutionModeV1\",\n    \"OperatorInputV1\",\n    \"OperatorOutputV1\",\n    \"OperatorManifestV1\",\n    \"GaugeBindingV1\",\n    \"OperatorRegistryV1\",\n    \"validate_substitution\",\n    \"OperatorRegistryContractError\",\n    \"validate\",\n    \"validate_manifest_lists\",\n    \"validate_binding_identities\",\n    \"validate_binding_fields\",\n    \"validate_security_fences\",\n    \"within_registry_budget\",\n    \"validate_manifests_canonical\",\n    \"validate_bindings_canonical\",\n    \"manifest\",\n    \"binding\",\n    \"require_schema\",\n    \"require_text\",\n    \"require_nonempty_map\",\n    \"require_nonempty_sorted_texts\",\n    \"require_sorted_texts\",\n    \"require_nonempty_sorted\",\n    \"require_nonempty_sorted_paths\",\n    \"require_relative_file_path\",\n    \"require_sha256\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/operator_gauge.rs",
+          "sha256": "53e34f3b76c255b35f4b5948b1c8b75c0fcea969156012b21e1aad929d4c81f5"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-operator_gauge.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Canonical conductor operator manifests and runtime gauge bindings. These types close the S02-001 contract surface. They describe bounded transformations and gauge substitutions; they do not ac...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "OPERATOR_MANIFEST_SCHEMA_VERSION",
+          "GAUGE_BINDING_SCHEMA_VERSION",
+          "OPERATOR_REGISTRY_SCHEMA_VERSION",
+          "OPERATOR_INPUT_SCHEMA_VERSION",
+          "OPERATOR_OUTPUT_SCHEMA_VERSION",
+          "OPERATOR_REGISTRY_MAX_OPERATORS",
+          "OPERATOR_REGISTRY_MAX_BINDINGS",
+          "OperatorOperationV1",
+          "OperatorCapabilityV1",
+          "OperatorPermissionV1",
+          "OperatorWitnessRequirementV1",
+          "ModelProviderV1",
+          "ModelGaugeProfileV1",
+          "RuntimeGaugeV1",
+          "GaugeExecutionModeV1",
+          "OperatorInputV1",
+          "OperatorOutputV1",
+          "OperatorManifestV1",
+          "GaugeBindingV1",
+          "OperatorRegistryV1",
+          "validate_substitution",
+          "OperatorRegistryContractError",
+          "validate",
+          "validate_manifest_lists",
+          "validate_binding_identities",
+          "validate_binding_fields",
+          "validate_security_fences",
+          "within_registry_budget",
+          "validate_manifests_canonical",
+          "validate_bindings_canonical",
+          "manifest",
+          "binding",
+          "require_schema",
+          "require_text",
+          "require_nonempty_map",
+          "require_nonempty_sorted_texts",
+          "require_sorted_texts",
+          "require_nonempty_sorted",
+          "require_nonempty_sorted_paths",
+          "require_relative_file_path",
+          "require_sha256"
+        ]
+      },
+      "sha256": "438abfe361431b79c06d483a4f48a6e06eafcbba4f9ac474a8fb0f97da8079f1"
+    }
+  ],
+  "current_contract": "438abfe361431b79c06d483a4f48a6e06eafcbba4f9ac474a8fb0f97da8079f1",
+  "current_scoring": "254f145a7b2d401956668c5949e4fd775832234081eb1106b64b31014a889955",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1475,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/operator_gauge.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/operator_gauge.rs\",\n    \"sha256\": \"53e34f3b76c255b35f4b5948b1c8b75c0fcea969156012b21e1aad929d4c81f5\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=51, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/contracts/src/operator_gauge.rs\",\n      \"sha256\": \"53e34f3b76c255b35f4b5948b1c8b75c0fcea969156012b21e1aad929d4c81f5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/operator_gauge.rs",
+          "sha256": "53e34f3b76c255b35f4b5948b1c8b75c0fcea969156012b21e1aad929d4c81f5"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=51, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/contracts/src/operator_gauge.rs",
+            "sha256": "53e34f3b76c255b35f4b5948b1c8b75c0fcea969156012b21e1aad929d4c81f5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "254f145a7b2d401956668c5949e4fd775832234081eb1106b64b31014a889955"
+    }
+  ]
+}

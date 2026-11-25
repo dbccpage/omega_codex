@@ -1,0 +1,162 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/additive_tensor_completion.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/additive_tensor_completion.rs",
+      "sha256": "7abc1b36d47c891c586d39ae608b6c8b215bd47956dab55ca3840816fda406e4"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-additive_tensor_completion.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-60 (WDP-ADDITIVE-TENSOR-COMPLETION-AND-GROTHENDIECK-FACTORIZATION) and TFQ-0648 (PGW-WDP-SC01-ADDITIVE-TENSOR). Lean module mirrored on finite instances: `lean4/WitnessedDifference/Additiv...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "FinMonoid",
+      "alternative_mk",
+      "alternative_add",
+      "Signed",
+      "signed_mk",
+      "signed_unit",
+      "signed_add",
+      "signed_neg",
+      "alternative_to_signed",
+      "signed_lift_mod",
+      "tensor",
+      "extend_binary",
+      "biadditive_mod",
+      "tensor_factor_mod",
+      "cyclic",
+      "max",
+      "laws_hold",
+      "eval_list",
+      "lists",
+      "box2",
+      "monoid_laws_interchange_and_eval_append",
+      "equal_counts_evaluate_equally_and_unequal_counts_are_separated",
+      "alternative_and_signed_laws_on_literal_lists",
+      "signed_group_laws_and_lift_is_a_homomorphism",
+      "tensor_and_extend_binary_are_biadditive",
+      "tensor_factor_factors_every_generator_weighted_biadditive_map"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1796,
+      "original_paths": [
+        "code/rust/src/spine/succession/additive_tensor_completion.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/additive_tensor_completion.rs\",\n    \"sha256\": \"7abc1b36d47c891c586d39ae608b6c8b215bd47956dab55ca3840816fda406e4\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-additive_tensor_completion.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-60 (WDP-ADDITIVE-TENSOR-COMPLETION-AND-GROTHENDIECK-FACTORIZATION) and TFQ-0648 (PGW-WDP-SC01-ADDITIVE-TENSOR). Lean module mirrored on finite instances: `lean4/WitnessedDifference/Additiv...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"FinMonoid\",\n    \"alternative_mk\",\n    \"alternative_add\",\n    \"Signed\",\n    \"signed_mk\",\n    \"signed_unit\",\n    \"signed_add\",\n    \"signed_neg\",\n    \"alternative_to_signed\",\n    \"signed_lift_mod\",\n    \"tensor\",\n    \"extend_binary\",\n    \"biadditive_mod\",\n    \"tensor_factor_mod\",\n    \"cyclic\",\n    \"max\",\n    \"laws_hold\",\n    \"eval_list\",\n    \"lists\",\n    \"box2\",\n    \"monoid_laws_interchange_and_eval_append\",\n    \"equal_counts_evaluate_equally_and_unequal_counts_are_separated\",\n    \"alternative_and_signed_laws_on_literal_lists\",\n    \"signed_group_laws_and_lift_is_a_homomorphism\",\n    \"tensor_and_extend_binary_are_biadditive\",\n    \"tensor_factor_factors_every_generator_weighted_biadditive_map\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/additive_tensor_completion.rs",
+          "sha256": "7abc1b36d47c891c586d39ae608b6c8b215bd47956dab55ca3840816fda406e4"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-additive_tensor_completion.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-60 (WDP-ADDITIVE-TENSOR-COMPLETION-AND-GROTHENDIECK-FACTORIZATION) and TFQ-0648 (PGW-WDP-SC01-ADDITIVE-TENSOR). Lean module mirrored on finite instances: `lean4/WitnessedDifference/Additiv...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FinMonoid",
+          "alternative_mk",
+          "alternative_add",
+          "Signed",
+          "signed_mk",
+          "signed_unit",
+          "signed_add",
+          "signed_neg",
+          "alternative_to_signed",
+          "signed_lift_mod",
+          "tensor",
+          "extend_binary",
+          "biadditive_mod",
+          "tensor_factor_mod",
+          "cyclic",
+          "max",
+          "laws_hold",
+          "eval_list",
+          "lists",
+          "box2",
+          "monoid_laws_interchange_and_eval_append",
+          "equal_counts_evaluate_equally_and_unequal_counts_are_separated",
+          "alternative_and_signed_laws_on_literal_lists",
+          "signed_group_laws_and_lift_is_a_homomorphism",
+          "tensor_and_extend_binary_are_biadditive",
+          "tensor_factor_factors_every_generator_weighted_biadditive_map"
+        ]
+      },
+      "sha256": "10ead8cc3911b03cba819ca6efb736bbb0a6d8767fe3134f6af215060a6b2ee3"
+    }
+  ],
+  "current_contract": "10ead8cc3911b03cba819ca6efb736bbb0a6d8767fe3134f6af215060a6b2ee3",
+  "current_scoring": "082997d111e246bc92db6c49138c0f1fc2945da2c256df5879fea3cc166b49eb",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/spine/succession/additive_tensor_completion.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/additive_tensor_completion.rs\",\n    \"sha256\": \"7abc1b36d47c891c586d39ae608b6c8b215bd47956dab55ca3840816fda406e4\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=11, max_nesting=3 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/additive_tensor_completion.rs\",\n      \"sha256\": \"7abc1b36d47c891c586d39ae608b6c8b215bd47956dab55ca3840816fda406e4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/additive_tensor_completion.rs",
+          "sha256": "7abc1b36d47c891c586d39ae608b6c8b215bd47956dab55ca3840816fda406e4"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=11, max_nesting=3 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/additive_tensor_completion.rs",
+            "sha256": "7abc1b36d47c891c586d39ae608b6c8b215bd47956dab55ca3840816fda406e4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "082997d111e246bc92db6c49138c0f1fc2945da2c256df5879fea3cc166b49eb"
+    }
+  ]
+}

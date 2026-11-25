@@ -1,0 +1,645 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/HilbertLiftOperators.lean",
+  "assurance": "Storage migration only; imported grades and claims are not independently verified or promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/HilbertLiftOperators.lean",
+      "sha256": "d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:HilbertLiftOperators",
+    "symbols": [
+      "BoundedExactOperator",
+      "sqdist_map_le",
+      "bound_add_one_pos",
+      "sqdist_map_lt",
+      "isCauchyL2_map",
+      "uniformContinuous_A",
+      "liftOp",
+      "liftOp_lift",
+      "continuous_liftOp",
+      "liftOp_unique",
+      "norm_liftOp_sq_le",
+      "liftOp_add",
+      "liftOp_qsmul",
+      "liftOp_smul",
+      "toCLM",
+      "toCLM_apply",
+      "toCLM_lift",
+      "norm_toCLM_le",
+      "opNorm_toCLM_le",
+      "trunc_add",
+      "trunc_smul",
+      "projMap",
+      "projMap_apply",
+      "proj",
+      "proj_lift",
+      "shiftMap",
+      "shiftMap_apply",
+      "qinner_shift",
+      "shift",
+      "norm_shift_liftOp",
+      "coordSum",
+      "coordSum_add",
+      "coordSum_smul",
+      "coordSum_harmonic",
+      "coordSum_harmonic_gap",
+      "harmonicTerm_zero",
+      "qinner_harmonic_le_two",
+      "no_continuous_extension_coordSum",
+      "operator_lift_summary"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/HilbertLiftOperators.lean at sha256 d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/HilbertLiftOperators.lean",
+        "sha256": "d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1390,
+      "original_paths": [
+        "lean4/HilbertLiftOperators.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/HilbertLiftOperators.lean\nsource_sha256: 7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:continuum-hilbert-lift:7f55a80e8aac694ba284\nsymbols:\n- bound_add_one_pos\n- continuous_liftOp\n- coordSum\n- coordSum_add\n- coordSum_harmonic\n- coordSum_harmonic_gap\n- coordSum_smul\n- harmonicTerm_zero\n- isCauchyL2_map\n- liftOp\n- liftOp_add\n- liftOp_lift\n- liftOp_qsmul\n- liftOp_smul\n- liftOp_unique\n- no_continuous_extension_coordSum\n- norm_liftOp_sq_le\n- norm_shift_liftOp\n- norm_toCLM_le\n- opNorm_toCLM_le\n- operator_lift_summary\n- proj\n- projMap\n- projMap_apply\n- proj_lift\n- qinner_harmonic_le_two\n- qinner_shift\n- shift\n- shiftMap\n- shiftMap_apply\n- sqdist_map_le\n- sqdist_map_lt\n- toCLM\n- toCLM_apply\n- toCLM_lift\n- trunc_add\n- trunc_smul\n- uniformContinuous_A\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- The bound C is a hypothesis on the exact operator; nothing selects which exact operators are physical.\n- No dynamics, generator, spectrum or Born pairing is constructed.\nevidence:\n- dag/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "The bound C is a hypothesis on the exact operator; nothing selects which exact operators are physical.",
+          "No dynamics, generator, spectrum or Born pairing is constructed."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:continuum-hilbert-lift:7f55a80e8aac694ba284",
+        "evidence": [
+          "dag/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076",
+        "subject": "lean4/HilbertLiftOperators.lean",
+        "symbols": [
+          "bound_add_one_pos",
+          "continuous_liftOp",
+          "coordSum",
+          "coordSum_add",
+          "coordSum_harmonic",
+          "coordSum_harmonic_gap",
+          "coordSum_smul",
+          "harmonicTerm_zero",
+          "isCauchyL2_map",
+          "liftOp",
+          "liftOp_add",
+          "liftOp_lift",
+          "liftOp_qsmul",
+          "liftOp_smul",
+          "liftOp_unique",
+          "no_continuous_extension_coordSum",
+          "norm_liftOp_sq_le",
+          "norm_shift_liftOp",
+          "norm_toCLM_le",
+          "opNorm_toCLM_le",
+          "operator_lift_summary",
+          "proj",
+          "projMap",
+          "projMap_apply",
+          "proj_lift",
+          "qinner_harmonic_le_two",
+          "qinner_shift",
+          "shift",
+          "shiftMap",
+          "shiftMap_apply",
+          "sqdist_map_le",
+          "sqdist_map_lt",
+          "toCLM",
+          "toCLM_apply",
+          "toCLM_lift",
+          "trunc_add",
+          "trunc_smul",
+          "uniformContinuous_A"
+        ]
+      },
+      "sha256": "fc9d66d04d74e1e3f83c494ca78a7499323b34b86e22ff8eed9951edd518bb46"
+    },
+    {
+      "bytes": 1588,
+      "original_paths": [
+        "lean4/HilbertLiftOperators.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/HilbertLiftOperators.lean\",\n    \"sha256\": \"7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/HilbertLiftOperators.lean\",\n      \"sha256\": \"7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076\",\n  \"subject\": \"lean4/HilbertLiftOperators.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/HilbertLiftOperators.lean",
+          "sha256": "7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/HilbertLiftOperators.lean",
+            "sha256": "7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076",
+        "subject": "lean4/HilbertLiftOperators.lean"
+      },
+      "sha256": "c3b251cffeadef726374a2d193c828caf2ca0262d4acded92eed1333ee33a4ae"
+    },
+    {
+      "bytes": 1390,
+      "original_paths": [
+        "lean4/HilbertLiftOperators.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/HilbertLiftOperators.lean\nsource_sha256: d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:continuum-hilbert-lift:d7ffd585fc01353bb69b\nsymbols:\n- bound_add_one_pos\n- continuous_liftOp\n- coordSum\n- coordSum_add\n- coordSum_harmonic\n- coordSum_harmonic_gap\n- coordSum_smul\n- harmonicTerm_zero\n- isCauchyL2_map\n- liftOp\n- liftOp_add\n- liftOp_lift\n- liftOp_qsmul\n- liftOp_smul\n- liftOp_unique\n- no_continuous_extension_coordSum\n- norm_liftOp_sq_le\n- norm_shift_liftOp\n- norm_toCLM_le\n- opNorm_toCLM_le\n- operator_lift_summary\n- proj\n- projMap\n- projMap_apply\n- proj_lift\n- qinner_harmonic_le_two\n- qinner_shift\n- shift\n- shiftMap\n- shiftMap_apply\n- sqdist_map_le\n- sqdist_map_lt\n- toCLM\n- toCLM_apply\n- toCLM_lift\n- trunc_add\n- trunc_smul\n- uniformContinuous_A\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- The bound C is a hypothesis on the exact operator; nothing selects which exact operators are physical.\n- No dynamics, generator, spectrum or Born pairing is constructed.\nevidence:\n- dag/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "The bound C is a hypothesis on the exact operator; nothing selects which exact operators are physical.",
+          "No dynamics, generator, spectrum or Born pairing is constructed."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:continuum-hilbert-lift:d7ffd585fc01353bb69b",
+        "evidence": [
+          "dag/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573",
+        "subject": "lean4/HilbertLiftOperators.lean",
+        "symbols": [
+          "bound_add_one_pos",
+          "continuous_liftOp",
+          "coordSum",
+          "coordSum_add",
+          "coordSum_harmonic",
+          "coordSum_harmonic_gap",
+          "coordSum_smul",
+          "harmonicTerm_zero",
+          "isCauchyL2_map",
+          "liftOp",
+          "liftOp_add",
+          "liftOp_lift",
+          "liftOp_qsmul",
+          "liftOp_smul",
+          "liftOp_unique",
+          "no_continuous_extension_coordSum",
+          "norm_liftOp_sq_le",
+          "norm_shift_liftOp",
+          "norm_toCLM_le",
+          "opNorm_toCLM_le",
+          "operator_lift_summary",
+          "proj",
+          "projMap",
+          "projMap_apply",
+          "proj_lift",
+          "qinner_harmonic_le_two",
+          "qinner_shift",
+          "shift",
+          "shiftMap",
+          "shiftMap_apply",
+          "sqdist_map_le",
+          "sqdist_map_lt",
+          "toCLM",
+          "toCLM_apply",
+          "toCLM_lift",
+          "trunc_add",
+          "trunc_smul",
+          "uniformContinuous_A"
+        ]
+      },
+      "sha256": "a54e729aaa27e29c3ed7e68d74f6a50cac3c6a32af884029af6e071420d8ddb8"
+    },
+    {
+      "sha256": "7357d9ee1a5f0dceb4155d789e5923abfab955e6e79c2c8a5ebae949e3c2d7dc",
+      "bytes": 1583,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/HilbertLiftOperators.lean",
+          "sha256": "d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/HilbertLiftOperators",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundedExactOperator",
+          "sqdist_map_le",
+          "bound_add_one_pos",
+          "sqdist_map_lt",
+          "isCauchyL2_map",
+          "uniformContinuous_A",
+          "liftOp",
+          "liftOp_lift",
+          "continuous_liftOp",
+          "liftOp_unique",
+          "norm_liftOp_sq_le",
+          "liftOp_add",
+          "liftOp_qsmul",
+          "liftOp_smul",
+          "toCLM",
+          "toCLM_apply",
+          "toCLM_lift",
+          "norm_toCLM_le",
+          "opNorm_toCLM_le",
+          "trunc_add",
+          "trunc_smul",
+          "projMap",
+          "projMap_apply",
+          "proj",
+          "proj_lift",
+          "shiftMap",
+          "shiftMap_apply",
+          "qinner_shift",
+          "shift",
+          "norm_shift_liftOp",
+          "coordSum",
+          "coordSum_add",
+          "coordSum_smul",
+          "coordSum_harmonic",
+          "coordSum_harmonic_gap",
+          "harmonicTerm_zero",
+          "qinner_harmonic_le_two",
+          "no_continuous_extension_coordSum",
+          "operator_lift_summary"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/HilbertLiftOperators.lean\",\n    \"sha256\": \"d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/HilbertLiftOperators\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundedExactOperator\",\n    \"sqdist_map_le\",\n    \"bound_add_one_pos\",\n    \"sqdist_map_lt\",\n    \"isCauchyL2_map\",\n    \"uniformContinuous_A\",\n    \"liftOp\",\n    \"liftOp_lift\",\n    \"continuous_liftOp\",\n    \"liftOp_unique\",\n    \"norm_liftOp_sq_le\",\n    \"liftOp_add\",\n    \"liftOp_qsmul\",\n    \"liftOp_smul\",\n    \"toCLM\",\n    \"toCLM_apply\",\n    \"toCLM_lift\",\n    \"norm_toCLM_le\",\n    \"opNorm_toCLM_le\",\n    \"trunc_add\",\n    \"trunc_smul\",\n    \"projMap\",\n    \"projMap_apply\",\n    \"proj\",\n    \"proj_lift\",\n    \"shiftMap\",\n    \"shiftMap_apply\",\n    \"qinner_shift\",\n    \"shift\",\n    \"norm_shift_liftOp\",\n    \"coordSum\",\n    \"coordSum_add\",\n    \"coordSum_smul\",\n    \"coordSum_harmonic\",\n    \"coordSum_harmonic_gap\",\n    \"harmonicTerm_zero\",\n    \"qinner_harmonic_le_two\",\n    \"no_continuous_extension_coordSum\",\n    \"operator_lift_summary\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/HilbertLiftOperators.lean"
+      ]
+    },
+    {
+      "sha256": "727a1242ce762e329e5be4145c0ca35769c4746d468fb7c205a7b586d5b48cf1",
+      "bytes": 1885,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/HilbertLiftOperators.lean",
+          "sha256": "d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:HilbertLiftOperators",
+        "symbols": [
+          "BoundedExactOperator",
+          "sqdist_map_le",
+          "bound_add_one_pos",
+          "sqdist_map_lt",
+          "isCauchyL2_map",
+          "uniformContinuous_A",
+          "liftOp",
+          "liftOp_lift",
+          "continuous_liftOp",
+          "liftOp_unique",
+          "norm_liftOp_sq_le",
+          "liftOp_add",
+          "liftOp_qsmul",
+          "liftOp_smul",
+          "toCLM",
+          "toCLM_apply",
+          "toCLM_lift",
+          "norm_toCLM_le",
+          "opNorm_toCLM_le",
+          "trunc_add",
+          "trunc_smul",
+          "projMap",
+          "projMap_apply",
+          "proj",
+          "proj_lift",
+          "shiftMap",
+          "shiftMap_apply",
+          "qinner_shift",
+          "shift",
+          "norm_shift_liftOp",
+          "coordSum",
+          "coordSum_add",
+          "coordSum_smul",
+          "coordSum_harmonic",
+          "coordSum_harmonic_gap",
+          "harmonicTerm_zero",
+          "qinner_harmonic_le_two",
+          "no_continuous_extension_coordSum",
+          "operator_lift_summary"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/HilbertLiftOperators.lean at sha256 d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/HilbertLiftOperators.lean",
+            "sha256": "d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/HilbertLiftOperators.lean\",\n    \"sha256\": \"d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:HilbertLiftOperators\",\n  \"symbols\": [\n    \"BoundedExactOperator\",\n    \"sqdist_map_le\",\n    \"bound_add_one_pos\",\n    \"sqdist_map_lt\",\n    \"isCauchyL2_map\",\n    \"uniformContinuous_A\",\n    \"liftOp\",\n    \"liftOp_lift\",\n    \"continuous_liftOp\",\n    \"liftOp_unique\",\n    \"norm_liftOp_sq_le\",\n    \"liftOp_add\",\n    \"liftOp_qsmul\",\n    \"liftOp_smul\",\n    \"toCLM\",\n    \"toCLM_apply\",\n    \"toCLM_lift\",\n    \"norm_toCLM_le\",\n    \"opNorm_toCLM_le\",\n    \"trunc_add\",\n    \"trunc_smul\",\n    \"projMap\",\n    \"projMap_apply\",\n    \"proj\",\n    \"proj_lift\",\n    \"shiftMap\",\n    \"shiftMap_apply\",\n    \"qinner_shift\",\n    \"shift\",\n    \"norm_shift_liftOp\",\n    \"coordSum\",\n    \"coordSum_add\",\n    \"coordSum_smul\",\n    \"coordSum_harmonic\",\n    \"coordSum_harmonic_gap\",\n    \"harmonicTerm_zero\",\n    \"qinner_harmonic_le_two\",\n    \"no_continuous_extension_coordSum\",\n    \"operator_lift_summary\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/HilbertLiftOperators.lean at sha256 d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/HilbertLiftOperators.lean\",\n      \"sha256\": \"d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/HilbertLiftOperators.lean"
+      ]
+    }
+  ],
+  "current_contract": "727a1242ce762e329e5be4145c0ca35769c4746d468fb7c205a7b586d5b48cf1",
+  "current_scoring": "09cf1f8d4e5cfc0b5368281deed010d8716e5a8e737c1b060d679a62b190a055",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "lean4/HilbertLiftOperators.lean.contract.yaml": "a54e729aaa27e29c3ed7e68d74f6a50cac3c6a32af884029af6e071420d8ddb8",
+    "lean4/HilbertLiftOperators.lean.score.yaml": "3dcac5ffe84348f02a07ba6c3fea9ca323e7ba2d43819b3df5224e818ec89554"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 912,
+      "original_paths": [
+        "lean4/HilbertLiftOperators.lean.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/HilbertLiftOperators.lean\nsource_sha256: 7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076",
+        "subject": "lean4/HilbertLiftOperators.lean"
+      },
+      "sha256": "c1bca6b93d6934fe5ab64ffde5872e9189a401b2b7f6430ba0d25f50d0a472aa"
+    },
+    {
+      "bytes": 1582,
+      "original_paths": [
+        "lean4/HilbertLiftOperators.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/HilbertLiftOperators.lean\",\n    \"sha256\": \"7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/HilbertLiftOperators.lean\",\n      \"sha256\": \"7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/HilbertLiftOperators.lean",
+          "sha256": "7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/HilbertLiftOperators.lean",
+            "sha256": "7f55a80e8aac694ba284e4f34d0fc38b541eecd0bc7b3a2738881eb4f4b89076"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "7783feeff0d3e5551f2723d24b5110334c5e352ea7d19b2eaf684d4e77f769c5"
+    },
+    {
+      "bytes": 912,
+      "original_paths": [
+        "lean4/HilbertLiftOperators.lean.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/HilbertLiftOperators.lean\nsource_sha256: d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/FQ-GAP-CONTINUUM-HILBERT-LIFT/runs/20261021T003000Z_lift_steps/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573",
+        "subject": "lean4/HilbertLiftOperators.lean"
+      },
+      "sha256": "3dcac5ffe84348f02a07ba6c3fea9ca323e7ba2d43819b3df5224e818ec89554"
+    },
+    {
+      "sha256": "4d3911f1d6206701777db1c221a589b0e2b3444b7b5f8d2a254b1e28dd4fd79d",
+      "bytes": 1152,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/HilbertLiftOperators.lean",
+          "sha256": "d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/HilbertLiftOperators.lean",
+            "sha256": "d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573"
+          },
+          {
+            "path": "lean4/tfqm/HilbertLiftOperators.lean.doc.yaml",
+            "sha256": "1cafd854c366803b9ee2eefe9600aa61fbf25390e3ac3ebc7e9ebf4c3c038ceb"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 313,
+          "size_bytes": 14390,
+          "sorry_count": 0,
+          "theorem_count": 31
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/HilbertLiftOperators.lean\",\n    \"sha256\": \"d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/HilbertLiftOperators.lean\",\n      \"sha256\": \"d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573\"\n    },\n    {\n      \"path\": \"lean4/tfqm/HilbertLiftOperators.lean.doc.yaml\",\n      \"sha256\": \"1cafd854c366803b9ee2eefe9600aa61fbf25390e3ac3ebc7e9ebf4c3c038ceb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 313,\n    \"size_bytes\": 14390,\n    \"sorry_count\": 0,\n    \"theorem_count\": 31\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/HilbertLiftOperators.lean"
+      ]
+    },
+    {
+      "sha256": "09cf1f8d4e5cfc0b5368281deed010d8716e5a8e737c1b060d679a62b190a055",
+      "bytes": 1157,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/HilbertLiftOperators.lean",
+          "sha256": "d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 313,
+          "size_bytes": 14390,
+          "theorem_count": 31,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 39
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/HilbertLiftOperators.lean",
+            "sha256": "d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/HilbertLiftOperators.lean\",\n    \"sha256\": \"d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 313,\n    \"size_bytes\": 14390,\n    \"theorem_count\": 31,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 39\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/HilbertLiftOperators.lean\",\n      \"sha256\": \"d7ffd585fc01353bb69bf7534de6c788ca43525084bdb3654bc3161639b72573\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/HilbertLiftOperators.lean"
+      ]
+    }
+  ]
+}

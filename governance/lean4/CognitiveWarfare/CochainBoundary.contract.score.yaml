@@ -1,0 +1,252 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CognitiveWarfare/CochainBoundary.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/CognitiveWarfare/CochainBoundary.lean",
+      "sha256": "031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:CochainBoundary",
+    "symbols": [
+      "gradient_cancel",
+      "edge_double",
+      "pAt",
+      "edgeVal",
+      "cob3",
+      "potential_triangles",
+      "faceOne",
+      "rewiring_cells",
+      "faceRetained",
+      "retained_change",
+      "liveFace",
+      "heldFace",
+      "delivery_numerators",
+      "closed_cycle",
+      "potential_sixths",
+      "empty_carrier",
+      "setAt",
+      "Walk",
+      "startWalk",
+      "buildNeighbors",
+      "absorb",
+      "stepWalk",
+      "walkGraph",
+      "Pass",
+      "residuals",
+      "flipAt",
+      "boundary",
+      "diffs",
+      "bits",
+      "xorAll",
+      "graphCases",
+      "graph_cases",
+      "archiveEdges",
+      "archiveOrder",
+      "archiveParent",
+      "walk_shape",
+      "archivePass",
+      "archive_residuals",
+      "starEdges",
+      "star_boundary",
+      "mismatchCount",
+      "star_clicks",
+      "loopEdges",
+      "loop_cancel",
+      "parallel_roots",
+      "block",
+      "feasibleMasks",
+      "feasible_count",
+      "rowAB",
+      "rowC",
+      "defect",
+      "minDefect",
+      "cycle_minimum",
+      "pair_agreements",
+      "agrees",
+      "contextAdmits",
+      "coverAdmits",
+      "cycleCover",
+      "bitOf",
+      "local_admission",
+      "shared_mismatch",
+      "consistent_global",
+      "childIndex",
+      "join_certificate",
+      "chain_global"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/CognitiveWarfare/CochainBoundary.lean at sha256 031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/CognitiveWarfare/CochainBoundary.lean",
+        "sha256": "031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee"
+      }
+    ]
+  },
+  "current_contract": "8347e7c1a8673587c0ff97fbc5b5f570643e8faaa1597496598601d37499c64d",
+  "current_scoring": "7d89e1ed2e3ec9dff9417d75ee00b6408a45721538fd802ca9d52fe45b8285e0",
+  "contract_history": [
+    {
+      "sha256": "8347e7c1a8673587c0ff97fbc5b5f570643e8faaa1597496598601d37499c64d",
+      "bytes": 2273,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/CochainBoundary.lean",
+          "sha256": "031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:CochainBoundary",
+        "symbols": [
+          "gradient_cancel",
+          "edge_double",
+          "pAt",
+          "edgeVal",
+          "cob3",
+          "potential_triangles",
+          "faceOne",
+          "rewiring_cells",
+          "faceRetained",
+          "retained_change",
+          "liveFace",
+          "heldFace",
+          "delivery_numerators",
+          "closed_cycle",
+          "potential_sixths",
+          "empty_carrier",
+          "setAt",
+          "Walk",
+          "startWalk",
+          "buildNeighbors",
+          "absorb",
+          "stepWalk",
+          "walkGraph",
+          "Pass",
+          "residuals",
+          "flipAt",
+          "boundary",
+          "diffs",
+          "bits",
+          "xorAll",
+          "graphCases",
+          "graph_cases",
+          "archiveEdges",
+          "archiveOrder",
+          "archiveParent",
+          "walk_shape",
+          "archivePass",
+          "archive_residuals",
+          "starEdges",
+          "star_boundary",
+          "mismatchCount",
+          "star_clicks",
+          "loopEdges",
+          "loop_cancel",
+          "parallel_roots",
+          "block",
+          "feasibleMasks",
+          "feasible_count",
+          "rowAB",
+          "rowC",
+          "defect",
+          "minDefect",
+          "cycle_minimum",
+          "pair_agreements",
+          "agrees",
+          "contextAdmits",
+          "coverAdmits",
+          "cycleCover",
+          "bitOf",
+          "local_admission",
+          "shared_mismatch",
+          "consistent_global",
+          "childIndex",
+          "join_certificate",
+          "chain_global"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/CognitiveWarfare/CochainBoundary.lean at sha256 031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/CochainBoundary.lean",
+            "sha256": "031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/CochainBoundary.lean\",\n    \"sha256\": \"031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:CochainBoundary\",\n  \"symbols\": [\n    \"gradient_cancel\",\n    \"edge_double\",\n    \"pAt\",\n    \"edgeVal\",\n    \"cob3\",\n    \"potential_triangles\",\n    \"faceOne\",\n    \"rewiring_cells\",\n    \"faceRetained\",\n    \"retained_change\",\n    \"liveFace\",\n    \"heldFace\",\n    \"delivery_numerators\",\n    \"closed_cycle\",\n    \"potential_sixths\",\n    \"empty_carrier\",\n    \"setAt\",\n    \"Walk\",\n    \"startWalk\",\n    \"buildNeighbors\",\n    \"absorb\",\n    \"stepWalk\",\n    \"walkGraph\",\n    \"Pass\",\n    \"residuals\",\n    \"flipAt\",\n    \"boundary\",\n    \"diffs\",\n    \"bits\",\n    \"xorAll\",\n    \"graphCases\",\n    \"graph_cases\",\n    \"archiveEdges\",\n    \"archiveOrder\",\n    \"archiveParent\",\n    \"walk_shape\",\n    \"archivePass\",\n    \"archive_residuals\",\n    \"starEdges\",\n    \"star_boundary\",\n    \"mismatchCount\",\n    \"star_clicks\",\n    \"loopEdges\",\n    \"loop_cancel\",\n    \"parallel_roots\",\n    \"block\",\n    \"feasibleMasks\",\n    \"feasible_count\",\n    \"rowAB\",\n    \"rowC\",\n    \"defect\",\n    \"minDefect\",\n    \"cycle_minimum\",\n    \"pair_agreements\",\n    \"agrees\",\n    \"contextAdmits\",\n    \"coverAdmits\",\n    \"cycleCover\",\n    \"bitOf\",\n    \"local_admission\",\n    \"shared_mismatch\",\n    \"consistent_global\",\n    \"childIndex\",\n    \"join_certificate\",\n    \"chain_global\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/CognitiveWarfare/CochainBoundary.lean at sha256 031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/CochainBoundary.lean\",\n      \"sha256\": \"031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/CochainBoundary.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "7d89e1ed2e3ec9dff9417d75ee00b6408a45721538fd802ca9d52fe45b8285e0",
+      "bytes": 1171,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/CochainBoundary.lean",
+          "sha256": "031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 342,
+          "size_bytes": 10855,
+          "theorem_count": 24,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 65
+        },
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/CochainBoundary.lean",
+            "sha256": "031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/CochainBoundary.lean\",\n    \"sha256\": \"031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 342,\n    \"size_bytes\": 10855,\n    \"theorem_count\": 24,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 65\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/CochainBoundary.lean\",\n      \"sha256\": \"031609f123ca25d01ae268b454a220f2c91345f09cdb7dcd6a33a5cce94840ee\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/CochainBoundary.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/InnerBookkeeping.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/InnerBookkeeping.lean",
+      "sha256": "084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/InnerBookkeeping.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/InnerBookkeeping.lean",
+        "sha256": "084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/InnerBookkeeping.lean (1264 lines, 53961 bytes): 41 theorems/lemmas, 24 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "G",
+      "qForm",
+      "M",
+      "Mprime",
+      "D_op",
+      "K_op",
+      "J_op",
+      "I_in",
+      "CovariantTwo",
+      "IntrinsicSplit",
+      "Isotropic",
+      "MiddleExchange",
+      "qForm_eq_binQ",
+      "qForm_one_zero",
+      "qForm_zero_one",
+      "qForm_one_one",
+      "qForm_one_neg_one",
+      "qForm_neg_one_one",
+      "qForm_M_poly",
+      "single_M_classification",
+      "qForm_Mprime_iso_poly",
+      "single_Mprime_classification",
+      "quarter_turn_on_qForm",
+      "mprime_iff_both_iff_quarter_turn",
+      "rat_sq_ne_two_sq",
+      "rational_boundary_pos_def",
+      "qStar",
+      "qStar_nonsquare_certificate",
+      "operator_identities",
+      "integral_quarter_turn_walk",
+      "split_at_zero",
+      "one_dim_par_quadratic",
+      "intrinsic_split_eigen_classification",
+      "finite_bookkeeping_certificate",
+      "qForm_label_poly",
+      "output_label_classification",
+      "middle_exchange_iff_common_scalar",
+      "four_slot_exchange_classification",
+      "absQ",
+      "absQ_nonneg",
+      "absQ_sq",
+      "le_absQ",
+      "pos_of_pos_mul_pos",
+      "probe_add_id",
+      "probe_sub_id",
+      "probe_diff_id",
+      "one_linear_probe_is_insufficient",
+      "PairTree",
+      "evalQStarTree",
+      "mixInnerLeaves",
+      "add_tree",
+      "sub_tree",
+      "depth_k_nonsquare_survives",
+      "bothMod3Zero",
+      "qMod3",
+      "bothMod3Zero_M",
+      "bothMod3Zero_Mprime",
+      "bothMod3Zero_J",
+      "mod3_nonquadratic_counterexample",
+      "QuarterTurnG2",
+      "InnerSplitAxisG2",
+      "IsotropicNormG2",
+      "quarter_turn_selects_isotropic_on_G2",
+      "InnerMixAxisG2"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2569,
+      "original_paths": [
+        "lean4/WitnessedDifference/InnerBookkeeping.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/InnerBookkeeping.lean\",\n    \"sha256\": \"084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/InnerBookkeeping.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/InnerBookkeeping.lean\",\n      \"sha256\": \"084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/InnerBookkeeping.lean (1264 lines, 53961 bytes): 41 theorems/lemmas, 24 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"G\",\n    \"qForm\",\n    \"M\",\n    \"Mprime\",\n    \"D_op\",\n    \"K_op\",\n    \"J_op\",\n    \"I_in\",\n    \"CovariantTwo\",\n    \"IntrinsicSplit\",\n    \"Isotropic\",\n    \"MiddleExchange\",\n    \"qForm_eq_binQ\",\n    \"qForm_one_zero\",\n    \"qForm_zero_one\",\n    \"qForm_one_one\",\n    \"qForm_one_neg_one\",\n    \"qForm_neg_one_one\",\n    \"qForm_M_poly\",\n    \"single_M_classification\",\n    \"qForm_Mprime_iso_poly\",\n    \"single_Mprime_classification\",\n    \"quarter_turn_on_qForm\",\n    \"mprime_iff_both_iff_quarter_turn\",\n    \"rat_sq_ne_two_sq\",\n    \"rational_boundary_pos_def\",\n    \"qStar\",\n    \"qStar_nonsquare_certificate\",\n    \"operator_identities\",\n    \"integral_quarter_turn_walk\",\n    \"split_at_zero\",\n    \"one_dim_par_quadratic\",\n    \"intrinsic_split_eigen_classification\",\n    \"finite_bookkeeping_certificate\",\n    \"qForm_label_poly\",\n    \"output_label_classification\",\n    \"middle_exchange_iff_common_scalar\",\n    \"four_slot_exchange_classification\",\n    \"absQ\",\n    \"absQ_nonneg\",\n    \"absQ_sq\",\n    \"le_absQ\",\n    \"pos_of_pos_mul_pos\",\n    \"probe_add_id\",\n    \"probe_sub_id\",\n    \"probe_diff_id\",\n    \"one_linear_probe_is_insufficient\",\n    \"PairTree\",\n    \"evalQStarTree\",\n    \"mixInnerLeaves\",\n    \"add_tree\",\n    \"sub_tree\",\n    \"depth_k_nonsquare_survives\",\n    \"bothMod3Zero\",\n    \"qMod3\",\n    \"bothMod3Zero_M\",\n    \"bothMod3Zero_Mprime\",\n    \"bothMod3Zero_J\",\n    \"mod3_nonquadratic_counterexample\",\n    \"QuarterTurnG2\",\n    \"InnerSplitAxisG2\",\n    \"IsotropicNormG2\",\n    \"quarter_turn_selects_isotropic_on_G2\",\n    \"InnerMixAxisG2\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/InnerBookkeeping.lean",
+          "sha256": "084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/InnerBookkeeping.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/InnerBookkeeping.lean",
+            "sha256": "084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/InnerBookkeeping.lean (1264 lines, 53961 bytes): 41 theorems/lemmas, 24 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "G",
+          "qForm",
+          "M",
+          "Mprime",
+          "D_op",
+          "K_op",
+          "J_op",
+          "I_in",
+          "CovariantTwo",
+          "IntrinsicSplit",
+          "Isotropic",
+          "MiddleExchange",
+          "qForm_eq_binQ",
+          "qForm_one_zero",
+          "qForm_zero_one",
+          "qForm_one_one",
+          "qForm_one_neg_one",
+          "qForm_neg_one_one",
+          "qForm_M_poly",
+          "single_M_classification",
+          "qForm_Mprime_iso_poly",
+          "single_Mprime_classification",
+          "quarter_turn_on_qForm",
+          "mprime_iff_both_iff_quarter_turn",
+          "rat_sq_ne_two_sq",
+          "rational_boundary_pos_def",
+          "qStar",
+          "qStar_nonsquare_certificate",
+          "operator_identities",
+          "integral_quarter_turn_walk",
+          "split_at_zero",
+          "one_dim_par_quadratic",
+          "intrinsic_split_eigen_classification",
+          "finite_bookkeeping_certificate",
+          "qForm_label_poly",
+          "output_label_classification",
+          "middle_exchange_iff_common_scalar",
+          "four_slot_exchange_classification",
+          "absQ",
+          "absQ_nonneg",
+          "absQ_sq",
+          "le_absQ",
+          "pos_of_pos_mul_pos",
+          "probe_add_id",
+          "probe_sub_id",
+          "probe_diff_id",
+          "one_linear_probe_is_insufficient",
+          "PairTree",
+          "evalQStarTree",
+          "mixInnerLeaves",
+          "add_tree",
+          "sub_tree",
+          "depth_k_nonsquare_survives",
+          "bothMod3Zero",
+          "qMod3",
+          "bothMod3Zero_M",
+          "bothMod3Zero_Mprime",
+          "bothMod3Zero_J",
+          "mod3_nonquadratic_counterexample",
+          "QuarterTurnG2",
+          "InnerSplitAxisG2",
+          "IsotropicNormG2",
+          "quarter_turn_selects_isotropic_on_G2",
+          "InnerMixAxisG2"
+        ]
+      },
+      "sha256": "ccacaadef1ec42237b4a41826aebe7b19d1c7245cba933a9dd614612dcfee5a0"
+    }
+  ],
+  "current_contract": "ccacaadef1ec42237b4a41826aebe7b19d1c7245cba933a9dd614612dcfee5a0",
+  "current_scoring": "82ec7fd747bf3561bbdef671405eeddd16f1eca9c3dd5fd2adcf3fcd2d953e80",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1035,
+      "original_paths": [
+        "lean4/WitnessedDifference/InnerBookkeeping.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/InnerBookkeeping.lean\",\n    \"sha256\": \"084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/InnerBookkeeping.lean\",\n      \"sha256\": \"084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 24,\n    \"line_count\": 1264,\n    \"size_bytes\": 53961,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 41\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/InnerBookkeeping.lean",
+          "sha256": "084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/InnerBookkeeping.lean",
+            "sha256": "084afe773ab4b1a5225e50da80536295fe2461fdc4af5d05679af25f044a54eb"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 24,
+          "line_count": 1264,
+          "size_bytes": 53961,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 41
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "82ec7fd747bf3561bbdef671405eeddd16f1eca9c3dd5fd2adcf3fcd2d953e80"
+    }
+  ]
+}

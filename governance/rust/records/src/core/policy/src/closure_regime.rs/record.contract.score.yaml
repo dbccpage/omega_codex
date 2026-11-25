@@ -1,0 +1,134 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/policy/src/closure_regime.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/policy/src/closure_regime.rs",
+      "sha256": "1eec5300f6c1576afd18f4691499d9608db2f0f209d97d4cd97ef31ded58f571"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_policy:code-rust-src-core-policy-src-closure_regime.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "# Display-Only Closure Regime This module provides a display-only view of the exact finite obstruction trichotomy. **Warning**: - This represents a display-only/diagnostic view of exact quotie...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ClosureRegime",
+      "ClosureComparisonMode",
+      "ClosureRegimeError",
+      "ClosureRegimeDeclaration",
+      "from_certified",
+      "try_new",
+      "admit_exact_trichotomy",
+      "assert_replay_identity",
+      "named_regime",
+      "unnamed_comparison_mode_rejected",
+      "tolerance_mode_emitting_exact_trichotomy_rejected",
+      "silent_profile_swap_across_replay_rejected"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1447,
+      "original_paths": [
+        "code/rust/src/core/policy/src/closure_regime.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/policy/src/closure_regime.rs\",\n    \"sha256\": \"1eec5300f6c1576afd18f4691499d9608db2f0f209d97d4cd97ef31ded58f571\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_policy:code-rust-src-core-policy-src-closure_regime.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"# Display-Only Closure Regime This module provides a display-only view of the exact finite obstruction trichotomy. **Warning**: - This represents a display-only/diagnostic view of exact quotie...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ClosureRegime\",\n    \"ClosureComparisonMode\",\n    \"ClosureRegimeError\",\n    \"ClosureRegimeDeclaration\",\n    \"from_certified\",\n    \"try_new\",\n    \"admit_exact_trichotomy\",\n    \"assert_replay_identity\",\n    \"named_regime\",\n    \"unnamed_comparison_mode_rejected\",\n    \"tolerance_mode_emitting_exact_trichotomy_rejected\",\n    \"silent_profile_swap_across_replay_rejected\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/policy/src/closure_regime.rs",
+          "sha256": "1eec5300f6c1576afd18f4691499d9608db2f0f209d97d4cd97ef31ded58f571"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_policy:code-rust-src-core-policy-src-closure_regime.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "# Display-Only Closure Regime This module provides a display-only view of the exact finite obstruction trichotomy. **Warning**: - This represents a display-only/diagnostic view of exact quotie...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ClosureRegime",
+          "ClosureComparisonMode",
+          "ClosureRegimeError",
+          "ClosureRegimeDeclaration",
+          "from_certified",
+          "try_new",
+          "admit_exact_trichotomy",
+          "assert_replay_identity",
+          "named_regime",
+          "unnamed_comparison_mode_rejected",
+          "tolerance_mode_emitting_exact_trichotomy_rejected",
+          "silent_profile_swap_across_replay_rejected"
+        ]
+      },
+      "sha256": "0cf9041a516fd7e2f3d36cec456dc8592c9be3b45c6dcd45bc67cfbf0dc3d446"
+    }
+  ],
+  "current_contract": "0cf9041a516fd7e2f3d36cec456dc8592c9be3b45c6dcd45bc67cfbf0dc3d446",
+  "current_scoring": "49ff802f5fbe80e4225b5268082541c5bffc92cd5b51865e40c385ad87807d67",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1467,
+      "original_paths": [
+        "code/rust/src/core/policy/src/closure_regime.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/policy/src/closure_regime.rs\",\n    \"sha256\": \"1eec5300f6c1576afd18f4691499d9608db2f0f209d97d4cd97ef31ded58f571\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/policy/src/closure_regime.rs\",\n      \"sha256\": \"1eec5300f6c1576afd18f4691499d9608db2f0f209d97d4cd97ef31ded58f571\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/policy/src/closure_regime.rs",
+          "sha256": "1eec5300f6c1576afd18f4691499d9608db2f0f209d97d4cd97ef31ded58f571"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/policy/src/closure_regime.rs",
+            "sha256": "1eec5300f6c1576afd18f4691499d9608db2f0f209d97d4cd97ef31ded58f571"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "49ff802f5fbe80e4225b5268082541c5bffc92cd5b51865e40c385ad87807d67"
+    }
+  ]
+}

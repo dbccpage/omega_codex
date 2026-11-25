@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/witness.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/witness.rs",
+      "sha256": "036243aaddbabd683186d954db43782bed892750f48044f1c0fd6597f1b5f4e2"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-witness.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Canonical Witness types for the engine. Includes IdentityWitness, TrichotomyWitness, and CriticalContextWitness (ENC-0209).",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "IdentityWitness",
+      "CriticalContextWitness",
+      "TrichotomyWitness",
+      "ExactSign",
+      "ExactSignError",
+      "exact_trichotomy",
+      "fmt",
+      "gcd_abs",
+      "normalize_sign_and_reduce",
+      "reduced_sign_is_the_trichotomy"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1224,
+      "original_paths": [
+        "code/rust/src/core/types/src/witness.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/witness.rs\",\n    \"sha256\": \"036243aaddbabd683186d954db43782bed892750f48044f1c0fd6597f1b5f4e2\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-witness.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Canonical Witness types for the engine. Includes IdentityWitness, TrichotomyWitness, and CriticalContextWitness (ENC-0209).\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"IdentityWitness\",\n    \"CriticalContextWitness\",\n    \"TrichotomyWitness\",\n    \"ExactSign\",\n    \"ExactSignError\",\n    \"exact_trichotomy\",\n    \"fmt\",\n    \"gcd_abs\",\n    \"normalize_sign_and_reduce\",\n    \"reduced_sign_is_the_trichotomy\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/witness.rs",
+          "sha256": "036243aaddbabd683186d954db43782bed892750f48044f1c0fd6597f1b5f4e2"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-witness.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Canonical Witness types for the engine. Includes IdentityWitness, TrichotomyWitness, and CriticalContextWitness (ENC-0209).",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "IdentityWitness",
+          "CriticalContextWitness",
+          "TrichotomyWitness",
+          "ExactSign",
+          "ExactSignError",
+          "exact_trichotomy",
+          "fmt",
+          "gcd_abs",
+          "normalize_sign_and_reduce",
+          "reduced_sign_is_the_trichotomy"
+        ]
+      },
+      "sha256": "4c12a0af0ebfcb5c00313feb879b81ec0e5791fc21fe97424ab1ee76db7093ae"
+    }
+  ],
+  "current_contract": "4c12a0af0ebfcb5c00313feb879b81ec0e5791fc21fe97424ab1ee76db7093ae",
+  "current_scoring": "777567f670f7acb35b7fe88d6680b45afacad2d4b5c67235e458f20f9f2c909d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1471,
+      "original_paths": [
+        "code/rust/src/core/types/src/witness.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/witness.rs\",\n    \"sha256\": \"036243aaddbabd683186d954db43782bed892750f48044f1c0fd6597f1b5f4e2\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=9, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/witness.rs\",\n      \"sha256\": \"036243aaddbabd683186d954db43782bed892750f48044f1c0fd6597f1b5f4e2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/witness.rs",
+          "sha256": "036243aaddbabd683186d954db43782bed892750f48044f1c0fd6597f1b5f4e2"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=9, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/witness.rs",
+            "sha256": "036243aaddbabd683186d954db43782bed892750f48044f1c0fd6597f1b5f4e2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "777567f670f7acb35b7fe88d6680b45afacad2d4b5c67235e458f20f9f2c909d"
+    }
+  ]
+}

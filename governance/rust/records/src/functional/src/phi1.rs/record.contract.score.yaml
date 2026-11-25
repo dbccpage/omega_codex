@@ -1,0 +1,155 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/functional/src/phi1.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/functional/src/phi1.rs",
+      "sha256": "cc6a7d7fa8ab62a7d31a307d6f783cac03c6a6771c23cf35d3aa088cc609af18"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/functional/src/phi1.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:functional:src:phi1",
+    "evidence": [
+      {
+        "path": "code/rust/src/functional/src/phi1.rs",
+        "sha256": "cc6a7d7fa8ab62a7d31a307d6f783cac03c6a6771c23cf35d3aa088cc609af18"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "# Phi1: exact quotient-distance certificates The exact Phi1 path is certificate-gated: ```text Phi1([omega]) = min_alpha ||omega - d0 alpha||_{1,w} ``` A raw representative norm is available only as a display diagnostic. It is not Phi1 and cannot be promoted to a verified quotient-distance result. *",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ExactPhi1Certificate",
+      "VerifiedExactPhi1",
+      "ExactPhi1CertificateError",
+      "Phi1Functional",
+      "l1_mass",
+      "dot",
+      "Phi1FormReplayError",
+      "PrimalDualDiagnostic",
+      "PrimalDualDiagnosticError",
+      "DualWitnessError",
+      "BinaryPhi1Evaluation"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1529,
+      "original_paths": [
+        "code/rust/src/functional/src/phi1.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/functional/src/phi1.rs\",\n    \"sha256\": \"cc6a7d7fa8ab62a7d31a307d6f783cac03c6a6771c23cf35d3aa088cc609af18\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/functional/src/phi1.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:functional:src:phi1\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"# Phi1: exact quotient-distance certificates The exact Phi1 path is certificate-gated: ```text Phi1([omega]) = min_alpha ||omega - d0 alpha||_{1,w} ``` A raw representative norm is available only as a display diagnostic. It is not Phi1 and cannot be promoted to a verified quotient-distance result. *\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ExactPhi1Certificate\",\n    \"VerifiedExactPhi1\",\n    \"ExactPhi1CertificateError\",\n    \"Phi1Functional\",\n    \"l1_mass\",\n    \"dot\",\n    \"Phi1FormReplayError\",\n    \"PrimalDualDiagnostic\",\n    \"PrimalDualDiagnosticError\",\n    \"DualWitnessError\",\n    \"BinaryPhi1Evaluation\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/functional/src/phi1.rs\",\n      \"sha256\": \"cc6a7d7fa8ab62a7d31a307d6f783cac03c6a6771c23cf35d3aa088cc609af18\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/functional/src/phi1.rs",
+          "sha256": "cc6a7d7fa8ab62a7d31a307d6f783cac03c6a6771c23cf35d3aa088cc609af18"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/functional/src/phi1.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:functional:src:phi1",
+        "evidence": [
+          {
+            "path": "code/rust/src/functional/src/phi1.rs",
+            "sha256": "cc6a7d7fa8ab62a7d31a307d6f783cac03c6a6771c23cf35d3aa088cc609af18"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "# Phi1: exact quotient-distance certificates The exact Phi1 path is certificate-gated: ```text Phi1([omega]) = min_alpha ||omega - d0 alpha||_{1,w} ``` A raw representative norm is available only as a display diagnostic. It is not Phi1 and cannot be promoted to a verified quotient-distance result. *",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ExactPhi1Certificate",
+          "VerifiedExactPhi1",
+          "ExactPhi1CertificateError",
+          "Phi1Functional",
+          "l1_mass",
+          "dot",
+          "Phi1FormReplayError",
+          "PrimalDualDiagnostic",
+          "PrimalDualDiagnosticError",
+          "DualWitnessError",
+          "BinaryPhi1Evaluation"
+        ]
+      },
+      "sha256": "d11c867227afc100feb34c6249725c447506387c8aca335492d658ee05f946ca"
+    }
+  ],
+  "current_contract": "d11c867227afc100feb34c6249725c447506387c8aca335492d658ee05f946ca",
+  "current_scoring": "379295043f09a01ff1fc07e0ac4c591ab20165029ba550fb70f73bf88ba2c607",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1620,
+      "original_paths": [
+        "code/rust/src/functional/src/phi1.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/functional/src/phi1.rs\",\n    \"sha256\": \"cc6a7d7fa8ab62a7d31a307d6f783cac03c6a6771c23cf35d3aa088cc609af18\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact rational types present alongside f32/f64 conversions; boundary needs semantic review.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=15, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=124, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/functional/src/phi1.rs\",\n      \"sha256\": \"cc6a7d7fa8ab62a7d31a307d6f783cac03c6a6771c23cf35d3aa088cc609af18\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=1064, methods=55, public_symbols=11).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 124,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 1064,\n    \"max_nesting\": 3,\n    \"own_tests\": 15,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/functional/src/phi1.rs",
+          "sha256": "cc6a7d7fa8ab62a7d31a307d6f783cac03c6a6771c23cf35d3aa088cc609af18"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact rational types present alongside f32/f64 conversions; boundary needs semantic review.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=15, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=124, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/functional/src/phi1.rs",
+            "sha256": "cc6a7d7fa8ab62a7d31a307d6f783cac03c6a6771c23cf35d3aa088cc609af18"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=1064, methods=55, public_symbols=11).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 124,
+          "file_max_ccn": 10,
+          "file_nloc": 1064,
+          "max_nesting": 3,
+          "own_tests": 15
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "379295043f09a01ff1fc07e0ac4c591ab20165029ba550fb70f73bf88ba2c607"
+    }
+  ]
+}

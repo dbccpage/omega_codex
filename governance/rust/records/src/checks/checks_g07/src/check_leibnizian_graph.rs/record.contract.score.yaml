@@ -1,0 +1,172 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs",
+      "sha256": "749e72adf21717aa93104fee552d67cd221c3a0ea913c3511e0aeb0c8bc5b505"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Finite computation: telling vertices apart by marked neighbourhoods, against symmetries. What is computed (exact integers and fractions throughout, no floating point). 1. Every graph on n = 1..6 vertices, one representative per relabelling ",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Adj",
+      "adjacency",
+      "ball",
+      "marked_iso",
+      "has_symmetry_moving",
+      "asymmetric",
+      "relative_indifference",
+      "connected",
+      "parts_reading_a",
+      "parts_reading_b",
+      "class_representatives",
+      "TWELVE",
+      "KTable",
+      "k_table",
+      "absolute_indifference",
+      "Path3",
+      "path3_regression",
+      "Row",
+      "Twelve",
+      "Report",
+      "degree_set",
+      "run",
+      "main"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1588,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs\",\n    \"sha256\": \"749e72adf21717aa93104fee552d67cd221c3a0ea913c3511e0aeb0c8bc5b505\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Finite computation: telling vertices apart by marked neighbourhoods, against symmetries. What is computed (exact integers and fractions throughout, no floating point). 1. Every graph on n = 1..6 vertices, one representative per relabelling \",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Adj\",\n    \"adjacency\",\n    \"ball\",\n    \"marked_iso\",\n    \"has_symmetry_moving\",\n    \"asymmetric\",\n    \"relative_indifference\",\n    \"connected\",\n    \"parts_reading_a\",\n    \"parts_reading_b\",\n    \"class_representatives\",\n    \"TWELVE\",\n    \"KTable\",\n    \"k_table\",\n    \"absolute_indifference\",\n    \"Path3\",\n    \"path3_regression\",\n    \"Row\",\n    \"Twelve\",\n    \"Report\",\n    \"degree_set\",\n    \"run\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs",
+          "sha256": "749e72adf21717aa93104fee552d67cd221c3a0ea913c3511e0aeb0c8bc5b505"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Finite computation: telling vertices apart by marked neighbourhoods, against symmetries. What is computed (exact integers and fractions throughout, no floating point). 1. Every graph on n = 1..6 vertices, one representative per relabelling ",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Adj",
+          "adjacency",
+          "ball",
+          "marked_iso",
+          "has_symmetry_moving",
+          "asymmetric",
+          "relative_indifference",
+          "connected",
+          "parts_reading_a",
+          "parts_reading_b",
+          "class_representatives",
+          "TWELVE",
+          "KTable",
+          "k_table",
+          "absolute_indifference",
+          "Path3",
+          "path3_regression",
+          "Row",
+          "Twelve",
+          "Report",
+          "degree_set",
+          "run",
+          "main"
+        ]
+      },
+      "sha256": "41d119e47a601264dd527ff834f56685f360d3787f2b151004cb887c616dda33"
+    }
+  ],
+  "current_contract": "41d119e47a601264dd527ff834f56685f360d3787f2b151004cb887c616dda33",
+  "current_scoring": "a8de986d7d3ed8c9b1270c8599fb179bc52257d252a582bcbc6e67610dad394d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1654,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs\",\n    \"sha256\": \"749e72adf21717aa93104fee552d67cd221c3a0ea913c3511e0aeb0c8bc5b505\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Exact static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=0, attributed_external_tests=9; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=30, cognitive_upper_bound=151, max_nesting=6\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs\",\n      \"sha256\": \"749e72adf21717aa93104fee552d67cd221c3a0ea913c3511e0aeb0c8bc5b505\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_check_leibnizian_graph.rs\",\n      \"sha256\": \"e4be78b4e2ef4405f80612328d23c98b3c9206c86501fa561f6616deef2d02b9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 151,\n    \"file_max_ccn\": 30,\n    \"file_nloc\": 455,\n    \"max_nesting\": 6,\n    \"tests_attributed_external\": 9,\n    \"tests_own\": 0,\n    \"tests_total\": 9\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs",
+          "sha256": "749e72adf21717aa93104fee552d67cd221c3a0ea913c3511e0aeb0c8bc5b505"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Exact static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=0, attributed_external_tests=9; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=30, cognitive_upper_bound=151, max_nesting=6"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/src/check_leibnizian_graph.rs",
+            "sha256": "749e72adf21717aa93104fee552d67cd221c3a0ea913c3511e0aeb0c8bc5b505"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_check_leibnizian_graph.rs",
+            "sha256": "e4be78b4e2ef4405f80612328d23c98b3c9206c86501fa561f6616deef2d02b9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 151,
+          "file_max_ccn": 30,
+          "file_nloc": 455,
+          "max_nesting": 6,
+          "tests_attributed_external": 9,
+          "tests_own": 0,
+          "tests_total": 9
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a8de986d7d3ed8c9b1270c8599fb179bc52257d252a582bcbc6e67610dad394d"
+    }
+  ]
+}

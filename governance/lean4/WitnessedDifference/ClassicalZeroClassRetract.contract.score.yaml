@@ -1,0 +1,170 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+      "sha256": "a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ClassicalZeroClassRetract.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+        "sha256": "a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ClassicalZeroClassRetract.lean (362 lines, 17772 bytes): 14 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ClassicalRetraction",
+      "retractTarget",
+      "contextualDefect",
+      "retractTarget_xor",
+      "retractTarget_zero",
+      "retractTarget_idem",
+      "retractTarget_glues",
+      "classZ2_retractTarget_zero",
+      "retractTarget_eq_self_iff_class_zero",
+      "classZ2_contextualDefect_eq",
+      "fin_exists_true_or_all_false",
+      "contextualDefect_nonzero_iff_contextual",
+      "retractTarget_eq_self_iff_globalExists",
+      "mkLinearClassicalRetraction",
+      "xor_six_rearrange",
+      "mpSection",
+      "mpRetraction",
+      "mpRetraction_defect_and_control",
+      "ghzSection",
+      "ghzRetraction",
+      "ghzRetraction_defect_and_control",
+      "speckerSection",
+      "speckerRetraction",
+      "speckerRetraction_single_context_defect"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1805,
+      "original_paths": [
+        "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ClassicalZeroClassRetract.lean\",\n    \"sha256\": \"a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ClassicalZeroClassRetract.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ClassicalZeroClassRetract.lean\",\n      \"sha256\": \"a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ClassicalZeroClassRetract.lean (362 lines, 17772 bytes): 14 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ClassicalRetraction\",\n    \"retractTarget\",\n    \"contextualDefect\",\n    \"retractTarget_xor\",\n    \"retractTarget_zero\",\n    \"retractTarget_idem\",\n    \"retractTarget_glues\",\n    \"classZ2_retractTarget_zero\",\n    \"retractTarget_eq_self_iff_class_zero\",\n    \"classZ2_contextualDefect_eq\",\n    \"fin_exists_true_or_all_false\",\n    \"contextualDefect_nonzero_iff_contextual\",\n    \"retractTarget_eq_self_iff_globalExists\",\n    \"mkLinearClassicalRetraction\",\n    \"xor_six_rearrange\",\n    \"mpSection\",\n    \"mpRetraction\",\n    \"mpRetraction_defect_and_control\",\n    \"ghzSection\",\n    \"ghzRetraction\",\n    \"ghzRetraction_defect_and_control\",\n    \"speckerSection\",\n    \"speckerRetraction\",\n    \"speckerRetraction_single_context_defect\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+          "sha256": "a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ClassicalZeroClassRetract.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+            "sha256": "a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ClassicalZeroClassRetract.lean (362 lines, 17772 bytes): 14 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ClassicalRetraction",
+          "retractTarget",
+          "contextualDefect",
+          "retractTarget_xor",
+          "retractTarget_zero",
+          "retractTarget_idem",
+          "retractTarget_glues",
+          "classZ2_retractTarget_zero",
+          "retractTarget_eq_self_iff_class_zero",
+          "classZ2_contextualDefect_eq",
+          "fin_exists_true_or_all_false",
+          "contextualDefect_nonzero_iff_contextual",
+          "retractTarget_eq_self_iff_globalExists",
+          "mkLinearClassicalRetraction",
+          "xor_six_rearrange",
+          "mpSection",
+          "mpRetraction",
+          "mpRetraction_defect_and_control",
+          "ghzSection",
+          "ghzRetraction",
+          "ghzRetraction_defect_and_control",
+          "speckerSection",
+          "speckerRetraction",
+          "speckerRetraction_single_context_defect"
+        ]
+      },
+      "sha256": "ab49dd176389c0f00058198615c725da7ac5269ae558e5fbb6b45dfbb51847bf"
+    }
+  ],
+  "current_contract": "ab49dd176389c0f00058198615c725da7ac5269ae558e5fbb6b45dfbb51847bf",
+  "current_scoring": "a11712b50abd08e96dff7d2868e368c204d07ab7e2888a7e547f0e47d5ed367b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1051,
+      "original_paths": [
+        "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ClassicalZeroClassRetract.lean\",\n    \"sha256\": \"a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ClassicalZeroClassRetract.lean\",\n      \"sha256\": \"a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 9,\n    \"line_count\": 362,\n    \"size_bytes\": 17772,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 14\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+          "sha256": "a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+            "sha256": "a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 9,
+          "line_count": 362,
+          "size_bytes": 17772,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 14
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a11712b50abd08e96dff7d2868e368c204d07ab7e2888a7e547f0e47d5ed367b"
+    }
+  ]
+}

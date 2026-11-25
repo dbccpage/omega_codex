@@ -1,0 +1,131 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_quantum_supplements/mod.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_quantum_supplements/mod.rs",
+      "sha256": "4b129e57e01b5fb7cd20ef1aecb648cdbe55ca413e23755f387b3fdee7c6351b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:wdp_quantum_supplements:code-rust-src-wdp_quantum_supplements-mod.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact finite quantum-mechanics checks over `Q` and `Q(i)`: state discrimination, trace-norm inequalities, partial-transpose witnesses, rational unitaries, and the Trotter response matrix. Auth...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "amplitude_bridge",
+      "born_rule_bounds",
+      "capacity_bounds",
+      "core",
+      "entanglement_witness",
+      "linalg_utils",
+      "small_checks",
+      "spectral_projectors",
+      "state_discrimination",
+      "toric_syndrome",
+      "trace_norm_inequalities",
+      "trotter_poly",
+      "unitary_dynamics"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1382,
+      "original_paths": [
+        "code/rust/src/wdp_quantum_supplements/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_quantum_supplements/mod.rs\",\n    \"sha256\": \"4b129e57e01b5fb7cd20ef1aecb648cdbe55ca413e23755f387b3fdee7c6351b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:wdp_quantum_supplements:code-rust-src-wdp_quantum_supplements-mod.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact finite quantum-mechanics checks over `Q` and `Q(i)`: state discrimination, trace-norm inequalities, partial-transpose witnesses, rational unitaries, and the Trotter response matrix. Auth...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"amplitude_bridge\",\n    \"born_rule_bounds\",\n    \"capacity_bounds\",\n    \"core\",\n    \"entanglement_witness\",\n    \"linalg_utils\",\n    \"small_checks\",\n    \"spectral_projectors\",\n    \"state_discrimination\",\n    \"toric_syndrome\",\n    \"trace_norm_inequalities\",\n    \"trotter_poly\",\n    \"unitary_dynamics\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_quantum_supplements/mod.rs",
+          "sha256": "4b129e57e01b5fb7cd20ef1aecb648cdbe55ca413e23755f387b3fdee7c6351b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:wdp_quantum_supplements:code-rust-src-wdp_quantum_supplements-mod.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact finite quantum-mechanics checks over `Q` and `Q(i)`: state discrimination, trace-norm inequalities, partial-transpose witnesses, rational unitaries, and the Trotter response matrix. Auth...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "amplitude_bridge",
+          "born_rule_bounds",
+          "capacity_bounds",
+          "core",
+          "entanglement_witness",
+          "linalg_utils",
+          "small_checks",
+          "spectral_projectors",
+          "state_discrimination",
+          "toric_syndrome",
+          "trace_norm_inequalities",
+          "trotter_poly",
+          "unitary_dynamics"
+        ]
+      },
+      "sha256": "5a552e9c9745f0b0ca32e52e55a8af3d1925b52bdcee7bba5abc4a48e0e79daa"
+    }
+  ],
+  "current_contract": "5a552e9c9745f0b0ca32e52e55a8af3d1925b52bdcee7bba5abc4a48e0e79daa",
+  "current_scoring": "a82e9499870b1ab588d55364e97e19a74609469839f0c214c6ae2f7cf76c1668",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1267,
+      "original_paths": [
+        "code/rust/src/wdp_quantum_supplements/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_quantum_supplements/mod.rs\",\n    \"sha256\": \"4b129e57e01b5fb7cd20ef1aecb648cdbe55ca413e23755f387b3fdee7c6351b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_quantum_supplements/mod.rs",
+          "sha256": "4b129e57e01b5fb7cd20ef1aecb648cdbe55ca413e23755f387b3fdee7c6351b"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=0, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a82e9499870b1ab588d55364e97e19a74609469839f0c214c6ae2f7cf76c1668"
+    }
+  ]
+}

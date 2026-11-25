@@ -1,0 +1,143 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_standalone_calculi/lean_text.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_standalone_calculi/lean_text.rs",
+      "sha256": "d30e60442484254ac1c63bb72de0a9e9c8506d91eaca72006af047aed136739a"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:wdp_standalone_calculi:code-rust-src-wdp_standalone_calculi-lean_text.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Text scans over Lean source used by the receipt verifier. Hand-written equivalents of the regular expressions in `code/python/src/wdp/standalone_calculi/receipt_verifiers.py` (the crate has no...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "is_word",
+      "splitlines",
+      "strip_lean_comments",
+      "has_word",
+      "has_untrusted_construct",
+      "import_lines",
+      "declared_theorem_full_names",
+      "is_space",
+      "line_starts",
+      "skip_space",
+      "skip_space1",
+      "starts_space",
+      "char_before",
+      "is_name_char",
+      "take_name",
+      "ends_with_any",
+      "split_before_theorems",
+      "split_before_scopes",
+      "keyword_at_line_start"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1504,
+      "original_paths": [
+        "code/rust/src/wdp_standalone_calculi/lean_text.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_standalone_calculi/lean_text.rs\",\n    \"sha256\": \"d30e60442484254ac1c63bb72de0a9e9c8506d91eaca72006af047aed136739a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:wdp_standalone_calculi:code-rust-src-wdp_standalone_calculi-lean_text.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Text scans over Lean source used by the receipt verifier. Hand-written equivalents of the regular expressions in `code/python/src/wdp/standalone_calculi/receipt_verifiers.py` (the crate has no...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"is_word\",\n    \"splitlines\",\n    \"strip_lean_comments\",\n    \"has_word\",\n    \"has_untrusted_construct\",\n    \"import_lines\",\n    \"declared_theorem_full_names\",\n    \"is_space\",\n    \"line_starts\",\n    \"skip_space\",\n    \"skip_space1\",\n    \"starts_space\",\n    \"char_before\",\n    \"is_name_char\",\n    \"take_name\",\n    \"ends_with_any\",\n    \"split_before_theorems\",\n    \"split_before_scopes\",\n    \"keyword_at_line_start\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_standalone_calculi/lean_text.rs",
+          "sha256": "d30e60442484254ac1c63bb72de0a9e9c8506d91eaca72006af047aed136739a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:wdp_standalone_calculi:code-rust-src-wdp_standalone_calculi-lean_text.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Text scans over Lean source used by the receipt verifier. Hand-written equivalents of the regular expressions in `code/python/src/wdp/standalone_calculi/receipt_verifiers.py` (the crate has no...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "is_word",
+          "splitlines",
+          "strip_lean_comments",
+          "has_word",
+          "has_untrusted_construct",
+          "import_lines",
+          "declared_theorem_full_names",
+          "is_space",
+          "line_starts",
+          "skip_space",
+          "skip_space1",
+          "starts_space",
+          "char_before",
+          "is_name_char",
+          "take_name",
+          "ends_with_any",
+          "split_before_theorems",
+          "split_before_scopes",
+          "keyword_at_line_start"
+        ]
+      },
+      "sha256": "783c43274722563168d4fd7a6c235512e9dd4e2fc75729b18095bf51523317c5"
+    }
+  ],
+  "current_contract": "783c43274722563168d4fd7a6c235512e9dd4e2fc75729b18095bf51523317c5",
+  "current_scoring": "7b6a1bd9acfc638cfb91a7e113cf4547e01b55f7edda9484cd83a4cc89eb2f60",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1275,
+      "original_paths": [
+        "code/rust/src/wdp_standalone_calculi/lean_text.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_standalone_calculi/lean_text.rs\",\n    \"sha256\": \"d30e60442484254ac1c63bb72de0a9e9c8506d91eaca72006af047aed136739a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=19, cognitive_upper_bound=205, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_standalone_calculi/lean_text.rs",
+          "sha256": "d30e60442484254ac1c63bb72de0a9e9c8506d91eaca72006af047aed136739a"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=19, cognitive_upper_bound=205, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "7b6a1bd9acfc638cfb91a7e113cf4547e01b55f7edda9484cd83a4cc89eb2f60"
+    }
+  ]
+}

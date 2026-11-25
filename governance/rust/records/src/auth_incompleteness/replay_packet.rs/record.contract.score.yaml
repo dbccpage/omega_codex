@@ -46,11 +46,11 @@
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
     "purpose": "Bounded SHA-256 replay packet: manifest bindings, strict proposal, contract and policy reading, transition-table evaluation and optional formal replay.",
+    "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report.",
     "role": "source module",
     "schema_id": "tfqm.source-contract.v1",
     "source_sha256": "2a4d222b9b0c34f63fbb0533b89b06cc8e625bae4dd0c3a67732f1ed38378a1a",
-    "subject": "code/rust/src/auth_incompleteness/replay_packet.rs",
-    "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report."
+    "subject": "code/rust/src/auth_incompleteness/replay_packet.rs"
   },
   "contract_history": [
     {
@@ -209,11 +209,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "Bounded SHA-256 replay packet: manifest bindings, strict proposal, contract and policy reading, transition-table evaluation and optional formal replay.",
+        "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report.",
         "role": "source module",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "2a4d222b9b0c34f63fbb0533b89b06cc8e625bae4dd0c3a67732f1ed38378a1a",
-        "subject": "code/rust/src/auth_incompleteness/replay_packet.rs",
-        "rebind_note": "PR 526 archive path relocation. The previous source and current source differ only in the archive prefix. The explicit Lean 4.35.0 replay reproduced the recorded packet and carrier report."
+        "subject": "code/rust/src/auth_incompleteness/replay_packet.rs"
       },
       "sha256": "d2ec64d446235c115733acd24995032331bb71ad415cae98cfba2dcef9009342"
     }

@@ -1,0 +1,148 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/wire_primitives/src/enumeration.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/wire_primitives/src/enumeration.rs",
+      "sha256": "fca51b01f0321f917b5fd6f901885e5c1563ed0696cfb299fc3ba387a49c8599"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-enumeration.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Primitive — **enumeration** of the candidate space: pruned by four named lemmas, cross-checked against the unpruned space. Crate boundary: coda-price. Source: `candidates.py::iter_cost1_items`...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "iter_cost1_items",
+      "iter_cost2_deltas",
+      "iter_full_deltas",
+      "BoundaryRecord06f656a7",
+      "BoundaryError06f656a7",
+      "checked_invariant_06f656a7",
+      "arg_tuples",
+      "mentions",
+      "extend_cost2_inst_pairs",
+      "build_cost2_universe",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "pruned_and_unpruned_agree_on_valid_deltas",
+      "the_lemmas_prune_something",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1615,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/enumeration.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/enumeration.rs\",\n    \"sha256\": \"fca51b01f0321f917b5fd6f901885e5c1563ed0696cfb299fc3ba387a49c8599\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-enumeration.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Primitive — **enumeration** of the candidate space: pruned by four named lemmas, cross-checked against the unpruned space. Crate boundary: coda-price. Source: `candidates.py::iter_cost1_items`...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"iter_cost1_items\",\n    \"iter_cost2_deltas\",\n    \"iter_full_deltas\",\n    \"BoundaryRecord06f656a7\",\n    \"BoundaryError06f656a7\",\n    \"checked_invariant_06f656a7\",\n    \"arg_tuples\",\n    \"mentions\",\n    \"extend_cost2_inst_pairs\",\n    \"build_cost2_universe\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"pruned_and_unpruned_agree_on_valid_deltas\",\n    \"the_lemmas_prune_something\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/enumeration.rs",
+          "sha256": "fca51b01f0321f917b5fd6f901885e5c1563ed0696cfb299fc3ba387a49c8599"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-enumeration.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Primitive — **enumeration** of the candidate space: pruned by four named lemmas, cross-checked against the unpruned space. Crate boundary: coda-price. Source: `candidates.py::iter_cost1_items`...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "iter_cost1_items",
+          "iter_cost2_deltas",
+          "iter_full_deltas",
+          "BoundaryRecord06f656a7",
+          "BoundaryError06f656a7",
+          "checked_invariant_06f656a7",
+          "arg_tuples",
+          "mentions",
+          "extend_cost2_inst_pairs",
+          "build_cost2_universe",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "pruned_and_unpruned_agree_on_valid_deltas",
+          "the_lemmas_prune_something",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "0387da77a014813fcc34465280b03a6d636bd563e8bc581ff775db94c87ae000"
+    }
+  ],
+  "current_contract": "0387da77a014813fcc34465280b03a6d636bd563e8bc581ff775db94c87ae000",
+  "current_scoring": "c8b636a22e5e15057e072da13e4bc1b3d469d1b740fc802c6f4d952fd3057a3f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1480,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/enumeration.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/enumeration.rs\",\n    \"sha256\": \"fca51b01f0321f917b5fd6f901885e5c1563ed0696cfb299fc3ba387a49c8599\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=55, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/wire_primitives/src/enumeration.rs\",\n      \"sha256\": \"fca51b01f0321f917b5fd6f901885e5c1563ed0696cfb299fc3ba387a49c8599\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/enumeration.rs",
+          "sha256": "fca51b01f0321f917b5fd6f901885e5c1563ed0696cfb299fc3ba387a49c8599"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=55, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/wire_primitives/src/enumeration.rs",
+            "sha256": "fca51b01f0321f917b5fd6f901885e5c1563ed0696cfb299fc3ba387a49c8599"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "c8b636a22e5e15057e072da13e4bc1b3d469d1b740fc802c6f4d952fd3057a3f"
+    }
+  ]
+}

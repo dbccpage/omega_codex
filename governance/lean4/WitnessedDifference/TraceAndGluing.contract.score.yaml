@@ -1,0 +1,164 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/TraceAndGluing.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/TraceAndGluing.lean",
+      "sha256": "d6c2ac2e51dec63b49866464ded4ab881006484bc324cc5ac1fde932ec701f65"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/TraceAndGluing.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/TraceAndGluing.lean",
+        "sha256": "d6c2ac2e51dec63b49866464ded4ab881006484bc324cc5ac1fde932ec701f65"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/TraceAndGluing.lean (153 lines, 7548 bytes): 10 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Lift",
+      "trace",
+      "no_trace_classifier",
+      "window",
+      "overlapping_allocation",
+      "independentlyWritable",
+      "independent_iff_disjoint",
+      "independent_ten_slot_floor",
+      "walkSetoid",
+      "unrestricted_gluing_of_choice",
+      "Tagged",
+      "tagObs",
+      "rebase",
+      "classFamily",
+      "forgetPoint",
+      "forget_transport",
+      "classFamily_local",
+      "gluing_selects_classes",
+      "unrestricted_gluing_implies_em",
+      "chainNeg",
+      "chain_separates_wlem_em"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1524,
+      "original_paths": [
+        "lean4/WitnessedDifference/TraceAndGluing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/TraceAndGluing.lean\",\n    \"sha256\": \"d6c2ac2e51dec63b49866464ded4ab881006484bc324cc5ac1fde932ec701f65\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/TraceAndGluing.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/TraceAndGluing.lean\",\n      \"sha256\": \"d6c2ac2e51dec63b49866464ded4ab881006484bc324cc5ac1fde932ec701f65\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/TraceAndGluing.lean (153 lines, 7548 bytes): 10 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Lift\",\n    \"trace\",\n    \"no_trace_classifier\",\n    \"window\",\n    \"overlapping_allocation\",\n    \"independentlyWritable\",\n    \"independent_iff_disjoint\",\n    \"independent_ten_slot_floor\",\n    \"walkSetoid\",\n    \"unrestricted_gluing_of_choice\",\n    \"Tagged\",\n    \"tagObs\",\n    \"rebase\",\n    \"classFamily\",\n    \"forgetPoint\",\n    \"forget_transport\",\n    \"classFamily_local\",\n    \"gluing_selects_classes\",\n    \"unrestricted_gluing_implies_em\",\n    \"chainNeg\",\n    \"chain_separates_wlem_em\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/TraceAndGluing.lean",
+          "sha256": "d6c2ac2e51dec63b49866464ded4ab881006484bc324cc5ac1fde932ec701f65"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/TraceAndGluing.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/TraceAndGluing.lean",
+            "sha256": "d6c2ac2e51dec63b49866464ded4ab881006484bc324cc5ac1fde932ec701f65"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/TraceAndGluing.lean (153 lines, 7548 bytes): 10 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Lift",
+          "trace",
+          "no_trace_classifier",
+          "window",
+          "overlapping_allocation",
+          "independentlyWritable",
+          "independent_iff_disjoint",
+          "independent_ten_slot_floor",
+          "walkSetoid",
+          "unrestricted_gluing_of_choice",
+          "Tagged",
+          "tagObs",
+          "rebase",
+          "classFamily",
+          "forgetPoint",
+          "forget_transport",
+          "classFamily_local",
+          "gluing_selects_classes",
+          "unrestricted_gluing_implies_em",
+          "chainNeg",
+          "chain_separates_wlem_em"
+        ]
+      },
+      "sha256": "8d6c5903714f5e42f613ef8dec92c9dfe66f2114a70e2eb7bb636cfed0427391"
+    }
+  ],
+  "current_contract": "8d6c5903714f5e42f613ef8dec92c9dfe66f2114a70e2eb7bb636cfed0427391",
+  "current_scoring": "b0644e9ec658ea90bb41b3a0499dc16b64b4f7ea775823e99d6ba65b9a6e5cbe",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1029,
+      "original_paths": [
+        "lean4/WitnessedDifference/TraceAndGluing.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/TraceAndGluing.lean\",\n    \"sha256\": \"d6c2ac2e51dec63b49866464ded4ab881006484bc324cc5ac1fde932ec701f65\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/TraceAndGluing.lean\",\n      \"sha256\": \"d6c2ac2e51dec63b49866464ded4ab881006484bc324cc5ac1fde932ec701f65\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 11,\n    \"line_count\": 153,\n    \"size_bytes\": 7548,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 10\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/TraceAndGluing.lean",
+          "sha256": "d6c2ac2e51dec63b49866464ded4ab881006484bc324cc5ac1fde932ec701f65"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/TraceAndGluing.lean",
+            "sha256": "d6c2ac2e51dec63b49866464ded4ab881006484bc324cc5ac1fde932ec701f65"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 11,
+          "line_count": 153,
+          "size_bytes": 7548,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 10
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "b0644e9ec658ea90bb41b3a0499dc16b64b4f7ea775823e99d6ba65b9a6e5cbe"
+    }
+  ]
+}

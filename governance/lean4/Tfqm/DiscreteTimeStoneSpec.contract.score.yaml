@@ -1,0 +1,585 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/DiscreteTimeStoneSpec.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/DiscreteTimeStoneSpec.lean",
+      "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:DiscreteTimeStoneSpec",
+    "symbols": [
+      "QParamGroup",
+      "discreteEvolution",
+      "discreteEvolution_add",
+      "discreteEvolution_zero",
+      "discreteEvolution_one",
+      "discreteEvolution_neg",
+      "U_natMul",
+      "U_neg",
+      "U_int",
+      "U_eq_discreteEvolution",
+      "U_inv_nat",
+      "roots_of_all_orders",
+      "sq_root_neg",
+      "neg_ne_self_of_ne_zero",
+      "half_step_not_unique",
+      "matrix_half_step_not_unique",
+      "R345",
+      "R345_transpose",
+      "R345_orthogonal",
+      "R345_det",
+      "R345_pow_orthogonal",
+      "four_fifths_den",
+      "nat_mul_self_ne_five",
+      "four_fifths_not_rat_square",
+      "no_rational_half_step",
+      "no_qparam_group_through_R345"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/DiscreteTimeStoneSpec.lean at sha256 f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/DiscreteTimeStoneSpec.lean",
+        "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1395,
+      "original_paths": [
+        "lean4/DiscreteTimeStoneSpec.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/DiscreteTimeStoneSpec.lean\nsource_sha256: 78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:born-effect-valuation:78e72d0c08b7980ee60a\nsymbols:\n- R345\n- R345_det\n- R345_orthogonal\n- R345_pow_orthogonal\n- R345_transpose\n- U_eq_discreteEvolution\n- U_int\n- U_inv_nat\n- U_natMul\n- U_neg\n- discreteEvolution\n- discreteEvolution_add\n- discreteEvolution_neg\n- discreteEvolution_one\n- discreteEvolution_zero\n- four_fifths_den\n- four_fifths_not_rat_square\n- half_step_not_unique\n- matrix_half_step_not_unique\n- nat_mul_self_ne_five\n- neg_ne_self_of_ne_zero\n- no_qparam_group_through_R345\n- no_rational_half_step\n- roots_of_all_orders\n- sq_root_neg\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- No topology or continuum completion is available on the carrier; a Q-parameter group is the strongest\n  finite notion of continuous time used here.\n- The general triviality of Q-parameter groups over Q(i) (unique factorisation in Z[i]) is not proved;\n  recorded as an open obligation.\nevidence:\n- dag/results/FQ-GAP-STONE-CONTINUOUS-TIME/runs/20261020T225000Z_discrete_time_spec/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "No topology or continuum completion is available on the carrier; a Q-parameter group is the strongest finite notion of continuous time used here.",
+          "The general triviality of Q-parameter groups over Q(i) (unique factorisation in Z[i]) is not proved; recorded as an open obligation."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:born-effect-valuation:78e72d0c08b7980ee60a",
+        "evidence": [
+          "dag/results/FQ-GAP-STONE-CONTINUOUS-TIME/runs/20261020T225000Z_discrete_time_spec/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda",
+        "subject": "lean4/DiscreteTimeStoneSpec.lean",
+        "symbols": [
+          "R345",
+          "R345_det",
+          "R345_orthogonal",
+          "R345_pow_orthogonal",
+          "R345_transpose",
+          "U_eq_discreteEvolution",
+          "U_int",
+          "U_inv_nat",
+          "U_natMul",
+          "U_neg",
+          "discreteEvolution",
+          "discreteEvolution_add",
+          "discreteEvolution_neg",
+          "discreteEvolution_one",
+          "discreteEvolution_zero",
+          "four_fifths_den",
+          "four_fifths_not_rat_square",
+          "half_step_not_unique",
+          "matrix_half_step_not_unique",
+          "nat_mul_self_ne_five",
+          "neg_ne_self_of_ne_zero",
+          "no_qparam_group_through_R345",
+          "no_rational_half_step",
+          "roots_of_all_orders",
+          "sq_root_neg"
+        ]
+      },
+      "sha256": "9e77815c70d5b65063baf34b4f8904ce947d1526b047fd859db4f76d3cda0382"
+    },
+    {
+      "bytes": 1591,
+      "original_paths": [
+        "lean4/DiscreteTimeStoneSpec.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/DiscreteTimeStoneSpec.lean\",\n    \"sha256\": \"78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DiscreteTimeStoneSpec.lean\",\n      \"sha256\": \"78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda\",\n  \"subject\": \"lean4/DiscreteTimeStoneSpec.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/DiscreteTimeStoneSpec.lean",
+          "sha256": "78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/DiscreteTimeStoneSpec.lean",
+            "sha256": "78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda",
+        "subject": "lean4/DiscreteTimeStoneSpec.lean"
+      },
+      "sha256": "b6b99335e734f471c572f6c39795a69c928a7dab16908916a07fb94451505951"
+    },
+    {
+      "bytes": 1591,
+      "original_paths": [
+        "lean4/DiscreteTimeStoneSpec.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/DiscreteTimeStoneSpec.lean\",\n    \"sha256\": \"f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DiscreteTimeStoneSpec.lean\",\n      \"sha256\": \"f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda\",\n  \"subject\": \"lean4/DiscreteTimeStoneSpec.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/DiscreteTimeStoneSpec.lean",
+          "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/DiscreteTimeStoneSpec.lean",
+            "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda",
+        "subject": "lean4/DiscreteTimeStoneSpec.lean"
+      },
+      "sha256": "8115651599bc35987666e4fdf6c0333c27771312d282d6da67a845809b36c4ac"
+    },
+    {
+      "sha256": "ac86fe1b4c4c3bf4134d9e0273cdd7a970090002b309fff5dd3072dc329f474f",
+      "bytes": 1394,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/DiscreteTimeStoneSpec.lean",
+          "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/DiscreteTimeStoneSpec",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "QParamGroup",
+          "discreteEvolution",
+          "discreteEvolution_add",
+          "discreteEvolution_zero",
+          "discreteEvolution_one",
+          "discreteEvolution_neg",
+          "U_natMul",
+          "U_neg",
+          "U_int",
+          "U_eq_discreteEvolution",
+          "U_inv_nat",
+          "roots_of_all_orders",
+          "sq_root_neg",
+          "neg_ne_self_of_ne_zero",
+          "half_step_not_unique",
+          "matrix_half_step_not_unique",
+          "R345",
+          "R345_transpose",
+          "R345_orthogonal",
+          "R345_det",
+          "R345_pow_orthogonal",
+          "four_fifths_den",
+          "nat_mul_self_ne_five",
+          "four_fifths_not_rat_square",
+          "no_rational_half_step",
+          "no_qparam_group_through_R345"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/DiscreteTimeStoneSpec.lean\",\n    \"sha256\": \"f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/DiscreteTimeStoneSpec\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"QParamGroup\",\n    \"discreteEvolution\",\n    \"discreteEvolution_add\",\n    \"discreteEvolution_zero\",\n    \"discreteEvolution_one\",\n    \"discreteEvolution_neg\",\n    \"U_natMul\",\n    \"U_neg\",\n    \"U_int\",\n    \"U_eq_discreteEvolution\",\n    \"U_inv_nat\",\n    \"roots_of_all_orders\",\n    \"sq_root_neg\",\n    \"neg_ne_self_of_ne_zero\",\n    \"half_step_not_unique\",\n    \"matrix_half_step_not_unique\",\n    \"R345\",\n    \"R345_transpose\",\n    \"R345_orthogonal\",\n    \"R345_det\",\n    \"R345_pow_orthogonal\",\n    \"four_fifths_den\",\n    \"nat_mul_self_ne_five\",\n    \"four_fifths_not_rat_square\",\n    \"no_rational_half_step\",\n    \"no_qparam_group_through_R345\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/DiscreteTimeStoneSpec.lean"
+      ]
+    },
+    {
+      "sha256": "472e684064d18de3029d5e65e0fc0694de2971d7169910cda7352ad060d0f712",
+      "bytes": 1698,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/DiscreteTimeStoneSpec.lean",
+          "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:DiscreteTimeStoneSpec",
+        "symbols": [
+          "QParamGroup",
+          "discreteEvolution",
+          "discreteEvolution_add",
+          "discreteEvolution_zero",
+          "discreteEvolution_one",
+          "discreteEvolution_neg",
+          "U_natMul",
+          "U_neg",
+          "U_int",
+          "U_eq_discreteEvolution",
+          "U_inv_nat",
+          "roots_of_all_orders",
+          "sq_root_neg",
+          "neg_ne_self_of_ne_zero",
+          "half_step_not_unique",
+          "matrix_half_step_not_unique",
+          "R345",
+          "R345_transpose",
+          "R345_orthogonal",
+          "R345_det",
+          "R345_pow_orthogonal",
+          "four_fifths_den",
+          "nat_mul_self_ne_five",
+          "four_fifths_not_rat_square",
+          "no_rational_half_step",
+          "no_qparam_group_through_R345"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/DiscreteTimeStoneSpec.lean at sha256 f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/DiscreteTimeStoneSpec.lean",
+            "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/DiscreteTimeStoneSpec.lean\",\n    \"sha256\": \"f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:DiscreteTimeStoneSpec\",\n  \"symbols\": [\n    \"QParamGroup\",\n    \"discreteEvolution\",\n    \"discreteEvolution_add\",\n    \"discreteEvolution_zero\",\n    \"discreteEvolution_one\",\n    \"discreteEvolution_neg\",\n    \"U_natMul\",\n    \"U_neg\",\n    \"U_int\",\n    \"U_eq_discreteEvolution\",\n    \"U_inv_nat\",\n    \"roots_of_all_orders\",\n    \"sq_root_neg\",\n    \"neg_ne_self_of_ne_zero\",\n    \"half_step_not_unique\",\n    \"matrix_half_step_not_unique\",\n    \"R345\",\n    \"R345_transpose\",\n    \"R345_orthogonal\",\n    \"R345_det\",\n    \"R345_pow_orthogonal\",\n    \"four_fifths_den\",\n    \"nat_mul_self_ne_five\",\n    \"four_fifths_not_rat_square\",\n    \"no_rational_half_step\",\n    \"no_qparam_group_through_R345\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/DiscreteTimeStoneSpec.lean at sha256 f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/DiscreteTimeStoneSpec.lean\",\n      \"sha256\": \"f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/DiscreteTimeStoneSpec.lean"
+      ]
+    }
+  ],
+  "current_contract": "472e684064d18de3029d5e65e0fc0694de2971d7169910cda7352ad060d0f712",
+  "current_scoring": "cd7886676db3b414a8ddf0214e3898e64e7ce730e1abf85e7cb55fdd9671cd90",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "lean4/DiscreteTimeStoneSpec.lean.contract.yaml": "9e77815c70d5b65063baf34b4f8904ce947d1526b047fd859db4f76d3cda0382",
+    "lean4/DiscreteTimeStoneSpec.lean.score.yaml": "6efbd8b264ed6cf30c2ebb505417cd7d4a38df1e666488e80931ac950973e86b"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 920,
+      "original_paths": [
+        "lean4/DiscreteTimeStoneSpec.lean.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/DiscreteTimeStoneSpec.lean\nsource_sha256: 78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/FQ-GAP-STONE-CONTINUOUS-TIME/runs/20261020T225000Z_discrete_time_spec/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/FQ-GAP-STONE-CONTINUOUS-TIME/runs/20261020T225000Z_discrete_time_spec/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda",
+        "subject": "lean4/DiscreteTimeStoneSpec.lean"
+      },
+      "sha256": "6efbd8b264ed6cf30c2ebb505417cd7d4a38df1e666488e80931ac950973e86b"
+    },
+    {
+      "bytes": 1584,
+      "original_paths": [
+        "lean4/DiscreteTimeStoneSpec.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/DiscreteTimeStoneSpec.lean\",\n    \"sha256\": \"78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DiscreteTimeStoneSpec.lean\",\n      \"sha256\": \"78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/DiscreteTimeStoneSpec.lean",
+          "sha256": "78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/DiscreteTimeStoneSpec.lean",
+            "sha256": "78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "e2a14295828b9374d8c58acd51ef2ef0e48db6d8d55dab2ca44fa6937e96f440"
+    },
+    {
+      "bytes": 2018,
+      "original_paths": [
+        "lean4/DiscreteTimeStoneSpec.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/DiscreteTimeStoneSpec.lean\",\n    \"sha256\": \"f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DiscreteTimeStoneSpec.lean\",\n      \"sha256\": \"f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/DiscreteTimeStoneSpec.lean\",\n    \"from_sha256\": \"78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/DiscreteTimeStoneSpec.lean",
+          "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/DiscreteTimeStoneSpec.lean",
+            "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/DiscreteTimeStoneSpec.lean",
+          "from_sha256": "78e72d0c08b7980ee60a6c6370e3a7c65d43bd6befcf0b816d89c22048a77eda",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "1a6500d55e6b446a4787303aa6de270598c5462af7dbadb0dcc04ea5d386f582"
+    },
+    {
+      "sha256": "0910961dca5a24cece693527dc8edbd3c0d595e2944852776fb26f1ef0a2a51e",
+      "bytes": 1155,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/DiscreteTimeStoneSpec.lean",
+          "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/DiscreteTimeStoneSpec.lean",
+            "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225"
+          },
+          {
+            "path": "lean4/tfqm/DiscreteTimeStoneSpec.lean.doc.yaml",
+            "sha256": "a9bd099acb35c20092c4aa84f8ee74f7873475ddb8544a2d88a7501ff106bf90"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 298,
+          "size_bytes": 12924,
+          "sorry_count": 0,
+          "theorem_count": 23
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/DiscreteTimeStoneSpec.lean\",\n    \"sha256\": \"f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/DiscreteTimeStoneSpec.lean\",\n      \"sha256\": \"f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225\"\n    },\n    {\n      \"path\": \"lean4/tfqm/DiscreteTimeStoneSpec.lean.doc.yaml\",\n      \"sha256\": \"a9bd099acb35c20092c4aa84f8ee74f7873475ddb8544a2d88a7501ff106bf90\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 298,\n    \"size_bytes\": 12924,\n    \"sorry_count\": 0,\n    \"theorem_count\": 23\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/DiscreteTimeStoneSpec.lean"
+      ]
+    },
+    {
+      "sha256": "cd7886676db3b414a8ddf0214e3898e64e7ce730e1abf85e7cb55fdd9671cd90",
+      "bytes": 1159,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/DiscreteTimeStoneSpec.lean",
+          "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 298,
+          "size_bytes": 12924,
+          "theorem_count": 23,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 26
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/DiscreteTimeStoneSpec.lean",
+            "sha256": "f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/DiscreteTimeStoneSpec.lean\",\n    \"sha256\": \"f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 298,\n    \"size_bytes\": 12924,\n    \"theorem_count\": 23,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 26\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/DiscreteTimeStoneSpec.lean\",\n      \"sha256\": \"f93836d6e4d23d84f1ef8859d0b27fc1dad268491062abbac01830e5bb25e225\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/DiscreteTimeStoneSpec.lean"
+      ]
+    }
+  ]
+}

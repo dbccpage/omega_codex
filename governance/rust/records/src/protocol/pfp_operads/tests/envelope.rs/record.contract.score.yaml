@@ -1,0 +1,163 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/envelope.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/envelope.rs",
+      "sha256": "ce6ff8bac8ec06cebaa0610069774340ae596a7d7e35727720b222adce4ac0d7"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-envelope.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The reply envelope: the structure rules in their fixed order, then the canon typing.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "slot",
+      "candidate",
+      "step",
+      "lawful",
+      "errors",
+      "edited",
+      "refused",
+      "a_lawful_reply_is_accepted_typed_and_bound_to_the_licensed_operation",
+      "every_catalogue_slot_is_reported_exactly_once",
+      "a_provided_slot_has_a_value_and_any_other_slot_has_only_a_reason",
+      "a_required_slot_must_be_provided",
+      "a_candidate_states_its_arity_quotes_a_source_and_cites_known_things",
+      "a_repeated_candidate_id_is_an_error_and_both_copies_are_listed",
+      "a_move_is_logged_or_refused_and_names_only_known_things",
+      "the_ddc_word_keeps_reply_order_and_only_canon_letters",
+      "errors_come_in_the_fixed_order",
+      "typing",
+      "a_candidate_is_typed_only_by_canon_colours_and_typing_never_changes_the_verdict",
+      "only_the_checkers_own_signature_is_licensed",
+      "the_colours_and_the_licensed_table_are_the_canons",
+      "a_request_is_closed_and_typed",
+      "status",
+      "respond_reports_the_envelope_and_the_version",
+      "the_command_reads_an_envelope_file_and_states_its_version",
+      "the_shipped_example_is_accepted"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2034,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/envelope.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/envelope.rs\",\n    \"sha256\": \"ce6ff8bac8ec06cebaa0610069774340ae596a7d7e35727720b222adce4ac0d7\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-envelope.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The reply envelope: the structure rules in their fixed order, then the canon typing.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"slot\",\n    \"candidate\",\n    \"step\",\n    \"lawful\",\n    \"errors\",\n    \"edited\",\n    \"refused\",\n    \"a_lawful_reply_is_accepted_typed_and_bound_to_the_licensed_operation\",\n    \"every_catalogue_slot_is_reported_exactly_once\",\n    \"a_provided_slot_has_a_value_and_any_other_slot_has_only_a_reason\",\n    \"a_required_slot_must_be_provided\",\n    \"a_candidate_states_its_arity_quotes_a_source_and_cites_known_things\",\n    \"a_repeated_candidate_id_is_an_error_and_both_copies_are_listed\",\n    \"a_move_is_logged_or_refused_and_names_only_known_things\",\n    \"the_ddc_word_keeps_reply_order_and_only_canon_letters\",\n    \"errors_come_in_the_fixed_order\",\n    \"typing\",\n    \"a_candidate_is_typed_only_by_canon_colours_and_typing_never_changes_the_verdict\",\n    \"only_the_checkers_own_signature_is_licensed\",\n    \"the_colours_and_the_licensed_table_are_the_canons\",\n    \"a_request_is_closed_and_typed\",\n    \"status\",\n    \"respond_reports_the_envelope_and_the_version\",\n    \"the_command_reads_an_envelope_file_and_states_its_version\",\n    \"the_shipped_example_is_accepted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/envelope.rs",
+          "sha256": "ce6ff8bac8ec06cebaa0610069774340ae596a7d7e35727720b222adce4ac0d7"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-envelope.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The reply envelope: the structure rules in their fixed order, then the canon typing.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "slot",
+          "candidate",
+          "step",
+          "lawful",
+          "errors",
+          "edited",
+          "refused",
+          "a_lawful_reply_is_accepted_typed_and_bound_to_the_licensed_operation",
+          "every_catalogue_slot_is_reported_exactly_once",
+          "a_provided_slot_has_a_value_and_any_other_slot_has_only_a_reason",
+          "a_required_slot_must_be_provided",
+          "a_candidate_states_its_arity_quotes_a_source_and_cites_known_things",
+          "a_repeated_candidate_id_is_an_error_and_both_copies_are_listed",
+          "a_move_is_logged_or_refused_and_names_only_known_things",
+          "the_ddc_word_keeps_reply_order_and_only_canon_letters",
+          "errors_come_in_the_fixed_order",
+          "typing",
+          "a_candidate_is_typed_only_by_canon_colours_and_typing_never_changes_the_verdict",
+          "only_the_checkers_own_signature_is_licensed",
+          "the_colours_and_the_licensed_table_are_the_canons",
+          "a_request_is_closed_and_typed",
+          "status",
+          "respond_reports_the_envelope_and_the_version",
+          "the_command_reads_an_envelope_file_and_states_its_version",
+          "the_shipped_example_is_accepted"
+        ]
+      },
+      "sha256": "23507c43ea39b0fa902675d5f535a22c3f2f23eb893fd47f7b1913a6fb030a8c"
+    }
+  ],
+  "current_contract": "23507c43ea39b0fa902675d5f535a22c3f2f23eb893fd47f7b1913a6fb030a8c",
+  "current_scoring": "85d7eb3c732154c40976095ec1860994ea996e7fe7aa8b922be565d0b931d38d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1528,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/envelope.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/envelope.rs\",\n    \"sha256\": \"ce6ff8bac8ec06cebaa0610069774340ae596a7d7e35727720b222adce4ac0d7\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=16 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=0, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/envelope.rs\",\n      \"sha256\": \"ce6ff8bac8ec06cebaa0610069774340ae596a7d7e35727720b222adce4ac0d7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 2\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/envelope.rs",
+          "sha256": "ce6ff8bac8ec06cebaa0610069774340ae596a7d7e35727720b222adce4ac0d7"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=16 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=0, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/envelope.rs",
+            "sha256": "ce6ff8bac8ec06cebaa0610069774340ae596a7d7e35727720b222adce4ac0d7"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "85d7eb3c732154c40976095ec1860994ea996e7fe7aa8b922be565d0b931d38d"
+    }
+  ]
+}

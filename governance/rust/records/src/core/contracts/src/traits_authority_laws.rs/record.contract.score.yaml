@@ -1,0 +1,208 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/contracts/src/traits_authority_laws.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/contracts/src/traits_authority_laws.rs",
+      "sha256": "8344127d7bd445faa6a855e9aac2372f245e53f9503c94c2e0939ae82505c15a"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-traits_authority_laws.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Compatibility law markers for older generated bindings. The canonical descriptor law model lives in `crate::descriptors::laws`. This module remains as a lightweight compatibility shim and must...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "PhiLaw",
+      "StructureLaw",
+      "EffectLaw",
+      "AuthorityLaw",
+      "CapabilityLaw",
+      "NonIncreasing",
+      "Reducing",
+      "PreservingPhi",
+      "UnclaimedPhi",
+      "StructurePreserving",
+      "StructureTransforming",
+      "StructureReductive",
+      "Pure",
+      "ReadOnly",
+      "StatefulDeclared",
+      "RequiredLaw",
+      "ForbiddenLaw",
+      "AllowedLaw",
+      "Required",
+      "Forbidden",
+      "Allowed",
+      "CapabilitySetting",
+      "NoAuthority",
+      "EvidenceOnlyAuthority",
+      "FactOnlyAuthority",
+      "RequiresEvaluatorAuthority",
+      "RequestsDecisionAuthority",
+      "AuthorizesTransitionAuthority",
+      "StateTransitionAuthority",
+      "StrictContractLaw",
+      "assert_candidate_laws",
+      "assert_engine_laws",
+      "assert_certificate_laws",
+      "assert_policy_laws",
+      "assert_witness_laws",
+      "assert_replay_laws",
+      "assert_terminalizer_laws",
+      "assert_public_verify_laws",
+      "assert_math_object_laws",
+      "assert_math_computation_laws",
+      "assert_llm_adapter_laws",
+      "assert_packetization_laws",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2302,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/traits_authority_laws.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/traits_authority_laws.rs\",\n    \"sha256\": \"8344127d7bd445faa6a855e9aac2372f245e53f9503c94c2e0939ae82505c15a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-traits_authority_laws.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Compatibility law markers for older generated bindings. The canonical descriptor law model lives in `crate::descriptors::laws`. This module remains as a lightweight compatibility shim and must...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"PhiLaw\",\n    \"StructureLaw\",\n    \"EffectLaw\",\n    \"AuthorityLaw\",\n    \"CapabilityLaw\",\n    \"NonIncreasing\",\n    \"Reducing\",\n    \"PreservingPhi\",\n    \"UnclaimedPhi\",\n    \"StructurePreserving\",\n    \"StructureTransforming\",\n    \"StructureReductive\",\n    \"Pure\",\n    \"ReadOnly\",\n    \"StatefulDeclared\",\n    \"RequiredLaw\",\n    \"ForbiddenLaw\",\n    \"AllowedLaw\",\n    \"Required\",\n    \"Forbidden\",\n    \"Allowed\",\n    \"CapabilitySetting\",\n    \"NoAuthority\",\n    \"EvidenceOnlyAuthority\",\n    \"FactOnlyAuthority\",\n    \"RequiresEvaluatorAuthority\",\n    \"RequestsDecisionAuthority\",\n    \"AuthorizesTransitionAuthority\",\n    \"StateTransitionAuthority\",\n    \"StrictContractLaw\",\n    \"assert_candidate_laws\",\n    \"assert_engine_laws\",\n    \"assert_certificate_laws\",\n    \"assert_policy_laws\",\n    \"assert_witness_laws\",\n    \"assert_replay_laws\",\n    \"assert_terminalizer_laws\",\n    \"assert_public_verify_laws\",\n    \"assert_math_object_laws\",\n    \"assert_math_computation_laws\",\n    \"assert_llm_adapter_laws\",\n    \"assert_packetization_laws\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/traits_authority_laws.rs",
+          "sha256": "8344127d7bd445faa6a855e9aac2372f245e53f9503c94c2e0939ae82505c15a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-traits_authority_laws.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Compatibility law markers for older generated bindings. The canonical descriptor law model lives in `crate::descriptors::laws`. This module remains as a lightweight compatibility shim and must...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "PhiLaw",
+          "StructureLaw",
+          "EffectLaw",
+          "AuthorityLaw",
+          "CapabilityLaw",
+          "NonIncreasing",
+          "Reducing",
+          "PreservingPhi",
+          "UnclaimedPhi",
+          "StructurePreserving",
+          "StructureTransforming",
+          "StructureReductive",
+          "Pure",
+          "ReadOnly",
+          "StatefulDeclared",
+          "RequiredLaw",
+          "ForbiddenLaw",
+          "AllowedLaw",
+          "Required",
+          "Forbidden",
+          "Allowed",
+          "CapabilitySetting",
+          "NoAuthority",
+          "EvidenceOnlyAuthority",
+          "FactOnlyAuthority",
+          "RequiresEvaluatorAuthority",
+          "RequestsDecisionAuthority",
+          "AuthorizesTransitionAuthority",
+          "StateTransitionAuthority",
+          "StrictContractLaw",
+          "assert_candidate_laws",
+          "assert_engine_laws",
+          "assert_certificate_laws",
+          "assert_policy_laws",
+          "assert_witness_laws",
+          "assert_replay_laws",
+          "assert_terminalizer_laws",
+          "assert_public_verify_laws",
+          "assert_math_object_laws",
+          "assert_math_computation_laws",
+          "assert_llm_adapter_laws",
+          "assert_packetization_laws",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "2e056b93b110ba20b68da3b66dff4be19dcf2d278c5df599c4a8393f7158ce26"
+    }
+  ],
+  "current_contract": "2e056b93b110ba20b68da3b66dff4be19dcf2d278c5df599c4a8393f7158ce26",
+  "current_scoring": "2fe17a6fa76a5072cc9562af307f32ad3e11b6834f5232cbcf5cf7c8209a754a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1487,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/traits_authority_laws.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/traits_authority_laws.rs\",\n    \"sha256\": \"8344127d7bd445faa6a855e9aac2372f245e53f9503c94c2e0939ae82505c15a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/contracts/src/traits_authority_laws.rs\",\n      \"sha256\": \"8344127d7bd445faa6a855e9aac2372f245e53f9503c94c2e0939ae82505c15a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/traits_authority_laws.rs",
+          "sha256": "8344127d7bd445faa6a855e9aac2372f245e53f9503c94c2e0939ae82505c15a"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/contracts/src/traits_authority_laws.rs",
+            "sha256": "8344127d7bd445faa6a855e9aac2372f245e53f9503c94c2e0939ae82505c15a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "2fe17a6fa76a5072cc9562af307f32ad3e11b6834f5232cbcf5cf7c8209a754a"
+    }
+  ]
+}

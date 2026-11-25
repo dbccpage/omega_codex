@@ -1,0 +1,155 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g05/src/test_gap_catalog.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g05/src/test_gap_catalog.rs",
+      "sha256": "61d73d9889772933344995a34d7c6965bdf9806359035ffb312961b49649b2cd"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g05/src/test_gap_catalog.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Test gap catalog generator. Port of the former `scripts/generate_test_gap_catalog.py`. Merges the two adversary reviews of the derivation DAG nodes into `dag/test_gap_catalog.json` and `dag/test_gap_catalog.md`. It is a bookkeeping generato",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "STATIC_PATH",
+      "CRITIQUES_PATH",
+      "VERIFIED_EXECUTION",
+      "hygiene_violations",
+      "assert_claim_hygiene",
+      "is_execution_only",
+      "Existing",
+      "split_existing_execution_items",
+      "execution_evidence",
+      "parse_adv1_items",
+      "Inputs",
+      "load_inputs",
+      "has_rust_modules",
+      "synthesize_catalog",
+      "percent",
+      "generate_markdown",
+      "utc_now_iso",
+      "iso_from_unix",
+      "main"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1588,
+      "original_paths": [
+        "code/rust/src/checks/checks_g05/src/test_gap_catalog.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g05/src/test_gap_catalog.rs\",\n    \"sha256\": \"61d73d9889772933344995a34d7c6965bdf9806359035ffb312961b49649b2cd\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g05/src/test_gap_catalog.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Test gap catalog generator. Port of the former `scripts/generate_test_gap_catalog.py`. Merges the two adversary reviews of the derivation DAG nodes into `dag/test_gap_catalog.json` and `dag/test_gap_catalog.md`. It is a bookkeeping generato\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"STATIC_PATH\",\n    \"CRITIQUES_PATH\",\n    \"VERIFIED_EXECUTION\",\n    \"hygiene_violations\",\n    \"assert_claim_hygiene\",\n    \"is_execution_only\",\n    \"Existing\",\n    \"split_existing_execution_items\",\n    \"execution_evidence\",\n    \"parse_adv1_items\",\n    \"Inputs\",\n    \"load_inputs\",\n    \"has_rust_modules\",\n    \"synthesize_catalog\",\n    \"percent\",\n    \"generate_markdown\",\n    \"utc_now_iso\",\n    \"iso_from_unix\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g05/src/test_gap_catalog.rs",
+          "sha256": "61d73d9889772933344995a34d7c6965bdf9806359035ffb312961b49649b2cd"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g05/src/test_gap_catalog.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Test gap catalog generator. Port of the former `scripts/generate_test_gap_catalog.py`. Merges the two adversary reviews of the derivation DAG nodes into `dag/test_gap_catalog.json` and `dag/test_gap_catalog.md`. It is a bookkeeping generato",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "STATIC_PATH",
+          "CRITIQUES_PATH",
+          "VERIFIED_EXECUTION",
+          "hygiene_violations",
+          "assert_claim_hygiene",
+          "is_execution_only",
+          "Existing",
+          "split_existing_execution_items",
+          "execution_evidence",
+          "parse_adv1_items",
+          "Inputs",
+          "load_inputs",
+          "has_rust_modules",
+          "synthesize_catalog",
+          "percent",
+          "generate_markdown",
+          "utc_now_iso",
+          "iso_from_unix",
+          "main"
+        ]
+      },
+      "sha256": "6ff1cafc2bffd3b5dd4aba1884f52f079d3425b3669b1a3c3df6009a0da79342"
+    }
+  ],
+  "current_contract": "6ff1cafc2bffd3b5dd4aba1884f52f079d3425b3669b1a3c3df6009a0da79342",
+  "current_scoring": "f737dadf85b6d27377c93ecf7c61339fb595ce8720279d4e6f1e7b2894e6c9aa",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1249,
+      "original_paths": [
+        "code/rust/src/checks/checks_g05/src/test_gap_catalog.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g05/src/test_gap_catalog.rs\",\n    \"sha256\": \"61d73d9889772933344995a34d7c6965bdf9806359035ffb312961b49649b2cd\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Exact static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"zero own and attributed external tests in M1 extraction\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=49, cognitive_upper_bound=187, max_nesting=5\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 187,\n    \"file_max_ccn\": 49,\n    \"file_nloc\": 823,\n    \"max_nesting\": 5,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 0,\n    \"tests_total\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g05/src/test_gap_catalog.rs",
+          "sha256": "61d73d9889772933344995a34d7c6965bdf9806359035ffb312961b49649b2cd"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Exact static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "zero own and attributed external tests in M1 extraction",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=49, cognitive_upper_bound=187, max_nesting=5"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 187,
+          "file_max_ccn": 49,
+          "file_nloc": 823,
+          "max_nesting": 5,
+          "tests_attributed_external": 0,
+          "tests_own": 0,
+          "tests_total": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "f737dadf85b6d27377c93ecf7c61339fb595ce8720279d4e6f1e7b2894e6c9aa"
+    }
+  ]
+}

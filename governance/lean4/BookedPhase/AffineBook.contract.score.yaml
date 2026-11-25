@@ -1,0 +1,158 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/BookedPhase/AffineBook.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/BookedPhase/AffineBook.lean",
+      "sha256": "199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:BookedPhase:AffineBook",
+    "symbols": [
+      "CQ",
+      "cubicVal",
+      "cqTerm",
+      "cqAmp",
+      "branch",
+      "bookedEvalCQ",
+      "gsum_zero",
+      "gsum_comm",
+      "gsum_delta",
+      "quadVal_filter",
+      "getB_map_fval",
+      "rowsOK_append",
+      "bookedEvalCQ_correct",
+      "branch_count",
+      "hiddenCCZ",
+      "hiddenCCZ_value",
+      "sharedCCZ",
+      "sharedCCZ_value"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/BookedPhase/AffineBook.lean at sha256 199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/BookedPhase/AffineBook.lean",
+        "sha256": "199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89"
+      }
+    ]
+  },
+  "current_contract": "5ff2db447b02ce3200a619641c50411749964f4f54b2e196be0a0064640a5f1e",
+  "current_scoring": "f5ca864f586854ee3b048f46c556521743125e55a0d440c45580b459967d715c",
+  "contract_history": [
+    {
+      "sha256": "5ff2db447b02ce3200a619641c50411749964f4f54b2e196be0a0064640a5f1e",
+      "bytes": 1374,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/BookedPhase/AffineBook.lean",
+          "sha256": "199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:BookedPhase:AffineBook",
+        "symbols": [
+          "CQ",
+          "cubicVal",
+          "cqTerm",
+          "cqAmp",
+          "branch",
+          "bookedEvalCQ",
+          "gsum_zero",
+          "gsum_comm",
+          "gsum_delta",
+          "quadVal_filter",
+          "getB_map_fval",
+          "rowsOK_append",
+          "bookedEvalCQ_correct",
+          "branch_count",
+          "hiddenCCZ",
+          "hiddenCCZ_value",
+          "sharedCCZ",
+          "sharedCCZ_value"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/BookedPhase/AffineBook.lean at sha256 199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/BookedPhase/AffineBook.lean",
+            "sha256": "199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/BookedPhase/AffineBook.lean\",\n    \"sha256\": \"199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:BookedPhase:AffineBook\",\n  \"symbols\": [\n    \"CQ\",\n    \"cubicVal\",\n    \"cqTerm\",\n    \"cqAmp\",\n    \"branch\",\n    \"bookedEvalCQ\",\n    \"gsum_zero\",\n    \"gsum_comm\",\n    \"gsum_delta\",\n    \"quadVal_filter\",\n    \"getB_map_fval\",\n    \"rowsOK_append\",\n    \"bookedEvalCQ_correct\",\n    \"branch_count\",\n    \"hiddenCCZ\",\n    \"hiddenCCZ_value\",\n    \"sharedCCZ\",\n    \"sharedCCZ_value\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/BookedPhase/AffineBook.lean at sha256 199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/BookedPhase/AffineBook.lean\",\n      \"sha256\": \"199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/BookedPhase/AffineBook.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "f5ca864f586854ee3b048f46c556521743125e55a0d440c45580b459967d715c",
+      "bytes": 1150,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/BookedPhase/AffineBook.lean",
+          "sha256": "199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 138,
+          "size_bytes": 5749,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 18
+        },
+        "evidence": [
+          {
+            "path": "lean4/BookedPhase/AffineBook.lean",
+            "sha256": "199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/BookedPhase/AffineBook.lean\",\n    \"sha256\": \"199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 138,\n    \"size_bytes\": 5749,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 18\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/BookedPhase/AffineBook.lean\",\n      \"sha256\": \"199a3af7a07ccc990f94446d4917f15bf0e606347582e0b73c04e98998f6ae89\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/BookedPhase/AffineBook.lean"
+      ]
+    }
+  ]
+}

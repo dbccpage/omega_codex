@@ -1,0 +1,132 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/src/families/wf42.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/src/families/wf42.rs",
+      "sha256": "7f4c9aecd6e8292f26f2b069dbbe3e9bc6dc05c87745bd5c0fd1c21d6d044e7b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-wf42.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF42, reasoning-trace validation: read a claim graph out of a trace and certify it, or certify its obstruction. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf42:v1 A trace is a l...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "FAMILY",
+      "LIMIT",
+      "claim",
+      "validate",
+      "dual",
+      "rationals_of",
+      "root",
+      "witness",
+      "obstructed",
+      "consistent",
+      "walk"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1252,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/families/wf42.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/families/wf42.rs\",\n    \"sha256\": \"7f4c9aecd6e8292f26f2b069dbbe3e9bc6dc05c87745bd5c0fd1c21d6d044e7b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-wf42.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF42, reasoning-trace validation: read a claim graph out of a trace and certify it, or certify its obstruction. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf42:v1 A trace is a l...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"FAMILY\",\n    \"LIMIT\",\n    \"claim\",\n    \"validate\",\n    \"dual\",\n    \"rationals_of\",\n    \"root\",\n    \"witness\",\n    \"obstructed\",\n    \"consistent\",\n    \"walk\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/families/wf42.rs",
+          "sha256": "7f4c9aecd6e8292f26f2b069dbbe3e9bc6dc05c87745bd5c0fd1c21d6d044e7b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-wf42.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF42, reasoning-trace validation: read a claim graph out of a trace and certify it, or certify its obstruction. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf42:v1 A trace is a l...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FAMILY",
+          "LIMIT",
+          "claim",
+          "validate",
+          "dual",
+          "rationals_of",
+          "root",
+          "witness",
+          "obstructed",
+          "consistent",
+          "walk"
+        ]
+      },
+      "sha256": "a3600bcf46773ba5ea91b41fdbb25c92b3c48c155822f8b4624a95bc43f853ef"
+    }
+  ],
+  "current_contract": "a3600bcf46773ba5ea91b41fdbb25c92b3c48c155822f8b4624a95bc43f853ef",
+  "current_scoring": "0c546a784a93a0f007e30824f3c0e4e4f6015730cee7f378cffe9b531d745a3b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1479,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/families/wf42.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/families/wf42.rs\",\n    \"sha256\": \"7f4c9aecd6e8292f26f2b069dbbe3e9bc6dc05c87745bd5c0fd1c21d6d044e7b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=36; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=23, max_nesting=3 -> C.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf42.rs\",\n      \"sha256\": \"b7d0f0e80bb1b38aa27975670058aebc5c18432fdb8480e2dbeadbd55c5fc817\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/families/wf42.rs",
+          "sha256": "7f4c9aecd6e8292f26f2b069dbbe3e9bc6dc05c87745bd5c0fd1c21d6d044e7b"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=36; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=23, max_nesting=3 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf42.rs",
+            "sha256": "b7d0f0e80bb1b38aa27975670058aebc5c18432fdb8480e2dbeadbd55c5fc817"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "0c546a784a93a0f007e30824f3c0e4e4f6015730cee7f378cffe9b531d745a3b"
+    }
+  ]
+}

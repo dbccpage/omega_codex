@@ -1,0 +1,155 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t2.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t2.rs",
+      "sha256": "839920c7d1f5e320f46e10cc9702de6580338d84c9802d09c1027f5a7eb1cff2"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_appm_t2.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact witness for the five-triangle metric and deficit-angle carrier in `derivation.md`. Computes the 4x4 Cayley-Menger determinant `det(M) = -3` (and `(-1)^3 det(M) = +3`), squared triangle a...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Witness",
+      "cayley_menger_det_2simplex",
+      "witness",
+      "reject_pinned_cm_determinant",
+      "reject_unproved_continuum_bound",
+      "BoundaryRecorda64d3902",
+      "BoundaryErrora64d3902",
+      "det3",
+      "det4",
+      "reduce",
+      "gcd",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "cayley_menger_sign_and_degeneracy_are_exact",
+      "five_triangle_star_witness_is_exact",
+      "pinned_determinant_and_continuum_string_are_refused",
+      "l4_boundary_admits_and_refuses_a64d3902"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1679,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t2.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t2.rs\",\n    \"sha256\": \"839920c7d1f5e320f46e10cc9702de6580338d84c9802d09c1027f5a7eb1cff2\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_appm_t2.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact witness for the five-triangle metric and deficit-angle carrier in `derivation.md`. Computes the 4x4 Cayley-Menger determinant `det(M) = -3` (and `(-1)^3 det(M) = +3`), squared triangle a...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Witness\",\n    \"cayley_menger_det_2simplex\",\n    \"witness\",\n    \"reject_pinned_cm_determinant\",\n    \"reject_unproved_continuum_bound\",\n    \"BoundaryRecorda64d3902\",\n    \"BoundaryErrora64d3902\",\n    \"det3\",\n    \"det4\",\n    \"reduce\",\n    \"gcd\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"cayley_menger_sign_and_degeneracy_are_exact\",\n    \"five_triangle_star_witness_is_exact\",\n    \"pinned_determinant_and_continuum_string_are_refused\",\n    \"l4_boundary_admits_and_refuses_a64d3902\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t2.rs",
+          "sha256": "839920c7d1f5e320f46e10cc9702de6580338d84c9802d09c1027f5a7eb1cff2"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_appm_t2.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact witness for the five-triangle metric and deficit-angle carrier in `derivation.md`. Computes the 4x4 Cayley-Menger determinant `det(M) = -3` (and `(-1)^3 det(M) = +3`), squared triangle a...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Witness",
+          "cayley_menger_det_2simplex",
+          "witness",
+          "reject_pinned_cm_determinant",
+          "reject_unproved_continuum_bound",
+          "BoundaryRecorda64d3902",
+          "BoundaryErrora64d3902",
+          "det3",
+          "det4",
+          "reduce",
+          "gcd",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "cayley_menger_sign_and_degeneracy_are_exact",
+          "five_triangle_star_witness_is_exact",
+          "pinned_determinant_and_continuum_string_are_refused",
+          "l4_boundary_admits_and_refuses_a64d3902"
+        ]
+      },
+      "sha256": "73d41b697be212900c0a978c9dfb8d294526426bcb35b614930c1a58afe3260a"
+    }
+  ],
+  "current_contract": "73d41b697be212900c0a978c9dfb8d294526426bcb35b614930c1a58afe3260a",
+  "current_scoring": "22def07b48975aaa3dcf10d55821fc9591473f25f66419063cdddca2cea43232",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1554,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t2.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t2.rs\",\n    \"sha256\": \"839920c7d1f5e320f46e10cc9702de6580338d84c9802d09c1027f5a7eb1cff2\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=23, max_nesting=4 -> C.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t2.rs\",\n      \"sha256\": \"839920c7d1f5e320f46e10cc9702de6580338d84c9802d09c1027f5a7eb1cff2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 6\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t2.rs",
+          "sha256": "839920c7d1f5e320f46e10cc9702de6580338d84c9802d09c1027f5a7eb1cff2"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=23, max_nesting=4 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_t2.rs",
+            "sha256": "839920c7d1f5e320f46e10cc9702de6580338d84c9802d09c1027f5a7eb1cff2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 6
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "22def07b48975aaa3dcf10d55821fc9591473f25f66419063cdddca2cea43232"
+    }
+  ]
+}

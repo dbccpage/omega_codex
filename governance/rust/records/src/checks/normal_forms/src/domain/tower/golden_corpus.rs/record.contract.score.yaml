@@ -1,0 +1,148 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs",
+      "sha256": "8d2bdc9a8294fef8b933df0b42cefabf5d456089126bb639324428519078edc3"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "The canonical Grammar-000 corpus, transcribed verbatim. Ports `normal_forms/tower/golden_corpus.py`. Every string here is copied unchanged from the Python module, which itself transcribes the source spec `mss_n_grammar_000.md`. * [`VALID`] ",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "VALID",
+      "INVALID",
+      "MSS0_FORBIDDEN",
+      "CANONICAL_SEQUENCE",
+      "DEFICIT_RECEIPT_2D",
+      "DEFICIT_2D_FULL_TURN_SIXTHS",
+      "DEFICIT_2D_ANGLE_SUM_SIXTHS",
+      "DEFICIT_2D_DEFICIT_SIXTHS",
+      "SIGMA_36",
+      "in_sigma_36",
+      "in_gamma_38"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1446,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs\",\n    \"sha256\": \"8d2bdc9a8294fef8b933df0b42cefabf5d456089126bb639324428519078edc3\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"The canonical Grammar-000 corpus, transcribed verbatim. Ports `normal_forms/tower/golden_corpus.py`. Every string here is copied unchanged from the Python module, which itself transcribes the source spec `mss_n_grammar_000.md`. * [`VALID`] \",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"VALID\",\n    \"INVALID\",\n    \"MSS0_FORBIDDEN\",\n    \"CANONICAL_SEQUENCE\",\n    \"DEFICIT_RECEIPT_2D\",\n    \"DEFICIT_2D_FULL_TURN_SIXTHS\",\n    \"DEFICIT_2D_ANGLE_SUM_SIXTHS\",\n    \"DEFICIT_2D_DEFICIT_SIXTHS\",\n    \"SIGMA_36\",\n    \"in_sigma_36\",\n    \"in_gamma_38\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs",
+          "sha256": "8d2bdc9a8294fef8b933df0b42cefabf5d456089126bb639324428519078edc3"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "The canonical Grammar-000 corpus, transcribed verbatim. Ports `normal_forms/tower/golden_corpus.py`. Every string here is copied unchanged from the Python module, which itself transcribes the source spec `mss_n_grammar_000.md`. * [`VALID`] ",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "VALID",
+          "INVALID",
+          "MSS0_FORBIDDEN",
+          "CANONICAL_SEQUENCE",
+          "DEFICIT_RECEIPT_2D",
+          "DEFICIT_2D_FULL_TURN_SIXTHS",
+          "DEFICIT_2D_ANGLE_SUM_SIXTHS",
+          "DEFICIT_2D_DEFICIT_SIXTHS",
+          "SIGMA_36",
+          "in_sigma_36",
+          "in_gamma_38"
+        ]
+      },
+      "sha256": "2e620e9b915f38ad555cf283d2e5a1de21d931076d43b4eb08b5d5ec554a3ae1"
+    }
+  ],
+  "current_contract": "2e620e9b915f38ad555cf283d2e5a1de21d931076d43b4eb08b5d5ec554a3ae1",
+  "current_scoring": "71cd0eac14436e26809dfc9ffe6d5c234b255dd2dec3e75f44ef790107766033",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1665,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs\",\n    \"sha256\": \"8d2bdc9a8294fef8b933df0b42cefabf5d456089126bb639324428519078edc3\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=0, attributed_external_tests=6; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=3, cognitive_upper_bound=3, max_nesting=0\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs\",\n      \"sha256\": \"8d2bdc9a8294fef8b933df0b42cefabf5d456089126bb639324428519078edc3\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/normal_forms/tests/domain_tower_golden.rs\",\n      \"sha256\": \"8c90a22c9a460e06011510574377f4596975440294b8c3f6471d20d1bc1d990f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 3,\n    \"file_max_ccn\": 3,\n    \"file_nloc\": 47,\n    \"max_nesting\": 0,\n    \"tests_attributed_external\": 6,\n    \"tests_own\": 0,\n    \"tests_total\": 6\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs",
+          "sha256": "8d2bdc9a8294fef8b933df0b42cefabf5d456089126bb639324428519078edc3"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=0, attributed_external_tests=6; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=3, cognitive_upper_bound=3, max_nesting=0"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs",
+            "sha256": "8d2bdc9a8294fef8b933df0b42cefabf5d456089126bb639324428519078edc3"
+          },
+          {
+            "path": "code/rust/src/checks/normal_forms/tests/domain_tower_golden.rs",
+            "sha256": "8c90a22c9a460e06011510574377f4596975440294b8c3f6471d20d1bc1d990f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "cognitive_upper_bound": 3,
+          "file_max_ccn": 3,
+          "file_nloc": 47,
+          "max_nesting": 0,
+          "tests_attributed_external": 6,
+          "tests_own": 0,
+          "tests_total": 6
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "71cd0eac14436e26809dfc9ffe6d5c234b255dd2dec3e75f44ef790107766033"
+    }
+  ]
+}
