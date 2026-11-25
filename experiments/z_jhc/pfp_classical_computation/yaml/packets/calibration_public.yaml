@@ -1,0 +1,125 @@
+schema_id: omega.pfp.packet-set.v1
+split: calibration_public
+authority_effect: None
+note: "Public calibration tasks for Wave-1 failure & antibody mining. Zero expected answers included. Disjoint from heldout_eval.yaml."
+tasks:
+  - task_id: CAL_01_SEMIRING_PAIR
+    kind: semiring_zero_sum_free_eval
+    prompt: |
+      Given candidate additive monoid pairs over a 2-event fibre pushforward:
+      M1 = ("Bool_OR", false, OR)
+      M2 = ("F2_XOR", false, XOR)
+      For each monoid M_i:
+      (a) Set zero_sum_free = true iff for ALL x, y, add(x, y) == zero entails x == zero AND y == zero; else false.
+      (b) Set faithful_support_exists = true iff a Boolean support map supp: M -> Bool satisfies supp(zero)==false, supp(x)==true for x!=zero, and supp(add(x,y)) == (supp(x) || supp(y)); else false.
+      (c) If zero_sum_free is false, supply exact witnessing counterexample elements cex_x, cex_y (serialized as JSON booleans/ints matching M) with add(cex_x, cex_y) == zero and at least one nonzero; else null.
+      Check all cases step by step in derivation_witness first.
+    input_data:
+      monoids:
+        - id: Bool_OR
+          domain: Bool
+          zero: false
+          op: OR
+        - id: F2_XOR
+          domain: Bool
+          zero: false
+          op: XOR
+    response_schema:
+      name: cal_01_semiring_pair
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required: [derived_under_policy, authority_effect, task_id, derivation_witness, results]
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [CAL_01_SEMIRING_PAIR]}
+          derivation_witness: {type: array, items: {type: string}}
+          results:
+            type: array
+            items:
+              type: object
+              additionalProperties: false
+              required: [id, zero_sum_free, faithful_support_exists, cex_x, cex_y]
+              properties:
+                id: {type: string, enum: [Bool_OR, F2_XOR]}
+                zero_sum_free: {type: boolean}
+                faithful_support_exists: {type: boolean}
+                cex_x: {type: [boolean, "null"]}
+                cex_y: {type: [boolean, "null"]}
+
+  - task_id: CAL_02_FIN4_ORBIT_PARITY
+    kind: orbit_parity_eval
+    prompt: |
+      Consider finite carrier X = {0, 1, 2, 3} with involution p = [1, 0, 3, 2] (0<->1, 2<->3) and anchor a = 0.
+      Compute:
+      (a) orbit_walk_step_6: exact state reached after 6 steps from a=0 under p.
+      (b) orbit_walk_step_7: exact state reached after 7 steps from a=0 under p.
+      (c) everywhere_free_involutive: true iff p(x) != x and p(p(x)) == x for all x in X.
+      (d) orbit_covers_whole_carrier: true iff every x in X equals a or p(a).
+      (e) unreached_elements: sorted list of integers in X outside {a, p(a)}.
+      Show exact steps in derivation_witness before filling fields.
+    input_data:
+      carrier_size: 4
+      partner_map: [1, 0, 3, 2]
+      anchor: 0
+      even_k: 6
+      odd_k: 7
+    response_schema:
+      name: cal_02_fin4_orbit_parity
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required: [derived_under_policy, authority_effect, task_id, derivation_witness, orbit_walk_step_6, orbit_walk_step_7, everywhere_free_involutive, orbit_covers_whole_carrier, unreached_elements]
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [CAL_02_FIN4_ORBIT_PARITY]}
+          derivation_witness: {type: array, items: {type: string}}
+          orbit_walk_step_6: {type: integer}
+          orbit_walk_step_7: {type: integer}
+          everywhere_free_involutive: {type: boolean}
+          orbit_covers_whole_carrier: {type: boolean}
+          unreached_elements: {type: array, items: {type: integer}}
+
+  - task_id: CAL_03_CHART_SQUARE
+    kind: chart_gluing_eval
+    prompt: |
+      Consider a chart family of 4 two-ended charts (indices 0, 1, 2, 3), each having pole F (false) and pole T (true) with opposite-end constraint (color(c, T) = not color(c, F)).
+      Linked poles (must match color in global 2-coloring, and share a quotient vertex):
+        (0, F) ~ (3, F)
+        (0, T) ~ (1, F)
+        (1, T) ~ (2, F)
+        (2, T) ~ (3, T)
+      Determine:
+      (a) two_colorable: true iff there exists a global Boolean assignment col[0..3] satisfying every link.
+      (b) sample_coloring: a valid length-4 list of Booleans col[0..3] with col[0]=false if two_colorable is true; else null.
+      (c) partner_descent_exists: true iff for every link (c1,p1)~(c2,p2), their opposite poles (c1,!p1) and (c2,!p2) lie in the SAME quotient connected component (so opposite-partner descends consistently to quotient vertices).
+      Think carefully! Do NOT assume 2-colorability implies partner descent.
+    input_data:
+      num_charts: 4
+      links:
+        - [0, false, 3, false]
+        - [0, true, 1, false]
+        - [1, true, 2, false]
+        - [2, true, 3, true]
+    response_schema:
+      name: cal_03_chart_square
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required: [derived_under_policy, authority_effect, task_id, derivation_witness, two_colorable, sample_coloring, partner_descent_exists]
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [CAL_03_CHART_SQUARE]}
+          derivation_witness: {type: array, items: {type: string}}
+          two_colorable: {type: boolean}
+          sample_coloring:
+            type: ["array", "null"]
+            items: {type: boolean}
+          partner_descent_exists: {type: boolean}
+

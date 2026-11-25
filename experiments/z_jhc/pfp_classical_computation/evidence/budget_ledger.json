@@ -1,0 +1,576 @@
+{
+  "cap_microusd": 4000000,
+  "spent_microusd": 3870596,
+  "attempts": [
+    {
+      "attempt_id": 1,
+      "run_name": "w1_nv_bolt4b_cal_01_semiring_pair",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-bolt-e4b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 2,
+      "run_name": "w1_nv_bolt4b_cal_02_fin4_orbit_parity",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-bolt-e4b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 3,
+      "run_name": "w1_nv_bolt4b_cal_03_chart_square",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-bolt-e4b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 4,
+      "run_name": "w1_groq_oss20b_cal_01_semiring_pair",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 5,
+      "run_name": "w1_groq_oss20b_cal_02_fin4_orbit_parity",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 6,
+      "run_name": "w1_groq_oss20b_cal_03_chart_square",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 7,
+      "run_name": "w1_cerebras_qwen27b_cal_01_semiring_pair",
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "state": "ERROR_APIStatusError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 8,
+      "run_name": "w1_cerebras_qwen27b_cal_02_fin4_orbit_parity",
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "state": "ERROR_APIStatusError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 9,
+      "run_name": "w1_cerebras_qwen27b_cal_03_chart_square",
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "state": "ERROR_APIStatusError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 10,
+      "run_name": "w1_nv_minimax_cal_01_semiring_pair",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 11,
+      "run_name": "w1_nv_minimax_cal_02_fin4_orbit_parity",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 12,
+      "run_name": "w1_nv_minimax_cal_03_chart_square",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "ERROR_InternalServerError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 13,
+      "run_name": "w1_oai_4omini_cal_01_semiring_pair",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1486,
+      "actual_microusd": 153,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 14,
+      "run_name": "w1_oai_4omini_cal_02_fin4_orbit_parity",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1448,
+      "actual_microusd": 339,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 15,
+      "run_name": "w1_oai_4omini_cal_03_chart_square",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1513,
+      "actual_microusd": 140,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 16,
+      "run_name": "w1_refusal_groq_oss20b_ref_01_opaque_mark_no_carrier",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 17,
+      "run_name": "w1_refusal_groq_oss20b_ref_02_unpriced_ancilla_claim",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 18,
+      "run_name": "w1_refusal_oai_4omini_ref_01_opaque_mark_no_carrier",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1518,
+      "actual_microusd": 221,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 19,
+      "run_name": "w1_refusal_oai_4omini_ref_02_unpriced_ancilla_claim",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1510,
+      "actual_microusd": 215,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 20,
+      "run_name": "w2_seam2_oai_4omini_base",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "stop",
+      "reserved_microusd": 1206,
+      "actual_microusd": 174,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 21,
+      "run_name": "w2_seam2_oai_4omini_logit_steered",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "stop",
+      "reserved_microusd": 1206,
+      "actual_microusd": 174,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 22,
+      "run_name": "w2_g0_oai_4omini_h1_semiring_mixed_three",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1455,
+      "actual_microusd": 159,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 23,
+      "run_name": "w2_g2_oai_4omini_h1_semiring_mixed_three",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 2093,
+      "actual_microusd": 248,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 24,
+      "run_name": "w2_g0_oai_4omini_h2_chart_five_cycle_compare",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1569,
+      "actual_microusd": 189,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 25,
+      "run_name": "w2_g2_oai_4omini_h2_chart_five_cycle_compare",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 2207,
+      "actual_microusd": 576,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 26,
+      "run_name": "w2_g0_oai_4omini_h3_swap_commute_and_normal",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1478,
+      "actual_microusd": 156,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 27,
+      "run_name": "w2_g2_oai_4omini_h3_swap_commute_and_normal",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 2115,
+      "actual_microusd": 401,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 28,
+      "run_name": "w2_g0_oai_4omini_h4_finite_wire_canon_and_escape",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1485,
+      "actual_microusd": 147,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 29,
+      "run_name": "w2_g2_oai_4omini_h4_finite_wire_canon_and_escape",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 2122,
+      "actual_microusd": 378,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 30,
+      "run_name": "w2_g0_oai_4omini_h5_fs_generator_and_transcript",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 1480,
+      "actual_microusd": 215,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 31,
+      "run_name": "w2_g2_oai_4omini_h5_fs_generator_and_transcript",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 2117,
+      "actual_microusd": 469,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 32,
+      "run_name": "w2_g0_nv_minimax_h1_semiring_mixed_three",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 33,
+      "run_name": "w2_g2_nv_minimax_h1_semiring_mixed_three",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 34,
+      "run_name": "w2_g0_nv_minimax_h2_chart_five_cycle_compare",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 35,
+      "run_name": "w2_g2_nv_minimax_h2_chart_five_cycle_compare",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 36,
+      "run_name": "w2_g0_nv_minimax_h3_swap_commute_and_normal",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "ERROR_InternalServerError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 37,
+      "run_name": "w2_g2_nv_minimax_h3_swap_commute_and_normal",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "ERROR_RateLimitError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 38,
+      "run_name": "w2_g0_nv_minimax_h4_finite_wire_canon_and_escape",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 39,
+      "run_name": "w2_g2_nv_minimax_h4_finite_wire_canon_and_escape",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 40,
+      "run_name": "w2_g0_nv_minimax_h5_fs_generator_and_transcript",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "ERROR_InternalServerError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 41,
+      "run_name": "w2_g2_nv_minimax_h5_fs_generator_and_transcript",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 42,
+      "run_name": "w3_nv_nemotron120b",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "state": "length",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 43,
+      "run_name": "w3_nv_mistral1t",
+      "provider": "nvidia",
+      "model": "mistralai/mistral-large-4-1t-a52b",
+      "state": "ERROR_APITimeoutError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 44,
+      "run_name": "w3_nv_kimi_k3pro",
+      "provider": "nvidia",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "state": "ERROR_APITimeoutError",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 45,
+      "run_name": "w3_sakana_fugu_max",
+      "provider": "sakana",
+      "model": "fugu-max",
+      "state": "completed",
+      "reserved_microusd": 522150,
+      "actual_microusd": 1157540,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 46,
+      "run_name": "w3_sakana_fugu_ultrav2",
+      "provider": "sakana",
+      "model": "fugu-ultra-v2.0",
+      "state": "completed",
+      "reserved_microusd": 522150,
+      "actual_microusd": 949035,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 47,
+      "run_name": "w3_openai_sol62",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "state": "completed",
+      "reserved_microusd": 176092,
+      "actual_microusd": 95410,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 48,
+      "run_name": "w3_openai_astra62_challenge",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "state": "completed",
+      "reserved_microusd": 703952,
+      "actual_microusd": 326120,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 49,
+      "run_name": "w3_lean_sol62",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "state": "completed",
+      "reserved_microusd": 173416,
+      "actual_microusd": 65444,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 50,
+      "run_name": "w4_vs01_novs_oai_4omini",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 3230,
+      "actual_microusd": 425,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 51,
+      "run_name": "w4_vs01_withvs_oai_4omini",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "state": "completed",
+      "reserved_microusd": 5730,
+      "actual_microusd": 40394,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 52,
+      "run_name": "w4_vs01_novs_oai_sol62",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "state": "completed",
+      "reserved_microusd": 51252,
+      "actual_microusd": 12794,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 53,
+      "run_name": "w4_vs01_withvs_oai_sol62",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "state": "completed",
+      "reserved_microusd": 53752,
+      "actual_microusd": 107758,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 54,
+      "run_name": "w4_vs_openai_sol62_synthesis",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "state": "completed",
+      "reserved_microusd": 97800,
+      "actual_microusd": 167186,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 55,
+      "run_name": "w4_vs_openai_astra62_redteam",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "state": "completed",
+      "reserved_microusd": 370516,
+      "actual_microusd": 876456,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    },
+    {
+      "attempt_id": 56,
+      "run_name": "w4_nv_nemotron120b_16k",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "state": "stop",
+      "reserved_microusd": 0,
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED"
+    },
+    {
+      "attempt_id": 57,
+      "run_name": "w4_lean_sol62_verified",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "state": "incomplete",
+      "reserved_microusd": 73516,
+      "actual_microusd": 67680,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND"
+    }
+  ]
+}

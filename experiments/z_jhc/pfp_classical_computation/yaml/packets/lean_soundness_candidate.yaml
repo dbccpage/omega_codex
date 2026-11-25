@@ -1,0 +1,58 @@
+schema_id: omega.pfp.packet-set.v1
+split: lean_soundness_synthesis
+authority_effect: None
+note: "Candidate standalone Lean 4.33.0 lemma synthesis packet compiled live by the host Lean compiler."
+tasks:
+  - task_id: LEAN_PROB_WEIGHT_ZERO_SUM_FREE
+    kind: lean_soundness_eval
+    prompt: |
+      Synthesize a self-contained Lean 4.33.0 module (`import Init` only, NO Mathlib, NO Classical.choice, NO sorry, NO custom axiom) checking an additional classical computational pushforward family:
+      Nonnegative rational probabilities `RatPair := Nat × Nat` (numerator, positive-shifted denominator `denomMinusOne : Nat`, or simply nonnegative rationals encoded via `num : Nat` and `add_eq_zero` over fixed common denominator `D + 1 : Nat`, i.e., `ProbMass (D : Nat)` represented by a numerator `n : Nat` with weight `n / (D + 1)`):
+      Prove cleanly inside namespace `LivePfpCandidate` (note: the host appends a fixed verification wrapper requiring these exact theorem signatures and `#print axioms` checks):
+      1. `prob_mass_zero_sum_free : ∀ w0 w1 : Nat, w0 + w1 = 0 → w0 = 0 ∧ w1 = 0`
+      2. Define `supportProb (n : Nat) : Bool := !(n == 0)` and prove `prob_support_commutes : ∀ w0 w1 : Nat, supportProb (w0 + w1) = (supportProb w0 || supportProb w1)`.
+      3. Prove `signed_amplitude_cancels : ∃ a b : Int × Nat, a.1 ≠ 0 ∧ b.1 ≠ 0 ∧ a.2 = b.2 ∧ a.1 + b.1 = 0` (explicit signed rational cancellation witness such as `(1, 4)` and `(-1, 4)` showing negative signs break `ZeroSumFree`).
+      Do not include any `#eval`, `#exec`, `#reduce`, `#check`, `#print`, `sorry`, `admit`, `axiom`, `unsafe`, `IO`, or non-`Init` imports in `lean_code`.
+    response_schema:
+      name: spk001_lean4331_soundness_packet
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required:
+          - derived_under_policy
+          - authority_effect
+          - prompt_family_id
+          - generation_id
+          - status
+          - operators_used
+          - fragment_covered
+          - first_omitted_judgment
+          - lean_code
+          - expected_theorems
+          - candidate_antibodies_mined
+          - self_grade
+          - best_three_next_moves
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          prompt_family_id: {type: string}
+          generation_id: {type: integer}
+          status: {type: string, enum: [DERIVED, OBSTRUCTED, TYPED_REFUSAL]}
+          operators_used: {type: array, items: {type: string}}
+          fragment_covered: {type: array, items: {type: string}}
+          first_omitted_judgment: {type: string}
+          lean_code: {type: string}
+          expected_theorems: {type: array, items: {type: string}}
+          candidate_antibodies_mined: {type: array, items: {type: string}}
+          self_grade:
+            type: object
+            additionalProperties: false
+            required: [evidence_level, narrowest_defensible_claim, weakest_step, seed_allows_refutation]
+            properties:
+              evidence_level: {type: string, enum: [F0, F1, F2, F3]}
+              narrowest_defensible_claim: {type: string}
+              weakest_step: {type: string}
+              seed_allows_refutation: {type: boolean}
+          best_three_next_moves: {type: array, items: {type: string}}
+

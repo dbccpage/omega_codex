@@ -1,0 +1,15 @@
+{
+  "schema_id": "omega.pfp.host-grade-receipt.v1",
+  "authority_effect": "None",
+  "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+  "accepted": false,
+  "terminal": "TYPED_REFUSAL",
+  "errors": [
+    "forbidden token/command: sorry"
+  ],
+  "checker_sha256": "sha256:f92afcf5a6a396947fb5cdfbd6db523c349bafbea44dc66b0abc7776f3cd570b",
+  "lean_verified": false,
+  "lean_version": null,
+  "lean_candidate_sha256": "sha256:3eabda1da5a2fce5a83c71ec8b8bc26c923470cab54cbd6ecf65fa4372888fb1",
+  "lean_wrapper_sha256": null
+}

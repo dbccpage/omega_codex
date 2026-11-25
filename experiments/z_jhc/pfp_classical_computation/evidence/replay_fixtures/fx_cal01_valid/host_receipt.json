@@ -1,0 +1,9 @@
+{
+  "schema_id": "omega.pfp.host-grade-receipt.v1",
+  "authority_effect": "None",
+  "task_id": "CAL_01_SEMIRING_PAIR",
+  "accepted": true,
+  "terminal": "HOST_ACCEPTED",
+  "errors": [],
+  "checker_sha256": "sha256:f92afcf5a6a396947fb5cdfbd6db523c349bafbea44dc66b0abc7776f3cd570b"
+}

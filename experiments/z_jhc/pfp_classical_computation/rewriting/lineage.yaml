@@ -1,0 +1,375 @@
+# Rewrite receipts for the user prompts. AuthorityEffect: None. Not a model prompt.
+schema_id: omega.pfp.rewriting.types.v1
+authority_effect: None
+wire_profile: mss-boundary-v1
+role_tokens:
+  task: q
+  constraint: c
+  context: context
+  output: output
+  unresolved: unresolved
+role_token_note: task and constraint use q and c, as in the anomalon rewriting_types.yaml example. context,
+  output, and unresolved are written in full because that file assigns them no one-letter token.
+source_pin:
+  repo: dbccpage/anomalon
+  revision: ac4370501c60a8c1dc61d41063eaecc88799a4b1
+  path: omega_engine_pfp/infrastructure/yaml/rewriting/rewriting_types.yaml
+entries:
+- rewrite_id: stage_01_user
+  parent_rewrite_id: null
+  prompt_sha256: 8aac53db453385e68e47af61960c115f49cdef2197ed2ec58d48220a54a5aceb
+  prompt_byte_length: 1136
+  partition:
+    prompt_byte_length: 1136
+    spans:
+    - start_byte: 0
+      end_byte: 33
+      role: task
+    - start_byte: 33
+      end_byte: 623
+      role: constraint
+    - start_byte: 623
+      end_byte: 843
+      role: context
+    - start_byte: 843
+      end_byte: 1136
+      role: output
+  wire:
+    profile: mss-boundary-v1
+    term: <<p><v1><<q><s0>><<c><s1>><<context><s2>><<output><s3>>>
+  symbols:
+  - symbol_token: s0
+    start_byte: 0
+    end_byte: 33
+    role: task
+    text_sha256: e8feb9c8aec6aaa6bd7a1d8f54f865694121e3cd5dc52effd49d0621cb9da6d5
+  - symbol_token: s1
+    start_byte: 33
+    end_byte: 623
+    role: constraint
+    text_sha256: 4f9010689eaa988c29d6ca58265a4461ffcdafe72fad03da6c687fa95aceec9e
+  - symbol_token: s2
+    start_byte: 623
+    end_byte: 843
+    role: context
+    text_sha256: 978693a7f8fff20ccb6aeab70b1bc0353b32ca64d05dee27e73708b035d577b1
+  - symbol_token: s3
+    start_byte: 843
+    end_byte: 1136
+    role: output
+    text_sha256: ae2c8b144ba1610b62d0f734db09fdf7e51f9b668a9e1053fe8c059ec10d6650
+  authority_effect: None
+  note: Symbol text is the byte slice of the stage user_prompt. It is not copied here, so the lineage
+    cannot drift from the prompt.
+- rewrite_id: stage_02_user
+  parent_rewrite_id: stage_01_user
+  prompt_sha256: da1d09d1fa4a5a325193173093384c42c2ade741795a0e2da90a9c57f9cd590f
+  prompt_byte_length: 1160
+  partition:
+    prompt_byte_length: 1160
+    spans:
+    - start_byte: 0
+      end_byte: 33
+      role: task
+    - start_byte: 33
+      end_byte: 623
+      role: constraint
+    - start_byte: 623
+      end_byte: 875
+      role: context
+    - start_byte: 875
+      end_byte: 1160
+      role: output
+  wire:
+    profile: mss-boundary-v1
+    term: <<p><v1><<q><s0>><<c><s1>><<context><s2>><<output><s3>>>
+  symbols:
+  - symbol_token: s0
+    start_byte: 0
+    end_byte: 33
+    role: task
+    text_sha256: e8feb9c8aec6aaa6bd7a1d8f54f865694121e3cd5dc52effd49d0621cb9da6d5
+  - symbol_token: s1
+    start_byte: 33
+    end_byte: 623
+    role: constraint
+    text_sha256: 4f9010689eaa988c29d6ca58265a4461ffcdafe72fad03da6c687fa95aceec9e
+  - symbol_token: s2
+    start_byte: 623
+    end_byte: 875
+    role: context
+    text_sha256: 420c1f2631524db863bcdf29d02b4a4337545237e6bf89d959224bf972c769b4
+  - symbol_token: s3
+    start_byte: 875
+    end_byte: 1160
+    role: output
+    text_sha256: 357f4d397b8380b534e630b078e9ac93643fd087b8725b571ef84142f30f1246
+  authority_effect: None
+  note: Symbol text is the byte slice of the stage user_prompt. It is not copied here, so the lineage
+    cannot drift from the prompt.
+- rewrite_id: stage_03_user
+  parent_rewrite_id: stage_02_user
+  prompt_sha256: 2e24302e1daca1ca78b804e304724d11b8b3e10c572c1cbf09db97518c9817f3
+  prompt_byte_length: 1184
+  partition:
+    prompt_byte_length: 1184
+    spans:
+    - start_byte: 0
+      end_byte: 33
+      role: task
+    - start_byte: 33
+      end_byte: 623
+      role: constraint
+    - start_byte: 623
+      end_byte: 903
+      role: context
+    - start_byte: 903
+      end_byte: 1184
+      role: output
+  wire:
+    profile: mss-boundary-v1
+    term: <<p><v1><<q><s0>><<c><s1>><<context><s2>><<output><s3>>>
+  symbols:
+  - symbol_token: s0
+    start_byte: 0
+    end_byte: 33
+    role: task
+    text_sha256: e8feb9c8aec6aaa6bd7a1d8f54f865694121e3cd5dc52effd49d0621cb9da6d5
+  - symbol_token: s1
+    start_byte: 33
+    end_byte: 623
+    role: constraint
+    text_sha256: 4f9010689eaa988c29d6ca58265a4461ffcdafe72fad03da6c687fa95aceec9e
+  - symbol_token: s2
+    start_byte: 623
+    end_byte: 903
+    role: context
+    text_sha256: d52ef0206a83788c86d3c8e12829177a67f31e7d54a4593dc5feafed6bbb70ba
+  - symbol_token: s3
+    start_byte: 903
+    end_byte: 1184
+    role: output
+    text_sha256: d1d97de6894a1c441919082ec3f872fa10833e089f28bef288028d4583e58459
+  authority_effect: None
+  note: Symbol text is the byte slice of the stage user_prompt. It is not copied here, so the lineage
+    cannot drift from the prompt.
+- rewrite_id: stage_04_user
+  parent_rewrite_id: stage_03_user
+  prompt_sha256: 5b43093ca82fe11f4b7625f76185c7a5d0e70c9c41ccb3af8a4a64d193b066c8
+  prompt_byte_length: 1232
+  partition:
+    prompt_byte_length: 1232
+    spans:
+    - start_byte: 0
+      end_byte: 33
+      role: task
+    - start_byte: 33
+      end_byte: 623
+      role: constraint
+    - start_byte: 623
+      end_byte: 882
+      role: context
+    - start_byte: 882
+      end_byte: 1232
+      role: output
+  wire:
+    profile: mss-boundary-v1
+    term: <<p><v1><<q><s0>><<c><s1>><<context><s2>><<output><s3>>>
+  symbols:
+  - symbol_token: s0
+    start_byte: 0
+    end_byte: 33
+    role: task
+    text_sha256: e8feb9c8aec6aaa6bd7a1d8f54f865694121e3cd5dc52effd49d0621cb9da6d5
+  - symbol_token: s1
+    start_byte: 33
+    end_byte: 623
+    role: constraint
+    text_sha256: 4f9010689eaa988c29d6ca58265a4461ffcdafe72fad03da6c687fa95aceec9e
+  - symbol_token: s2
+    start_byte: 623
+    end_byte: 882
+    role: context
+    text_sha256: 8cc3a787719ecd2847b8da9597ca1ef16006be22d13e696e24def58405b7660f
+  - symbol_token: s3
+    start_byte: 882
+    end_byte: 1232
+    role: output
+    text_sha256: 214bf8d7ebdef4343f9d9f262e1ccfd603838bfbcf148be2f2869dea09adc1de
+  authority_effect: None
+  note: Symbol text is the byte slice of the stage user_prompt. It is not copied here, so the lineage
+    cannot drift from the prompt.
+- rewrite_id: stage_05_user
+  parent_rewrite_id: null
+  prompt_sha256: 48e3de0980402c1a82fc07bf7a5a8bf4f3cb8b96c3942edefbdc441876ff15ad
+  prompt_byte_length: 73
+  partition: &id001
+    prompt_byte_length: 73
+    spans:
+    - start_byte: 0
+      end_byte: 73
+      role: unresolved
+  wire: &id002
+    profile: mss-boundary-v1
+    term: <<p><v1><<unresolved><s0>>>
+  symbols:
+  - symbol_token: s0
+    start_byte: 0
+    end_byte: 73
+    role: unresolved
+    text_sha256: 48e3de0980402c1a82fc07bf7a5a8bf4f3cb8b96c3942edefbdc441876ff15ad
+  authority_effect: None
+  note: Symbol text is the byte slice of the stage user_prompt. It is not copied here, so the lineage
+    cannot drift from the prompt.
+- rewrite_id: stage_06_user
+  parent_rewrite_id: stage_04_user
+  prompt_sha256: b0a9f533c44d0e763c7f4878907a09a57900d23bd2da092a0c3f201cd8741339
+  prompt_byte_length: 1228
+  partition:
+    prompt_byte_length: 1228
+    spans:
+    - start_byte: 0
+      end_byte: 33
+      role: task
+    - start_byte: 33
+      end_byte: 623
+      role: constraint
+    - start_byte: 623
+      end_byte: 943
+      role: context
+    - start_byte: 943
+      end_byte: 1228
+      role: output
+  wire:
+    profile: mss-boundary-v1
+    term: <<p><v1><<q><s0>><<c><s1>><<context><s2>><<output><s3>>>
+  symbols:
+  - symbol_token: s0
+    start_byte: 0
+    end_byte: 33
+    role: task
+    text_sha256: e8feb9c8aec6aaa6bd7a1d8f54f865694121e3cd5dc52effd49d0621cb9da6d5
+  - symbol_token: s1
+    start_byte: 33
+    end_byte: 623
+    role: constraint
+    text_sha256: 4f9010689eaa988c29d6ca58265a4461ffcdafe72fad03da6c687fa95aceec9e
+  - symbol_token: s2
+    start_byte: 623
+    end_byte: 943
+    role: context
+    text_sha256: 3dd2c1451b8e48365f60be972b98315a9f5691c0e8eaeffb7ea0e33c1e3f53df
+  - symbol_token: s3
+    start_byte: 943
+    end_byte: 1228
+    role: output
+    text_sha256: 3a44a42015ad36b5ccadf28f57f956e55770953db38eb433ade54f933257b570
+  authority_effect: None
+  note: Symbol text is the byte slice of the stage user_prompt. It is not copied here, so the lineage
+    cannot drift from the prompt.
+- rewrite_id: stage_07_user
+  parent_rewrite_id: null
+  prompt_sha256: 48e3de0980402c1a82fc07bf7a5a8bf4f3cb8b96c3942edefbdc441876ff15ad
+  prompt_byte_length: 73
+  partition: *id001
+  wire: *id002
+  symbols:
+  - symbol_token: s0
+    start_byte: 0
+    end_byte: 73
+    role: unresolved
+    text_sha256: 48e3de0980402c1a82fc07bf7a5a8bf4f3cb8b96c3942edefbdc441876ff15ad
+  authority_effect: None
+  note: Symbol text is the byte slice of the stage user_prompt. It is not copied here, so the lineage
+    cannot drift from the prompt.
+- rewrite_id: stage_08_user
+  parent_rewrite_id: null
+  prompt_sha256: 48e3de0980402c1a82fc07bf7a5a8bf4f3cb8b96c3942edefbdc441876ff15ad
+  prompt_byte_length: 73
+  partition: *id001
+  wire: *id002
+  symbols:
+  - symbol_token: s0
+    start_byte: 0
+    end_byte: 73
+    role: unresolved
+    text_sha256: 48e3de0980402c1a82fc07bf7a5a8bf4f3cb8b96c3942edefbdc441876ff15ad
+  authority_effect: None
+  note: Symbol text is the byte slice of the stage user_prompt. It is not copied here, so the lineage
+    cannot drift from the prompt.
+- rewrite_id: stage_09_user
+  parent_rewrite_id: null
+  prompt_sha256: 48e3de0980402c1a82fc07bf7a5a8bf4f3cb8b96c3942edefbdc441876ff15ad
+  prompt_byte_length: 73
+  partition: *id001
+  wire: *id002
+  symbols:
+  - symbol_token: s0
+    start_byte: 0
+    end_byte: 73
+    role: unresolved
+    text_sha256: 48e3de0980402c1a82fc07bf7a5a8bf4f3cb8b96c3942edefbdc441876ff15ad
+  authority_effect: None
+  note: Symbol text is the byte slice of the stage user_prompt. It is not copied here, so the lineage
+    cannot drift from the prompt.
+- rewrite_id: stage_10_user
+  parent_rewrite_id: null
+  prompt_sha256: 48e3de0980402c1a82fc07bf7a5a8bf4f3cb8b96c3942edefbdc441876ff15ad
+  prompt_byte_length: 73
+  partition: *id001
+  wire: *id002
+  symbols:
+  - symbol_token: s0
+    start_byte: 0
+    end_byte: 73
+    role: unresolved
+    text_sha256: 48e3de0980402c1a82fc07bf7a5a8bf4f3cb8b96c3942edefbdc441876ff15ad
+  authority_effect: None
+  note: Symbol text is the byte slice of the stage user_prompt. It is not copied here, so the lineage
+    cannot drift from the prompt.
+- rewrite_id: stage_11_user
+  parent_rewrite_id: stage_06_user
+  prompt_sha256: 387e5a427f4118b835f1ca3808300d654189292175a670e19ed522809aaa519d
+  prompt_byte_length: 1196
+  partition:
+    prompt_byte_length: 1196
+    spans:
+    - start_byte: 0
+      end_byte: 33
+      role: task
+    - start_byte: 33
+      end_byte: 623
+      role: constraint
+    - start_byte: 623
+      end_byte: 857
+      role: context
+    - start_byte: 857
+      end_byte: 1196
+      role: output
+  wire:
+    profile: mss-boundary-v1
+    term: <<p><v1><<q><s0>><<c><s1>><<context><s2>><<output><s3>>>
+  symbols:
+  - symbol_token: s0
+    start_byte: 0
+    end_byte: 33
+    role: task
+    text_sha256: e8feb9c8aec6aaa6bd7a1d8f54f865694121e3cd5dc52effd49d0621cb9da6d5
+  - symbol_token: s1
+    start_byte: 33
+    end_byte: 623
+    role: constraint
+    text_sha256: 4f9010689eaa988c29d6ca58265a4461ffcdafe72fad03da6c687fa95aceec9e
+  - symbol_token: s2
+    start_byte: 623
+    end_byte: 857
+    role: context
+    text_sha256: 915a664d3cd171619e04ce17ec7599bcbe5ebfd1047fbefa1a25a60dd75acc4a
+  - symbol_token: s3
+    start_byte: 857
+    end_byte: 1196
+    role: output
+    text_sha256: 43b5749dcb54b6085fc3fb306a95968009a64281494e1df75cf5a1b656adc840
+  authority_effect: None
+  note: Symbol text is the byte slice of the stage user_prompt. It is not copied here, so the lineage
+    cannot drift from the prompt.

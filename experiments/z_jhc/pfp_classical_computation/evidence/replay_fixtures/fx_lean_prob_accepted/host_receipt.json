@@ -1,0 +1,13 @@
+{
+  "schema_id": "omega.pfp.host-grade-receipt.v1",
+  "authority_effect": "None",
+  "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+  "accepted": true,
+  "terminal": "HOST_ACCEPTED",
+  "errors": [],
+  "checker_sha256": "sha256:f92afcf5a6a396947fb5cdfbd6db523c349bafbea44dc66b0abc7776f3cd570b",
+  "lean_verified": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_candidate_sha256": "sha256:92daee3734afa630887f23868ea84b63d6b24a1330c7cc9c4c142f2513fed341",
+  "lean_wrapper_sha256": "sha256:ff0c5039f6615ff5b0df0468423bc18af390cf21511171c4b66ab1262597b3f2"
+}
