@@ -1,11 +1,15 @@
 /-
 AlphaEngineAxioms: axiom report root for the AlphaEngine Lean modules.
 
-AuthorityEffect: None. Moved by ANOM-INT-050 from
-omega_engine_ppo/architecture_review/099_project_anomalon/000_the_alpha_engine_replayable_harness/lean4.
-The five modules are byte copies of that tree at 5b2555d81. This root keeps the
-report lines of that package's root file for the AlphaEngine namespace only;
-the BoundedAgency and VerticalIntegration roots stay behind.
+AuthorityEffect: None. Originally moved by ANOM-INT-050 in dbccpage/anomalon from
+omega_engine_ppo/architecture_review/099_project_anomalon/000_the_alpha_engine_replayable_harness/lean4
+(at 5b2555d81) and migrated to omega_codex from anomalon@98fca6ef5e.
+`AlphaEngine.Grades`, `AlphaEngine.Kernel`, `AlphaEngine.Phases`, and `AlphaEngine.Branch`
+remain byte copies of that 5b2555d81 source tree. `AlphaEngine.Lift` is adapted from that
+5b2555d81 source to align `IndOf` with GF(2) occurrence-count parity, prove installed-boundary
+∂² = 0 compatibility, and add the duplicate-cell regression suite. This root adds `#print axioms`
+lines for those adapted `AlphaEngine.Lift` theorems while keeping the original report lines for
+the `AlphaEngine` namespace only; the `BoundedAgency` and `VerticalIntegration` roots stay behind.
 -/
 import AlphaEngine.Grades
 import AlphaEngine.Kernel
