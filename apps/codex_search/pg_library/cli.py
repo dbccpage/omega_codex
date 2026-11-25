@@ -115,6 +115,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     uri = _resolve_uri(args.postgres_uri)
     out: Any
+    exit_code = 0
 
     if args.cmd == "init-schema":
         apply_library_schema(uri)
@@ -199,8 +200,7 @@ def main(argv: list[str] | None = None) -> int:
             candidate_pool=args.candidate_pool,
         )
         out = {"query": args.query, "hits": hits}
-    exit_code = 0
-    if args.cmd == "stats":
+    elif args.cmd == "stats":
         out = get_library_stats(uri)
     elif args.cmd == "import-openai-stores":
         api_key = os.environ.get("OPENAI_API_KEY", "").strip()

@@ -852,10 +852,12 @@ def backfill_embeddings(
             if provider in {"openai", "nvidia"}:
                 oversized_hashes: list[str] = []
                 for h, txt in zip(hashes, texts):
-                    est_tok, is_exact = _estimate_api_tokens(txt, provider=provider, model_name=target_model)
-                    if (is_exact and est_tok > API_ITEM_MAX_EST_TOKENS) or est_tok > API_BATCH_MAX_EST_TOKENS:
+                    est_tok, _ = _estimate_api_tokens(txt, provider=provider, model_name=target_model)
+                    if est_tok > API_ITEM_MAX_EST_TOKENS:
                         oversized_hashes.append(h)
                 if oversized_hashes:
+                    split_any = False
+                    affected_docs: set[str] = set()
                     with conn.transaction():
                         conn.execute("SET LOCAL statement_timeout = '0'")
                         conn.execute("SELECT pg_advisory_xact_lock(%s)", (_EMBEDDING_CONFIG_LOCK_KEY,))
@@ -889,7 +891,7 @@ def backfill_embeddings(
                                     ON CONFLICT (chunk_id) DO NOTHING
                                     """,
                                     (
-                                        f"{old_cid}:p{sub_idx:02d}",
+                                        f"{old_cid}:p{sub_idx:04d}",
                                         doc_sha,
                                         c_corpus,
                                         c_section,
@@ -900,7 +902,41 @@ def backfill_embeddings(
                                         sub_txt,
                                     ),
                                 )
-                    continue
+                            split_any = True
+                            affected_docs.add(str(doc_sha))
+                        for doc_sha in sorted(affected_docs):
+                            conn.execute(
+                                """
+                                WITH ranked AS (
+                                    SELECT
+                                        chunk_id,
+                                        ROW_NUMBER() OVER (ORDER BY chunk_ordinal ASC, chunk_id ASC) - 1 AS new_ord,
+                                        COUNT(*) OVER () AS new_total
+                                      FROM omega_library.chunks
+                                     WHERE doc_sha256 = %s
+                                )
+                                UPDATE omega_library.chunks c
+                                   SET chunk_ordinal = r.new_ord,
+                                       total_chunks = r.new_total
+                                  FROM ranked r
+                                 WHERE c.chunk_id = r.chunk_id
+                                """,
+                                (doc_sha,),
+                            )
+                            conn.execute(
+                                """
+                                UPDATE omega_library.documents
+                                   SET chunk_count = (
+                                       SELECT COUNT(*)
+                                         FROM omega_library.chunks
+                                        WHERE doc_sha256 = %s
+                                   )
+                                 WHERE doc_sha256 = %s
+                                """,
+                                (doc_sha, doc_sha),
+                            )
+                    if split_any:
+                        continue
 
             vecs, cached_model = embed_texts_with_provider(
                 texts,

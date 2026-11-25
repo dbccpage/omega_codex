@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import contextlib
 import importlib.util
+import io
 import json
 import os
 import secrets
@@ -286,6 +288,39 @@ class PgLibraryUnitTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "Configured omega_library model"):
                 pg_cli.main(["--postgres-uri", "postgresql://u:p@localhost/db", "search", "q", "--provider", "openai"])
             mock_embed.assert_not_called()
+
+    def test_cli_dispatches_all_commands_with_zero_exit_code(self) -> None:
+        uri = "postgresql://u:p@127.0.0.1:5432/db"
+        mock_init = MagicMock(return_value=None)
+        mock_ingest = MagicMock(return_value={"status": "OK", "indexed_docs": 1})
+        mock_backfill = MagicMock(return_value={"status": "OK", "embedded_unique_hashes": 1})
+        mock_hnsw = MagicMock(return_value={"status": "OK"})
+        mock_search = MagicMock(return_value=[{"chunk_id": "c1"}])
+        mock_stats = MagicMock(return_value={"documents": []})
+        invocations = [
+            (["--postgres-uri", uri, "init-schema"], mock_init),
+            (["--postgres-uri", uri, "ingest-dir", "--dir", "."], mock_ingest),
+            (["--postgres-uri", uri, "embed-backfill"], mock_backfill),
+            (["--postgres-uri", uri, "build-hnsw"], mock_hnsw),
+            (["--postgres-uri", uri, "search", "metric", "--lexical-only"], mock_search),
+            (["--postgres-uri", uri, "stats"], mock_stats),
+        ]
+        with (
+            patch.object(pg_cli, "apply_library_schema", mock_init),
+            patch.object(pg_cli, "ingest_directory", mock_ingest),
+            patch.object(pg_cli, "backfill_embeddings", mock_backfill),
+            patch.object(pg_cli, "build_binary_hnsw_index", mock_hnsw),
+            patch.object(pg_cli, "search_chunks", mock_search),
+            patch.object(pg_cli, "get_library_stats", mock_stats),
+        ):
+            for argv, expected_mock in invocations:
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    rc = pg_cli.main(argv)
+                self.assertEqual(rc, 0, msg=f"CLI command {argv!r} did not exit cleanly")
+                parsed = json.loads(buf.getvalue())
+                self.assertIsInstance(parsed, dict)
+                expected_mock.assert_called_once()
 
     def test_fetch_vector_store_file_content_paginates_next_page(self) -> None:
         responses = iter(
@@ -763,6 +798,98 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                         "SELECT DISTINCT embedding_model FROM omega_library.chunks WHERE embedding IS NOT NULL"
                     ).fetchall()
                     self.assertEqual(stored_models, [("text-embedding-3-small",)])
+
+                # P2-6/7 regressions: legacy oversized numeric chunk splits even without tiktoken and reconciles chunk_ordinal/total_chunks/chunk_count
+                legacy_doc_sha = "legacy_oversized_doc_sha"
+                sibling_text = "Introductory surviving sibling chunk."
+                oversized_item = "[" + ",".join(str(i) for i in range(13)) + "]"
+                oversized_text = " ".join([oversized_item] * 320)
+                with psycopg.connect(test_uri, autocommit=True) as conn:
+                    conn.execute(
+                        """
+                        INSERT INTO omega_library.documents (
+                            doc_sha256, corpus, section, source_dir, rel_path, orig_ext,
+                            title, byte_size, word_count, chunk_count, status
+                        ) VALUES (%s, 'literature', 'legacy_split', 'legacy', 'legacy_oversized.md', '.md',
+                                  'Legacy Oversized', %s, %s, 2, 'indexed')
+                        """,
+                        (legacy_doc_sha, len(sibling_text) + len(oversized_text), 324),
+                    )
+                    conn.execute(
+                        """
+                        INSERT INTO omega_library.chunks (
+                            chunk_id, doc_sha256, corpus, section, chunk_ordinal, total_chunks,
+                            word_count, embedding_text_sha256, text
+                        ) VALUES
+                        (%s, %s, 'literature', 'legacy_split', 0, 2, %s, %s, %s),
+                        (%s, %s, 'literature', 'legacy_split', 1, 2, %s, %s, %s)
+                        """,
+                        (
+                            f"{legacy_doc_sha}:c00000",
+                            legacy_doc_sha,
+                            len(sibling_text.split()),
+                            pg_lib._sha256_text(sibling_text),
+                            sibling_text,
+                            f"{legacy_doc_sha}:c00001",
+                            legacy_doc_sha,
+                            len(oversized_text.split()),
+                            pg_lib._sha256_text(oversized_text),
+                            oversized_text,
+                        ),
+                    )
+
+                sent_items: list[str] = []
+
+                def fake_split_http(
+                    base_url: str, api_key: str, payload: dict[str, object], **kwargs: object
+                ) -> list[dict[str, object]]:
+                    del base_url, api_key, kwargs
+                    items = list(payload["input"])  # type: ignore[arg-type]
+                    for item in items:
+                        self.assertLessEqual(len(item.encode("utf-8")), 4000)
+                    sent_items.extend(items)
+                    unit_v = [0.0] * 384
+                    unit_v[0] = 1.0
+                    return [{"index": i, "embedding": unit_v} for i in range(len(items))]
+
+                pg_lib._TIKTOKEN_ENCODERS.clear()
+                with (
+                    patch.dict("sys.modules", {"tiktoken": None}),
+                    patch.object(pg_lib, "_post_embeddings_http", side_effect=fake_split_http),
+                ):
+                    pg_lib.backfill_embeddings(
+                        test_uri,
+                        provider="openai",
+                        model_name="text-embedding-3-small",
+                        api_key="sk-test",
+                        batch_size=32,
+                        commit_every=64,
+                    )
+
+                self.assertGreaterEqual(len(sent_items), 3)
+                with psycopg.connect(test_uri, autocommit=True) as conn:
+                    split_rows = conn.execute(
+                        """
+                        SELECT chunk_id, chunk_ordinal, total_chunks, embedding_model, embedding IS NOT NULL, text
+                          FROM omega_library.chunks
+                         WHERE doc_sha256 = %s
+                         ORDER BY chunk_ordinal ASC, chunk_id ASC
+                        """,
+                        (legacy_doc_sha,),
+                    ).fetchall()
+                    doc_chunk_count = conn.execute(
+                        "SELECT chunk_count FROM omega_library.documents WHERE doc_sha256 = %s",
+                        (legacy_doc_sha,),
+                    ).fetchone()
+                total_n = len(split_rows)
+                self.assertGreaterEqual(total_n, 4)
+                self.assertEqual([int(r[1]) for r in split_rows], list(range(total_n)))
+                self.assertEqual([int(r[2]) for r in split_rows], [total_n] * total_n)
+                self.assertEqual(split_rows[0][5], sibling_text)
+                self.assertEqual([str(r[3]) for r in split_rows], ["text-embedding-3-small"] * total_n)
+                self.assertTrue(all(bool(r[4]) for r in split_rows))
+                self.assertTrue(all(len(str(r[5]).encode("utf-8")) <= 4000 for r in split_rows))
+                self.assertEqual(doc_chunk_count, (total_n,))
         finally:
             with psycopg.connect(norm_admin, autocommit=True) as admin_conn:
                 admin_conn.execute(sql.SQL("DROP DATABASE IF EXISTS {} WITH (FORCE)").format(sql.Identifier(temp_db)))
