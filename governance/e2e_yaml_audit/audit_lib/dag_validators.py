@@ -4,9 +4,10 @@ from __future__ import annotations
 
 import csv
 import json
-from pathlib import Path
 import re
-from typing import Any, Sequence
+from collections.abc import Sequence
+from pathlib import Path
+from typing import Any
 
 from audit_lib.repo_discovery import discover_dag_non_derivations
 

@@ -7,7 +7,6 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
 from audit_lib.inventory_validators import (
     EXPECTED_CODE_DIR_COUNT,
     EXPECTED_CODE_FILE_COUNT,

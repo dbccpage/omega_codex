@@ -6,9 +6,11 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
 from audit_lib.claim_hygiene import find_forbidden_phrases
-from audit_lib.dag_validators import PROTECTED_DAG_LIVE_FILES, validate_dag_protected_files_intact
+from audit_lib.dag_validators import (
+    PROTECTED_DAG_LIVE_FILES,
+    validate_dag_protected_files_intact,
+)
 from audit_lib.governance_validators import (
     _current_history_entry,
     find_stray_score_yamls,
@@ -16,7 +18,11 @@ from audit_lib.governance_validators import (
     verify_lean_doc_yamls,
 )
 from audit_lib.inventory_validators import CODE_EXTENSIONS
-from audit_lib.repo_discovery import count_python_test_defs, count_rust_test_attrs, discover_dag_non_derivations
+from audit_lib.repo_discovery import (
+    count_python_test_defs,
+    count_rust_test_attrs,
+    discover_dag_non_derivations,
+)
 from audit_lib.yaml_fastload import parse_structured_text
 from tests_e2e.conftest import expected_lean_record_rel, require_deliverable
 

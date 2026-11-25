@@ -3,14 +3,13 @@
 from __future__ import annotations
 
 import ast
+import unicodedata
 from pathlib import Path
 from typing import Any
-import unicodedata
 
 import lizard
 import mccabe
 import pytest
-
 from audit_lib.inventory_validators import CODE_EXTENSIONS
 from audit_lib.repo_discovery import (
     BUILD_SKIP_DIRS,
@@ -18,7 +17,6 @@ from audit_lib.repo_discovery import (
     count_rust_test_attrs,
 )
 from tests_e2e.conftest import require_deliverable
-
 
 # --- F1 Boundaries (5 tests) ---
 

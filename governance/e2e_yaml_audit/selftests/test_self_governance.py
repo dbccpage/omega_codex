@@ -5,14 +5,13 @@ from __future__ import annotations
 import copy
 import json
 import os
-from pathlib import Path
 import shutil
 import subprocess
 import sys
+from pathlib import Path
 
 import pytest
 import yaml
-
 from audit_lib.fixtures_factory import make_baseline, make_companion_doc, make_policy
 from audit_lib.governance_validators import (
     MIGRATION_BASELINE_COMMIT,

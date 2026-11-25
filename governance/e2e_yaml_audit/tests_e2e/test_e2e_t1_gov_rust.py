@@ -7,7 +7,6 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
 from audit_lib.governance_validators import (
     find_stray_rust_record_files,
     validate_companion_document,

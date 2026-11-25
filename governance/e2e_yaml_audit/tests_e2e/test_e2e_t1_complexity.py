@@ -6,8 +6,10 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
-from audit_lib.inventory_validators import CODE_EXTENSIONS, validate_inventory_complexity
+from audit_lib.inventory_validators import (
+    CODE_EXTENSIONS,
+    validate_inventory_complexity,
+)
 from tests_e2e.conftest import require_deliverable
 
 

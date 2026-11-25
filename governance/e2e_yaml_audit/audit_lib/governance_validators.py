@@ -2,14 +2,15 @@
 
 from __future__ import annotations
 
-from datetime import datetime
 import json
 import os
-from pathlib import Path, PurePosixPath
 import re
 import sys
 import tempfile
-from typing import Any, Callable, Mapping, Sequence
+from collections.abc import Callable, Mapping, Sequence
+from datetime import datetime
+from pathlib import Path, PurePosixPath
+from typing import Any
 
 from audit_lib.repo_discovery import (
     BUILD_SKIP_DIRS,
@@ -529,12 +530,15 @@ def verify_source_governance(
 
     baseline_entries = baseline.get("entries", {})
     base_rec = baseline_entries.get(source_rel)
-    if isinstance(base_rec, dict) and base_rec.get("sha256") == source_sha256:
-        if allow_legacy_grandfathered:
-            exempt_errs = _check_exempt_v2_score()
-            if exempt_errs:
-                return "Fail", exempt_errs
-            return "Grandfathered", []
+    if (
+        isinstance(base_rec, dict)
+        and base_rec.get("sha256") == source_sha256
+        and allow_legacy_grandfathered
+    ):
+        exempt_errs = _check_exempt_v2_score()
+        if exempt_errs:
+            return "Fail", exempt_errs
+        return "Grandfathered", []
 
     if _is_pinned_boilerplate(source_rel, source_sha256, policy):
         exempt_errs = _check_exempt_v2_score()
@@ -639,9 +643,8 @@ def find_stray_rust_record_files(repo_root: Path) -> list[str]:
             else:
                 parent_rel = cur.relative_to(records_root).as_posix()
                 is_expected_parent = (
-                    parent_rel.endswith((".rs", ".py"))
+                    parent_rel.endswith((".rs", ".py", "/Cargo.toml"))
                     or parent_rel == "Cargo.toml"
-                    or parent_rel.endswith("/Cargo.toml")
                 )
                 if not is_expected_parent:
                     label = "non-source score record" if fn == "record.contract.score.yaml" else "non-source doc record"
@@ -907,11 +910,14 @@ def check_exact_profile_float_usage(
     profile = score_obj.get("profile")
     g2 = (score_obj.get("gates") or {}).get("G2")
     prod_text = mask_rust_cfg_test_blocks(strip_rust_comments_and_strings(source_text))
-    if _RUST_FLOAT_TYPE_RE.search(prod_text):
-        if profile == "Exact" and g2 in ("C", "B", "A", "A+"):
-            errors.append(
-                f"{source_rel}: Exact profile with f32/f64 in non-test code cannot receive G2={g2!r}"
-            )
+    if (
+        profile == "Exact"
+        and g2 in ("C", "B", "A", "A+")
+        and _RUST_FLOAT_TYPE_RE.search(prod_text)
+    ):
+        errors.append(
+            f"{source_rel}: Exact profile with f32/f64 in non-test code cannot receive G2={g2!r}"
+        )
     return errors
 
 
