@@ -1,0 +1,517 @@
+{
+  "schema_id": "omega.pfp.vector-store-manifest.v1",
+  "authority_effect": "None",
+  "vector_store_id": "vs_6b06e5c94f448191bf41f8880f83ebbf",
+  "name": "classical_computation",
+  "status": "completed",
+  "usage_bytes": 29946374,
+  "file_counts": {
+    "cancelled": 0,
+    "completed": 1076,
+    "failed": 0,
+    "in_progress": 0,
+    "total": 1076
+  },
+  "sample_files_first_100": [
+    {
+      "id": "file-23AyEqEoSNLFW7QjcWqwJN",
+      "status": "completed",
+      "usage_bytes": 25042
+    },
+    {
+      "id": "file-24n54uofJrjfu3DEDL8Ua6",
+      "status": "completed",
+      "usage_bytes": 36059
+    },
+    {
+      "id": "file-2Guks9T5QFAKhstUD2hSym",
+      "status": "completed",
+      "usage_bytes": 57545
+    },
+    {
+      "id": "file-37jMQkRteiN7uJwcRx8GVo",
+      "status": "completed",
+      "usage_bytes": 308186
+    },
+    {
+      "id": "file-3R4KX1w4bc9jtbPWcLA3pD",
+      "status": "completed",
+      "usage_bytes": 66433
+    },
+    {
+      "id": "file-5oJ5GcaURNEdmBUcZdKodN",
+      "status": "completed",
+      "usage_bytes": 271448
+    },
+    {
+      "id": "file-7jX1UjejKFarsE58UDeDMX",
+      "status": "completed",
+      "usage_bytes": 102737
+    },
+    {
+      "id": "file-8UeYU4vFbkKDCZVHaK6dyS",
+      "status": "completed",
+      "usage_bytes": 75500
+    },
+    {
+      "id": "file-8khnLoFhYvHkd3xpnX9A9a",
+      "status": "completed",
+      "usage_bytes": 24976
+    },
+    {
+      "id": "file-9DhNLTG5L63j22RJuNfWAi",
+      "status": "completed",
+      "usage_bytes": 50185
+    },
+    {
+      "id": "file-9pY6FoWd5ocHzJdcFnF3As",
+      "status": "completed",
+      "usage_bytes": 232391
+    },
+    {
+      "id": "file-9yhdsG58hdea4RDDTLLM4T",
+      "status": "completed",
+      "usage_bytes": 12220
+    },
+    {
+      "id": "file-A1cM9U9F4f5egTNvo8caZL",
+      "status": "completed",
+      "usage_bytes": 126244
+    },
+    {
+      "id": "file-ADgUcMnPjNCpRMf6YUoEkp",
+      "status": "completed",
+      "usage_bytes": 24719
+    },
+    {
+      "id": "file-ANFbWBWoHQNeKWyzcvRQS9",
+      "status": "completed",
+      "usage_bytes": 180782
+    },
+    {
+      "id": "file-AZ5hYNQyo8C9NGKbTPU2yB",
+      "status": "completed",
+      "usage_bytes": 23594
+    },
+    {
+      "id": "file-AZJEmkoLqcKABQeWgFKENo",
+      "status": "completed",
+      "usage_bytes": 79811
+    },
+    {
+      "id": "file-AsV8KTaT5WzFcVN6RqeKLj",
+      "status": "completed",
+      "usage_bytes": 75395
+    },
+    {
+      "id": "file-B5VQEuhHhb22B4opXwBK7S",
+      "status": "completed",
+      "usage_bytes": 33301
+    },
+    {
+      "id": "file-BcfPo3yhyeNceoRJJQshge",
+      "status": "completed",
+      "usage_bytes": 14591
+    },
+    {
+      "id": "file-BfwNAV4xvzun2BP4XZEZTP",
+      "status": "completed",
+      "usage_bytes": 14892
+    },
+    {
+      "id": "file-Bq635hRjNgqVeHfcDaAR6m",
+      "status": "completed",
+      "usage_bytes": 63322
+    },
+    {
+      "id": "file-Bre7WuTb4VDKVj6uUu2Lno",
+      "status": "completed",
+      "usage_bytes": 41135
+    },
+    {
+      "id": "file-CE25KNWRvruwmLYosuiKSg",
+      "status": "completed",
+      "usage_bytes": 96702
+    },
+    {
+      "id": "file-CSo7JMzmRy5za2rVEERa8w",
+      "status": "completed",
+      "usage_bytes": 30883
+    },
+    {
+      "id": "file-CVZDdAd7Kty1CDNxqFAU7h",
+      "status": "completed",
+      "usage_bytes": 88202
+    },
+    {
+      "id": "file-CivCKjJbhvTQDtf6uS1aVS",
+      "status": "completed",
+      "usage_bytes": 149741
+    },
+    {
+      "id": "file-CxGXjJRGncjySEJQrDQQrW",
+      "status": "completed",
+      "usage_bytes": 104094
+    },
+    {
+      "id": "file-D24BbWphRwouxF2WpvAGCg",
+      "status": "completed",
+      "usage_bytes": 99062
+    },
+    {
+      "id": "file-Dn7KgwDyvT3Qzg4vsP2yDF",
+      "status": "completed",
+      "usage_bytes": 392171
+    },
+    {
+      "id": "file-FhNr2Yi6v2a7Y6KMnNivBB",
+      "status": "completed",
+      "usage_bytes": 30471
+    },
+    {
+      "id": "file-GK9dDoAC3RZTmUtPCNRe7F",
+      "status": "completed",
+      "usage_bytes": 13562
+    },
+    {
+      "id": "file-GaQsssLiPuTARvG1hvUXvz",
+      "status": "completed",
+      "usage_bytes": 110727
+    },
+    {
+      "id": "file-GrrFh3we9PWp9R7m1gje1k",
+      "status": "completed",
+      "usage_bytes": 100458
+    },
+    {
+      "id": "file-GyY2JLDYTo1zKo5TxN4Hse",
+      "status": "completed",
+      "usage_bytes": 6082
+    },
+    {
+      "id": "file-JTaRd1ifkwUZiefH1rLJhJ",
+      "status": "completed",
+      "usage_bytes": 8500
+    },
+    {
+      "id": "file-JmFpuz19mVTQCVSof22ugV",
+      "status": "completed",
+      "usage_bytes": 8723
+    },
+    {
+      "id": "file-Jut6MW41zUNT5YLStisbUt",
+      "status": "completed",
+      "usage_bytes": 343712
+    },
+    {
+      "id": "file-KpMCSzABaiVYRgCvpjkpLt",
+      "status": "completed",
+      "usage_bytes": 64375
+    },
+    {
+      "id": "file-KpN4sghhFmvWgqM3hqw6pW",
+      "status": "completed",
+      "usage_bytes": 14780
+    },
+    {
+      "id": "file-L3LhbXPNgzSv5rk8h8TPxK",
+      "status": "completed",
+      "usage_bytes": 21617
+    },
+    {
+      "id": "file-LFVEGbeQFtbv44FAKr23XR",
+      "status": "completed",
+      "usage_bytes": 360943
+    },
+    {
+      "id": "file-LH35e6qNLWpaSkmnNPL3oQ",
+      "status": "completed",
+      "usage_bytes": 6068
+    },
+    {
+      "id": "file-LRsaPNc5MsBjKHZZAaVxQ1",
+      "status": "completed",
+      "usage_bytes": 24817
+    },
+    {
+      "id": "file-MGY1veArhWY5EY7FZARtkv",
+      "status": "completed",
+      "usage_bytes": 21453
+    },
+    {
+      "id": "file-MVDqRCM6fmBkiGiy3FpJeo",
+      "status": "completed",
+      "usage_bytes": 11898
+    },
+    {
+      "id": "file-NLwVQjk46zy9xcDLk6jRAT",
+      "status": "completed",
+      "usage_bytes": 44596
+    },
+    {
+      "id": "file-Nb172KZWr3CpU7ogPFS3aU",
+      "status": "completed",
+      "usage_bytes": 3218
+    },
+    {
+      "id": "file-PZLc3jbGaVjonqGRyLdXCB",
+      "status": "completed",
+      "usage_bytes": 15564
+    },
+    {
+      "id": "file-QG4sZtXkZetNaA6JYDX3WX",
+      "status": "completed",
+      "usage_bytes": 6294
+    },
+    {
+      "id": "file-QMLrDsdcWk9XJo7LvdmNum",
+      "status": "completed",
+      "usage_bytes": 114796
+    },
+    {
+      "id": "file-ReBJXP6xynmPMsBZYjJ9YZ",
+      "status": "completed",
+      "usage_bytes": 21486
+    },
+    {
+      "id": "file-RpSHp58tiwGXndPx56tDdt",
+      "status": "completed",
+      "usage_bytes": 39004
+    },
+    {
+      "id": "file-SHvG18VwNvfj2KyduAzyx4",
+      "status": "completed",
+      "usage_bytes": 9627
+    },
+    {
+      "id": "file-SQvvNYzrHUMHtLhVAEZfJF",
+      "status": "completed",
+      "usage_bytes": 81969
+    },
+    {
+      "id": "file-StnBZ6WC7L3JaicgaDi5Bn",
+      "status": "completed",
+      "usage_bytes": 83576
+    },
+    {
+      "id": "file-SvgFL3NHUjwTmr6NHc2Ufb",
+      "status": "completed",
+      "usage_bytes": 156106
+    },
+    {
+      "id": "file-TwFdZmyAkMn1QDWjWmDhgn",
+      "status": "completed",
+      "usage_bytes": 18341
+    },
+    {
+      "id": "file-UTpYg3qLVNYUJaPdo1ewJt",
+      "status": "completed",
+      "usage_bytes": 9581
+    },
+    {
+      "id": "file-Ue5gZeMq99xh5apRRSApeu",
+      "status": "completed",
+      "usage_bytes": 171884
+    },
+    {
+      "id": "file-Uwd14Q6KqS9t5tbNFpiExq",
+      "status": "completed",
+      "usage_bytes": 66180
+    },
+    {
+      "id": "file-VhRyY5rkBFWGFkQPPv2xj1",
+      "status": "completed",
+      "usage_bytes": 18110
+    },
+    {
+      "id": "file-VtqNXWeFxwWeMj3KgjPrDE",
+      "status": "completed",
+      "usage_bytes": 21766
+    },
+    {
+      "id": "file-WN7ZfNHqmAoDbtU3xtzNAq",
+      "status": "completed",
+      "usage_bytes": 57844
+    },
+    {
+      "id": "file-WmjjDpCpr7PkBGqF65ykK2",
+      "status": "completed",
+      "usage_bytes": 82834
+    },
+    {
+      "id": "file-XBP7pE3FnZh79fXKF8x43w",
+      "status": "completed",
+      "usage_bytes": 29614
+    },
+    {
+      "id": "file-Xzz4gXHSv2ibnwoc6hTEgk",
+      "status": "completed",
+      "usage_bytes": 24647
+    },
+    {
+      "id": "file-Y3VgKdihifUouqaDBNbZax",
+      "status": "completed",
+      "usage_bytes": 15924
+    },
+    {
+      "id": "file-2xqNZ3ptsCKMV6kfi4xoya",
+      "status": "completed",
+      "usage_bytes": 81287
+    },
+    {
+      "id": "file-4uLUQGMzoF6VnAftjn99n8",
+      "status": "completed",
+      "usage_bytes": 13132
+    },
+    {
+      "id": "file-6LJUnQ9NTuwvviiK9suodH",
+      "status": "completed",
+      "usage_bytes": 55659
+    },
+    {
+      "id": "file-6hmRUZ3vuKnKfxtNWFQjqb",
+      "status": "completed",
+      "usage_bytes": 9530
+    },
+    {
+      "id": "file-91mvkXz5BpkX9rwMdvAedr",
+      "status": "completed",
+      "usage_bytes": 26149
+    },
+    {
+      "id": "file-99onZjnsZVpz7kuEotUZtS",
+      "status": "completed",
+      "usage_bytes": 13221
+    },
+    {
+      "id": "file-9TAtAyfdpRDE6d2cNwtByX",
+      "status": "completed",
+      "usage_bytes": 32160
+    },
+    {
+      "id": "file-9TR7VtxyZKuWbUYWFCwJ4T",
+      "status": "completed",
+      "usage_bytes": 9523
+    },
+    {
+      "id": "file-9wqyBb8bjwyqu78oLoPj4y",
+      "status": "completed",
+      "usage_bytes": 46668
+    },
+    {
+      "id": "file-ATBrbjugfEqBvcxNNC7Hs1",
+      "status": "completed",
+      "usage_bytes": 22253
+    },
+    {
+      "id": "file-BQd2YLzE2nKDZb5hbZTZVE",
+      "status": "completed",
+      "usage_bytes": 3989
+    },
+    {
+      "id": "file-BjSJcPpBUhDvviBgdYcHgH",
+      "status": "completed",
+      "usage_bytes": 4075
+    },
+    {
+      "id": "file-CTyxMwk759PWddDjSuXkb7",
+      "status": "completed",
+      "usage_bytes": 104098
+    },
+    {
+      "id": "file-D4Ms3vxAkg2bRnwLDieV5D",
+      "status": "completed",
+      "usage_bytes": 43311
+    },
+    {
+      "id": "file-DZVoVVvCPsZppv8HPLNtcu",
+      "status": "completed",
+      "usage_bytes": 399521
+    },
+    {
+      "id": "file-DnpHDhsDGXTPALgjgf6pQM",
+      "status": "completed",
+      "usage_bytes": 27769
+    },
+    {
+      "id": "file-EPosQ6XAgpZ4j7ZfUsafYu",
+      "status": "completed",
+      "usage_bytes": 849205
+    },
+    {
+      "id": "file-F1xEd7GTG9pSRZuG16irPU",
+      "status": "completed",
+      "usage_bytes": 4420
+    },
+    {
+      "id": "file-GTSpG6H9bGEwQkCttPEUrN",
+      "status": "completed",
+      "usage_bytes": 4427
+    },
+    {
+      "id": "file-Gouv9Y6y3uazv3u8bqVspE",
+      "status": "completed",
+      "usage_bytes": 17683
+    },
+    {
+      "id": "file-HE5Ay5CGECqtZdu7VaAgpD",
+      "status": "completed",
+      "usage_bytes": 10534
+    },
+    {
+      "id": "file-J2ekn48AMiXEeHTTiA5U1B",
+      "status": "completed",
+      "usage_bytes": 5084
+    },
+    {
+      "id": "file-J9VN4vyfgyxJdc7K9xBEQg",
+      "status": "completed",
+      "usage_bytes": 10419
+    },
+    {
+      "id": "file-Jdfej6hiaV6cDubCmic9MU",
+      "status": "completed",
+      "usage_bytes": 40399
+    },
+    {
+      "id": "file-JsaY5StywF9NeTjkVPAnUY",
+      "status": "completed",
+      "usage_bytes": 16488
+    },
+    {
+      "id": "file-KkX3FbgDo8hwHihrffPs5G",
+      "status": "completed",
+      "usage_bytes": 14956
+    },
+    {
+      "id": "file-Kmm7Y46tZMhktSQ7o7bMZc",
+      "status": "completed",
+      "usage_bytes": 39615
+    },
+    {
+      "id": "file-LYNVecmy1CZjyhKPEp9Yb1",
+      "status": "completed",
+      "usage_bytes": 15238
+    },
+    {
+      "id": "file-LnR4JbeUhBobKkCkxtJAdH",
+      "status": "completed",
+      "usage_bytes": 4101
+    },
+    {
+      "id": "file-MSZyaZEcWtnWunGEhsbHJU",
+      "status": "completed",
+      "usage_bytes": 5298
+    },
+    {
+      "id": "file-N8xf1ZH2YnyYz2kacmhh8R",
+      "status": "completed",
+      "usage_bytes": 4388
+    },
+    {
+      "id": "file-NKA9pLYN455ZsZShohXiFN",
+      "status": "completed",
+      "usage_bytes": 60097
+    }
+  ]
+}

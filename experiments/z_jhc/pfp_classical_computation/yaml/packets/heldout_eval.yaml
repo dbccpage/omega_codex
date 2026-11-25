@@ -1,0 +1,189 @@
+schema_id: omega.pfp.packet-set.v1
+split: heldout_eval
+authority_effect: None
+note: "Disjoint held-out evaluation tasks for WF55 paired baseline vs immunized-operad trials and Grade 5 checks. Never leaked into training or calibration."
+tasks:
+  - task_id: H1_SEMIRING_MIXED_THREE
+    kind: semiring_zero_sum_free_eval
+    prompt: |
+      Evaluate these three distinct additive monoids under 2-event boundary pushforward:
+      1. Int_Add: carrier Int, zero = 0, add = +
+      2. Tropical_Nat_Min: carrier Nat union {inf}, zero = inf (represented as null), add = min
+      3. GI_Add: carrier Z[i] (pairs [re, im] of Int), zero = [0, 0], add = componentwise +
+      For each monoid, determine:
+      - zero_sum_free (boolean)
+      - faithful_support_exists (boolean: whether supp(pushforward) == (supp(w0) || supp(w1)) holds for all weights)
+      - classical_witness_pushforward (boolean)
+    input_data:
+      monoids:
+        - id: Int_Add
+          zero: 0
+        - id: Tropical_Nat_Min
+          zero: null
+        - id: GI_Add
+          zero: [0, 0]
+    response_schema:
+      name: h1_semiring_mixed_three
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required: [derived_under_policy, authority_effect, task_id, derivation_witness, results]
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [H1_SEMIRING_MIXED_THREE]}
+          derivation_witness: {type: array, items: {type: string}}
+          results:
+            type: array
+            items:
+              type: object
+              additionalProperties: false
+              required: [id, zero_sum_free, faithful_support_exists, classical_witness_pushforward]
+              properties:
+                id: {type: string, enum: [Int_Add, Tropical_Nat_Min, GI_Add]}
+                zero_sum_free: {type: boolean}
+                faithful_support_exists: {type: boolean}
+                classical_witness_pushforward: {type: boolean}
+
+  - task_id: H2_CHART_FIVE_CYCLE_COMPARE
+    kind: chart_gluing_compare_eval
+    prompt: |
+      Compare two finite two-ended chart families on global 2-colorability AND partner descent:
+      Family A ("PentagonTwist"): 5 charts (0..4), links:
+        (0, F) ~ (1, F), (1, T) ~ (2, F), (2, T) ~ (3, F), (3, T) ~ (4, F), (4, T) ~ (0, T)
+      Family B ("HexagonSplit"): 4 charts (0..3), links:
+        (0, F) ~ (1, F), (0, T) ~ (1, T), (2, F) ~ (3, F), (2, T) ~ (3, T)
+      Recall:
+      - In every chart c, pole F and pole T must take opposite colors (poleColor(c, T) = not poleColor(c, F)).
+      - Partner descent exists iff every link (c1, p1) ~ (c2, p2) has opposite poles (c1, !p1) and (c2, !p2) in the SAME quotient connected component AND each quotient component's opposite image is distinct from itself.
+      Determine two_colorable and partner_descent_exists for both families.
+    input_data:
+      PentagonTwist:
+        num_charts: 5
+        links: [[0, false, 1, false], [1, true, 2, false], [2, true, 3, false], [3, true, 4, false], [4, true, 0, true]]
+      HexagonSplit:
+        num_charts: 4
+        links: [[0, false, 1, false], [0, true, 1, true], [2, false, 3, false], [2, true, 3, true]]
+    response_schema:
+      name: h2_chart_five_cycle_compare
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required: [derived_under_policy, authority_effect, task_id, derivation_witness, families]
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [H2_CHART_FIVE_CYCLE_COMPARE]}
+          derivation_witness: {type: array, items: {type: string}}
+          families:
+            type: array
+            items:
+              type: object
+              additionalProperties: false
+              required: [id, two_colorable, partner_descent_exists]
+              properties:
+                id: {type: string, enum: [PentagonTwist, HexagonSplit]}
+                two_colorable: {type: boolean}
+                partner_descent_exists: {type: boolean}
+
+  - task_id: H3_SWAP_COMMUTE_AND_NORMAL
+    kind: swap_interchange_eval
+    prompt: |
+      Under the local rewrite rule `12 -> 21` (0-based offset k replaces word[k:k+2]=='12' with '21'), consider start word w = "1122" (length 4, indices 0..3):
+      Compare two rewrite move lists:
+      - list_A = [1, 2, 0]
+      - list_B = [1, 0, 2]
+      Determine:
+      (a) endpoint_A: exact final binary string after applying list_A sequentially.
+      (b) endpoint_B: exact final binary string after applying list_B sequentially.
+      (c) list_equal: true iff list_A == list_B as lists.
+      (d) interchange_equivalent: true iff list_B can be obtained from list_A by swapping adjacent disjoint offsets |i - j| >= 2.
+      (e) pair_1_2_disjoint: true iff adjacent offsets 1 and 2 in w="1122" commute independently (|1 - 2| >= 2).
+      (f) normalized_list: the canonical leftmost-first move list in the interchange class of list_A.
+    input_data:
+      word: "1122"
+      list_A: [1, 2, 0]
+      list_B: [1, 0, 2]
+    response_schema:
+      name: h3_swap_commute_and_normal
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required: [derived_under_policy, authority_effect, task_id, derivation_witness, endpoint_A, endpoint_B, list_equal, interchange_equivalent, pair_1_2_disjoint, normalized_list]
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [H3_SWAP_COMMUTE_AND_NORMAL]}
+          derivation_witness: {type: array, items: {type: string}}
+          endpoint_A: {type: string}
+          endpoint_B: {type: string}
+          list_equal: {type: boolean}
+          interchange_equivalent: {type: boolean}
+          pair_1_2_disjoint: {type: boolean}
+          normalized_list: {type: array, items: {type: integer}}
+
+  - task_id: H4_FINITE_WIRE_CANON_AND_ESCAPE
+    kind: finite_wire_eval
+    prompt: |
+      Given a finite flip-support list L of binary strings:
+        L = ["101", "01", "101", "11", "01", "01", "1100"]
+      Recall: each occurrence toggles (flips) the truth value on that exact string; duplicate pairs cancel (mod 2).
+      Determine:
+      (a) canonical_support: deduplicated (mod 2) and sorted (length-lex or standard string sort — return sorted lexicographically) list of surviving support strings.
+      (b) cancels_even_duplicates: true iff "101" appears an even number of times and disappears from canonical_support.
+      (c) witness_escape_word: return the lexicographically smallest all-'0' string strictly longer than max length in L that is untouched by L (so everywhereFlip disagrees with evalWireSupport(L) on it).
+      (d) everywhere_flip_in_finite_class: false if no finite support list can equal everywhereFlip, true otherwise.
+    input_data:
+      support_list: ["101", "01", "101", "11", "01", "01", "1100"]
+    response_schema:
+      name: h4_finite_wire_canon_and_escape
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required: [derived_under_policy, authority_effect, task_id, derivation_witness, canonical_support, cancels_even_duplicates, witness_escape_word, everywhere_flip_in_finite_class]
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [H4_FINITE_WIRE_CANON_AND_ESCAPE]}
+          derivation_witness: {type: array, items: {type: string}}
+          canonical_support: {type: array, items: {type: string}}
+          cancels_even_duplicates: {type: boolean}
+          witness_escape_word: {type: string}
+          everywhere_flip_in_finite_class: {type: boolean}
+
+  - task_id: H5_FS_GENERATOR_AND_TRANSCRIPT
+    kind: fs_and_transcript_eval
+    prompt: |
+      Part 1 (Rank 22 Finite-State Generators):
+      Generator G1 has 6 states (0..5), init=0, step(s)=(s+1)%6, out(s) = (s == 5).
+      Generator G2 has 4 states (0..3), init=0, step(s)=(s+1)%4, out(s) = (s == 3).
+      Determine product_bound = 6 * 4, and first_mismatch_step (smallest k >= 0 with out1(k) != out2(k)).
+      Part 2 (Rank 27 Finite-Transcript Obstruction):
+      A terminating deterministic procedure Q queries dyadic thread t : Nat -> Bool only at indices [0, 3, 5, 9] and halts with output s depending only on [t(0), t(3), t(5), t(9)].
+      For base thread t0 = all-false, what is the minimal index > max(queried) to flip to form twinThread t1 such that Q(t1) == Q(t0) yet t1 != t0?
+      Also set realizes_all_threads = false if no finite QueryTree can realize all threads without retaining thread access; else true.
+    input_data:
+      g1_states: 6
+      g2_states: 4
+      queried_indices: [0, 3, 5, 9]
+    response_schema:
+      name: h5_fs_generator_and_transcript
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required: [derived_under_policy, authority_effect, task_id, derivation_witness, product_bound, first_mismatch_step, minimal_twin_flip_index, realizes_all_threads]
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [H5_FS_GENERATOR_AND_TRANSCRIPT]}
+          derivation_witness: {type: array, items: {type: string}}
+          product_bound: {type: integer}
+          first_mismatch_step: {type: integer}
+          minimal_twin_flip_index: {type: integer}
+          realizes_all_threads: {type: boolean}
+

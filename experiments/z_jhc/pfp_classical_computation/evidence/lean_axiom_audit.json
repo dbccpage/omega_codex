@@ -1,0 +1,133 @@
+{
+  "schema_id": "omega.pfp.lean-axiom-audit.v1",
+  "authority_effect": "None",
+  "lean_version": "4.33.0",
+  "source_path": "experiments/z_jhc/pfp_classical_computation/lean4/ClassicalComputationDefinitive.lean",
+  "source_sha256": "58aab73fe63a8865fd963310f7298551c86f44f046d4f2e0f2974433d188893a",
+  "exit_code": 0,
+  "warning_count": 0,
+  "theorem_count": 38,
+  "zero_axiom_count": 8,
+  "disallowed_axioms": {},
+  "all_clean": true,
+  "theorems": {
+    "ZjhcClassicalComputation.orbitWalk_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.orbit_covers_iff_two_point_readings": [],
+    "ZjhcClassicalComputation.fin4TwoCycle_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.fin4TwoCycle_free": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.fin4TwoCycle_orbit_unreached": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.checkChartColoring_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.checkOddParityChain_refutes_coloring": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.opposite_mismatch_refutes_descended_partner": [],
+    "ZjhcClassicalComputation.triangleFam_no_coloring": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.triangleFam_no_descended_partner": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.squareCompetingFam_two_colorable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.squareCompetingFam_no_descended_partner": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.isolatedChartFam_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.applySwap_decreases_invCount": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.disjoint_swaps_commute": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.diamond_1212_witness": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.normalize_examples": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.wireFlipParity_pair_cancel": [],
+    "ZjhcClassicalComputation.canonSupport_preserves_action": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.everywhereFlip_not_finite_wire": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.findGeneratorMismatch_some_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.findGeneratorMismatch_none_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.rank22_prefix_divergence_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.evalQ_depends_only_on_queried": [],
+    "ZjhcClassicalComputation.evalQ_twinThread_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.twinThread_ne": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.no_finite_transcript_realizer": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.unbounded_ancilla_no_repeat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ZjhcClassicalComputation.faithful_support_iff_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.pushforward_support_iff_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.bool_or_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.nat_add_zero_sum_free": [],
+    "ZjhcClassicalComputation.tropMin_zero_sum_free": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.int_add_not_zero_sum_free": [],
+    "ZjhcClassicalComputation.xor_not_zero_sum_free": [],
+    "ZjhcClassicalComputation.gi_not_zero_sum_free": [],
+    "ZjhcClassicalComputation.classical_computation_terms_soundness": [
+      "propext"
+    ],
+    "ZjhcClassicalComputation.canonicalNatBoolTerms_check": [
+      "propext"
+    ]
+  }
+}

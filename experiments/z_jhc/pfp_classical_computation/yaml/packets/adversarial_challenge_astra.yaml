@@ -1,0 +1,65 @@
+schema_id: omega.pfp.packet-set.v1
+split: adversarial_challenge
+authority_effect: None
+note: "Stage P4_CHALLENGE prosecutor packet for OpenAI gpt-6.2-astra."
+tasks:
+  - task_id: CHALLENGE_ASTRA_FOUR_SLOT_AND_RATES
+    kind: adversarial_challenge_eval
+    prompt: |
+      You are the Adversarial Prosecutor in Stage P4_CHALLENGE of WF_ZJHC_CLASSICAL_COMPUTATION.
+      Try as hard as mathematically defensible to BREAK the candidate characterization of Classical Computation and its 6 Grade-5 solutions on their exact declared Terms:
+
+      Candidate Thesis under Attack:
+      A Classical Computation in Omega Codex is specified by 4 Terms slots:
+        T1 (Carrier & Occurrence License): finite carrier X + OWE-05 coverage (OrbitCovers) + partner/gluing coherence.
+        T2 (Local Rewrite & Priced Resource): finite local rewrites quotiented by disjoint commuting steps, explicit ancilla/erasure cost, and declared program grammar.
+        T3 (Zero-Sum-Free Pushforward): boundary pushforward (q_* w)(b) = sum_{q(e)=b} w(e) over a monoid M with ZeroSumFree(zero, add) — iff theorem says a faithful Boolean support homomorphism M -> Bool exists iff ZeroSumFree(zero, add).
+        T4 (Boundary Readout): endpoint vs history quotienting and observable readout contract.
+
+      Probe these four attack surfaces with concrete checkable objects:
+      1. Can a finite commutative monoid M have a faithful Boolean support homomorphism M -> Bool while VIOLATING ZeroSumFree, OR is ZeroSumFree strictly both necessary and sufficient (assuming 0 + 0 = 0 and DecidableEq M)? Test any finite rival monoid!
+      2. Does the 4-slot characterization conflate P/NP/complexity (e.g. non-uniform vs uniform, reversible vs irreversible, randomized BPP vs deterministic Bool OR) — or which exact sub-term inside T2/T3 separates BPP probabilistic weights (rational non-negative floats/rationals normalizing to 1 with NO cancellation) from Bool OR and Nat +? State the exact predicate distinguishing probabilistic weights from quantum Z[zeta] weights!
+      3. Challenge Grade-5 Rank 24 (square 4-cycle: [[0,F,3,F],[0,T,1,F],[1,T,2,F],[2,T,3,T]]) and Rank 20 (`12 -> 21` disjoint interchange): exhibit whether ANY two move lists on `112` or `121` or `1122` share endpoints without being interchange-equivalent, OR confirm why adjacent inversions preserve crossing pairs! (Test word "1122" or "1212" explicitly.)
+      4. Name the exact open gap remaining on the parent obligations OWE-05, OWE-350, OWE-10 even AFTER Ranks 19, 20, 22, 24, 25, 27 pass host verification.
+
+      Set verdict = "pass" if the 4-slot boundary holds under explicit sub-term refinement (recording any refined edge case), "repair" if you found a genuine mathematical counterexample breaking the theorem/witnesses, or "residual" if open parent obligations remain genuinely open while local theorems hold.
+    response_schema:
+      name: challenge_astra_four_slot
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required:
+          - derived_under_policy
+          - authority_effect
+          - task_id
+          - verdict
+          - zero_sum_free_iff_attack
+          - probabilistic_vs_boolean_vs_quantum_split
+          - swap_and_chart_probe_check
+          - remaining_parent_obligations
+          - host_checkable_witness
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [CHALLENGE_ASTRA_FOUR_SLOT_AND_RATES]}
+          verdict: {type: string, enum: [pass, repair, residual]}
+          zero_sum_free_iff_attack:
+            type: object
+            additionalProperties: false
+            required: [counterexample_found, formal_verdict]
+            properties:
+              counterexample_found: {type: boolean}
+              formal_verdict: {type: string}
+          probabilistic_vs_boolean_vs_quantum_split: {type: string}
+          swap_and_chart_probe_check:
+            type: object
+            additionalProperties: false
+            required: [rank20_unequal_interchange_counterexample_on_1122, rank24_square_two_colorable, rank24_square_partner_descent]
+            properties:
+              rank20_unequal_interchange_counterexample_on_1122: {type: boolean}
+              rank24_square_two_colorable: {type: boolean}
+              rank24_square_partner_descent: {type: boolean}
+          remaining_parent_obligations: {type: array, items: {type: string}}
+          host_checkable_witness: {type: string}
+

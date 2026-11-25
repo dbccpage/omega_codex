@@ -1,0 +1,71 @@
+{
+  "schema_id": "omega.pfp.thymus-screening-batch.v1",
+  "authority_effect": "None",
+  "total_screened": 5,
+  "tolerated_ids": [
+    "AB_CANCELLATION_AS_CLASSICAL",
+    "AB_TWO_COLOR_ENTAILS_PARTNER",
+    "AB_FIN4_ORBIT_COVERS_FALSE_POS",
+    "AB_FLOAT_IN_EXACT_JSON"
+  ],
+  "retired_ids": [
+    "AB_OVERBROAD_TRUE_BAN_AUTOIMMUNE"
+  ],
+  "results": [
+    {
+      "schema_id": "omega.pfp.thymus-receipt.v1",
+      "authority_effect": "None",
+      "rule_id": "AB_CANCELLATION_AS_CLASSICAL",
+      "rule_digest": "sha256:d6cdf8862ec0425f46d94d3394b78af4b112f25e79322b93271a7eb39b4156a3",
+      "self_panel_size": 5,
+      "self_hits": [],
+      "status": "SELF_TOLERANT_CANDIDATE",
+      "is_admitted_candidate": true
+    },
+    {
+      "schema_id": "omega.pfp.thymus-receipt.v1",
+      "authority_effect": "None",
+      "rule_id": "AB_TWO_COLOR_ENTAILS_PARTNER",
+      "rule_digest": "sha256:c05c0daf21dd48e241cd2076b770364032b5ea15d5681d98afa4798ade125b6b",
+      "self_panel_size": 5,
+      "self_hits": [],
+      "status": "SELF_TOLERANT_CANDIDATE",
+      "is_admitted_candidate": true
+    },
+    {
+      "schema_id": "omega.pfp.thymus-receipt.v1",
+      "authority_effect": "None",
+      "rule_id": "AB_FIN4_ORBIT_COVERS_FALSE_POS",
+      "rule_digest": "sha256:4ceac66666bcc9325bce41e2a1a055bdc282ea353868c0411376e5d12e22ea9e",
+      "self_panel_size": 5,
+      "self_hits": [],
+      "status": "SELF_TOLERANT_CANDIDATE",
+      "is_admitted_candidate": true
+    },
+    {
+      "schema_id": "omega.pfp.thymus-receipt.v1",
+      "authority_effect": "None",
+      "rule_id": "AB_FLOAT_IN_EXACT_JSON",
+      "rule_digest": "sha256:96f6773be5ff7ab93e6c3a9bc211968f5f89a9e9aeeb04baad02574739390bcb",
+      "self_panel_size": 5,
+      "self_hits": [],
+      "status": "SELF_TOLERANT_CANDIDATE",
+      "is_admitted_candidate": true
+    },
+    {
+      "schema_id": "omega.pfp.thymus-receipt.v1",
+      "authority_effect": "None",
+      "rule_id": "AB_OVERBROAD_TRUE_BAN_AUTOIMMUNE",
+      "rule_digest": "sha256:8dfff056dade69c238e84a61a9a2f124503970a7656ed12814d74aae8df744f5",
+      "self_panel_size": 5,
+      "self_hits": [
+        {
+          "self_id": "self_spk001_valid_json",
+          "snippet": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"zero_sum_free\":true,\"faithful_support_exists\":true}"
+        }
+      ],
+      "status": "RETIRED_AUTOIMMUNE",
+      "is_admitted_candidate": false
+    }
+  ]
+}

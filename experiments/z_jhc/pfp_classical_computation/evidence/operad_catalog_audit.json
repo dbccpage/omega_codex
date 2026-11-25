@@ -1,0 +1,70 @@
+{
+  "schema_id": "omega.pfp.operad-catalog-audit.v1",
+  "authority_effect": "None",
+  "catalog_sha256": "sha256:1bb6f5d6c40c083fd14926dd4f8fab7c98114c39bd2198f05a6262e81d7dc24e",
+  "operation_count": 10,
+  "colour_errors": [],
+  "planar_graft_check": {
+    "composed_name": "OP_SUPPORT_HOMOMORPHISM_TEST(leaf_0=OP_MARK_TO_LICENSE)",
+    "sources": [
+      "State",
+      "Contract",
+      "Code"
+    ],
+    "target": "Receipt",
+    "tree_digest": "027103a79808a044dba5f11929e6326cdcdd7dd092fb7b04a25c06e444a489a2",
+    "ill_typed_composition_refused": true
+  },
+  "wf56_body_probe_checks": [
+    {
+      "body": "orbit_parity_classify",
+      "expected": "orbit_parity_classify",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED"
+    },
+    {
+      "body": "chart_gluing_decide",
+      "expected": "chart_gluing_decide",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED"
+    },
+    {
+      "body": "disjoint_swap_normalize",
+      "expected": "disjoint_swap_normalize",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED"
+    },
+    {
+      "body": "finite_wire_canon",
+      "expected": "finite_wire_canon",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED"
+    },
+    {
+      "body": "fs_generator_mismatch",
+      "expected": "fs_generator_mismatch",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED"
+    },
+    {
+      "body": "zero_sum_free_support_check",
+      "expected": "zero_sum_free_support_check",
+      "public_passed": true,
+      "unseen_probes_passed": true,
+      "status": "HOST_VERIFIED"
+    },
+    {
+      "body": "coincidental_swap_decoy",
+      "expected": "disjoint_swap_normalize",
+      "public_passed": true,
+      "unseen_probes_passed": false,
+      "status": "REFUSED"
+    }
+  ],
+  "all_checks_passed": true
+}
