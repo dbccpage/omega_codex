@@ -239,14 +239,22 @@ private theorem fin2_no_four : ∀ a b c d : Fin 2,
 private theorem fin3_no_four : ∀ a b c d : Fin 3,
     ¬ (a ≠ b ∧ a ≠ c ∧ a ≠ d ∧ b ≠ c ∧ b ≠ d ∧ c ≠ d) := by decide
 
+/-- Lower-bound helper (`LA2-08`): `Fin 0..3` non-existence requires only `LocallyDistinct`
+and `¬ Touch`; `EndExchangeEquivariant` is consumed by the `4 -> 2` classification below. -/
+private theorem no_disjoint_split_without_equivariance {R : Type}
+    (hno : ∀ a b c d : R, ¬ (a ≠ b ∧ a ≠ c ∧ a ≠ d ∧ b ≠ c ∧ b ≠ d ∧ c ≠ d))
+    (split : Pole Bool → R) :
+    ¬ (LocallyDistinct split ∧ ¬ Touch split) :=
+  fun ⟨hloc, hnt⟩ =>
+    hno (split (false, false)) (split (false, true))
+      (split (true, false)) (split (true, true))
+      (four_distinct_of_disjoint split hloc hnt)
+
 private theorem no_disjoint_split_of_no_four {R : Type}
     (hno : ∀ a b c d : R, ¬ (a ≠ b ∧ a ≠ c ∧ a ≠ d ∧ b ≠ c ∧ b ≠ d ∧ c ≠ d))
     (exch : R → R) (split : Pole Bool → R) :
     ¬ DisjointEquivariantSplit exch split :=
-  fun hg =>
-    hno (split (false, false)) (split (false, true))
-      (split (true, false)) (split (true, true))
-      (four_distinct_of_disjoint split hg.1 hg.2.2)
+  fun hg => no_disjoint_split_without_equivariance hno split ⟨hg.1, hg.2.2⟩
 
 def pairExch (q : Bool × Bool) : Bool × Bool :=
   (q.1, !q.2)
@@ -468,10 +476,15 @@ def carriedPairScore (classify : DecidableRimObs × Bool → Bool) : Nat :=
   junctionHit (classify (observeDecidableRim pathFill, true)) true +
   junctionHit (classify (observeDecidableRim freshFill, false)) false
 
+/-- Scope note (`LA2-09`): `observeDecidableRim pathFill = observeDecidableRim freshFill`, so
+every `DecidableRimObs → Bool` classifier achieves `uncarriedPairScore = 1`, whereas
+`carriedPairScore Prod.snd = 2` reads the externally supplied carried bit in `DecidableRimObs × Bool`
+(a classifier reading `Prod.fst` collapses back to `1`). -/
 theorem two_look_junction_uncurried_half_score_vs_carried_locus :
     (∀ classify : DecidableRimObs → Bool, uncarriedPairScore classify = 1) ∧
+    (∀ classify : DecidableRimObs → Bool, carriedPairScore (fun x => classify x.1) = 1) ∧
     carriedPairScore Prod.snd = 2 := by
-  constructor
+  refine ⟨?_, ?_, rfl⟩
   · intro classify
     have hbits : readingBool pathFill = readingBool freshFill := by
       funext q
@@ -483,13 +496,27 @@ theorem two_look_junction_uncurried_half_score_vs_carried_locus :
     unfold uncarriedPairScore
     rw [← hobs]
     cases classify (observeDecidableRim pathFill) <;> rfl
-  · rfl
+  · intro classify
+    have hbits : readingBool pathFill = readingBool freshFill := by
+      funext q
+      cases q with
+      | same i a b =>
+          cases i <;> cases a <;> cases b <;> rfl
+    have hobs : observeDecidableRim pathFill = observeDecidableRim freshFill :=
+      congrArg (DecidableRimObs.mk .glowed .haloed true) hbits
+    unfold carriedPairScore
+    dsimp
+    rw [← hobs]
+    cases classify (observeDecidableRim pathFill) <;> rfl
 
 inductive LookAccessMode where
   | liveEdge
   | occludedReplay
   deriving DecidableEq, Repr
 
+/-- `bodilyPostureShift` is an intentional nuisance-control field (`LA2-10`), verified
+non-interfering with `stepRimLexical` and `readoutRimRevised` below (`verdict` records
+whether the live-edge lexical transition occurred). -/
 structure RimCue where
   access : LookAccessMode
   bodilyPostureShift : Bool
@@ -680,6 +707,11 @@ theorem self_audit_identifies_faultZ_without_repairing_active_policy :
     evalActiveControllerPacket sAudited false false ≠ some (externalWarrantVerdict true false) := by
   decide
 
+/-- Scope note (`LA2-11`): `RepairAct` intentionally restricts the comparison class to the `4`
+relative/non-reset permutations `{keep, flipPol, swapWire, swapWireFlipPol}` over the
+3-mode family `{.direct, .inverted, .faultZ}` classified by `probeActiveGate` (if constant
+reset actions `resetDirect`/`resetInverted` were admitted, an audit-blind policy reading
+`targetPol` could score `24/24`). -/
 inductive RepairAct where
   | keep
   | flipPol

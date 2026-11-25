@@ -272,6 +272,21 @@ theorem strict_mirroring_excludes_bot
   rw [hbot] at hlt
   exact qorder_not_lt_bot ord (phi c) hlt
 
+/-- Consumes `QOrder.le_trans` to propagate strict-mirroring order across a 3-occasion chain. -/
+theorem strict_mirroring_three_occasion_order_trans
+    {Occ R Q : Type} (rLt : R → R → Prop) (ord : QOrder Q)
+    (v : Occ → R) (phi : Occ → Q) (a b c : Occ)
+    (hsm : StrictMirroring rLt ord v phi)
+    (hab : rLt (v a) (v b)) (hbc : rLt (v b) (v c)) :
+    ord.le (phi a) (phi c) ∧ phi b ≠ ord.bot ∧ phi c ≠ ord.bot := by
+  have hle_ab : ord.le (phi a) (phi b) :=
+    ((ord.lt_iff_le_not_le (phi a) (phi b)).mp (hsm a b hab)).1
+  have hle_bc : ord.le (phi b) (phi c) :=
+    ((ord.lt_iff_le_not_le (phi b) (phi c)).mp (hsm b c hbc)).1
+  exact ⟨ord.le_trans (phi a) (phi b) (phi c) hle_ab hle_bc,
+    strict_mirroring_excludes_bot rLt ord v phi a b hsm hab,
+    strict_mirroring_excludes_bot rLt ord v phi b c hsm hbc⟩
+
 theorem weak_monotonicity_allows_constant_bot
     {Occ R Q : Type} (rLe : R → R → Prop) (ord : QOrder Q) (v : Occ → R) :
     WeakMonotonicity rLe ord v (fun _ => ord.bot) := by
@@ -438,6 +453,7 @@ end Chalmers.UnifiedPullbackObstruction
 #print axioms Chalmers.UnifiedPullbackObstruction.dark_copy_deterministic_trace_invariant
 #print axioms Chalmers.UnifiedPullbackObstruction.qorder_not_lt_bot
 #print axioms Chalmers.UnifiedPullbackObstruction.strict_mirroring_excludes_bot
+#print axioms Chalmers.UnifiedPullbackObstruction.strict_mirroring_three_occasion_order_trans
 #print axioms Chalmers.UnifiedPullbackObstruction.weak_monotonicity_allows_constant_bot
 #print axioms Chalmers.UnifiedPullbackObstruction.finite_weak_monotonicity_collapse_witness
 #print axioms Chalmers.UnifiedPullbackObstruction.conditional_sm_requires_bridge_license

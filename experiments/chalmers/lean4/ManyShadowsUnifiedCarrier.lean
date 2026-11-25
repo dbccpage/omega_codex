@@ -51,9 +51,21 @@ def mindStrippedTerms : PiShadowTerms := { fullShadowTerms with mindLocusTerms :
 def qmWitnessB : EnactedCarrierPi :=
   { piStarFlat with qmGhzQuantumNum8 := ⟨6, 0⟩ }
 
-/-- An unchecked record with the same coordinates and an inconsistent stored hold-leg duration. -/
+/-- An unchecked record with the same coordinates and an inconsistent stored hold-leg duration
+(`holdLeg := ⟨65, -25, 52⟩` has `52^2 + (-25)^2 = 3329 ≠ 4225 = 65^2`, so `validTimelike = false`).
+As certified by `valid_timelike_sr_factors` below, `srObstruction` holds specifically on
+unvalidated stored records lacking `ValidTimelikePi`. -/
 def srWitnessB : EnactedCarrierPi :=
   { piStarFlat with holdLeg := ⟨65, -25, 52⟩ }
+
+def phaseWitnessB : EnactedCarrierPi :=
+  { piStarFlat with recombPhase := .pNegI }
+
+def ValidTimelikePi (pi : EnactedCarrierPi) : Prop :=
+  pi.splitLeg.validTimelike = true ∧
+  pi.upperTravelLeg.validTimelike = true ∧
+  pi.holdLeg.validTimelike = true ∧
+  pi.lowerRecombLeg.validTimelike = true
 
 def mindWitnessB : EnactedCarrierPi :=
   { piStarFlat with
@@ -247,6 +259,54 @@ theorem erase_gr_connection_loses_holonomy_and_readout_recovery :
       (hg piStarFlat).symm.trans ((congrArg g hs).trans (hg piStarTidal))
     exact absurd hp (by decide)
 
+private theorem valid_timelike_sq_and_pos (l : LorentzLeg) (hl : l.validTimelike = true) :
+    l.dtau * l.dtau + l.dx * l.dx = l.dt * l.dt ∧ 0 < l.dtau := by
+  unfold LorentzLeg.validTimelike at hl
+  have h12 := (Bool.and_eq_true _ _).mp hl
+  have h1 := (Bool.and_eq_true _ _).mp h12.1
+  exact ⟨eq_of_beq h1.1, of_decide_eq_true h1.2⟩
+
+private theorem valid_timelike_leg_dtau_eq (a b : LorentzLeg)
+    (hdt : a.dt = b.dt) (hdx : a.dx = b.dx)
+    (ha : a.validTimelike = true) (hb : b.validTimelike = true) :
+    a.dtau = b.dtau := by
+  have ⟨hsqA, hposA⟩ := valid_timelike_sq_and_pos a ha
+  have ⟨hsqB, hposB⟩ := valid_timelike_sq_and_pos b hb
+  rw [hdt, hdx] at hsqA
+  have hsq : a.dtau * a.dtau = b.dtau * b.dtau := by omega
+  have hfac : (a.dtau - b.dtau) * (a.dtau + b.dtau) = 0 := by
+    rw [Int.sub_mul, Int.mul_add, Int.mul_add, Int.mul_comm b.dtau a.dtau, hsq]
+    omega
+  rcases Int.mul_eq_zero.mp hfac with hsub | hsum
+  · omega
+  · omega
+
+/-- Scope boundary (`LA-02` / `F-18`): on `ValidTimelikePi` records (all 4 Minkowski legs
+timelike-certified), `projectSR srStrippedTerms` already determines `properTimeDiff`; hence
+`srObstruction` and `drop_sr_causal_collapses_proper_time_asymmetry` rely on unvalidated
+stored records (`srWitnessB.holdLeg.validTimelike = false`). -/
+theorem valid_timelike_sr_factors (a b : EnactedCarrierPi)
+    (ha : ValidTimelikePi a) (hb : ValidTimelikePi b)
+    (hproj : projectSR srStrippedTerms a = projectSR srStrippedTerms b) :
+    a.properTimeDiff = b.properTimeDiff := by
+  have hsp : (projectSR srStrippedTerms a).coordSpans =
+      (projectSR srStrippedTerms b).coordSpans :=
+    congrArg SRShadowView.coordSpans hproj
+  have hs : a.splitLeg.dtau = b.splitLeg.dtau :=
+    valid_timelike_leg_dtau_eq a.splitLeg b.splitLeg
+      (congrArg (fun x => x.1.1) hsp) (congrArg (fun x => x.1.2) hsp) ha.1 hb.1
+  have hu : a.upperTravelLeg.dtau = b.upperTravelLeg.dtau :=
+    valid_timelike_leg_dtau_eq a.upperTravelLeg b.upperTravelLeg
+      (congrArg (fun x => x.2.1.1) hsp) (congrArg (fun x => x.2.1.2) hsp) ha.2.1 hb.2.1
+  have hh : a.holdLeg.dtau = b.holdLeg.dtau :=
+    valid_timelike_leg_dtau_eq a.holdLeg b.holdLeg
+      (congrArg (fun x => x.2.2.1.1) hsp) (congrArg (fun x => x.2.2.1.2) hsp) ha.2.2.1 hb.2.2.1
+  have hl : a.lowerRecombLeg.dtau = b.lowerRecombLeg.dtau :=
+    valid_timelike_leg_dtau_eq a.lowerRecombLeg b.lowerRecombLeg
+      (congrArg (fun x => x.2.2.2.1) hsp) (congrArg (fun x => x.2.2.2.2) hsp) ha.2.2.2 hb.2.2.2
+  unfold EnactedCarrierPi.properTimeDiff
+  rw [hs, hu, hh, hl]
+
 theorem drop_mind_locus_write_collapses_freshness_retention (pi : EnactedCarrierPi) :
     (projectMind mindStrippedTerms pi).activeTag = pi.announcedCmd ∧
     (projectMind mindStrippedTerms pi).locusAStamp = none ∧
@@ -326,6 +386,98 @@ theorem n2_no_terms_free_all_shadow_isomorphism :
     have hr : piStarFlat.reflState.rho = mindWitnessB.reflState.rho :=
       (hf piStarFlat).symm.trans ((congrArg f hs).trans (hf mindWitnessB))
     exact absurd hr (by decide)
+
+/-- `F-02` certification: under `bareShadowTerms` (`qmPhaseTerms = false, srCausalTerms = false,
+grHolonomyTerms = false, mindLocusTerms = false`), `projectGR` erases `erasedLoop`,
+`assignedHolonomy`, and `detectorPPlusNum4` (`none`), so the full 4-shadow `publicOperationalTracePi`
+leaks zero SR (`dtau` / `properTimeDiff`), QM (`qmGhzQuantumNum8` / `recombPhase`), GR
+(`conn.holonomy` / `closedLoopPPlusNum4`), or Mind (`locusAStamp` / `carriedTouch` / `reflState.rho`)
+fields across all witness pairs. -/
+theorem bare_shadow_terms_full_trace_zero_leak (pi : EnactedCarrierPi) :
+    (projectGR bareShadowTerms pi).erasedLoop = none ∧
+    (projectGR bareShadowTerms pi).assignedHolonomy = none ∧
+    (projectGR bareShadowTerms pi).detectorPPlusNum4 = none ∧
+    (projectQM bareShadowTerms pi).recombPhase = none ∧
+    (projectSR bareShadowTerms pi).properTimeDiff = none ∧
+    (projectMind bareShadowTerms pi).locusAStamp = none ∧
+    (projectMind bareShadowTerms pi).carriedTouch = none ∧
+    publicOperationalTracePi bareShadowTerms piStarFlat =
+      publicOperationalTracePi bareShadowTerms qmWitnessB ∧
+    publicOperationalTracePi bareShadowTerms piStarFlat =
+      publicOperationalTracePi bareShadowTerms phaseWitnessB ∧
+    publicOperationalTracePi bareShadowTerms piStarFlat =
+      publicOperationalTracePi bareShadowTerms srWitnessB ∧
+    publicOperationalTracePi bareShadowTerms piStarFlat =
+      publicOperationalTracePi bareShadowTerms piStarTidal ∧
+    publicOperationalTracePi bareShadowTerms piStarFlat =
+      publicOperationalTracePi bareShadowTerms mindWitnessB ∧
+    (¬ ∃ f : PublicOperationalTracePi → PhaseMu4,
+        ∀ p : EnactedCarrierPi, f (publicOperationalTracePi bareShadowTerms p) = p.recombPhase) ∧
+    (¬ ∃ f : PublicOperationalTracePi → Int,
+        ∀ p : EnactedCarrierPi, f (publicOperationalTracePi bareShadowTerms p) = p.properTimeDiff) ∧
+    (¬ ∃ f : PublicOperationalTracePi → S3,
+        ∀ p : EnactedCarrierPi, f (publicOperationalTracePi bareShadowTerms p) = p.conn.holonomy) := by
+  refine ⟨rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl, ?_, ?_, ?_⟩
+  · rintro ⟨f, hf⟩
+    have hs : publicOperationalTracePi bareShadowTerms piStarFlat =
+        publicOperationalTracePi bareShadowTerms phaseWitnessB := rfl
+    have hp : piStarFlat.recombPhase = phaseWitnessB.recombPhase :=
+      (hf piStarFlat).symm.trans ((congrArg f hs).trans (hf phaseWitnessB))
+    exact absurd hp (by decide)
+  · rintro ⟨f, hf⟩
+    have hs : publicOperationalTracePi bareShadowTerms piStarFlat =
+        publicOperationalTracePi bareShadowTerms srWitnessB := rfl
+    have hp : piStarFlat.properTimeDiff = srWitnessB.properTimeDiff :=
+      (hf piStarFlat).symm.trans ((congrArg f hs).trans (hf srWitnessB))
+    exact absurd hp (by decide)
+  · rintro ⟨f, hf⟩
+    have hs : publicOperationalTracePi bareShadowTerms piStarFlat =
+        publicOperationalTracePi bareShadowTerms piStarTidal := rfl
+    have hh : piStarFlat.conn.holonomy = piStarTidal.conn.holonomy :=
+      (hf piStarFlat).symm.trans ((congrArg f hs).trans (hf piStarTidal))
+    exact absurd hh (by decide)
+
+/-- Row 5 of the `N2` anti-collapse matrix (`FirstPersonEncounterTerms`): dropping
+`sealedAccountConfirmed` (`closedEncounterTerms` vs `publicOnlyEncounterTerms`) preserves
+`publicTrace` identically while collapsing `enactedStalkPresent` (`true` vs `false`). -/
+theorem drop_encounter_terms_collapses_qualia_stalk :
+    (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).publicTrace =
+      (projectQualia fullShadowTerms publicOnlyEncounterTerms piStarFlat).publicTrace ∧
+    (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).enactedStalkPresent = true ∧
+    (projectQualia fullShadowTerms publicOnlyEncounterTerms piStarFlat).enactedStalkPresent = false ∧
+    ¬ ∃ f : PublicOperationalTracePi → Bool,
+        f (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).publicTrace =
+          (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).enactedStalkPresent ∧
+        f (projectQualia fullShadowTerms publicOnlyEncounterTerms piStarFlat).publicTrace =
+          (projectQualia fullShadowTerms publicOnlyEncounterTerms piStarFlat).enactedStalkPresent := by
+  refine ⟨rfl, by decide, by decide, ?_⟩
+  rintro ⟨f, hA, hB⟩
+  have heq : (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).publicTrace =
+      (projectQualia fullShadowTerms publicOnlyEncounterTerms piStarFlat).publicTrace := rfl
+  have htf : (true : Bool) = false := hA.symm.trans ((congrArg f heq).trans hB)
+  cases htf
+
+/-- All 5 rows of the `N2` anti-collapse matrix (`qmPhaseTerms`, `srCausalTerms`,
+`grHolonomyTerms`, `mindLocusTerms`, and `FirstPersonEncounterTerms`) certified together. -/
+theorem n2_five_row_anti_collapse_matrix :
+    (¬ ∃ f : QMShadowView → QSqrt2,
+        ∀ p : EnactedCarrierPi, f (projectQM qmStrippedTerms p) = p.qmGhzQuantumNum8) ∧
+    (¬ ∃ f : SRShadowView → Int,
+        ∀ p : EnactedCarrierPi, f (projectSR srStrippedTerms p) = p.properTimeDiff) ∧
+    (¬ ∃ f : GRShadowView → S3,
+        ∀ p : EnactedCarrierPi, f (projectGR grStrippedTerms p) = p.conn.holonomy) ∧
+    (¬ ∃ f : MindShadowView → ReflMode,
+        ∀ p : EnactedCarrierPi, f (projectMind mindStrippedTerms p) = p.reflState.rho) ∧
+    (¬ ∃ f : PublicOperationalTracePi → Bool,
+        f (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).publicTrace =
+          (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).enactedStalkPresent ∧
+        f (projectQualia fullShadowTerms publicOnlyEncounterTerms piStarFlat).publicTrace =
+          (projectQualia fullShadowTerms publicOnlyEncounterTerms piStarFlat).enactedStalkPresent) :=
+  ⟨(drop_qm_phase_collapses_to_local_ceiling piStarFlat).2.2.2,
+   (drop_sr_causal_collapses_proper_time_asymmetry piStarFlat).2.2.2.2.2,
+   erase_gr_connection_loses_holonomy_and_readout_recovery.2.2.2.2.2.2.1,
+   (drop_mind_locus_write_collapses_freshness_retention piStarFlat).2.2.2.2.2.2,
+   drop_encounter_terms_collapses_qualia_stalk.2.2.2⟩
 
 -- ============================================================================
 -- 4. Selective Kraus Instrument Lift on `EnactedCarrierPi × Bool` (PR #517 Gap 3)
@@ -529,6 +681,10 @@ end Chalmers.ManyShadowsUnifiedCarrier
 #print axioms Chalmers.ManyShadowsUnifiedCarrier.disjoint_causal_swap_commutes_across_all_shadows
 #print axioms Chalmers.ManyShadowsUnifiedCarrier.drop_qm_phase_collapses_to_local_ceiling
 #print axioms Chalmers.ManyShadowsUnifiedCarrier.drop_sr_causal_collapses_proper_time_asymmetry
+#print axioms Chalmers.ManyShadowsUnifiedCarrier.valid_timelike_sr_factors
+#print axioms Chalmers.ManyShadowsUnifiedCarrier.bare_shadow_terms_full_trace_zero_leak
+#print axioms Chalmers.ManyShadowsUnifiedCarrier.drop_encounter_terms_collapses_qualia_stalk
+#print axioms Chalmers.ManyShadowsUnifiedCarrier.n2_five_row_anti_collapse_matrix
 #print axioms Chalmers.ManyShadowsUnifiedCarrier.erase_gr_connection_loses_holonomy_and_readout_recovery
 #print axioms Chalmers.ManyShadowsUnifiedCarrier.drop_mind_locus_write_collapses_freshness_retention
 #print axioms Chalmers.ManyShadowsUnifiedCarrier.n2_no_terms_free_all_shadow_isomorphism

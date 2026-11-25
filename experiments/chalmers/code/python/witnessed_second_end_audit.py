@@ -14,6 +14,7 @@ Emit receipt:
 from __future__ import annotations
 
 import argparse
+import ast
 from dataclasses import dataclass
 from datetime import datetime, timezone
 import hashlib
@@ -474,6 +475,9 @@ def build_audit_summary() -> dict[str, object]:
         ("pmap_id", bq_pmap(bq_id())),
         ("const_false", bq_const((False,))),
         ("comp_id_id", bq_comp(bq_id(), bq_id())),
+        ("guard_0_0_query", bq_guard(0, 0, bq_query_same_len())),
+        ("pmap_query", bq_pmap(bq_query_same_len())),
+        ("branch_id_query", bq_branch(bq_id(), bq_id(), bq_query_same_len())),
     )
     max_code = max(encode_bq_prog(p) for _, p in stage_progs)
     stages = compute_diag_stages(max_code + 3)
@@ -599,6 +603,24 @@ class WitnessedSecondEndAuditTests(unittest.TestCase):
                 self.assertEqual(g_cost, len(g_out))
                 self.assertLessEqual(g_cost, 1)
 
+                # k=1 guard differentiates bound = 1 * (len(x) + 1)^1 from 1 * (1)^1 when len(x) >= 1
+                g1_out, _ = bq_model_run(oracle, bq_guard(1, 1, p_check), paired)
+                expected_g1 = raw_out if len(y) <= len(x) + 1 else NO_WORD
+                self.assertEqual(g1_out, expected_g1)
+
+        # bq_branch evaluation and query_budget test (kills PY2-15 dead branch/budget mutants)
+        br_prog = bq_branch(bq_query_same_len(), bq_const((True, True)), bq_const((False, False)))
+        self.assertEqual(query_budget(br_prog), 1)
+        br_budget2 = bq_branch(bq_query_same_len(), bq_id(), bq_query_same_len())
+        self.assertEqual(query_budget(br_budget2), 2)
+        true_pair = tpair((True,), (True,))
+        false_pair = tpair((True,), (False,))
+        br_out_t, br_log_t = eval_bq_with_log(oracle, br_prog, true_pair)
+        br_out_f, br_log_f = eval_bq_with_log(oracle, br_prog, false_pair)
+        self.assertEqual(br_out_t, (True, True))
+        self.assertEqual(br_out_f, (False, False))
+        self.assertEqual((br_log_t, br_log_f), (((True,),), ((False,),)))
+
     def test_03_fnmodel_vs_bounded_query_same_output_length_charge_separation(
         self,
     ) -> None:
@@ -611,7 +633,7 @@ class WitnessedSecondEndAuditTests(unittest.TestCase):
 
         defeats = summary["checked_representative_programs"]
         self.assertIsInstance(defeats, list)
-        self.assertEqual(len(defeats), 7)
+        self.assertEqual(len(defeats), 10)
         for item in defeats:
             assert isinstance(item, dict)
             prog = decode_bq_prog(int(item["code"]))
@@ -664,6 +686,32 @@ class WitnessedSecondEndAuditTests(unittest.TestCase):
                 ]
                 self.assertEqual(len(np_witnesses) > 0, truth)
 
+        # Also test both rejecting and accepting branching AdaptiveQueryTree (depth 2, q_max=2 < 2^2)
+        c2 = all_words_exact(2)
+        for leaf_false_verdict in (False, True):
+            branch_tree = AdaptiveQueryTree(
+                query_word=c2[0],
+                on_false=AdaptiveQueryTree(
+                    query_word=c2[1],
+                    on_false=AdaptiveQueryTree(verdict=leaf_false_verdict),
+                    on_true=AdaptiveQueryTree(verdict=not leaf_false_verdict),
+                ),
+                on_true=AdaptiveQueryTree(
+                    query_word=c2[2],
+                    on_false=AdaptiveQueryTree(verdict=True),
+                    on_true=AdaptiveQueryTree(verdict=False),
+                ),
+            )
+            ev_v, ev_log = eval_query_tree(branch_tree, lambda _: False)
+            self.assertEqual(ev_v, leaf_false_verdict)
+            self.assertEqual(len(ev_log), 2)
+            unq = first_unqueried(2, ev_log)
+            assert unq is not None
+            diag2 = (lambda w, t=unq: w == t) if not ev_v else (lambda _: False)
+            act_v, act_log = eval_query_tree(branch_tree, diag2)
+            self.assertEqual(act_log, ev_log)
+            self.assertNotEqual(act_v, any(diag2(y) for y in c2))
+
     def test_05_shared_first_end_fano_two_targets_and_swap_obstruction(self) -> None:
         """Verify Fano Target 1 (lift preservation) vs Target 2 (0 swap-equivariant sections)."""
         fano = shared_first_end_fano_audit()
@@ -702,6 +750,52 @@ class WitnessedSecondEndAuditTests(unittest.TestCase):
         summary = build_audit_summary()
         self.assertNotEqual(summary["fnModel_PEqualsNP"], summary["bqModel_PEqualsNP"])
 
+    def test_00_zero_float_ast_hygiene(self) -> None:
+        tree = ast.parse(_HERE.read_text(encoding="utf-8"), filename=str(_HERE))
+        forbidden_ids = {
+            "fl" + "oat",
+            "comp" + "lex",
+            "ev" + "al",
+            "ex" + "ec",
+            "get" + "attr",
+            "__imp" + "ort__",
+        }
+        gate_spans = [
+            (m.lineno, m.end_lineno or m.lineno)
+            for m in ast.walk(tree)
+            if isinstance(m, ast.FunctionDef) and m.name == "test_00_zero_float_ast_hygiene"
+        ]
+        for node in ast.walk(tree):
+            lineno = node.lineno if hasattr(node, "lineno") else -1
+            if any(lo <= lineno <= hi for lo, hi in gate_spans):
+                continue
+            if isinstance(node, ast.Constant):
+                self.assertNotIn(type(node.value).__name__, ("fl" + "oat", "comp" + "lex"))
+            if isinstance(node, ast.Name):
+                self.assertNotIn(node.id, forbidden_ids)
+            if isinstance(node, ast.Attribute):
+                self.assertNotIn(node.attr, forbidden_ids)
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Pow):
+                rhs = node.right
+                is_neg_int = (
+                    isinstance(rhs, ast.Constant) and type(rhs.value) is int and rhs.value < 0
+                ) or (
+                    isinstance(rhs, ast.UnaryOp)
+                    and isinstance(rhs.op, ast.USub)
+                    and isinstance(rhs.operand, ast.Constant)
+                    and type(rhs.operand.value) is int
+                )
+                self.assertFalse(is_neg_int, f"Forbidden negative-int power at line {node.lineno}")
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div):
+                for side in (node.left, node.right):
+                    cur = side
+                    while isinstance(cur, ast.UnaryOp) and isinstance(cur.op, (ast.UAdd, ast.USub)):
+                        cur = cur.operand
+                    self.assertFalse(
+                        isinstance(cur, ast.Constant) and type(cur.value) is int,
+                        f"Forbidden true-division with int literal at line {node.lineno}",
+                    )
+
     def test_receipt_binding_when_present(self) -> None:
         verify_receipt_file(_DEFAULT_RECEIPT_PATH)
 
@@ -711,8 +805,8 @@ class WitnessedSecondEndAuditTests(unittest.TestCase):
             custom_out = tmp_root / "custom_wse_receipt.json"
             written = write_receipt(custom_out, verbosity=0)
             self.assertEqual(written["status"], "PASS")
-            self.assertEqual(written["generation_tests_run"], 6)
-            self.assertEqual(written["generation_tests_passed"], 6)
+            self.assertEqual(written["generation_tests_run"], 7)
+            self.assertEqual(written["generation_tests_passed"], 7)
             verify_receipt_file(custom_out)
             self.assertNotIn(b"\r", custom_out.read_bytes())
 
@@ -752,6 +846,16 @@ def verify_receipt_file(receipt_path: Path) -> dict[str, object]:
         or payload.get("zero_float_ast_verified") is not True
     ):
         raise ValueError(f"Receipt {receipt_path} header/status invalid")
+    checked_at = payload.get("checked_at_utc")
+    if not isinstance(checked_at, str) or not re.fullmatch(
+        r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|\+00:00)", checked_at
+    ):
+        raise ValueError(f"Receipt {receipt_path} checked_at_utc invalid")
+    py_ver = payload.get("python_version")
+    if not isinstance(py_ver, str) or not re.fullmatch(
+        r"\d+\.\d+\.\d+(?:[a-z0-9.+-]*)", py_ver
+    ):
+        raise ValueError(f"Receipt {receipt_path} python_version invalid")
 
     rel_src = _HERE.relative_to(_REPO_ROOT).as_posix()
     expected_replay_cmd = f"py -3.12 {rel_src} -v"
@@ -773,9 +877,13 @@ def verify_receipt_file(receipt_path: Path) -> dict[str, object]:
         raise ValueError(f"Receipt {receipt_path} source_sha256 mismatch")
 
     all_names, gen_names, replay_names = _discover_test_partition()
+    gen_run = payload.get("generation_tests_run")
+    gen_passed = payload.get("generation_tests_passed")
     if (
-        payload.get("generation_tests_run") != len(gen_names)
-        or payload.get("generation_tests_passed") != len(gen_names)
+        type(gen_run) is not int
+        or type(gen_passed) is not int
+        or gen_run != len(gen_names)
+        or gen_passed != len(gen_names)
         or payload.get("generation_test_names") != gen_names
     ):
         raise ValueError(f"Receipt {receipt_path} generation test metadata mismatch")

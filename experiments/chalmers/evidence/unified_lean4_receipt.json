@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-24T09:00:11Z",
+  "generated_at_utc": "2026-11-24T22:30:14Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_with_ephemeral_chalmers_core_olean",
   "allowed_axioms": [
@@ -10,13 +10,13 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "20ac99bf555aa52c0a0d3677d8ff26820f0fedb301b2d79bb046975c95fc232e",
+  "readme_sha256": "722ac7d9dccde6219c8a37d35d62de122e9844ffaee78a4dce831588be0fd6c6",
   "totals": {
     "module_count": 13,
-    "theorem_count": 292,
-    "axiom_free_theorem_count": 159,
-    "propext_only_theorem_count": 100,
-    "propext_and_quot_sound_theorem_count": 33,
+    "theorem_count": 308,
+    "axiom_free_theorem_count": 166,
+    "propext_only_theorem_count": 108,
+    "propext_and_quot_sound_theorem_count": 34,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
   },
@@ -24,19 +24,20 @@
     {
       "module": "ChalmersCore",
       "source_path": "experiments/chalmers/lean4/ChalmersCore.lean",
-      "sha256": "487c4be0d434f23a44ea7f912516cc976693bccb66c2ba2e0842fe299bfd88fa",
+      "sha256": "a69ba30fc986f7e219cbf32232e0327bd7990fd5eaa93ba367635fb5d5577b72",
       "command": "lean experiments/chalmers/lean4/ChalmersCore.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 5,
+      "theorem_count": 6,
       "theorems": [
         "Chalmers.Core.core_schema_fiber_constancy_iff",
         "Chalmers.Core.core_mRefl_108_transition_count",
         "Chalmers.Core.core_enacted_carrier_pi_shadow_commutation_and_erasure",
         "Chalmers.Core.core_publicly_grounded_bridge_preserves_null_lifts",
-        "Chalmers.Core.core_qualia_stalk_schema_and_encounter_terms"
+        "Chalmers.Core.core_qualia_stalk_schema_and_encounter_terms",
+        "Chalmers.Core.core_bare_shadow_terms_zero_leak"
       ],
       "missing_axiom_prints": [],
       "disallowed_axioms": [],
@@ -66,6 +67,12 @@
           "axioms": [
             "propext"
           ]
+        },
+        {
+          "theorem": "Chalmers.Core.core_bare_shadow_terms_zero_leak",
+          "axioms": [
+            "propext"
+          ]
         }
       ],
       "print_axioms_stdout": [
@@ -73,19 +80,20 @@
         "'Chalmers.Core.core_mRefl_108_transition_count' depends on axioms: [propext]",
         "'Chalmers.Core.core_enacted_carrier_pi_shadow_commutation_and_erasure' depends on axioms: [propext]",
         "'Chalmers.Core.core_publicly_grounded_bridge_preserves_null_lifts' does not depend on any axioms",
-        "'Chalmers.Core.core_qualia_stalk_schema_and_encounter_terms' depends on axioms: [propext]"
+        "'Chalmers.Core.core_qualia_stalk_schema_and_encounter_terms' depends on axioms: [propext]",
+        "'Chalmers.Core.core_bare_shadow_terms_zero_leak' depends on axioms: [propext]"
       ]
     },
     {
       "module": "UnifiedPullbackObstruction",
       "source_path": "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
-      "sha256": "8571ebb36511166f8eaf12bbdf7efcc9be0a9234047cdd7bd66dca59c21cd80f",
+      "sha256": "e5f3e9a4a1b1370d2e765a5e50748c68e41028cf05fddd830de7aad78aadc7bd",
       "command": "lean experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 19,
+      "theorem_count": 20,
       "theorems": [
         "Chalmers.UnifiedPullbackObstruction.no_null_lift_over_iff_not_in_image",
         "Chalmers.UnifiedPullbackObstruction.no_compatible_null_lift_iff_not_in_image",
@@ -101,6 +109,7 @@
         "Chalmers.UnifiedPullbackObstruction.dark_copy_deterministic_trace_invariant",
         "Chalmers.UnifiedPullbackObstruction.qorder_not_lt_bot",
         "Chalmers.UnifiedPullbackObstruction.strict_mirroring_excludes_bot",
+        "Chalmers.UnifiedPullbackObstruction.strict_mirroring_three_occasion_order_trans",
         "Chalmers.UnifiedPullbackObstruction.weak_monotonicity_allows_constant_bot",
         "Chalmers.UnifiedPullbackObstruction.finite_weak_monotonicity_collapse_witness",
         "Chalmers.UnifiedPullbackObstruction.conditional_sm_requires_bridge_license",
@@ -171,6 +180,10 @@
           "axioms": []
         },
         {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.strict_mirroring_three_occasion_order_trans",
+          "axioms": []
+        },
+        {
           "theorem": "Chalmers.UnifiedPullbackObstruction.weak_monotonicity_allows_constant_bot",
           "axioms": []
         },
@@ -208,6 +221,7 @@
         "'Chalmers.UnifiedPullbackObstruction.dark_copy_deterministic_trace_invariant' does not depend on any axioms",
         "'Chalmers.UnifiedPullbackObstruction.qorder_not_lt_bot' does not depend on any axioms",
         "'Chalmers.UnifiedPullbackObstruction.strict_mirroring_excludes_bot' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.strict_mirroring_three_occasion_order_trans' does not depend on any axioms",
         "'Chalmers.UnifiedPullbackObstruction.weak_monotonicity_allows_constant_bot' does not depend on any axioms",
         "'Chalmers.UnifiedPullbackObstruction.finite_weak_monotonicity_collapse_witness' does not depend on any axioms",
         "'Chalmers.UnifiedPullbackObstruction.conditional_sm_requires_bridge_license' does not depend on any axioms",
@@ -509,13 +523,13 @@
     {
       "module": "ReflectiveRevisionBoundary",
       "source_path": "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
-      "sha256": "554d2e2a5c45e6f48aeafbac03b8d47ab95a819d64561a6e75ccbfedbcbcfe97",
+      "sha256": "0204150c630ad43883e1ebf801374ea58340efe118c91cf176e0afe5a7822247",
       "command": "lean experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 29,
+      "theorem_count": 30,
       "theorems": [
         "Chalmers.ReflectiveRevisionBoundary.eval_of_fn_policy4",
         "Chalmers.ReflectiveRevisionBoundary.of_fn_eval_policy4",
@@ -534,6 +548,7 @@
         "Chalmers.ReflectiveRevisionBoundary.trajectory_likelihood_pushforward",
         "Chalmers.ReflectiveRevisionBoundary.sum_prior_likelihood_map",
         "Chalmers.ReflectiveRevisionBoundary.nt_bijection_preserves_public_joint_marginals",
+        "Chalmers.ReflectiveRevisionBoundary.pushforward_roundtrip_recovers_model",
         "Chalmers.ReflectiveRevisionBoundary.inverted_private_labels_preserve_all_public_marginals",
         "Chalmers.ReflectiveRevisionBoundary.reflective_updater_separated_from_self_tag_mimics",
         "Chalmers.ReflectiveRevisionBoundary.token_only_witness_indistinguishable_on_reread_vs_fresh",
@@ -621,6 +636,10 @@
           "axioms": []
         },
         {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.pushforward_roundtrip_recovers_model",
+          "axioms": []
+        },
+        {
           "theorem": "Chalmers.ReflectiveRevisionBoundary.inverted_private_labels_preserve_all_public_marginals",
           "axioms": []
         },
@@ -696,6 +715,7 @@
         "'Chalmers.ReflectiveRevisionBoundary.trajectory_likelihood_pushforward' does not depend on any axioms",
         "'Chalmers.ReflectiveRevisionBoundary.sum_prior_likelihood_map' does not depend on any axioms",
         "'Chalmers.ReflectiveRevisionBoundary.nt_bijection_preserves_public_joint_marginals' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.pushforward_roundtrip_recovers_model' does not depend on any axioms",
         "'Chalmers.ReflectiveRevisionBoundary.inverted_private_labels_preserve_all_public_marginals' does not depend on any axioms",
         "'Chalmers.ReflectiveRevisionBoundary.reflective_updater_separated_from_self_tag_mimics' does not depend on any axioms",
         "'Chalmers.ReflectiveRevisionBoundary.token_only_witness_indistinguishable_on_reread_vs_fresh' does not depend on any axioms",
@@ -1064,13 +1084,13 @@
     {
       "module": "Prop2DarkCopyResolution",
       "source_path": "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
-      "sha256": "1857b4b1283efa8b3cf73d676f97754bb67c7d93893d198c0dbe5bb5040bff54",
+      "sha256": "f1a9bc79f2f30917dd2d44b48961b575d4e45094513919bbdd5d49c58a60b850",
       "command": "lean experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 30,
+      "theorem_count": 32,
       "theorems": [
         "Chalmers.Prop2DarkCopyResolution.lifted_mealy_trace_eq_base",
         "Chalmers.Prop2DarkCopyResolution.lifted_mealy_dark_copy_invariant",
@@ -1079,6 +1099,7 @@
         "Chalmers.Prop2DarkCopyResolution.mRefl_self_audit_detects_perturb_yet_invariant_across_dark_bit",
         "Chalmers.Prop2DarkCopyResolution.gr_bind_separates_swapped_pairs_yet_dark_copy_invariant",
         "Chalmers.Prop2DarkCopyResolution.sd08_cross_basis_count_invariant_preserves_dark_copy",
+        "Chalmers.Prop2DarkCopyResolution.sd08_basis_iso_roundtrip_preserves_count",
         "Chalmers.Prop2DarkCopyResolution.compatible_null_lift_iff_in_image",
         "Chalmers.Prop2DarkCopyResolution.physical_parity_stalk_preserves_null_lift",
         "Chalmers.Prop2DarkCopyResolution.excluding_u_over_parity_excludes_comparator",
@@ -1101,7 +1122,8 @@
         "Chalmers.Prop2DarkCopyResolution.non_product_readout_separates_witness",
         "Chalmers.Prop2DarkCopyResolution.reprobing_invariance_countermodel",
         "Chalmers.Prop2DarkCopyResolution.referential_lexical_revision_separates_omega1_omega2_yet_preserves_dark_copy",
-        "Chalmers.Prop2DarkCopyResolution.coherence_clause_allows_unnoticed_gap_without_law"
+        "Chalmers.Prop2DarkCopyResolution.coherence_clause_allows_unnoticed_gap_without_law",
+        "Chalmers.Prop2DarkCopyResolution.coherence_law_forces_noticed_shift_when_active"
       ],
       "missing_axiom_prints": [],
       "disallowed_axioms": [],
@@ -1139,6 +1161,10 @@
           "axioms": [
             "propext"
           ]
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.sd08_basis_iso_roundtrip_preserves_count",
+          "axioms": []
         },
         {
           "theorem": "Chalmers.Prop2DarkCopyResolution.compatible_null_lift_iff_in_image",
@@ -1241,6 +1267,10 @@
         {
           "theorem": "Chalmers.Prop2DarkCopyResolution.coherence_clause_allows_unnoticed_gap_without_law",
           "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.coherence_law_forces_noticed_shift_when_active",
+          "axioms": []
         }
       ],
       "print_axioms_stdout": [
@@ -1251,6 +1281,7 @@
         "'Chalmers.Prop2DarkCopyResolution.mRefl_self_audit_detects_perturb_yet_invariant_across_dark_bit' depends on axioms: [propext]",
         "'Chalmers.Prop2DarkCopyResolution.gr_bind_separates_swapped_pairs_yet_dark_copy_invariant' does not depend on any axioms",
         "'Chalmers.Prop2DarkCopyResolution.sd08_cross_basis_count_invariant_preserves_dark_copy' depends on axioms: [propext]",
+        "'Chalmers.Prop2DarkCopyResolution.sd08_basis_iso_roundtrip_preserves_count' does not depend on any axioms",
         "'Chalmers.Prop2DarkCopyResolution.compatible_null_lift_iff_in_image' does not depend on any axioms",
         "'Chalmers.Prop2DarkCopyResolution.physical_parity_stalk_preserves_null_lift' does not depend on any axioms",
         "'Chalmers.Prop2DarkCopyResolution.excluding_u_over_parity_excludes_comparator' does not depend on any axioms",
@@ -1273,13 +1304,14 @@
         "'Chalmers.Prop2DarkCopyResolution.non_product_readout_separates_witness' does not depend on any axioms",
         "'Chalmers.Prop2DarkCopyResolution.reprobing_invariance_countermodel' does not depend on any axioms",
         "'Chalmers.Prop2DarkCopyResolution.referential_lexical_revision_separates_omega1_omega2_yet_preserves_dark_copy' does not depend on any axioms",
-        "'Chalmers.Prop2DarkCopyResolution.coherence_clause_allows_unnoticed_gap_without_law' does not depend on any axioms"
+        "'Chalmers.Prop2DarkCopyResolution.coherence_clause_allows_unnoticed_gap_without_law' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.coherence_law_forces_noticed_shift_when_active' does not depend on any axioms"
       ]
     },
     {
       "module": "ContinuingCorrectionJunction",
       "source_path": "experiments/chalmers/lean4/ContinuingCorrectionJunction.lean",
-      "sha256": "a974ac0cf015c9fbb8661beeb8c4217cdaccc77f47c9e7004c8ea28e3599bfe2",
+      "sha256": "e6b00d5feaf6f535ba198566c26452a0cb97a428b420bc2d9482c772c9beb37a",
       "command": "lean experiments/chalmers/lean4/ContinuingCorrectionJunction.lean",
       "exit_code": 0,
       "imports": [
@@ -1444,13 +1476,13 @@
     {
       "module": "ClosedInterferometerRegge",
       "source_path": "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
-      "sha256": "ba1c1fa3d758600d1537acced961e5d2ee6ee92e6cddbfb7a2eb3ad5d115668b",
+      "sha256": "b91ef16dc3c7441bfd14734f7104d1e7167df0b13cc24171bc170228494714d2",
       "command": "lean experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 16,
+      "theorem_count": 17,
       "theorems": [
         "Chalmers.ClosedInterferometerRegge.s3_group_and_conjugacy_laws",
         "Chalmers.ClosedInterferometerRegge.plaquette_holonomy_regauge_conjugation",
@@ -1467,7 +1499,8 @@
         "Chalmers.ClosedInterferometerRegge.bianchi_im_bt_kernel_witness_and_load_distinguishability",
         "Chalmers.ClosedInterferometerRegge.multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy",
         "Chalmers.ClosedInterferometerRegge.refinements_share_coarse_holonomy_and_bianchi",
-        "Chalmers.ClosedInterferometerRegge.refinements_diverge_on_quadratic_curvature_energy"
+        "Chalmers.ClosedInterferometerRegge.refinements_diverge_on_quadratic_curvature_energy",
+        "Chalmers.ClosedInterferometerRegge.schwarzschild_zero_denominator_rejected"
       ],
       "missing_axiom_prints": [],
       "disallowed_axioms": [],
@@ -1568,6 +1601,10 @@
           "axioms": [
             "propext"
           ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.schwarzschild_zero_denominator_rejected",
+          "axioms": []
         }
       ],
       "print_axioms_stdout": [
@@ -1586,19 +1623,20 @@
         "'Chalmers.ClosedInterferometerRegge.bianchi_im_bt_kernel_witness_and_load_distinguishability' depends on axioms: [propext, Quot.sound]",
         "'Chalmers.ClosedInterferometerRegge.multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy' depends on axioms: [propext, Quot.sound]",
         "'Chalmers.ClosedInterferometerRegge.refinements_share_coarse_holonomy_and_bianchi' does not depend on any axioms",
-        "'Chalmers.ClosedInterferometerRegge.refinements_diverge_on_quadratic_curvature_energy' depends on axioms: [propext]"
+        "'Chalmers.ClosedInterferometerRegge.refinements_diverge_on_quadratic_curvature_energy' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.schwarzschild_zero_denominator_rejected' does not depend on any axioms"
       ]
     },
     {
       "module": "PreregisteredTabletopSeal",
       "source_path": "experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
-      "sha256": "b1de8ec1d44bfa1be1e647e56152bac945e0a7fd1d58bf805f74264a5f9f8cef",
+      "sha256": "b1ece063fe34e69609244e89a1bfc8f6a551a5cb0b5c6b5c985b5cb1e6e46109",
       "command": "lean experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 37,
+      "theorem_count": 38,
       "theorems": [
         "Chalmers.PreregisteredTabletopSeal.frameCommitmentTuple_injective_metadata",
         "Chalmers.PreregisteredTabletopSeal.unsealScheduledResponse_admits_cannotTell_and_rejects_noticedLater",
@@ -1636,7 +1674,8 @@
         "Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected",
         "Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected",
         "Chalmers.PreregisteredTabletopSeal.regression_r6_m_orb_pad_schedule_condition_cloning_rejected",
-        "Chalmers.PreregisteredTabletopSeal.regression_r7_empty_schedule_rows_rejected_all_three_arms"
+        "Chalmers.PreregisteredTabletopSeal.regression_r7_empty_schedule_rows_rejected_all_three_arms",
+        "Chalmers.PreregisteredTabletopSeal.regression_la03_sd04b_forecast_tick_and_post_shift_sign_rejected"
       ],
       "missing_axiom_prints": [],
       "disallowed_axioms": [],
@@ -1814,6 +1853,12 @@
           "axioms": [
             "propext"
           ]
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_la03_sd04b_forecast_tick_and_post_shift_sign_rejected",
+          "axioms": [
+            "propext"
+          ]
         }
       ],
       "print_axioms_stdout": [
@@ -1853,7 +1898,8 @@
         "'Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected' depends on axioms: [propext]",
         "'Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected' depends on axioms: [propext]",
         "'Chalmers.PreregisteredTabletopSeal.regression_r6_m_orb_pad_schedule_condition_cloning_rejected' depends on axioms: [propext]",
-        "'Chalmers.PreregisteredTabletopSeal.regression_r7_empty_schedule_rows_rejected_all_three_arms' depends on axioms: [propext]"
+        "'Chalmers.PreregisteredTabletopSeal.regression_r7_empty_schedule_rows_rejected_all_three_arms' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.regression_la03_sd04b_forecast_tick_and_post_shift_sign_rejected' depends on axioms: [propext]"
       ]
     },
     {
@@ -1914,14 +1960,14 @@
     {
       "module": "ManyShadowsUnifiedCarrier",
       "source_path": "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
-      "sha256": "8dd433de9839b042784a6d3c7839c4e363e94b1b75437f8ab0b8a1bc5dbddfba",
+      "sha256": "6fe4ce96e987b414d306f1e28b07fa442e0a7d272c7fc8a6264f361619a43548",
       "command": "LEAN_PATH=<ephemeral_chalmers_core_dir> lean experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
       "exit_code": 0,
       "imports": [
         "Init",
         "ChalmersCore"
       ],
-      "theorem_count": 16,
+      "theorem_count": 20,
       "theorems": [
         "Chalmers.ManyShadowsUnifiedCarrier.pi_concrete_inhabited_and_well_typed",
         "Chalmers.ManyShadowsUnifiedCarrier.four_shadows_share_local_global_obstruction",
@@ -1933,8 +1979,12 @@
         "Chalmers.ManyShadowsUnifiedCarrier.drop_qm_phase_collapses_to_local_ceiling",
         "Chalmers.ManyShadowsUnifiedCarrier.drop_sr_causal_collapses_proper_time_asymmetry",
         "Chalmers.ManyShadowsUnifiedCarrier.erase_gr_connection_loses_holonomy_and_readout_recovery",
+        "Chalmers.ManyShadowsUnifiedCarrier.valid_timelike_sr_factors",
         "Chalmers.ManyShadowsUnifiedCarrier.drop_mind_locus_write_collapses_freshness_retention",
         "Chalmers.ManyShadowsUnifiedCarrier.n2_no_terms_free_all_shadow_isomorphism",
+        "Chalmers.ManyShadowsUnifiedCarrier.bare_shadow_terms_full_trace_zero_leak",
+        "Chalmers.ManyShadowsUnifiedCarrier.drop_encounter_terms_collapses_qualia_stalk",
+        "Chalmers.ManyShadowsUnifiedCarrier.n2_five_row_anti_collapse_matrix",
         "Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_product_lift_preserves_all_branch_weights",
         "Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_factors_iff_full_selective_trace_invariant",
         "Chalmers.ManyShadowsUnifiedCarrier.pi_kraus_event_factors_iff_event_invariant",
@@ -2000,11 +2050,36 @@
           ]
         },
         {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.valid_timelike_sr_factors",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
           "theorem": "Chalmers.ManyShadowsUnifiedCarrier.drop_mind_locus_write_collapses_freshness_retention",
           "axioms": []
         },
         {
           "theorem": "Chalmers.ManyShadowsUnifiedCarrier.n2_no_terms_free_all_shadow_isomorphism",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.bare_shadow_terms_full_trace_zero_leak",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.drop_encounter_terms_collapses_qualia_stalk",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ManyShadowsUnifiedCarrier.n2_five_row_anti_collapse_matrix",
           "axioms": [
             "propext"
           ]
@@ -2038,6 +2113,10 @@
         "'Chalmers.ManyShadowsUnifiedCarrier.disjoint_causal_swap_commutes_across_all_shadows' depends on axioms: [propext]",
         "'Chalmers.ManyShadowsUnifiedCarrier.drop_qm_phase_collapses_to_local_ceiling' does not depend on any axioms",
         "'Chalmers.ManyShadowsUnifiedCarrier.drop_sr_causal_collapses_proper_time_asymmetry' does not depend on any axioms",
+        "'Chalmers.ManyShadowsUnifiedCarrier.valid_timelike_sr_factors' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.ManyShadowsUnifiedCarrier.bare_shadow_terms_full_trace_zero_leak' depends on axioms: [propext]",
+        "'Chalmers.ManyShadowsUnifiedCarrier.drop_encounter_terms_collapses_qualia_stalk' depends on axioms: [propext]",
+        "'Chalmers.ManyShadowsUnifiedCarrier.n2_five_row_anti_collapse_matrix' depends on axioms: [propext]",
         "'Chalmers.ManyShadowsUnifiedCarrier.erase_gr_connection_loses_holonomy_and_readout_recovery' depends on axioms: [propext]",
         "'Chalmers.ManyShadowsUnifiedCarrier.drop_mind_locus_write_collapses_freshness_retention' does not depend on any axioms",
         "'Chalmers.ManyShadowsUnifiedCarrier.n2_no_terms_free_all_shadow_isomorphism' depends on axioms: [propext]",
@@ -2050,14 +2129,14 @@
     {
       "module": "QualiaThreeWayVerdict",
       "source_path": "experiments/chalmers/lean4/QualiaThreeWayVerdict.lean",
-      "sha256": "8f9280ed1196fb358f3682d5bf383195fb4023d0ded695c49b774d7d38770305",
+      "sha256": "9294e9a1c96963ff77b11283bf0669ec936e865eb25049a046fcc1e1f77a7fd4",
       "command": "LEAN_PATH=<ephemeral_chalmers_core_dir> lean experiments/chalmers/lean4/QualiaThreeWayVerdict.lean",
       "exit_code": 0,
       "imports": [
         "Init",
         "ChalmersCore"
       ],
-      "theorem_count": 26,
+      "theorem_count": 31,
       "theorems": [
         "Chalmers.QualiaThreeWayVerdict.publicly_grounded_bridge_cannot_separate_dark_twin",
         "Chalmers.QualiaThreeWayVerdict.separation_requires_supplied_bridge_premise",
@@ -2065,15 +2144,19 @@
         "Chalmers.QualiaThreeWayVerdict.noticing_sync_iff_cross_fiber_term",
         "Chalmers.QualiaThreeWayVerdict.gradual_replacement_fading_qualia_requires_noticing_bridge_term",
         "Chalmers.QualiaThreeWayVerdict.fork_a_four_gate_characterization",
+        "Chalmers.QualiaThreeWayVerdict.deceptive_red_green_candidate_rejected_by_survives_nt",
         "Chalmers.QualiaThreeWayVerdict.non_projectable_intrinsic_step_breaks_physical_determinism_or_signals",
         "Chalmers.QualiaThreeWayVerdict.bundle_trace_descends",
+        "Chalmers.QualiaThreeWayVerdict.fiber_preserving_fixed_point_free_admits_inverted_twin",
         "Chalmers.QualiaThreeWayVerdict.projectable_bundle_with_fiber_involution_admits_inverted_twin",
         "Chalmers.QualiaThreeWayVerdict.twisted_non_product_bundle_admits_deck_inversion",
         "Chalmers.QualiaThreeWayVerdict.carrier_factors_iff_stable",
         "Chalmers.QualiaThreeWayVerdict.russellian_intrinsic_monism_blocks_product_typing_iff_quiddity_coupled",
         "Chalmers.QualiaThreeWayVerdict.rigid_intrinsic_bundle_criterion_and_comparator_separation",
         "Chalmers.QualiaThreeWayVerdict.rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states",
+        "Chalmers.QualiaThreeWayVerdict.separating_predicate_implies_relabel_invariant",
         "Chalmers.QualiaThreeWayVerdict.disguised_acquaintance_index_is_equivalent_to_external_terms_row",
+        "Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_unrestricted",
         "Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_of_public_operational_theory",
         "Chalmers.QualiaThreeWayVerdict.first_person_encounter_terms_uniquely_close_stalk",
         "Chalmers.QualiaThreeWayVerdict.qualia_three_way_pairwise_exclusive",
@@ -2084,7 +2167,8 @@
         "Chalmers.QualiaThreeWayVerdict.flat_true_tidal_false_not_fiber_bivalent",
         "Chalmers.QualiaThreeWayVerdict.rigid_reset_bundle_satisfies_strong_block_with_product_section",
         "Chalmers.QualiaThreeWayVerdict.wrong_supplied_stepU_breaks_stepProjectable_without_nondeterminism",
-        "Chalmers.QualiaThreeWayVerdict.um06_four_pillar_qualia_stalk_and_local_global_obstruction"
+        "Chalmers.QualiaThreeWayVerdict.um06_four_pillar_qualia_stalk_and_local_global_obstruction",
+        "Chalmers.QualiaThreeWayVerdict.qualia_n2_five_row_anti_collapse_matrix"
       ],
       "missing_axiom_prints": [],
       "disallowed_axioms": [],
@@ -2114,11 +2198,21 @@
           "axioms": []
         },
         {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.deceptive_red_green_candidate_rejected_by_survives_nt",
+          "axioms": []
+        },
+        {
           "theorem": "Chalmers.QualiaThreeWayVerdict.non_projectable_intrinsic_step_breaks_physical_determinism_or_signals",
           "axioms": []
         },
         {
           "theorem": "Chalmers.QualiaThreeWayVerdict.bundle_trace_descends",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.fiber_preserving_fixed_point_free_admits_inverted_twin",
           "axioms": [
             "propext"
           ]
@@ -2157,7 +2251,17 @@
           ]
         },
         {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.separating_predicate_implies_relabel_invariant",
+          "axioms": []
+        },
+        {
           "theorem": "Chalmers.QualiaThreeWayVerdict.disguised_acquaintance_index_is_equivalent_to_external_terms_row",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_unrestricted",
           "axioms": [
             "propext"
           ]
@@ -2225,6 +2329,12 @@
           "axioms": [
             "propext"
           ]
+        },
+        {
+          "theorem": "Chalmers.QualiaThreeWayVerdict.qualia_n2_five_row_anti_collapse_matrix",
+          "axioms": [
+            "propext"
+          ]
         }
       ],
       "print_axioms_stdout": [
@@ -2234,15 +2344,19 @@
         "'Chalmers.QualiaThreeWayVerdict.noticing_sync_iff_cross_fiber_term' does not depend on any axioms",
         "'Chalmers.QualiaThreeWayVerdict.gradual_replacement_fading_qualia_requires_noticing_bridge_term' does not depend on any axioms",
         "'Chalmers.QualiaThreeWayVerdict.fork_a_four_gate_characterization' does not depend on any axioms",
+        "'Chalmers.QualiaThreeWayVerdict.deceptive_red_green_candidate_rejected_by_survives_nt' does not depend on any axioms",
         "'Chalmers.QualiaThreeWayVerdict.non_projectable_intrinsic_step_breaks_physical_determinism_or_signals' does not depend on any axioms",
         "'Chalmers.QualiaThreeWayVerdict.bundle_trace_descends' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.fiber_preserving_fixed_point_free_admits_inverted_twin' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.projectable_bundle_with_fiber_involution_admits_inverted_twin' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.twisted_non_product_bundle_admits_deck_inversion' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.carrier_factors_iff_stable' does not depend on any axioms",
         "'Chalmers.QualiaThreeWayVerdict.russellian_intrinsic_monism_blocks_product_typing_iff_quiddity_coupled' does not depend on any axioms",
         "'Chalmers.QualiaThreeWayVerdict.rigid_intrinsic_bundle_criterion_and_comparator_separation' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.QualiaThreeWayVerdict.separating_predicate_implies_relabel_invariant' does not depend on any axioms",
         "'Chalmers.QualiaThreeWayVerdict.disguised_acquaintance_index_is_equivalent_to_external_terms_row' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_unrestricted' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_of_public_operational_theory' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.first_person_encounter_terms_uniquely_close_stalk' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.qualia_three_way_pairwise_exclusive' depends on axioms: [propext]",
@@ -2253,7 +2367,8 @@
         "'Chalmers.QualiaThreeWayVerdict.flat_true_tidal_false_not_fiber_bivalent' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.rigid_reset_bundle_satisfies_strong_block_with_product_section' depends on axioms: [propext]",
         "'Chalmers.QualiaThreeWayVerdict.wrong_supplied_stepU_breaks_stepProjectable_without_nondeterminism' does not depend on any axioms",
-        "'Chalmers.QualiaThreeWayVerdict.um06_four_pillar_qualia_stalk_and_local_global_obstruction' depends on axioms: [propext]"
+        "'Chalmers.QualiaThreeWayVerdict.um06_four_pillar_qualia_stalk_and_local_global_obstruction' depends on axioms: [propext]",
+        "'Chalmers.QualiaThreeWayVerdict.qualia_n2_five_row_anti_collapse_matrix' depends on axioms: [propext]"
       ]
     },
     {

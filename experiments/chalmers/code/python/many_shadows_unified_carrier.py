@@ -15,6 +15,7 @@ Emit receipt:
 from __future__ import annotations
 
 import argparse
+import ast
 from dataclasses import dataclass, replace
 from datetime import datetime, timezone
 from fractions import Fraction
@@ -426,7 +427,10 @@ class SRShadowView:
 
 @dataclass(frozen=True)
 class GRShadowView:
-    erased_loop: ErasedConnectionLoopRecord
+    coord_spans: tuple[
+        tuple[int, int], tuple[int, int], tuple[int, int], tuple[int, int]
+    ]
+    erased_loop: ErasedConnectionLoopRecord | None
     assigned_holonomy: str | None
     detector_p_plus_num4: int | None
 
@@ -464,7 +468,17 @@ def project_sr(terms: PiShadowTerms, pi: EnactedCarrierPi) -> SRShadowView:
 
 def project_gr(terms: PiShadowTerms, pi: EnactedCarrierPi) -> GRShadowView:
     return GRShadowView(
-        erased_loop=erase_carrier_connection(pi),
+        coord_spans=(
+            (pi.split_leg.dt, pi.split_leg.dx),
+            (pi.upper_travel_leg.dt, pi.upper_travel_leg.dx),
+            (pi.hold_leg.dt, pi.hold_leg.dx),
+            (pi.lower_recomb_leg.dt, pi.lower_recomb_leg.dx),
+        ),
+        erased_loop=(
+            erase_carrier_connection(pi)
+            if (terms.sr_causal_terms and terms.qm_phase_terms)
+            else None
+        ),
         assigned_holonomy=pi.conn.holonomy() if terms.gr_holonomy_terms else None,
         detector_p_plus_num4=(
             pi.closed_loop_p_plus_num4() if terms.gr_holonomy_terms else None
@@ -825,7 +839,7 @@ def build_full_summary() -> dict[str, object]:
 
     return {
         "claim_id": "UM-06A",
-        "um_06_qualia_clause_status": "CANDIDATE",
+        "um_06_qualia_clause_status": "LEAN4_CHECKED",
         "lean_module": "experiments/chalmers/lean4/ManyShadowsUnifiedCarrier.lean",
         "shared_core_carrier": "Chalmers.Core.EnactedCarrierPi",
         "qm_ghz_num8_flat": PI_STAR_FLAT.qm_ghz_quantum_num8.to_pair(),
@@ -856,7 +870,7 @@ def build_full_summary() -> dict[str, object]:
         "kraus_depth3_distinct_traces": len(dist_t),
         "kraus_depth3_total_mass": str(sum(dist_t.values(), Fraction(0, 1))),
         "preserved_open_boundaries": {
-            "UM-06": "CANDIDATE",
+            "UM-06": "LEAN4_CHECKED",
             "SD-08A": "OPEN_BRIDGE",
             "SD-08C": "OPEN_BRIDGE",
             "SD-08D": "OPEN_BRIDGE",
@@ -885,8 +899,73 @@ _RECEIPT_REPLAY_ONLY_TESTS: frozenset[str] = frozenset(
 
 
 class ManyShadowsUnifiedCarrierTests(unittest.TestCase):
+    def test_00_zero_float_ast_hygiene(self) -> None:
+        tree = ast.parse(_HERE.read_text(encoding="utf-8"), filename=str(_HERE))
+        forbidden_ids = {
+            "fl" + "oat",
+            "comp" + "lex",
+            "ev" + "al",
+            "ex" + "ec",
+            "get" + "attr",
+            "__imp" + "ort__",
+        }
+        gate_spans = [
+            (m.lineno, m.end_lineno or m.lineno)
+            for m in ast.walk(tree)
+            if isinstance(m, ast.FunctionDef) and m.name == "test_00_zero_float_ast_hygiene"
+        ]
+        for node in ast.walk(tree):
+            lineno = node.lineno if hasattr(node, "lineno") else -1
+            if any(lo <= lineno <= hi for lo, hi in gate_spans):
+                continue
+            if isinstance(node, ast.Constant):
+                self.assertNotIn(type(node.value).__name__, ("fl" + "oat", "comp" + "lex"))
+            if isinstance(node, ast.Name):
+                self.assertNotIn(node.id, forbidden_ids)
+            if isinstance(node, ast.Attribute):
+                self.assertNotIn(node.attr, forbidden_ids)
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Pow):
+                rhs = node.right
+                is_neg_int = (
+                    isinstance(rhs, ast.Constant) and type(rhs.value) is int and rhs.value < 0
+                ) or (
+                    isinstance(rhs, ast.UnaryOp)
+                    and isinstance(rhs.op, ast.USub)
+                    and isinstance(rhs.operand, ast.Constant)
+                    and type(rhs.operand.value) is int
+                )
+                self.assertFalse(is_neg_int, f"Forbidden negative-int power at line {node.lineno}")
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div):
+                for side in (node.left, node.right):
+                    cur = side
+                    while isinstance(cur, ast.UnaryOp) and isinstance(cur.op, (ast.UAdd, ast.USub)):
+                        cur = cur.operand
+                    self.assertFalse(
+                        isinstance(cur, ast.Constant) and type(cur.value) is int,
+                        f"Forbidden true-division with int literal at line {node.lineno}",
+                    )
+
     def test_01_concrete_four_shadow_inhabitation_and_obstruction_schema(self) -> None:
-        """Verify simultaneous 4-shadow inhabitation and stripped-term obstructions on Pi."""
+        """Verify simultaneous 4-shadow inhabitation, m_refl_step transitions, and stripped-term obstructions on finite samples."""
+        self.assertEqual(C_ONE.norm_sq(), Q2_ONE)
+        self.assertEqual(C_IMAG.norm_sq(), Q2_ONE)
+        self.assertEqual(C_ONE.to_quad(), [1, 0, 0, 0])
+        self.assertFalse(LorentzLeg(5, 0, -5).valid_timelike())
+        self.assertFalse(LorentzLeg(-5, 0, -5).valid_timelike())
+        self.assertFalse(LorentzLeg(0, 0, 0).valid_timelike())
+
+        # Exact m_refl_step ReflState9 transition assertions across all 4 ReflInput kinds (kills PY2-01)
+        st0 = ReflState9("inverted", "direct")
+        self.assertEqual(m_refl_step(st0, ReflInput("eval", False, False, "direct")), st0)
+        self.assertEqual(m_refl_step(st0, ReflInput("warrant", False, True, "direct")), ReflState9("inverted", "inverted"))
+        self.assertEqual(m_refl_step(st0, ReflInput("warrant", True, True, "direct")), ReflState9("direct", "direct"))
+        self.assertEqual(m_refl_step(st0, ReflInput("warrant", True, False, "direct")), st0)
+        self.assertEqual(m_refl_step(st0, ReflInput("perturb", False, False, "faultZ")), ReflState9("faultZ", "direct"))
+        self.assertEqual(m_refl_step(st0, ReflInput("selfAudit", False, False, "direct")), ReflState9("inverted", "inverted"))
+        self.assertEqual(
+            PI_STAR_FLAT.mind_local_step(False, ReflInput("selfAudit", False, False, "direct")).refl_state.self_tag,
+            "faultZ",
+        )
         self.assertTrue(
             PI_STAR_FLAT.qm_ghz_classical_cap8.lt(PI_STAR_FLAT.qm_ghz_quantum_num8)
         )
@@ -1049,7 +1128,15 @@ class ManyShadowsUnifiedCarrierTests(unittest.TestCase):
                                 )
 
     def test_03_exhaustive_1296_s3_4_regauging_invariance(self) -> None:
-        """Exhaustively check all 6^4 = 1,296 S3^4 vertex regaugings leave QM, Mind, SR, and p_+ invariant."""
+        """Exhaustively check all 6^4 = 1,296 S3^4 vertex regaugings across all 6 PiShadowTerms profiles."""
+        all_profiles = (
+            FULL_SHADOW_TERMS,
+            BARE_SHADOW_TERMS,
+            QM_STRIPPED_TERMS,
+            SR_STRIPPED_TERMS,
+            GR_STRIPPED_TERMS,
+            MIND_STRIPPED_TERMS,
+        )
         count = 0
         for g0, g1, g2, g3 in product(ALL_S3_NAMES, repeat=4):
             g = VertexGauge(g0, g1, g2, g3)
@@ -1057,7 +1144,7 @@ class ManyShadowsUnifiedCarrierTests(unittest.TestCase):
             tidal_g = PI_STAR_TIDAL.regauge(g)
             self.assertEqual(flat_g.closed_loop_p_plus_num4(), 4)
             self.assertEqual(tidal_g.closed_loop_p_plus_num4(), 2)
-            for terms in (FULL_SHADOW_TERMS, BARE_SHADOW_TERMS):
+            for terms in all_profiles:
                 self.assertEqual(
                     project_qm(terms, flat_g), project_qm(terms, PI_STAR_FLAT)
                 )
@@ -1099,7 +1186,12 @@ class ManyShadowsUnifiedCarrierTests(unittest.TestCase):
         self.assertTrue(PI_STAR_FLAT.hold_leg.valid_timelike())
         self.assertFalse(SR_WITNESS_B.hold_leg.valid_timelike())
         for pi in (PI_STAR_FLAT, SR_WITNESS_B):
-            legs = project_gr(BARE_SHADOW_TERMS, pi).erased_loop
+            self.assertIsNone(project_gr(BARE_SHADOW_TERMS, pi).erased_loop)
+            self.assertIsNone(project_gr(BARE_SHADOW_TERMS, pi).assigned_holonomy)
+            self.assertIsNone(project_gr(BARE_SHADOW_TERMS, pi).detector_p_plus_num4)
+            legs = project_gr(GR_STRIPPED_TERMS, pi).erased_loop
+            self.assertIsNotNone(legs)
+            assert legs is not None
             recovered = (
                 legs.split_leg.dtau + legs.upper_travel_leg.dtau
                 - legs.hold_leg.dtau - legs.lower_recomb_leg.dtau
@@ -1195,6 +1287,50 @@ class ManyShadowsUnifiedCarrierTests(unittest.TestCase):
         self.assertNotEqual(d_wt_t, d_wt_f)
         self.assertFalse(
             is_pi_full_trace_invariant(pi_leak_weight_instrument, actions, carriers)
+        )
+
+        # Action-sensitive Kraus instrument ("A" vs "B" distinct weights) and "B"-only leak control (kills PY2-03)
+        def pi_action_sensitive_instrument(
+            action: str, ub: tuple[EnactedCarrierPi, bool]
+        ) -> tuple[SelectiveRow, ...]:
+            pi, b = ub
+            if action == "A":
+                return (
+                    (False, (pi, b), Fraction(1, 4)),
+                    (True, (pi, not b), Fraction(3, 4)),
+                )
+            return (
+                (False, (pi, not b), Fraction(1, 3)),
+                (True, (pi, b), Fraction(2, 3)),
+            )
+
+        def pi_b_only_leak_instrument(
+            action: str, ub: tuple[EnactedCarrierPi, bool]
+        ) -> tuple[SelectiveRow, ...]:
+            pi, b = ub
+            if action == "A":
+                return (
+                    (False, (pi, b), Fraction(1, 2)),
+                    (True, (pi, b), Fraction(1, 2)),
+                )
+            return (
+                (False, (pi, b), Fraction(3, 4) if b else Fraction(1, 4)),
+                (True, (pi, b), Fraction(1, 4) if b else Fraction(3, 4)),
+            )
+
+        self.assertTrue(
+            is_pi_full_trace_invariant(pi_action_sensitive_instrument, actions, carriers)
+        )
+        d_as_t = run_adaptive_kraus_protocol(
+            pi_action_sensitive_instrument, 2, (PI_STAR_FLAT, True)
+        )
+        d_as_f = run_adaptive_kraus_protocol(
+            pi_action_sensitive_instrument, 2, (PI_STAR_FLAT, False)
+        )
+        self.assertEqual(d_as_t, d_as_f)
+        self.assertEqual(d_as_t[(False, True)], Fraction(1, 4) * Fraction(2, 3))
+        self.assertFalse(
+            is_pi_full_trace_invariant(pi_b_only_leak_instrument, actions, carriers)
         )
 
     def test_06_m3_swarm_receipt_and_bundle_custody(self) -> None:
@@ -1309,8 +1445,8 @@ class ManyShadowsUnifiedCarrierTests(unittest.TestCase):
             custom_out = tmp_root / "custom_m3_receipt.json"
             written = write_receipt(custom_out, verbosity=0)
             self.assertEqual(written["status"], "PASS")
-            self.assertEqual(written["generation_tests_run"], 7)
-            self.assertEqual(written["generation_tests_passed"], 7)
+            self.assertEqual(written["generation_tests_run"], 8)
+            self.assertEqual(written["generation_tests_passed"], 8)
             verify_receipt_file(custom_out)
             self.assertNotIn(b"\r", custom_out.read_bytes())
 
@@ -1359,6 +1495,11 @@ def verify_receipt_file(receipt_path: Path) -> dict[str, object]:
         r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|\+00:00)", checked_at
     ):
         raise ValueError(f"Receipt {receipt_path} checked_at_utc invalid")
+    py_ver = payload.get("python_version")
+    if not isinstance(py_ver, str) or not re.fullmatch(
+        r"\d+\.\d+\.\d+(?:[a-z0-9.+-]*)", py_ver
+    ):
+        raise ValueError(f"Receipt {receipt_path} python_version invalid")
 
     rel_src = _HERE.relative_to(_REPO_ROOT).as_posix()
     expected_replay_cmd = f"py -3.12 {rel_src} -v"

@@ -2,17 +2,18 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.prop2_dark_copy_audit.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-22T21:52:31Z",
+  "checked_at_utc": "2026-11-24T12:54:35Z",
+  "generation_command": "py -3.12 experiments/chalmers/code/python/prop2_dark_copy_audit.py --write-receipt experiments/chalmers/evidence/prop2_dark_copy_audit_receipt.json",
   "command": "py -3.12 experiments/chalmers/code/python/prop2_dark_copy_audit.py -v",
-  "python_version": "3.12.14",
+  "python_version": "3.12.10",
   "arithmetic_domain": "exact_int_bool_fraction_only",
   "zero_float_ast_verified": true,
   "source_path": "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
-  "source_sha256": "bbc2fa62f5e2d323e6232757442fb2786938d44529042dbf79be136b2711adbe",
-  "tests_run": 9,
-  "tests_passed": 9,
-  "test_names": [
-    "test_audit_receipt_binding_when_present",
+  "source_sha256": "2c8053af10a6a4c6c1076e173c9bd287bea887b59b718182b57a31d697cbddf2",
+  "generation_tests_run": 9,
+  "generation_tests_passed": 9,
+  "generation_test_names": [
+    "test_adaptive_2input_protocol_physical_factors_iff_full_trace_invariant",
     "test_gr_bind_and_sd08_cross_basis_invariance",
     "test_lexical_revision_fading_qualia_and_non_product",
     "test_m_refl_18_state_dark_copy",
@@ -22,6 +23,33 @@
     "test_swarm_secret_redaction_and_receipt_custody_offline",
     "test_zero_float_ast_hygiene"
   ],
+  "post_write_binding_check": {
+    "function": "verify_receipt_file",
+    "verified_target_after_write": true
+  },
+  "full_suite_replay": {
+    "command": "py -3.12 experiments/chalmers/code/python/prop2_dark_copy_audit.py -v",
+    "executed_during_generation": false,
+    "total_test_count": 11,
+    "replay_only_test_count": 2,
+    "replay_only_test_names": [
+      "test_audit_receipt_binding_when_present",
+      "test_write_receipt_custom_path_with_stale_default"
+    ],
+    "all_test_names": [
+      "test_adaptive_2input_protocol_physical_factors_iff_full_trace_invariant",
+      "test_audit_receipt_binding_when_present",
+      "test_gr_bind_and_sd08_cross_basis_invariance",
+      "test_lexical_revision_fading_qualia_and_non_product",
+      "test_m_refl_18_state_dark_copy",
+      "test_pullback_non_factoring_equivalence",
+      "test_reprobe_comparator_horn",
+      "test_swarm_policy_allowlist_and_role_routing_offline",
+      "test_swarm_secret_redaction_and_receipt_custody_offline",
+      "test_write_receipt_custom_path_with_stale_default",
+      "test_zero_float_ast_hygiene"
+    ]
+  },
   "audit_summary": {
     "pullback_non_factoring_equivalence": {
       "total_stalks_checked": 16,
@@ -30,7 +58,8 @@
       "non_u_factoring_non_separating_stalks": 5,
       "equivalence_holds": true,
       "excluding_dark_retaining_lit_null_count": 7,
-      "lit_nonnull_with_both_null_excluded_count": 7
+      "lit_nonnull_with_both_null_excluded_count": 7,
+      "constant_s_map_separating_stalks": 0
     },
     "reprobe_comparator_horn": {
       "total_models": 16,

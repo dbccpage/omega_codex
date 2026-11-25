@@ -2,14 +2,14 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.self_awareness_revision_audit.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-22T04:47:10+00:00",
+  "checked_at_utc": "2026-11-24T12:41:47+00:00",
   "generation_command": "py -3.12 experiments/chalmers/code/python/self_awareness_revision_audit.py --write-receipt experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json",
   "command": "py -3.12 experiments/chalmers/code/python/self_awareness_revision_audit.py -v",
   "python_version": "3.12.10",
   "arithmetic_domain": "exact_int_bool_fraction_only",
   "zero_float_ast_verified": true,
   "source_path": "experiments/chalmers/code/python/self_awareness_revision_audit.py",
-  "source_sha256": "4a45003efba34750f8de36198a92281db68fa5c76e4e36f95b122d2f6fa4cf9b",
+  "source_sha256": "4f04791042dc78c7b0c41bdbbe32c18cbe576cd247977645667c0a9a1efba524",
   "generation_tests_run": 8,
   "generation_tests_passed": 8,
   "generation_test_names": [
@@ -250,8 +250,10 @@
     "occurrence_freshness_vs_reread": {
       "two_state_token_machines_checked": 64,
       "two_state_separating_count": 0,
+      "two_state_distinct_len_separating_count": 1,
       "three_state_token_machines_checked": 729,
       "three_state_separating_count": 0,
+      "three_state_distinct_len_separating_count": 36,
       "reading_counter_reread_vs_fresh": [
         2,
         2
@@ -295,6 +297,7 @@
       "nt_and_binding": {
         "bijections_checked": 24,
         "all_bijections_preserve_public_law": true,
+        "multi_step_bijections_preserve_public_law": true,
         "crossover_p_full": "47/50",
         "crossover_p_quality_only": "0",
         "crossover_p_manner_only": "0",
@@ -304,6 +307,7 @@
     "n2_non_collapse_gate": {
       "fin5_commutator_image_of_0": 1,
       "fin5_flat_image_of_0": 0,
+      "swap01_perm_parity": 1,
       "fin5_nonflat_commutator_collides_in_abelian_shadow": true,
       "orthogonal_pentatope_hinge_areas_sq": [
         "1/4",

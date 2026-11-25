@@ -1,0 +1,317 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+  "source_sha256": "805cf5d593b48856b21d3bd91adcd58298e0f8d2cdfc6658fe1b6e215257539e",
+  "direct_imports": {
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
+    "lean4/WitnessedDifference/FiniteGravityObstructions.lean": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed",
+    "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean": "5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4"
+  },
+  "import_closure": {
+    "lean4/Reasoning/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/BoxReggeAction.lean": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c",
+    "lean4/WitnessedDifference/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/FiniteGravityObstructions.lean": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/GraphTallyCohomology.lean": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75",
+    "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean": "5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4",
+    "lean4/WitnessedDifference/RulerTransport.lean": "23b87c5ac89b80ffa3b0a82c3d2700226a56e382607860a428fef3556320f29f"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 71,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "det_mat4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fin4_all": [
+      "propext"
+    ],
+    "sumFin4_expand": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matId4_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matTrans_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matTrans_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "matTrans_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace4_mul_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "So4Q.ext": [
+      "propext",
+      "Quot.sound"
+    ],
+    "So4Q.mul_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "So4Q.id_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "So4Q.mul_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "So4Q.trace_conj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "So4Q.conj_ne_id_of_ne_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "So4Q.e22_conj_of_stabilizesE2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_zero_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_add_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_zero_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_one_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_mul_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_cs_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_neg_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_sq_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_cross_neg_r": [
+      "propext",
+      "Quot.sound"
+    ],
+    "q_cross_neg_l": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogLeft_01": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogLeft_12": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogLeft_23": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogLeft_02": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogLeft_03": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogLeft_13": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogLeft": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogRight_01": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogRight_12": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogRight_23": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogRight_02": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogRight_03": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogRight_13": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_orthogRight": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRotMat_det1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pyth_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRot_mul_01": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRot_mul_12": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRot_mul_23": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRot_mul_02": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRot_mul_03": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRot_mul_13": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRot_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRot_1_0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pyth_neg_sin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "concrete_sectors_schur_values": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ungluable_five_asymmetric_sectors_rejected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRot_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flatFourSectorStar_holonomy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flatThreeSectorStar_holonomy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "curvedFourSectorStar_holonomy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "curvedFiveSectorStar_holonomy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "planeRot_ne_id_of_c_ne_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "curved_comm_13_entry": [
+      "propext",
+      "Quot.sound"
+    ],
+    "star_holonomy_examples": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flatMetricLoop_holonomy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "curvedMetricLoop_holonomy_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "curvedMetricLoop_m22": [
+      "propext",
+      "Quot.sound"
+    ],
+    "curvedMetricLoop_holonomy_ne_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "curvedMetricLoop_pPlus": [
+      "propext",
+      "Quot.sound"
+    ],
+    "metric_induced_loop_sep_of": [
+      "propext",
+      "Quot.sound"
+    ],
+    "metric_induced_loop_sep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hostile_drop_pythagorean_normal_rotation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hostile_drop_clock_phase_calibration": [
+      "propext",
+      "Quot.sound"
+    ],
+    "hostile_drop_hinge_orientation_gluing": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

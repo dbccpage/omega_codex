@@ -132,6 +132,8 @@ def shapeBag (sc : List (Hue × Shape)) (sh : Shape) : Bool :=
 def liftReadout {U O : Type} (f : U → O) (ub : U × Bool) : O :=
   f ub.1
 
+/-- Scope note (`LA2-03`): the 4th conjunct holds for any readout `sceneOf : U → List (Hue × Shape)`
+by product-projection `liftReadout`, independent of the `scene1 ≠ scene2` bag witness. -/
 theorem gr_bind_separates_swapped_pairs_yet_dark_copy_invariant
     {U : Type} (sceneOf : U → List (Hue × Shape)) (u : U) :
     (∀ h : Hue, hueBag scene1 h = hueBag scene2 h) ∧
@@ -161,6 +163,18 @@ theorem sd08_cross_basis_count_invariant_preserves_dark_copy
     iso.countB (liftBasisIso iso (a, false)).1 = iso.countA a := by
   refine ⟨rfl, ?_, iso.count_iso a⟩
   simp only [liftBasisIso, iso.count_iso]
+
+/-- Consumes `CleanBasisIso.invFun`, `left_inv`, and `right_inv` (`LA2-01`) to verify
+two-sided inverse roundtrip and inverse count preservation while dark-copy invariance remains. -/
+theorem sd08_basis_iso_roundtrip_preserves_count
+    {A B : Type} (iso : CleanBasisIso A B) (a : A) (b : B) :
+    iso.invFun (iso.toFun a) = a ∧
+    iso.toFun (iso.invFun b) = b ∧
+    iso.countA (iso.invFun b) = iso.countB b := by
+  refine ⟨iso.left_inv a, iso.right_inv b, ?_⟩
+  have hc := iso.count_iso (iso.invFun b)
+  rw [iso.right_inv b] at hc
+  exact hc.symm
 
 -- ============================================================================
 -- Section 3: Pullback Underdetermination & Non-Factoring Equivalence
@@ -710,6 +724,15 @@ theorem coherence_clause_allows_unnoticed_gap_without_law :
     ¬ darkSiliconUnnoticedModel.noticedShift := by
   refine ⟨rfl, rfl, rfl, (fun h => h)⟩
 
+/-- Consumes `QualiaCoherenceModel.coherenceLaw` and `psychophysicalLaw` (`LA2-02`):
+whenever `psychophysicalLaw` holds and `bioLevel ≠ siliconLevel`, `noticedShift` follows;
+in `darkSiliconUnnoticedModel`, `psychophysicalLaw` is absent (`False`). -/
+theorem coherence_law_forces_noticed_shift_when_active
+    (m : QualiaCoherenceModel)
+    (hlaw : m.psychophysicalLaw) (hneq : m.bioLevel ≠ m.siliconLevel) :
+    m.noticedShift :=
+  m.coherenceLaw hlaw hneq
+
 end Chalmers.Prop2DarkCopyResolution
 
 #print axioms Chalmers.Prop2DarkCopyResolution.lifted_mealy_trace_eq_base
@@ -719,6 +742,7 @@ end Chalmers.Prop2DarkCopyResolution
 #print axioms Chalmers.Prop2DarkCopyResolution.mRefl_self_audit_detects_perturb_yet_invariant_across_dark_bit
 #print axioms Chalmers.Prop2DarkCopyResolution.gr_bind_separates_swapped_pairs_yet_dark_copy_invariant
 #print axioms Chalmers.Prop2DarkCopyResolution.sd08_cross_basis_count_invariant_preserves_dark_copy
+#print axioms Chalmers.Prop2DarkCopyResolution.sd08_basis_iso_roundtrip_preserves_count
 #print axioms Chalmers.Prop2DarkCopyResolution.compatible_null_lift_iff_in_image
 #print axioms Chalmers.Prop2DarkCopyResolution.physical_parity_stalk_preserves_null_lift
 #print axioms Chalmers.Prop2DarkCopyResolution.excluding_u_over_parity_excludes_comparator
@@ -742,3 +766,4 @@ end Chalmers.Prop2DarkCopyResolution
 #print axioms Chalmers.Prop2DarkCopyResolution.reprobing_invariance_countermodel
 #print axioms Chalmers.Prop2DarkCopyResolution.referential_lexical_revision_separates_omega1_omega2_yet_preserves_dark_copy
 #print axioms Chalmers.Prop2DarkCopyResolution.coherence_clause_allows_unnoticed_gap_without_law
+#print axioms Chalmers.Prop2DarkCopyResolution.coherence_law_forces_noticed_shift_when_active

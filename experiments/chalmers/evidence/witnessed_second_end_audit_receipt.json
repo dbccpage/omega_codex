@@ -2,17 +2,18 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.witnessed_second_end_audit.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-23T06:22:53+00:00",
+  "checked_at_utc": "2026-11-24T12:50:44+00:00",
   "generation_command": "py -3.12 experiments/chalmers/code/python/witnessed_second_end_audit.py --write-receipt experiments/chalmers/evidence/witnessed_second_end_audit_receipt.json",
   "command": "py -3.12 experiments/chalmers/code/python/witnessed_second_end_audit.py -v",
   "python_version": "3.12.10",
   "arithmetic_domain": "exact_int_bool_tuple_sha256_only",
   "zero_float_ast_verified": true,
   "source_path": "experiments/chalmers/code/python/witnessed_second_end_audit.py",
-  "source_sha256": "13720f57f84efc8dd1f35bdfc8677b9547a84b3b572eff40fa5f1609afffa812",
-  "generation_tests_run": 6,
-  "generation_tests_passed": 6,
+  "source_sha256": "700dede212980781026613f73d09d9ea28be718696b9e0e51763136b4c369a10",
+  "generation_tests_run": 7,
+  "generation_tests_passed": 7,
   "generation_test_names": [
+    "test_00_zero_float_ast_hygiene",
     "test_01_declared_calculus_second_end_erasure_equivalence",
     "test_02_tpair_roundtrip_and_four_pairing_laws",
     "test_03_fnmodel_vs_bounded_query_same_output_length_charge_separation",
@@ -27,13 +28,14 @@
   "full_suite_replay": {
     "command": "py -3.12 experiments/chalmers/code/python/witnessed_second_end_audit.py -v",
     "executed_during_generation": false,
-    "total_test_count": 8,
+    "total_test_count": 9,
     "replay_only_test_count": 2,
     "replay_only_test_names": [
       "test_receipt_binding_when_present",
       "test_write_receipt_custom_path_with_stale_default"
     ],
     "all_test_names": [
+      "test_00_zero_float_ast_hygiene",
       "test_01_declared_calculus_second_end_erasure_equivalence",
       "test_02_tpair_roundtrip_and_four_pairing_laws",
       "test_03_fnmodel_vs_bounded_query_same_output_length_charge_separation",
@@ -129,6 +131,39 @@
         "candidate_second_ends": 16777216,
         "queries_made": 0,
         "output_length_charge": 24,
+        "in_L_diag": true,
+        "program_accepted": false
+      },
+      {
+        "program": "guard_0_0_query",
+        "code": 125,
+        "query_budget": 1,
+        "diag_input_len": 192,
+        "candidate_second_ends": 6277101735386680763835789423207666416102355444464034512896,
+        "queries_made": 0,
+        "output_length_charge": 0,
+        "in_L_diag": true,
+        "program_accepted": false
+      },
+      {
+        "program": "pmap_query",
+        "code": 28,
+        "query_budget": 1,
+        "diag_input_len": 44,
+        "candidate_second_ends": 17592186044416,
+        "queries_made": 0,
+        "output_length_charge": 2,
+        "in_L_diag": true,
+        "program_accepted": false
+      },
+      {
+        "program": "branch_id_query",
+        "code": 127,
+        "query_budget": 1,
+        "diag_input_len": 196,
+        "candidate_second_ends": 100433627766186892221372630771322662657637687111424552206336,
+        "queries_made": 0,
+        "output_length_charge": 0,
         "in_L_diag": true,
         "program_accepted": false
       }

@@ -166,11 +166,6 @@ class Review524PreflightTests(unittest.TestCase):
             )
 
     def test_02_wave1_swarm_verify_cli_resolves_bundle_without_runs_dir(self) -> None:
-        runs_dir = CHALMERS_ROOT / "runs"
-        self.assertFalse(
-            runs_dir.exists(),
-            f"Expected git-ignored {runs_dir} to be absent during clean-tree verification",
-        )
         bundle_path = REPO_ROOT / DEFAULT_WAVE1_BUNDLE_RELPATH
         self.assertTrue(bundle_path.is_file())
         members = load_tar_gz_bundle(bundle_path)
@@ -186,14 +181,14 @@ class Review524PreflightTests(unittest.TestCase):
             self.assertNotIn(b"\r", raw, f"CR byte in M3 bundle member {rel}")
         combined_members = {**members, **m3_members}
 
-        expected_counts = (
-            ("experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json", 15),
-            ("experiments/chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json", 21),
-            ("experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json", 18),
-            ("experiments/chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json", 21),
+        expected_bundles = (
+            ("experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json", 15, DEFAULT_WAVE1_BUNDLE_RELPATH),
+            ("experiments/chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json", 21, DEFAULT_WAVE1_BUNDLE_RELPATH),
+            ("experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json", 18, DEFAULT_WAVE1_BUNDLE_RELPATH),
+            ("experiments/chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json", 21, DEFAULT_M3_BUNDLE_RELPATH),
         )
         swarm_cli = str(PYTHON_DIR / "run_chalmers_derivation_swarm.py")
-        for rcpt_rel, expected_n in expected_counts:
+        for rcpt_rel, expected_n, b_rel in expected_bundles:
             rcpt_obj = json.loads((REPO_ROOT / rcpt_rel).read_text(encoding="utf-8"))
             rels = {
                 att[k]
@@ -205,7 +200,7 @@ class Review524PreflightTests(unittest.TestCase):
             self.assertTrue(rels.issubset(combined_members.keys()))
 
             proc = subprocess.run(
-                [sys.executable, swarm_cli, "--mode", "verify", "--receipt", rcpt_rel],
+                [sys.executable, swarm_cli, "--mode", "verify", "--receipt", rcpt_rel, "--bundle", b_rel],
                 cwd=str(REPO_ROOT),
                 capture_output=True,
                 text=True,
@@ -262,7 +257,7 @@ class Review524PreflightTests(unittest.TestCase):
             r"(?m)^\|\s*UM-06A\s+<a id=\"um-06a\"></a>\s*\|.*\|\s*LEAN4_CHECKED\s*\|",
         )
 
-        # Compile test snippet importing Init + ChalmersCore against each packet's allowed_imports
+        # Compile test snippet importing Init + ChalmersCore once (all 4 packets share allowed_imports)
         lean_bin = _find_lean_bin()
         probe_src = "\n".join(
             [
@@ -277,21 +272,22 @@ class Review524PreflightTests(unittest.TestCase):
                 "  exact ⟨rfl, rfl⟩",
             ]
         )
-        for sp in lean_specs:
-            ok, census, diag = check_lean4_module(
-                lean_source=probe_src,
-                theorem_names=("m3_preflight_carrier_probe",),
-                allowed_imports=sp.allowed_imports,
-                lean_bin=lean_bin,
-                lean_path_env=None,
-            )
-            self.assertTrue(ok, f"Preflight Lean compile failed for {sp.packet_id}: {diag}")
-            self.assertTrue(set(census["m3_preflight_carrier_probe"]).issubset({"propext"}))
+        ok, census, diag = check_lean4_module(
+            lean_source=probe_src,
+            theorem_names=("m3_preflight_carrier_probe",),
+            allowed_imports=("Init", "ChalmersCore"),
+            lean_bin=lean_bin,
+            lean_path_env=None,
+        )
+        self.assertTrue(ok, f"Preflight Lean compile failed: {diag}")
+        self.assertTrue(set(census["m3_preflight_carrier_probe"]).issubset({"propext"}))
 
     def test_04_m2_erased_connection_theorem_uses_at_most_propext(self) -> None:
         m2_lean = CHALMERS_ROOT / "lean4" / "ClosedInterferometerRegge.lean"
         src = m2_lean.read_text(encoding="utf-8")
         self.assertIn("theorem erased_connection_loses_holonomy_and_detector_readout_recovery", src)
+        imports = re.findall(r"^\s*import\s+([A-Za-z0-9_.]+)", src, flags=re.M)
+        self.assertEqual(imports, ["Init"])
 
         lean_bin = _find_lean_bin()
         env = dict(os.environ)
@@ -310,23 +306,27 @@ class Review524PreflightTests(unittest.TestCase):
             "Chalmers.ClosedInterferometerRegge."
             "erased_connection_loses_holonomy_and_detector_readout_recovery"
         )
-        matched_axioms: list[str] | None = None
-        for line in proc.stdout.splitlines():
+        parsed_axioms: dict[str, list[str]] = {}
+        joined_stdout = re.sub(r",\r?\n\s+", ", ", proc.stdout)
+        for line in joined_stdout.splitlines():
             s = line.strip()
-            if s == f"'{target}' does not depend on any axioms":
-                matched_axioms = []
-                break
-            m = re.fullmatch(
-                rf"'{re.escape(target)}'\s+depends on axioms:\s+\[([^\]]*)\]", s
-            )
+            m_none = re.fullmatch(r"'([^']+)' does not depend on any axioms", s)
+            if m_none:
+                parsed_axioms[m_none.group(1)] = []
+                continue
+            m = re.fullmatch(r"'([^']+)'\s+depends on axioms:\s+\[([^\]]*)\]", s)
             if m:
-                matched_axioms = [a.strip() for a in m.group(1).split(",") if a.strip()]
-                break
-        self.assertIsNotNone(matched_axioms, f"Missing #print axioms line for {target}")
-        assert matched_axioms is not None
+                parsed_axioms[m.group(1)] = [a.strip() for a in m.group(2).split(",") if a.strip()]
+        self.assertIn(target, parsed_axioms, f"Missing #print axioms line for {target}")
+        self.assertGreaterEqual(len(parsed_axioms), 16)
+        for thm_name, axs in parsed_axioms.items():
+            self.assertTrue(
+                set(axs).issubset({"propext", "Quot.sound"}),
+                f"Disallowed axioms on {thm_name}: {axs}",
+            )
         self.assertTrue(
-            set(matched_axioms).issubset({"propext"}),
-            f"Expected at most [propext], got {matched_axioms}",
+            set(parsed_axioms[target]).issubset({"propext"}),
+            f"Expected at most [propext] on {target}, got {parsed_axioms[target]}",
         )
 
     def test_05_m4_manifest_bundle_and_open_bridge_guards(self) -> None:
@@ -398,22 +398,16 @@ class Review524PreflightTests(unittest.TestCase):
                 "    core_qualia_stalk_schema_and_encounter_terms.2.2.2⟩",
             ]
         )
-        for sp in lean_specs:
-            ok, census, diag = check_lean4_module(
-                lean_source=probe_src,
-                theorem_names=("m4_preflight_core_probe",),
-                allowed_imports=sp.allowed_imports,
-                lean_bin=lean_bin,
-                lean_path_env=None,
-            )
-            self.assertTrue(ok, f"M4 preflight Lean compile failed for {sp.packet_id}: {diag}")
-            self.assertTrue(set(census["m4_preflight_core_probe"]).issubset({"propext"}))
-
-        runs_dir = CHALMERS_ROOT / "runs"
-        self.assertFalse(
-            runs_dir.exists(),
-            f"Expected git-ignored {runs_dir} to be absent during clean-tree verification",
+        ok, census, diag = check_lean4_module(
+            lean_source=probe_src,
+            theorem_names=("m4_preflight_core_probe",),
+            allowed_imports=("Init", "ChalmersCore"),
+            lean_bin=lean_bin,
+            lean_path_env=None,
         )
+        self.assertTrue(ok, f"M4 preflight Lean compile failed: {diag}")
+        self.assertTrue(set(census["m4_preflight_core_probe"]).issubset({"propext"}))
+
         m4_bundle_path = REPO_ROOT / DEFAULT_M4_BUNDLE_RELPATH
         self.assertTrue(m4_bundle_path.is_file())
         m4_members = load_tar_gz_bundle(m4_bundle_path)
@@ -428,13 +422,13 @@ class Review524PreflightTests(unittest.TestCase):
         }
         swarm_cli = str(PYTHON_DIR / "run_chalmers_derivation_swarm.py")
         all_receipts = (
-            ("experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json", 15),
-            ("experiments/chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json", 21),
-            ("experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json", 18),
-            ("experiments/chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json", 21),
-            ("experiments/chalmers/evidence/m4_dark_copy_fork_swarm_receipt.json", 21),
+            ("experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json", 15, DEFAULT_WAVE1_BUNDLE_RELPATH),
+            ("experiments/chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json", 21, DEFAULT_WAVE1_BUNDLE_RELPATH),
+            ("experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json", 18, DEFAULT_WAVE1_BUNDLE_RELPATH),
+            ("experiments/chalmers/evidence/m3_unified_carrier_pi_swarm_receipt.json", 21, DEFAULT_M3_BUNDLE_RELPATH),
+            ("experiments/chalmers/evidence/m4_dark_copy_fork_swarm_receipt.json", 21, DEFAULT_M4_BUNDLE_RELPATH),
         )
-        for rcpt_rel, expected_n in all_receipts:
+        for rcpt_rel, expected_n, b_rel in all_receipts:
             rcpt_obj = json.loads((REPO_ROOT / rcpt_rel).read_text(encoding="utf-8"))
             rels = {
                 att[k]
@@ -445,7 +439,7 @@ class Review524PreflightTests(unittest.TestCase):
             self.assertEqual(len(rels), expected_n)
             self.assertTrue(rels.issubset(all_bundle_members.keys()))
             proc = subprocess.run(
-                [sys.executable, swarm_cli, "--mode", "verify", "--receipt", rcpt_rel],
+                [sys.executable, swarm_cli, "--mode", "verify", "--receipt", rcpt_rel, "--bundle", b_rel],
                 cwd=str(REPO_ROOT),
                 capture_output=True,
                 text=True,

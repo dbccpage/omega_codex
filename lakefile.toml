@@ -772,6 +772,12 @@ roots = [
   "WitnessedDifference.SwarmClaimLedgerContract",
   "WitnessedDifference.SelfUpdateAdoptionGate",
   "WitnessedDifference.ReachCheckerAsReach",
+  "WitnessedDifference.ValidTimelikeJunction",
+  "WitnessedDifference.MetricInducedReggeHolonomy",
+  "WitnessedDifference.ChalmersCoreBridge",
+  "WitnessedDifference.CechToHolonomyBridge",
+  "WitnessedDifference.DyadicEncounterHandover",
+  "WitnessedDifference.ReggeRenormalizationGate",
 ]
 
 [[lean_lib]]

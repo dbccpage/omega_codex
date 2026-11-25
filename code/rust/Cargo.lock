@@ -379,6 +379,7 @@ dependencies = [
  "num-rational",
  "num-traits",
  "omega_codex_kernels",
+ "omega_general_relativity",
  "serde_json",
  "sha2",
 ]

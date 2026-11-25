@@ -98,7 +98,7 @@ def all_scores(preparations, return_witnesses=False):
         options = []
         for basis in ("X", "Z"):
             correct = sum(probe_law(preparations[s], ports, basis, q)[s ^ q]
-                          for s, q in product(BITS, repeat=2)) / 4
+                          for s, q in product(BITS, repeat=2)) * Fraction(1, 4)
             options.extend(((correct, ports, basis, 0), (1 - correct, ports, basis, 1)))
         port_scores[ports] = max(options)
 
@@ -204,7 +204,7 @@ def experiment():
             raise ValueError("An erased candidate could still correct the fresh probe.")
         fatal = smallest(m for m in MASKS if reset_scores[m][FULL] == HALF)
         z_laws = [tuple(Fraction(a*a, sum(b*b for b in ket)) for a in ket) for ket in kets]
-        if last in (1, 3, 5, 9, 11) and z_laws[0] != z_laws[1]:
+        if last in (0, 1, 3, 5, 11) and z_laws[0] != z_laws[1]:
             raise ValueError("The retained count table alone distinguishes the two cues.")
         return proper, present, throughout, fatal
 
@@ -216,15 +216,40 @@ def experiment():
         (6, 0, (6, (B,), (FULL,), (B,))),
         (12, 1, (8, (B,), (FULL,), (B,))),
     )
+    results = {}
     for gap, radius, expected in examples:
         result = assess(gap, radius)
         if result != expected:
             raise ValueError(f"Unexpected result at emitter gap {gap} and radius {radius}: {result}")
         tau, present, throughout, fatal = result
+        results[(gap, radius)] = result
         print(f"{gap:>9} | {str(tau):>9} | {names(present)} | {names(throughout)} | {names(fatal)}"
               + (" (flat control)" if radius == 0 else ""))
     print("All minimum readouts: intact 1; candidate reset 1/2; matched irrelevant cue 1/2.")
+    return results
+
+
+def verify_standalone_invariants() -> None:
+    """Standalone exact checks (kills PY-06 z_laws[0] == z_laws[1] mutant including tick 0)."""
+    histories = tuple(memory_history(s) for s in BITS)
+    for tick in (0, 1, 3, 5, 11):
+        z_laws = [
+            tuple(Fraction(a * a, sum(b * b for b in histories[s][tick])) for a in histories[s][tick])
+            for s in BITS
+        ]
+        if z_laws[0] != z_laws[1]:
+            raise ValueError(f"Expected identical Z count tables at tick {tick}, got {z_laws}")
+    for tick in (7, 9):
+        z_laws_distinct = [
+            tuple(Fraction(a * a, sum(b * b for b in histories[s][tick])) for a in histories[s][tick])
+            for s in BITS
+        ]
+        if z_laws_distinct[0] == z_laws_distinct[1]:
+            raise ValueError(f"Expected distinct Z count tables at tick {tick}")
+    if len(histories[0]) != 7:
+        raise ValueError("Expected 7 pulse cuts (0, 1, 3, 5, 7, 9, 11)")
 
 
 if __name__ == "__main__":
+    verify_standalone_invariants()
     experiment()

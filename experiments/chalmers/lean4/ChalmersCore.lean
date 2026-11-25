@@ -578,8 +578,13 @@ structure SRShadowView where
   properTimeDiff : Option Int
   deriving DecidableEq, Repr
 
+/-- GR shadow view. Coordinate spans `(dt, dx)` stay visible, whereas `erasedLoop`
+    (`LorentzLeg.dtau` and `recombPhase`) is gated on `srCausalTerms && qmPhaseTerms`
+    and holonomy/detector fields are gated on `grHolonomyTerms`, so `bareShadowTerms`
+    leaks zero SR, QM, or GR internal fields. -/
 structure GRShadowView where
-  erasedLoop : ErasedConnectionLoopRecord
+  coordSpans : (Int × Int) × (Int × Int) × (Int × Int) × (Int × Int)
+  erasedLoop : Option ErasedConnectionLoopRecord
   assignedHolonomy : Option S3
   detectorPPlusNum4 : Option Int
   deriving DecidableEq, Repr
@@ -604,7 +609,13 @@ def projectSR (terms : PiShadowTerms) (pi : EnactedCarrierPi) : SRShadowView whe
   properTimeDiff := if terms.srCausalTerms then some pi.properTimeDiff else none
 
 def projectGR (terms : PiShadowTerms) (pi : EnactedCarrierPi) : GRShadowView where
-  erasedLoop := eraseCarrierConnection pi
+  coordSpans :=
+    ((pi.splitLeg.dt, pi.splitLeg.dx),
+     (pi.upperTravelLeg.dt, pi.upperTravelLeg.dx),
+     (pi.holdLeg.dt, pi.holdLeg.dx),
+     (pi.lowerRecombLeg.dt, pi.lowerRecombLeg.dx))
+  erasedLoop :=
+    if terms.srCausalTerms && terms.qmPhaseTerms then some (eraseCarrierConnection pi) else none
   assignedHolonomy := if terms.grHolonomyTerms then some pi.conn.holonomy else none
   detectorPPlusNum4 := if terms.grHolonomyTerms then some pi.closedLoopPPlusNum4 else none
 
@@ -759,15 +770,14 @@ def ExcludesTwoStateComparator {Pi V X : Type} (c : ConstitutiveBridgeCandidate 
   (∀ comp : Pi, c.isComparator comp → CompatibleNullLift c.r c.s c.nullSet (comp, true))
 
 /-- Gate 3 (`AB-PHEN-08` `NT`): non-null phenomenal fiber has cardinality `>= 2`,
-    is invariant under non-null label bijections `σ : V ↔ V`, and respects structural
-    physical state relabelings `τ : Pi ↔ Pi`. -/
+    every non-null-preserving label bijection `σ : V ↔ V` preserves readout symmetry
+    on non-null states (`c.s (σ v) = c.s v`), and structural physical state relabelings
+    `τ : Pi ↔ Pi` preserve `CompatibleNullLift`. -/
 def SurvivesNTBijection {Pi V X : Type} (c : ConstitutiveBridgeCandidate Pi V X) : Prop :=
   (∃ v1 v2 : V, ¬ c.nullSet v1 ∧ ¬ c.nullSet v2 ∧ v1 ≠ v2) ∧
   (∀ (σ σInv : V → V), IsBijection σ σInv →
     (∀ v : V, c.nullSet (σ v) ↔ c.nullSet v) →
-    ∀ ub : Pi × Bool,
-      (∃ v : V, ¬ c.nullSet v ∧ c.r ub = c.s v) →
-      (∃ v' : V, ¬ c.nullSet v' ∧ c.r ub = c.s (σInv v'))) ∧
+    ∀ v : V, ¬ c.nullSet v → c.s (σ v) = c.s v) ∧
   (∀ (τ τInv : Pi → Pi), IsBijection τ τInv →
     (∀ pi : Pi, c.isEnacted (τ pi) ↔ c.isEnacted pi) →
     (∀ pi : Pi, c.isComparator (τ pi) ↔ c.isComparator pi) →
@@ -892,6 +902,18 @@ theorem core_qualia_stalk_schema_and_encounter_terms :
       piEncounterTermsObstruction.localProj piEncounterTermsObstruction.globalTarget).2
       piEncounterTermsObstruction rfl rfl).1
 
+theorem core_bare_shadow_terms_zero_leak (pi : EnactedCarrierPi) :
+    (projectQM bareShadowTerms pi).activeWinNum8 = pi.qmGhzClassicalCap8 ∧
+    (projectQM bareShadowTerms pi).recombPhase = none ∧
+    (projectSR bareShadowTerms pi).properTimeDiff = none ∧
+    (projectGR bareShadowTerms pi).erasedLoop = none ∧
+    (projectGR bareShadowTerms pi).assignedHolonomy = none ∧
+    (projectGR bareShadowTerms pi).detectorPPlusNum4 = none ∧
+    (projectMind bareShadowTerms pi).activeTag = pi.announcedCmd ∧
+    (projectMind bareShadowTerms pi).locusAStamp = none ∧
+    (projectMind bareShadowTerms pi).carriedTouch = none :=
+  ⟨rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl, rfl⟩
+
 end Chalmers.Core
 
 #print axioms Chalmers.Core.core_schema_fiber_constancy_iff
@@ -899,3 +921,4 @@ end Chalmers.Core
 #print axioms Chalmers.Core.core_enacted_carrier_pi_shadow_commutation_and_erasure
 #print axioms Chalmers.Core.core_publicly_grounded_bridge_preserves_null_lifts
 #print axioms Chalmers.Core.core_qualia_stalk_schema_and_encounter_terms
+#print axioms Chalmers.Core.core_bare_shadow_terms_zero_leak
