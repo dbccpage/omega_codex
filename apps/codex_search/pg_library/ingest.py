@@ -857,6 +857,7 @@ def backfill_embeddings(
                         oversized_hashes.append(h)
                 if oversized_hashes:
                     split_any = False
+                    split_cap = min(API_ITEM_MAX_EST_TOKENS, 4000)
                     affected_docs: set[str] = set()
                     with conn.transaction():
                         conn.execute("SET LOCAL statement_timeout = '0'")
@@ -871,7 +872,6 @@ def backfill_embeddings(
                             (oversized_hashes,),
                         ).fetchall()
                         for old_cid, doc_sha, c_corpus, c_section, c_ord, c_total, c_text in rows_to_split:
-                            split_cap = min(API_ITEM_MAX_EST_TOKENS, 4000)
                             sub_windows = chunk_text_words(
                                 str(c_text),
                                 chunk_words=320,
@@ -935,8 +935,12 @@ def backfill_embeddings(
                                 """,
                                 (doc_sha, doc_sha),
                             )
-                    if split_any:
+                    if not rows_to_split or split_any:
                         continue
+                    raise RuntimeError(
+                        f"Unable to split oversized unembedded chunk(s) below {split_cap} bytes: "
+                        f"{[str(r[0]) for r in rows_to_split]!r}"
+                    )
 
             vecs, cached_model = embed_texts_with_provider(
                 texts,

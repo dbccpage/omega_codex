@@ -14,6 +14,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
+from typing import Self
 from unittest.mock import MagicMock, patch
 
 from dotenv import load_dotenv
@@ -375,6 +376,122 @@ class PgLibraryUnitTests(unittest.TestCase):
         self.assertEqual(len(chunks), 3)
         self.assertEqual(len(chunks[0].split()), 320)
         self.assertEqual(chunks[0].split()[-24:], chunks[1].split()[:24])
+
+    def test_backfill_refreshes_when_concurrent_worker_replaces_oversized_chunk(self) -> None:
+        oversized_item = "[" + ",".join(str(i) for i in range(13)) + "]"
+        oversized_text = " ".join([oversized_item] * 320)
+        old_hash = pg_lib._sha256_text(oversized_text)
+        c1_text = "valid child one"
+        c2_text = "valid child two"
+        pending_batches = [
+            [(old_hash, oversized_text)],
+            [(pg_lib._sha256_text(c1_text), c1_text), (pg_lib._sha256_text(c2_text), c2_text)],
+            [],
+        ]
+        pending_state = {"idx": 0}
+        sent_batches: list[list[str]] = []
+
+        class _FakeResult:
+            def __init__(self, one: object = None, many: list[tuple[object, ...]] | None = None) -> None:
+                self._one = one
+                self._many = many or []
+
+            def fetchone(self) -> object:
+                return self._one
+
+            def fetchall(self) -> list[tuple[object, ...]]:
+                return list(self._many)
+
+        class _FakeCursor:
+            def __init__(self) -> None:
+                self.rowcount = 0
+
+            def __enter__(self) -> Self:
+                return self
+
+            def __exit__(self, *args: object) -> None:
+                del args
+
+            def executemany(self, query: str, params_seq: list[tuple[object, ...]]) -> None:
+                del query
+                self.rowcount = len(params_seq)
+
+        class _FakeConn:
+            def __init__(self, split_rows_response: list[tuple[object, ...]]) -> None:
+                self._split_rows = split_rows_response
+
+            def __enter__(self) -> Self:
+                return self
+
+            def __exit__(self, *args: object) -> None:
+                del args
+
+            def transaction(self) -> contextlib.AbstractContextManager[None]:
+                return contextlib.nullcontext()
+
+            def cursor(self) -> _FakeCursor:
+                return _FakeCursor()
+
+            def execute(self, query: str, params: object = None) -> _FakeResult:
+                del params
+                q = " ".join(query.split())
+                if "SELECT provider, model_name, generation FROM omega_library.embedding_config" in q:
+                    return _FakeResult(one=("openai", "text-embedding-3-small", 1))
+                if "SELECT model_name, generation FROM omega_library.embedding_config" in q:
+                    return _FakeResult(one=("text-embedding-3-small", 1))
+                if "SELECT DISTINCT COALESCE" in q:
+                    return _FakeResult(many=[])
+                if "INSERT INTO omega_library.embedding_config" in q:
+                    return _FakeResult(one=(1,))
+                if "SELECT DISTINCT ON (embedding_text_sha256)" in q:
+                    idx = pending_state["idx"]
+                    pending_state["idx"] += 1
+                    return _FakeResult(many=pending_batches[idx])  # type: ignore[arg-type]
+                if "SELECT chunk_id, doc_sha256, corpus, section, chunk_ordinal, total_chunks, text" in q:
+                    return _FakeResult(many=self._split_rows)
+                return _FakeResult()
+
+        def fake_http(
+            base_url: str, api_key: str, payload: dict[str, object], **kwargs: object
+        ) -> list[dict[str, object]]:
+            del base_url, api_key, kwargs
+            items = [str(x) for x in payload["input"]]  # type: ignore[attr-defined]
+            sent_batches.append(items)
+            return [{"index": i, "embedding": [0.05] * 384} for i in range(len(items))]
+
+        pg_lib._TIKTOKEN_ENCODERS.clear()
+        with (
+            patch.dict("sys.modules", {"tiktoken": None, "openai": None}),
+            patch.object(pg_lib, "_connect", return_value=_FakeConn(split_rows_response=[])),
+            patch.object(pg_lib, "_post_embeddings_http", side_effect=fake_http),
+        ):
+            res = pg_lib.backfill_embeddings(
+                "postgresql://u:p@127.0.0.1:5432/db",
+                provider="openai",
+                model_name="text-embedding-3-small",
+                api_key="sk-test",
+            )
+        self.assertEqual(res["status"], "OK")
+        self.assertEqual(res["unique_hashes_embedded"], 2)
+        self.assertEqual(sent_batches, [[c1_text, c2_text]])
+
+        pending_state["idx"] = 0
+        sent_batches.clear()
+        unsplittable_row = ("doc1:c00000", "doc1", "literature", "sec", 0, 1, oversized_text)
+        with (
+            patch.dict("sys.modules", {"tiktoken": None, "openai": None}),
+            patch.object(pg_lib, "_connect", return_value=_FakeConn(split_rows_response=[unsplittable_row])),
+            patch.object(pg_lib, "chunk_text_words", return_value=[oversized_text]),
+            patch.object(pg_lib, "_post_embeddings_http", side_effect=fake_http),
+            self.assertRaisesRegex(RuntimeError, "Unable to split oversized unembedded chunk"),
+        ):
+            pg_lib.backfill_embeddings(
+                "postgresql://u:p@127.0.0.1:5432/db",
+                provider="openai",
+                model_name="text-embedding-3-small",
+                api_key="sk-test",
+            )
+        self.assertEqual(sent_batches, [])
 
 
 class PgLibraryIntegrationTests(unittest.TestCase):
@@ -854,7 +971,7 @@ class PgLibraryIntegrationTests(unittest.TestCase):
 
                 pg_lib._TIKTOKEN_ENCODERS.clear()
                 with (
-                    patch.dict("sys.modules", {"tiktoken": None}),
+                    patch.dict("sys.modules", {"tiktoken": None, "openai": None}),
                     patch.object(pg_lib, "_post_embeddings_http", side_effect=fake_split_http),
                 ):
                     pg_lib.backfill_embeddings(
