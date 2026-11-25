@@ -145,6 +145,7 @@ CREATE TABLE IF NOT EXISTS omega_memory.claim_versions (
         setweight(to_tsvector('english', coalesce(title, '')), 'A') ||
         setweight(to_tsvector('english', coalesce(statement, '')), 'B')
     ) STORED,
+    embedding_model TEXT,
     embedding vector(384), -- Optional 384-dim FastEmbed vector (~7.3 MiB per 5,000 cards)
     PRIMARY KEY (claim_id, claim_version)
 );
@@ -157,6 +158,7 @@ ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS primary_subject
 ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS claim_role TEXT;
 ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS descriptive_slug TEXT;
 ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS subject_taxonomy JSONB;
+ALTER TABLE omega_memory.claim_versions ADD COLUMN IF NOT EXISTS embedding_model TEXT;
 
 DO $$
 DECLARE
@@ -206,6 +208,8 @@ CREATE INDEX IF NOT EXISTS idx_claim_versions_fts ON omega_memory.claim_versions
 CREATE INDEX IF NOT EXISTS idx_claim_versions_status ON omega_memory.claim_versions (effective_status);
 CREATE INDEX IF NOT EXISTS idx_claim_versions_ver_types ON omega_memory.claim_versions USING GIN (verification_types);
 CREATE INDEX IF NOT EXISTS idx_claim_versions_subj_code ON omega_memory.claim_versions (primary_subject_code);
+CREATE INDEX IF NOT EXISTS idx_claim_versions_emb_hnsw ON omega_memory.claim_versions USING hnsw (embedding vector_cosine_ops);
+CREATE INDEX IF NOT EXISTS idx_claim_versions_emb_cache ON omega_memory.claim_versions (embedding_model, content_sha256) WHERE embedding IS NOT NULL;
 
 -- 4a. Controlled Subject Classifications (MSC2020, APS PhySH, PhilPapers)
 CREATE TABLE IF NOT EXISTS omega_memory.claim_subjects (
