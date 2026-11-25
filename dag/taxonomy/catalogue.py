@@ -187,31 +187,117 @@ ORIGINAL_HOST_REPLAY_NOTE = (
 )
 
 
+DAG_ID_TOKEN = re.compile(r"\b(?:DER|OWE|IMG|TFQ)-\d+\b")
+
+AFFIRMATIVE_DISCHARGE_NOTES = frozenset({
+    "Discharges the original obligation.",
+    "Discharges the recovered claim.",
+    "Discharges the historical claim on the stated terms.",
+    "Discharges this recovered claim on the terms stated by the checked declarations.",
+    "Discharges this target on the terms of its named Lean declaration.",
+    "Discharges the target on its recorded terms.",
+    "Discharges the recovered obligation on the terms of the linked Lean declarations.",
+    "Discharges the recovered obligation on the terms of the checked declarations.",
+    "Discharges the obligation on the stated proof or fixture terms.",
+    "Discharges the target on its stated terms.",
+    "Discharges the target on the stated terms.",
+    "Discharges the historical statement on its named terms.",
+    "Discharges the historical claim on the terms of the cited declarations.",
+    "Discharges the source claim on its recorded terms.",
+    "Discharges the recovered obligation on the supplied terms.",
+    "Discharges the pinned finite census on its source terms.",
+    "The receipt on the derived result discharges this historical obligation.",
+    "The receipt on the derived result discharges this obligation.",
+    "The fixed-carrier equivalence to BinarySelection discharges the unordered pointing price.",
+})
+
+DISCHARGE_DISQUALIFIER = re.compile(
+    r"\b(?:"
+    r"if|unless|whether|when|whenever|provided|assuming|supposing|pending|until|once|"
+    r"later|eventual|eventually|conditional|conditionally|partial|partially|"
+    r"only\s+(?:for|when|if|after)|"
+    r"would|could|might|may|should|cannot|never|neither|nor|not|none|nothing|nobody|nowhere|"
+    r"without\s+discharg\w*|fails?\s+to|yet\s+to|except\b|modulo\s+an?\s+open|"
+    r"remains?\s+(?:open|owed|unproved|undischarged)"
+    r")\b"
+    r"|\bno\s+(?:obligation|obligations|target|targets|claim|claims|statement|statements|"
+    r"result|results|discharge|proof|theorem|theorems|node|nodes)\b",
+    re.I,
+)
+
+
 def is_affirmative_discharge_note(source_id: str, target_id: str, note: str) -> bool:
-    if not note.endswith("."):
-        return False
-    if note == f"Discharged by {source_id}." or note.endswith(f". Discharged by {source_id}."):
+    """Validate an unqualified complete discharge note with exact text and endpoint checks."""
+    if note in AFFIRMATIVE_DISCHARGE_NOTES:
         return True
-    named_target = re.match(r"^Discharges ((?:DER|OWE|IMG|TFQ)-\d+)\b", note)
-    if named_target:
-        return named_target[1] == target_id
-    if note.startswith((
-        "Discharges ",
-        f"Constructively discharges {target_id} ",
-        f"{source_id} discharges ",
-        "The receipt on the derived result discharges this ",
-    )):
-        return True
-    if note == "The fixed-carrier equivalence to BinarySelection discharges the unordered pointing price.":
+    if note == f"Discharged by {source_id}." or note == f"Discharges {target_id}.":
         return True
     return bool(re.fullmatch(
-        rf"Resolved by {re.escape(source_id)} \([A-Za-z0-9_, ]+\)\. "
+        rf"Resolved by {re.escape(source_id)} \([A-Za-z0-9_]+(?:, [A-Za-z0-9_]+)*\)\. "
         r"Discharges the target on the terms of the corresponding Lean declaration\.",
         note,
     ))
 
 
-def recorded_discharge_edges(nodes: dict, edges: list[dict]) -> dict[tuple[str, str], str]:
+def is_reviewed_scoped_discharge_note(
+    source_id: str, target_id: str, note: str, target_statement: str,
+    lean_declarations: frozenset[str] = frozenset(),
+) -> bool:
+    """Validate a complete scoped discharge note on an explicitly reviewed comparison edge."""
+    if not note.endswith(".") or DISCHARGE_DISQUALIFIER.search(note):
+        return False
+    target_acknowledges_source = (
+        bool(re.match(rf"^Discharged\b[^.\n]*\bby {re.escape(source_id)}\b", target_statement))
+        or target_statement.rstrip().endswith(f"Discharged by {source_id}.")
+    )
+    if not target_acknowledges_source:
+        return False
+    if re.fullmatch(
+        r"The receipt on the derived result discharges this historical obligation; "
+        r"the statement for every carrier is DER-\d+\.",
+        note,
+    ):
+        return True
+    if re.fullmatch(
+        r"Discharges host-Nat-free iteration index NCode and host-List-free occurrence histories "
+        r"OccHistCode inside U Bool over S0_lean_core_host while ungenerated step supply stays in OWE-\d+\.",
+        note,
+    ):
+        return True
+    if not set(DAG_ID_TOKEN.findall(note)) <= {source_id, target_id}:
+        return False
+    if re.fullmatch(
+        rf"Constructively discharges {re.escape(target_id)} [^\n;]+, retiring [a-z0-9_]+_terms on R\d+\.",
+        note,
+    ):
+        return True
+    if re.fullmatch(
+        rf"Discharges {re.escape(target_id)} "
+        r"(?:across|at|by|in|on|via|with|\(|exact\b|single-branch\b|formal\b|Q-modified\b|residual\b|origin\b)"
+        r"[^\n;]*\.",
+        note,
+    ):
+        return True
+    named_decl = re.fullmatch(
+        rf"{re.escape(source_id)} discharges ([a-z0-9_]+)(?: by agreement with ([a-z0-9_]+))?\.",
+        note,
+    )
+    if named_decl:
+        return bool(lean_declarations) and named_decl[1] in lean_declarations
+    if re.fullmatch(
+        rf"{re.escape(source_id)} discharges (?:the |satisfiability under exchange of end labels)[^\n]*\.",
+        note,
+    ):
+        return True
+    return bool(re.fullmatch(
+        r"Discharges the [^\n;]+ (?:with|together with) [^\n;]+\.",
+        note,
+    ))
+
+
+def recorded_discharge_edges(
+    nodes: dict, edges: list[dict], *, allow_scoped_notes: bool = False
+) -> dict[tuple[str, str], str]:
     discharges: dict[tuple[str, str], str] = {}
 
     def record(pair: tuple[str, str], raw_note: str) -> None:
@@ -231,6 +317,21 @@ def recorded_discharge_edges(nodes: dict, edges: list[dict]) -> dict[tuple[str, 
 
         source = nodes[source_id]
         statement = nodes[target_id]["statement"]
+        declarations = registered_lean_declarations(source)
+        lean_theorems = declarations[2] if declarations else frozenset()
+
+        terminal_suffix = f". Discharged by {source_id}."
+        if (note.endswith(terminal_suffix) and len(note) > len(terminal_suffix)
+                and statement.rstrip().endswith(note)):
+            record((source_id, target_id), raw_note)
+            continue
+
+        if allow_scoped_notes and is_reviewed_scoped_discharge_note(
+            source_id, target_id, note, statement, lean_theorems
+        ):
+            record((source_id, target_id), raw_note)
+            continue
+
         receipt_note = f"{source_id} checks the recovered assertion on the terms in its linked receipt."
         checks_receipt = note == receipt_note and source["artifacts"].get("receipt_json")
         if (statement.startswith((f"Discharged by {source_id}. ", f"Resolved by {source_id}. "))
@@ -245,7 +346,6 @@ def recorded_discharge_edges(nodes: dict, edges: list[dict]) -> dict[tuple[str, 
             record((source_id, target_id), raw_note)
             continue
 
-        declarations = registered_lean_declarations(source)
         matched_decl_prefix = False
         for declaration_prefix in (
             "Discharge on the terms of the verified declarations. ",
@@ -253,7 +353,7 @@ def recorded_discharge_edges(nodes: dict, edges: list[dict]) -> dict[tuple[str, 
         ):
             if declarations and note.startswith(declaration_prefix) and note.endswith("."):
                 named = set(note[len(declaration_prefix):-1].split(", "))
-                if named <= declarations[2]:
+                if named <= lean_theorems:
                     record((source_id, target_id), raw_note)
                     matched_decl_prefix = True
                     break
@@ -267,7 +367,7 @@ def recorded_discharge_edges(nodes: dict, edges: list[dict]) -> dict[tuple[str, 
         if not note.startswith(prefix) or not note.endswith("."):
             continue
         supplied = set(note[len(prefix):-1].split(", "))
-        if not declarations or not supplied <= declarations[2]:
+        if not declarations or not supplied <= lean_theorems:
             continue
         if statement.rstrip().endswith(f"Discharged by {source_id}.") or (
             copied and copied[1] == source_id
@@ -278,11 +378,38 @@ def recorded_discharge_edges(nodes: dict, edges: list[dict]) -> dict[tuple[str, 
 
 
 def recorded_discharge_pairs(nodes: dict, edges: list[dict]) -> set[tuple[str, str]]:
-    return set(recorded_discharge_edges(nodes, edges))
+    return set(recorded_discharge_edges(nodes, edges, allow_scoped_notes=False))
+
+
+def check_inherited_discharges(
+    nodes: dict, edges: list[dict], reviewed: dict, inherited_records: dict
+) -> dict:
+    """Verify that every automatically inherited row matches its bound statements and edge note."""
+    discharges = recorded_discharge_edges(nodes, edges, allow_scoped_notes=False)
+    extended = add_identical_obligation_topics(nodes, edges, reviewed)
+    actual_ids = set(extended) - set(reviewed)
+    for dag_id in sorted(set(inherited_records) - actual_ids, key=id_order):
+        raise ValueError(
+            f"Inherited discharge changed for {dag_id}: {inherited_records[dag_id]['source_id']}"
+        )
+    for dag_id in sorted(actual_ids - set(inherited_records), key=id_order):
+        raise ValueError(
+            f"Unrecorded inherited discharge for {dag_id}: {extended[dag_id]['matching_source']}"
+        )
+    for dag_id, expected in inherited_records.items():
+        source_id = expected["source_id"]
+        edge_note = discharges.get((source_id, dag_id))
+        if (source_id != extended[dag_id]["matching_source"]
+                or edge_note is None
+                or expected["statement_sha256"] != sha256(nodes[dag_id]["statement"])
+                or expected["source_statement_sha256"] != sha256(nodes[source_id]["statement"])
+                or expected["edge_note_sha256"] != sha256(edge_note)):
+            raise ValueError(f"Inherited discharge changed for {dag_id}: {source_id}")
+    return extended
 
 
 def check_review_comparisons(nodes: dict, edges: list[dict], reviews: dict) -> Counter:
-    discharges = recorded_discharge_edges(nodes, edges)
+    discharges = recorded_discharge_edges(nodes, edges, allow_scoped_notes=True)
     original_host_replays = {
         (edge["from"], edge["to"])
         for edge in edges
@@ -837,8 +964,11 @@ def catalogue_outputs(revision: str | None) -> dict[str, str]:
     nodes = keyed(graph["nodes"], "id")
     vocabulary = keyed(json.loads((HERE / "vocabulary.json").read_text(encoding="utf-8")), "key")
     reviewed = keyed(json.loads((HERE / "reviews.json").read_text(encoding="utf-8")), "dag_id")
+    inherited_records = keyed(
+        json.loads((HERE / "inherited_discharges.json").read_text(encoding="utf-8")), "dag_id"
+    )
     comparison_counts = check_review_comparisons(nodes, graph["edges"], reviewed)
-    reviewed = add_identical_obligation_topics(nodes, graph["edges"], reviewed)
+    reviewed = check_inherited_discharges(nodes, graph["edges"], reviewed, inherited_records)
     supplies_count = Counter(edge["from"] for edge in graph["edges"] if edge["kind"] == "supplies_terms")
     sources = graph.get("source_graphs", {})
     stage_file = HERE / "source_stage_topics.json"

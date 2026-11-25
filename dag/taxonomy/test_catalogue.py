@@ -2,6 +2,7 @@
 
 import csv
 import io
+import json
 import unittest
 from pathlib import Path
 
@@ -156,8 +157,43 @@ class TestCatalogue(unittest.TestCase):
             with self.subTest(control=control):
                 changed = {"DER-42": source, "OWE-08": control}
                 self.assertNotIn("OWE-08", catalogue.add_identical_obligation_topics(changed, [edge], review))
-        for wrong_edge in (dict(edge, kind="motivates_bridge"), dict(edge, note="See also.")):
-            self.assertNotIn("OWE-08", catalogue.add_identical_obligation_topics(nodes, [wrong_edge], review))
+        for wrong_edge in (
+            dict(edge, kind="motivates_bridge"),
+            dict(edge, note="See also."),
+            dict(edge, note="Discharges no obligation."),
+            dict(edge, note="DER-42 discharges OWE-99999."),
+            dict(edge, note="Discharges OWE-08 if an additional theorem is later proved."),
+            dict(edge, note="Discharges OWE-08 across a restricted subset."),
+            dict(edge, note="DER-42 discharges unknown_theorem."),
+            dict(edge, note="Neither result discharges the other. Discharged by DER-42."),
+        ):
+            with self.subTest(wrong_edge=wrong_edge):
+                self.assertNotIn("OWE-08", catalogue.add_identical_obligation_topics(nodes, [wrong_edge], review))
+
+        inherited_records = {
+            "OWE-08": {
+                "dag_id": "OWE-08",
+                "source_id": "DER-42",
+                "statement_sha256": catalogue.sha256(target["statement"]),
+                "source_statement_sha256": catalogue.sha256(source["statement"]),
+                "edge_note_sha256": catalogue.sha256(edge["note"]),
+            }
+        }
+        checked = catalogue.check_inherited_discharges(nodes, [edge], review, inherited_records)
+        self.assertEqual(checked["OWE-08"]["matching_source"], "DER-42")
+        for mutated_note in (
+            "Discharges OWE-08.",
+            "Discharges no obligation.",
+            "DER-42 discharges OWE-99999.",
+            "Discharges OWE-08 if an additional theorem is later proved.",
+        ):
+            with self.subTest(mutated_note=mutated_note):
+                with self.assertRaisesRegex(ValueError, "Inherited discharge changed for OWE-08: DER-42"):
+                    catalogue.check_inherited_discharges(
+                        nodes, [dict(edge, note=mutated_note)], review, inherited_records
+                    )
+        with self.assertRaisesRegex(ValueError, "Unrecorded inherited discharge for OWE-08: DER-42"):
+            catalogue.check_inherited_discharges(nodes, [edge], review, {})
 
     def test_identical_registered_statement_before_intake(self):
         source = dict(self.node, id="DER-42", bucket="DERIVED", statement="A ∧ B.")
@@ -370,7 +406,7 @@ class TestCatalogue(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Recorded discharge changed"):
             catalogue.check_review_comparisons(nodes, [dict(edge, kind="motivates_bridge")], reviews)
         # Changing the edge note without renewing edge_note_sha256 must fail even when still affirmative.
-        terminal_edge = dict(edge, note="A scoped check. Discharged by DER-14801.")
+        terminal_edge = dict(edge, note="Discharges OWE-18.")
         with self.assertRaisesRegex(ValueError, "Recorded discharge changed"):
             catalogue.check_review_comparisons(nodes, [terminal_edge], reviews)
         terminal_reviews = {"OWE-18": dict(self.review, comparison=dict(
@@ -379,9 +415,21 @@ class TestCatalogue(unittest.TestCase):
         self.assertEqual(
             catalogue.check_review_comparisons(nodes, [terminal_edge], terminal_reviews)["recorded-discharge"], 1
         )
-        # Denials, conditional promises, mismatched IDs, and non-discharge prose must fail both
-        # recorded_discharge_pairs and check_review_comparisons (even if edge_note_sha256 matches).
+        # Denials, conditional promises, mismatched IDs, and non-discharge prose must fail
+        # is_affirmative_discharge_note, recorded_discharge_pairs, and check_review_comparisons
+        # (even if edge_note_sha256 matches).
+        target["statement"] = "Discharged constructively by DER-14801 (SomeModule). Original obligation."
         for bad_note in (
+            "Discharges no obligation.",
+            "DER-14801 discharges OWE-99999.",
+            "Discharges OWE-18 if an additional theorem is later proved.",
+            "Discharges OWE-18 unless a counterexample exists.",
+            "Discharges the target on its recorded terms if X holds.",
+            "Constructively discharges OWE-18 if later proved, retiring foo_terms on R4.",
+            "Constructively discharges OWE-99999 via closureEval, retiring foo_terms on R4.",
+            "DER-14801 discharges unknown_theorem.",
+            "A scoped check. Discharged by DER-14801.",
+            "Neither result discharges the other. Discharged by DER-14801.",
             "Neither result discharges the other.",
             "DER-14801 never discharges OWE-18.",
             "If an additional theorem is proved, DER-14801 discharges OWE-18.",
@@ -394,6 +442,7 @@ class TestCatalogue(unittest.TestCase):
             ),
         ):
             with self.subTest(bad_note=bad_note):
+                self.assertFalse(catalogue.is_affirmative_discharge_note("DER-14801", "OWE-18", bad_note))
                 bad_edge = dict(edge, note=bad_note)
                 self.assertEqual(catalogue.recorded_discharge_pairs(nodes, [bad_edge]), set())
                 bad_reviews = {"OWE-18": dict(self.review, comparison=dict(
@@ -404,6 +453,42 @@ class TestCatalogue(unittest.TestCase):
         source["statement"] = "A different reconstruction."
         with self.assertRaisesRegex(ValueError, "Compared statement changed"):
             catalogue.check_review_comparisons(nodes, [edge], reviews)
+
+    def test_live_inherited_edge_mutations_fail_closed(self):
+        graph = json.loads((Path(catalogue.ROOT) / "dag/derivation_dag.json").read_text(encoding="utf-8"))
+        nodes = catalogue.keyed(graph["nodes"], "id")
+        reviews = catalogue.keyed(
+            json.loads((Path(catalogue.HERE) / "reviews.json").read_text(encoding="utf-8")), "dag_id"
+        )
+        inherited_records = catalogue.keyed(
+            json.loads((Path(catalogue.HERE) / "inherited_discharges.json").read_text(encoding="utf-8")),
+            "dag_id",
+        )
+        for bad_note in (
+            "Discharges no obligation.",
+            "DER-33665 discharges OWE-99999.",
+            "Discharges OWE-3665 if an additional theorem is later proved.",
+        ):
+            with self.subTest(bad_note=bad_note):
+                self.assertFalse(
+                    catalogue.is_affirmative_discharge_note("DER-33665", "OWE-3665", bad_note)
+                )
+                mutated_edges = [
+                    dict(edge, note=bad_note)
+                    if (edge["kind"] == "extends_to"
+                        and edge["from"] == "DER-33665"
+                        and edge["to"] == "OWE-3665")
+                    else edge
+                    for edge in graph["edges"]
+                ]
+                extended = catalogue.add_identical_obligation_topics(nodes, mutated_edges, reviews)
+                self.assertNotIn("OWE-3665", extended)
+                with self.assertRaisesRegex(
+                    ValueError, "Inherited discharge changed for OWE-3665: DER-33665"
+                ):
+                    catalogue.check_inherited_discharges(
+                        nodes, mutated_edges, reviews, inherited_records
+                    )
 
     def test_named_contract_discharge_requires_registered_theorems_and_target_link(self):
         artifact = {"lean_file": "lean4/Some.lean", "lean_module": "Some",
