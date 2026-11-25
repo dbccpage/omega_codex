@@ -774,7 +774,7 @@ fn trailing_newline_stale_guard_and_aggregate_cost_refused() {
     // 2. Stale tree with mismatched arity on guarded op ID refuses before running detector.
     let mut operad = PolarizedOperad::new();
     let reg_f = mk_op("f", vec![Colour::Code], Colour::Code, SwarmWing::Techne);
-    operad.register_positive(reg_f).unwrap();
+    operad.register_positive(reg_f.clone()).unwrap();
     operad
         .register_anti_op(
             AntiOp::new(
@@ -790,29 +790,41 @@ fn trailing_newline_stale_guard_and_aggregate_cost_refused() {
         )
         .unwrap();
     let stale_nullary = PlanarTree::corolla(mk_op("f", vec![], Colour::Code, SwarmWing::Techne)).unwrap();
-    let mut calls = 0usize;
-    assert_eq!(
-        operad
-            .gate_tree(&stale_nullary, &mut |_, _| {
-                calls += 1;
-                AntiOpVerdict::Cleared
-            })
-            .unwrap_err()
-            .code,
-        RefusalCode::GuardSlotInvalid
-    );
-    assert_eq!(calls, 0);
-    assert_eq!(
-        operad
-            .gate_tree_ops(&stale_nullary, &mut |_, _| {
-                calls += 1;
-                AntiOpVerdict::Cleared
-            })
-            .unwrap_err()
-            .code,
-        RefusalCode::GuardSlotInvalid
-    );
-    assert_eq!(calls, 0);
+    let stale_wrong_col = PlanarTree::corolla(mk_op(
+        "f",
+        vec![Colour::State],
+        Colour::Code,
+        SwarmWing::Techne,
+    ))
+    .unwrap();
+    let nested_wrong_col =
+        compose_at(&PlanarTree::corolla(reg_f).unwrap(), 0, &stale_wrong_col).unwrap();
+
+    for stale_tree in [&stale_nullary, &stale_wrong_col, &nested_wrong_col] {
+        let mut calls = 0usize;
+        assert_eq!(
+            operad
+                .gate_tree(stale_tree, &mut |_, _| {
+                    calls += 1;
+                    AntiOpVerdict::Cleared
+                })
+                .unwrap_err()
+                .code,
+            RefusalCode::GuardSlotInvalid
+        );
+        assert_eq!(calls, 0);
+        assert_eq!(
+            operad
+                .gate_tree_ops(stale_tree, &mut |_, _| {
+                    calls += 1;
+                    AntiOpVerdict::Cleared
+                })
+                .unwrap_err()
+                .code,
+            RefusalCode::GuardSlotInvalid
+        );
+        assert_eq!(calls, 0);
+    }
 
     // 3. Aggregate cost > MAX_OP_COST fails preflight in eval_tree, eval_tree_with_residual, and OpResolver.
     let f_max = OperadOp::with_cost(

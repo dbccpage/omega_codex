@@ -263,9 +263,69 @@ impl PolarizedOperad {
         Ok(())
     }
 
+    fn validate_guards_against_tree_ops(&self, tree_ops: &[&OperadOp]) -> Result<(), OpError> {
+        for anti in &self.negative_ops {
+            if let (Some(target_id), Some(slot)) = (&anti.target_op_id, anti.slot) {
+                let registered = self.positive_ops.get(target_id).ok_or_else(|| {
+                    OpError::new(
+                        RefusalCode::GuardSlotInvalid,
+                        format!(
+                            "anti-op '{}' targets unknown operation '{}'",
+                            anti.anti_op_id, target_id
+                        ),
+                    )
+                })?;
+                if slot >= registered.arity() {
+                    return Err(OpError::new(
+                        RefusalCode::GuardSlotInvalid,
+                        format!(
+                            "anti-op '{}' slot {} out of bounds for registered '{}' (arity {})",
+                            anti.anti_op_id,
+                            slot,
+                            registered.op_id,
+                            registered.arity()
+                        ),
+                    ));
+                }
+                let expected_colour = registered.inputs[slot];
+                for op in tree_ops {
+                    if &op.op_id == target_id {
+                        if slot >= op.arity() {
+                            return Err(OpError::new(
+                                RefusalCode::GuardSlotInvalid,
+                                format!(
+                                    "anti-op '{}' slot {} out of bounds for '{}' (arity {})",
+                                    anti.anti_op_id,
+                                    slot,
+                                    op.op_id,
+                                    op.arity()
+                                ),
+                            ));
+                        }
+                        if op.inputs[slot] != expected_colour {
+                            return Err(OpError::new(
+                                RefusalCode::GuardSlotInvalid,
+                                format!(
+                                    "anti-op '{}' expects colour {} at slot {} of '{}', got {}",
+                                    anti.anti_op_id,
+                                    expected_colour,
+                                    slot,
+                                    op.op_id,
+                                    op.inputs[slot]
+                                ),
+                            ));
+                        }
+                    }
+                }
+            }
+        }
+        Ok(())
+    }
+
     /// Fail-closed polarized gating of a `PlanarTree` using whole-tree detectors.
     ///
-    /// - Validates tree typing and guard targets/slots before running any detector.
+    /// - Validates tree typing and guard targets/slots/colours against both the registry
+    ///   and the actual tree operations before running any detector.
     /// - Refuses if any node in the tree has `Polarity::Minus`.
     /// - Runs every applicable `AntiOp`; if any fires or is unavailable, fails closed
     ///   with `PolarityBlocked` or `DetectorUnavailable`.
@@ -294,25 +354,7 @@ impl PolarizedOperad {
             }
         }
 
-        // Check guard slots against every op present in the tree.
-        for anti in &self.negative_ops {
-            if let (Some(target_id), Some(slot)) = (&anti.target_op_id, anti.slot) {
-                for op in &tree_ops {
-                    if &op.op_id == target_id && slot >= op.arity() {
-                        return Err(OpError::new(
-                            RefusalCode::GuardSlotInvalid,
-                            format!(
-                                "anti-op '{}' slot {} out of bounds for '{}' (arity {})",
-                                anti.anti_op_id,
-                                slot,
-                                op.op_id,
-                                op.arity()
-                            ),
-                        ));
-                    }
-                }
-            }
-        }
+        self.validate_guards_against_tree_ops(&tree_ops)?;
 
         let mut cleared = Vec::new();
         for anti in &self.negative_ops {
@@ -372,25 +414,7 @@ impl PolarizedOperad {
             }
         }
 
-        // Preflight guard slots against every op present in the tree before running any detector.
-        for anti in &self.negative_ops {
-            if let (Some(target_id), Some(slot)) = (&anti.target_op_id, anti.slot) {
-                for op in &tree_ops {
-                    if &op.op_id == target_id && slot >= op.arity() {
-                        return Err(OpError::new(
-                            RefusalCode::GuardSlotInvalid,
-                            format!(
-                                "anti-op '{}' slot {} out of bounds for '{}' (arity {})",
-                                anti.anti_op_id,
-                                slot,
-                                op.op_id,
-                                op.arity()
-                            ),
-                        ));
-                    }
-                }
-            }
-        }
+        self.validate_guards_against_tree_ops(&tree_ops)?;
 
         let mut cleared = Vec::new();
         for anti in &self.negative_ops {
